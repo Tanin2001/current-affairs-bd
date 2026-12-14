@@ -1,0 +1,289 @@
+#!/usr/bin/env python3
+"""Collect free RSS headlines and official Teletalk live job-list rows into data/store.json.
+
+No paid APIs, tokens, or AI keys are used. RSS content is kept in its source language
+and explicitly labelled; this script does not pretend to translate or verify article claims.
+"""
+from __future__ import annotations
+import datetime as dt
+import json
+import re
+import sys
+import urllib.request
+from html.parser import HTMLParser
+from pathlib import Path
+from email.utils import parsedate_to_datetime
+from zoneinfo import ZoneInfo
+
+ROOT = Path(__file__).resolve().parents[1]
+STORE = ROOT / "data" / "store.json"
+TZ = ZoneInfo("Asia/Dhaka")
+NOW = dt.datetime.now(TZ)
+TODAY = NOW.date()
+MONTH_ID = TODAY.strftime("%Y-%m")
+YEAR_ID = TODAY.strftime("%Y")
+
+FEEDS = [
+    ("The Daily Star", "https://www.thedailystar.net/frontpage/rss.xml", "en"),
+    ("bdnews24", "https://prod-qt-images.s3.amazonaws.com/production/bdnews24-english/feed.xml", "en"),
+    ("Dhaka Tribune", "https://www.dhakatribune.com/feed", "en"),
+    ("The Business Standard", "https://www.tbsnews.net/feed", "en"),
+    ("UNB", "https://unb.com.bd/feed", "en"),
+    ("Prothom Alo", "https://www.prothomalo.com/feed/", "bn"),
+    ("BanglaNews24", "https://www.banglanews24.com/rss/rss.xml", "bn"),
+    ("Jugantor", "https://www.jugantor.com/feed/rss.xml", "bn"),
+    ("Jago News 24", "https://www.jagonews24.com/rss/rss.xml", "bn"),
+    ("Kaler Kantho", "https://www.kalerkantho.com/rss.xml", "bn"),
+    ("BBC World", "https://feeds.bbci.co.uk/news/world/rss.xml", "en"),
+    ("UN News", "https://news.un.org/feed/subscribe/en/news/all/rss.xml", "en"),
+]
+TELETALK_URL = "https://vas.teletalk.com.bd/clientLivejobs.php"
+HEADERS = {"User-Agent": "CurrentAffairsBD/1.0 (+https://tanin2001.github.io/current-affairs-bd/)"}
+
+def fetch(url: str, timeout: int = 20) -> bytes:
+    req = urllib.request.Request(url, headers=HEADERS)
+    with urllib.request.urlopen(req, timeout=timeout) as response:
+        return response.read()
+
+def clean(s: str) -> str:
+    s = re.sub(r"<[^>]+>", " ", s or "")
+    s = re.sub(r"<!\[CDATA\[(.*?)\]\]>", r"\1", s, flags=re.S)
+    s = re.sub(r"&nbsp;?", " ", s, flags=re.I)
+    s = re.sub(r"&amp;", "&", s)
+    s = re.sub(r"&quot;", '"', s)
+    s = re.sub(r"&#39;|&apos;", "'", s)
+    s = re.sub(r"\s+", " ", s).strip()
+    return s
+
+def tag_text(node, name: str) -> str:
+    m = re.search(r"<(?:[\w.-]+:)?"+name+r"\b[^>]*>(.*?)</(?:[\w.-]+:)?"+name+r">", node, re.I|re.S)
+    if not m:
+        return ""
+    v = m.group(1)
+    if v.startswith("<![CDATA[") and v.endswith("]]>"):
+        v = v[9:-3]
+    return clean(v)
+
+def parse_feed(xml: bytes, source: str, lang: str):
+    text = xml.decode("utf-8", "replace")
+    entries = re.findall(r"<item\b[^>]*>(.*?)</item\s*>", text, re.I|re.S)
+    if not entries:
+        entries = re.findall(r"<entry\b[^>]*>(.*?)</entry\s*>", text, re.I|re.S)
+    out = []
+    for node in entries[:80]:
+        title = tag_text(node, "title")
+        link = tag_text(node, "link")
+        if not link:
+            lm = re.search(r"<link\b[^>]*href=[\"']([^\"']+)", node, re.I)
+            link = lm.group(1) if lm else ""
+        guid = tag_text(node, "guid")
+        link = link or guid
+        desc = tag_text(node, "description") or tag_text(node, "summary") or tag_text(node, "content")
+        pub = tag_text(node, "pubDate") or tag_text(node, "published") or tag_text(node, "updated")
+        if not title or not link or not link.startswith(("http://", "https://")):
+            continue
+        try:
+            d = parsedate_to_datetime(pub) if pub else None
+            if d and d.tzinfo is None: d = d.replace(tzinfo=dt.timezone.utc)
+            published = d.astimezone(dt.timezone.utc).isoformat(timespec="seconds").replace("+00:00","Z") if d else ""
+        except Exception:
+            published = ""
+        if published:
+            try:
+                age = NOW.astimezone(dt.timezone.utc) - dt.datetime.fromisoformat(published.replace("Z","+00:00"))
+                if age > dt.timedelta(days=3) or age < -dt.timedelta(hours=2):
+                    continue
+            except Exception:
+                pass
+        title = title[:350]
+        desc = desc[:900]
+        out.append({"title": title, "description": desc, "url": link, "source": source, "language": lang, "publishedAt": published})
+    return out
+
+def category(text: str, source_lang: str) -> str:
+    t = text.lower()
+    if any(k in t for k in ["cricket","football","fifa","olympic","sport","খেলা","ক্রিকেট","ফুটবল"]): return "sport"
+    if any(k in t for k in ["economy","bank","inflation","budget","business","trade","export","remittance","অর্থনীতি","ব্যাংক","বাজেট","রেমিট্যান্স"]): return "eco"
+    if any(k in t for k in ["science","technology","ai ","artificial intelligence","space","নাসা","বিজ্ঞান","প্রযুক্তি"]): return "sci"
+    if any(k in t for k in ["climate","weather","flood","cyclone","environment","দুর্যোগ","বন্যা","ঘূর্ণিঝড়","আবহাওয়া"]): return "env"
+    if any(k in t for k in ["health","hospital","disease","vaccine","measles","স্বাস্থ্য","হাসপাতাল","রোগ","টিকা"]): return "hlt"
+    if any(k in t for k in ["election","parliament","government","minister","court","law","police","রাজনীতি","নির্বাচন","সংসদ","সরকার","আদালত","আইন"]): return "pol" if source_lang == "en" else "bd"
+    if any(k in t for k in ["world","international","united nations","g20","un ","global","ukraine","iran","ইউরোপ","বিশ্ব","জাতিসংঘ"]): return "intl"
+    return "bd" if source_lang == "bn" else "intl"
+
+class Rows(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.rows=[]; self.row=None; self.cell=None; self.hrefs=[]
+    def handle_starttag(self, tag, attrs):
+        a=dict(attrs)
+        if tag=="tr": self.row={"cells":[],"hrefs":[]}
+        elif self.row is not None and tag in ("td","th"): self.cell=[]
+        elif self.row is not None and tag=="a" and a.get("href"): self.row["hrefs"].append(a["href"])
+    def handle_data(self, data):
+        if self.cell is not None: self.cell.append(data)
+    def handle_endtag(self, tag):
+        if tag in ("td","th") and self.cell is not None and self.row is not None:
+            self.row["cells"].append(clean(" ".join(self.cell))); self.cell=None
+        elif tag=="tr" and self.row is not None:
+            self.rows.append(self.row); self.row=None; self.cell=None
+
+def parse_date(v: str):
+    try: return dt.datetime.strptime(v.strip(), "%d-%b-%Y").date().isoformat()
+    except Exception: return ""
+
+def collect_jobs():
+    try:
+        raw=fetch(TELETALK_URL).decode("utf-8","replace")
+        parser=Rows(); parser.feed(raw)
+        items=[]
+        for row in parser.rows:
+            cells=[x for x in row["cells"] if x]
+            joined=" | ".join(cells)
+            dates=re.findall(r"\b\d{2}-[A-Za-z]{3}-\d{4}\b", joined)
+            if len(dates)<2 or "live" not in joined.lower(): continue
+            start,end=parse_date(dates[0]),parse_date(dates[1])
+            if not start or not end or dt.date.fromisoformat(end)<TODAY: continue
+            href=next((h for h in row["hrefs"] if "teletalk.com.bd" in h), "")
+            if not href: continue
+            # The official table has organization name, short code, dates and status.
+            org=next((c for c in cells if c not in dates and c.lower() not in ("live","ongoing","apply")), "")
+            short=next((c for c in cells if re.fullmatch(r"[A-Z0-9_-]{2,18}",c)), "")
+            label=org or short or "Government recruitment"
+            ident=(short or re.sub(r"[^a-z0-9]+","-",label.lower()).strip("-"))+"-"+end
+            items.append({
+                "id":"teletalk-"+ident.lower(),
+                "org_bn":label,
+                "org_en":label,
+                "cat":"other",
+                "start":start,
+                "end":end,
+                "note":"Teletalk-এর সরকারি All Government/Semi-Government/Autonomous Jobs তালিকায় LIVE হিসেবে পাওয়া গেছে। পদসংখ্যা, যোগ্যতা, ফি ও সময়সীমার সঠিক বিবরণ অফিসিয়াল বিজ্ঞপ্তি/পোর্টালে যাচাই করুন।",
+                "link":href,
+                "added":TODAY.isoformat(),
+                "status":"open",
+                "source":"Teletalk official live jobs list"
+            })
+        # Some table variants include a logo cell before organization name; prefer a longer readable name.
+        if items:
+            return items
+        print("Teletalk page parsed but no live rows were recognized; keeping existing jobs.", file=sys.stderr)
+    except Exception as e:
+        print(f"Teletalk fetch unavailable: {e}", file=sys.stderr)
+    return None
+
+def ensure_edition(store, date_id):
+    ed=next((x for x in store["editions"] if x.get("date")==date_id),None)
+    if ed: return ed
+    ed={"date":date_id,"source":"live-feed","updatedAt":NOW.astimezone(dt.timezone.utc).isoformat(timespec="seconds").replace("+00:00","Z"),
+        "title_en":f"Daily Current Affairs — {date_id}","title_bn":f"দৈনিক কারেন্ট অ্যাফেয়ার্স — {date_id}",
+        "top":[],"sections":[],"mcqs":[]}
+    store["editions"].append(ed)
+    return ed
+
+def ensure_section(ed, cat):
+    sc=next((x for x in ed["sections"] if x.get("cat")==cat),None)
+    if not sc:
+        names={"bd":("Bangladesh","বাংলাদেশ"),"intl":("International","আন্তর্জাতিক"),"eco":("Economy","অর্থনীতি"),"pol":("Politics & Governance","রাজনীতি ও প্রশাসন"),"sport":("Sports","খেলাধুলা"),"sci":("Science & Technology","বিজ্ঞান ও প্রযুক্তি"),"env":("Environment","পরিবেশ"),"hlt":("Health","স্বাস্থ্য")}
+        en,bn=names.get(cat,("News","খবর"))
+        sc={"cat":cat,"title_en":en,"title_bn":bn,"items":[]}
+        ed["sections"].append(sc)
+    return sc
+
+def main():
+    store=json.loads(STORE.read_text(encoding="utf-8"))
+    for k in ("editions","months","years","digest","prep","jobs"):
+        store.setdefault(k,[])
+    found=[]
+    for source,url,lang in FEEDS:
+        try:
+            found.extend(parse_feed(fetch(url),source,lang))
+        except Exception as e:
+            print(f"Feed skipped ({source}): {e}",file=sys.stderr)
+    # Deduplicate RSS entries by article URL, newest first.
+    unique={}
+    for x in found:
+        unique[x["url"]]=x
+    found=sorted(unique.values(),key=lambda x:x.get("publishedAt",""),reverse=True)[:100]
+    date_id=TODAY.isoformat()
+    ed=ensure_edition(store,date_id)
+    seen={it.get("url") for section in ed.get("sections",[]) for it in section.get("items",[])}
+    added=[]
+    for x in found:
+        if x["url"] in seen: continue
+        cat=category(x["title"]+" "+x["description"],x["language"])
+        if x["language"]=="bn":
+            en="Original Bangla headline: "+x["title"]
+            bn=x["title"]
+            de="Original Bengali-source description: "+(x["description"] or x["title"])
+            db=x["description"] or x["title"]
+        else:
+            en=x["title"]
+            bn="মূল ইংরেজি শিরোনাম: "+x["title"]
+            de=x["description"] or x["title"]
+            db="ইংরেজি সূত্রের মূল বিবরণ: "+(x["description"] or x["title"])
+        item={"src":x["source"],"url":x["url"],"en":en,"bn":bn,"d_en":de,"d_bn":db,
+              "feed":"rss","language":x["language"],"publishedAt":x["publishedAt"],"date":date_id}
+        ensure_section(ed,cat)["items"].append(item)
+        added.append({"cat":cat,"title_en":en,"title_bn":bn,"sum_bn":db,"src":x["source"],"url":x["url"],"date":date_id,"publishedAt":x["publishedAt"],"feed":"rss"})
+        seen.add(x["url"])
+    ed["updatedAt"]=NOW.astimezone(dt.timezone.utc).isoformat(timespec="seconds").replace("+00:00","Z")
+    # Keep a 4-headline snapshot for the front page.
+    all_items=[]
+    for section in ed.get("sections",[]):
+        for it in section.get("items",[]):
+            if it.get("feed")=="rss": all_items.append(it)
+    all_items.sort(key=lambda it:it.get("publishedAt",""),reverse=True)
+    if all_items:
+        ed["top"]=[{"en":x.get("en",""),"bn":x.get("bn","")} for x in all_items[:4]]
+    # Maintain monthly and yearly records with the same newly collected headlines.
+    def rollup(collection, key, title_en, title_bn, date_value):
+        record=next((x for x in collection if x.get("date")==key),None)
+        if not record:
+            record={"date":key,"source":"live-rollup","updatedAt":ed["updatedAt"],"title_en":title_en,"title_bn":title_bn,"sections":[],"mcqs":[]}
+            collection.append(record)
+        bycat={s.get("cat"):s for s in record.get("sections",[])}
+        for section in ed.get("sections",[]):
+            for item in section.get("items",[]):
+                if item.get("feed")!="rss": continue
+                dest=bycat.get(section["cat"])
+                if not dest:
+                    dest={"cat":section["cat"],"title_en":section["title_en"],"title_bn":section["title_bn"],"items":[]}
+                    record["sections"].append(dest); bycat[section["cat"]]=dest
+                if not any(x.get("url")==item.get("url") for x in dest.get("items",[])):
+                    dest["items"].append(item)
+        record["updatedAt"]=ed["updatedAt"]
+    rollup(store["months"],MONTH_ID,f"Monthly Current Affairs — {MONTH_ID}",f"মাসিক কারেন্ট অ্যাফেয়ার্স — {MONTH_ID}",MONTH_ID)
+    rollup(store["years"],YEAR_ID,f"Yearly Current Affairs — {YEAR_ID}",f"বার্ষিক কারেন্ট অ্যাফেয়ার্স — {YEAR_ID}",YEAR_ID)
+    # Keep a current-day newspaper digest from verified publisher feeds.
+    dig=next((x for x in store["digest"] if x.get("date")==date_id),None)
+    if not dig:
+        dig={"date":date_id,"updatedAt":ed["updatedAt"],"topics":[],"mcqs":[]}
+        store["digest"].append(dig)
+    dig["topics"]=[x for x in dig.get("topics",[]) if x.get("feed")!="rss"]+added[:60]
+    dig["updatedAt"]=ed["updatedAt"]
+    # Refresh government circulars from the official Teletalk live list.
+    jobs=collect_jobs()
+    if jobs is not None:
+        group=next((g for g in store["jobs"] if g.get("id")=="teletalk-live-circulars"),None)
+        if not group:
+            group={"id":"teletalk-live-circulars","checked":date_id,"items":[]}
+            store["jobs"].append(group)
+        previous={j.get("id"):j for j in group.get("items",[])}
+        for j in jobs:
+            old=previous.get(j["id"],{})
+            j["added"]=old.get("added",j["added"])
+            previous[j["id"]]=j
+        current_ids={j["id"] for j in jobs}
+        for ident,old in previous.items():
+            if ident not in current_ids and old.get("status")=="open":
+                old["status"]="not-listed"
+        group["items"]=list(previous.values())
+        group["checked"]=date_id
+    store["updatedAt"]=ed["updatedAt"]
+    STORE.write_text(json.dumps(store,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+    print(f"Live collector finished: {len(found)} unique recent RSS entries, {len(added)} new today, Teletalk={'updated' if jobs is not None else 'unchanged'}.")
+    print(f"Current day {date_id}; updatedAt={store['updatedAt']}")
+
+if __name__=="__main__":
+    main()
