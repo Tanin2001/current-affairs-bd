@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T07:30:00.000Z",
+  "updatedAt": "2026-12-14T07:32:00.000Z",
   "note": "Retrospective 2026 monthly and yearly archive rebuilt from public sources. Daily and current newspaper/BCS preparation MCQ banks contain a 90-question bilingual 2026 revision set. Monthly archives contain only month-specific verified highlights; they are not presented as a complete day-by-day private Claude backup. RSS headlines and official Teletalk jobs are collected on a 30-minute GitHub Actions schedule.",
   "editions": [
     {
@@ -7169,40 +7169,6 @@
     }
   ],
   "digest": [
-    {
-      "date": "2026-12-31",
-      "updatedAt": "2026-12-14T07:25:00.000Z",
-      "topics": [
-        {
-          "cat": "bd",
-          "title_en": "Bangladesh observed Martyred Intellectuals Day on 14 December, remembering intellectuals killed in 1971.",
-          "title_bn": "১৯৭১ সালে নিহত বুদ্ধিজীবীদের স্মরণে বাংলাদেশে ১৪ ডিসেম্বর শহীদ বুদ্ধিজীবী দিবস পালিত হয়।",
-          "sum_bn": "১৯৭১ সালে নিহত বুদ্ধিজীবীদের স্মরণে বাংলাদেশে ১৪ ডিসেম্বর শহীদ বুদ্ধিজীবী দিবস পালিত হয়।",
-          "src": "BSS",
-          "url": "https://www.bssnews.net/news-flash/456591",
-          "date": "2026-12-28"
-        },
-        {
-          "cat": "bd",
-          "title_en": "Maldives President Dr Mohamed Muizzu made a three-day state visit to Bangladesh; high-level talks with Prime Minister Tarique Rahman began at the PMO on 14 December.",
-          "title_bn": "মালদ্বীপের প্রেসিডেন্ট ড. মোহাম্মদ মুইজ্জু তিন দিনের রাষ্ট্রীয় সফরে বাংলাদেশে আসেন; ১৪ ডিসেম্বর প্রধানমন্ত্রীর কার্যালয়ে প্রধানমন্ত্রী তারেক রহমানের সঙ্গে উচ্চপর্যায়ের আলোচনা শুরু হয়।",
-          "sum_bn": "MoU-এর নির্দিষ্ট সংখ্যা সরকারি স্বাক্ষর-ঘোষণার পর বলা উচিত।",
-          "src": "BSS",
-          "url": "https://www.bssnews.net/news-flash/456608",
-          "date": "2026-12-28"
-        },
-        {
-          "cat": "bd",
-          "title_en": "The Teletalk official live-jobs list showed multiple government and autonomous-body recruitment portals accepting applications during December 2026.",
-          "title_bn": "Teletalk-এর সরকারি Live Jobs তালিকায় ডিসেম্বর ২০২৬-এ বিভিন্ন সরকারি ও স্বায়ত্তশাসিত প্রতিষ্ঠানের চলমান নিয়োগ পোর্টাল দেখা যায়।",
-          "sum_bn": "পদসংখ্যা, যোগ্যতা ও ফি মূল বিজ্ঞপ্তিতে যাচাই করতে হবে।",
-          "src": "Teletalk Bangladesh",
-          "url": "https://vas.teletalk.com.bd/clientLivejobs.php",
-          "date": "2026-12-28"
-        }
-      ],
-      "mcqs": []
-    },
     {
       "date": "2026-12-14",
       "updatedAt": "2026-12-14T07:25:00.000Z",
