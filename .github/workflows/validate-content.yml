@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - "data/store.json"
+      - "scripts/live_collector.py"
       - "index.html"
       - "scripts/validate-store.mjs"
       - ".github/workflows/validate-content.yml"
@@ -31,3 +32,5 @@ jobs:
           node-version: 20
       - name: Validate data and app
         run: node scripts/validate-store.mjs
+      - name: Validate live collector Python syntax
+        run: python -m py_compile scripts/live_collector.py
