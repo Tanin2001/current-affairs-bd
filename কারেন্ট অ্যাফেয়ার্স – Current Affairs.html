@@ -97,7 +97,7 @@ a.src{text-decoration:none;color:var(--g1);background:#e7f6f0;margin-left:6px;fo
 (function(){
 var CAT={bd:['🇧🇩','Bangladesh','বাংলাদেশ','#0a7556'],pol:['🏛','Politics','রাজনীতি','#6d4bd1'],eco:['💹','Economy','অর্থনীতি','#e08a00'],intl:['🌍','International','আন্তর্জাতিক','#1e6fd9'],sci:['🔬','Science & Tech','বিজ্ঞান ও প্রযুক্তি','#0f9aa8'],sport:['🏏','Sports','ক্রীড়া','#e5484d'],env:['🌱','Environment','পরিবেশ','#4f9d2d'],days:['📌','Important Days','গুরুত্বপূর্ণ দিবস','#a15c1b'],awd:['🏆','Awards & Books','পুরস্কার ও বই','#c2336f'],edu:['🎓','Education & Jobs','শিক্ষা ও চাকরি','#3f51b5'],law:['⚖️','Law & Justice','আইন ও বিচার','#7a5230'],hlt:['🩺','Health','স্বাস্থ্য','#d6336c'],frn:['🤝','Foreign Affairs','পররাষ্ট্র','#0b7285'],def:['🛡️','Defence','প্রতিরক্ষা','#475569']};
 var COL={daily:'editions',monthly:'months',yearly:'years'},NM={daily:['Daily','দৈনিক'],monthly:['Monthly','মাসিক'],yearly:['Yearly','বার্ষিক']};
-var L='both',tab='home',cat='all',J={},P={},D={},dg='all',dsel=null,sq='',sd='',HI=[],WR=[],MB=[],autoDone=false,calD=null,calOpen=false,lastSync=null,JCHK='',jf='latest',jc='all',AI={q:'',en:'',bn:'',busy:false},S={daily:{},monthly:{},yearly:{}},C={daily:null,monthly:null,yearly:null},BM={},loaded=false,storeUpdatedAt=null,busy=false,defer=null,Q=null;
+var L='both',tab='home',cat='all',J={},P={},D={},dg='all',dsel=null,sq='',sd='',HI=[],WR=[],MB=[],autoDone=false,calD=null,calOpen=false,lastSync=null,JCHK='',jf='latest',jc='all',AI={q:'',en:'',bn:'',busy:false},S={daily:{},monthly:{},yearly:{}},C={daily:null,monthly:null,yearly:null},BM={},loaded=false,storeUpdatedAt=null,collectorStatus=null,busy=false,defer=null,Q=null;
 var $=function(s){return document.querySelector(s)};
 function h(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
 function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){}return null}
@@ -133,6 +133,7 @@ window.StaticDB={
       data[k]=mergeDocs(raw[k]||[],overlay[k]||[],key);
     });
     storeUpdatedAt=raw.updatedAt||null;
+    collectorStatus=raw.collectorStatus||null;
     S.daily={};S.monthly={};S.yearly={};D={};P={};J={};JCHK='';
     (data.editions||[]).forEach(function(v){if(v&&v.date)S.daily[v.date]=v});
     (data.months||[]).forEach(function(v){if(v&&v.date)S.monthly[v.date]=v});
@@ -291,8 +292,8 @@ function rLive(a){
   var c=h('div','card hero');
   c.appendChild(h('h2','','⚡ '+(L==='en'?'Live News Feed':'লাইভ নিউজ ফিড')));
   c.appendChild(h('p','',L==='en'?'Latest headlines collected from publisher RSS feeds. Publisher wording stays in its original language; translations are not automatically verified. New items are published to the shared database on the scheduled collector run.':'সংবাদমাধ্যমের RSS feed থেকে সংগৃহীত সর্বশেষ শিরোনাম। প্রকাশকের লেখা মূল ভাষায় রাখা হয়; স্বয়ংক্রিয় অনুবাদ যাচাই করা হয় না। Collector নির্ধারিত সময়ে shared database-এ নতুন খবর প্রকাশ করে।'));
-  c.appendChild(h('div','src',L==='en'?'Collector schedule: about every 5 minutes • Publisher timestamps are shown where supplied.':'Collector-এর সময়সূচি: প্রায় প্রতি ৫ মিনিট • সংবাদমাধ্যমের দেওয়া প্রকাশ-সময় থাকলে তা দেখানো হয়।'));
-  c.appendChild(h('p','',L==='en'?'Refresh reloads the latest published snapshot without asking for a token. A free GitHub Actions collector automatically checks publisher RSS feeds and the official Teletalk live-jobs list about every 5 minutes; GitHub may delay or occasionally skip scheduled runs.':'Refresh চাপলে কোনো Token ছাড়াই সর্বশেষ প্রকাশিত তথ্য লোড হবে। বিনামূল্যের GitHub Actions সংগ্রাহক প্রায় প্রতি ৫ মিনিটে সংবাদমাধ্যমের RSS ও সরকারি Teletalk-এর চলমান চাকরির তালিকা পরীক্ষা করে; GitHub কখনো সময়সূচি পিছিয়ে দিতে বা কোনো run বাদ দিতে পারে।'));
+  c.appendChild(h('div','src',L==='en'?'Collector schedule: every 30 minutes • Publisher timestamps are shown where supplied.':'Collector-এর সময়সূচি: প্রতি ৩০ মিনিট • সংবাদমাধ্যমের দেওয়া প্রকাশ-সময় থাকলে তা দেখানো হয়।'));
+  c.appendChild(h('p','',L==='en'?'Refresh reloads the latest published snapshot; it does not start a new collection. GitHub Actions checks publisher RSS feeds and the official Teletalk live-jobs list every 30 minutes. The status above shows when the collector last checked and which sources failed. GitHub may delay scheduled runs.':'Refresh সর্বশেষ প্রকাশিত তথ্য লোড করে; এটি নিজে নতুন সংগ্রহ চালু করে না। GitHub Actions প্রতি ৩০ মিনিটে সংবাদমাধ্যমের RSS ও সরকারি Teletalk-এর চলমান চাকরির তালিকা পরীক্ষা করে। উপরের status-এ সর্বশেষ পরীক্ষার সময় এবং কোন source-এ সমস্যা হয়েছে তা দেখা যাবে। GitHub সময়সূচি পিছিয়ে দিতে পারে।'));
   a.appendChild(c);
   var rows=[];
   var currentDailyKey=keys('daily')[0]||null;
@@ -384,7 +385,12 @@ function tickerCard(e,id){var c=h('div','tk'),up='';
   var ks=keys('daily'),news=[];ks.slice(0,3).forEach(function(k){var ed=S.daily[k];if(ed.updatedAt&&ed.updatedAt>up)up=ed.updatedAt;(ed.sections||[]).forEach(function(sc){(sc.items||[]).forEach(function(it){if(news.length<14)news.push({t:L==='en'?(it.en||it.bn):(it.bn||it.en),d:k})})})});
   var dg=Object.keys(D).sort().reverse()[0];if(dg&&D[dg].updatedAt&&D[dg].updatedAt>up)up=D[dg].updatedAt;if(storeUpdatedAt&&storeUpdatedAt>up)up=storeUpdatedAt;
   var jobs=jlist().filter(function(j){return dleft(j)>=0}).sort(function(x,y){return lkey(y)<lkey(x)?-1:1}).slice(0,10);if(JCHK&&JCHK>up)up=JCHK;
-  var lv=h('div','live');var l1=h('span','');l1.appendChild(h('span','dot'));l1.appendChild(document.createTextNode(L==='en'?'LIVE UPDATES':'লাইভ আপডেট'));lv.appendChild(l1);lv.appendChild(h('small','',(L==='en'?'Data updated ':'ডেটা আপডেট ')+(up?ago(up):'—')));c.appendChild(lv);
+  var lv=h('div','live');var l1=h('span','');l1.appendChild(h('span','dot'));l1.appendChild(document.createTextNode(L==='en'?'LIVE UPDATES':'লাইভ আপডেট'));lv.appendChild(l1);lv.appendChild(h('small','',(L==='en'?'Content updated ':'কনটেন্ট আপডেট ')+(up?ago(up):'—')));c.appendChild(lv);
+  var cs=collectorStatus||{}, feeds=cs.feeds||[], good=feeds.filter(function(x){return x.status==='ok'}).length, failed=feeds.filter(function(x){return x.status!=='ok'}).map(function(x){return x.source});
+  var checked=cs.checkedAt?(L==='en'?'Collector checked ':'সর্বশেষ পরীক্ষা ')+ago(cs.checkedAt):(L==='en'?'Collector check has not been reported yet.':'Collector-এর সর্বশেষ পরীক্ষার সময় এখনো পাওয়া যায়নি।');
+  var health=cs.checkedAt?(L==='en'?'RSS sources OK: ':'সচল RSS source: ')+N(good)+'/'+N(feeds.length)+' • Teletalk: '+((cs.jobs&&cs.jobs.status==='ok')?(L==='en'?'OK':'সচল'):(L==='en'?'Needs attention':'পরীক্ষা প্রয়োজন')):'';
+  if(cs.checkedAt&&failed.length)health+=' • '+(L==='en'?'Failed: ':'সমস্যা: ')+failed.join(', ');
+  c.appendChild(h('div','src',checked+(health?' • '+health:'')));
   function line(label,items,cls,tapTab,tapCat){var m=h('div','mq '+cls),sp=h('span','in');m.appendChild(h('b','',label));
     if(!items.length)sp.appendChild(document.createTextNode(loaded?'—':'…'));items.forEach(function(x,i){if(i)sp.appendChild(document.createTextNode('   •   '));sp.appendChild(document.createTextNode(x))});sp.onclick=function(){goTab(tapTab,tapCat)};m.appendChild(sp);return m}
   c.appendChild(line(L==='en'?'NEWS':'খবর',news.map(function(n){return n.t}),'n','daily'));var wl=[];ks.slice(0,4).forEach(function(k){(S.daily[k].sections||[]).forEach(function(sc){if(sc.cat==='intl')(sc.items||[]).forEach(function(it){if(wl.length<12)wl.push(L==='en'?(it.en||it.bn):(it.bn||it.en))})})});c.appendChild(line(L==='en'?'WORLD':'বিশ্ব',wl,'n','daily','intl'));
@@ -408,9 +414,10 @@ async function refresh(){
     lastSync=new Date();
     if(window.CA_OFFLINE_FALLBACK)throw new Error('Offline fallback is active; connect to the internet and try again.');
     var changed=storeUpdatedAt!==before;
+    var checkedAge=collectorStatus&&collectorStatus.checkedAt?ago(collectorStatus.checkedAt):(L==='en'?'not reported':'সময় পাওয়া যায়নি');
     toast(changed
-      ?(L==='en'?'Latest published news and job updates loaded. The automatic collector runs about every 5 minutes.':'সর্বশেষ প্রকাশিত খবর ও চাকরির তথ্য লোড হয়েছে। স্বয়ংক্রিয় সংগ্রাহক প্রায় প্রতি ৫ মিনিটে চলে।')
-      :(L==='en'?'You already have the latest published snapshot. New items appear after the next automatic collection (about every 5 minutes).':'সর্বশেষ প্রকাশিত তথ্যই দেখানো হচ্ছে। পরবর্তী স্বয়ংক্রিয় সংগ্রহের পর নতুন তথ্য আসবে (প্রায় প্রতি ৫ মিনিটে)।'));
+      ?(L==='en'?'Latest published data loaded. Collector last checked: '+checkedAge+'.':'সর্বশেষ প্রকাশিত তথ্য লোড হয়েছে। Collector সর্বশেষ পরীক্ষা করেছে: '+checkedAge+'।')
+      :(L==='en'?'No newer content was published. Collector last checked: '+checkedAge+'.':'নতুন কোনো তথ্য প্রকাশ হয়নি। Collector সর্বশেষ পরীক্ষা করেছে: '+checkedAge+'।'));
   }catch(e){
     toast(L==='en'?'Could not load the latest published data. Check your internet connection and try again.':'সর্বশেষ প্রকাশিত তথ্য লোড করা যায়নি। ইন্টারনেট সংযোগ পরীক্ষা করে আবার চেষ্টা করুন।');
   }
