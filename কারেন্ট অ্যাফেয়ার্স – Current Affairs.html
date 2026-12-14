@@ -403,13 +403,59 @@ function render(){var a=$('#app');a.textContent='';document.querySelectorAll('na
 async function refresh(){
   if(busy)return;
   busy=true;$('#ref').textContent='⏳';
+  var token='';
+  try{token=sessionStorage.getItem('ca-gh-actions-token')||''}catch(e){}
   try{
+    if(!token){
+      token=prompt(L==='en'
+        ?'Connect GitHub to run a live collection now. Paste a fine-grained Personal Access Token for ONLY Tanin2001/current-affairs-bd with Actions: Read and write permission. The token stays in this browser tab session and is never saved in the website code or GitHub repository.'
+        :'এখনই নতুন খবর সংগ্রহ চালাতে GitHub যুক্ত করুন। শুধু Tanin2001/current-affairs-bd repository-র জন্য তৈরি Fine-grained Personal Access Token দিন; Actions permission Read and write হতে হবে। Token শুধু এই browser tab-এর session-এ থাকবে, website code বা GitHub repository-তে সেভ হবে না.');
+      if(!token)throw new Error('GITHUB_TOKEN_REQUIRED');
+      token=token.trim();
+      if(!token)throw new Error('GITHUB_TOKEN_REQUIRED');
+      sessionStorage.setItem('ca-gh-actions-token',token);
+    }
+    var headers={'Accept':'application/vnd.github+json','Authorization':'Bearer '+token,'X-GitHub-Api-Version':'2022-11-28'};
+    var base='https://api.github.com/repos/Tanin2001/current-affairs-bd';
+    var before=storeUpdatedAt||'';
+    var started=Date.now();
+    var dispatch=await fetch(base+'/actions/workflows/live-updates.yml/dispatches',{
+      method:'POST',headers:Object.assign({'Content-Type':'application/json'},headers),body:JSON.stringify({ref:'main'})
+    });
+    if(!dispatch.ok){
+      var detail='HTTP '+dispatch.status;
+      try{var err=await dispatch.json();detail=err.message||detail}catch(e){}
+      if(dispatch.status===401||dispatch.status===403||dispatch.status===404){sessionStorage.removeItem('ca-gh-actions-token')}
+      throw new Error('GITHUB_DISPATCH_FAILED: '+detail);
+    }
+    toast(L==='en'?'Collection started. Waiting for GitHub Actions…':'নতুন খবর সংগ্রহ শুরু হয়েছে। GitHub Actions-এর ফলাফলের অপেক্ষা করছি…');
+    var run=null;
+    for(var i=0;i<24;i++){
+      await new Promise(function(resolve){setTimeout(resolve,5000)});
+      var rr=await fetch(base+'/actions/workflows/live-updates.yml/runs?per_page=8',{headers:headers,cache:'no-store'});
+      if(!rr.ok)throw new Error('Could not check collector status (HTTP '+rr.status+').');
+      var rd=await rr.json();
+      run=(rd.workflow_runs||[]).find(function(x){return x.event==='workflow_dispatch'&&new Date(x.created_at).getTime()>=started-5000});
+      if(run&&run.status==='completed')break;
+    }
+    if(!run)throw new Error('Collector did not appear in GitHub Actions within 2 minutes.');
+    if(run.status!=='completed')throw new Error('Collector is still running. Open GitHub Actions to check its status.');
+    if(run.conclusion!=='success')throw new Error('Collector finished with status: '+run.conclusion+'.');
     await window.StaticDB.reloadAll();
     lastSync=new Date();
-    if(window.CA_OFFLINE_FALLBACK)toast(L==='en'?'Offline copy shown. Reconnect to load the latest shared updates.':'ইন্টারনেট নেই—সংরক্ষিত কপি দেখানো হচ্ছে। সর্বশেষ খবর পেতে ইন্টারনেটে যুক্ত হয়ে আবার Refresh করুন।');
-    else toast((L==='en'?'Shared data refreshed at ':'শেয়ার করা ডেটা আপডেট হয়েছে ')+lastSync.toLocaleTimeString(L==='en'?'en-GB':'bn-BD',{hour:'2-digit',minute:'2-digit'}));
+    if(window.CA_OFFLINE_FALLBACK)throw new Error('Collector succeeded, but the website is showing its offline copy.');
+    var changed=storeUpdatedAt!==before;
+    toast(changed
+      ?(L==='en'?'Live collection completed; latest published data loaded.':'নতুন খবর সংগ্রহ শেষ; সর্বশেষ প্রকাশিত তথ্য লোড হয়েছে।')
+      :(L==='en'?'Collection completed. No new source changes were found.':'সংগ্রহ শেষ হয়েছে। সূত্রগুলোতে নতুন পরিবর্তন পাওয়া যায়নি।'));
   }catch(e){
-    toast(L==='en'?'Could not load data/store.json. Check the website connection.':'data/store.json লোড হয়নি। ওয়েবসাইটের সংযোগ পরীক্ষা করুন।');
+    if(e.message==='GITHUB_TOKEN_REQUIRED')toast(L==='en'?'GitHub connection is required to start live collection.':'Live collection চালাতে GitHub connection প্রয়োজন।');
+    else if(String(e.message||e).indexOf('GITHUB_DISPATCH_FAILED:')===0)toast((L==='en'?'GitHub connection failed: ':'GitHub সংযোগ ব্যর্থ: ')+String(e.message).replace('GITHUB_DISPATCH_FAILED: ',''));
+    else if(String(e.message||e).indexOf('Collector')>=0||String(e.message||e).indexOf('GitHub')>=0)toast((L==='en'?'Live collection issue: ':'Live collection সমস্যা: ')+String(e.message||e));
+    else{
+      try{await window.StaticDB.reloadAll();lastSync=new Date()}catch(x){}
+      toast(L==='en'?'Could not start live collection. Showing the latest published data instead.':'Live collection চালু করা যায়নি। সর্বশেষ প্রকাশিত তথ্য দেখানো হচ্ছে।');
+    }
   }
   busy=false;$('#ref').textContent='↻';render();
 }
