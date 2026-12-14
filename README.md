@@ -15,7 +15,7 @@ Both assistants should update **the same** `data/store.json` file in this reposi
 - `years`: yearly editions, same record format.
 - `digest`: newspaper digests; each record has a `date`.
 - `prep`: job-preparation sets; each record has an `id`.
-- `jobs`: an array of job collection documents, normally `{ "items": [...], "checked": "YYYY-MM-DD" }`.
+- `jobs`: an array of job collection documents, normally `{ "id": "main", "items": [...], "checked": "YYYY-MM-DD" }`. Use a stable `id` so the full job list can be replaced cleanly.
 
 Update `updatedAt` whenever the shared file changes. Do not invent source URLs or facts. Verify current affairs against reliable, dated sources before publishing.
 
