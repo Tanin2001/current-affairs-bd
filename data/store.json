@@ -1,15 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T11:03:43Z",
+  "updatedAt": "2026-12-14T11:05:22Z",
   "note": "The 2026 public archive is reconstructed from Bangladesh Parliament Library e-Clipping: 356 linked headlines across 12 months and daily entries for 22 clipping dates, plus 6 researched key-date snapshots. Monthly archives use a phone-friendly selection of up to 30 linked clippings per month; this is not a full-text export of every original Claude Artifact record or every newspaper clipping. The live collector imports publisher RSS headlines and checks the official Teletalk jobs page every 30 minutes.",
   "editions": [
     {
       "date": "2026-12-14",
       "source": "researched",
-      "updatedAt": "2026-12-14T11:03:35Z",
+      "updatedAt": "2026-12-14T11:05:14Z",
       "title_en": "Daily Current Affairs — 14 December 2026",
       "title_bn": "দৈনিক কারেন্ট অ্যাফেয়ার্স — ১৪ ডিসেম্বর ২০২৬",
       "top": [
+        {
+          "en": "Original Bangla headline: শহীদ বুদ্ধিজীবী দিবসে সুপ্রিম কোর্ট আইনজীবী সমিতির শ্রদ্ধা নিবেদন",
+          "bn": "শহীদ বুদ্ধিজীবী দিবসে সুপ্রিম কোর্ট আইনজীবী সমিতির শ্রদ্ধা নিবেদন"
+        },
         {
           "en": "Original Bangla headline: ফুলবাড়ীতে মাদকবিরোধী অভিযানে দুই নারীসহ গ্রেফতার ৪",
           "bn": "ফুলবাড়ীতে মাদকবিরোধী অভিযানে দুই নারীসহ গ্রেফতার ৪"
@@ -21,10 +25,6 @@
         {
           "en": "Original Bangla headline: দিনমজুরের টাকায় পথচারীদের জন্য ১১ যাত্রীছাউনি",
           "bn": "দিনমজুরের টাকায় পথচারীদের জন্য ১১ যাত্রীছাউনি"
-        },
-        {
-          "en": "Original Bangla headline: বিজয় দিবসে ঢাকায় ‘মোটরসাইকেল শোডাউন’ দেবেন চরমোনাই পীর ও তাঁর দল",
-          "bn": "বিজয় দিবসে ঢাকায় ‘মোটরসাইকেল শোডাউন’ দেবেন চরমোনাই পীর ও তাঁর দল"
         }
       ],
       "sections": [
@@ -2583,6 +2583,18 @@
               "language": "bn",
               "publishedAt": "2026-12-14T09:17:26Z",
               "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/law-courts/news/1190243",
+              "en": "Original Bangla headline: শহীদ বুদ্ধিজীবী দিবসে সুপ্রিম কোর্ট আইনজীবী সমিতির শ্রদ্ধা নিবেদন",
+              "bn": "শহীদ বুদ্ধিজীবী দিবসে সুপ্রিম কোর্ট আইনজীবী সমিতির শ্রদ্ধা নিবেদন",
+              "d_en": "Original Bengali-source description: জাতির শ্রেষ্ঠ সন্তানদের আত্মত্যাগ, তাদের অপূরণীয় শূন্যতা এবং একটি স্বাধীন, প্রগতিশীল ও মেধাভিত্তিক বাংলাদেশ গড়ার স্বপ্ন গভীরভাবে স্মরণ করেন উপস্থিত আইনজীবীরা...",
+              "d_bn": "জাতির শ্রেষ্ঠ সন্তানদের আত্মত্যাগ, তাদের অপূরণীয় শূন্যতা এবং একটি স্বাধীন, প্রগতিশীল ও মেধাভিত্তিক বাংলাদেশ গড়ার স্বপ্ন গভীরভাবে স্মরণ করেন উপস্থিত আইনজীবীরা...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:03:36Z",
+              "date": "2026-12-14"
             }
           ]
         },
@@ -3470,6 +3482,18 @@
               "feed": "rss",
               "language": "en",
               "publishedAt": "2026-12-14T09:15:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/splash/universal-becomes-first-studio-cross-2b-domestic-box-office-mark-2026-1632981",
+              "en": "Universal becomes first studio to cross $2b domestic box office mark in 2026",
+              "bn": "মূল ইংরেজি শিরোনাম: Universal becomes first studio to cross $2b domestic box office mark in 2026",
+              "d_en": "The studio crossed the threshold over the weekend, making it only the second time in its history that it has achieved the feat.",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: The studio crossed the threshold over the weekend, making it only the second time in its history that it has achieved the feat.",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T10:35:00Z",
               "date": "2026-12-14"
             }
           ]
@@ -12912,7 +12936,7 @@
     {
       "date": "2026-12",
       "source": "researched-archive",
-      "updatedAt": "2026-12-14T11:03:35Z",
+      "updatedAt": "2026-12-14T11:05:14Z",
       "title_en": "December 2026 — Monthly Affairs",
       "title_bn": "মাসিক কারেন্ট অ্যাফেয়ার্স — ডিসেম্বর ২০২৬",
       "top": [
@@ -15502,6 +15526,18 @@
               "language": "bn",
               "publishedAt": "2026-12-14T09:17:26Z",
               "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/law-courts/news/1190243",
+              "en": "Original Bangla headline: শহীদ বুদ্ধিজীবী দিবসে সুপ্রিম কোর্ট আইনজীবী সমিতির শ্রদ্ধা নিবেদন",
+              "bn": "শহীদ বুদ্ধিজীবী দিবসে সুপ্রিম কোর্ট আইনজীবী সমিতির শ্রদ্ধা নিবেদন",
+              "d_en": "Original Bengali-source description: জাতির শ্রেষ্ঠ সন্তানদের আত্মত্যাগ, তাদের অপূরণীয় শূন্যতা এবং একটি স্বাধীন, প্রগতিশীল ও মেধাভিত্তিক বাংলাদেশ গড়ার স্বপ্ন গভীরভাবে স্মরণ করেন উপস্থিত আইনজীবীরা...",
+              "d_bn": "জাতির শ্রেষ্ঠ সন্তানদের আত্মত্যাগ, তাদের অপূরণীয় শূন্যতা এবং একটি স্বাধীন, প্রগতিশীল ও মেধাভিত্তিক বাংলাদেশ গড়ার স্বপ্ন গভীরভাবে স্মরণ করেন উপস্থিত আইনজীবীরা...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:03:36Z",
+              "date": "2026-12-14"
             }
           ]
         },
@@ -16268,6 +16304,18 @@
               "feed": "rss",
               "language": "en",
               "publishedAt": "2026-12-14T09:15:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/splash/universal-becomes-first-studio-cross-2b-domestic-box-office-mark-2026-1632981",
+              "en": "Universal becomes first studio to cross $2b domestic box office mark in 2026",
+              "bn": "মূল ইংরেজি শিরোনাম: Universal becomes first studio to cross $2b domestic box office mark in 2026",
+              "d_en": "The studio crossed the threshold over the weekend, making it only the second time in its history that it has achieved the feat.",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: The studio crossed the threshold over the weekend, making it only the second time in its history that it has achieved the feat.",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T10:35:00Z",
               "date": "2026-12-14"
             }
           ]
@@ -21435,7 +21483,7 @@
     {
       "date": "2026",
       "source": "researched-archive",
-      "updatedAt": "2026-12-14T11:03:35Z",
+      "updatedAt": "2026-12-14T11:05:14Z",
       "title_en": "Yearly Current Affairs — 2026",
       "title_bn": "বার্ষিক কারেন্ট অ্যাফেয়ার্স — ২০২৬",
       "top": [
@@ -24473,6 +24521,18 @@
               "language": "bn",
               "publishedAt": "2026-12-14T09:17:26Z",
               "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/law-courts/news/1190243",
+              "en": "Original Bangla headline: শহীদ বুদ্ধিজীবী দিবসে সুপ্রিম কোর্ট আইনজীবী সমিতির শ্রদ্ধা নিবেদন",
+              "bn": "শহীদ বুদ্ধিজীবী দিবসে সুপ্রিম কোর্ট আইনজীবী সমিতির শ্রদ্ধা নিবেদন",
+              "d_en": "Original Bengali-source description: জাতির শ্রেষ্ঠ সন্তানদের আত্মত্যাগ, তাদের অপূরণীয় শূন্যতা এবং একটি স্বাধীন, প্রগতিশীল ও মেধাভিত্তিক বাংলাদেশ গড়ার স্বপ্ন গভীরভাবে স্মরণ করেন উপস্থিত আইনজীবীরা...",
+              "d_bn": "জাতির শ্রেষ্ঠ সন্তানদের আত্মত্যাগ, তাদের অপূরণীয় শূন্যতা এবং একটি স্বাধীন, প্রগতিশীল ও মেধাভিত্তিক বাংলাদেশ গড়ার স্বপ্ন গভীরভাবে স্মরণ করেন উপস্থিত আইনজীবীরা...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:03:36Z",
+              "date": "2026-12-14"
             }
           ]
         },
@@ -25815,6 +25875,18 @@
               "feed": "rss",
               "language": "en",
               "publishedAt": "2026-12-14T09:15:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/splash/universal-becomes-first-studio-cross-2b-domestic-box-office-mark-2026-1632981",
+              "en": "Universal becomes first studio to cross $2b domestic box office mark in 2026",
+              "bn": "মূল ইংরেজি শিরোনাম: Universal becomes first studio to cross $2b domestic box office mark in 2026",
+              "d_en": "The studio crossed the threshold over the weekend, making it only the second time in its history that it has achieved the feat.",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: The studio crossed the threshold over the weekend, making it only the second time in its history that it has achieved the feat.",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T10:35:00Z",
               "date": "2026-12-14"
             }
           ]
@@ -31531,7 +31603,7 @@
   "digest": [
     {
       "date": "2026-12-14",
-      "updatedAt": "2026-12-14T11:03:35Z",
+      "updatedAt": "2026-12-14T11:05:14Z",
       "title_en": "Newspaper digest — 14 December 2026",
       "title_bn": "সংবাদপত্রের সারসংক্ষেপ — ১৪ ডিসেম্বর ২০২৬",
       "topics": [
@@ -34982,6 +35054,28 @@
           "url": "https://www.tbsnews.net/bangladesh/aviation-aerospace-sectors-emerge-major-new-drivers-economic-growth-finance-minister",
           "date": "2026-12-14",
           "publishedAt": "2026-12-14T09:15:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: শহীদ বুদ্ধিজীবী দিবসে সুপ্রিম কোর্ট আইনজীবী সমিতির শ্রদ্ধা নিবেদন",
+          "title_bn": "শহীদ বুদ্ধিজীবী দিবসে সুপ্রিম কোর্ট আইনজীবী সমিতির শ্রদ্ধা নিবেদন",
+          "sum_bn": "জাতির শ্রেষ্ঠ সন্তানদের আত্মত্যাগ, তাদের অপূরণীয় শূন্যতা এবং একটি স্বাধীন, প্রগতিশীল ও মেধাভিত্তিক বাংলাদেশ গড়ার স্বপ্ন গভীরভাবে স্মরণ করেন উপস্থিত আইনজীবীরা...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/law-courts/news/1190243",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T11:03:36Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "intl",
+          "title_en": "Universal becomes first studio to cross $2b domestic box office mark in 2026",
+          "title_bn": "মূল ইংরেজি শিরোনাম: Universal becomes first studio to cross $2b domestic box office mark in 2026",
+          "sum_bn": "ইংরেজি সূত্রের মূল বিবরণ: The studio crossed the threshold over the weekend, making it only the second time in its history that it has achieved the feat.",
+          "src": "The Business Standard",
+          "url": "https://www.tbsnews.net/splash/universal-becomes-first-studio-cross-2b-domestic-box-office-mark-2026-1632981",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T10:35:00Z",
           "feed": "rss"
         }
       ],
@@ -42277,7 +42371,7 @@
     ]
   },
   "collectorStatus": {
-    "checkedAt": "2026-12-14T11:03:43Z",
+    "checkedAt": "2026-12-14T11:05:22Z",
     "intervalMinutes": 30,
     "status": "ok",
     "feeds": [
@@ -42323,11 +42417,11 @@
       "source": "Teletalk official live jobs list",
       "status": "ok",
       "activeJobs": 39,
-      "checkedAt": "2026-12-14T11:03:43Z"
+      "checkedAt": "2026-12-14T11:05:22Z"
     },
-    "newRssStories": 83,
+    "newRssStories": 2,
     "archiveHeadlinesAdded": 0,
-    "jobsChanged": true,
+    "jobsChanged": false,
     "result": "published"
   }
 }
