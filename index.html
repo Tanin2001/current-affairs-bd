@@ -435,7 +435,7 @@ async function refresh(){
       var rr=await fetch(base+'/actions/workflows/live-updates.yml/runs?per_page=8',{headers:headers,cache:'no-store'});
       if(!rr.ok)throw new Error('Could not check collector status (HTTP '+rr.status+').');
       var rd=await rr.json();
-      run=(rd.workflow_runs||[]).find(function(x){return x.event==='workflow_dispatch'&&new Date(x.created_at).getTime()>=started-5000});
+      run=(rd.workflow_runs||[]).find(function(x){return x.workflow_id===453126558&&new Date(x.created_at).getTime()>=started-5000});
       if(run&&run.status==='completed')break;
     }
     if(!run)throw new Error('Collector did not appear in GitHub Actions within 2 minutes.');
