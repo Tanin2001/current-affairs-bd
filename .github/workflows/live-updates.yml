@@ -21,7 +21,7 @@ concurrency:
 jobs:
   update-live-content:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 15
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
@@ -31,8 +31,16 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Collect RSS headlines and official Teletalk jobs
-        run: python scripts/live_collector.py
+      - name: Collect RSS headlines and official Teletalk jobs (retry transient failures)
+        run: |
+          for attempt in 1 2; do
+            if python scripts/live_collector.py; then
+              exit 0
+            fi
+            echo "Collector attempt $attempt failed; retrying once after 8 seconds."
+            sleep 8
+          done
+          exit 1
       - name: Validate shared database
         run: python -m json.tool data/store.json > /dev/null
       - name: Commit updates when content changed
