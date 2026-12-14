@@ -60,7 +60,10 @@ EXAM_TERMS = [
     "national award", "nobel", "unesco world heritage", "independence",
     "national day", "first woman", "first ever", "appointed as chief",
     "chief justice", "chief election commissioner", "army chief", "navy chief",
-    "air chief", "igp", "বাংলাদেশ ব্যাংক", "নির্বাচন", "জাতীয় সংসদ",
+    "air chief", "igp", "capital of", "capital city", "currency of",
+    "official language", "parliament", "head of state", "head of government",
+    "independence day", "national day", "anniversary", "established in",
+    "founded in", "বাংলাদেশ ব্যাংক", "নির্বাচন", "জাতীয় সংসদ",
     "সংবিধান", "প্রধানমন্ত্রী", "রাষ্ট্রপতি", "পররাষ্ট্র", "কূটনৈতিক",
     "চুক্তি", "সমঝোতা", "দ্বিপাক্ষিক", "সফর", "শীর্ষ সম্মেলন",
     "জাতিসংঘ", "নিরাপত্তা পরিষদ", "সদস্যপদ", "সদস্য রাষ্ট্র",
@@ -71,11 +74,14 @@ EXAM_TERMS = [
     "পারমাণবিক", "যুদ্ধবিরতি", "শান্তিচুক্তি", "জলবায়ু", "কপ২৯",
     "কপ৩০", "কপ৩১", "নোবেল", "জাতীয় পুরস্কার", "প্রথম নারী",
     "সেনাপ্রধান", "নৌবাহিনী প্রধান", "বিমানবাহিনী প্রধান",
+    "রাজধানী", "মুদ্রা", "রাষ্ট্রীয় ভাষা", "সরকারি ভাষা", "সংসদ",
+    "সদর দপ্তর", "স্বাধীনতা দিবস", "জাতীয় দিবস", "প্রতিষ্ঠা", "প্রতিষ্ঠিত",
+    "বার্ষিকী", "সীমানা", "সীমান্ত চুক্তি", "বিশ্ব ঐতিহ্য", "জনশুমারি",
 ]
 EXAM_EXCLUDE = [
     "fire", "clash", "snatched", "shot dead", "murder", "robbery",
-    "raid", "expired milk", "accident", "traffic", "bus", "cricket match",
-    "celebrity", "actor", "actress", "entertainment", "weather today",
+    "raid", "expired milk", "accident", "traffic", "cricket match",
+    "celebrity", "entertainment", "weather today",
     "দুর্ঘটনা", "আগুন", "হত্যা", "ছিনতাই", "সংঘর্ষ", "অভিযান",
     "গ্রেপ্তার", "আটক", "মারা গেছেন", "দাফন", "বিনোদন", "অভিনেতা",
 ]
