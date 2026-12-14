@@ -302,11 +302,12 @@ function rLive(a){
   c.appendChild(h('div','src',L==='en'?'Collector schedule: every 30 minutes • Publisher timestamps are shown where supplied.':'Collector-এর সময়সূচি: প্রতি ৩০ মিনিট • সংবাদমাধ্যমের দেওয়া প্রকাশ-সময় থাকলে তা দেখানো হয়।'));
   a.appendChild(c);
   var rows=[];
+  var currentDailyKey=keys('daily')[0]||null;
   keys('daily').forEach(function(k){
     var e=S.daily[k];
     (e.sections||[]).forEach(function(sc,si){
       (sc.items||[]).forEach(function(it,ii){
-        if(it.feed==='rss'||it.publishedAt)rows.push({date:k,section:sc,item:it,si:si,ii:ii});
+        if(k===currentDailyKey||it.feed==='rss'||it.publishedAt)rows.push({date:k,section:sc,item:it,si:si,ii:ii});
       });
     });
   });
