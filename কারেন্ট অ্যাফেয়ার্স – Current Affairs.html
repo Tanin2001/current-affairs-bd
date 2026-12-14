@@ -80,7 +80,8 @@ a.src{text-decoration:none;color:var(--g1);background:#e7f6f0;margin-left:6px;fo
 .tk .live{display:flex;justify-content:space-between;align-items:center;font-weight:700;font-size:15px}.tk .dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:#ff4d4f;margin-right:6px;animation:bl 1.2s infinite}
 @keyframes bl{50%{opacity:.25}}.tk small{font-weight:400;opacity:.9;font-size:12px}
 .mq{overflow:hidden;white-space:nowrap;background:rgba(255,255,255,.16);border-radius:10px;padding:7px 0;margin-top:8px}.mq b{font-size:12px;background:#fff;color:var(--g1);border-radius:6px;padding:1px 7px;margin:0 8px}
-.mq span.in{display:inline-block;padding-left:100%;animation:mqa 90s linear infinite;cursor:pointer}.mq.j span.in{animation-duration:70s}@keyframes mqa{to{transform:translateX(-100%)}}
+.mq span.in{display:inline-block;padding-left:100%;animation:mqa 90s linear infinite;cursor:pointer}.mq.j span.in{animation-duration:70s}
+.mq.bignews{padding:13px 0;margin-top:10px;background:rgba(255,255,255,.23);font-size:16px;font-weight:600;min-height:50px;display:flex;align-items:center}.mq.bignews b{font-size:13px;padding:4px 10px}.mq.bignews span.in{animation-duration:105s}@keyframes mqa{to{transform:translateX(-100%)}}
 .dl2{margin:5px 0;line-height:1.7}.dl2 b{color:var(--g1)}
 .pl{display:flex;gap:8px;flex-wrap:wrap}.pl a{background:#eaf6f1;color:var(--g1);text-decoration:none;border-radius:99px;padding:5px 12px;font-size:13.5px;font-weight:600}
 
@@ -393,7 +394,9 @@ function tickerCard(e,id){var c=h('div','tk'),up='';
   c.appendChild(h('div','src',checked+(health?' • '+health:'')));
   function line(label,items,cls,tapTab,tapCat){var m=h('div','mq '+cls),sp=h('span','in');m.appendChild(h('b','',label));
     if(!items.length)sp.appendChild(document.createTextNode(loaded?'—':'…'));items.forEach(function(x,i){if(i)sp.appendChild(document.createTextNode('   •   '));sp.appendChild(document.createTextNode(x))});sp.onclick=function(){goTab(tapTab,tapCat)};m.appendChild(sp);return m}
-  c.appendChild(line(L==='en'?'NEWS':'খবর',news.map(function(n){return n.t}),'n','daily'));var wl=[];ks.slice(0,4).forEach(function(k){(S.daily[k].sections||[]).forEach(function(sc){if(sc.cat==='intl')(sc.items||[]).forEach(function(it){if(wl.length<12)wl.push(L==='en'?(it.en||it.bn):(it.bn||it.en))})})});c.appendChild(line(L==='en'?'WORLD':'বিশ্ব',wl,'n','daily','intl'));
+  var wl=[];ks.slice(0,4).forEach(function(k){(S.daily[k].sections||[]).forEach(function(sc){if(sc.cat==='intl')(sc.items||[]).forEach(function(it){if(wl.length<12)wl.push(L==='en'?(it.en||it.bn):(it.bn||it.en))})})});
+  var liveNews=news.map(function(n){return '🇧🇩 '+n.t}).concat(wl.map(function(t){return '🌍 '+t}));
+  c.appendChild(line(L==='en'?'LIVE NEWS':'লাইভ নিউজ',liveNews,'n bignews','news'));
   c.appendChild(line(L==='en'?'JOBS':'চাকরি',jobs.map(function(j){return (isNew(j)?'🆕 ':'')+((L==='en'?j.org_en:j.org_bn)||j.org_bn||j.org_en)+(j.vac?' ('+N(j.vac)+(L==='en'?' posts':' পদ')+')':'')+' – '+(L==='en'?'last date ':'শেষ ')+fd(j.end)}),'j','jobs'));
   var r=h('div','row');r.style.marginTop='10px';var b1=h('button','btn w',L==='en'?'📖 Read today':'📖 আজকের খবর');b1.onclick=function(){goTab('daily')};var b2=h('button','btn w',L==='en'?'💼 Latest jobs':'💼 নতুন চাকরি');b2.onclick=function(){goTab('jobs')};var b3=h('button','btn w','🎯 '+(L==='en'?'Quiz':'কুইজ'));b3.onclick=function(){goTab('quiz')};r.appendChild(b1);r.appendChild(b2);r.appendChild(b3);c.appendChild(r);
   c.appendChild(h('small','',(L==='en'?'Shows the newest items saved in the app; new items appear here the moment they are published to it.':'অ্যাপে যে নতুন তথ্য সংরক্ষিত হয়, সেগুলোই এখানে দেখায়; প্রকাশ হওয়া মাত্র এখানে আসে।')));c.lastChild.style.cssText='display:block;margin-top:8px;opacity:.85;font-size:12px';return c}
