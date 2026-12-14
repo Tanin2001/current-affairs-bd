@@ -1,13 +1,18 @@
-const CACHE_NAME = "current-affairs-bd-v2";
+const CACHE_NAME = "current-affairs-bd-v3";
 const CORE = ["./", "./index.html", "./manifest.webmanifest", "./icon.svg"];
 const STORE_URL = new URL("./data/store.json", self.registration.scope).href;
 
 self.addEventListener("install", event => {
-  event.waitUntil(
-    caches.open(CACHE_NAME)
-      .then(cache => cache.addAll(CORE))
-      .then(() => self.skipWaiting())
-  );
+  event.waitUntil((async () => {
+    const cache = await caches.open(CACHE_NAME);
+    await cache.addAll(CORE);
+    // Pre-cache the shared edition when online. Failure here must not block installation.
+    try {
+      const response = await fetch(STORE_URL, { cache: "no-cache" });
+      if (response.ok) await cache.put(STORE_URL, response);
+    } catch (_) {}
+    await self.skipWaiting();
+  })());
 });
 
 self.addEventListener("activate", event => {
@@ -38,10 +43,7 @@ self.addEventListener("fetch", event => {
           await cache.put(STORE_URL, response.clone());
         }
         return response;
-      }).catch(async () => {
-        const cached = await caches.match(STORE_URL);
-        return cached || Response.error();
-      })
+      }).catch(async () => (await caches.match(STORE_URL)) || Response.error())
     );
     return;
   }
@@ -54,9 +56,11 @@ self.addEventListener("fetch", event => {
           await cache.put("./index.html", response.clone());
         }
         return response;
-      }).catch(async () => {
-        return (await caches.match("./index.html")) || (await caches.match("./")) || Response.error();
-      })
+      }).catch(async () =>
+        (await caches.match("./index.html")) ||
+        (await caches.match("./")) ||
+        Response.error()
+      )
     );
     return;
   }
