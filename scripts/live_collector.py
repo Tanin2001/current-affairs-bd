@@ -9,6 +9,7 @@ import datetime as dt
 import json
 import re
 import sys
+import subprocess
 import urllib.request
 from html.parser import HTMLParser
 from pathlib import Path
@@ -134,7 +135,12 @@ def parse_date(v: str):
 
 def collect_jobs():
     try:
-        raw=fetch(TELETALK_URL).decode("utf-8","replace")
+        try:
+            raw=fetch(TELETALK_URL, timeout=25).decode("utf-8","replace")
+        except Exception:
+            # Retry with the system curl client and TLS 1.2 for this host.
+            result=subprocess.run(["curl","--location","--fail","--silent","--show-error","--retry","2","--max-time","35","--tlsv1.2","-A",HEADERS["User-Agent"],TELETALK_URL],capture_output=True,check=True,timeout=40)
+            raw=result.stdout.decode("utf-8","replace")
         parser=Rows(); parser.feed(raw)
         items=[]
         for row in parser.rows:
@@ -302,7 +308,7 @@ def main():
     changed=bool(added) or job_changed
     if changed:
         store["updatedAt"]=NOW.astimezone(dt.timezone.utc).isoformat(timespec="seconds").replace("+00:00","Z")
-        STORE.write_text(json.dumps(store,ensure_ascii=False,indent=2)+"\\n",encoding="utf-8")
+        STORE.write_text(json.dumps(store,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
         print(f"Live collector published: {len(added)} new RSS stories; Teletalk changed={job_changed}.")
         print(f"Current day {date_id}; updatedAt={store['updatedAt']}")
     else:
