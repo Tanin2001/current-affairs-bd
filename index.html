@@ -416,11 +416,12 @@ async function refresh(){
   var baselineCheck=collectorStatus&&collectorStatus.checkedAt||'';
   var actionWindow=null;
   if(runNow){
-    actionWindow=window.open('https://github.com/Tanin2001/current-affairs-bd/actions/workflows/live-updates.yml','_blank','noopener');
+    actionWindow=window.open('https://github.com/Tanin2001/current-affairs-bd/actions/workflows/live-updates.yml','_blank');
     if(!actionWindow){
       toast(L==='en'?'The GitHub tab was blocked. Allow pop-ups, then tap Refresh again.':'GitHub ট্যাব খোলেনি। Pop-up অনুমতি দিয়ে আবার Refresh চাপুন।');
       return;
     }
+    try{actionWindow.opener=null}catch(e){}
   }
   busy=true;$('#ref').textContent='⏳';
   try{
