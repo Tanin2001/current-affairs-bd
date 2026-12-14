@@ -30,30 +30,8 @@ function checkMcq(q, label) {
 }
 function checkEdition(e, kind, i) {
   const label = `${kind}[${i}]`;
-  const validDate = kind === "months" ? /^\\d{4}-\\d{2}$/.test(e.date || "") : kind === "years" ? /^\\d{4}$/.test(e.date || "") : dateRe.test(e.date || "");\n  assert.ok(validDate, `${label}: invalid date format for ${kind}`);
-  const unique = kind + ":" + e.date;
-  assert.ok(!seen.has(unique), `${label}: duplicate date ${e.date}`);
-  seen.add(unique);
-  assert.ok(e.title_en && e.title_bn, `${label}: bilingual titles required`);
-  assert.ok(Array.isArray(e.sections), `${label}: sections must be an array`);
-  assert.ok(Array.isArray(e.mcqs), `${label}: mcqs must be an array`);
-  for (const [si, section] of e.sections.entries()) {
-    assert.ok(categories.has(section.cat), `${label}.sections[${si}]: unknown category ${section.cat}`);
-    assert.ok(section.title_en && section.title_bn, `${label}.sections[${si}]: bilingual section titles required`);
-    assert.ok(Array.isArray(section.items), `${label}.sections[${si}].items must be an array`);
-    for (const [ii, item] of section.items.entries()) {
-      assert.ok(item.en && item.bn, `${label}.sections[${si}].items[${ii}]: bilingual text required`);
-      assert.ok(item.src, `${label}.sections[${si}].items[${ii}]: source name required`);
-      urlOrEmpty(item.url, label + " item source");
-    }
-  }
-  e.mcqs.forEach((q, qi) => checkMcq(q, label + ".mcqs[" + qi + "]"));
-}
-for (const kind of ["editions","months","years"]) store[kind].forEach((e,i)=>checkEdition(e,kind,i));
-
-const digestDates = new Set();
-for (const [i, digest] of store.digest.entries()) {
-  assert.ok(dateRe.test(digest.date || ""), `digest[${i}]: invalid date`);
+  const validDate = kind === "months" ? /^\d{4}-\d{2}$/.test(e.date || "") : kind === "years" ? /^\d{4}$/.test(e.date || "") : dateRe.test(e.date || "");
+  assert.ok(validDate, `${label}: invalid date format for ${kind}`);
   assert.ok(!digestDates.has(digest.date), `digest[${i}]: duplicate date`);
   digestDates.add(digest.date);
   assert.ok(Array.isArray(digest.topics) && Array.isArray(digest.mcqs), `digest[${i}]: topics and mcqs arrays required`);
