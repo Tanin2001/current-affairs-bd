@@ -43,16 +43,41 @@ jobs:
           exit 1
       - name: Validate shared database
         run: python -m json.tool data/store.json > /dev/null
-      - name: Commit updates when content changed
+      - name: Safely merge and publish collector data
+        shell: bash
         run: |
+          set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/store.json
-          if git diff --cached --quiet; then
-            echo "No new content; nothing to publish."
-          else
-            git commit -m "chore: refresh live news and job listings"
-            # Rebase if another site/data edit landed while this collector was running.
-            git pull --rebase origin main
-            git push
+
+          # Rebuild on top of the newest main instead of merging two JSON snapshots.
+          git fetch origin main
+          if [ "$(git rev-parse HEAD)" != "$(git rev-parse origin/main)" ]; then
+            echo "Main changed during collection; re-running against the latest shared data."
+            git reset --hard origin/main
+            python scripts/live_collector.py
+            python -m json.tool data/store.json > /dev/null
           fi
+
+          for attempt in 1 2 3; do
+            git add data/store.json
+            if git diff --cached --quiet; then
+              echo "No data changes to publish."
+              exit 0
+            fi
+            git commit -m "chore: publish live news and job updates"
+            if git push origin HEAD:main; then
+              echo "Collector data published successfully."
+              exit 0
+            fi
+
+            echo "Push attempt $attempt was rejected; refreshing main and merging by recollection."
+            git fetch origin main
+            git reset --hard origin/main
+            python scripts/live_collector.py
+            python -m json.tool data/store.json > /dev/null
+            sleep 5
+          done
+
+          echo "Unable to publish after three attempts." >&2
+          exit 1
