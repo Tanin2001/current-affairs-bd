@@ -410,6 +410,13 @@ function render(){var a=$('#app');a.textContent='';document.querySelectorAll('na
   if(tab==='home')rHome(a);else if(tab==='saved')rSaved(a);else if(tab==='quiz')rQuiz(a);else if(tab==='search')rSearch(a);else if(tab==='jobs')rJobs(a);else if(tab==='news')rNews(a);else if(tab==='newsToday')rNewsToday(a);else if(tab==='live')rLive(a);else if(tab==='more')rMore(a);else if(tab==='admin')rAdmin(a);else rRead(a,tab);window.scrollTo(0,0)}
 async function refresh(){
   if(busy)return;
+  var runNow=confirm(L==='en'
+    ?'Open the secure GitHub Actions page to start a fresh news and job collection now? On GitHub, tap “Run workflow”. This requires write access to the repository.'
+    :'এখনই নতুন খবর ও চাকরির তথ্য সংগ্রহ শুরু করতে GitHub Actions খুলবেন? GitHub পেজে “Run workflow” চাপতে হবে। এজন্য repository-তে write access প্রয়োজন।');
+  if(runNow){
+    window.open('https://github.com/Tanin2001/current-affairs-bd/actions/workflows/live-updates.yml','_blank','noopener');
+    toast(L==='en'?'GitHub Actions opened. Sign in if asked, then tap “Run workflow” to start collection.':'GitHub Actions খোলা হয়েছে। প্রয়োজন হলে sign in করে “Run workflow” চাপুন।');
+  }
   busy=true;$('#ref').textContent='⏳';
   try{
     var before=storeUpdatedAt||'';
@@ -418,9 +425,11 @@ async function refresh(){
     if(window.CA_OFFLINE_FALLBACK)throw new Error('Offline fallback is active; connect to the internet and try again.');
     var changed=storeUpdatedAt!==before;
     var checkedAge=collectorStatus&&collectorStatus.checkedAt?ago(collectorStatus.checkedAt):(L==='en'?'not reported':'সময় পাওয়া যায়নি');
-    toast(changed
+    toast((runNow
+      ?(L==='en'?'GitHub Actions opened; tap Run workflow there. ':'GitHub Actions খোলা হয়েছে; সেখানে Run workflow চাপুন। ')
+      :'')+(changed
       ?(L==='en'?'Latest published data loaded. Collector last checked: '+checkedAge+'.':'সর্বশেষ প্রকাশিত তথ্য লোড হয়েছে। Collector সর্বশেষ পরীক্ষা করেছে: '+checkedAge+'।')
-      :(L==='en'?'No newer content was published. Collector last checked: '+checkedAge+'.':'নতুন কোনো তথ্য প্রকাশ হয়নি। Collector সর্বশেষ পরীক্ষা করেছে: '+checkedAge+'।'));
+      :(L==='en'?'No newer content was published. Collector last checked: '+checkedAge+'.':'নতুন কোনো তথ্য প্রকাশ হয়নি। Collector সর্বশেষ পরীক্ষা করেছে: '+checkedAge+'।')));
   }catch(e){
     toast(L==='en'?'Could not load the latest published data. Check your internet connection and try again.':'সর্বশেষ প্রকাশিত তথ্য লোড করা যায়নি। ইন্টারনেট সংযোগ পরীক্ষা করে আবার চেষ্টা করুন।');
   }
