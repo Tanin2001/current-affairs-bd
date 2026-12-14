@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "updatedAt": "2026-12-14T07:50:57Z",
-  "note": "Retrospective 2026 monthly and yearly archive rebuilt from public sources. Daily and current newspaper/BCS preparation MCQ banks contain a 90-question bilingual 2026 revision set. Monthly archives contain only month-specific verified highlights; they are not presented as a complete day-by-day private Claude backup. RSS headlines and official Teletalk jobs are collected on a 30-minute GitHub Actions schedule.",
+  "note": "The 2026 public archive is reconstructed from Bangladesh Parliament Library e-Clipping: 356 linked headlines across 12 months and daily entries for 22 clipping dates, plus 6 researched key-date snapshots. Monthly archives use a phone-friendly selection of up to 30 linked clippings per month; this is not a full-text export of every original Claude Artifact record or every newspaper clipping. The live collector imports publisher RSS headlines and checks the official Teletalk jobs page every 30 minutes.",
   "editions": [
     {
       "date": "2026-12-14",
