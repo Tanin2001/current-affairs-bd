@@ -469,16 +469,31 @@ async function runFullUpdate(){
       throw new Error(result.message||result.error||('Update request failed ('+response.status+').'));
     }
     var before=storeUpdatedAt||'';
-    toast(L==='en'?'Full update started. Waiting for fresh data…':'সম্পূর্ণ আপডেট শুরু হয়েছে। নতুন তথ্যের অপেক্ষা করছি…');
-    var completed=false;
+    var beforeCheck=collectorStatus&&collectorStatus.checkedAt||'';
+    toast(L==='en'?'Full update started. Waiting for collector results…':'সম্পূর্ণ আপডেট শুরু হয়েছে। Collector-এর ফলাফলের অপেক্ষা করছি…');
+    var completed=false,contentChanged=false;
     for(var attempt=0;attempt<18;attempt++){
       await new Promise(function(resolve){setTimeout(resolve,10000)});
       await window.StaticDB.reloadAll();
-      if(storeUpdatedAt&&storeUpdatedAt!==before){completed=true;break;}
+      var latestCheck=collectorStatus&&collectorStatus.checkedAt||'';
+      if((storeUpdatedAt&&storeUpdatedAt!==before)||(latestCheck&&latestCheck!==beforeCheck)){
+        completed=!!latestCheck&&latestCheck!==beforeCheck;
+        contentChanged=!!storeUpdatedAt&&storeUpdatedAt!==before;
+        if(completed||contentChanged)break;
+      }
     }
-    toast(completed
-      ?(L==='en'?'Website data updated successfully.':'ওয়েবসাইটের তথ্য সফলভাবে আপডেট হয়েছে।')
-      :(L==='en'?'The collector was started, but new published data is not visible yet. Check again shortly.':'Collector চালু হয়েছে, তবে নতুন প্রকাশিত তথ্য এখনো পাওয়া যায়নি। কিছুক্ষণ পর আবার দেখুন।'));
+    var health=collectorStatus||{};
+    var jobHealth=health.jobs||{};
+    var feedHealth=(health.feedSuccess||0)+'/'+(health.feedTotal||0);
+    if(contentChanged){
+      toast(L==='en'?'New website data published successfully.':'নতুন ওয়েবসাইট তথ্য সফলভাবে প্রকাশিত হয়েছে।');
+    }else if(completed){
+      var bn='Collector পরীক্ষা সম্পন্ন। নতুন খবর পাওয়া যায়নি; চাকরির তালিকা '+(jobHealth.status==='ok'?'সচল':'আংশিক সমস্যায়')+' ('+(jobHealth.activeJobs||0)+'টি সক্রিয় চাকরি)। RSS: '+feedHealth+' সচল।';
+      var en='Collector check completed. No new stories were found; jobs source '+(jobHealth.status==='ok'?'is healthy':'has an issue')+' ('+(jobHealth.activeJobs||0)+' active jobs). RSS feeds healthy: '+feedHealth+'.';
+      toast(L==='en'?en:bn);
+    }else{
+      toast(L==='en'?'The update request was accepted, but the collector check is not visible yet. Please check GitHub Actions.':'Update request গ্রহণ করা হয়েছে, কিন্তু Collector-এর ফলাফল এখনো পাওয়া যায়নি। GitHub Actions পরীক্ষা করুন।');
+    }
   }catch(e){
     toast(e.message|| (L==='en'?'Could not start the full update.':'সম্পূর্ণ আপডেট শুরু করা যায়নি।'));
   }finally{
