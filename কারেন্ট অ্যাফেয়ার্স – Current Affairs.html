@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<title>কারেন্ট অ্যাফেয়ার্স – Current Affairs</title>
+<meta name="claude:search" content="A bright, modern Bangla and English current affairs app for Bangladesh and the world. Home dashboard, daily, monthly and yearly editions by category with numbered points and details, saved points, and a quiz center with MCQ practice and score review. For BCS, bank and job exam preparation.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b7a5a">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap">
+<style>
+:root{--bg:#f2f6fa;--card:#fff;--ink:#12203a;--mute:#64748b;--g1:#0a7556;--g2:#17b68a;--red:#e5484d;--line:#e3e9f1;--amber:#f5a524;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Inter','Noto Sans Bengali',system-ui,sans-serif;font-size:16px;line-height:1.7;letter-spacing:.005em;-webkit-font-smoothing:antialiased}
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:8;background:linear-gradient(135deg,var(--g1),var(--g2));color:#fff;padding:10px 14px;display:flex;align-items:center;justify-content:space-between;gap:8px;box-shadow:0 2px 10px rgba(10,117,86,.25)}
+.logo{font-weight:700;font-size:18px;line-height:1.1}.logo small{display:block;font-weight:400;font-size:11px;opacity:.85}
+.seg{display:flex;background:rgba(255,255,255,.2);border-radius:99px;padding:2px}
+.seg button{border:0;background:none;color:#fff;padding:4px 10px;border-radius:99px;font:inherit;font-size:13px}
+.seg button.on{background:#fff;color:var(--g1);font-weight:600}
+.ib{border:0;background:rgba(255,255,255,.2);color:#fff;border-radius:50%;width:34px;height:34px;font-size:16px}
+main{max-width:720px;margin:0 auto;padding:12px 12px 96px}
+.card{background:var(--card);border-radius:16px;padding:14px;margin-bottom:12px;box-shadow:0 1px 3px rgba(18,32,58,.06),0 6px 16px rgba(18,32,58,.05)}
+.hero{background:linear-gradient(135deg,#0a7556,#17b68a 70%,#5fd3b0);color:#fff;position:relative;overflow:hidden}
+.hero:after{content:'';position:absolute;right:-30px;top:-30px;width:130px;height:130px;border-radius:50%;background:rgba(255,255,255,.12)}
+.hero h2{margin:0;font-size:22px}.hero p{margin:2px 0 10px;opacity:.9}
+.btn{border:0;border-radius:12px;padding:10px 16px;font:inherit;font-weight:600;font-size:15px;background:var(--g1);color:#fff;cursor:pointer}
+.btn.w{background:#fff;color:var(--g1)}.btn.o{background:#fff;color:var(--g1);border:1.5px solid var(--g1)}.btn:disabled{opacity:.5}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+h3.sh{margin:16px 2px 8px;font-size:16px;display:flex;justify-content:space-between;align-items:center}
+h3.sh a{font-size:13px;color:var(--g1);font-weight:600;cursor:pointer}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.cat{border-radius:14px;padding:12px 6px;text-align:center;color:#fff;font-size:13px;font-weight:600;cursor:pointer;line-height:1.25}
+.cat i{display:block;font-style:normal;font-size:26px;margin-bottom:2px}.cat small{display:block;font-weight:400;opacity:.9;font-size:11px}
+.n{flex:none;width:26px;height:26px;border-radius:50%;background:var(--cc,var(--g1));color:#fff;font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center;margin-top:2px}
+.pt{display:flex;gap:10px;align-items:flex-start}
+.tx{flex:1;min-width:0}.tx .e{font-weight:500}.tx .b{color:#33415c}.tx .e+.b{margin-top:2px}
+.src{display:inline-block;font-size:11px;background:#eef3f8;color:var(--mute);border-radius:99px;padding:1px 8px;margin-top:4px}
+.star{border:0;background:none;font-size:20px;color:#b8c2d0;padding:0}.star.on{color:var(--amber)}
+.more{border:0;background:none;color:var(--g1);font:inherit;font-size:13px;font-weight:600;padding:4px 0 0 36px;cursor:pointer}
+.det{margin:6px 0 0 36px;background:#f6faf8;border-left:3px solid var(--cc,var(--g2));border-radius:0 10px 10px 0;padding:8px 10px;font-size:14.5px}
+.det .b{color:var(--mute)}
+.it{padding:10px 0;border-bottom:1px solid var(--line)}.it:last-child{border:0}
+.sec{margin-bottom:12px}.sec h4{margin:0 0 4px;padding-left:10px;border-left:5px solid var(--cc);font-size:17px;display:flex;justify-content:space-between;align-items:center}
+.sec h4 span{font-size:12px;font-weight:400;color:var(--mute)}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 10px;scrollbar-width:none}
+.chip{flex:none;border:1.5px solid var(--line);background:#fff;border-radius:99px;padding:5px 13px;font:inherit;font-size:14px;color:var(--ink)}
+.chip.on{background:var(--g1);border-color:var(--g1);color:#fff}
+select{width:100%;border:1.5px solid var(--line);border-radius:12px;padding:9px 10px;font:inherit;background:#fff;color:var(--ink)}
+.badge{display:inline-block;font-size:12px;border-radius:99px;padding:2px 10px;background:#e7f6f0;color:var(--g1);font-weight:600;margin-right:4px}.badge.w{background:#fff3e0;color:#b36b00}
+.mini{display:flex;gap:10px}.mini .card{flex:1;margin:0;cursor:pointer;text-align:center}.mini b{display:block;font-size:22px;color:var(--g1)}
+.lrow{display:flex;justify-content:space-between;padding:11px 2px;border-bottom:1px solid var(--line);cursor:pointer}
+.bar{height:8px;background:#e3e9f1;border-radius:99px;overflow:hidden;margin:6px 0 12px}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--g1),var(--g2))}
+.opt{display:flex;gap:10px;width:100%;text-align:left;border:1.5px solid var(--line);background:#fff;border-radius:12px;padding:10px 12px;margin:8px 0;font:inherit;color:var(--ink);cursor:pointer}
+.opt b{flex:none;width:24px;height:24px;border-radius:50%;background:#eef3f8;display:flex;align-items:center;justify-content:center;font-size:13px}
+.opt.ok{border-color:#1a9e5c;background:#e9f8ef}.opt.ok b{background:#1a9e5c;color:#fff}.opt.bad{border-color:var(--red);background:#fdeceb}.opt.bad b{background:var(--red);color:#fff}
+.exp{background:#fff8e6;border-radius:10px;padding:8px 10px;font-size:14.5px;margin-top:6px}
+.score{text-align:center}.score .big{font-size:54px;font-weight:700;color:var(--g1);line-height:1.1}
+nav{position:fixed;left:0;right:0;bottom:0;z-index:8;background:#fff;border-top:1px solid var(--line);display:flex;padding:4px 4px calc(4px + env(safe-area-inset-bottom,0px));box-shadow:0 -4px 16px rgba(18,32,58,.06)}
+nav button{flex:1;border:0;background:none;font:inherit;font-size:11.5px;color:var(--mute);padding:3px 0;border-radius:10px}
+nav button i{display:block;font-style:normal;font-size:20px}nav button.on{color:var(--g1);font-weight:700}nav button.on i{transform:translateY(-1px)}
+#toast{position:fixed;left:50%;transform:translateX(-50%);bottom:84px;background:#12203a;color:#fff;padding:9px 15px;border-radius:12px;font-size:14px;display:none;z-index:20;max-width:90%}
+.empty{text-align:center;padding:30px 10px}.empty .big{font-size:46px}
+.sb{display:flex;gap:6px;align-items:center;background:#fff;border:1.5px solid var(--line);border-radius:16px;padding:4px 6px;margin-bottom:12px;box-shadow:0 2px 10px rgba(18,32,58,.06)}
+.sb input{flex:1;min-width:0;border:0;outline:0;font:inherit;padding:8px 6px;background:none;color:var(--ink)}
+.sb button{border:0;background:#eaf6f1;border-radius:12px;width:38px;height:38px;font-size:17px}.sb button.mic.on{background:var(--red);color:#fff}
+.tile{background:#fff;border-radius:16px;padding:16px 6px;text-align:center;box-shadow:0 1px 3px rgba(18,32,58,.06),0 6px 16px rgba(18,32,58,.05);cursor:pointer;font-weight:600;font-size:14px}.tile i{display:block;font-style:normal;font-size:30px;margin-bottom:2px}
+.job{border-left:5px solid var(--g2)}.jh{display:flex;justify-content:space-between;gap:8px;align-items:flex-start}
+.dl{font-size:12px;font-weight:700;border-radius:99px;padding:2px 10px;white-space:nowrap}.dl.g{background:#e6f7ee;color:#157347}.dl.o{background:#fff1d6;color:#b36b00}.dl.r{background:#fdeceb;color:#c4302b}
+.ds{display:flex;gap:6px 16px;flex-wrap:wrap;font-size:13.5px;color:var(--mute);margin:6px 0 8px}
+a.ap{display:inline-block;text-decoration:none;background:var(--g1);color:#fff;border-radius:10px;padding:6px 14px;font-weight:600;font-size:14px}a.ap.off{background:#cbd5e1;color:#475569}
+a.btn{text-decoration:none;display:inline-block}
+a.nl{display:flex;justify-content:space-between;align-items:center;padding:11px 2px;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}a.nl:last-child{border:0}a.nl span{color:var(--mute);font-size:13px}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin-top:8px;text-align:center}.cd{font-size:12px;color:var(--mute)}.cb{border:0;background:#f1f5f9;border-radius:10px;padding:7px 0;font:inherit;font-size:14px;color:#94a3b8}.cb.has{background:#e6f7ee;color:var(--g1);font-weight:700}.cb.sel{background:var(--g1);color:#fff}
+a.src{text-decoration:none;color:var(--g1);background:#e7f6f0;margin-left:6px;font-weight:600}
+.tk{background:linear-gradient(135deg,#0a7556,#17b68a);color:#fff;border-radius:16px;padding:12px;margin-bottom:12px;box-shadow:0 6px 16px rgba(10,117,86,.25)}
+.tk .live{display:flex;justify-content:space-between;align-items:center;font-weight:700;font-size:15px}.tk .dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:#ff4d4f;margin-right:6px;animation:bl 1.2s infinite}
+@keyframes bl{50%{opacity:.25}}.tk small{font-weight:400;opacity:.9;font-size:12px}
+.mq{overflow:hidden;white-space:nowrap;background:rgba(255,255,255,.16);border-radius:10px;padding:7px 0;margin-top:8px}.mq b{font-size:12px;background:#fff;color:var(--g1);border-radius:6px;padding:1px 7px;margin:0 8px}
+.mq span.in{display:inline-block;padding-left:100%;animation:mqa 90s linear infinite;cursor:pointer}.mq.j span.in{animation-duration:70s}@keyframes mqa{to{transform:translateX(-100%)}}
+.dl2{margin:5px 0;line-height:1.7}.dl2 b{color:var(--g1)}
+.pl{display:flex;gap:8px;flex-wrap:wrap}.pl a{background:#eaf6f1;color:var(--g1);text-decoration:none;border-radius:99px;padding:5px 12px;font-size:13.5px;font-weight:600}
+
+</style>
+</head>
+<body>
+<div class="top"><div class="logo">📘 কারেন্ট অ্যাফেয়ার্স<small>Current Affairs • Bangladesh & World</small></div>
+<div class="row" style="flex-wrap:nowrap;align-items:center"><div class="seg"><button id="l-en">EN</button><button id="l-bn">বাং</button><button id="l-both" class="on">দুটোই</button></div><button class="ib" id="srch">🔍</button><button class="ib" id="inst" style="display:none">⬇</button><button class="ib" id="ref">↻</button></div></div>
+<main id="app"></main>
+<nav><button data-t="home"><i>🏠</i>হোম</button><button data-t="daily"><i>📰</i>দৈনিক</button><button data-t="jobs"><i>💼</i>চাকরি</button><button data-t="quiz"><i>🎯</i>কুইজ</button><button data-t="more"><i>☰</i>আরও</button></nav>
+<div id="toast"></div>
+<script>
+(function(){
+var CAT={bd:['🇧🇩','Bangladesh','বাংলাদেশ','#0a7556'],pol:['🏛','Politics','রাজনীতি','#6d4bd1'],eco:['💹','Economy','অর্থনীতি','#e08a00'],intl:['🌍','International','আন্তর্জাতিক','#1e6fd9'],sci:['🔬','Science & Tech','বিজ্ঞান ও প্রযুক্তি','#0f9aa8'],sport:['🏏','Sports','ক্রীড়া','#e5484d'],env:['🌱','Environment','পরিবেশ','#4f9d2d'],days:['📌','Important Days','গুরুত্বপূর্ণ দিবস','#a15c1b'],awd:['🏆','Awards & Books','পুরস্কার ও বই','#c2336f'],edu:['🎓','Education & Jobs','শিক্ষা ও চাকরি','#3f51b5'],law:['⚖️','Law & Justice','আইন ও বিচার','#7a5230'],hlt:['🩺','Health','স্বাস্থ্য','#d6336c'],frn:['🤝','Foreign Affairs','পররাষ্ট্র','#0b7285'],def:['🛡️','Defence','প্রতিরক্ষা','#475569']};
+var COL={daily:'editions',monthly:'months',yearly:'years'},NM={daily:['Daily','দৈনিক'],monthly:['Monthly','মাসিক'],yearly:['Yearly','বার্ষিক']};
+var L='both',tab='home',cat='all',J={},P={},D={},dg='all',dsel=null,sq='',sd='',HI=[],WR=[],MB=[],autoDone=false,calD=null,calOpen=false,lastSync=null,JCHK='',jf='latest',jc='all',AI={q:'',en:'',bn:'',busy:false},S={daily:{},monthly:{},yearly:{}},C={daily:null,monthly:null,yearly:null},BM={},db=null,sample=null,loaded=false,busy=false,defer=null,Q=null;
+var $=function(s){return document.querySelector(s)};
+function h(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){}return null}
+function toast(m){var t=$('#toast');t.textContent=m;t.style.display='block';clearTimeout(toast.t);toast.t=setTimeout(function(){t.style.display='none'},3500)}
+function bnN(n){return String(n).replace(/\d/g,function(d){return '০১২৩৪৫৬৭৮৯'[d]})}
+function N(n){return L==='bn'?bnN(n):n}
+function pad(n){return String(n).padStart(2,'0')}
+function nowId(m){var d=new Date(),y=d.getFullYear();return m==='yearly'?String(y):m==='monthly'?y+'-'+pad(d.getMonth()+1):y+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate())}
+function lbl(m,id,lang){var p=id.split('-'),loc=lang==='bn'?'bn-BD':'en-GB';if(m==='yearly')return lang==='bn'?bnN(id):id;var d=new Date(+p[0],+p[1]-1,+(p[2]||1));return m==='monthly'?d.toLocaleDateString(loc,{month:'long',year:'numeric'}):d.toLocaleDateString(loc,{weekday:'long',day:'numeric',month:'long',year:'numeric'})}
+function lb2(m,id){return L==='bn'?lbl(m,id,'bn'):L==='en'?lbl(m,id,'en'):lbl(m,id,'bn')+' • '+lbl(m,id,'en')}
+function keys(m){return Object.keys(S[m]).sort().reverse()}
+function cc(s){return (CAT[s.cat]||[])[3]||'#0a7556'}
+function bi(par,en,bn){var w=h('div','tx'),sE=L!=='bn'||!bn,sB=L!=='en'||!en;if(sE&&en)w.appendChild(h('div','e',en));if(sB&&bn)w.appendChild(h('div','b',bn));par.appendChild(w);return w}
+function count(e){var n=0;(e.sections||[]).forEach(function(s){n+=(s.items||[]).length});return n}
+var DL={date:'ঘটনার তারিখ',upd:'প্রকাশ/আপডেট',what:'ঘটনা',pos:'বাংলাদেশের অবস্থান',why:'কেন গুরুত্বপূর্ণ',bg:'পটভূমি'};
+function point(par,it,i,s,key){
+  var d=h('div','it');d.style.setProperty('--cc',cc(s));var r=h('div','pt');r.appendChild(h('div','n',N(i+1)));var w=bi(r,it.en,it.bn);
+  if(it.src)w.appendChild(h('span','src','📰 '+it.src));if(it.url)w.appendChild(link('src','🔗 '+(L==='en'?'Original':'মূল সূত্র'),it.url));
+  var st=h('button','star'+(BM[key]?' on':''),BM[key]?'★':'☆');st.onclick=function(){if(BM[key])delete BM[key];else BM[key]={en:it.en,bn:it.bn,src:it.src||'',url:it.url||''};ls('ca3-bm',JSON.stringify(BM));st.textContent=BM[key]?'★':'☆';st.className='star'+(BM[key]?' on':'')};r.appendChild(st);d.appendChild(r);
+  if(it.d_en||it.d_bn||it.det){var dt=h('div','det');dt.style.display='none';if(L!=='bn'&&it.d_en)dt.appendChild(h('div','e',it.d_en));if(L!=='en'&&it.d_bn)dt.appendChild(h('div','b',it.d_bn));if(it.det){Object.keys(DL).forEach(function(k){if(it.det[k]){var ln=h('div','dl2');ln.appendChild(h('b','',DL[k]+': '));ln.appendChild(document.createTextNode(it.det[k]));dt.appendChild(ln)}});if(it.src){var sl=h('div','dl2');sl.appendChild(h('b','','সূত্র: '));sl.appendChild(document.createTextNode(it.src));dt.appendChild(sl)}}
+    var m=h('button','more','▾ '+(L==='en'?'See details':'বিস্তারিত'));m.onclick=function(){var o=dt.style.display==='none';dt.style.display=o?'block':'none';m.textContent=(o?'▴ ':'▾ ')+(o?(L==='en'?'Hide':'বন্ধ করুন'):(L==='en'?'See details':'বিস্তারিত'))};d.appendChild(m);d.appendChild(dt)}
+  par.appendChild(d)}
+function goTab(t,c){tab=t;cat=c||'all';Q=null;render()}
+function rHome(a){
+  searchBar(a);var m='daily',id=C.daily,e=id&&S.daily[id];
+  var hero=h('div','card hero');hero.appendChild(h('div','',''));
+  hero.appendChild(h('h2','',e?(L==='en'?'Today’s Edition':'আজকের সংস্করণ'):(L==='en'?'Welcome':'স্বাগতম')));
+  hero.appendChild(h('p','',e?lb2('daily',id):(loaded?'No edition yet – tap ↻':'Loading…')));
+  if(e){hero.appendChild(h('div','',N(count(e))+' '+(L==='en'?'points':'টি পয়েন্ট')+' • '+N((e.mcqs||[]).length)+' MCQ'));var r=h('div','row');r.style.marginTop='10px';
+    var b1=h('button','btn w',L==='en'?'📖 Read now':'📖 পড়ুন');b1.onclick=function(){goTab('daily')};var b2=h('button','btn w',L==='en'?'🎯 Take test':'🎯 টেস্ট দিন');b2.onclick=function(){startQuiz('daily')};r.appendChild(b1);r.appendChild(b2);hero.appendChild(r)}
+  a.appendChild(tickerCard(e,id));
+  if(e&&(e.top||[]).length){a.appendChild(h('h3','sh','🔥 '+(L==='en'?'Top Headlines':'শীর্ষ খবর')));var c=h('div','card');e.top.forEach(function(t,i){var d=h('div','it'),r=h('div','pt');r.appendChild(h('div','n',N(i+1)));bi(r,t.en,t.bn);d.appendChild(r);c.appendChild(d)});a.appendChild(c)}
+  if(e){var hd=h('h3','sh','🗂 '+(L==='en'?'Categories':'বিভাগ'));a.appendChild(hd);var g=h('div','grid');(e.sections||[]).forEach(function(s){var k=CAT[s.cat]||['📌','',''];var x=h('div','cat');x.style.background='linear-gradient(135deg,'+cc(s)+','+cc(s)+'cc)';x.appendChild(h('i','',k[0]));x.appendChild(document.createTextNode(L==='en'?s.title_en:s.title_bn));x.appendChild(h('small','',N((s.items||[]).length)+(L==='en'?' points':' পয়েন্ট')));x.onclick=function(){goTab('daily',s.cat)};g.appendChild(x)});if(!(e.sections||[]).some(function(s){return s.cat==='intl'})){var wx=h('div','cat');wx.style.background='linear-gradient(135deg,#1e6fd9,#1e6fd9cc)';wx.appendChild(h('i','','🌍'));wx.appendChild(document.createTextNode(L==='en'?'International':'আন্তর্জাতিক'));wx.onclick=function(){goTab('daily','intl')};g.appendChild(wx)}a.appendChild(g)}
+  var mm=h('div','mini');[['monthly','🗓'],['yearly','📅'],['quiz','🎯']].forEach(function(p){var c=h('div','card');c.appendChild(h('b','',p[1]));c.appendChild(h('div','',p[0]==='quiz'?(L==='en'?'Quiz Center':'কুইজ সেন্টার'):(L==='en'?NM[p[0]][0]:NM[p[0]][1])));c.onclick=function(){goTab(p[0])};mm.appendChild(c)});mm.style.marginTop='12px';a.appendChild(mm);
+  jobsPreview(a);var ah=h('h3','sh','📚 '+(L==='en'?'Archive':'আর্কাইভ'));var sv=h('a','',(L==='en'?'⭐ Saved ':'⭐ সংরক্ষিত ')+N(Object.keys(BM).length));sv.onclick=function(){goTab('saved')};ah.appendChild(sv);a.appendChild(ah);
+  var ac=h('div','card');var ks=keys('daily');if(!ks.length)ac.appendChild(h('div','',loaded?'—':'…'));ks.slice(0,30).forEach(function(k){var r=h('div','lrow');r.appendChild(h('span','',lb2('daily',k)));r.appendChild(h('span','',N(count(S.daily[k]))+' ›'));r.onclick=function(){C.daily=k;goTab('daily')};ac.appendChild(r)});a.appendChild(ac)}
+function rRead(a,m){
+  var ks=keys(m);if(!ks.length||!S[m][C[m]]){var em=h('div','card empty');em.appendChild(h('div','big','📘'));em.appendChild(h('h3','',loaded?(L==='en'?'No edition yet':'এখনো কোনো সংস্করণ নেই'):'…'));if(loaded)em.appendChild(h('p','',L==='en'?'Tap ↻ at the top to create one.':'উপরে ↻ চাপুন।'));a.appendChild(em);return}
+  var e=S[m][C[m]];if(m==='daily')calendar(a);var sel=document.createElement('select');ks.forEach(function(k){var o=document.createElement('option');o.value=k;o.textContent=lb2(m,k);if(k===C[m])o.selected=true;sel.appendChild(o)});sel.onchange=function(){C[m]=sel.value;cat='all';render()};a.appendChild(sel);
+  var t=h('div','card');t.style.marginTop='10px';t.appendChild(h('div','',''));t.firstChild.appendChild(h('span','badge',NM[m][0]+' • '+NM[m][1]));t.firstChild.appendChild(h('span','badge'+(e.source==='ai'?' w':''),e.source==='ai'?'AI-compiled – verify':'✔ Researched'));
+  var tt=h('h3','','');tt.style.margin='8px 0 2px';tt.textContent=L==='bn'?(e.title_bn||e.title_en):(e.title_en||e.title_bn);t.appendChild(tt);if(L==='both'&&e.title_bn&&e.title_en){var s2=h('div','',e.title_bn);s2.style.color='var(--mute)';t.appendChild(s2)}
+  t.appendChild(h('div','',N(count(e))+(L==='en'?' points • ':' পয়েন্ট • ')+N((e.mcqs||[]).length)+' MCQ'));var nu=0;(e.sections||[]).forEach(function(s){(s.items||[]).forEach(function(it){if(it.url)nu++})});t.appendChild(h('div','src','🔗 '+N(nu)+'/'+N(count(e))+(L==='en'?' points have a direct original link':' পয়েন্টে সরাসরি মূল লিংক আছে')));a.appendChild(t);
+  var ch=h('div','chips');var all=h('button','chip'+(cat==='all'?' on':''),(L==='en'?'All':'সব'));all.onclick=function(){cat='all';render()};ch.appendChild(all);
+  (e.sections||[]).forEach(function(s){var k=CAT[s.cat]||['📌'];var b=h('button','chip'+(cat===s.cat?' on':''),k[0]+' '+(L==='en'?s.title_en:s.title_bn));b.onclick=function(){cat=s.cat;render()};ch.appendChild(b)});if(!(e.sections||[]).some(function(s){return s.cat==='intl'})){var wb=h('button','chip'+(cat==='intl'?' on':''),'🌍 '+(L==='en'?'International':'আন্তর্জাতিক'));wb.onclick=function(){cat='intl';render()};ch.appendChild(wb)}a.appendChild(ch);if(m==='daily'&&cat==='intl'){worldFeed(a);return}
+  (e.sections||[]).forEach(function(s,si){if(cat!=='all'&&s.cat!==cat)return;var k=CAT[s.cat]||['📌'],sc=h('div','card sec');sc.style.setProperty('--cc',cc(s));
+    var hh=h('h4','',k[0]+' '+(L==='bn'?s.title_bn:s.title_en)+(L==='both'?' • '+s.title_bn:''));hh.appendChild(h('span','',N((s.items||[]).length)));sc.appendChild(hh);
+    (s.items||[]).forEach(function(it,i){point(sc,it,i,s,m+'|'+C[m]+'|'+si+'|'+i)});a.appendChild(sc)});
+  if((e.mcqs||[]).length){var tb=h('button','btn',(L==='en'?'🎯 Start the test (':'🎯 টেস্ট শুরু করুন (')+N(e.mcqs.length)+' MCQ)');tb.style.width='100%';tb.onclick=function(){startQuiz(m,0,true)};a.appendChild(tb)}}
+function rSaved(a){var c=h('div','card');c.appendChild(h('h3','','⭐ '+(L==='en'?'Saved points':'সংরক্ষিত পয়েন্ট')));var ks=Object.keys(BM);if(!ks.length)c.appendChild(h('p','',L==='en'?'Tap ☆ on any point to save it here.':'যেকোনো পয়েন্টে ☆ চাপলে এখানে জমা হবে।'));
+  ks.forEach(function(k,i){var v=BM[k],d=h('div','it'),r=h('div','pt');r.appendChild(h('div','n',N(i+1)));var w=bi(r,v.en,v.bn);if(v.src)w.appendChild(h('span','src','📰 '+v.src));var x=h('button','star on','★');x.onclick=function(){delete BM[k];ls('ca3-bm',JSON.stringify(BM));render()};r.appendChild(x);d.appendChild(r);c.appendChild(d)});a.appendChild(c)}
+// ---------- Quiz ----------
+function pool(scope,one){var out=[];function add(e,tag){(e&&e.mcqs||[]).forEach(function(q){out.push({q:q,tag:tag})})}
+  if(scope==='digest'){var dd=D[dsel];(dd&&dd.mcqs||[]).forEach(function(q){if(dg==='all'||q.cat===dg)out.push({q:q,tag:'📰 News Today'})})}else if(scope==='wrong'){WR.forEach(function(q){out.push({q:q,tag:'❌ Wrong-answer notebook'})})}else if(scope==='mcqbm'){MB.forEach(function(q){out.push({q:q,tag:'⭐ Saved MCQ'})})}else if(scope==='prep'){Object.keys(P).forEach(function(k){add(P[k],'BCS / Job Prep')})}else if(scope==='all'){['daily','monthly','yearly'].forEach(function(m){keys(m).forEach(function(k){add(S[m][k],lbl(m,k,'en'))})});Object.keys(P).forEach(function(k){add(P[k],'BCS / Job Prep')})}else if(S[scope]){if(one){add(S[scope][C[scope]],S[scope][C[scope]]&&lbl(scope,C[scope],'en'))}else keys(scope).forEach(function(k){add(S[scope][k],lbl(scope,k,'en'))})}return out}
+function startQuiz(scope,n,one){var p=pool(scope,one);if(!p.length){toast(L==='en'?'No questions here yet.':'এখানে এখনো প্রশ্ন নেই।');return}
+  for(var i=p.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=p[i];p[i]=p[j];p[j]=t}if(n)p=p.slice(0,n);Q={list:p,i:0,pick:[],scope:scope};tab='quiz';render()}
+function rQuiz(a){
+  if(!Q){var c=h('div','card');c.appendChild(h('h3','','🎯 '+(L==='en'?'Quiz Center':'কুইজ সেন্টার')));c.appendChild(h('p','',L==='en'?'Practise MCQs from any edition. Answers show instantly with explanations.':'যেকোনো সংস্করণের MCQ অনুশীলন করুন। উত্তর ও ব্যাখ্যা সাথে সাথে দেখুন।'));a.appendChild(c);
+    digestCard(a);progressCard(a);[['wrong','❌',L==='en'?'Wrong-answer notebook':'ভুল উত্তরের খাতা'],['mcqbm','⭐',L==='en'?'Saved MCQs':'সংরক্ষিত MCQ'],['prep','🎖',L==='en'?'BCS & Job Prep (hard)':'বিসিএস ও চাকরির প্রস্তুতি (কঠিন)'],['daily','📰',L==='en'?'Daily quiz bank (all days)':'দৈনিক কুইজ ব্যাংক (সব দিন)'],['monthly','🗓',L==='en'?'Monthly quiz bank':'মাসিক কুইজ ব্যাংক'],['yearly','📅',L==='en'?'Yearly quiz bank':'বার্ষিক কুইজ ব্যাংক'],['all','🔀',L==='en'?'Mixed – all editions':'মিক্সড – সব সংস্করণ']].forEach(function(p){var n=pool(p[0]).length,cd=h('div','card'),r=h('div','row');r.style.alignItems='center';r.style.justifyContent='space-between';var l=h('div','',p[1]+' '+p[2]);l.style.fontWeight='600';r.appendChild(l);
+      var bx=h('div','row');[10,30,60,0].forEach(function(k){if(k&&n<=k&&k!==10)return;var b=h('button','btn o',k?String(k):(L==='en'?'All ':'সব ')+n);b.style.padding='6px 12px';b.disabled=!n;b.onclick=function(){startQuiz(p[0],k)};bx.appendChild(b)});r.appendChild(bx);cd.appendChild(r);cd.appendChild(h('div','src',n+' MCQ'));a.appendChild(cd)});return}
+  var tot=Q.list.length;
+  if(Q.i>=tot){var sc=0;Q.list.forEach(function(x,i){if(Q.pick[i]===x.q.ans)sc++});var pc=Math.round(sc*100/tot);if(!Q.saved){Q.saved=true;saveRes(Q)}var r=h('div','card score');r.appendChild(h('div','big',sc+' / '+tot));r.appendChild(h('div','',pc+'% • '+(pc>=80?(L==='en'?'Excellent! 🎉':'চমৎকার! 🎉'):pc>=50?(L==='en'?'Good, keep going 👍':'ভালো, চালিয়ে যান 👍'):(L==='en'?'Revise and retry 📚':'আবার পড়ুন ও চেষ্টা করুন 📚'))));
+    var rw=h('div','row');rw.style.justifyContent='center';rw.style.marginTop='10px';var b1=h('button','btn','🔁 '+(L==='en'?'Retry':'আবার'));b1.onclick=function(){startQuiz(Q.scope,tot)};var b2=h('button','btn o',(L==='en'?'Back':'ফিরে যান'));b2.onclick=function(){Q=null;render()};rw.appendChild(b1);rw.appendChild(b2);r.appendChild(rw);a.appendChild(r);
+    var wr=Q.list.filter(function(x,i){return Q.pick[i]!==x.q.ans});if(wr.length){a.appendChild(h('h3','sh','❌ '+(L==='en'?'Review mistakes':'ভুলগুলো দেখুন')));wr.forEach(function(x){var c=h('div','card');bi(c,x.q.q_en,x.q.q_bn);var ok=h('div','exp','✔ '+(L==='bn'?x.q.opts_bn[x.q.ans]:x.q.opts_en[x.q.ans]+(L==='both'?' | '+x.q.opts_bn[x.q.ans]:''))+' — '+(L==='bn'?x.q.exp_bn:x.q.exp_en));c.appendChild(ok);a.appendChild(c)})}return}
+  var cur=Q.list[Q.i],q=cur.q,pk=Q.pick[Q.i],c2=h('div','card');
+  var hd=h('div','row');hd.style.justifyContent='space-between';hd.appendChild(h('b','',(L==='en'?'Question ':'প্রশ্ন ')+N(Q.i+1)+' / '+N(tot)));var qb=h('button','chip',L==='en'?'✕ Quit':'✕ বন্ধ');qb.onclick=function(){Q=null;render()};var ms=h('button','star'+(inMB(q)?' on':''),inMB(q)?'★':'☆');ms.onclick=function(){toggleMB(q);render()};hd.appendChild(ms);hd.appendChild(qb);c2.appendChild(hd);
+  var bar=h('div','bar');var bi2=h('i');bi2.style.width=(Q.i/tot*100)+'%';bar.appendChild(bi2);c2.appendChild(bar);
+  var qq=bi(c2,q.q_en,q.q_bn);qq.style.fontWeight='600';qq.style.fontSize='17px';if(cur.tag)c2.appendChild(h('span','src',cur.tag));if(q.src){c2.appendChild(h('span','src','📰 '+q.src+(q.date?' • '+q.date:'')));if(q.url)c2.appendChild(link('src','🔗 '+(L==='en'?'Source':'সূত্র'),q.url))}if(q.cat&&CAT[q.cat])c2.appendChild(h('span','src',CAT[q.cat][0]+' '+(L==='en'?CAT[q.cat][1]:CAT[q.cat][2])));
+  q.opts_en.forEach(function(o,oi){var b=h('button','opt'+(pk!=null?(oi===q.ans?' ok':(pk===oi?' bad':'')):''));b.appendChild(h('b','',String.fromCharCode(65+oi)));var t=h('div','',L==='bn'?q.opts_bn[oi]:L==='en'?o:o+' | '+q.opts_bn[oi]);b.appendChild(t);b.onclick=function(){if(Q.pick[Q.i]==null){Q.pick[Q.i]=oi;render()}};c2.appendChild(b)});
+  if(pk!=null){c2.appendChild(h('div','exp','💡 '+(L==='bn'?q.exp_bn:q.exp_en)+(L==='both'?'  '+q.exp_bn:'')));var nx=h('button','btn',(Q.i===tot-1?(L==='en'?'See result':'ফলাফল দেখুন'):(L==='en'?'Next ›':'পরবর্তী ›')));nx.style.cssText='width:100%;margin-top:10px';nx.onclick=function(){Q.i++;render()};c2.appendChild(nx)}
+  a.appendChild(c2)}
+
+var NEWS=[
+['📰','বাংলা দৈনিক','Bangla Dailies',[['প্রথম আলো','Prothom Alo','https://www.prothomalo.com'],['যুগান্তর','Jugantor','https://www.jugantor.com'],['কালের কণ্ঠ','Kaler Kantho','https://www.kalerkantho.com'],['বাংলাদেশ প্রতিদিন','Bangladesh Pratidin','https://www.bd-pratidin.com'],['সমকাল','Samakal','https://samakal.com'],['ইত্তেফাক','Ittefaq','https://www.ittefaq.com.bd'],['ইনকিলাব','Inqilab','https://dailyinqilab.com'],['মানবজমিন','Manab Zamin','https://mzamin.com'],['জনকণ্ঠ','Janakantha','https://www.dailyjanakantha.com'],['নয়া দিগন্ত','Naya Diganta','https://www.dailynayadiganta.com'],['ভোরের কাগজ','Bhorer Kagoj','https://www.bhorerkagoj.com'],['আজকের পত্রিকা','Ajker Patrika','https://www.ajkerpatrika.com'],['সংবাদ','Sangbad','https://sangbad.net.bd'],['দেশ রূপান্তর','Desh Rupantor','https://www.deshrupantor.com']]],
+['💻','অনলাইন পোর্টাল','Online Portals',[['জাগো নিউজ','Jagonews24','https://www.jagonews24.com'],['বাংলানিউজ২৪','Banglanews24','https://www.banglanews24.com'],['ঢাকা পোস্ট','Dhaka Post','https://www.dhakapost.com'],['বিডিনিউজ২৪ বাংলা','bdnews24 Bangla','https://bangla.bdnews24.com'],['বিবিসি বাংলা','BBC Bangla','https://www.bbc.com/bengali']]],
+['🌐','ইংরেজি দৈনিক','English Dailies',[['দ্য ডেইলি স্টার','The Daily Star','https://www.thedailystar.net'],['দ্য বিজনেস স্ট্যান্ডার্ড','The Business Standard','https://www.tbsnews.net'],['ঢাকা ট্রিবিউন','Dhaka Tribune','https://www.dhakatribune.com'],['দ্য ফিন্যান্সিয়াল এক্সপ্রেস','The Financial Express','https://thefinancialexpress.com.bd'],['নিউ এজ','New Age','https://www.newagebd.net'],['ডেইলি সান','Daily Sun','https://www.daily-sun.com'],['প্রথম আলো ইংলিশ','Prothom Alo English','https://en.prothomalo.com'],['বিডিনিউজ২৪','bdnews24','https://bdnews24.com'],['দ্য ইন্ডিপেন্ডেন্ট','The Independent','https://www.theindependentbd.com'],['ডেইলি অবজারভার','Daily Observer','https://www.observerbd.com'],['ইত্তেফাক ইংলিশ','Daily Ittefaq (English)','https://en.ittefaq.com.bd'],['বাংলাদেশ পোস্ট','Bangladesh Post','https://bangladeshpost.net']]],
+['📺','টিভি ও সংবাদ সংস্থা','TV & News Agencies',[['সময় টিভি','Somoy TV','https://www.somoynews.tv'],['যমুনা টিভি','Jamuna TV','https://jamuna.tv'],['চ্যানেল আই','Channel i','https://www.channelionline.com'],['ইন্ডিপেন্ডেন্ট টিভি','Independent TV','https://www.itvbd.com'],['একাত্তর টিভি','Ekattor TV','https://ekattor.tv'],['ডিবিসি নিউজ','DBC News','https://www.dbcnews.tv'],['বিটিভি','BTV','https://btv.gov.bd'],['বাসস (BSS)','BSS','https://www.bssnews.net'],['ইউএনবি (UNB)','UNB','https://unb.com.bd']]]];
+var JC={bcs:['🎖','বিসিএস','BCS'],tax:['💰','কর অঞ্চল','Tax'],dc:['🏛','প্রশাসন/ডিসি','Admin'],police:['👮','পুলিশ','Police'],army:['🪖','সেনাবাহিনী','Army'],bank:['🏦','ব্যাংক','Bank'],lg:['🏙','স্থানীয় সরকার','Local Govt'],health:['🩺','স্বাস্থ্য','Health'],edu:['🎓','শিক্ষা','Education'],other:['📌','অন্যান্য','Other']};
+function link(c,t,u){var x=document.createElement('a');x.className=c;x.href=u;x.target='_blank';x.rel='noopener noreferrer';x.textContent=t;return x}
+function gurl(q){return 'https://www.google.com/search?q='+encodeURIComponent(q)}
+function searchBar(a){var w=h('div','sb'),inp=document.createElement('input');inp.type='search';inp.placeholder=L==='en'?'Search anything… (type or 🎤)':'যেকোনো বিষয় খুঁজুন… (লিখুন বা 🎤)';inp.value=sq;
+  function go(){var v=inp.value.trim();if(!v)return;sq=v;AI={q:'',en:'',bn:'',busy:false};tab='search';Q=null;render()}
+  inp.onkeydown=function(e){if(e.key==='Enter')go()};
+  var g=h('button','','🔍');g.onclick=go;var mic=h('button','mic','🎤');
+  mic.onclick=function(){var SR=window.SpeechRecognition||window.webkitSpeechRecognition;var msg=L==='en'?'Voice search is not available here – use your keyboard mic 🎤':'এখানে ভয়েস সার্চ চালু নেই – কিবোর্ডের 🎤 ব্যবহার করুন';if(!SR){toast(msg);return}
+    try{var r=new SR();r.lang=L==='en'?'en-US':'bn-BD';r.interimResults=false;mic.className='mic on';r.onresult=function(e){inp.value=e.results[0][0].transcript;go()};r.onerror=function(){mic.className='mic';toast(msg)};r.onend=function(){mic.className='mic'};r.start()}catch(x){toast(msg)}};
+  w.appendChild(inp);w.appendChild(mic);w.appendChild(g);a.appendChild(w)}
+async function askAI(){if(!sample){toast('Ask Claude needs the Claude viewer (sign in to claude.ai).');return}AI={q:sq,en:'',bn:'',busy:true};render();
+  try{var x=await sample.json('Answer this for a Bangladeshi job/BCS exam candidate: "'+sq+'". Be factual and well organised with numbered points, about 120 words. You have no live web access; if the topic may have changed recently, say so. Return ONLY JSON {"en":"","bn":""} giving the same answer in English and in Bangla.',{cache:false,modelTier:'complex'});AI={q:sq,en:x.en||'',bn:x.bn||'',busy:false}}catch(e){AI={q:sq,en:'Could not answer right now.',bn:'এখন উত্তর দেওয়া যায়নি।',busy:false}}render()}
+function rSearch(a){searchBar(a);dateRow(a);
+  if(!sq&&!sd){var c=h('div','card');c.appendChild(h('div','',L==='en'?'Search every edition and job circular, search Google, or ask Claude. Try:':'সব সংস্করণ ও চাকরির বিজ্ঞপ্তিতে খুঁজুন, গুগলে খুঁজুন, বা Claude-কে জিজ্ঞেস করুন। যেমন:'));var cr=h('div','chips');cr.style.paddingTop='8px';['গঙ্গা চুক্তি','Tarique Rahman','ডলার','LDC','ব্যাংক','বিসিএস'].forEach(function(t){var b=h('button','chip',t);b.onclick=function(){sq=t;render()};cr.appendChild(b)});c.appendChild(cr);a.appendChild(c);return}
+  var ql=(sq||'').toLowerCase(),hits=[];
+  ['daily','monthly','yearly'].forEach(function(m){keys(m).forEach(function(k){if(sd&&!(m==='daily'&&k===sd))return;var e=S[m][k];(e.sections||[]).forEach(function(s){(s.items||[]).forEach(function(it){var t=((it.en||'')+' '+(it.bn||'')+' '+(it.d_en||'')+' '+(it.d_bn||'')+' '+(it.src||'')).toLowerCase();if(t.indexOf(ql)>-1)hits.push({it:it,s:s,tag:lbl(m,k,'en')})})})})});
+  var jh=Object.keys(J).map(function(k){return J[k]}).filter(function(j){return ((j.org_bn||'')+' '+(j.org_en||'')).toLowerCase().indexOf(ql)>-1});
+  var act=h('div','card');act.appendChild(h('b','',(sq?'“'+sq+'”':'')+(sd?' 📅 '+sd:'')));var r=h('div','row');r.style.marginTop='8px';
+  if(sq){r.appendChild(link('btn o','🌐 Google',gurl(sq)));r.appendChild(link('btn o','📰 News',gurl(sq)+'&tbm=nws'))}var ak=h('button','btn','🤖 '+(L==='en'?'Ask Claude':'Claude-কে জিজ্ঞেস'));ak.onclick=askAI;if(sq)r.appendChild(ak);act.appendChild(r);a.appendChild(act);
+  if(AI.busy||AI.en||AI.bn){var ac=h('div','card');ac.appendChild(h('b','','🤖 Claude'));if(AI.busy)ac.appendChild(h('p','','…'));else{bi(ac,AI.en,AI.bn);ac.appendChild(h('div','src','AI answer from Claude’s knowledge – no live web, please verify'))}a.appendChild(ac)}
+  var hc=h('div','card');hc.appendChild(h('b','',(L==='en'?'Found in this app: ':'অ্যাপে পাওয়া গেছে: ')+N(hits.length)+(jh.length?' + '+N(jh.length)+' 💼':'')));
+  if(!hits.length&&!jh.length)hc.appendChild(h('p','',L==='en'?'Nothing in the editions yet – try Google or Ask Claude above.':'সংস্করণগুলোতে কিছু নেই – উপরে গুগল বা Claude ব্যবহার করুন।'));
+  hits.slice(0,sd&&!sq?120:40).forEach(function(x){point(hc,x.it,hc.querySelectorAll('.it').length,x.s,'s|'+x.tag+'|'+(x.it.en||'').slice(0,40));hc.lastChild.appendChild(h('span','src','🗓 '+x.tag))});a.appendChild(hc);
+  jh.forEach(function(j){jobCard(a,j)})}
+function dleft(j){if(!j.end)return 999;return Math.ceil((new Date(j.end+'T23:59:59')-new Date())/864e5)}
+function fd(d){if(!d)return '—';var p=d.split('-'),dt=new Date(+p[0],+p[1]-1,+p[2]);return dt.toLocaleDateString(L==='en'?'en-GB':'bn-BD',{day:'numeric',month:L==='en'?'short':'long',year:'numeric'})}
+function jobCard(par,j){var d=dleft(j),c=h('div','card job'),hd=h('div','jh'),t=h('div','');
+  t.appendChild(h('b','',(L==='en'?j.org_en:j.org_bn)||j.org_bn||j.org_en));if(L==='both'&&j.org_en){var s=h('div','',j.org_en);s.style.cssText='color:var(--mute);font-size:14px';t.appendChild(s)}hd.appendChild(t);
+  hd.appendChild(h('span','dl '+(d<0?'r':d<=7?'o':'g'),d<0?(L==='en'?'Closed':'শেষ'):d===0?(L==='en'?'Last day!':'আজই শেষ!'):d>=900?(L==='en'?'Open':'চলমান'):N(d)+(L==='en'?' days left':' দিন বাকি')));c.appendChild(hd);
+  var ds=h('div','ds');ds.appendChild(h('span','','📅 '+(L==='en'?'Start: ':'শুরু: ')+(j.start?fd(j.start):(L==='en'?'see circular':'বিজ্ঞপ্তিতে'))));ds.appendChild(h('span','','⏳ '+(L==='en'?'Last date: ':'শেষ তারিখ: ')+fd(j.end)));if(j.vac)ds.appendChild(h('span','','👥 '+N(j.vac)+(L==='en'?' posts':' পদ')));c.appendChild(ds);
+  if(j.note)c.appendChild(h('div','src',j.note));var r=h('div','row');r.style.alignItems='center';var k=JC[j.cat]||JC.other;if(isNew(j))r.appendChild(h('span','dl g','🆕 NEW'));r.appendChild(h('span','badge',k[0]+' '+(L==='en'?k[2]:k[1])));r.appendChild(link('ap'+(d<0?' off':''),d<0?'Circular ↗':(L==='en'?'Apply / Details ↗':'আবেদন / বিস্তারিত ↗'),j.link));c.appendChild(r);par.appendChild(c)}
+function lkey(j){return j.added||j.start||(j.end?new Date(new Date(j.end+'T00:00:00')-30*864e5).toISOString().slice(0,10):'')}
+function isNew(j){var k=lkey(j);if(!k)return false;var d=(new Date()-new Date(k+'T00:00:00'))/864e5;return d<=4&&dleft(j)>=0&&!!(j.added||j.start)}
+function jlist(){return Object.keys(J).map(function(k){return J[k]}).sort(function(x,y){var a=dleft(x),b=dleft(y);if((a<0)!==(b<0))return a<0?1:-1;if(jf==='latest'||jf==='open'&&false)return lkey(y)<lkey(x)?-1:lkey(y)>lkey(x)?1:0;return a<0?b-a:a-b})}
+function jobsPreview(a){var l=jlist().filter(function(j){return dleft(j)>=0}).slice(0,3);if(!l.length)return;var hd=h('h3','sh','💼 '+(L==='en'?'Job Circulars – closing soon':'চাকরির বিজ্ঞপ্তি – শিগগির শেষ'));var m=h('a','',L==='en'?'See all ›':'সব দেখুন ›');m.onclick=function(){goTab('jobs')};hd.appendChild(m);a.appendChild(hd);l.forEach(function(j){jobCard(a,j)})}
+function rJobs(a){var all=jlist(),open=all.filter(function(j){return dleft(j)>=0});
+  var hc=h('div','card hero');hc.appendChild(h('h2','','💼 '+(L==='en'?'Govt Job Circulars':'সরকারি চাকরির বিজ্ঞপ্তি')));hc.appendChild(h('p','',N(open.length)+(L==='en'?' open circulars':'টি চলমান বিজ্ঞপ্তি')+(JCHK?' • '+(L==='en'?'checked ':'আপডেট ')+fd(JCHK):'')));a.appendChild(hc);
+  var pc=h('div','card');pc.appendChild(h('b','',L==='en'?'Official apply portals':'আবেদনের অফিসিয়াল পোর্টাল'));var pl=h('div','pl');pl.style.marginTop='8px';[['BPSC','https://www.bpsc.gov.bd'],['Teletalk BPSC','https://bpsc.teletalk.com.bd'],['Teletalk','https://www.teletalk.com.bd'],['Bdjobs','https://www.bdjobs.com'],['Live list ↗','https://www.banglacyber.com/ongoing-all-government-job-circular/']].forEach(function(x){pl.appendChild(link('',x[0],x[1]))});pc.appendChild(pl);a.appendChild(pc);
+  var f=h('div','chips');[['latest',L==='en'?'🆕 Latest':'🆕 সর্বশেষ'],['open',L==='en'?'Open':'চলমান'],['soon',L==='en'?'Closing ≤7 days':'৭ দিনে শেষ'],['exp',L==='en'?'Closed':'শেষ'],['all',L==='en'?'All':'সব']].forEach(function(x){var b=h('button','chip'+(jf===x[0]?' on':''),x[1]);b.onclick=function(){jf=x[0];render()};f.appendChild(b)});a.appendChild(f);
+  var cf=h('div','chips');var b0=h('button','chip'+(jc==='all'?' on':''),L==='en'?'All types':'সব ধরন');b0.onclick=function(){jc='all';render()};cf.appendChild(b0);Object.keys(JC).forEach(function(k){if(!all.some(function(j){return j.cat===k}))return;var b=h('button','chip'+(jc===k?' on':''),JC[k][0]+' '+(L==='en'?JC[k][2]:JC[k][1]));b.onclick=function(){jc=k;render()};cf.appendChild(b)});a.appendChild(cf);
+  var l=all.filter(function(j){var d=dleft(j);return (jf==='all'||((jf==='open'||jf==='latest')&&d>=0)||(jf==='soon'&&d>=0&&d<=7)||(jf==='exp'&&d<0))&&(jc==='all'||j.cat===jc)});
+  if(!l.length){var e=h('div','card empty');e.appendChild(h('div','big','💼'));e.appendChild(h('p','',loaded?(L==='en'?'No circulars here.':'এখানে কোনো বিজ্ঞপ্তি নেই।'):'…'));a.appendChild(e)}
+  l.forEach(function(j){jobCard(a,j)});
+  var n=h('div','card');n.style.fontSize='13.5px';n.style.color='var(--mute)';n.textContent=L==='en'?'Dates come from published circulars and job lists; always confirm the start/end date and eligibility on the official circular before paying any fee. New circulars are added when you ask Claude to update jobs — this page cannot watch the web by itself.':'তারিখগুলো প্রকাশিত বিজ্ঞপ্তি ও চাকরির তালিকা থেকে নেওয়া; ফি দেওয়ার আগে অফিসিয়াল বিজ্ঞপ্তিতে শুরু/শেষ তারিখ ও যোগ্যতা মিলিয়ে নিন। নতুন বিজ্ঞপ্তি তখনই যোগ হয় যখন আপনি Claude-কে জব আপডেট করতে বলেন — এই পেজ নিজে থেকে ওয়েব দেখতে পারে না।';a.appendChild(n)}
+function rNews(a){var c0=h('div','card hero');c0.appendChild(h('h2','','📰 '+(L==='en'?'Newspapers':'সংবাদপত্র')));c0.appendChild(h('p','',L==='en'?'Tap a paper to open its official site in a new tab.':'পত্রিকায় ট্যাপ করলে অফিসিয়াল সাইট নতুন ট্যাবে খুলবে।'));a.appendChild(c0);
+  NEWS.forEach(function(g){var c=h('div','card');c.appendChild(h('b','',g[0]+' '+(L==='en'?g[2]:g[1])));g[3].forEach(function(p){var x=link('nl',L==='en'?p[1]:p[0],p[2]);x.textContent='';x.appendChild(document.createTextNode(L==='en'?p[1]:p[0]));x.appendChild(h('span','',L==='both'?p[1]+' ↗':'↗'));c.appendChild(x)});a.appendChild(c)})}
+function rMore(a){a.appendChild(h('h3','sh','☰ '+(L==='en'?'More':'আরও')));var g=h('div','grid');[['intl','🌍','বিশ্ব খবর','World news'],['monthly','🗓','মাসিক','Monthly'],['yearly','📅','বার্ষিক','Yearly'],['news','📰','সংবাদপত্র','Newspapers'],['search','🔍','সার্চ','Search'],['saved','⭐','সংরক্ষিত','Saved'],['quiz','🎯','কুইজ','Quiz'],['admin','⚙️','অ্যাডমিন','Admin']].forEach(function(t){var x=h('div','tile');x.appendChild(h('i','',t[1]));x.appendChild(document.createTextNode(L==='en'?t[3]:t[2]));x.onclick=function(){t[0]==='intl'?goTab('daily','intl'):goTab(t[0])};g.appendChild(x)});a.appendChild(g)}
+
+function calendar(a){if(!calOpen){var cb=h('button','chip','📅 '+(L==='en'?'Calendar':'ক্যালেন্ডার')+' ▾');cb.style.marginBottom='8px';cb.onclick=function(){calOpen=true;render()};a.appendChild(cb);return}var base=calD||(C.daily?new Date(C.daily+'T00:00:00'):new Date());calD=new Date(base.getFullYear(),base.getMonth(),1);
+  var c=h('div','card'),hd=h('div','jh');hd.style.alignItems='center';var pv=h('button','chip','‹');pv.onclick=function(){calD=new Date(calD.getFullYear(),calD.getMonth()-1,1);render()};var nx=h('button','chip','›');nx.onclick=function(){calD=new Date(calD.getFullYear(),calD.getMonth()+1,1);render()};
+  hd.appendChild(pv);hd.appendChild(h('b','','📅 '+calD.toLocaleDateString(L==='en'?'en-GB':'bn-BD',{month:'long',year:'numeric'})));hd.appendChild(nx);c.appendChild(hd);
+  var g=h('div','cal');['S','M','T','W','T','F','S'].forEach(function(x){g.appendChild(h('span','cd',x))});
+  var first=calD.getDay(),dim=new Date(calD.getFullYear(),calD.getMonth()+1,0).getDate();for(var i=0;i<first;i++)g.appendChild(h('span','',''));
+  for(var d=1;d<=dim;d++){(function(d){var id=calD.getFullYear()+'-'+pad(calD.getMonth()+1)+'-'+pad(d),has=!!S.daily[id];var b=h('button','cb'+(has?' has':'')+(id===C.daily?' sel':''),L==='bn'?bnN(d):String(d));b.disabled=!has;b.onclick=function(){C.daily=id;cat='all';render()};g.appendChild(b)})(d)}
+  c.appendChild(g);c.appendChild(h('div','src',L==='en'?'Green days have a saved edition':'সবুজ তারিখে সংরক্ষিত সংস্করণ আছে'));var hb=h('button','chip',L==='en'?'Hide calendar ▴':'ক্যালেন্ডার বন্ধ ▴');hb.style.marginTop='8px';hb.onclick=function(){calOpen=false;render()};c.appendChild(hb);a.appendChild(c)}
+function dateRow(a){var r=h('div','row');r.style.cssText='align-items:center;margin:-4px 0 10px';r.appendChild(h('span','','📅'));var d=document.createElement('input');d.type='date';d.value=sd;d.style.cssText='border:1.5px solid var(--line);border-radius:10px;padding:6px 8px;font:inherit;background:#fff';d.onchange=function(){sd=d.value;render()};r.appendChild(d);if(sd){var x=h('button','chip','✕');x.onclick=function(){sd='';render()};r.appendChild(x)}a.appendChild(r)}
+function progressCard(a){var c=h('div','card');c.appendChild(h('b','','📈 '+(L==='en'?'My progress':'আমার অগ্রগতি')));
+  if(!HI.length){c.appendChild(h('p','',L==='en'?'Finish a quiz to see your results here.':'কুইজ শেষ করলে ফলাফল এখানে দেখা যাবে।'));a.appendChild(c);return}
+  var sc=0,tt=0;HI.forEach(function(x){sc+=x.sc;tt+=x.tot});c.appendChild(h('div','',N(HI.length)+(L==='en'?' quizzes • average ':' টি কুইজ • গড় ')+N(Math.round(sc*100/tt))+'%'));
+  HI.slice(-5).reverse().forEach(function(x){var r=h('div','lrow');r.style.cursor='default';r.appendChild(h('span','',new Date(x.t).toLocaleDateString(L==='en'?'en-GB':'bn-BD',{day:'numeric',month:'short'})+' • '+x.scope));r.appendChild(h('b','',N(x.sc)+'/'+N(x.tot)));c.appendChild(r)});
+  c.appendChild(h('div','src','❌ '+N(WR.length)+(L==='en'?' in wrong-answer notebook':'টি ভুলের খাতায়')));a.appendChild(c)}
+function saveRes(q){var sc=0;q.list.forEach(function(x,i){var ok=q.pick[i]===x.q.ans,k=x.q.q_en;if(ok)sc++;if(!ok){if(!WR.some(function(w){return w.q_en===k}))WR.push(x.q)}else if(q.scope==='wrong'){WR=WR.filter(function(w){return w.q_en!==k})}});HI.push({t:Date.now(),scope:q.scope,sc:sc,tot:q.list.length});HI=HI.slice(-100);WR=WR.slice(-150);ls('ca4-hist',JSON.stringify(HI));ls('ca4-wr',JSON.stringify(WR))}
+function inMB(q){return MB.some(function(m){return m.q_en===q.q_en})}
+function toggleMB(q){if(inMB(q))MB=MB.filter(function(m){return m.q_en!==q.q_en});else MB.push(q);ls('ca4-mb',JSON.stringify(MB))}
+
+function digestCard(a){var dd=D[dsel],c=h('div','card hero');c.appendChild(h('h2','','📰 '+(L==='en'?'News Today':'আজকের পত্রিকা')));
+  if(!dd){c.appendChild(h('p','',L==='en'?'No newspaper digest yet.':'এখনো কোনো পত্রিকা-ডাইজেস্ট নেই।'));a.appendChild(c);return}
+  var tp=dd.topics||[];c.appendChild(h('p','',lb2('daily',dd.date)+' • '+N(tp.length)+(L==='en'?' key topics • ':' গুরুত্বপূর্ণ বিষয় • ')+N((dd.mcqs||[]).length)+' MCQ'));a.appendChild(c);
+  var ch=h('div','chips');['all'].concat(Object.keys(CAT).filter(function(k){return tp.some(function(t){return t.cat===k})})).forEach(function(k){var b=h('button','chip'+(dg===k?' on':''),k==='all'?(L==='en'?'All':'সব'):CAT[k][0]+' '+(L==='en'?CAT[k][1]:CAT[k][2]));b.onclick=function(){dg=k;render()};ch.appendChild(b)});a.appendChild(ch);
+  var lc=h('div','card');tp.filter(function(t){return dg==='all'||t.cat===dg}).forEach(function(t,i){var d=h('div','it'),r=h('div','pt');r.style.setProperty('--cc',(CAT[t.cat]||[])[3]||'#0a7556');r.appendChild(h('div','n',N(i+1)));var w=bi(r,t.title_en,t.title_bn);if(t.sum_bn&&L!=='en')w.appendChild(h('div','b',t.sum_bn));w.appendChild(h('span','src','📰 '+t.src+' • '+t.date));if(t.url)w.appendChild(link('src','🔗 '+(L==='en'?'Source page':'সূত্র পাতা'),t.url));d.appendChild(r);lc.appendChild(d)});a.appendChild(lc);
+  var n=pool('digest').length,b=h('button','btn',(L==='en'?'🎯 Newspaper quiz (':'🎯 পত্রিকার কুইজ (')+N(n)+' MCQ)');b.style.cssText='width:100%;margin-bottom:6px';b.disabled=!n;b.onclick=function(){startQuiz('digest',0)};a.appendChild(b);a.appendChild(h('div','src',L==='en'?'Each question names its newspaper, date and source link.':'প্রতিটি প্রশ্নে পত্রিকার নাম, তারিখ ও সূত্র লিংক আছে।'));a.appendChild(h('div','',''))}
+function rAdmin(a){var c=h('div','card');c.appendChild(h('h3','','⚙️ Admin'));
+  var pts=0,mq=0,nE=0;['daily','monthly','yearly'].forEach(function(m){keys(m).forEach(function(k){nE++;pts+=count(S[m][k]);mq+=(S[m][k].mcqs||[]).length})});
+  var pm=0;Object.keys(P).forEach(function(k){pm+=(P[k].mcqs||[]).length});var dm=0,dt=0;Object.keys(D).forEach(function(k){dm+=(D[k].mcqs||[]).length;dt+=(D[k].topics||[]).length});
+  [['Editions saved',nE],['News points',pts],['Newspaper topics',dt],['MCQs – editions',mq],['MCQs – newspaper digest',dm],['MCQs – job prep',pm],['Job circulars',Object.keys(J).length]].forEach(function(x){var r=h('div','lrow');r.style.cursor='default';r.appendChild(h('span','',x[0]));r.appendChild(h('b','',x[1]));c.appendChild(r)});
+  c.appendChild(h('div','src','Latest daily edition: '+(keys('daily')[0]||'—')+' • Latest digest: '+(Object.keys(D).sort().reverse()[0]||'—')));a.appendChild(c);
+  var ac=h('div','card');ac.appendChild(h('b','','🤖 AI (optional)'));var st=h('p','',sample?'Claude helper is available in this viewer. Nothing else depends on it.':'No AI helper here. All saved news, MCQs, jobs and archives still work.');ac.appendChild(st);var tb=h('button','btn o','Test AI now');tb.onclick=async function(){if(!sample){st.textContent='✖ No AI helper in this view – the app keeps working without it.';return}tb.disabled=true;tb.textContent='…';try{var x=await sample.json('Return ONLY JSON {"ok":true}',{cache:false});st.textContent=x&&x.ok?'✔ AI responded.':'AI replied unexpectedly.'}catch(e){st.textContent='✖ AI unavailable or limit reached – the app keeps working without it.'}tb.disabled=false;tb.textContent='Test AI now'};ac.appendChild(tb);var at=h('button','btn o',(ls('ca-auto')==='1'?'AI auto-draft when no edition today: ON':'AI auto-draft when no edition today: OFF'));at.style.marginLeft='8px';at.onclick=function(){ls('ca-auto',ls('ca-auto')==='1'?'0':'1');render()};ac.appendChild(at);ac.appendChild(h('div','src','AI drafts have no live web access and can be out of date, so they are OFF by default.'));a.appendChild(ac);
+  var bc=h('div','card');bc.appendChild(h('b','','💾 Backup & Import'));bc.appendChild(h('p','','Export copies every saved edition, digest and job-prep set as JSON (keep it somewhere safe). Import accepts that backup or the file produced by the collector kit (out/app-import.json).'));
+  var ta=document.createElement('textarea');ta.style.cssText='width:100%;height:120px;border:1.5px solid var(--line);border-radius:10px;padding:8px;font:12px monospace';ta.placeholder='Paste JSON here to import…';bc.appendChild(ta);var rw=h('div','row');rw.style.marginTop='8px';
+  var ex=h('button','btn o','Export to box');ex.onclick=function(){var o=function(x){return Object.keys(x).map(function(k){return x[k]})};ta.value=JSON.stringify({editions:o(S.daily),months:o(S.monthly),years:o(S.yearly),digest:o(D),prep:o(P)});ta.select()};
+  var im=h('button','btn','Import');im.onclick=async function(){if(!db){toast('Database not available.');return}var j;try{j=JSON.parse(ta.value)}catch(e){toast('That is not valid JSON.');return}var n=0;try{var map={editions:['editions','date'],months:['months','date'],years:['years','date'],digest:['digest','date'],prep:['prep','id']};for(var k in map){var arr=j[k]||[];for(var i=0;i<arr.length;i++){var v=arr[i];if(v&&v[map[k][1]]){await db.doc(map[k][0]+'/'+v[map[k][1]]).set(v);n++}}}toast('Imported '+n+' documents.')}catch(e){toast('Import failed after '+n+' documents.')}};
+  rw.appendChild(ex);rw.appendChild(im);bc.appendChild(rw);a.appendChild(bc);
+  var nc=h('div','card');nc.style.fontSize='14px';nc.textContent='RSS collection, multi-provider AI and scheduling run outside this page (see the collector kit). This page cannot fetch RSS or keep secret API keys. Do not share this app’s link if you want Admin to stay private.';a.appendChild(nc)}
+
+function ago(iso){if(!iso)return '';var m=Math.round((new Date()-new Date(iso))/6e4);if(m<1)return L==='en'?'just now':'এইমাত্র';if(m<60)return N(m)+(L==='en'?' min ago':' মিনিট আগে');var h2=Math.round(m/60);if(h2<48)return N(h2)+(L==='en'?' hr ago':' ঘণ্টা আগে');return N(Math.round(h2/24))+(L==='en'?' days ago':' দিন আগে')}
+function tickerCard(e,id){var c=h('div','tk'),up='';
+  var ks=keys('daily'),news=[];ks.slice(0,3).forEach(function(k){var ed=S.daily[k];if(ed.updatedAt&&ed.updatedAt>up)up=ed.updatedAt;(ed.sections||[]).forEach(function(sc){(sc.items||[]).forEach(function(it){if(news.length<14)news.push({t:L==='en'?(it.en||it.bn):(it.bn||it.en),d:k})})})});
+  var dg=Object.keys(D).sort().reverse()[0];if(dg&&D[dg].updatedAt&&D[dg].updatedAt>up)up=D[dg].updatedAt;
+  var jobs=jlist().filter(function(j){return dleft(j)>=0}).sort(function(x,y){return lkey(y)<lkey(x)?-1:1}).slice(0,10);if(JCHK&&JCHK>up)up=JCHK;
+  var lv=h('div','live');var l1=h('span','');l1.appendChild(h('span','dot'));l1.appendChild(document.createTextNode(L==='en'?'LIVE UPDATES':'লাইভ আপডেট'));lv.appendChild(l1);lv.appendChild(h('small','',(L==='en'?'Data updated ':'ডেটা আপডেট ')+(up?ago(up):'—')));c.appendChild(lv);
+  function line(label,items,cls,tapTab,tapCat){var m=h('div','mq '+cls),sp=h('span','in');m.appendChild(h('b','',label));
+    if(!items.length)sp.appendChild(document.createTextNode(loaded?'—':'…'));items.forEach(function(x,i){if(i)sp.appendChild(document.createTextNode('   •   '));sp.appendChild(document.createTextNode(x))});sp.onclick=function(){goTab(tapTab,tapCat)};m.appendChild(sp);return m}
+  c.appendChild(line(L==='en'?'NEWS':'খবর',news.map(function(n){return n.t}),'n','daily'));var wl=[];ks.slice(0,4).forEach(function(k){(S.daily[k].sections||[]).forEach(function(sc){if(sc.cat==='intl')(sc.items||[]).forEach(function(it){if(wl.length<12)wl.push(L==='en'?(it.en||it.bn):(it.bn||it.en))})})});c.appendChild(line(L==='en'?'WORLD':'বিশ্ব',wl,'n','daily','intl'));
+  c.appendChild(line(L==='en'?'JOBS':'চাকরি',jobs.map(function(j){return (isNew(j)?'🆕 ':'')+((L==='en'?j.org_en:j.org_bn)||j.org_bn||j.org_en)+(j.vac?' ('+N(j.vac)+(L==='en'?' posts':' পদ')+')':'')+' – '+(L==='en'?'last date ':'শেষ ')+fd(j.end)}),'j','jobs'));
+  var r=h('div','row');r.style.marginTop='10px';var b1=h('button','btn w',L==='en'?'📖 Read today':'📖 আজকের খবর');b1.onclick=function(){goTab('daily')};var b2=h('button','btn w',L==='en'?'💼 Latest jobs':'💼 নতুন চাকরি');b2.onclick=function(){goTab('jobs')};var b3=h('button','btn w','🎯 '+(L==='en'?'Quiz':'কুইজ'));b3.onclick=function(){goTab('quiz')};r.appendChild(b1);r.appendChild(b2);r.appendChild(b3);c.appendChild(r);
+  c.appendChild(h('small','',(L==='en'?'Shows the newest items saved in the app; new items appear here the moment they are published to it.':'অ্যাপে যে নতুন তথ্য সংরক্ষিত হয়, সেগুলোই এখানে দেখায়; প্রকাশ হওয়া মাত্র এখানে আসে।')));c.lastChild.style.cssText='display:block;margin-top:8px;opacity:.85;font-size:12px';return c}
+
+function worldFeed(a){var h0=h('div','card hero');h0.appendChild(h('h2','','🌍 '+(L==='en'?'World news':'বিশ্ব খবর')));h0.appendChild(h('p','',L==='en'?'International news from every saved daily edition, newest first.':'সংরক্ষিত সব দৈনিক সংস্করণের আন্তর্জাতিক খবর, নতুন আগে।'));a.appendChild(h0);var n=0;
+  keys('daily').forEach(function(k){(S.daily[k].sections||[]).forEach(function(sc,si){if(sc.cat!=='intl'||!(sc.items||[]).length)return;n+=sc.items.length;var c=h('div','card sec');c.style.setProperty('--cc',cc(sc));var hh=h('h4','','🌍 '+lb2('daily',k));hh.appendChild(h('span','',N(sc.items.length)));c.appendChild(hh);sc.items.forEach(function(it,i){point(c,it,i,sc,'daily|'+k+'|'+si+'|'+i)});a.appendChild(c)})});
+  if(!n){var em=h('div','card empty');em.appendChild(h('div','big','🌍'));em.appendChild(h('p','',L==='en'?'No world news saved yet.':'এখনো বিশ্ব খবর সংরক্ষিত নেই।'));a.appendChild(em)}}
+function navOf(t){return {monthly:'more',yearly:'more',saved:'more',news:'more',search:'more',admin:'more'}[t]||t}
+function render(){var a=$('#app');a.textContent='';document.querySelectorAll('nav button').forEach(function(b){b.className=b.dataset.t===navOf(tab)?'on':''});
+  var NB={home:'হোম',daily:'দৈনিক',jobs:'চাকরি',quiz:'কুইজ',more:'আরও'};document.querySelectorAll('nav button').forEach(function(b){b.lastChild.textContent=L==='en'?{home:'Home',daily:'Daily',jobs:'Jobs',quiz:'Quiz',more:'More'}[b.dataset.t]:NB[b.dataset.t]});
+  if(tab==='home')rHome(a);else if(tab==='saved')rSaved(a);else if(tab==='quiz')rQuiz(a);else if(tab==='search')rSearch(a);else if(tab==='jobs')rJobs(a);else if(tab==='news')rNews(a);else if(tab==='more')rMore(a);else if(tab==='admin')rAdmin(a);else rRead(a,tab);window.scrollTo(0,0)}
+async function refresh(auto){
+  if(window.StaticDB&&!auto){if(busy)return;busy=true;$('#ref').textContent='⏳';try{await window.StaticDB.reloadAll();lastSync=new Date();toast((L==='en'?'Updated at ':'আপডেট হয়েছে ')+lastSync.toLocaleTimeString(L==='en'?'en-GB':'bn-BD',{hour:'2-digit',minute:'2-digit'}))}catch(e){toast(L==='en'?'Could not reach the update files – showing saved data.':'আপডেট ফাইল পাওয়া যায়নি – সংরক্ষিত তথ্য দেখানো হচ্ছে।')}busy=false;$('#ref').textContent='↻';render();return}
+  if(!auto&&!window.StaticDB){lastSync=new Date();render();toast(L==='en'?'Synced with the app database. New news appears here only when it is published to it – use the hosted live version for hourly automatic updates.':'অ্যাপের ডেটাবেসের সঙ্গে সিঙ্ক হয়েছে। নতুন খবর প্রকাশ হলেই এখানে আসে – প্রতি ঘণ্টার অটো-আপডেটের জন্য হোস্টেড লাইভ ভার্সন ব্যবহার করুন।');return}
+  var m=(!auto&&(tab==='monthly'||tab==='yearly'))?tab:'daily';if(busy)return;var id=nowId(m);
+  if(S[m][id]){C[m]=id;goTab(m);toast(L==='en'?'Already up to date':'আগে থেকেই হালনাগাদ');return}
+  if(!sample||!db){toast('Refresh needs the Claude viewer (sign in to claude.ai).');return}
+  busy=true;$('#ref').textContent='⏳';
+  var sc=m==='daily'?'the day '+id:m==='monthly'?'the month '+id+' (so far)':'the year '+id+' (so far)';
+  var pr='You are the editor of a bilingual (English + Bangla) current affairs book like the popular Bangladeshi exam guides for BCS, bank and job candidates. Write the '+m+' edition for '+scope(sc)+'. Cover Bangladesh in depth plus the world. Never invent links or URLs. Use only events you are confident about; hedge with "reported" if unsure. Return ONLY JSON: {"date":"'+id+'","source":"ai","title_en":"","title_bn":"","top":[{"en":"","bn":""}],"sections":[{"cat":"bd|pol|eco|intl|sci|sport|env|days|edu","title_en":"","title_bn":"","items":[{"src":"outlet name only if sure, else empty","en":"fact with date and names","bn":"same in Bangla","d_en":"2-3 sentence background","d_bn":"same in Bangla"}]}],"mcqs":[{"q_en":"","q_bn":"","opts_en":["","","",""],"opts_bn":["","","",""],"ans":0,"exp_en":"","exp_bn":""}]}. 4 top headlines, 7 sections with 5-6 items each, then 15 MCQs strictly from the items, answers spread over 0-3.';
+  try{var x=await sample.json(pr,{cache:false,modelTier:'complex'});if(!x||!x.sections||!x.mcqs)throw 0;x.date=id;x.source='ai';await db.doc(COL[m]+'/'+id).set(x);S[m][id]=x;C[m]=id;if(auto){if(!Q)render();toast(L==='en'?'Today’s new edition was created automatically':'আজকের নতুন সংস্করণ নিজে থেকেই তৈরি হয়েছে')}else{goTab(m);toast(L==='en'?'Ready!':'তৈরি হয়েছে!')}}catch(e){if(!auto)toast('Could not create it now. Try again shortly.')}
+  busy=false;$('#ref').textContent='↻'}
+function scope(s){return s}
+function setLang(l){L=l;ls('ca3-l',l);['en','bn','both'].forEach(function(x){$('#l-'+x).className=x===l?'on':''});render()}
+$('#l-en').onclick=function(){setLang('en')};$('#l-bn').onclick=function(){setLang('bn')};$('#l-both').onclick=function(){setLang('both')};$('#ref').onclick=refresh;$('#srch').onclick=function(){goTab('search')};
+document.querySelectorAll('nav button').forEach(function(b){b.onclick=function(){goTab(b.dataset.t)}});
+window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();defer=e;$('#inst').style.display='inline-block'});$('#inst').onclick=function(){if(defer){defer.prompt();defer=null}};
+try{BM=JSON.parse(ls('ca3-bm')||'{}')||{}}catch(e){BM={}}try{HI=JSON.parse(ls('ca4-hist')||'[]')||[];WR=JSON.parse(ls('ca4-wr')||'[]')||[];MB=JSON.parse(ls('ca4-mb')||'[]')||[]}catch(e){}var sl=ls('ca3-l');if(sl)setLang(sl);else render();
+setInterval(function(){if(tab==='home'&&!Q)render()},30*60*1000);
+var timer=setTimeout(function(){loaded=true;render()},10000);
+(async function(){
+  try{sample=await claude.use('sample')}catch(e){}try{db=await claude.use('db')}catch(e){}
+  if(!db){clearTimeout(timer);loaded=true;render();return}
+  db.collection('jobs').onSnapshot(function(sn){J={};sn.docs.forEach(function(d){var v=d.data();if(!v)return;(v.items||[]).forEach(function(j){J[j.id]=j});if(v.checked)JCHK=v.checked});if(!Q&&tab!=='search')render()});
+  db.collection('digest').onSnapshot(function(sn){D={};sn.docs.forEach(function(d){var v=d.data();if(v&&v.date)D[v.date]=v});var ks=Object.keys(D).sort().reverse();if(!dsel||!D[dsel])dsel=ks[0]||null;if(!Q&&tab!=='search')render()});
+  db.collection('prep').onSnapshot(function(sn){P={};sn.docs.forEach(function(d){var v=d.data();if(v&&v.id)P[v.id]=v});if(!Q&&tab!=='search')render()});
+  ['daily','monthly','yearly'].forEach(function(m){var first=true;db.collection(COL[m]).onSnapshot(function(snap){clearTimeout(timer);S[m]={};snap.docs.forEach(function(d){var v=d.data();if(v&&v.date)S[m][v.date]=v});var ks=keys(m);if(first||!S[m][C[m]])C[m]=ks[0]||null;first=false;loaded=true;if(!Q)render();if(m==='daily'&&!autoDone&&sample&&ls('ca-auto')==='1'&&!S.daily[nowId('daily')]){autoDone=true;refresh(true)}},function(){clearTimeout(timer);loaded=true;render()})})
+})();
+})();
+</script>
+</body>
+</html>
