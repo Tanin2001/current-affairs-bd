@@ -1,15 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T12:20:46Z",
+  "updatedAt": "2026-12-14T12:24:21Z",
   "note": "The 2026 public archive is reconstructed from Bangladesh Parliament Library e-Clipping: 356 linked headlines across 12 months and daily entries for 22 clipping dates, plus 6 researched key-date snapshots. Monthly archives use a phone-friendly selection of up to 30 linked clippings per month; this is not a full-text export of every original Claude Artifact record or every newspaper clipping. The live collector imports publisher RSS headlines and checks the official Teletalk jobs page every 30 minutes.",
   "editions": [
     {
       "date": "2026-12-14",
       "source": "researched",
-      "updatedAt": "2026-12-14T12:20:31Z",
+      "updatedAt": "2026-12-14T12:23:48Z",
       "title_en": "Daily Current Affairs — 14 December 2026",
       "title_bn": "দৈনিক কারেন্ট অ্যাফেয়ার্স — ১৪ ডিসেম্বর ২০২৬",
       "top": [
+        {
+          "en": "Original Bangla headline: দেওয়ানগঞ্জের খেজুরবাগানে কমেছে গাছ, ঐতিহ্য হারানোর শঙ্কা বাড়ছে",
+          "bn": "দেওয়ানগঞ্জের খেজুরবাগানে কমেছে গাছ, ঐতিহ্য হারানোর শঙ্কা বাড়ছে"
+        },
         {
           "en": "Original Bangla headline: ককটেল বিস্ফোরণ মামলায় ৩ দিনের রিমান্ডে শেখ হাসিনার সাবেক গাড়িচালক",
           "bn": "ককটেল বিস্ফোরণ মামলায় ৩ দিনের রিমান্ডে শেখ হাসিনার সাবেক গাড়িচালক"
@@ -21,10 +25,6 @@
         {
           "en": "Original Bangla headline: গৃহকর্মী নির্যাতন মামলা থেকে অব্যাহতি পেলেন বিমানের সাবেক এমডি",
           "bn": "গৃহকর্মী নির্যাতন মামলা থেকে অব্যাহতি পেলেন বিমানের সাবেক এমডি"
-        },
-        {
-          "en": "Original Bangla headline: মুখ থুবড়ে পড়েছে সালমানের সিনেমা, শ্রদ্ধার আয় ৭০ কোটি",
-          "bn": "মুখ থুবড়ে পড়েছে সালমানের সিনেমা, শ্রদ্ধার আয় ৭০ কোটি"
         }
       ],
       "sections": [
@@ -3075,6 +3075,18 @@
               "language": "bn",
               "publishedAt": "2026-12-14T11:44:26Z",
               "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1190285",
+              "en": "Original Bangla headline: দেওয়ানগঞ্জের খেজুরবাগানে কমেছে গাছ, ঐতিহ্য হারানোর শঙ্কা বাড়ছে",
+              "bn": "দেওয়ানগঞ্জের খেজুরবাগানে কমেছে গাছ, ঐতিহ্য হারানোর শঙ্কা বাড়ছে",
+              "d_en": "Original Bengali-source description: শীতের সকালে টাটকা খেজুরের রসের টানে ৪৫ কিলোমিটার পথ পাড়ি দিয়েও মানুষ ছুটে আসছেন জামালপুরের দেওয়ানগঞ্জের একটি খেজুরবাগানে...",
+              "d_bn": "শীতের সকালে টাটকা খেজুরের রসের টানে ৪৫ কিলোমিটার পথ পাড়ি দিয়েও মানুষ ছুটে আসছেন জামালপুরের দেওয়ানগঞ্জের একটি খেজুরবাগানে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T12:22:05Z",
+              "date": "2026-12-14"
             }
           ]
         },
@@ -4154,6 +4166,18 @@
               "feed": "rss",
               "language": "bn",
               "publishedAt": "2026-12-14T11:48:50Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "UN News",
+              "url": "https://news.un.org/feed/view/en/story/2026/12/1168995",
+              "en": "Serbia: UN official calls for investigation after deadly blast",
+              "bn": "মূল ইংরেজি শিরোনাম: Serbia: UN official calls for investigation after deadly blast",
+              "d_en": "Senior United Nations officials have expressed solidarity with Serbia in the wake of the deadly blast at a military explosives factory near the capital, Belgrade, this past weekend, offering emergency assistance and calling for a prompt investigation.",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: Senior United Nations officials have expressed solidarity with Serbia in the wake of the deadly blast at a military explosives factory near the capital, Belgrade, this past weekend, offering emergency assistance and calling for a prompt investigation.",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T12:00:00Z",
               "date": "2026-12-14"
             }
           ]
@@ -13680,7 +13704,7 @@
     {
       "date": "2026-12",
       "source": "researched-archive",
-      "updatedAt": "2026-12-14T12:20:31Z",
+      "updatedAt": "2026-12-14T12:23:48Z",
       "title_en": "December 2026 — Monthly Affairs",
       "title_bn": "মাসিক কারেন্ট অ্যাফেয়ার্স — ডিসেম্বর ২০২৬",
       "top": [
@@ -16762,6 +16786,18 @@
               "language": "bn",
               "publishedAt": "2026-12-14T11:44:26Z",
               "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1190285",
+              "en": "Original Bangla headline: দেওয়ানগঞ্জের খেজুরবাগানে কমেছে গাছ, ঐতিহ্য হারানোর শঙ্কা বাড়ছে",
+              "bn": "দেওয়ানগঞ্জের খেজুরবাগানে কমেছে গাছ, ঐতিহ্য হারানোর শঙ্কা বাড়ছে",
+              "d_en": "Original Bengali-source description: শীতের সকালে টাটকা খেজুরের রসের টানে ৪৫ কিলোমিটার পথ পাড়ি দিয়েও মানুষ ছুটে আসছেন জামালপুরের দেওয়ানগঞ্জের একটি খেজুরবাগানে...",
+              "d_bn": "শীতের সকালে টাটকা খেজুরের রসের টানে ৪৫ কিলোমিটার পথ পাড়ি দিয়েও মানুষ ছুটে আসছেন জামালপুরের দেওয়ানগঞ্জের একটি খেজুরবাগানে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T12:22:05Z",
+              "date": "2026-12-14"
             }
           ]
         },
@@ -17720,6 +17756,18 @@
               "feed": "rss",
               "language": "bn",
               "publishedAt": "2026-12-14T11:48:50Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "UN News",
+              "url": "https://news.un.org/feed/view/en/story/2026/12/1168995",
+              "en": "Serbia: UN official calls for investigation after deadly blast",
+              "bn": "মূল ইংরেজি শিরোনাম: Serbia: UN official calls for investigation after deadly blast",
+              "d_en": "Senior United Nations officials have expressed solidarity with Serbia in the wake of the deadly blast at a military explosives factory near the capital, Belgrade, this past weekend, offering emergency assistance and calling for a prompt investigation.",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: Senior United Nations officials have expressed solidarity with Serbia in the wake of the deadly blast at a military explosives factory near the capital, Belgrade, this past weekend, offering emergency assistance and calling for a prompt investigation.",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T12:00:00Z",
               "date": "2026-12-14"
             }
           ]
@@ -22971,7 +23019,7 @@
     {
       "date": "2026",
       "source": "researched-archive",
-      "updatedAt": "2026-12-14T12:20:31Z",
+      "updatedAt": "2026-12-14T12:23:48Z",
       "title_en": "Yearly Current Affairs — 2026",
       "title_bn": "বার্ষিক কারেন্ট অ্যাফেয়ার্স — ২০২৬",
       "top": [
@@ -26501,6 +26549,18 @@
               "language": "bn",
               "publishedAt": "2026-12-14T11:44:26Z",
               "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1190285",
+              "en": "Original Bangla headline: দেওয়ানগঞ্জের খেজুরবাগানে কমেছে গাছ, ঐতিহ্য হারানোর শঙ্কা বাড়ছে",
+              "bn": "দেওয়ানগঞ্জের খেজুরবাগানে কমেছে গাছ, ঐতিহ্য হারানোর শঙ্কা বাড়ছে",
+              "d_en": "Original Bengali-source description: শীতের সকালে টাটকা খেজুরের রসের টানে ৪৫ কিলোমিটার পথ পাড়ি দিয়েও মানুষ ছুটে আসছেন জামালপুরের দেওয়ানগঞ্জের একটি খেজুরবাগানে...",
+              "d_bn": "শীতের সকালে টাটকা খেজুরের রসের টানে ৪৫ কিলোমিটার পথ পাড়ি দিয়েও মানুষ ছুটে আসছেন জামালপুরের দেওয়ানগঞ্জের একটি খেজুরবাগানে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T12:22:05Z",
+              "date": "2026-12-14"
             }
           ]
         },
@@ -28035,6 +28095,18 @@
               "feed": "rss",
               "language": "bn",
               "publishedAt": "2026-12-14T11:48:50Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "UN News",
+              "url": "https://news.un.org/feed/view/en/story/2026/12/1168995",
+              "en": "Serbia: UN official calls for investigation after deadly blast",
+              "bn": "মূল ইংরেজি শিরোনাম: Serbia: UN official calls for investigation after deadly blast",
+              "d_en": "Senior United Nations officials have expressed solidarity with Serbia in the wake of the deadly blast at a military explosives factory near the capital, Belgrade, this past weekend, offering emergency assistance and calling for a prompt investigation.",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: Senior United Nations officials have expressed solidarity with Serbia in the wake of the deadly blast at a military explosives factory near the capital, Belgrade, this past weekend, offering emergency assistance and calling for a prompt investigation.",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T12:00:00Z",
               "date": "2026-12-14"
             }
           ]
@@ -33835,7 +33907,7 @@
   "digest": [
     {
       "date": "2026-12-14",
-      "updatedAt": "2026-12-14T12:20:31Z",
+      "updatedAt": "2026-12-14T12:23:48Z",
       "title_en": "Newspaper digest — 14 December 2026",
       "title_bn": "সংবাদপত্রের সারসংক্ষেপ — ১৪ ডিসেম্বর ২০২৬",
       "topics": [
@@ -37990,6 +38062,28 @@
           "url": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
           "date": "2026-12-14",
           "publishedAt": "2026-12-14T10:55:44Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: দেওয়ানগঞ্জের খেজুরবাগানে কমেছে গাছ, ঐতিহ্য হারানোর শঙ্কা বাড়ছে",
+          "title_bn": "দেওয়ানগঞ্জের খেজুরবাগানে কমেছে গাছ, ঐতিহ্য হারানোর শঙ্কা বাড়ছে",
+          "sum_bn": "শীতের সকালে টাটকা খেজুরের রসের টানে ৪৫ কিলোমিটার পথ পাড়ি দিয়েও মানুষ ছুটে আসছেন জামালপুরের দেওয়ানগঞ্জের একটি খেজুরবাগানে...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1190285",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T12:22:05Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "intl",
+          "title_en": "Serbia: UN official calls for investigation after deadly blast",
+          "title_bn": "মূল ইংরেজি শিরোনাম: Serbia: UN official calls for investigation after deadly blast",
+          "sum_bn": "ইংরেজি সূত্রের মূল বিবরণ: Senior United Nations officials have expressed solidarity with Serbia in the wake of the deadly blast at a military explosives factory near the capital, Belgrade, this past weekend, offering emergency assistance and calling for a prompt investigation.",
+          "src": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168995",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T12:00:00Z",
           "feed": "rss"
         }
       ],
@@ -45285,7 +45379,7 @@
     ]
   },
   "collectorStatus": {
-    "checkedAt": "2026-12-14T12:20:46Z",
+    "checkedAt": "2026-12-14T12:24:21Z",
     "intervalMinutes": 15,
     "status": "warning",
     "feeds": [
@@ -45293,14 +45387,14 @@
         "source": "The Daily Star",
         "status": "warning",
         "items": 0,
-        "seconds": 0.2,
+        "seconds": 0.1,
         "message": "Feed responded, but no recent items could be parsed."
       },
       {
         "source": "bdnews24",
         "status": "ok",
         "items": 20,
-        "seconds": 0.2
+        "seconds": 0.1
       },
       {
         "source": "The Business Standard",
@@ -45311,37 +45405,58 @@
       {
         "source": "Prothom Alo",
         "status": "ok",
-        "items": 69,
-        "seconds": 0.2
+        "items": 68,
+        "seconds": 0.1
       },
       {
         "source": "Jago News 24",
         "status": "ok",
         "items": 80,
-        "seconds": 1.6
+        "seconds": 0.8
+      },
+      {
+        "source": "Bangla News",
+        "status": "error",
+        "items": 0,
+        "seconds": 6.1,
+        "message": "Request failed after 3 attempts: HTTP Error 403: Forbidden"
+      },
+      {
+        "source": "Jugantor",
+        "status": "error",
+        "items": 0,
+        "seconds": 6.1,
+        "message": "Request failed after 3 attempts: HTTP Error 403: Forbidden"
+      },
+      {
+        "source": "Kaler Kantho",
+        "status": "error",
+        "items": 0,
+        "seconds": 6.1,
+        "message": "Request failed after 3 attempts: HTTP Error 403: Forbidden"
       },
       {
         "source": "BBC World",
         "status": "ok",
         "items": 23,
-        "seconds": 0.1
+        "seconds": 0.2
       },
       {
         "source": "UN News",
         "status": "ok",
-        "items": 3,
-        "seconds": 0.1
+        "items": 4,
+        "seconds": 0.2
       }
     ],
     "feedSuccess": 6,
-    "feedTotal": 7,
+    "feedTotal": 10,
     "jobs": {
       "source": "Teletalk official live jobs list",
       "status": "ok",
       "activeJobs": 39,
-      "checkedAt": "2026-12-14T12:20:46Z"
+      "checkedAt": "2026-12-14T12:24:21Z"
     },
-    "newRssStories": 27,
+    "newRssStories": 2,
     "archiveHeadlinesAdded": 0,
     "jobsChanged": false,
     "result": "published"
