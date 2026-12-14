@@ -1,4 +1,4 @@
-const CACHE_NAME = "current-affairs-bd-v4";
+const CACHE_NAME = "current-affairs-bd-v5";
 const CORE = ["./", "./index.html", "./manifest.webmanifest", "./icon.svg"];
 const STORE_URL = new URL("./data/store.json", self.registration.scope).href;
 
