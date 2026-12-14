@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T16:47:28Z",
+  "updatedAt": "2026-12-14T16:48:11Z",
   "language": "bn",
   "description": "২০২৪ থেকে ১৪ ডিসেম্বর ২০২৬ পর্যন্ত বাছাই করা, উৎস-সংযুক্ত গুরুত্বপূর্ণ পরিবর্তন। এটি প্রাথমিক সংস্করণ; আরও যাচাই করা ঘটনা ধাপে ধাপে যোগ হবে।",
   "categories": [
@@ -10,6 +10,16 @@
       "subtitle": "রাজনীতি, সরকার, প্রশাসন, কূটনীতি, অর্থনীতি, আইন ও জাতীয় পরিবর্তন",
       "icon": "🇧🇩",
       "events": [
+        {
+          "date": "2026-12-14",
+          "category": "বাংলাদেশ",
+          "text": "কর্ণফুলী নদীতে যুবকের ঝাঁপ, প্রাণে বাঁচালেন সাম্পানের মাঝিরা",
+          "source": "Prothom Alo",
+          "url": "https://www.prothomalo.com/video/bangladesh/pj71fsozoc",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
         {
           "date": "2026-08-05",
           "category": "সংস্কার",
@@ -245,10 +255,10 @@
     }
   ],
   "lastAutomaticCheck": {
-    "checkedAt": "2026-12-14T16:47:28Z",
+    "checkedAt": "2026-12-14T16:48:11Z",
     "feedsOk": 8,
     "feedsTotal": 8,
-    "newHeadlines": 0,
+    "newHeadlines": 1,
     "feeds": [
       {
         "source": "The Daily Star",
@@ -268,7 +278,7 @@
       {
         "source": "Prothom Alo",
         "status": "ok",
-        "newItems": 0
+        "newItems": 1
       },
       {
         "source": "Jago News 24",
