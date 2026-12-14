@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T16:39:28Z",
+  "updatedAt": "2026-12-14T16:44:04Z",
   "language": "bn",
   "description": "২০২৪ থেকে ১৪ ডিসেম্বর ২০২৬ পর্যন্ত বাছাই করা, উৎস-সংযুক্ত গুরুত্বপূর্ণ পরিবর্তন। এটি প্রাথমিক সংস্করণ; আরও যাচাই করা ঘটনা ধাপে ধাপে যোগ হবে।",
   "categories": [
@@ -985,10 +985,10 @@
     }
   ],
   "lastAutomaticCheck": {
-    "checkedAt": "2026-12-14T16:39:28Z",
+    "checkedAt": "2026-12-14T16:44:04Z",
     "feedsOk": 8,
     "feedsTotal": 8,
-    "newHeadlines": 75,
+    "newHeadlines": 0,
     "feeds": [
       {
         "source": "The Daily Star",
@@ -1003,27 +1003,27 @@
       {
         "source": "The Business Standard",
         "status": "ok",
-        "newItems": 15
+        "newItems": 0
       },
       {
         "source": "Prothom Alo",
         "status": "ok",
-        "newItems": 15
+        "newItems": 0
       },
       {
         "source": "Jago News 24",
         "status": "ok",
-        "newItems": 15
+        "newItems": 0
       },
       {
         "source": "Dhaka Tribune",
         "status": "ok",
-        "newItems": 15
+        "newItems": 0
       },
       {
         "source": "BBC World",
         "status": "ok",
-        "newItems": 15
+        "newItems": 0
       },
       {
         "source": "UN News",
@@ -1033,8 +1033,8 @@
     ]
   },
   "updatePolicy": {
-    "mode": "scheduled-source-monitor",
+    "mode": "exam-focused-current-affairs",
     "targetIntervalHours": 6,
-    "note": "Public RSS headlines are appended with source links. Historical numeric facts and officeholder records are not silently overwritten; changes require a reliable primary source and editorial verification."
+    "note": "Only headlines matching BCS/general-knowledge exam-relevant themes are retained. Routine local incidents and crime reports are excluded. Publisher headlines remain unverified leads; numeric facts and officeholder changes require primary-source verification."
   }
 }
