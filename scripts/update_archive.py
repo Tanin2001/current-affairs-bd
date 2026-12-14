@@ -119,10 +119,10 @@ def main() -> int:
                 url = canonical(item["url"])
                 if url in known:
                     continue
-                known.add(url)
                 title = (item.get("title") or "").strip()
-                if not title or not exam_relevance(title, item.get("description") or ""):
+                if not title or not exam_relevance(title):
                     continue
+                known.add(url)
                 # Keep the publisher's actual headline. No fabricated translation or claim.
                 text = title.replace("\n", " ").strip()
                 if len(text) > 420:
