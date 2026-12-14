@@ -148,7 +148,7 @@ def collect_jobs():
             if not href: continue
             # The official table has organization name, short code, dates and status.
             org=next((c for c in cells if c not in dates and c.lower() not in ("live","ongoing","apply")), "")
-            short=next((c for c in cells if re.fullmatch(r"[A-Z0-9_-]{2,18}",c)), "")
+            short=next((c for c in cells if re.fullmatch(r"[A-Z0-9_-]{2,18}",c) and c.upper() not in {"LIVE","OPEN","ONGOING","APPLY","NEW","ADMIT","DOWNLOAD"}), "")
             label=org or short or "Government recruitment"
             ident=(short or re.sub(r"[^a-z0-9]+","-",label.lower()).strip("-"))+"-"+end
             items.append({
@@ -206,6 +206,7 @@ def main():
         unique[x["url"]]=x
     found=sorted(unique.values(),key=lambda x:x.get("publishedAt",""),reverse=True)[:100]
     date_id=TODAY.isoformat()
+    had_edition=any(x.get("date")==date_id for x in store["editions"])
     ed=ensure_edition(store,date_id)
     seen={it.get("url") for section in ed.get("sections",[]) for it in section.get("items",[])}
     added=[]
@@ -227,45 +228,57 @@ def main():
         ensure_section(ed,cat)["items"].append(item)
         added.append({"cat":cat,"title_en":en,"title_bn":bn,"sum_bn":db,"src":x["source"],"url":x["url"],"date":date_id,"publishedAt":x["publishedAt"],"feed":"rss"})
         seen.add(x["url"])
-    ed["updatedAt"]=NOW.astimezone(dt.timezone.utc).isoformat(timespec="seconds").replace("+00:00","Z")
-    # Keep a 4-headline snapshot for the front page.
-    all_items=[]
-    for section in ed.get("sections",[]):
-        for it in section.get("items",[]):
-            if it.get("feed")=="rss": all_items.append(it)
-    all_items.sort(key=lambda it:it.get("publishedAt",""),reverse=True)
-    if all_items:
-        ed["top"]=[{"en":x.get("en",""),"bn":x.get("bn","")} for x in all_items[:4]]
-    # Maintain monthly and yearly records with the same newly collected headlines.
-    def rollup(collection, key, title_en, title_bn, date_value):
-        record=next((x for x in collection if x.get("date")==key),None)
-        if not record:
-            record={"date":key,"source":"live-rollup","updatedAt":ed["updatedAt"],"title_en":title_en,"title_bn":title_bn,"sections":[],"mcqs":[]}
-            collection.append(record)
-        bycat={s.get("cat"):s for s in record.get("sections",[])}
+
+    # Only touch news timestamps and archive roll-ups when new stories arrived.
+    if added:
+        ed["updatedAt"]=NOW.astimezone(dt.timezone.utc).isoformat(timespec="seconds").replace("+00:00","Z")
+        all_items=[]
         for section in ed.get("sections",[]):
-            for item in section.get("items",[]):
-                if item.get("feed")!="rss": continue
-                dest=bycat.get(section["cat"])
-                if not dest:
-                    dest={"cat":section["cat"],"title_en":section["title_en"],"title_bn":section["title_bn"],"items":[]}
-                    record["sections"].append(dest); bycat[section["cat"]]=dest
-                if not any(x.get("url")==item.get("url") for x in dest.get("items",[])):
-                    dest["items"].append(item)
-        record["updatedAt"]=ed["updatedAt"]
-    rollup(store["months"],MONTH_ID,f"Monthly Current Affairs — {MONTH_ID}",f"মাসিক কারেন্ট অ্যাফেয়ার্স — {MONTH_ID}",MONTH_ID)
-    rollup(store["years"],YEAR_ID,f"Yearly Current Affairs — {YEAR_ID}",f"বার্ষিক কারেন্ট অ্যাফেয়ার্স — {YEAR_ID}",YEAR_ID)
-    # Keep a current-day newspaper digest from verified publisher feeds.
-    dig=next((x for x in store["digest"] if x.get("date")==date_id),None)
-    if not dig:
-        dig={"date":date_id,"updatedAt":ed["updatedAt"],"topics":[],"mcqs":[]}
-        store["digest"].append(dig)
-    dig["topics"]=[x for x in dig.get("topics",[]) if x.get("feed")!="rss"]+added[:60]
-    dig["updatedAt"]=ed["updatedAt"]
+            for it in section.get("items",[]):
+                if it.get("feed")=="rss": all_items.append(it)
+        all_items.sort(key=lambda it:it.get("publishedAt",""),reverse=True)
+        if all_items:
+            ed["top"]=[{"en":x.get("en",""),"bn":x.get("bn","")} for x in all_items[:4]]
+
+        def rollup(collection, key, title_en, title_bn):
+            record=next((x for x in collection if x.get("date")==key),None)
+            if not record:
+                record={"date":key,"source":"live-rollup","updatedAt":ed["updatedAt"],"title_en":title_en,"title_bn":title_bn,"sections":[],"mcqs":[]}
+                collection.append(record)
+            bycat={s.get("cat"):s for s in record.get("sections",[])}
+            changed=False
+            for section in ed.get("sections",[]):
+                for item in section.get("items",[]):
+                    if item.get("feed")!="rss": continue
+                    dest=bycat.get(section["cat"])
+                    if not dest:
+                        dest={"cat":section["cat"],"title_en":section["title_en"],"title_bn":section["title_bn"],"items":[]}
+                        record["sections"].append(dest); bycat[section["cat"]]=dest
+                    if not any(x.get("url")==item.get("url") for x in dest.get("items",[])):
+                        dest["items"].append(item); changed=True
+            if changed or record.get("updatedAt") is None:
+                record["updatedAt"]=ed["updatedAt"]
+
+        rollup(store["months"],MONTH_ID,f"Monthly Current Affairs — {MONTH_ID}",f"মাসিক কারেন্ট অ্যাফেয়ার্স — {MONTH_ID}")
+        rollup(store["years"],YEAR_ID,f"Yearly Current Affairs — {YEAR_ID}",f"বার্ষিক কারেন্ট অ্যাফেয়ার্স — {YEAR_ID}")
+
+        dig=next((x for x in store["digest"] if x.get("date")==date_id),None)
+        if not dig:
+            dig={"date":date_id,"updatedAt":ed["updatedAt"],"topics":[],"mcqs":[]}
+            store["digest"].append(dig)
+        existing_urls={x.get("url") for x in dig.get("topics",[])}
+        for topic in added:
+            if topic.get("url") not in existing_urls:
+                dig["topics"].append(topic)
+                existing_urls.add(topic.get("url"))
+        dig["updatedAt"]=ed["updatedAt"]
+
     # Refresh government circulars from the official Teletalk live list.
     jobs=collect_jobs()
+    job_changed=False
     if jobs is not None:
         group=next((g for g in store["jobs"] if g.get("id")=="teletalk-live-circulars"),None)
+        before=json.dumps(group,ensure_ascii=False,sort_keys=True) if group else None
         if not group:
             group={"id":"teletalk-live-circulars","checked":date_id,"items":[]}
             store["jobs"].append(group)
@@ -280,10 +293,20 @@ def main():
                 old["status"]="not-listed"
         group["items"]=list(previous.values())
         group["checked"]=date_id
-    store["updatedAt"]=ed["updatedAt"]
-    STORE.write_text(json.dumps(store,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
-    print(f"Live collector finished: {len(found)} unique recent RSS entries, {len(added)} new today, Teletalk={'updated' if jobs is not None else 'unchanged'}.")
-    print(f"Current day {date_id}; updatedAt={store['updatedAt']}")
+        after=json.dumps(group,ensure_ascii=False,sort_keys=True)
+        job_changed=(before!=after)
+
+    # Don't create an empty day or a no-op commit when there is nothing new.
+    if not had_edition and not added:
+        store["editions"]=[x for x in store["editions"] if x.get("date")!=date_id]
+    changed=bool(added) or job_changed
+    if changed:
+        store["updatedAt"]=NOW.astimezone(dt.timezone.utc).isoformat(timespec="seconds").replace("+00:00","Z")
+        STORE.write_text(json.dumps(store,ensure_ascii=False,indent=2)+"\\n",encoding="utf-8")
+        print(f"Live collector published: {len(added)} new RSS stories; Teletalk changed={job_changed}.")
+        print(f"Current day {date_id}; updatedAt={store['updatedAt']}")
+    else:
+        print(f"No content change on {date_id}; skipped commit.")
 
 if __name__=="__main__":
     main()
