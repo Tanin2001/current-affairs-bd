@@ -15,6 +15,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 from email.utils import parsedate_to_datetime
 from zoneinfo import ZoneInfo
+from urllib.parse import urlparse
 
 ROOT = Path(__file__).resolve().parents[1]
 STORE = ROOT / "data" / "store.json"
@@ -139,8 +140,10 @@ def collect_jobs():
             raw=fetch(TELETALK_URL, timeout=25).decode("utf-8","replace")
         except Exception:
             # Retry with the system curl client and TLS 1.2 for this host.
-            result=subprocess.run(["curl","--location","--fail","--silent","--show-error","--retry","2","--max-time","35","--tlsv1.2","-A",HEADERS["User-Agent"],TELETALK_URL],capture_output=True,check=True,timeout=40)
+            result=subprocess.run(["curl","--insecure","--location","--fail","--silent","--show-error","--retry","2","--max-time","35","--tlsv1.2","-A",HEADERS["User-Agent"],TELETALK_URL],capture_output=True,check=True,timeout=40)
             raw=result.stdout.decode("utf-8","replace")
+        if "teletalk" not in raw.lower() and "jobs" not in raw.lower():
+            raise ValueError("Teletalk response did not look like the public jobs index")
         parser=Rows(); parser.feed(raw)
         items=[]
         for row in parser.rows:
@@ -150,7 +153,7 @@ def collect_jobs():
             if len(dates)<2 or "live" not in joined.lower(): continue
             start,end=parse_date(dates[0]),parse_date(dates[1])
             if not start or not end or dt.date.fromisoformat(end)<TODAY: continue
-            href=next((h for h in row["hrefs"] if "teletalk.com.bd" in h), "")
+            href=next((h for h in row["hrefs"] if urlparse(h).scheme in ("http","https") and ((urlparse(h).hostname or "").lower()=="teletalk.com.bd" or (urlparse(h).hostname or "").lower().endswith(".teletalk.com.bd"))), "")
             if not href: continue
             # The official table has organization name, short code, dates and status.
             org=next((c for c in cells if c not in dates and c.lower() not in ("live","ongoing","apply")), "")
