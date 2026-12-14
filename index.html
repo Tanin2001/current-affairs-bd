@@ -188,8 +188,16 @@ function point(par,it,i,s,key){
   var d=h('div','it');d.style.setProperty('--cc',cc(s));var r=h('div','pt');r.appendChild(h('div','n',N(i+1)));var w=bi(r,it.en,it.bn);
   if(it.src)w.appendChild(h('span','src','📰 '+it.src));if(it.url)w.appendChild(link('src','🔗 '+(L==='en'?'Original':'মূল সূত্র'),it.url));
   var st=h('button','star'+(BM[key]?' on':''),BM[key]?'★':'☆');st.onclick=function(){if(BM[key])delete BM[key];else BM[key]={en:it.en,bn:it.bn,src:it.src||'',url:it.url||''};ls('ca3-bm',JSON.stringify(BM));st.textContent=BM[key]?'★':'☆';st.className='star'+(BM[key]?' on':'')};r.appendChild(st);d.appendChild(r);
-  if(it.d_en||it.d_bn||it.det){var dt=h('div','det');dt.style.display='none';if(L!=='bn'&&it.d_en)dt.appendChild(h('div','e',it.d_en));if(L!=='en'&&it.d_bn)dt.appendChild(h('div','b',it.d_bn));if(it.det){Object.keys(DL).forEach(function(k){if(it.det[k]){var ln=h('div','dl2');ln.appendChild(h('b','',DL[k]+': '));ln.appendChild(document.createTextNode(it.det[k]));dt.appendChild(ln)}});if(it.src){var sl=h('div','dl2');sl.appendChild(h('b','','সূত্র: '));sl.appendChild(document.createTextNode(it.src));dt.appendChild(sl)}}
-    var m=h('button','more','▾ '+(L==='en'?'See details':'বিস্তারিত'));m.onclick=function(){var o=dt.style.display==='none';dt.style.display=o?'block':'none';m.textContent=(o?'▴ ':'▾ ')+(o?(L==='en'?'Hide':'বন্ধ করুন'):(L==='en'?'See details':'বিস্তারিত'))};d.appendChild(m);d.appendChild(dt)}
+  if(it.d_en||it.d_bn||it.det||it.publishedAt||it.date){
+    var dt=h('div','det');dt.style.display='none';
+    if(it.det){Object.keys(DL).forEach(function(k){if(it.det[k]){var ln=h('div','dl2');ln.appendChild(h('b','',DL[k]+': '));ln.appendChild(document.createTextNode(it.det[k]));dt.appendChild(ln)}});}
+    if(it.publishedAt||it.date){var dateValue=it.publishedAt?new Date(it.publishedAt).toLocaleDateString('bn-BD',{year:'numeric',month:'long',day:'numeric'}):it.date;var dl=h('div','dl2');dl.appendChild(h('b','','প্রকাশিত তারিখ: '));dl.appendChild(document.createTextNode(dateValue));dt.appendChild(dl);}
+    if(L!=='bn'&&it.d_en)dt.appendChild(h('div','e',it.d_en));
+    if(L!=='en'&&it.d_bn)dt.appendChild(h('div','b',it.d_bn));
+    if(it.src){var sl=h('div','dl2');sl.appendChild(h('b','','সূত্র: '));sl.appendChild(document.createTextNode(it.src));dt.appendChild(sl);}
+    if(it.feed==='rss'&&((it.d_bn||it.d_en||'').indexOf('...')>=0)){dt.appendChild(h('div','src','RSS-এ প্রকাশকের দেওয়া সংক্ষিপ্ত বিবরণ; পূর্ণ তথ্যের জন্য মূল প্রতিবেদন খুলুন।'));}
+    var m=h('button','more','▾ '+(L==='en'?'See details':'বিস্তারিত'));m.onclick=function(){var o=dt.style.display==='none';dt.style.display=o?'block':'none';m.textContent=(o?'▴ ':'▾ ')+(o?(L==='en'?'Hide':'বন্ধ করুন'):(L==='en'?'See details':'বিস্তারিত'))};d.appendChild(m);d.appendChild(dt)
+  }
   par.appendChild(d)}
 function goTab(t,c){tab=t;cat=c||'all';Q=null;render()}
 function rHome(a){
@@ -311,8 +319,8 @@ function rLive(a){
   var c=h('div','card hero');
   c.appendChild(h('h2','','⚡ '+(L==='en'?'Live News Feed':'লাইভ নিউজ ফিড')));
   c.appendChild(h('p','',L==='en'?'Latest headlines collected from publisher RSS feeds. Publisher wording stays in its original language; translations are not automatically verified. New items are published to the shared database on the scheduled collector run.':'সংবাদমাধ্যমের RSS feed থেকে সংগৃহীত সর্বশেষ শিরোনাম। প্রকাশকের লেখা মূল ভাষায় রাখা হয়; স্বয়ংক্রিয় অনুবাদ যাচাই করা হয় না। Collector নির্ধারিত সময়ে shared database-এ নতুন খবর প্রকাশ করে।'));
-  c.appendChild(h('div','src',L==='en'?'Collector schedule: every 15 minutes using staggered primary and backup runs • Publisher timestamps are shown where supplied.':'প্রতি ১৫ মিনিটে staggered primary ও backup collector চালানোর সময়সূচি • সংবাদমাধ্যমের দেওয়া প্রকাশ-সময় থাকলে তা দেখানো হয়।'));
-  c.appendChild(h('p','',L==='en'?'Refresh reloads the latest published news and job data here on this website. It does not open GitHub or start a workflow. GitHub Actions automatically checks publisher RSS feeds and the official Teletalk live-jobs list every 15 minutes; if no new item has been published yet, the latest available data will remain visible. GitHub may occasionally delay scheduled runs.':'Refresh চাপলে নিরাপদ GitHub Actions পেজ খুলবে। সেখানে “Run workflow” চাপার পর এই পেজ সর্বোচ্চ ৩ মিনিট নতুন প্রকাশিত তথ্য পরীক্ষা করবে। নির্ধারিত collector সংবাদমাধ্যমের RSS feed ও সরকারি Teletalk-এর চাকরির তালিকা পরীক্ষা করে। আলাদা ChatGPT publishing task প্রতিদিন নির্ধারিত আছে, তবে static website থেকে সরাসরি ChatGPT Project চালু করা যায় না। GitHub কখনো সময় পিছিয়ে দিতে বা scheduled run বাদ দিতে পারে।'));
+  c.appendChild(h('div','src',L==='en'?'Collector schedule: every 15 minutes • Publisher timestamps are shown where supplied.':'প্রতি ১৫ মিনিটে মূল collector চালানোর সময়সূচি • সংবাদমাধ্যমের দেওয়া প্রকাশ-সময় থাকলে তা দেখানো হয়।'));
+  c.appendChild(h('p','',L==='en'?'Refresh reloads the latest published news and job data here on this website. It does not open GitHub or start a workflow. GitHub Actions automatically checks publisher RSS feeds and the official Teletalk live-jobs list every 15 minutes; if no new item has been published yet, the latest available data will remain visible. GitHub may occasionally delay scheduled runs.':'Refresh চাপলে এই ওয়েবসাইটে GitHub-এ আগে প্রকাশিত সর্বশেষ তথ্য লোড হয়; এটি নতুন collector run শুরু করে না। GitHub Actions প্রতি ১৫ মিনিটে সংবাদমাধ্যমের RSS feed ও সরকারি Teletalk-এর চাকরির তালিকা পরীক্ষা করে। GitHub কখনো সময় পিছিয়ে দিতে বা scheduled run বাদ দিতে পারে।'));
   a.appendChild(c);
   var rows=[];
   var currentDailyKey=keys('daily')[0]||null;
