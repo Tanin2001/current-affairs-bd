@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T16:46:02Z",
+  "updatedAt": "2026-12-14T16:46:35Z",
   "language": "bn",
   "description": "২০২৪ থেকে ১৪ ডিসেম্বর ২০২৬ পর্যন্ত বাছাই করা, উৎস-সংযুক্ত গুরুত্বপূর্ণ পরিবর্তন। এটি প্রাথমিক সংস্করণ; আরও যাচাই করা ঘটনা ধাপে ধাপে যোগ হবে।",
   "categories": [
@@ -149,16 +149,6 @@
         },
         {
           "date": "2026-12-14",
-          "category": "অর্থনীতি ও পরিসংখ্যান",
-          "text": "Global stocks rise ahead of central bank meetings",
-          "source": "The Business Standard",
-          "url": "https://www.tbsnews.net/economy/stocks/global-stocks-rise-ahead-central-bank-meetings-1633326",
-          "verified": false,
-          "recordType": "publisher-headline",
-          "language": "en"
-        },
-        {
-          "date": "2026-12-14",
           "category": "আন্তর্জাতিক",
           "text": "Trump hosts G20 amid tensions over Russia",
           "source": "Dhaka Tribune",
@@ -170,39 +160,9 @@
         {
           "date": "2026-12-14",
           "category": "নির্বাচন ও রাজনীতি",
-          "text": "At least 13 killed in armed attack in Colombia, president says",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
-          "verified": false,
-          "recordType": "publisher-headline",
-          "language": "en"
-        },
-        {
-          "date": "2026-12-14",
-          "category": "নির্বাচন ও রাজনীতি",
           "text": "King Mohammed welcomes election of first Israeli PM with Moroccan roots",
           "source": "BBC World",
           "url": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
-          "verified": false,
-          "recordType": "publisher-headline",
-          "language": "en"
-        },
-        {
-          "date": "2026-12-14",
-          "category": "আন্তর্জাতিক",
-          "text": "Burnham says he will call out Putin if he joins G20 via video",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
-          "verified": false,
-          "recordType": "publisher-headline",
-          "language": "en"
-        },
-        {
-          "date": "2026-12-14",
-          "category": "নির্বাচন ও রাজনীতি",
-          "text": "Has Zambia's president gone from democratic darling to 'ruthless autocrat'?",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/crz9dln5z720o?at_medium=RSS&at_campaign=rss",
           "verified": false,
           "recordType": "publisher-headline",
           "language": "en"
@@ -325,10 +285,10 @@
     }
   ],
   "lastAutomaticCheck": {
-    "checkedAt": "2026-12-14T16:46:02Z",
+    "checkedAt": "2026-12-14T16:46:35Z",
     "feedsOk": 8,
     "feedsTotal": 8,
-    "newHeadlines": 2,
+    "newHeadlines": 0,
     "feeds": [
       {
         "source": "The Daily Star",
@@ -353,7 +313,7 @@
       {
         "source": "Jago News 24",
         "status": "ok",
-        "newItems": 1
+        "newItems": 0
       },
       {
         "source": "Dhaka Tribune",
@@ -363,7 +323,7 @@
       {
         "source": "BBC World",
         "status": "ok",
-        "newItems": 1
+        "newItems": 0
       },
       {
         "source": "UN News",
