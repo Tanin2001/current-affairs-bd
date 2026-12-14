@@ -1,15 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T15:29:18Z",
+  "updatedAt": "2026-12-14T15:32:13Z",
   "note": "The 2026 public archive is reconstructed from Bangladesh Parliament Library e-Clipping: 356 linked headlines across 12 months and daily entries for 22 clipping dates, plus 6 researched key-date snapshots. Monthly archives use a phone-friendly selection of up to 30 linked clippings per month; this is not a full-text export of every original Claude Artifact record or every newspaper clipping. The live collector imports publisher RSS headlines and checks the official Teletalk jobs page on staggered approximately 15-minute cycles.",
   "editions": [
     {
       "date": "2026-12-14",
       "source": "researched",
-      "updatedAt": "2026-12-14T15:28:59Z",
+      "updatedAt": "2026-12-14T15:31:57Z",
       "title_en": "Daily Current Affairs — 14 December 2026",
       "title_bn": "দৈনিক কারেন্ট অ্যাফেয়ার্স — ১৪ ডিসেম্বর ২০২৬",
       "top": [
+        {
+          "en": "Original Bangla headline: উচ্ছেদের পরও সরকারি জমি দখল, আবার চালানো হলো অভিযান",
+          "bn": "উচ্ছেদের পরও সরকারি জমি দখল, আবার চালানো হলো অভিযান"
+        },
         {
           "en": "Original Bangla headline: শহীদ বুদ্ধিজীবী দিবসে বিভিন্ন ব্যক্তি ও সংগঠনের শ্রদ্ধা",
           "bn": "শহীদ বুদ্ধিজীবী দিবসে বিভিন্ন ব্যক্তি ও সংগঠনের শ্রদ্ধা"
@@ -21,10 +25,6 @@
         {
           "en": "Original Bangla headline: চাঁদা না পেয়ে হাউজিং কোম্পানির প্রজেক্টে হামলার অভিযোগ",
           "bn": "চাঁদা না পেয়ে হাউজিং কোম্পানির প্রজেক্টে হামলার অভিযোগ"
-        },
-        {
-          "en": "Original Bangla headline: মেয়াদোত্তীর্ণের তারিখ মুছে বাজারজাতের চেষ্টা, ৬ টন গুঁড়া দুধ ধ্বংস",
-          "bn": "মেয়াদোত্তীর্ণের তারিখ মুছে বাজারজাতের চেষ্টা, ৬ টন গুঁড়া দুধ ধ্বংস"
         }
       ],
       "sections": [
@@ -4370,6 +4370,18 @@
               "feed": "rss",
               "language": "bn",
               "publishedAt": "2026-12-14T13:55:29Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1190367",
+              "en": "Original Bangla headline: উচ্ছেদের পরও সরকারি জমি দখল, আবার চালানো হলো অভিযান",
+              "bn": "উচ্ছেদের পরও সরকারি জমি দখল, আবার চালানো হলো অভিযান",
+              "d_en": "Original Bengali-source description: চট্টগ্রামের কর্ণফুলী উপজেলার মইজ্জারটেকসংলগ্ন পুরোনো ব্রিজঘাট ও কালারপোল এলাকায় অভিযান চালিয়ে অর্ধশতাধিক অবৈধ দোকানপাট ও স্থাপনা উচ্ছেদ করেছে...",
+              "d_bn": "চট্টগ্রামের কর্ণফুলী উপজেলার মইজ্জারটেকসংলগ্ন পুরোনো ব্রিজঘাট ও কালারপোল এলাকায় অভিযান চালিয়ে অর্ধশতাধিক অবৈধ দোকানপাট ও স্থাপনা উচ্ছেদ করেছে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T15:30:18Z",
               "date": "2026-12-14"
             }
           ]
@@ -16207,7 +16219,7 @@
     {
       "date": "2026-12",
       "source": "researched-archive",
-      "updatedAt": "2026-12-14T15:28:59Z",
+      "updatedAt": "2026-12-14T15:31:57Z",
       "title_en": "December 2026 — Monthly Affairs",
       "title_bn": "মাসিক কারেন্ট অ্যাফেয়ার্স — ডিসেম্বর ২০২৬",
       "top": [
@@ -20584,6 +20596,18 @@
               "feed": "rss",
               "language": "bn",
               "publishedAt": "2026-12-14T13:55:29Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1190367",
+              "en": "Original Bangla headline: উচ্ছেদের পরও সরকারি জমি দখল, আবার চালানো হলো অভিযান",
+              "bn": "উচ্ছেদের পরও সরকারি জমি দখল, আবার চালানো হলো অভিযান",
+              "d_en": "Original Bengali-source description: চট্টগ্রামের কর্ণফুলী উপজেলার মইজ্জারটেকসংলগ্ন পুরোনো ব্রিজঘাট ও কালারপোল এলাকায় অভিযান চালিয়ে অর্ধশতাধিক অবৈধ দোকানপাট ও স্থাপনা উচ্ছেদ করেছে...",
+              "d_bn": "চট্টগ্রামের কর্ণফুলী উপজেলার মইজ্জারটেকসংলগ্ন পুরোনো ব্রিজঘাট ও কালারপোল এলাকায় অভিযান চালিয়ে অর্ধশতাধিক অবৈধ দোকানপাট ও স্থাপনা উচ্ছেদ করেছে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T15:30:18Z",
               "date": "2026-12-14"
             }
           ]
@@ -28040,7 +28064,7 @@
     {
       "date": "2026",
       "source": "researched-archive",
-      "updatedAt": "2026-12-14T15:28:59Z",
+      "updatedAt": "2026-12-14T15:31:57Z",
       "title_en": "Yearly Current Affairs — 2026",
       "title_bn": "বার্ষিক কারেন্ট অ্যাফেয়ার্স — ২০২৬",
       "top": [
@@ -32865,6 +32889,18 @@
               "feed": "rss",
               "language": "bn",
               "publishedAt": "2026-12-14T13:55:29Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1190367",
+              "en": "Original Bangla headline: উচ্ছেদের পরও সরকারি জমি দখল, আবার চালানো হলো অভিযান",
+              "bn": "উচ্ছেদের পরও সরকারি জমি দখল, আবার চালানো হলো অভিযান",
+              "d_en": "Original Bengali-source description: চট্টগ্রামের কর্ণফুলী উপজেলার মইজ্জারটেকসংলগ্ন পুরোনো ব্রিজঘাট ও কালারপোল এলাকায় অভিযান চালিয়ে অর্ধশতাধিক অবৈধ দোকানপাট ও স্থাপনা উচ্ছেদ করেছে...",
+              "d_bn": "চট্টগ্রামের কর্ণফুলী উপজেলার মইজ্জারটেকসংলগ্ন পুরোনো ব্রিজঘাট ও কালারপোল এলাকায় অভিযান চালিয়ে অর্ধশতাধিক অবৈধ দোকানপাট ও স্থাপনা উচ্ছেদ করেছে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T15:30:18Z",
               "date": "2026-12-14"
             }
           ]
@@ -41438,7 +41474,7 @@
   "digest": [
     {
       "date": "2026-12-14",
-      "updatedAt": "2026-12-14T15:28:59Z",
+      "updatedAt": "2026-12-14T15:31:57Z",
       "title_en": "Newspaper digest — 14 December 2026",
       "title_bn": "সংবাদপত্রের সারসংক্ষেপ — ১৪ ডিসেম্বর ২০২৬",
       "topics": [
@@ -47797,6 +47833,17 @@
           "url": "https://www.prothomalo.com/video/bangladesh/wv5e416pb9",
           "date": "2026-12-14",
           "publishedAt": "2026-12-14T13:55:29Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: উচ্ছেদের পরও সরকারি জমি দখল, আবার চালানো হলো অভিযান",
+          "title_bn": "উচ্ছেদের পরও সরকারি জমি দখল, আবার চালানো হলো অভিযান",
+          "sum_bn": "চট্টগ্রামের কর্ণফুলী উপজেলার মইজ্জারটেকসংলগ্ন পুরোনো ব্রিজঘাট ও কালারপোল এলাকায় অভিযান চালিয়ে অর্ধশতাধিক অবৈধ দোকানপাট ও স্থাপনা উচ্ছেদ করেছে...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1190367",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T15:30:18Z",
           "feed": "rss"
         }
       ],
@@ -55437,7 +55484,7 @@
     ]
   },
   "collectorStatus": {
-    "checkedAt": "2026-12-14T15:29:18Z",
+    "checkedAt": "2026-12-14T15:32:13Z",
     "intervalMinutes": 15,
     "status": "warning",
     "feeds": [
@@ -55445,50 +55492,50 @@
         "source": "The Daily Star",
         "status": "warning",
         "items": 0,
-        "seconds": 0.2,
+        "seconds": 0.1,
         "message": "Feed responded, but no recent items could be parsed."
       },
       {
         "source": "bdnews24",
         "status": "ok",
         "items": 20,
-        "seconds": 0.2
+        "seconds": 0.1
       },
       {
         "source": "The Business Standard",
         "status": "ok",
         "items": 20,
-        "seconds": 1.3
+        "seconds": 0.0
       },
       {
         "source": "Prothom Alo",
         "status": "ok",
         "items": 75,
-        "seconds": 0.3
+        "seconds": 0.1
       },
       {
         "source": "Jago News 24",
         "status": "ok",
         "items": 80,
-        "seconds": 3.3
+        "seconds": 1.6
       },
       {
         "source": "Dhaka Tribune",
         "status": "ok",
         "items": 80,
-        "seconds": 0.6
+        "seconds": 0.2
       },
       {
         "source": "BBC World",
         "status": "ok",
         "items": 23,
-        "seconds": 0.2
+        "seconds": 0.1
       },
       {
         "source": "UN News",
         "status": "warning",
         "items": 0,
-        "seconds": 0.1,
+        "seconds": 0.0,
         "message": "Feed responded, but no recent items could be parsed."
       }
     ],
@@ -55498,9 +55545,9 @@
       "source": "Teletalk official live jobs list",
       "status": "ok",
       "activeJobs": 39,
-      "checkedAt": "2026-12-14T15:29:18Z"
+      "checkedAt": "2026-12-14T15:32:13Z"
     },
-    "newRssStories": 95,
+    "newRssStories": 1,
     "archiveHeadlinesAdded": 0,
     "jobsChanged": false,
     "result": "published"
