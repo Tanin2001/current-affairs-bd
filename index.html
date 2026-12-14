@@ -298,7 +298,7 @@ function rNews(a){var c0=h('div','card hero');c0.appendChild(h('h2','','📰 '+(
 function rLive(a){
   var c=h('div','card hero');
   c.appendChild(h('h2','','⚡ '+(L==='en'?'Live News Feed':'লাইভ নিউজ ফিড')));
-  c.appendChild(h('p','',L==='en'?'Latest headlines collected from publisher RSS feeds. New items are published to the shared database on the scheduled collector run.':'সংবাদমাধ্যমের RSS feed থেকে সংগৃহীত সর্বশেষ শিরোনাম। Collector নির্ধারিত সময়ে shared database-এ নতুন খবর প্রকাশ করে।'));
+  c.appendChild(h('p','',L==='en'?'Latest headlines collected from publisher RSS feeds. Publisher wording stays in its original language; translations are not automatically verified. New items are published to the shared database on the scheduled collector run.':'সংবাদমাধ্যমের RSS feed থেকে সংগৃহীত সর্বশেষ শিরোনাম। প্রকাশকের লেখা মূল ভাষায় রাখা হয়; স্বয়ংক্রিয় অনুবাদ যাচাই করা হয় না। Collector নির্ধারিত সময়ে shared database-এ নতুন খবর প্রকাশ করে।'));
   c.appendChild(h('div','src',L==='en'?'Collector schedule: every 30 minutes • Publisher timestamps are shown where supplied.':'Collector-এর সময়সূচি: প্রতি ৩০ মিনিট • সংবাদমাধ্যমের দেওয়া প্রকাশ-সময় থাকলে তা দেখানো হয়।'));
   a.appendChild(c);
   var rows=[];
