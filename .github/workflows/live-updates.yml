@@ -1,6 +1,11 @@
 name: Live news and job updates
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/live_collector.py"
+      - ".github/workflows/live-updates.yml"
   schedule:
     # Every 30 minutes, offset from the busy start of the hour.
     - cron: "7,37 * * * *"
