@@ -50,6 +50,7 @@ export default {
         "Authorization": `Bearer ${env.GITHUB_TOKEN}`,
         "Accept": "application/vnd.github+json",
         "X-GitHub-Api-Version": "2022-11-28",
+        "Content-Type": "application/json",
         "User-Agent": "Current-Affairs-BD-Refresh"
       },
       body: JSON.stringify({ ref: "main" })
