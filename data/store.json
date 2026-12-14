@@ -1,15 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T12:24:21Z",
+  "updatedAt": "2026-12-14T12:26:24Z",
   "note": "The 2026 public archive is reconstructed from Bangladesh Parliament Library e-Clipping: 356 linked headlines across 12 months and daily entries for 22 clipping dates, plus 6 researched key-date snapshots. Monthly archives use a phone-friendly selection of up to 30 linked clippings per month; this is not a full-text export of every original Claude Artifact record or every newspaper clipping. The live collector imports publisher RSS headlines and checks the official Teletalk jobs page every 30 minutes.",
   "editions": [
     {
       "date": "2026-12-14",
       "source": "researched",
-      "updatedAt": "2026-12-14T12:23:48Z",
+      "updatedAt": "2026-12-14T12:25:41Z",
       "title_en": "Daily Current Affairs — 14 December 2026",
       "title_bn": "দৈনিক কারেন্ট অ্যাফেয়ার্স — ১৪ ডিসেম্বর ২০২৬",
       "top": [
+        {
+          "en": "Original Bangla headline: শহীদ বুদ্ধিজীবীদের স্বপ্নের বাংলাদেশ গড়ার দায়িত্ব তরুণদের: ডিসি ফরিদা",
+          "bn": "শহীদ বুদ্ধিজীবীদের স্বপ্নের বাংলাদেশ গড়ার দায়িত্ব তরুণদের: ডিসি ফরিদা"
+        },
         {
           "en": "Original Bangla headline: দেওয়ানগঞ্জের খেজুরবাগানে কমেছে গাছ, ঐতিহ্য হারানোর শঙ্কা বাড়ছে",
           "bn": "দেওয়ানগঞ্জের খেজুরবাগানে কমেছে গাছ, ঐতিহ্য হারানোর শঙ্কা বাড়ছে"
@@ -21,10 +25,6 @@
         {
           "en": "Original Bangla headline: বনানীতে সেলুনের আড়ালে কিশোরীকে যৌন নিপীড়ন, বাড়ির মালিকসহ গ্রেফতার ৮",
           "bn": "বনানীতে সেলুনের আড়ালে কিশোরীকে যৌন নিপীড়ন, বাড়ির মালিকসহ গ্রেফতার ৮"
-        },
-        {
-          "en": "Original Bangla headline: গৃহকর্মী নির্যাতন মামলা থেকে অব্যাহতি পেলেন বিমানের সাবেক এমডি",
-          "bn": "গৃহকর্মী নির্যাতন মামলা থেকে অব্যাহতি পেলেন বিমানের সাবেক এমডি"
         }
       ],
       "sections": [
@@ -3087,6 +3087,18 @@
               "language": "bn",
               "publishedAt": "2026-12-14T12:22:05Z",
               "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1190287",
+              "en": "Original Bangla headline: শহীদ বুদ্ধিজীবীদের স্বপ্নের বাংলাদেশ গড়ার দায়িত্ব তরুণদের: ডিসি ফরিদা",
+              "bn": "শহীদ বুদ্ধিজীবীদের স্বপ্নের বাংলাদেশ গড়ার দায়িত্ব তরুণদের: ডিসি ফরিদা",
+              "d_en": "Original Bengali-source description: ফরিদা খানম বলেন, ১৯৭১ সালের মুক্তিযুদ্ধের শেষ পর্যায়ে পাকিস্তানি বাহিনী ও তাদের এদেশীয় সহযোগীরা পরিকল্পিতভাবে শিক্ষক, চিকিৎসক, প্রকৌশলী, সাংবাদিক, সাহিত্যিক ও গবেষকদের হত্যা করে...",
+              "d_bn": "ফরিদা খানম বলেন, ১৯৭১ সালের মুক্তিযুদ্ধের শেষ পর্যায়ে পাকিস্তানি বাহিনী ও তাদের এদেশীয় সহযোগীরা পরিকল্পিতভাবে শিক্ষক, চিকিৎসক, প্রকৌশলী, সাংবাদিক, সাহিত্যিক ও গবেষকদের হত্যা করে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T12:24:47Z",
+              "date": "2026-12-14"
             }
           ]
         },
@@ -4179,6 +4191,102 @@
               "language": "en",
               "publishedAt": "2026-12-14T12:00:00Z",
               "date": "2026-12-14"
+            },
+            {
+              "src": "Dhaka Tribune",
+              "url": "https://www.dhakatribune.com/bangladesh/court/427541/yamin-murder-case-testimony-deferred-to-january-5",
+              "en": "Yamin murder case testimony deferred to January 5",
+              "bn": "মূল ইংরেজি শিরোনাম: Yamin murder case testimony deferred to January 5",
+              "d_en": "Six accused have so far been arrested Details ]]>",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: Six accused have so far been arrested Details ]]>",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T11:56:12Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Dhaka Tribune",
+              "url": "https://www.dhakatribune.com/business/427540/miniso-launches-marvel-avengers-doomsday",
+              "en": "Miniso launches Marvel Avengers: Doomsday collection at Centrepoint",
+              "bn": "মূল ইংরেজি শিরোনাম: Miniso launches Marvel Avengers: Doomsday collection at Centrepoint",
+              "d_en": "Marvel fans began queuing at Centrepoint from 5:30 AM on December 11 for the highly anticipated launch of Miniso&rsquo;s official Marvel Avengers: Doomsday product collection, driving record-breaking sales and footfall. Miniso is the only retail destination in Bangladesh offering officially licensed Marvel Avengers merchandise. The official launch was marked by a ceremonial ribbon-cutting in... Details ]]>",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: Marvel fans began queuing at Centrepoint from 5:30 AM on December 11 for the highly anticipated launch of Miniso&rsquo;s official Marvel Avengers: Doomsday product collection, driving record-breaking sales and footfall. Miniso is the only retail destination in Bangladesh offering officially licensed Marvel Avengers merchandise. The official launch was marked by a ceremonial ribbon-cutting in... Details ]]>",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T11:51:16Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Dhaka Tribune",
+              "url": "https://www.dhakatribune.com/business/427539/aci-brands-named-bangladesh%E2%80%99s-most-loved-across",
+              "en": "ACI Brands named Bangladesh’s most loved across multiple categories",
+              "bn": "মূল ইংরেজি শিরোনাম: ACI Brands named Bangladesh’s most loved across multiple categories",
+              "d_en": "Advanced Chemical Industries PLC (ACI) received four honours at Bangladesh Brand Forum&rsquo;s Best Brand Awards 2026, with ACI Pure Salt, Shwapno, Savlon and Yamaha named Bangladesh&rsquo;s most loved brands in their respective categories. The recognition reflects the trust and love ACI has earned from millions of Bangladeshis across diverse aspects of everyday life, from food and retail to... Details ]]>",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: Advanced Chemical Industries PLC (ACI) received four honours at Bangladesh Brand Forum&rsquo;s Best Brand Awards 2026, with ACI Pure Salt, Shwapno, Savlon and Yamaha named Bangladesh&rsquo;s most loved brands in their respective categories. The recognition reflects the trust and love ACI has earned from millions of Bangladeshis across diverse aspects of everyday life, from food and retail to... Details ]]>",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T11:46:52Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Dhaka Tribune",
+              "url": "https://www.dhakatribune.com/bangladesh/427537/srb-tightens-security-ahead-of-victory-day",
+              "en": "SRB tightens security ahead of Victory Day, Christmas",
+              "bn": "মূল ইংরেজি শিরোনাম: SRB tightens security ahead of Victory Day, Christmas",
+              "d_en": "'Intelligence surveillance, patrols, block raids and checkpoint operations around key installations have been intensified,' SRB spokesperson Wing Commander Tajminur Rahman Chowdhury said Details ]]>",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: 'Intelligence surveillance, patrols, block raids and checkpoint operations around key installations have been intensified,' SRB spokesperson Wing Commander Tajminur Rahman Chowdhury said Details ]]>",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T11:31:57Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Dhaka Tribune",
+              "url": "https://www.dhakatribune.com/bangladesh/foreign-affairs/427536/anee-bangladesh-hopes-for-new-ganges-treaty-with",
+              "en": "Anee: Bangladesh hopes for new Ganges treaty with India",
+              "bn": "মূল ইংরেজি শিরোনাম: Anee: Bangladesh hopes for new Ganges treaty with India",
+              "d_en": "He says Bangladesh to decide reply to India's December 4 letter with the foreign ministry Details ]]>",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: He says Bangladesh to decide reply to India's December 4 letter with the foreign ministry Details ]]>",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T11:11:24Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Dhaka Tribune",
+              "url": "https://www.dhakatribune.com/showtime/427523/the-six-million-dollar-man-star-lee-majors-dies",
+              "en": "'The Six Million Dollar Man' star Lee Majors dies at 87",
+              "bn": "মূল ইংরেজি শিরোনাম: 'The Six Million Dollar Man' star Lee Majors dies at 87",
+              "d_en": "The veteran actor rose to fame through iconic television roles that made him a household name across generations. Details ]]>",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: The veteran actor rose to fame through iconic television roles that made him a household name across generations. Details ]]>",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T11:05:02Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Dhaka Tribune",
+              "url": "https://www.dhakatribune.com/showtime/427526/american-pie-singer-don-mclean-dies-at-81",
+              "en": "'American Pie' singer Don McLean dies at 81",
+              "bn": "মূল ইংরেজি শিরোনাম: 'American Pie' singer Don McLean dies at 81",
+              "d_en": "The singer leaves behind a legacy spanning more than five decades Details ]]>",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: The singer leaves behind a legacy spanning more than five decades Details ]]>",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T11:03:11Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Dhaka Tribune",
+              "url": "https://www.dhakatribune.com/bangladesh/427535/gold-worth-tk4.79c-seized-from-two-passengers-at",
+              "en": "Gold worth Tk4.79C seized from two passengers at Chittagong airport",
+              "bn": "মূল ইংরেজি শিরোনাম: Gold worth Tk4.79C seized from two passengers at Chittagong airport",
+              "d_en": "Customs officials recovered 1.5kg of gold paste from each passenger, along with 200 grams of 22-carat gold jewellery Details ]]>",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: Customs officials recovered 1.5kg of gold paste from each passenger, along with 200 grams of 22-carat gold jewellery Details ]]>",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T10:56:54Z",
+              "date": "2026-12-14"
             }
           ]
         },
@@ -4720,6 +4828,54 @@
               "feed": "rss",
               "language": "en",
               "publishedAt": "2026-12-14T10:55:44Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Dhaka Tribune",
+              "url": "https://www.dhakatribune.com/bangladesh/427538/information-commissioner-free-flow-of-information",
+              "en": "Information commissioner: Free flow of information crucial to credible elections",
+              "bn": "মূল ইংরেজি শিরোনাম: Information commissioner: Free flow of information crucial to credible elections",
+              "d_en": "He says media accountability and verified reporting are essential to strengthening democratic practices Details ]]>",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: He says media accountability and verified reporting are essential to strengthening democratic practices Details ]]>",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T11:35:05Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Dhaka Tribune",
+              "url": "https://www.dhakatribune.com/world/europe/427534/uk-accuses-russia-of-cyberattack-on-energy-sector",
+              "en": "UK accuses Russia of cyberattack on energy sector",
+              "bn": "মূল ইংরেজি শিরোনাম: UK accuses Russia of cyberattack on energy sector",
+              "d_en": "Britain says the attack’s impact was limited, without threatening energy supplies UK government imposes sanctions on Russia’s FSB Centre 16 unit Details ]]>",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: Britain says the attack’s impact was limited, without threatening energy supplies UK government imposes sanctions on Russia’s FSB Centre 16 unit Details ]]>",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T10:54:19Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Dhaka Tribune",
+              "url": "https://www.dhakatribune.com/bangladesh/court/427533/court-orders-trial-of-anisul-huq-salman-f-rahman",
+              "en": "Court orders trial of Anisul Huq, Salman F Rahman in foreign exchange case",
+              "bn": "মূল ইংরেজি শিরোনাম: Court orders trial of Anisul Huq, Salman F Rahman in foreign exchange case",
+              "d_en": "Judge rejects discharge pleas of former law minister and Beximco vice-chairman; witness testimony set for January 12 Details ]]>",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: Judge rejects discharge pleas of former law minister and Beximco vice-chairman; witness testimony set for January 12 Details ]]>",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T10:54:17Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Dhaka Tribune",
+              "url": "https://www.dhakatribune.com/world/north-america/427532/trump-hosts-g20-amid-tensions-over-putin-call",
+              "en": "Trump hosts G20 amid tensions over Putin call",
+              "bn": "মূল ইংরেজি শিরোনাম: Trump hosts G20 amid tensions over Putin call",
+              "d_en": "British Prime Minister Andy Burnham vows to confront Putin over Ukraine Chinese President Xi Jinping attends alongside other major world leaders Details ]]>",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: British Prime Minister Andy Burnham vows to confront Putin over Ukraine Chinese President Xi Jinping attends alongside other major world leaders Details ]]>",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T10:36:23Z",
               "date": "2026-12-14"
             }
           ]
@@ -13704,7 +13860,7 @@
     {
       "date": "2026-12",
       "source": "researched-archive",
-      "updatedAt": "2026-12-14T12:23:48Z",
+      "updatedAt": "2026-12-14T12:25:41Z",
       "title_en": "December 2026 — Monthly Affairs",
       "title_bn": "মাসিক কারেন্ট অ্যাফেয়ার্স — ডিসেম্বর ২০২৬",
       "top": [
@@ -16798,6 +16954,18 @@
               "language": "bn",
               "publishedAt": "2026-12-14T12:22:05Z",
               "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1190287",
+              "en": "Original Bangla headline: শহীদ বুদ্ধিজীবীদের স্বপ্নের বাংলাদেশ গড়ার দায়িত্ব তরুণদের: ডিসি ফরিদা",
+              "bn": "শহীদ বুদ্ধিজীবীদের স্বপ্নের বাংলাদেশ গড়ার দায়িত্ব তরুণদের: ডিসি ফরিদা",
+              "d_en": "Original Bengali-source description: ফরিদা খানম বলেন, ১৯৭১ সালের মুক্তিযুদ্ধের শেষ পর্যায়ে পাকিস্তানি বাহিনী ও তাদের এদেশীয় সহযোগীরা পরিকল্পিতভাবে শিক্ষক, চিকিৎসক, প্রকৌশলী, সাংবাদিক, সাহিত্যিক ও গবেষকদের হত্যা করে...",
+              "d_bn": "ফরিদা খানম বলেন, ১৯৭১ সালের মুক্তিযুদ্ধের শেষ পর্যায়ে পাকিস্তানি বাহিনী ও তাদের এদেশীয় সহযোগীরা পরিকল্পিতভাবে শিক্ষক, চিকিৎসক, প্রকৌশলী, সাংবাদিক, সাহিত্যিক ও গবেষকদের হত্যা করে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T12:24:47Z",
+              "date": "2026-12-14"
             }
           ]
         },
@@ -17769,6 +17937,102 @@
               "language": "en",
               "publishedAt": "2026-12-14T12:00:00Z",
               "date": "2026-12-14"
+            },
+            {
+              "src": "Dhaka Tribune",
+              "url": "https://www.dhakatribune.com/bangladesh/court/427541/yamin-murder-case-testimony-deferred-to-january-5",
+              "en": "Yamin murder case testimony deferred to January 5",
+              "bn": "মূল ইংরেজি শিরোনাম: Yamin murder case testimony deferred to January 5",
+              "d_en": "Six accused have so far been arrested Details ]]>",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: Six accused have so far been arrested Details ]]>",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T11:56:12Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Dhaka Tribune",
+              "url": "https://www.dhakatribune.com/business/427540/miniso-launches-marvel-avengers-doomsday",
+              "en": "Miniso launches Marvel Avengers: Doomsday collection at Centrepoint",
+              "bn": "মূল ইংরেজি শিরোনাম: Miniso launches Marvel Avengers: Doomsday collection at Centrepoint",
+              "d_en": "Marvel fans began queuing at Centrepoint from 5:30 AM on December 11 for the highly anticipated launch of Miniso&rsquo;s official Marvel Avengers: Doomsday product collection, driving record-breaking sales and footfall. Miniso is the only retail destination in Bangladesh offering officially licensed Marvel Avengers merchandise. The official launch was marked by a ceremonial ribbon-cutting in... Details ]]>",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: Marvel fans began queuing at Centrepoint from 5:30 AM on December 11 for the highly anticipated launch of Miniso&rsquo;s official Marvel Avengers: Doomsday product collection, driving record-breaking sales and footfall. Miniso is the only retail destination in Bangladesh offering officially licensed Marvel Avengers merchandise. The official launch was marked by a ceremonial ribbon-cutting in... Details ]]>",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T11:51:16Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Dhaka Tribune",
+              "url": "https://www.dhakatribune.com/business/427539/aci-brands-named-bangladesh%E2%80%99s-most-loved-across",
+              "en": "ACI Brands named Bangladesh’s most loved across multiple categories",
+              "bn": "মূল ইংরেজি শিরোনাম: ACI Brands named Bangladesh’s most loved across multiple categories",
+              "d_en": "Advanced Chemical Industries PLC (ACI) received four honours at Bangladesh Brand Forum&rsquo;s Best Brand Awards 2026, with ACI Pure Salt, Shwapno, Savlon and Yamaha named Bangladesh&rsquo;s most loved brands in their respective categories. The recognition reflects the trust and love ACI has earned from millions of Bangladeshis across diverse aspects of everyday life, from food and retail to... Details ]]>",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: Advanced Chemical Industries PLC (ACI) received four honours at Bangladesh Brand Forum&rsquo;s Best Brand Awards 2026, with ACI Pure Salt, Shwapno, Savlon and Yamaha named Bangladesh&rsquo;s most loved brands in their respective categories. The recognition reflects the trust and love ACI has earned from millions of Bangladeshis across diverse aspects of everyday life, from food and retail to... Details ]]>",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T11:46:52Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Dhaka Tribune",
+              "url": "https://www.dhakatribune.com/bangladesh/427537/srb-tightens-security-ahead-of-victory-day",
+              "en": "SRB tightens security ahead of Victory Day, Christmas",
+              "bn": "মূল ইংরেজি শিরোনাম: SRB tightens security ahead of Victory Day, Christmas",
+              "d_en": "'Intelligence surveillance, patrols, block raids and checkpoint operations around key installations have been intensified,' SRB spokesperson Wing Commander Tajminur Rahman Chowdhury said Details ]]>",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: 'Intelligence surveillance, patrols, block raids and checkpoint operations around key installations have been intensified,' SRB spokesperson Wing Commander Tajminur Rahman Chowdhury said Details ]]>",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T11:31:57Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Dhaka Tribune",
+              "url": "https://www.dhakatribune.com/bangladesh/foreign-affairs/427536/anee-bangladesh-hopes-for-new-ganges-treaty-with",
+              "en": "Anee: Bangladesh hopes for new Ganges treaty with India",
+              "bn": "মূল ইংরেজি শিরোনাম: Anee: Bangladesh hopes for new Ganges treaty with India",
+              "d_en": "He says Bangladesh to decide reply to India's December 4 letter with the foreign ministry Details ]]>",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: He says Bangladesh to decide reply to India's December 4 letter with the foreign ministry Details ]]>",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T11:11:24Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Dhaka Tribune",
+              "url": "https://www.dhakatribune.com/showtime/427523/the-six-million-dollar-man-star-lee-majors-dies",
+              "en": "'The Six Million Dollar Man' star Lee Majors dies at 87",
+              "bn": "মূল ইংরেজি শিরোনাম: 'The Six Million Dollar Man' star Lee Majors dies at 87",
+              "d_en": "The veteran actor rose to fame through iconic television roles that made him a household name across generations. Details ]]>",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: The veteran actor rose to fame through iconic television roles that made him a household name across generations. Details ]]>",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T11:05:02Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Dhaka Tribune",
+              "url": "https://www.dhakatribune.com/showtime/427526/american-pie-singer-don-mclean-dies-at-81",
+              "en": "'American Pie' singer Don McLean dies at 81",
+              "bn": "মূল ইংরেজি শিরোনাম: 'American Pie' singer Don McLean dies at 81",
+              "d_en": "The singer leaves behind a legacy spanning more than five decades Details ]]>",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: The singer leaves behind a legacy spanning more than five decades Details ]]>",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T11:03:11Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Dhaka Tribune",
+              "url": "https://www.dhakatribune.com/bangladesh/427535/gold-worth-tk4.79c-seized-from-two-passengers-at",
+              "en": "Gold worth Tk4.79C seized from two passengers at Chittagong airport",
+              "bn": "মূল ইংরেজি শিরোনাম: Gold worth Tk4.79C seized from two passengers at Chittagong airport",
+              "d_en": "Customs officials recovered 1.5kg of gold paste from each passenger, along with 200 grams of 22-carat gold jewellery Details ]]>",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: Customs officials recovered 1.5kg of gold paste from each passenger, along with 200 grams of 22-carat gold jewellery Details ]]>",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T10:56:54Z",
+              "date": "2026-12-14"
             }
           ]
         },
@@ -18346,6 +18610,54 @@
               "feed": "rss",
               "language": "en",
               "publishedAt": "2026-12-14T10:55:44Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Dhaka Tribune",
+              "url": "https://www.dhakatribune.com/bangladesh/427538/information-commissioner-free-flow-of-information",
+              "en": "Information commissioner: Free flow of information crucial to credible elections",
+              "bn": "মূল ইংরেজি শিরোনাম: Information commissioner: Free flow of information crucial to credible elections",
+              "d_en": "He says media accountability and verified reporting are essential to strengthening democratic practices Details ]]>",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: He says media accountability and verified reporting are essential to strengthening democratic practices Details ]]>",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T11:35:05Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Dhaka Tribune",
+              "url": "https://www.dhakatribune.com/world/europe/427534/uk-accuses-russia-of-cyberattack-on-energy-sector",
+              "en": "UK accuses Russia of cyberattack on energy sector",
+              "bn": "মূল ইংরেজি শিরোনাম: UK accuses Russia of cyberattack on energy sector",
+              "d_en": "Britain says the attack’s impact was limited, without threatening energy supplies UK government imposes sanctions on Russia’s FSB Centre 16 unit Details ]]>",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: Britain says the attack’s impact was limited, without threatening energy supplies UK government imposes sanctions on Russia’s FSB Centre 16 unit Details ]]>",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T10:54:19Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Dhaka Tribune",
+              "url": "https://www.dhakatribune.com/bangladesh/court/427533/court-orders-trial-of-anisul-huq-salman-f-rahman",
+              "en": "Court orders trial of Anisul Huq, Salman F Rahman in foreign exchange case",
+              "bn": "মূল ইংরেজি শিরোনাম: Court orders trial of Anisul Huq, Salman F Rahman in foreign exchange case",
+              "d_en": "Judge rejects discharge pleas of former law minister and Beximco vice-chairman; witness testimony set for January 12 Details ]]>",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: Judge rejects discharge pleas of former law minister and Beximco vice-chairman; witness testimony set for January 12 Details ]]>",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T10:54:17Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Dhaka Tribune",
+              "url": "https://www.dhakatribune.com/world/north-america/427532/trump-hosts-g20-amid-tensions-over-putin-call",
+              "en": "Trump hosts G20 amid tensions over Putin call",
+              "bn": "মূল ইংরেজি শিরোনাম: Trump hosts G20 amid tensions over Putin call",
+              "d_en": "British Prime Minister Andy Burnham vows to confront Putin over Ukraine Chinese President Xi Jinping attends alongside other major world leaders Details ]]>",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: British Prime Minister Andy Burnham vows to confront Putin over Ukraine Chinese President Xi Jinping attends alongside other major world leaders Details ]]>",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T10:36:23Z",
               "date": "2026-12-14"
             }
           ]
@@ -23019,7 +23331,7 @@
     {
       "date": "2026",
       "source": "researched-archive",
-      "updatedAt": "2026-12-14T12:23:48Z",
+      "updatedAt": "2026-12-14T12:25:41Z",
       "title_en": "Yearly Current Affairs — 2026",
       "title_bn": "বার্ষিক কারেন্ট অ্যাফেয়ার্স — ২০২৬",
       "top": [
@@ -26561,6 +26873,18 @@
               "language": "bn",
               "publishedAt": "2026-12-14T12:22:05Z",
               "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1190287",
+              "en": "Original Bangla headline: শহীদ বুদ্ধিজীবীদের স্বপ্নের বাংলাদেশ গড়ার দায়িত্ব তরুণদের: ডিসি ফরিদা",
+              "bn": "শহীদ বুদ্ধিজীবীদের স্বপ্নের বাংলাদেশ গড়ার দায়িত্ব তরুণদের: ডিসি ফরিদা",
+              "d_en": "Original Bengali-source description: ফরিদা খানম বলেন, ১৯৭১ সালের মুক্তিযুদ্ধের শেষ পর্যায়ে পাকিস্তানি বাহিনী ও তাদের এদেশীয় সহযোগীরা পরিকল্পিতভাবে শিক্ষক, চিকিৎসক, প্রকৌশলী, সাংবাদিক, সাহিত্যিক ও গবেষকদের হত্যা করে...",
+              "d_bn": "ফরিদা খানম বলেন, ১৯৭১ সালের মুক্তিযুদ্ধের শেষ পর্যায়ে পাকিস্তানি বাহিনী ও তাদের এদেশীয় সহযোগীরা পরিকল্পিতভাবে শিক্ষক, চিকিৎসক, প্রকৌশলী, সাংবাদিক, সাহিত্যিক ও গবেষকদের হত্যা করে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T12:24:47Z",
+              "date": "2026-12-14"
             }
           ]
         },
@@ -28107,6 +28431,102 @@
               "feed": "rss",
               "language": "en",
               "publishedAt": "2026-12-14T12:00:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Dhaka Tribune",
+              "url": "https://www.dhakatribune.com/bangladesh/court/427541/yamin-murder-case-testimony-deferred-to-january-5",
+              "en": "Yamin murder case testimony deferred to January 5",
+              "bn": "মূল ইংরেজি শিরোনাম: Yamin murder case testimony deferred to January 5",
+              "d_en": "Six accused have so far been arrested Details ]]>",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: Six accused have so far been arrested Details ]]>",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T11:56:12Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Dhaka Tribune",
+              "url": "https://www.dhakatribune.com/business/427540/miniso-launches-marvel-avengers-doomsday",
+              "en": "Miniso launches Marvel Avengers: Doomsday collection at Centrepoint",
+              "bn": "মূল ইংরেজি শিরোনাম: Miniso launches Marvel Avengers: Doomsday collection at Centrepoint",
+              "d_en": "Marvel fans began queuing at Centrepoint from 5:30 AM on December 11 for the highly anticipated launch of Miniso&rsquo;s official Marvel Avengers: Doomsday product collection, driving record-breaking sales and footfall. Miniso is the only retail destination in Bangladesh offering officially licensed Marvel Avengers merchandise. The official launch was marked by a ceremonial ribbon-cutting in... Details ]]>",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: Marvel fans began queuing at Centrepoint from 5:30 AM on December 11 for the highly anticipated launch of Miniso&rsquo;s official Marvel Avengers: Doomsday product collection, driving record-breaking sales and footfall. Miniso is the only retail destination in Bangladesh offering officially licensed Marvel Avengers merchandise. The official launch was marked by a ceremonial ribbon-cutting in... Details ]]>",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T11:51:16Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Dhaka Tribune",
+              "url": "https://www.dhakatribune.com/business/427539/aci-brands-named-bangladesh%E2%80%99s-most-loved-across",
+              "en": "ACI Brands named Bangladesh’s most loved across multiple categories",
+              "bn": "মূল ইংরেজি শিরোনাম: ACI Brands named Bangladesh’s most loved across multiple categories",
+              "d_en": "Advanced Chemical Industries PLC (ACI) received four honours at Bangladesh Brand Forum&rsquo;s Best Brand Awards 2026, with ACI Pure Salt, Shwapno, Savlon and Yamaha named Bangladesh&rsquo;s most loved brands in their respective categories. The recognition reflects the trust and love ACI has earned from millions of Bangladeshis across diverse aspects of everyday life, from food and retail to... Details ]]>",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: Advanced Chemical Industries PLC (ACI) received four honours at Bangladesh Brand Forum&rsquo;s Best Brand Awards 2026, with ACI Pure Salt, Shwapno, Savlon and Yamaha named Bangladesh&rsquo;s most loved brands in their respective categories. The recognition reflects the trust and love ACI has earned from millions of Bangladeshis across diverse aspects of everyday life, from food and retail to... Details ]]>",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T11:46:52Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Dhaka Tribune",
+              "url": "https://www.dhakatribune.com/bangladesh/427537/srb-tightens-security-ahead-of-victory-day",
+              "en": "SRB tightens security ahead of Victory Day, Christmas",
+              "bn": "মূল ইংরেজি শিরোনাম: SRB tightens security ahead of Victory Day, Christmas",
+              "d_en": "'Intelligence surveillance, patrols, block raids and checkpoint operations around key installations have been intensified,' SRB spokesperson Wing Commander Tajminur Rahman Chowdhury said Details ]]>",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: 'Intelligence surveillance, patrols, block raids and checkpoint operations around key installations have been intensified,' SRB spokesperson Wing Commander Tajminur Rahman Chowdhury said Details ]]>",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T11:31:57Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Dhaka Tribune",
+              "url": "https://www.dhakatribune.com/bangladesh/foreign-affairs/427536/anee-bangladesh-hopes-for-new-ganges-treaty-with",
+              "en": "Anee: Bangladesh hopes for new Ganges treaty with India",
+              "bn": "মূল ইংরেজি শিরোনাম: Anee: Bangladesh hopes for new Ganges treaty with India",
+              "d_en": "He says Bangladesh to decide reply to India's December 4 letter with the foreign ministry Details ]]>",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: He says Bangladesh to decide reply to India's December 4 letter with the foreign ministry Details ]]>",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T11:11:24Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Dhaka Tribune",
+              "url": "https://www.dhakatribune.com/showtime/427523/the-six-million-dollar-man-star-lee-majors-dies",
+              "en": "'The Six Million Dollar Man' star Lee Majors dies at 87",
+              "bn": "মূল ইংরেজি শিরোনাম: 'The Six Million Dollar Man' star Lee Majors dies at 87",
+              "d_en": "The veteran actor rose to fame through iconic television roles that made him a household name across generations. Details ]]>",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: The veteran actor rose to fame through iconic television roles that made him a household name across generations. Details ]]>",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T11:05:02Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Dhaka Tribune",
+              "url": "https://www.dhakatribune.com/showtime/427526/american-pie-singer-don-mclean-dies-at-81",
+              "en": "'American Pie' singer Don McLean dies at 81",
+              "bn": "মূল ইংরেজি শিরোনাম: 'American Pie' singer Don McLean dies at 81",
+              "d_en": "The singer leaves behind a legacy spanning more than five decades Details ]]>",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: The singer leaves behind a legacy spanning more than five decades Details ]]>",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T11:03:11Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Dhaka Tribune",
+              "url": "https://www.dhakatribune.com/bangladesh/427535/gold-worth-tk4.79c-seized-from-two-passengers-at",
+              "en": "Gold worth Tk4.79C seized from two passengers at Chittagong airport",
+              "bn": "মূল ইংরেজি শিরোনাম: Gold worth Tk4.79C seized from two passengers at Chittagong airport",
+              "d_en": "Customs officials recovered 1.5kg of gold paste from each passenger, along with 200 grams of 22-carat gold jewellery Details ]]>",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: Customs officials recovered 1.5kg of gold paste from each passenger, along with 200 grams of 22-carat gold jewellery Details ]]>",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T10:56:54Z",
               "date": "2026-12-14"
             }
           ]
@@ -31806,6 +32226,54 @@
               "language": "en",
               "publishedAt": "2026-12-14T10:55:44Z",
               "date": "2026-12-14"
+            },
+            {
+              "src": "Dhaka Tribune",
+              "url": "https://www.dhakatribune.com/bangladesh/427538/information-commissioner-free-flow-of-information",
+              "en": "Information commissioner: Free flow of information crucial to credible elections",
+              "bn": "মূল ইংরেজি শিরোনাম: Information commissioner: Free flow of information crucial to credible elections",
+              "d_en": "He says media accountability and verified reporting are essential to strengthening democratic practices Details ]]>",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: He says media accountability and verified reporting are essential to strengthening democratic practices Details ]]>",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T11:35:05Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Dhaka Tribune",
+              "url": "https://www.dhakatribune.com/world/europe/427534/uk-accuses-russia-of-cyberattack-on-energy-sector",
+              "en": "UK accuses Russia of cyberattack on energy sector",
+              "bn": "মূল ইংরেজি শিরোনাম: UK accuses Russia of cyberattack on energy sector",
+              "d_en": "Britain says the attack’s impact was limited, without threatening energy supplies UK government imposes sanctions on Russia’s FSB Centre 16 unit Details ]]>",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: Britain says the attack’s impact was limited, without threatening energy supplies UK government imposes sanctions on Russia’s FSB Centre 16 unit Details ]]>",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T10:54:19Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Dhaka Tribune",
+              "url": "https://www.dhakatribune.com/bangladesh/court/427533/court-orders-trial-of-anisul-huq-salman-f-rahman",
+              "en": "Court orders trial of Anisul Huq, Salman F Rahman in foreign exchange case",
+              "bn": "মূল ইংরেজি শিরোনাম: Court orders trial of Anisul Huq, Salman F Rahman in foreign exchange case",
+              "d_en": "Judge rejects discharge pleas of former law minister and Beximco vice-chairman; witness testimony set for January 12 Details ]]>",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: Judge rejects discharge pleas of former law minister and Beximco vice-chairman; witness testimony set for January 12 Details ]]>",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T10:54:17Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Dhaka Tribune",
+              "url": "https://www.dhakatribune.com/world/north-america/427532/trump-hosts-g20-amid-tensions-over-putin-call",
+              "en": "Trump hosts G20 amid tensions over Putin call",
+              "bn": "মূল ইংরেজি শিরোনাম: Trump hosts G20 amid tensions over Putin call",
+              "d_en": "British Prime Minister Andy Burnham vows to confront Putin over Ukraine Chinese President Xi Jinping attends alongside other major world leaders Details ]]>",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: British Prime Minister Andy Burnham vows to confront Putin over Ukraine Chinese President Xi Jinping attends alongside other major world leaders Details ]]>",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T10:36:23Z",
+              "date": "2026-12-14"
             }
           ]
         },
@@ -33907,7 +34375,7 @@
   "digest": [
     {
       "date": "2026-12-14",
-      "updatedAt": "2026-12-14T12:23:48Z",
+      "updatedAt": "2026-12-14T12:25:41Z",
       "title_en": "Newspaper digest — 14 December 2026",
       "title_bn": "সংবাদপত্রের সারসংক্ষেপ — ১৪ ডিসেম্বর ২০২৬",
       "topics": [
@@ -38084,6 +38552,149 @@
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168995",
           "date": "2026-12-14",
           "publishedAt": "2026-12-14T12:00:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: শহীদ বুদ্ধিজীবীদের স্বপ্নের বাংলাদেশ গড়ার দায়িত্ব তরুণদের: ডিসি ফরিদা",
+          "title_bn": "শহীদ বুদ্ধিজীবীদের স্বপ্নের বাংলাদেশ গড়ার দায়িত্ব তরুণদের: ডিসি ফরিদা",
+          "sum_bn": "ফরিদা খানম বলেন, ১৯৭১ সালের মুক্তিযুদ্ধের শেষ পর্যায়ে পাকিস্তানি বাহিনী ও তাদের এদেশীয় সহযোগীরা পরিকল্পিতভাবে শিক্ষক, চিকিৎসক, প্রকৌশলী, সাংবাদিক, সাহিত্যিক ও গবেষকদের হত্যা করে...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1190287",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T12:24:47Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "intl",
+          "title_en": "Yamin murder case testimony deferred to January 5",
+          "title_bn": "মূল ইংরেজি শিরোনাম: Yamin murder case testimony deferred to January 5",
+          "sum_bn": "ইংরেজি সূত্রের মূল বিবরণ: Six accused have so far been arrested Details ]]>",
+          "src": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/court/427541/yamin-murder-case-testimony-deferred-to-january-5",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T11:56:12Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "intl",
+          "title_en": "Miniso launches Marvel Avengers: Doomsday collection at Centrepoint",
+          "title_bn": "মূল ইংরেজি শিরোনাম: Miniso launches Marvel Avengers: Doomsday collection at Centrepoint",
+          "sum_bn": "ইংরেজি সূত্রের মূল বিবরণ: Marvel fans began queuing at Centrepoint from 5:30 AM on December 11 for the highly anticipated launch of Miniso&rsquo;s official Marvel Avengers: Doomsday product collection, driving record-breaking sales and footfall. Miniso is the only retail destination in Bangladesh offering officially licensed Marvel Avengers merchandise. The official launch was marked by a ceremonial ribbon-cutting in... Details ]]>",
+          "src": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/business/427540/miniso-launches-marvel-avengers-doomsday",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T11:51:16Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "intl",
+          "title_en": "ACI Brands named Bangladesh’s most loved across multiple categories",
+          "title_bn": "মূল ইংরেজি শিরোনাম: ACI Brands named Bangladesh’s most loved across multiple categories",
+          "sum_bn": "ইংরেজি সূত্রের মূল বিবরণ: Advanced Chemical Industries PLC (ACI) received four honours at Bangladesh Brand Forum&rsquo;s Best Brand Awards 2026, with ACI Pure Salt, Shwapno, Savlon and Yamaha named Bangladesh&rsquo;s most loved brands in their respective categories. The recognition reflects the trust and love ACI has earned from millions of Bangladeshis across diverse aspects of everyday life, from food and retail to... Details ]]>",
+          "src": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/business/427539/aci-brands-named-bangladesh%E2%80%99s-most-loved-across",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T11:46:52Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "pol",
+          "title_en": "Information commissioner: Free flow of information crucial to credible elections",
+          "title_bn": "মূল ইংরেজি শিরোনাম: Information commissioner: Free flow of information crucial to credible elections",
+          "sum_bn": "ইংরেজি সূত্রের মূল বিবরণ: He says media accountability and verified reporting are essential to strengthening democratic practices Details ]]>",
+          "src": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/427538/information-commissioner-free-flow-of-information",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T11:35:05Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "intl",
+          "title_en": "SRB tightens security ahead of Victory Day, Christmas",
+          "title_bn": "মূল ইংরেজি শিরোনাম: SRB tightens security ahead of Victory Day, Christmas",
+          "sum_bn": "ইংরেজি সূত্রের মূল বিবরণ: 'Intelligence surveillance, patrols, block raids and checkpoint operations around key installations have been intensified,' SRB spokesperson Wing Commander Tajminur Rahman Chowdhury said Details ]]>",
+          "src": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/427537/srb-tightens-security-ahead-of-victory-day",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T11:31:57Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "intl",
+          "title_en": "Anee: Bangladesh hopes for new Ganges treaty with India",
+          "title_bn": "মূল ইংরেজি শিরোনাম: Anee: Bangladesh hopes for new Ganges treaty with India",
+          "sum_bn": "ইংরেজি সূত্রের মূল বিবরণ: He says Bangladesh to decide reply to India's December 4 letter with the foreign ministry Details ]]>",
+          "src": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/foreign-affairs/427536/anee-bangladesh-hopes-for-new-ganges-treaty-with",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T11:11:24Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "intl",
+          "title_en": "'The Six Million Dollar Man' star Lee Majors dies at 87",
+          "title_bn": "মূল ইংরেজি শিরোনাম: 'The Six Million Dollar Man' star Lee Majors dies at 87",
+          "sum_bn": "ইংরেজি সূত্রের মূল বিবরণ: The veteran actor rose to fame through iconic television roles that made him a household name across generations. Details ]]>",
+          "src": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/showtime/427523/the-six-million-dollar-man-star-lee-majors-dies",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T11:05:02Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "intl",
+          "title_en": "'American Pie' singer Don McLean dies at 81",
+          "title_bn": "মূল ইংরেজি শিরোনাম: 'American Pie' singer Don McLean dies at 81",
+          "sum_bn": "ইংরেজি সূত্রের মূল বিবরণ: The singer leaves behind a legacy spanning more than five decades Details ]]>",
+          "src": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/showtime/427526/american-pie-singer-don-mclean-dies-at-81",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T11:03:11Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "intl",
+          "title_en": "Gold worth Tk4.79C seized from two passengers at Chittagong airport",
+          "title_bn": "মূল ইংরেজি শিরোনাম: Gold worth Tk4.79C seized from two passengers at Chittagong airport",
+          "sum_bn": "ইংরেজি সূত্রের মূল বিবরণ: Customs officials recovered 1.5kg of gold paste from each passenger, along with 200 grams of 22-carat gold jewellery Details ]]>",
+          "src": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/427535/gold-worth-tk4.79c-seized-from-two-passengers-at",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T10:56:54Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "pol",
+          "title_en": "UK accuses Russia of cyberattack on energy sector",
+          "title_bn": "মূল ইংরেজি শিরোনাম: UK accuses Russia of cyberattack on energy sector",
+          "sum_bn": "ইংরেজি সূত্রের মূল বিবরণ: Britain says the attack’s impact was limited, without threatening energy supplies UK government imposes sanctions on Russia’s FSB Centre 16 unit Details ]]>",
+          "src": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/world/europe/427534/uk-accuses-russia-of-cyberattack-on-energy-sector",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T10:54:19Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "pol",
+          "title_en": "Court orders trial of Anisul Huq, Salman F Rahman in foreign exchange case",
+          "title_bn": "মূল ইংরেজি শিরোনাম: Court orders trial of Anisul Huq, Salman F Rahman in foreign exchange case",
+          "sum_bn": "ইংরেজি সূত্রের মূল বিবরণ: Judge rejects discharge pleas of former law minister and Beximco vice-chairman; witness testimony set for January 12 Details ]]>",
+          "src": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/court/427533/court-orders-trial-of-anisul-huq-salman-f-rahman",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T10:54:17Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "pol",
+          "title_en": "Trump hosts G20 amid tensions over Putin call",
+          "title_bn": "মূল ইংরেজি শিরোনাম: Trump hosts G20 amid tensions over Putin call",
+          "sum_bn": "ইংরেজি সূত্রের মূল বিবরণ: British Prime Minister Andy Burnham vows to confront Putin over Ukraine Chinese President Xi Jinping attends alongside other major world leaders Details ]]>",
+          "src": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/world/north-america/427532/trump-hosts-g20-amid-tensions-over-putin-call",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T10:36:23Z",
           "feed": "rss"
         }
       ],
@@ -45379,7 +45990,7 @@
     ]
   },
   "collectorStatus": {
-    "checkedAt": "2026-12-14T12:24:21Z",
+    "checkedAt": "2026-12-14T12:26:24Z",
     "intervalMinutes": 15,
     "status": "warning",
     "feeds": [
@@ -45387,14 +45998,14 @@
         "source": "The Daily Star",
         "status": "warning",
         "items": 0,
-        "seconds": 0.1,
+        "seconds": 0.9,
         "message": "Feed responded, but no recent items could be parsed."
       },
       {
         "source": "bdnews24",
         "status": "ok",
         "items": 20,
-        "seconds": 0.1
+        "seconds": 0.2
       },
       {
         "source": "The Business Standard",
@@ -45406,57 +46017,70 @@
         "source": "Prothom Alo",
         "status": "ok",
         "items": 68,
-        "seconds": 0.1
+        "seconds": 0.2
       },
       {
         "source": "Jago News 24",
         "status": "ok",
         "items": 80,
-        "seconds": 0.8
+        "seconds": 0.4
       },
       {
-        "source": "Bangla News",
+        "source": "Bangla Tribune",
         "status": "error",
         "items": 0,
-        "seconds": 6.1,
+        "seconds": 6.2,
         "message": "Request failed after 3 attempts: HTTP Error 403: Forbidden"
       },
       {
-        "source": "Jugantor",
+        "source": "Dhaka Tribune",
+        "status": "ok",
+        "items": 80,
+        "seconds": 0.1
+      },
+      {
+        "source": "The Financial Express",
         "status": "error",
         "items": 0,
-        "seconds": 6.1,
+        "seconds": 7.0,
+        "message": "Request failed after 3 attempts: HTTP Error 404: Not Found"
+      },
+      {
+        "source": "New Age",
+        "status": "error",
+        "items": 0,
+        "seconds": 6.2,
         "message": "Request failed after 3 attempts: HTTP Error 403: Forbidden"
       },
       {
-        "source": "Kaler Kantho",
+        "source": "UNB",
         "status": "error",
         "items": 0,
-        "seconds": 6.1,
-        "message": "Request failed after 3 attempts: HTTP Error 403: Forbidden"
+        "seconds": 7.8,
+        "message": "Request failed after 3 attempts: HTTP Error 404: Not Found"
       },
       {
         "source": "BBC World",
         "status": "ok",
         "items": 23,
-        "seconds": 0.2
+        "seconds": 1.3
       },
       {
         "source": "UN News",
         "status": "ok",
-        "items": 4,
-        "seconds": 0.2
+        "items": 3,
+        "seconds": 0.1
       }
     ],
-    "feedSuccess": 6,
-    "feedTotal": 10,
+    "feedSuccess": 7,
+    "feedTotal": 12,
     "jobs": {
       "source": "Teletalk official live jobs list",
       "status": "ok",
       "activeJobs": 39,
-      "checkedAt": "2026-12-14T12:24:21Z"
+      "checkedAt": "2026-12-14T12:26:24Z"
     },
-    "newRssStories": 2,
+    "newRssStories": 13,
     "archiveHeadlinesAdded": 0,
     "jobsChanged": false,
     "result": "published"
