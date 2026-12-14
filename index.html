@@ -286,6 +286,13 @@ function rJobs(a){var all=jlist(),open=all.filter(function(j){return dleft(j)>=0
   l.forEach(function(j){jobCard(a,j)});
   var n=h('div','card');n.style.fontSize='13.5px';n.style.color='var(--mute)';n.textContent=L==='en'?'Dates come from published circulars and job lists; always confirm the start/end date and eligibility on the official circular before paying any fee. New circulars are added when you ask Claude to update jobs — this page cannot watch the web by itself.':'তারিখগুলো প্রকাশিত বিজ্ঞপ্তি ও চাকরির তালিকা থেকে নেওয়া; ফি দেওয়ার আগে অফিসিয়াল বিজ্ঞপ্তিতে শুরু/শেষ তারিখ ও যোগ্যতা মিলিয়ে নিন। ChatGPT বা Claude shared repository-তে আপডেট প্রকাশ করলে নতুন বিজ্ঞপ্তি দেখা যাবে — এই পেজ নিজে থেকে ওয়েব দেখতে পারে না।';a.appendChild(n)}
 function rNews(a){var c0=h('div','card hero');c0.appendChild(h('h2','','📰 '+(L==='en'?'Newspapers':'সংবাদপত্র')));c0.appendChild(h('p','',L==='en'?'Tap a paper to open its official site in a new tab.':'পত্রিকায় ট্যাপ করলে অফিসিয়াল সাইট নতুন ট্যাবে খুলবে।'));a.appendChild(c0);
+  var digestDates=Object.keys(D).sort().reverse();
+  if(digestDates.length){
+    var digestSelect=document.createElement('select');
+    digestDates.forEach(function(k){var o=document.createElement('option');o.value=k;o.textContent=lb2('daily',k);if(k===dsel)o.selected=true;digestSelect.appendChild(o)});
+    digestSelect.onchange=function(){dsel=digestSelect.value;dg='all';render()};
+    a.appendChild(digestSelect);
+  }
   digestCard(a);
   NEWS.forEach(function(g){var c=h('div','card');c.appendChild(h('b','',g[0]+' '+(L==='en'?g[2]:g[1])));g[3].forEach(function(p){var x=link('nl',L==='en'?p[1]:p[0],p[2]);x.textContent='';x.appendChild(document.createTextNode(L==='en'?p[1]:p[0]));x.appendChild(h('span','',L==='both'?p[1]+' ↗':'↗'));c.appendChild(x)});a.appendChild(c)})}
 function rLive(a){
@@ -383,7 +390,7 @@ function tickerCard(e,id){var c=h('div','tk'),up='';
 function worldFeed(a){var h0=h('div','card hero');h0.appendChild(h('h2','','🌍 '+(L==='en'?'World news':'বিশ্ব খবর')));h0.appendChild(h('p','',L==='en'?'International news from every saved daily edition, newest first.':'সংরক্ষিত সব দৈনিক সংস্করণের আন্তর্জাতিক খবর, নতুন আগে।'));a.appendChild(h0);var n=0;
   keys('daily').forEach(function(k){(S.daily[k].sections||[]).forEach(function(sc,si){if(sc.cat!=='intl'||!(sc.items||[]).length)return;n+=sc.items.length;var c=h('div','card sec');c.style.setProperty('--cc',cc(sc));var hh=h('h4','','🌍 '+lb2('daily',k));hh.appendChild(h('span','',N(sc.items.length)));c.appendChild(hh);sc.items.forEach(function(it,i){point(c,it,i,sc,'daily|'+k+'|'+si+'|'+i)});a.appendChild(c)})});
   if(!n){var em=h('div','card empty');em.appendChild(h('div','big','🌍'));em.appendChild(h('p','',L==='en'?'No world news saved yet.':'এখনো বিশ্ব খবর সংরক্ষিত নেই।'));a.appendChild(em)}}
-function navOf(t){return {monthly:'more',yearly:'more',saved:'more',news:'more',search:'more',admin:'more'}[t]||t}
+function navOf(t){return {monthly:'more',yearly:'more',saved:'more',news:'more',search:'more',admin:'more',live:'more'}[t]||t}
 function render(){var a=$('#app');a.textContent='';document.querySelectorAll('nav button').forEach(function(b){b.className=b.dataset.t===navOf(tab)?'on':''});
   var NB={home:'হোম',daily:'দৈনিক',jobs:'চাকরি',quiz:'কুইজ',more:'আরও'};document.querySelectorAll('nav button').forEach(function(b){b.lastChild.textContent=L==='en'?{home:'Home',daily:'Daily',jobs:'Jobs',quiz:'Quiz',more:'More'}[b.dataset.t]:NB[b.dataset.t]});
   if(tab==='home')rHome(a);else if(tab==='saved')rSaved(a);else if(tab==='quiz')rQuiz(a);else if(tab==='search')rSearch(a);else if(tab==='jobs')rJobs(a);else if(tab==='news')rNews(a);else if(tab==='live')rLive(a);else if(tab==='more')rMore(a);else if(tab==='admin')rAdmin(a);else rRead(a,tab);window.scrollTo(0,0)}
