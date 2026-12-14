@@ -1,30 +1,30 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T11:47:18Z",
+  "updatedAt": "2026-12-14T12:20:46Z",
   "note": "The 2026 public archive is reconstructed from Bangladesh Parliament Library e-Clipping: 356 linked headlines across 12 months and daily entries for 22 clipping dates, plus 6 researched key-date snapshots. Monthly archives use a phone-friendly selection of up to 30 linked clippings per month; this is not a full-text export of every original Claude Artifact record or every newspaper clipping. The live collector imports publisher RSS headlines and checks the official Teletalk jobs page every 30 minutes.",
   "editions": [
     {
       "date": "2026-12-14",
       "source": "researched",
-      "updatedAt": "2026-12-14T11:47:07Z",
+      "updatedAt": "2026-12-14T12:20:31Z",
       "title_en": "Daily Current Affairs — 14 December 2026",
       "title_bn": "দৈনিক কারেন্ট অ্যাফেয়ার্স — ১৪ ডিসেম্বর ২০২৬",
       "top": [
         {
-          "en": "Original Bangla headline: ইউপি নির্বাচনে বাবার প্রতিদ্বন্দ্বী ছেলে",
-          "bn": "ইউপি নির্বাচনে বাবার প্রতিদ্বন্দ্বী ছেলে"
+          "en": "Original Bangla headline: ককটেল বিস্ফোরণ মামলায় ৩ দিনের রিমান্ডে শেখ হাসিনার সাবেক গাড়িচালক",
+          "bn": "ককটেল বিস্ফোরণ মামলায় ৩ দিনের রিমান্ডে শেখ হাসিনার সাবেক গাড়িচালক"
         },
         {
-          "en": "Original Bangla headline: কোহিনূর কেমিক্যাল কোম্পানির বিশেষ সাধারণ সভা",
-          "bn": "কোহিনূর কেমিক্যাল কোম্পানির বিশেষ সাধারণ সভা"
+          "en": "Original Bangla headline: বনানীতে সেলুনের আড়ালে কিশোরীকে যৌন নিপীড়ন, বাড়ির মালিকসহ গ্রেফতার ৮",
+          "bn": "বনানীতে সেলুনের আড়ালে কিশোরীকে যৌন নিপীড়ন, বাড়ির মালিকসহ গ্রেফতার ৮"
         },
         {
-          "en": "Original Bangla headline: জাবিতে মাদরাসা শিক্ষার্থীদের প্রতি বৈষম্যের প্রতিবাদে মানববন্ধন",
-          "bn": "জাবিতে মাদরাসা শিক্ষার্থীদের প্রতি বৈষম্যের প্রতিবাদে মানববন্ধন"
+          "en": "Original Bangla headline: গৃহকর্মী নির্যাতন মামলা থেকে অব্যাহতি পেলেন বিমানের সাবেক এমডি",
+          "bn": "গৃহকর্মী নির্যাতন মামলা থেকে অব্যাহতি পেলেন বিমানের সাবেক এমডি"
         },
         {
-          "en": "Original Bangla headline: ইব্রাহিমের কাছে ক্ষমা চাইলেন আলিয়া? ভাইরাল পোস্ট ঘিরে বিতর্ক",
-          "bn": "ইব্রাহিমের কাছে ক্ষমা চাইলেন আলিয়া? ভাইরাল পোস্ট ঘিরে বিতর্ক"
+          "en": "Original Bangla headline: মুখ থুবড়ে পড়েছে সালমানের সিনেমা, শ্রদ্ধার আয় ৭০ কোটি",
+          "bn": "মুখ থুবড়ে পড়েছে সালমানের সিনেমা, শ্রদ্ধার আয় ৭০ কোটি"
         }
       ],
       "sections": [
@@ -2883,6 +2883,198 @@
               "language": "bn",
               "publishedAt": "2026-12-14T11:00:00Z",
               "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/law-courts/news/1190284",
+              "en": "Original Bangla headline: ককটেল বিস্ফোরণ মামলায় ৩ দিনের রিমান্ডে শেখ হাসিনার সাবেক গাড়িচালক",
+              "bn": "ককটেল বিস্ফোরণ মামলায় ৩ দিনের রিমান্ডে শেখ হাসিনার সাবেক গাড়িচালক",
+              "d_en": "Original Bengali-source description: গত ৬ ডিসেম্বর রাত সাড়ে ৮টার দিকে দারুস সালাম থানার গাবতলী মাজার রোড এলাকার লাকড়িপট্টি সংলগ্ন ২ নম্বর কলোনি বড় মসজিদের সামনে সড়কে ককটেল বিস্ফোরণের ঘটনা ঘটে। এ সময় ‘জয় বাংলা’ স্লোগান দিয়ে...",
+              "d_bn": "গত ৬ ডিসেম্বর রাত সাড়ে ৮টার দিকে দারুস সালাম থানার গাবতলী মাজার রোড এলাকার লাকড়িপট্টি সংলগ্ন ২ নম্বর কলোনি বড় মসজিদের সামনে সড়কে ককটেল বিস্ফোরণের ঘটনা ঘটে। এ সময় ‘জয় বাংলা’ স্লোগান দিয়ে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T12:18:18Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1190283",
+              "en": "Original Bangla headline: বনানীতে সেলুনের আড়ালে কিশোরীকে যৌন নিপীড়ন, বাড়ির মালিকসহ গ্রেফতার ৮",
+              "bn": "বনানীতে সেলুনের আড়ালে কিশোরীকে যৌন নিপীড়ন, বাড়ির মালিকসহ গ্রেফতার ৮",
+              "d_en": "Original Bengali-source description: রাজধানীর বনানীতে একটি সেলুনের আড়ালে কিশোরীকে আটকে রেখে যৌন শোষণের অভিযোগে আটজনকে গ্রেফতার করেছে পুলিশের অপরাধ তদন্ত বিভাগ (সিআইডি)। ১৭ বছরের ওই কিশোরীকেও উদ্ধার করা হয়েছে....",
+              "d_bn": "রাজধানীর বনানীতে একটি সেলুনের আড়ালে কিশোরীকে আটকে রেখে যৌন শোষণের অভিযোগে আটজনকে গ্রেফতার করেছে পুলিশের অপরাধ তদন্ত বিভাগ (সিআইডি)। ১৭ বছরের ওই কিশোরীকেও উদ্ধার করা হয়েছে....",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T12:16:55Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/law-courts/news/1190282",
+              "en": "Original Bangla headline: গৃহকর্মী নির্যাতন মামলা থেকে অব্যাহতি পেলেন বিমানের সাবেক এমডি",
+              "bn": "গৃহকর্মী নির্যাতন মামলা থেকে অব্যাহতি পেলেন বিমানের সাবেক এমডি",
+              "d_en": "Original Bengali-source description: ১১ বছরের এক শিশুকে নির্যাতনের অভিযোগে করা মামলায় বাংলাদেশ বিমানের সাবেক ব্যবস্থাপনা পরিচালক (এমডি) ও প্রধান নির্বাহী কর্মকর্তা শফিকুর রহমানকে অব্যাহতি দিয়েছেন আদালত...",
+              "d_bn": "১১ বছরের এক শিশুকে নির্যাতনের অভিযোগে করা মামলায় বাংলাদেশ বিমানের সাবেক ব্যবস্থাপনা পরিচালক (এমডি) ও প্রধান নির্বাহী কর্মকর্তা শফিকুর রহমানকে অব্যাহতি দিয়েছেন আদালত...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T12:16:48Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/entertainment/news/1190281",
+              "en": "Original Bangla headline: মুখ থুবড়ে পড়েছে সালমানের সিনেমা, শ্রদ্ধার আয় ৭০ কোটি",
+              "bn": "মুখ থুবড়ে পড়েছে সালমানের সিনেমা, শ্রদ্ধার আয় ৭০ কোটি",
+              "d_en": "Original Bengali-source description: বক্স অফিসে দারুণ ছন্দে রয়েছেন বলিউড অভিনেত্রী শ্রদ্ধা কাপুর। তার অভিনীত নতুন সিনেমা ‘ঈথা’ মুক্তির পর থেকেই দর্শকের সাড়া পাচ্ছে। অন্যদিকে সালমান.....",
+              "d_bn": "বক্স অফিসে দারুণ ছন্দে রয়েছেন বলিউড অভিনেত্রী শ্রদ্ধা কাপুর। তার অভিনীত নতুন সিনেমা ‘ঈথা’ মুক্তির পর থেকেই দর্শকের সাড়া পাচ্ছে। অন্যদিকে সালমান.....",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T12:16:09Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1190280",
+              "en": "Original Bangla headline: ৫ আগস্ট ভাঙা মুক্তিযুদ্ধের ভাস্কর্য আবারও বসানো হচ্ছে আগের জায়গায়",
+              "bn": "৫ আগস্ট ভাঙা মুক্তিযুদ্ধের ভাস্কর্য আবারও বসানো হচ্ছে আগের জায়গায়",
+              "d_en": "Original Bengali-source description: ২০২৪ সালের ৫ আগস্ট দিনাজপুরের বীরগঞ্জ উপজেলায় ভেঙে ফেলা মুক্তিযুদ্ধের স্মৃতিবিজড়িত ভাস্কর্যটি আবারও একই স্থানে স্থাপন করা হয়েছে।...",
+              "d_bn": "২০২৪ সালের ৫ আগস্ট দিনাজপুরের বীরগঞ্জ উপজেলায় ভেঙে ফেলা মুক্তিযুদ্ধের স্মৃতিবিজড়িত ভাস্কর্যটি আবারও একই স্থানে স্থাপন করা হয়েছে।...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T12:15:03Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1190279",
+              "en": "Original Bangla headline: ডিসেম্বরের শেষার্ধেও নাশকতার শঙ্কা, পুলিশ বলছে ‘ভীতি প্রদর্শন’",
+              "bn": "ডিসেম্বরের শেষার্ধেও নাশকতার শঙ্কা, পুলিশ বলছে ‘ভীতি প্রদর্শন’",
+              "d_en": "Original Bengali-source description: কার্যক্রম নিষিদ্ধ আওয়ামী লীগ ও এর অঙ্গসংগঠনগুলোর কর্মসূচি ঘিরে ঘটেছে নাশকতা ও সহিংসতা। ডিসেম্বরের শেষার্ধেও এমন পরিস্থিতির আশঙ্কা রয়েছে। তবে পুলিশ বলছে, এসব তৎপরতার...",
+              "d_bn": "কার্যক্রম নিষিদ্ধ আওয়ামী লীগ ও এর অঙ্গসংগঠনগুলোর কর্মসূচি ঘিরে ঘটেছে নাশকতা ও সহিংসতা। ডিসেম্বরের শেষার্ধেও এমন পরিস্থিতির আশঙ্কা রয়েছে। তবে পুলিশ বলছে, এসব তৎপরতার...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T12:11:42Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1190278",
+              "en": "Original Bangla headline: ধান সংগ্রহে অনিয়মের অভিযোগে খাদ্য কর্মকর্তাকে বদলি",
+              "bn": "ধান সংগ্রহে অনিয়মের অভিযোগে খাদ্য কর্মকর্তাকে বদলি",
+              "d_en": "Original Bengali-source description: পাবনার বেড়ায় উপজেলা খাদ্যগুদামে ধান সংগ্রহে অনিয়ম ও সিন্ডিকেটের অভিযোগে সংশ্লিষ্ট খাদ্য কর্মকর্তাকে বদলি করা হয়েছে...",
+              "d_bn": "পাবনার বেড়ায় উপজেলা খাদ্যগুদামে ধান সংগ্রহে অনিয়ম ও সিন্ডিকেটের অভিযোগে সংশ্লিষ্ট খাদ্য কর্মকর্তাকে বদলি করা হয়েছে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T12:11:16Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/law-courts/news/1190277",
+              "en": "Original Bangla headline: প্রশিক্ষণ কেন্দ্রের অর্থ আত্মসাৎ, সাবেক হিসাবরক্ষকের ৭ বছরের কারাদণ্ড",
+              "bn": "প্রশিক্ষণ কেন্দ্রের অর্থ আত্মসাৎ, সাবেক হিসাবরক্ষকের ৭ বছরের কারাদণ্ড",
+              "d_en": "Original Bengali-source description: সরকারি কারিগরি প্রশিক্ষণ কেন্দ্রের অর্থ আত্মসাতের ঘটনায় সাবেক এক ভারপ্রাপ্ত হিসাবরক্ষককে কারাদণ্ড দিয়েছেন আদালত...",
+              "d_bn": "সরকারি কারিগরি প্রশিক্ষণ কেন্দ্রের অর্থ আত্মসাতের ঘটনায় সাবেক এক ভারপ্রাপ্ত হিসাবরক্ষককে কারাদণ্ড দিয়েছেন আদালত...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T12:09:47Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/politics/news/1190276",
+              "en": "Original Bangla headline: শ্বাসকষ্ট নিয়ে সিসিইউতে হেফাজত আমির মুহিব্বুল্লাহ বাবুনগরী",
+              "bn": "শ্বাসকষ্ট নিয়ে সিসিইউতে হেফাজত আমির মুহিব্বুল্লাহ বাবুনগরী",
+              "d_en": "Original Bengali-source description: ব্যক্তিগত সহকারী আব্দুল খালেক জানান, দীর্ঘদিন ধরে বার্ধক্যজনিত নানা শারীরিক সমস্যায় ভুগছেন মাওলানা মুহিব্বুল্লাহ বাবুনগরী...",
+              "d_bn": "ব্যক্তিগত সহকারী আব্দুল খালেক জানান, দীর্ঘদিন ধরে বার্ধক্যজনিত নানা শারীরিক সমস্যায় ভুগছেন মাওলানা মুহিব্বুল্লাহ বাবুনগরী...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T12:09:08Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/entertainment/bollywood/ltx8memhbd",
+              "en": "Original Bangla headline: ৯ ঘণ্টা কাঁদার পর কারিনার প্রশ্ন, ‘কে মারা গেছেন?’",
+              "bn": "৯ ঘণ্টা কাঁদার পর কারিনার প্রশ্ন, ‘কে মারা গেছেন?’",
+              "d_en": "Original Bengali-source description: ৯ ঘণ্টা কাঁদার পর কারিনার প্রশ্ন, ‘কে মারা গেছেন?’",
+              "d_bn": "৯ ঘণ্টা কাঁদার পর কারিনার প্রশ্ন, ‘কে মারা গেছেন?’",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T12:00:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1190271",
+              "en": "Original Bangla headline: চট্টগ্রামের আগ্রাবাদ ও চমেক এলাকায় চসিকের অভিযান, উচ্ছেদ শতাধিক দোকান",
+              "bn": "চট্টগ্রামের আগ্রাবাদ ও চমেক এলাকায় চসিকের অভিযান, উচ্ছেদ শতাধিক দোকান",
+              "d_en": "Original Bengali-source description: অভিযানের প্রথম পর্যায়ে আগ্রাবাদ বাণিজ্যিক এলাকার বিভিন্ন সড়কের ফুটপাত দখল করে গড়ে তোলা প্রায় শতাধিক অস্থায়ী দোকান উচ্ছেদ করা হয়...",
+              "d_bn": "অভিযানের প্রথম পর্যায়ে আগ্রাবাদ বাণিজ্যিক এলাকার বিভিন্ন সড়কের ফুটপাত দখল করে গড়ে তোলা প্রায় শতাধিক অস্থায়ী দোকান উচ্ছেদ করা হয়...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:58:09Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/onnoalo/poem/5wgsmqrnix",
+              "en": "Original Bangla headline: শেষ বিকেলের লোকোমোটিভ",
+              "bn": "শেষ বিকেলের লোকোমোটিভ",
+              "d_en": "Original Bengali-source description: শেষ বিকেলের লোকোমোটিভ",
+              "d_bn": "শেষ বিকেলের লোকোমোটিভ",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:56:11Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1190269",
+              "en": "Original Bangla headline: ঢাকা-চট্টগ্রাম মহাসড়কে পড়ে আছে লোহার যন্ত্রাংশ, বাড়ছে দুর্ঘটনার ঝুঁকি",
+              "bn": "ঢাকা-চট্টগ্রাম মহাসড়কে পড়ে আছে লোহার যন্ত্রাংশ, বাড়ছে দুর্ঘটনার ঝুঁকি",
+              "d_en": "Original Bengali-source description: ঢাকা-চট্টগ্রাম মহাসড়কে পড়ে আছে লোহার যন্ত্রাংশ, বাড়ছে দুর্ঘটনার ঝুঁকি",
+              "d_bn": "ঢাকা-চট্টগ্রাম মহাসড়কে পড়ে আছে লোহার যন্ত্রাংশ, বাড়ছে দুর্ঘটনার ঝুঁকি",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:55:48Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.haal.fashion/celeb/look/zedi32ipjt",
+              "en": "Original Bangla headline: প্যাজেন্ট্রির জন্য একদম রেডি তমা মির্জা, দেখুন তাঁর ১২টি বিউটি কুইন লুক",
+              "bn": "প্যাজেন্ট্রির জন্য একদম রেডি তমা মির্জা, দেখুন তাঁর ১২টি বিউটি কুইন লুক",
+              "d_en": "Original Bengali-source description: প্যাজেন্ট্রির জন্য একদম রেডি তমা মির্জা, দেখুন তাঁর ১২টি বিউটি কুইন লুক",
+              "d_bn": "প্যাজেন্ট্রির জন্য একদম রেডি তমা মির্জা, দেখুন তাঁর ১২টি বিউটি কুইন লুক",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:51:55Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/world/middle-east/hy32h0xw2s",
+              "en": "Original Bangla headline: নেতানিয়াহু সরকারের ব্যর্থতা খুঁজতে ইসরায়েলে ৭ অক্টোবর হামলার তদন্তে কমিশন গঠন হচ্ছে",
+              "bn": "নেতানিয়াহু সরকারের ব্যর্থতা খুঁজতে ইসরায়েলে ৭ অক্টোবর হামলার তদন্তে কমিশন গঠন হচ্ছে",
+              "d_en": "Original Bengali-source description: নেতানিয়াহু সরকারের ব্যর্থতা খুঁজতে ইসরায়েলে ৭ অক্টোবর হামলার তদন্তে কমিশন গঠন হচ্ছে",
+              "d_bn": "নেতানিয়াহু সরকারের ব্যর্থতা খুঁজতে ইসরায়েলে ৭ অক্টোবর হামলার তদন্তে কমিশন গঠন হচ্ছে",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:48:58Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/world/india/3wx3yyqk9l",
+              "en": "Original Bangla headline: দিল্লিতে রাস্তায় কুকুরের সঙ্গে দুই তরুণের নাচ, পরে তাদের ফ্রিজে মিলল মাংস",
+              "bn": "দিল্লিতে রাস্তায় কুকুরের সঙ্গে দুই তরুণের নাচ, পরে তাদের ফ্রিজে মিলল মাংস",
+              "d_en": "Original Bengali-source description: দিল্লিতে রাস্তায় কুকুরের সঙ্গে দুই তরুণের নাচ, পরে তাদের ফ্রিজে মিলল মাংস",
+              "d_bn": "দিল্লিতে রাস্তায় কুকুরের সঙ্গে দুই তরুণের নাচ, পরে তাদের ফ্রিজে মিলল মাংস",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:44:26Z",
+              "date": "2026-12-14"
             }
           ]
         },
@@ -3017,6 +3209,30 @@
               "feed": "rss",
               "language": "bn",
               "publishedAt": "2026-12-14T11:07:13Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/international/news/1190272",
+              "en": "Original Bangla headline: পাকিস্তানে পোলিও টিকাদান কর্মসূচির ২ কর্মীকে গুলি করে হত্যা",
+              "bn": "পাকিস্তানে পোলিও টিকাদান কর্মসূচির ২ কর্মীকে গুলি করে হত্যা",
+              "d_en": "Original Bengali-source description: পাকিস্তানের বাজাউর জেলায় পোলিও টিকাদান কর্মসূচির দুই কর্মীকে গুলি করে হত্যা করেছে দুর্বৃত্তরা। এ ঘটনায় তদন্ত শুরু হয়েছে। দেশজুড়ে টিকাদান কর্মসূচির মধ্যে স্বাস্থ্যকর্মীদের নিরাপত্তা জোরদার করা হয়েছে...",
+              "d_bn": "পাকিস্তানের বাজাউর জেলায় পোলিও টিকাদান কর্মসূচির দুই কর্মীকে গুলি করে হত্যা করেছে দুর্বৃত্তরা। এ ঘটনায় তদন্ত শুরু হয়েছে। দেশজুড়ে টিকাদান কর্মসূচির মধ্যে স্বাস্থ্যকর্মীদের নিরাপত্তা জোরদার করা হয়েছে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:59:07Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/politics/sbc8a153sb",
+              "en": "Original Bangla headline: হাসপাতালে চিকিৎসাধীন বিএনপি নেতা সেলিমা রহমানকে দেখতে গেলেন রিজভী",
+              "bn": "হাসপাতালে চিকিৎসাধীন বিএনপি নেতা সেলিমা রহমানকে দেখতে গেলেন রিজভী",
+              "d_en": "Original Bengali-source description: হাসপাতালে চিকিৎসাধীন বিএনপি নেতা সেলিমা রহমানকে দেখতে গেলেন রিজভী",
+              "d_bn": "হাসপাতালে চিকিৎসাধীন বিএনপি নেতা সেলিমা রহমানকে দেখতে গেলেন রিজভী",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:53:27Z",
               "date": "2026-12-14"
             }
           ]
@@ -3226,6 +3442,18 @@
               "language": "bn",
               "publishedAt": "2026-12-14T10:59:30Z",
               "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/sports/football/1190270",
+              "en": "Original Bangla headline: বাংলাদেশের সাবেক কোচের মৃত্যুতে শোক জানালো ইংল্যান্ডের ক্লাব",
+              "bn": "বাংলাদেশের সাবেক কোচের মৃত্যুতে শোক জানালো ইংল্যান্ডের ক্লাব",
+              "d_en": "Original Bengali-source description: বাংলাদেশ নারী ফুটবল দলের সাবেক ব্রিটিশ কোচ পিটার বাটলারের মৃত্যুতে গভীর শোক প্রকাশ করেছে তার সাবেক ক্লাব ইংলিশ প্রিমিয়ার লিগের ওয়েস্ট হ্যাম ইউনাইটেড...",
+              "d_bn": "বাংলাদেশ নারী ফুটবল দলের সাবেক ব্রিটিশ কোচ পিটার বাটলারের মৃত্যুতে গভীর শোক প্রকাশ করেছে তার সাবেক ক্লাব ইংলিশ প্রিমিয়ার লিগের ওয়েস্ট হ্যাম ইউনাইটেড...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:57:38Z",
+              "date": "2026-12-14"
             }
           ]
         },
@@ -3392,6 +3620,18 @@
               "feed": "rss",
               "language": "bn",
               "publishedAt": "2026-12-14T11:18:06Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/jago-jobs/news/1190268",
+              "en": "Original Bangla headline: বেঙ্গল কমার্শিয়াল ব্যাংকে নিয়োগ, ৪০ বছরেও আবেদন",
+              "bn": "বেঙ্গল কমার্শিয়াল ব্যাংকে নিয়োগ, ৪০ বছরেও আবেদন",
+              "d_en": "Original Bengali-source description: বেঙ্গল কমার্শিয়াল ব্যাংকে নিয়োগ, ৪০ বছরেও আবেদন",
+              "d_bn": "বেঙ্গল কমার্শিয়াল ব্যাংকে নিয়োগ, ৪০ বছরেও আবেদন",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:54:36Z",
               "date": "2026-12-14"
             }
           ]
@@ -3866,6 +4106,54 @@
               "feed": "rss",
               "language": "en",
               "publishedAt": "2026-12-14T11:25:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/world/eu-adopts-sanctions-against-iran-over-french-supermarket-cyber-attack-1633051",
+              "en": "EU adopts sanctions against Iran over French supermarket cyber attack",
+              "bn": "মূল ইংরেজি শিরোনাম: EU adopts sanctions against Iran over French supermarket cyber attack",
+              "d_en": "French officials alleged in November that Iran&#039;s Revolutionary Guards were behind cyberattacks that disrupted commercial refrigerators and freezers across the country in October.",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: French officials alleged in November that Iran&#039;s Revolutionary Guards were behind cyberattacks that disrupted commercial refrigerators and freezers across the country in October.",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T12:00:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/corruption/acc-files-charge-sheet-against-13-over-tk38-crore-embezzlement-fas-finance",
+              "en": "ACC files charge sheet against 13 over Tk38 crore embezzlement from FAS Finance",
+              "bn": "মূল ইংরেজি শিরোনাম: ACC files charge sheet against 13 over Tk38 crore embezzlement from FAS Finance",
+              "d_en": "The charge sheet names former FAS Finance chairman Md Siddiqur Rahman and former managing director PK Halder among 13 accused over the alleged loan fraud and subsequent laundering of the Tk38 crore.",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: The charge sheet names former FAS Finance chairman Md Siddiqur Rahman and former managing director PK Halder among 13 accused over the alleged loan fraud and subsequent laundering of the Tk38 crore.",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T11:50:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/world/bp-sells-uk-oil-and-gas-fields-serica-36-billion-1633046",
+              "en": "BP sells UK oil and gas fields to Serica for up to $3.6 billion",
+              "bn": "মূল ইংরেজি শিরোনাম: BP sells UK oil and gas fields to Serica for up to $3.6 billion",
+              "d_en": "O&#039;Neill said the sale was \"an important step in delivering on our priorities\".",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: O&#039;Neill said the sale was \"an important step in delivering on our priorities\".",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T11:50:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/sports/cricket/1190267",
+              "en": "Original Bangla headline: নারী বিশ্বকাপে নিরাপত্তায় পুলিশের ২১ নারী সদস্যকে প্রস্তুত করছে বিসিবি",
+              "bn": "নারী বিশ্বকাপে নিরাপত্তায় পুলিশের ২১ নারী সদস্যকে প্রস্তুত করছে বিসিবি",
+              "d_en": "Original Bengali-source description: নারী বিশ্বকাপে নিরাপত্তায় পুলিশের ২১ নারী সদস্যকে প্রস্তুত করছে বিসিবি",
+              "d_bn": "নারী বিশ্বকাপে নিরাপত্তায় পুলিশের ২১ নারী সদস্যকে প্রস্তুত করছে বিসিবি",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:48:50Z",
               "date": "2026-12-14"
             }
           ]
@@ -4372,6 +4660,42 @@
               "feed": "rss",
               "language": "en",
               "publishedAt": "2026-12-14T10:45:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/court/sheikh-hasinas-former-personal-driver-placed-3-day-remand-1633061",
+              "en": "Sheikh Hasina&#039;s former personal driver placed on 3-day remand",
+              "bn": "মূল ইংরেজি শিরোনাম: Sheikh Hasina&#039;s former personal driver placed on 3-day remand",
+              "d_en": "Police allege Ali Hossain provided financial support to activities-banned Awami League-affiliated organisations and amassed illegal wealth by abusing his position.",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: Police allege Ali Hossain provided financial support to activities-banned Awami League-affiliated organisations and amassed illegal wealth by abusing his position.",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T12:05:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/politics/al-rehabilitation-liberation-wars-name-will-not-be-accepted-nahid-1633056",
+              "en": "AL rehabilitation in Liberation War&#039;s name will not be accepted: Nahid",
+              "bn": "মূল ইংরেজি শিরোনাম: AL rehabilitation in Liberation War&#039;s name will not be accepted: Nahid",
+              "d_en": "The lawmaker accuses a section of intellectuals of using the Liberation War narrative to pursue Awami League&#039;s political rehabilitation.",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: The lawmaker accuses a section of intellectuals of using the Liberation War narrative to pursue Awami League&#039;s political rehabilitation.",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T11:55:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
+              "en": "King Mohammed welcomes first Israeli prime minister with Moroccan roots",
+              "bn": "মূল ইংরেজি শিরোনাম: King Mohammed welcomes first Israeli prime minister with Moroccan roots",
+              "d_en": "Gadi Eisenkot is the first prime minister from the Moroccan-Jewish community who make up about 10% of Israelis.",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: Gadi Eisenkot is the first prime minister from the Moroccan-Jewish community who make up about 10% of Israelis.",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T10:55:44Z",
               "date": "2026-12-14"
             }
           ]
@@ -13356,7 +13680,7 @@
     {
       "date": "2026-12",
       "source": "researched-archive",
-      "updatedAt": "2026-12-14T11:47:07Z",
+      "updatedAt": "2026-12-14T12:20:31Z",
       "title_en": "December 2026 — Monthly Affairs",
       "title_bn": "মাসিক কারেন্ট অ্যাফেয়ার্স — ডিসেম্বর ২০২৬",
       "top": [
@@ -16246,6 +16570,198 @@
               "language": "bn",
               "publishedAt": "2026-12-14T11:00:00Z",
               "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/law-courts/news/1190284",
+              "en": "Original Bangla headline: ককটেল বিস্ফোরণ মামলায় ৩ দিনের রিমান্ডে শেখ হাসিনার সাবেক গাড়িচালক",
+              "bn": "ককটেল বিস্ফোরণ মামলায় ৩ দিনের রিমান্ডে শেখ হাসিনার সাবেক গাড়িচালক",
+              "d_en": "Original Bengali-source description: গত ৬ ডিসেম্বর রাত সাড়ে ৮টার দিকে দারুস সালাম থানার গাবতলী মাজার রোড এলাকার লাকড়িপট্টি সংলগ্ন ২ নম্বর কলোনি বড় মসজিদের সামনে সড়কে ককটেল বিস্ফোরণের ঘটনা ঘটে। এ সময় ‘জয় বাংলা’ স্লোগান দিয়ে...",
+              "d_bn": "গত ৬ ডিসেম্বর রাত সাড়ে ৮টার দিকে দারুস সালাম থানার গাবতলী মাজার রোড এলাকার লাকড়িপট্টি সংলগ্ন ২ নম্বর কলোনি বড় মসজিদের সামনে সড়কে ককটেল বিস্ফোরণের ঘটনা ঘটে। এ সময় ‘জয় বাংলা’ স্লোগান দিয়ে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T12:18:18Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1190283",
+              "en": "Original Bangla headline: বনানীতে সেলুনের আড়ালে কিশোরীকে যৌন নিপীড়ন, বাড়ির মালিকসহ গ্রেফতার ৮",
+              "bn": "বনানীতে সেলুনের আড়ালে কিশোরীকে যৌন নিপীড়ন, বাড়ির মালিকসহ গ্রেফতার ৮",
+              "d_en": "Original Bengali-source description: রাজধানীর বনানীতে একটি সেলুনের আড়ালে কিশোরীকে আটকে রেখে যৌন শোষণের অভিযোগে আটজনকে গ্রেফতার করেছে পুলিশের অপরাধ তদন্ত বিভাগ (সিআইডি)। ১৭ বছরের ওই কিশোরীকেও উদ্ধার করা হয়েছে....",
+              "d_bn": "রাজধানীর বনানীতে একটি সেলুনের আড়ালে কিশোরীকে আটকে রেখে যৌন শোষণের অভিযোগে আটজনকে গ্রেফতার করেছে পুলিশের অপরাধ তদন্ত বিভাগ (সিআইডি)। ১৭ বছরের ওই কিশোরীকেও উদ্ধার করা হয়েছে....",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T12:16:55Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/law-courts/news/1190282",
+              "en": "Original Bangla headline: গৃহকর্মী নির্যাতন মামলা থেকে অব্যাহতি পেলেন বিমানের সাবেক এমডি",
+              "bn": "গৃহকর্মী নির্যাতন মামলা থেকে অব্যাহতি পেলেন বিমানের সাবেক এমডি",
+              "d_en": "Original Bengali-source description: ১১ বছরের এক শিশুকে নির্যাতনের অভিযোগে করা মামলায় বাংলাদেশ বিমানের সাবেক ব্যবস্থাপনা পরিচালক (এমডি) ও প্রধান নির্বাহী কর্মকর্তা শফিকুর রহমানকে অব্যাহতি দিয়েছেন আদালত...",
+              "d_bn": "১১ বছরের এক শিশুকে নির্যাতনের অভিযোগে করা মামলায় বাংলাদেশ বিমানের সাবেক ব্যবস্থাপনা পরিচালক (এমডি) ও প্রধান নির্বাহী কর্মকর্তা শফিকুর রহমানকে অব্যাহতি দিয়েছেন আদালত...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T12:16:48Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/entertainment/news/1190281",
+              "en": "Original Bangla headline: মুখ থুবড়ে পড়েছে সালমানের সিনেমা, শ্রদ্ধার আয় ৭০ কোটি",
+              "bn": "মুখ থুবড়ে পড়েছে সালমানের সিনেমা, শ্রদ্ধার আয় ৭০ কোটি",
+              "d_en": "Original Bengali-source description: বক্স অফিসে দারুণ ছন্দে রয়েছেন বলিউড অভিনেত্রী শ্রদ্ধা কাপুর। তার অভিনীত নতুন সিনেমা ‘ঈথা’ মুক্তির পর থেকেই দর্শকের সাড়া পাচ্ছে। অন্যদিকে সালমান.....",
+              "d_bn": "বক্স অফিসে দারুণ ছন্দে রয়েছেন বলিউড অভিনেত্রী শ্রদ্ধা কাপুর। তার অভিনীত নতুন সিনেমা ‘ঈথা’ মুক্তির পর থেকেই দর্শকের সাড়া পাচ্ছে। অন্যদিকে সালমান.....",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T12:16:09Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1190280",
+              "en": "Original Bangla headline: ৫ আগস্ট ভাঙা মুক্তিযুদ্ধের ভাস্কর্য আবারও বসানো হচ্ছে আগের জায়গায়",
+              "bn": "৫ আগস্ট ভাঙা মুক্তিযুদ্ধের ভাস্কর্য আবারও বসানো হচ্ছে আগের জায়গায়",
+              "d_en": "Original Bengali-source description: ২০২৪ সালের ৫ আগস্ট দিনাজপুরের বীরগঞ্জ উপজেলায় ভেঙে ফেলা মুক্তিযুদ্ধের স্মৃতিবিজড়িত ভাস্কর্যটি আবারও একই স্থানে স্থাপন করা হয়েছে।...",
+              "d_bn": "২০২৪ সালের ৫ আগস্ট দিনাজপুরের বীরগঞ্জ উপজেলায় ভেঙে ফেলা মুক্তিযুদ্ধের স্মৃতিবিজড়িত ভাস্কর্যটি আবারও একই স্থানে স্থাপন করা হয়েছে।...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T12:15:03Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1190279",
+              "en": "Original Bangla headline: ডিসেম্বরের শেষার্ধেও নাশকতার শঙ্কা, পুলিশ বলছে ‘ভীতি প্রদর্শন’",
+              "bn": "ডিসেম্বরের শেষার্ধেও নাশকতার শঙ্কা, পুলিশ বলছে ‘ভীতি প্রদর্শন’",
+              "d_en": "Original Bengali-source description: কার্যক্রম নিষিদ্ধ আওয়ামী লীগ ও এর অঙ্গসংগঠনগুলোর কর্মসূচি ঘিরে ঘটেছে নাশকতা ও সহিংসতা। ডিসেম্বরের শেষার্ধেও এমন পরিস্থিতির আশঙ্কা রয়েছে। তবে পুলিশ বলছে, এসব তৎপরতার...",
+              "d_bn": "কার্যক্রম নিষিদ্ধ আওয়ামী লীগ ও এর অঙ্গসংগঠনগুলোর কর্মসূচি ঘিরে ঘটেছে নাশকতা ও সহিংসতা। ডিসেম্বরের শেষার্ধেও এমন পরিস্থিতির আশঙ্কা রয়েছে। তবে পুলিশ বলছে, এসব তৎপরতার...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T12:11:42Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1190278",
+              "en": "Original Bangla headline: ধান সংগ্রহে অনিয়মের অভিযোগে খাদ্য কর্মকর্তাকে বদলি",
+              "bn": "ধান সংগ্রহে অনিয়মের অভিযোগে খাদ্য কর্মকর্তাকে বদলি",
+              "d_en": "Original Bengali-source description: পাবনার বেড়ায় উপজেলা খাদ্যগুদামে ধান সংগ্রহে অনিয়ম ও সিন্ডিকেটের অভিযোগে সংশ্লিষ্ট খাদ্য কর্মকর্তাকে বদলি করা হয়েছে...",
+              "d_bn": "পাবনার বেড়ায় উপজেলা খাদ্যগুদামে ধান সংগ্রহে অনিয়ম ও সিন্ডিকেটের অভিযোগে সংশ্লিষ্ট খাদ্য কর্মকর্তাকে বদলি করা হয়েছে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T12:11:16Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/law-courts/news/1190277",
+              "en": "Original Bangla headline: প্রশিক্ষণ কেন্দ্রের অর্থ আত্মসাৎ, সাবেক হিসাবরক্ষকের ৭ বছরের কারাদণ্ড",
+              "bn": "প্রশিক্ষণ কেন্দ্রের অর্থ আত্মসাৎ, সাবেক হিসাবরক্ষকের ৭ বছরের কারাদণ্ড",
+              "d_en": "Original Bengali-source description: সরকারি কারিগরি প্রশিক্ষণ কেন্দ্রের অর্থ আত্মসাতের ঘটনায় সাবেক এক ভারপ্রাপ্ত হিসাবরক্ষককে কারাদণ্ড দিয়েছেন আদালত...",
+              "d_bn": "সরকারি কারিগরি প্রশিক্ষণ কেন্দ্রের অর্থ আত্মসাতের ঘটনায় সাবেক এক ভারপ্রাপ্ত হিসাবরক্ষককে কারাদণ্ড দিয়েছেন আদালত...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T12:09:47Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/politics/news/1190276",
+              "en": "Original Bangla headline: শ্বাসকষ্ট নিয়ে সিসিইউতে হেফাজত আমির মুহিব্বুল্লাহ বাবুনগরী",
+              "bn": "শ্বাসকষ্ট নিয়ে সিসিইউতে হেফাজত আমির মুহিব্বুল্লাহ বাবুনগরী",
+              "d_en": "Original Bengali-source description: ব্যক্তিগত সহকারী আব্দুল খালেক জানান, দীর্ঘদিন ধরে বার্ধক্যজনিত নানা শারীরিক সমস্যায় ভুগছেন মাওলানা মুহিব্বুল্লাহ বাবুনগরী...",
+              "d_bn": "ব্যক্তিগত সহকারী আব্দুল খালেক জানান, দীর্ঘদিন ধরে বার্ধক্যজনিত নানা শারীরিক সমস্যায় ভুগছেন মাওলানা মুহিব্বুল্লাহ বাবুনগরী...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T12:09:08Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/entertainment/bollywood/ltx8memhbd",
+              "en": "Original Bangla headline: ৯ ঘণ্টা কাঁদার পর কারিনার প্রশ্ন, ‘কে মারা গেছেন?’",
+              "bn": "৯ ঘণ্টা কাঁদার পর কারিনার প্রশ্ন, ‘কে মারা গেছেন?’",
+              "d_en": "Original Bengali-source description: ৯ ঘণ্টা কাঁদার পর কারিনার প্রশ্ন, ‘কে মারা গেছেন?’",
+              "d_bn": "৯ ঘণ্টা কাঁদার পর কারিনার প্রশ্ন, ‘কে মারা গেছেন?’",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T12:00:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1190271",
+              "en": "Original Bangla headline: চট্টগ্রামের আগ্রাবাদ ও চমেক এলাকায় চসিকের অভিযান, উচ্ছেদ শতাধিক দোকান",
+              "bn": "চট্টগ্রামের আগ্রাবাদ ও চমেক এলাকায় চসিকের অভিযান, উচ্ছেদ শতাধিক দোকান",
+              "d_en": "Original Bengali-source description: অভিযানের প্রথম পর্যায়ে আগ্রাবাদ বাণিজ্যিক এলাকার বিভিন্ন সড়কের ফুটপাত দখল করে গড়ে তোলা প্রায় শতাধিক অস্থায়ী দোকান উচ্ছেদ করা হয়...",
+              "d_bn": "অভিযানের প্রথম পর্যায়ে আগ্রাবাদ বাণিজ্যিক এলাকার বিভিন্ন সড়কের ফুটপাত দখল করে গড়ে তোলা প্রায় শতাধিক অস্থায়ী দোকান উচ্ছেদ করা হয়...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:58:09Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/onnoalo/poem/5wgsmqrnix",
+              "en": "Original Bangla headline: শেষ বিকেলের লোকোমোটিভ",
+              "bn": "শেষ বিকেলের লোকোমোটিভ",
+              "d_en": "Original Bengali-source description: শেষ বিকেলের লোকোমোটিভ",
+              "d_bn": "শেষ বিকেলের লোকোমোটিভ",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:56:11Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1190269",
+              "en": "Original Bangla headline: ঢাকা-চট্টগ্রাম মহাসড়কে পড়ে আছে লোহার যন্ত্রাংশ, বাড়ছে দুর্ঘটনার ঝুঁকি",
+              "bn": "ঢাকা-চট্টগ্রাম মহাসড়কে পড়ে আছে লোহার যন্ত্রাংশ, বাড়ছে দুর্ঘটনার ঝুঁকি",
+              "d_en": "Original Bengali-source description: ঢাকা-চট্টগ্রাম মহাসড়কে পড়ে আছে লোহার যন্ত্রাংশ, বাড়ছে দুর্ঘটনার ঝুঁকি",
+              "d_bn": "ঢাকা-চট্টগ্রাম মহাসড়কে পড়ে আছে লোহার যন্ত্রাংশ, বাড়ছে দুর্ঘটনার ঝুঁকি",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:55:48Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.haal.fashion/celeb/look/zedi32ipjt",
+              "en": "Original Bangla headline: প্যাজেন্ট্রির জন্য একদম রেডি তমা মির্জা, দেখুন তাঁর ১২টি বিউটি কুইন লুক",
+              "bn": "প্যাজেন্ট্রির জন্য একদম রেডি তমা মির্জা, দেখুন তাঁর ১২টি বিউটি কুইন লুক",
+              "d_en": "Original Bengali-source description: প্যাজেন্ট্রির জন্য একদম রেডি তমা মির্জা, দেখুন তাঁর ১২টি বিউটি কুইন লুক",
+              "d_bn": "প্যাজেন্ট্রির জন্য একদম রেডি তমা মির্জা, দেখুন তাঁর ১২টি বিউটি কুইন লুক",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:51:55Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/world/middle-east/hy32h0xw2s",
+              "en": "Original Bangla headline: নেতানিয়াহু সরকারের ব্যর্থতা খুঁজতে ইসরায়েলে ৭ অক্টোবর হামলার তদন্তে কমিশন গঠন হচ্ছে",
+              "bn": "নেতানিয়াহু সরকারের ব্যর্থতা খুঁজতে ইসরায়েলে ৭ অক্টোবর হামলার তদন্তে কমিশন গঠন হচ্ছে",
+              "d_en": "Original Bengali-source description: নেতানিয়াহু সরকারের ব্যর্থতা খুঁজতে ইসরায়েলে ৭ অক্টোবর হামলার তদন্তে কমিশন গঠন হচ্ছে",
+              "d_bn": "নেতানিয়াহু সরকারের ব্যর্থতা খুঁজতে ইসরায়েলে ৭ অক্টোবর হামলার তদন্তে কমিশন গঠন হচ্ছে",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:48:58Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/world/india/3wx3yyqk9l",
+              "en": "Original Bangla headline: দিল্লিতে রাস্তায় কুকুরের সঙ্গে দুই তরুণের নাচ, পরে তাদের ফ্রিজে মিলল মাংস",
+              "bn": "দিল্লিতে রাস্তায় কুকুরের সঙ্গে দুই তরুণের নাচ, পরে তাদের ফ্রিজে মিলল মাংস",
+              "d_en": "Original Bengali-source description: দিল্লিতে রাস্তায় কুকুরের সঙ্গে দুই তরুণের নাচ, পরে তাদের ফ্রিজে মিলল মাংস",
+              "d_bn": "দিল্লিতে রাস্তায় কুকুরের সঙ্গে দুই তরুণের নাচ, পরে তাদের ফ্রিজে মিলল মাংস",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:44:26Z",
+              "date": "2026-12-14"
             }
           ]
         },
@@ -16373,6 +16889,30 @@
               "language": "bn",
               "publishedAt": "2026-12-14T11:07:13Z",
               "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/international/news/1190272",
+              "en": "Original Bangla headline: পাকিস্তানে পোলিও টিকাদান কর্মসূচির ২ কর্মীকে গুলি করে হত্যা",
+              "bn": "পাকিস্তানে পোলিও টিকাদান কর্মসূচির ২ কর্মীকে গুলি করে হত্যা",
+              "d_en": "Original Bengali-source description: পাকিস্তানের বাজাউর জেলায় পোলিও টিকাদান কর্মসূচির দুই কর্মীকে গুলি করে হত্যা করেছে দুর্বৃত্তরা। এ ঘটনায় তদন্ত শুরু হয়েছে। দেশজুড়ে টিকাদান কর্মসূচির মধ্যে স্বাস্থ্যকর্মীদের নিরাপত্তা জোরদার করা হয়েছে...",
+              "d_bn": "পাকিস্তানের বাজাউর জেলায় পোলিও টিকাদান কর্মসূচির দুই কর্মীকে গুলি করে হত্যা করেছে দুর্বৃত্তরা। এ ঘটনায় তদন্ত শুরু হয়েছে। দেশজুড়ে টিকাদান কর্মসূচির মধ্যে স্বাস্থ্যকর্মীদের নিরাপত্তা জোরদার করা হয়েছে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:59:07Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/politics/sbc8a153sb",
+              "en": "Original Bangla headline: হাসপাতালে চিকিৎসাধীন বিএনপি নেতা সেলিমা রহমানকে দেখতে গেলেন রিজভী",
+              "bn": "হাসপাতালে চিকিৎসাধীন বিএনপি নেতা সেলিমা রহমানকে দেখতে গেলেন রিজভী",
+              "d_en": "Original Bengali-source description: হাসপাতালে চিকিৎসাধীন বিএনপি নেতা সেলিমা রহমানকে দেখতে গেলেন রিজভী",
+              "d_bn": "হাসপাতালে চিকিৎসাধীন বিএনপি নেতা সেলিমা রহমানকে দেখতে গেলেন রিজভী",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:53:27Z",
+              "date": "2026-12-14"
             }
           ]
         },
@@ -16494,6 +17034,18 @@
               "feed": "rss",
               "language": "bn",
               "publishedAt": "2026-12-14T10:59:30Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/sports/football/1190270",
+              "en": "Original Bangla headline: বাংলাদেশের সাবেক কোচের মৃত্যুতে শোক জানালো ইংল্যান্ডের ক্লাব",
+              "bn": "বাংলাদেশের সাবেক কোচের মৃত্যুতে শোক জানালো ইংল্যান্ডের ক্লাব",
+              "d_en": "Original Bengali-source description: বাংলাদেশ নারী ফুটবল দলের সাবেক ব্রিটিশ কোচ পিটার বাটলারের মৃত্যুতে গভীর শোক প্রকাশ করেছে তার সাবেক ক্লাব ইংলিশ প্রিমিয়ার লিগের ওয়েস্ট হ্যাম ইউনাইটেড...",
+              "d_bn": "বাংলাদেশ নারী ফুটবল দলের সাবেক ব্রিটিশ কোচ পিটার বাটলারের মৃত্যুতে গভীর শোক প্রকাশ করেছে তার সাবেক ক্লাব ইংলিশ প্রিমিয়ার লিগের ওয়েস্ট হ্যাম ইউনাইটেড...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:57:38Z",
               "date": "2026-12-14"
             }
           ]
@@ -16657,6 +17209,18 @@
               "feed": "rss",
               "language": "bn",
               "publishedAt": "2026-12-14T11:18:06Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/jago-jobs/news/1190268",
+              "en": "Original Bangla headline: বেঙ্গল কমার্শিয়াল ব্যাংকে নিয়োগ, ৪০ বছরেও আবেদন",
+              "bn": "বেঙ্গল কমার্শিয়াল ব্যাংকে নিয়োগ, ৪০ বছরেও আবেদন",
+              "d_en": "Original Bengali-source description: বেঙ্গল কমার্শিয়াল ব্যাংকে নিয়োগ, ৪০ বছরেও আবেদন",
+              "d_bn": "বেঙ্গল কমার্শিয়াল ব্যাংকে নিয়োগ, ৪০ বছরেও আবেদন",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:54:36Z",
               "date": "2026-12-14"
             }
           ]
@@ -17108,6 +17672,54 @@
               "feed": "rss",
               "language": "en",
               "publishedAt": "2026-12-14T11:25:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/world/eu-adopts-sanctions-against-iran-over-french-supermarket-cyber-attack-1633051",
+              "en": "EU adopts sanctions against Iran over French supermarket cyber attack",
+              "bn": "মূল ইংরেজি শিরোনাম: EU adopts sanctions against Iran over French supermarket cyber attack",
+              "d_en": "French officials alleged in November that Iran&#039;s Revolutionary Guards were behind cyberattacks that disrupted commercial refrigerators and freezers across the country in October.",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: French officials alleged in November that Iran&#039;s Revolutionary Guards were behind cyberattacks that disrupted commercial refrigerators and freezers across the country in October.",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T12:00:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/corruption/acc-files-charge-sheet-against-13-over-tk38-crore-embezzlement-fas-finance",
+              "en": "ACC files charge sheet against 13 over Tk38 crore embezzlement from FAS Finance",
+              "bn": "মূল ইংরেজি শিরোনাম: ACC files charge sheet against 13 over Tk38 crore embezzlement from FAS Finance",
+              "d_en": "The charge sheet names former FAS Finance chairman Md Siddiqur Rahman and former managing director PK Halder among 13 accused over the alleged loan fraud and subsequent laundering of the Tk38 crore.",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: The charge sheet names former FAS Finance chairman Md Siddiqur Rahman and former managing director PK Halder among 13 accused over the alleged loan fraud and subsequent laundering of the Tk38 crore.",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T11:50:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/world/bp-sells-uk-oil-and-gas-fields-serica-36-billion-1633046",
+              "en": "BP sells UK oil and gas fields to Serica for up to $3.6 billion",
+              "bn": "মূল ইংরেজি শিরোনাম: BP sells UK oil and gas fields to Serica for up to $3.6 billion",
+              "d_en": "O&#039;Neill said the sale was \"an important step in delivering on our priorities\".",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: O&#039;Neill said the sale was \"an important step in delivering on our priorities\".",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T11:50:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/sports/cricket/1190267",
+              "en": "Original Bangla headline: নারী বিশ্বকাপে নিরাপত্তায় পুলিশের ২১ নারী সদস্যকে প্রস্তুত করছে বিসিবি",
+              "bn": "নারী বিশ্বকাপে নিরাপত্তায় পুলিশের ২১ নারী সদস্যকে প্রস্তুত করছে বিসিবি",
+              "d_en": "Original Bengali-source description: নারী বিশ্বকাপে নিরাপত্তায় পুলিশের ২১ নারী সদস্যকে প্রস্তুত করছে বিসিবি",
+              "d_bn": "নারী বিশ্বকাপে নিরাপত্তায় পুলিশের ২১ নারী সদস্যকে প্রস্তুত করছে বিসিবি",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:48:50Z",
               "date": "2026-12-14"
             }
           ]
@@ -17650,6 +18262,42 @@
               "feed": "rss",
               "language": "en",
               "publishedAt": "2026-12-14T10:45:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/court/sheikh-hasinas-former-personal-driver-placed-3-day-remand-1633061",
+              "en": "Sheikh Hasina&#039;s former personal driver placed on 3-day remand",
+              "bn": "মূল ইংরেজি শিরোনাম: Sheikh Hasina&#039;s former personal driver placed on 3-day remand",
+              "d_en": "Police allege Ali Hossain provided financial support to activities-banned Awami League-affiliated organisations and amassed illegal wealth by abusing his position.",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: Police allege Ali Hossain provided financial support to activities-banned Awami League-affiliated organisations and amassed illegal wealth by abusing his position.",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T12:05:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/politics/al-rehabilitation-liberation-wars-name-will-not-be-accepted-nahid-1633056",
+              "en": "AL rehabilitation in Liberation War&#039;s name will not be accepted: Nahid",
+              "bn": "মূল ইংরেজি শিরোনাম: AL rehabilitation in Liberation War&#039;s name will not be accepted: Nahid",
+              "d_en": "The lawmaker accuses a section of intellectuals of using the Liberation War narrative to pursue Awami League&#039;s political rehabilitation.",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: The lawmaker accuses a section of intellectuals of using the Liberation War narrative to pursue Awami League&#039;s political rehabilitation.",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T11:55:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
+              "en": "King Mohammed welcomes first Israeli prime minister with Moroccan roots",
+              "bn": "মূল ইংরেজি শিরোনাম: King Mohammed welcomes first Israeli prime minister with Moroccan roots",
+              "d_en": "Gadi Eisenkot is the first prime minister from the Moroccan-Jewish community who make up about 10% of Israelis.",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: Gadi Eisenkot is the first prime minister from the Moroccan-Jewish community who make up about 10% of Israelis.",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T10:55:44Z",
               "date": "2026-12-14"
             }
           ]
@@ -22323,7 +22971,7 @@
     {
       "date": "2026",
       "source": "researched-archive",
-      "updatedAt": "2026-12-14T11:47:07Z",
+      "updatedAt": "2026-12-14T12:20:31Z",
       "title_en": "Yearly Current Affairs — 2026",
       "title_bn": "বার্ষিক কারেন্ট অ্যাফেয়ার্স — ২০২৬",
       "top": [
@@ -25661,6 +26309,198 @@
               "language": "bn",
               "publishedAt": "2026-12-14T11:00:00Z",
               "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/law-courts/news/1190284",
+              "en": "Original Bangla headline: ককটেল বিস্ফোরণ মামলায় ৩ দিনের রিমান্ডে শেখ হাসিনার সাবেক গাড়িচালক",
+              "bn": "ককটেল বিস্ফোরণ মামলায় ৩ দিনের রিমান্ডে শেখ হাসিনার সাবেক গাড়িচালক",
+              "d_en": "Original Bengali-source description: গত ৬ ডিসেম্বর রাত সাড়ে ৮টার দিকে দারুস সালাম থানার গাবতলী মাজার রোড এলাকার লাকড়িপট্টি সংলগ্ন ২ নম্বর কলোনি বড় মসজিদের সামনে সড়কে ককটেল বিস্ফোরণের ঘটনা ঘটে। এ সময় ‘জয় বাংলা’ স্লোগান দিয়ে...",
+              "d_bn": "গত ৬ ডিসেম্বর রাত সাড়ে ৮টার দিকে দারুস সালাম থানার গাবতলী মাজার রোড এলাকার লাকড়িপট্টি সংলগ্ন ২ নম্বর কলোনি বড় মসজিদের সামনে সড়কে ককটেল বিস্ফোরণের ঘটনা ঘটে। এ সময় ‘জয় বাংলা’ স্লোগান দিয়ে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T12:18:18Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1190283",
+              "en": "Original Bangla headline: বনানীতে সেলুনের আড়ালে কিশোরীকে যৌন নিপীড়ন, বাড়ির মালিকসহ গ্রেফতার ৮",
+              "bn": "বনানীতে সেলুনের আড়ালে কিশোরীকে যৌন নিপীড়ন, বাড়ির মালিকসহ গ্রেফতার ৮",
+              "d_en": "Original Bengali-source description: রাজধানীর বনানীতে একটি সেলুনের আড়ালে কিশোরীকে আটকে রেখে যৌন শোষণের অভিযোগে আটজনকে গ্রেফতার করেছে পুলিশের অপরাধ তদন্ত বিভাগ (সিআইডি)। ১৭ বছরের ওই কিশোরীকেও উদ্ধার করা হয়েছে....",
+              "d_bn": "রাজধানীর বনানীতে একটি সেলুনের আড়ালে কিশোরীকে আটকে রেখে যৌন শোষণের অভিযোগে আটজনকে গ্রেফতার করেছে পুলিশের অপরাধ তদন্ত বিভাগ (সিআইডি)। ১৭ বছরের ওই কিশোরীকেও উদ্ধার করা হয়েছে....",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T12:16:55Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/law-courts/news/1190282",
+              "en": "Original Bangla headline: গৃহকর্মী নির্যাতন মামলা থেকে অব্যাহতি পেলেন বিমানের সাবেক এমডি",
+              "bn": "গৃহকর্মী নির্যাতন মামলা থেকে অব্যাহতি পেলেন বিমানের সাবেক এমডি",
+              "d_en": "Original Bengali-source description: ১১ বছরের এক শিশুকে নির্যাতনের অভিযোগে করা মামলায় বাংলাদেশ বিমানের সাবেক ব্যবস্থাপনা পরিচালক (এমডি) ও প্রধান নির্বাহী কর্মকর্তা শফিকুর রহমানকে অব্যাহতি দিয়েছেন আদালত...",
+              "d_bn": "১১ বছরের এক শিশুকে নির্যাতনের অভিযোগে করা মামলায় বাংলাদেশ বিমানের সাবেক ব্যবস্থাপনা পরিচালক (এমডি) ও প্রধান নির্বাহী কর্মকর্তা শফিকুর রহমানকে অব্যাহতি দিয়েছেন আদালত...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T12:16:48Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/entertainment/news/1190281",
+              "en": "Original Bangla headline: মুখ থুবড়ে পড়েছে সালমানের সিনেমা, শ্রদ্ধার আয় ৭০ কোটি",
+              "bn": "মুখ থুবড়ে পড়েছে সালমানের সিনেমা, শ্রদ্ধার আয় ৭০ কোটি",
+              "d_en": "Original Bengali-source description: বক্স অফিসে দারুণ ছন্দে রয়েছেন বলিউড অভিনেত্রী শ্রদ্ধা কাপুর। তার অভিনীত নতুন সিনেমা ‘ঈথা’ মুক্তির পর থেকেই দর্শকের সাড়া পাচ্ছে। অন্যদিকে সালমান.....",
+              "d_bn": "বক্স অফিসে দারুণ ছন্দে রয়েছেন বলিউড অভিনেত্রী শ্রদ্ধা কাপুর। তার অভিনীত নতুন সিনেমা ‘ঈথা’ মুক্তির পর থেকেই দর্শকের সাড়া পাচ্ছে। অন্যদিকে সালমান.....",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T12:16:09Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1190280",
+              "en": "Original Bangla headline: ৫ আগস্ট ভাঙা মুক্তিযুদ্ধের ভাস্কর্য আবারও বসানো হচ্ছে আগের জায়গায়",
+              "bn": "৫ আগস্ট ভাঙা মুক্তিযুদ্ধের ভাস্কর্য আবারও বসানো হচ্ছে আগের জায়গায়",
+              "d_en": "Original Bengali-source description: ২০২৪ সালের ৫ আগস্ট দিনাজপুরের বীরগঞ্জ উপজেলায় ভেঙে ফেলা মুক্তিযুদ্ধের স্মৃতিবিজড়িত ভাস্কর্যটি আবারও একই স্থানে স্থাপন করা হয়েছে।...",
+              "d_bn": "২০২৪ সালের ৫ আগস্ট দিনাজপুরের বীরগঞ্জ উপজেলায় ভেঙে ফেলা মুক্তিযুদ্ধের স্মৃতিবিজড়িত ভাস্কর্যটি আবারও একই স্থানে স্থাপন করা হয়েছে।...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T12:15:03Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1190279",
+              "en": "Original Bangla headline: ডিসেম্বরের শেষার্ধেও নাশকতার শঙ্কা, পুলিশ বলছে ‘ভীতি প্রদর্শন’",
+              "bn": "ডিসেম্বরের শেষার্ধেও নাশকতার শঙ্কা, পুলিশ বলছে ‘ভীতি প্রদর্শন’",
+              "d_en": "Original Bengali-source description: কার্যক্রম নিষিদ্ধ আওয়ামী লীগ ও এর অঙ্গসংগঠনগুলোর কর্মসূচি ঘিরে ঘটেছে নাশকতা ও সহিংসতা। ডিসেম্বরের শেষার্ধেও এমন পরিস্থিতির আশঙ্কা রয়েছে। তবে পুলিশ বলছে, এসব তৎপরতার...",
+              "d_bn": "কার্যক্রম নিষিদ্ধ আওয়ামী লীগ ও এর অঙ্গসংগঠনগুলোর কর্মসূচি ঘিরে ঘটেছে নাশকতা ও সহিংসতা। ডিসেম্বরের শেষার্ধেও এমন পরিস্থিতির আশঙ্কা রয়েছে। তবে পুলিশ বলছে, এসব তৎপরতার...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T12:11:42Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1190278",
+              "en": "Original Bangla headline: ধান সংগ্রহে অনিয়মের অভিযোগে খাদ্য কর্মকর্তাকে বদলি",
+              "bn": "ধান সংগ্রহে অনিয়মের অভিযোগে খাদ্য কর্মকর্তাকে বদলি",
+              "d_en": "Original Bengali-source description: পাবনার বেড়ায় উপজেলা খাদ্যগুদামে ধান সংগ্রহে অনিয়ম ও সিন্ডিকেটের অভিযোগে সংশ্লিষ্ট খাদ্য কর্মকর্তাকে বদলি করা হয়েছে...",
+              "d_bn": "পাবনার বেড়ায় উপজেলা খাদ্যগুদামে ধান সংগ্রহে অনিয়ম ও সিন্ডিকেটের অভিযোগে সংশ্লিষ্ট খাদ্য কর্মকর্তাকে বদলি করা হয়েছে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T12:11:16Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/law-courts/news/1190277",
+              "en": "Original Bangla headline: প্রশিক্ষণ কেন্দ্রের অর্থ আত্মসাৎ, সাবেক হিসাবরক্ষকের ৭ বছরের কারাদণ্ড",
+              "bn": "প্রশিক্ষণ কেন্দ্রের অর্থ আত্মসাৎ, সাবেক হিসাবরক্ষকের ৭ বছরের কারাদণ্ড",
+              "d_en": "Original Bengali-source description: সরকারি কারিগরি প্রশিক্ষণ কেন্দ্রের অর্থ আত্মসাতের ঘটনায় সাবেক এক ভারপ্রাপ্ত হিসাবরক্ষককে কারাদণ্ড দিয়েছেন আদালত...",
+              "d_bn": "সরকারি কারিগরি প্রশিক্ষণ কেন্দ্রের অর্থ আত্মসাতের ঘটনায় সাবেক এক ভারপ্রাপ্ত হিসাবরক্ষককে কারাদণ্ড দিয়েছেন আদালত...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T12:09:47Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/politics/news/1190276",
+              "en": "Original Bangla headline: শ্বাসকষ্ট নিয়ে সিসিইউতে হেফাজত আমির মুহিব্বুল্লাহ বাবুনগরী",
+              "bn": "শ্বাসকষ্ট নিয়ে সিসিইউতে হেফাজত আমির মুহিব্বুল্লাহ বাবুনগরী",
+              "d_en": "Original Bengali-source description: ব্যক্তিগত সহকারী আব্দুল খালেক জানান, দীর্ঘদিন ধরে বার্ধক্যজনিত নানা শারীরিক সমস্যায় ভুগছেন মাওলানা মুহিব্বুল্লাহ বাবুনগরী...",
+              "d_bn": "ব্যক্তিগত সহকারী আব্দুল খালেক জানান, দীর্ঘদিন ধরে বার্ধক্যজনিত নানা শারীরিক সমস্যায় ভুগছেন মাওলানা মুহিব্বুল্লাহ বাবুনগরী...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T12:09:08Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/entertainment/bollywood/ltx8memhbd",
+              "en": "Original Bangla headline: ৯ ঘণ্টা কাঁদার পর কারিনার প্রশ্ন, ‘কে মারা গেছেন?’",
+              "bn": "৯ ঘণ্টা কাঁদার পর কারিনার প্রশ্ন, ‘কে মারা গেছেন?’",
+              "d_en": "Original Bengali-source description: ৯ ঘণ্টা কাঁদার পর কারিনার প্রশ্ন, ‘কে মারা গেছেন?’",
+              "d_bn": "৯ ঘণ্টা কাঁদার পর কারিনার প্রশ্ন, ‘কে মারা গেছেন?’",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T12:00:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1190271",
+              "en": "Original Bangla headline: চট্টগ্রামের আগ্রাবাদ ও চমেক এলাকায় চসিকের অভিযান, উচ্ছেদ শতাধিক দোকান",
+              "bn": "চট্টগ্রামের আগ্রাবাদ ও চমেক এলাকায় চসিকের অভিযান, উচ্ছেদ শতাধিক দোকান",
+              "d_en": "Original Bengali-source description: অভিযানের প্রথম পর্যায়ে আগ্রাবাদ বাণিজ্যিক এলাকার বিভিন্ন সড়কের ফুটপাত দখল করে গড়ে তোলা প্রায় শতাধিক অস্থায়ী দোকান উচ্ছেদ করা হয়...",
+              "d_bn": "অভিযানের প্রথম পর্যায়ে আগ্রাবাদ বাণিজ্যিক এলাকার বিভিন্ন সড়কের ফুটপাত দখল করে গড়ে তোলা প্রায় শতাধিক অস্থায়ী দোকান উচ্ছেদ করা হয়...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:58:09Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/onnoalo/poem/5wgsmqrnix",
+              "en": "Original Bangla headline: শেষ বিকেলের লোকোমোটিভ",
+              "bn": "শেষ বিকেলের লোকোমোটিভ",
+              "d_en": "Original Bengali-source description: শেষ বিকেলের লোকোমোটিভ",
+              "d_bn": "শেষ বিকেলের লোকোমোটিভ",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:56:11Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1190269",
+              "en": "Original Bangla headline: ঢাকা-চট্টগ্রাম মহাসড়কে পড়ে আছে লোহার যন্ত্রাংশ, বাড়ছে দুর্ঘটনার ঝুঁকি",
+              "bn": "ঢাকা-চট্টগ্রাম মহাসড়কে পড়ে আছে লোহার যন্ত্রাংশ, বাড়ছে দুর্ঘটনার ঝুঁকি",
+              "d_en": "Original Bengali-source description: ঢাকা-চট্টগ্রাম মহাসড়কে পড়ে আছে লোহার যন্ত্রাংশ, বাড়ছে দুর্ঘটনার ঝুঁকি",
+              "d_bn": "ঢাকা-চট্টগ্রাম মহাসড়কে পড়ে আছে লোহার যন্ত্রাংশ, বাড়ছে দুর্ঘটনার ঝুঁকি",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:55:48Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.haal.fashion/celeb/look/zedi32ipjt",
+              "en": "Original Bangla headline: প্যাজেন্ট্রির জন্য একদম রেডি তমা মির্জা, দেখুন তাঁর ১২টি বিউটি কুইন লুক",
+              "bn": "প্যাজেন্ট্রির জন্য একদম রেডি তমা মির্জা, দেখুন তাঁর ১২টি বিউটি কুইন লুক",
+              "d_en": "Original Bengali-source description: প্যাজেন্ট্রির জন্য একদম রেডি তমা মির্জা, দেখুন তাঁর ১২টি বিউটি কুইন লুক",
+              "d_bn": "প্যাজেন্ট্রির জন্য একদম রেডি তমা মির্জা, দেখুন তাঁর ১২টি বিউটি কুইন লুক",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:51:55Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/world/middle-east/hy32h0xw2s",
+              "en": "Original Bangla headline: নেতানিয়াহু সরকারের ব্যর্থতা খুঁজতে ইসরায়েলে ৭ অক্টোবর হামলার তদন্তে কমিশন গঠন হচ্ছে",
+              "bn": "নেতানিয়াহু সরকারের ব্যর্থতা খুঁজতে ইসরায়েলে ৭ অক্টোবর হামলার তদন্তে কমিশন গঠন হচ্ছে",
+              "d_en": "Original Bengali-source description: নেতানিয়াহু সরকারের ব্যর্থতা খুঁজতে ইসরায়েলে ৭ অক্টোবর হামলার তদন্তে কমিশন গঠন হচ্ছে",
+              "d_bn": "নেতানিয়াহু সরকারের ব্যর্থতা খুঁজতে ইসরায়েলে ৭ অক্টোবর হামলার তদন্তে কমিশন গঠন হচ্ছে",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:48:58Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/world/india/3wx3yyqk9l",
+              "en": "Original Bangla headline: দিল্লিতে রাস্তায় কুকুরের সঙ্গে দুই তরুণের নাচ, পরে তাদের ফ্রিজে মিলল মাংস",
+              "bn": "দিল্লিতে রাস্তায় কুকুরের সঙ্গে দুই তরুণের নাচ, পরে তাদের ফ্রিজে মিলল মাংস",
+              "d_en": "Original Bengali-source description: দিল্লিতে রাস্তায় কুকুরের সঙ্গে দুই তরুণের নাচ, পরে তাদের ফ্রিজে মিলল মাংস",
+              "d_bn": "দিল্লিতে রাস্তায় কুকুরের সঙ্গে দুই তরুণের নাচ, পরে তাদের ফ্রিজে মিলল মাংস",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:44:26Z",
+              "date": "2026-12-14"
             }
           ]
         },
@@ -25800,6 +26640,30 @@
               "language": "bn",
               "publishedAt": "2026-12-14T11:07:13Z",
               "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/international/news/1190272",
+              "en": "Original Bangla headline: পাকিস্তানে পোলিও টিকাদান কর্মসূচির ২ কর্মীকে গুলি করে হত্যা",
+              "bn": "পাকিস্তানে পোলিও টিকাদান কর্মসূচির ২ কর্মীকে গুলি করে হত্যা",
+              "d_en": "Original Bengali-source description: পাকিস্তানের বাজাউর জেলায় পোলিও টিকাদান কর্মসূচির দুই কর্মীকে গুলি করে হত্যা করেছে দুর্বৃত্তরা। এ ঘটনায় তদন্ত শুরু হয়েছে। দেশজুড়ে টিকাদান কর্মসূচির মধ্যে স্বাস্থ্যকর্মীদের নিরাপত্তা জোরদার করা হয়েছে...",
+              "d_bn": "পাকিস্তানের বাজাউর জেলায় পোলিও টিকাদান কর্মসূচির দুই কর্মীকে গুলি করে হত্যা করেছে দুর্বৃত্তরা। এ ঘটনায় তদন্ত শুরু হয়েছে। দেশজুড়ে টিকাদান কর্মসূচির মধ্যে স্বাস্থ্যকর্মীদের নিরাপত্তা জোরদার করা হয়েছে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:59:07Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/politics/sbc8a153sb",
+              "en": "Original Bangla headline: হাসপাতালে চিকিৎসাধীন বিএনপি নেতা সেলিমা রহমানকে দেখতে গেলেন রিজভী",
+              "bn": "হাসপাতালে চিকিৎসাধীন বিএনপি নেতা সেলিমা রহমানকে দেখতে গেলেন রিজভী",
+              "d_en": "Original Bengali-source description: হাসপাতালে চিকিৎসাধীন বিএনপি নেতা সেলিমা রহমানকে দেখতে গেলেন রিজভী",
+              "d_bn": "হাসপাতালে চিকিৎসাধীন বিএনপি নেতা সেলিমা রহমানকে দেখতে গেলেন রিজভী",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:53:27Z",
+              "date": "2026-12-14"
             }
           ]
         },
@@ -25933,6 +26797,18 @@
               "feed": "rss",
               "language": "bn",
               "publishedAt": "2026-12-14T10:59:30Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/sports/football/1190270",
+              "en": "Original Bangla headline: বাংলাদেশের সাবেক কোচের মৃত্যুতে শোক জানালো ইংল্যান্ডের ক্লাব",
+              "bn": "বাংলাদেশের সাবেক কোচের মৃত্যুতে শোক জানালো ইংল্যান্ডের ক্লাব",
+              "d_en": "Original Bengali-source description: বাংলাদেশ নারী ফুটবল দলের সাবেক ব্রিটিশ কোচ পিটার বাটলারের মৃত্যুতে গভীর শোক প্রকাশ করেছে তার সাবেক ক্লাব ইংলিশ প্রিমিয়ার লিগের ওয়েস্ট হ্যাম ইউনাইটেড...",
+              "d_bn": "বাংলাদেশ নারী ফুটবল দলের সাবেক ব্রিটিশ কোচ পিটার বাটলারের মৃত্যুতে গভীর শোক প্রকাশ করেছে তার সাবেক ক্লাব ইংলিশ প্রিমিয়ার লিগের ওয়েস্ট হ্যাম ইউনাইটেড...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:57:38Z",
               "date": "2026-12-14"
             }
           ]
@@ -26108,6 +26984,18 @@
               "feed": "rss",
               "language": "bn",
               "publishedAt": "2026-12-14T11:18:06Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/jago-jobs/news/1190268",
+              "en": "Original Bangla headline: বেঙ্গল কমার্শিয়াল ব্যাংকে নিয়োগ, ৪০ বছরেও আবেদন",
+              "bn": "বেঙ্গল কমার্শিয়াল ব্যাংকে নিয়োগ, ৪০ বছরেও আবেদন",
+              "d_en": "Original Bengali-source description: বেঙ্গল কমার্শিয়াল ব্যাংকে নিয়োগ, ৪০ বছরেও আবেদন",
+              "d_bn": "বেঙ্গল কমার্শিয়াল ব্যাংকে নিয়োগ, ৪০ বছরেও আবেদন",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:54:36Z",
               "date": "2026-12-14"
             }
           ]
@@ -27099,6 +27987,54 @@
               "feed": "rss",
               "language": "en",
               "publishedAt": "2026-12-14T11:25:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/world/eu-adopts-sanctions-against-iran-over-french-supermarket-cyber-attack-1633051",
+              "en": "EU adopts sanctions against Iran over French supermarket cyber attack",
+              "bn": "মূল ইংরেজি শিরোনাম: EU adopts sanctions against Iran over French supermarket cyber attack",
+              "d_en": "French officials alleged in November that Iran&#039;s Revolutionary Guards were behind cyberattacks that disrupted commercial refrigerators and freezers across the country in October.",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: French officials alleged in November that Iran&#039;s Revolutionary Guards were behind cyberattacks that disrupted commercial refrigerators and freezers across the country in October.",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T12:00:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/corruption/acc-files-charge-sheet-against-13-over-tk38-crore-embezzlement-fas-finance",
+              "en": "ACC files charge sheet against 13 over Tk38 crore embezzlement from FAS Finance",
+              "bn": "মূল ইংরেজি শিরোনাম: ACC files charge sheet against 13 over Tk38 crore embezzlement from FAS Finance",
+              "d_en": "The charge sheet names former FAS Finance chairman Md Siddiqur Rahman and former managing director PK Halder among 13 accused over the alleged loan fraud and subsequent laundering of the Tk38 crore.",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: The charge sheet names former FAS Finance chairman Md Siddiqur Rahman and former managing director PK Halder among 13 accused over the alleged loan fraud and subsequent laundering of the Tk38 crore.",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T11:50:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/world/bp-sells-uk-oil-and-gas-fields-serica-36-billion-1633046",
+              "en": "BP sells UK oil and gas fields to Serica for up to $3.6 billion",
+              "bn": "মূল ইংরেজি শিরোনাম: BP sells UK oil and gas fields to Serica for up to $3.6 billion",
+              "d_en": "O&#039;Neill said the sale was \"an important step in delivering on our priorities\".",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: O&#039;Neill said the sale was \"an important step in delivering on our priorities\".",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T11:50:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/sports/cricket/1190267",
+              "en": "Original Bangla headline: নারী বিশ্বকাপে নিরাপত্তায় পুলিশের ২১ নারী সদস্যকে প্রস্তুত করছে বিসিবি",
+              "bn": "নারী বিশ্বকাপে নিরাপত্তায় পুলিশের ২১ নারী সদস্যকে প্রস্তুত করছে বিসিবি",
+              "d_en": "Original Bengali-source description: নারী বিশ্বকাপে নিরাপত্তায় পুলিশের ২১ নারী সদস্যকে প্রস্তুত করছে বিসিবি",
+              "d_bn": "নারী বিশ্বকাপে নিরাপত্তায় পুলিশের ২১ নারী সদস্যকে প্রস্তুত করছে বিসিবি",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:48:50Z",
               "date": "2026-12-14"
             }
           ]
@@ -30762,6 +31698,42 @@
               "language": "en",
               "publishedAt": "2026-12-14T10:45:00Z",
               "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/court/sheikh-hasinas-former-personal-driver-placed-3-day-remand-1633061",
+              "en": "Sheikh Hasina&#039;s former personal driver placed on 3-day remand",
+              "bn": "মূল ইংরেজি শিরোনাম: Sheikh Hasina&#039;s former personal driver placed on 3-day remand",
+              "d_en": "Police allege Ali Hossain provided financial support to activities-banned Awami League-affiliated organisations and amassed illegal wealth by abusing his position.",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: Police allege Ali Hossain provided financial support to activities-banned Awami League-affiliated organisations and amassed illegal wealth by abusing his position.",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T12:05:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/politics/al-rehabilitation-liberation-wars-name-will-not-be-accepted-nahid-1633056",
+              "en": "AL rehabilitation in Liberation War&#039;s name will not be accepted: Nahid",
+              "bn": "মূল ইংরেজি শিরোনাম: AL rehabilitation in Liberation War&#039;s name will not be accepted: Nahid",
+              "d_en": "The lawmaker accuses a section of intellectuals of using the Liberation War narrative to pursue Awami League&#039;s political rehabilitation.",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: The lawmaker accuses a section of intellectuals of using the Liberation War narrative to pursue Awami League&#039;s political rehabilitation.",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T11:55:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
+              "en": "King Mohammed welcomes first Israeli prime minister with Moroccan roots",
+              "bn": "মূল ইংরেজি শিরোনাম: King Mohammed welcomes first Israeli prime minister with Moroccan roots",
+              "d_en": "Gadi Eisenkot is the first prime minister from the Moroccan-Jewish community who make up about 10% of Israelis.",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: Gadi Eisenkot is the first prime minister from the Moroccan-Jewish community who make up about 10% of Israelis.",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T10:55:44Z",
+              "date": "2026-12-14"
             }
           ]
         },
@@ -32863,7 +33835,7 @@
   "digest": [
     {
       "date": "2026-12-14",
-      "updatedAt": "2026-12-14T11:47:07Z",
+      "updatedAt": "2026-12-14T12:20:31Z",
       "title_en": "Newspaper digest — 14 December 2026",
       "title_bn": "সংবাদপত্রের সারসংক্ষেপ — ১৪ ডিসেম্বর ২০২৬",
       "topics": [
@@ -36721,6 +37693,303 @@
           "url": "https://www.tbsnews.net/bangladesh/bangladesh-hopes-sign-new-ganges-water-sharing-treaty-india-anee-1632996",
           "date": "2026-12-14",
           "publishedAt": "2026-12-14T10:45:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: ককটেল বিস্ফোরণ মামলায় ৩ দিনের রিমান্ডে শেখ হাসিনার সাবেক গাড়িচালক",
+          "title_bn": "ককটেল বিস্ফোরণ মামলায় ৩ দিনের রিমান্ডে শেখ হাসিনার সাবেক গাড়িচালক",
+          "sum_bn": "গত ৬ ডিসেম্বর রাত সাড়ে ৮টার দিকে দারুস সালাম থানার গাবতলী মাজার রোড এলাকার লাকড়িপট্টি সংলগ্ন ২ নম্বর কলোনি বড় মসজিদের সামনে সড়কে ককটেল বিস্ফোরণের ঘটনা ঘটে। এ সময় ‘জয় বাংলা’ স্লোগান দিয়ে...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/law-courts/news/1190284",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T12:18:18Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: বনানীতে সেলুনের আড়ালে কিশোরীকে যৌন নিপীড়ন, বাড়ির মালিকসহ গ্রেফতার ৮",
+          "title_bn": "বনানীতে সেলুনের আড়ালে কিশোরীকে যৌন নিপীড়ন, বাড়ির মালিকসহ গ্রেফতার ৮",
+          "sum_bn": "রাজধানীর বনানীতে একটি সেলুনের আড়ালে কিশোরীকে আটকে রেখে যৌন শোষণের অভিযোগে আটজনকে গ্রেফতার করেছে পুলিশের অপরাধ তদন্ত বিভাগ (সিআইডি)। ১৭ বছরের ওই কিশোরীকেও উদ্ধার করা হয়েছে....",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1190283",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T12:16:55Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: গৃহকর্মী নির্যাতন মামলা থেকে অব্যাহতি পেলেন বিমানের সাবেক এমডি",
+          "title_bn": "গৃহকর্মী নির্যাতন মামলা থেকে অব্যাহতি পেলেন বিমানের সাবেক এমডি",
+          "sum_bn": "১১ বছরের এক শিশুকে নির্যাতনের অভিযোগে করা মামলায় বাংলাদেশ বিমানের সাবেক ব্যবস্থাপনা পরিচালক (এমডি) ও প্রধান নির্বাহী কর্মকর্তা শফিকুর রহমানকে অব্যাহতি দিয়েছেন আদালত...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/law-courts/news/1190282",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T12:16:48Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: মুখ থুবড়ে পড়েছে সালমানের সিনেমা, শ্রদ্ধার আয় ৭০ কোটি",
+          "title_bn": "মুখ থুবড়ে পড়েছে সালমানের সিনেমা, শ্রদ্ধার আয় ৭০ কোটি",
+          "sum_bn": "বক্স অফিসে দারুণ ছন্দে রয়েছেন বলিউড অভিনেত্রী শ্রদ্ধা কাপুর। তার অভিনীত নতুন সিনেমা ‘ঈথা’ মুক্তির পর থেকেই দর্শকের সাড়া পাচ্ছে। অন্যদিকে সালমান.....",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/entertainment/news/1190281",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T12:16:09Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: ৫ আগস্ট ভাঙা মুক্তিযুদ্ধের ভাস্কর্য আবারও বসানো হচ্ছে আগের জায়গায়",
+          "title_bn": "৫ আগস্ট ভাঙা মুক্তিযুদ্ধের ভাস্কর্য আবারও বসানো হচ্ছে আগের জায়গায়",
+          "sum_bn": "২০২৪ সালের ৫ আগস্ট দিনাজপুরের বীরগঞ্জ উপজেলায় ভেঙে ফেলা মুক্তিযুদ্ধের স্মৃতিবিজড়িত ভাস্কর্যটি আবারও একই স্থানে স্থাপন করা হয়েছে।...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1190280",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T12:15:03Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: ডিসেম্বরের শেষার্ধেও নাশকতার শঙ্কা, পুলিশ বলছে ‘ভীতি প্রদর্শন’",
+          "title_bn": "ডিসেম্বরের শেষার্ধেও নাশকতার শঙ্কা, পুলিশ বলছে ‘ভীতি প্রদর্শন’",
+          "sum_bn": "কার্যক্রম নিষিদ্ধ আওয়ামী লীগ ও এর অঙ্গসংগঠনগুলোর কর্মসূচি ঘিরে ঘটেছে নাশকতা ও সহিংসতা। ডিসেম্বরের শেষার্ধেও এমন পরিস্থিতির আশঙ্কা রয়েছে। তবে পুলিশ বলছে, এসব তৎপরতার...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1190279",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T12:11:42Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: ধান সংগ্রহে অনিয়মের অভিযোগে খাদ্য কর্মকর্তাকে বদলি",
+          "title_bn": "ধান সংগ্রহে অনিয়মের অভিযোগে খাদ্য কর্মকর্তাকে বদলি",
+          "sum_bn": "পাবনার বেড়ায় উপজেলা খাদ্যগুদামে ধান সংগ্রহে অনিয়ম ও সিন্ডিকেটের অভিযোগে সংশ্লিষ্ট খাদ্য কর্মকর্তাকে বদলি করা হয়েছে...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1190278",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T12:11:16Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: প্রশিক্ষণ কেন্দ্রের অর্থ আত্মসাৎ, সাবেক হিসাবরক্ষকের ৭ বছরের কারাদণ্ড",
+          "title_bn": "প্রশিক্ষণ কেন্দ্রের অর্থ আত্মসাৎ, সাবেক হিসাবরক্ষকের ৭ বছরের কারাদণ্ড",
+          "sum_bn": "সরকারি কারিগরি প্রশিক্ষণ কেন্দ্রের অর্থ আত্মসাতের ঘটনায় সাবেক এক ভারপ্রাপ্ত হিসাবরক্ষককে কারাদণ্ড দিয়েছেন আদালত...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/law-courts/news/1190277",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T12:09:47Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: শ্বাসকষ্ট নিয়ে সিসিইউতে হেফাজত আমির মুহিব্বুল্লাহ বাবুনগরী",
+          "title_bn": "শ্বাসকষ্ট নিয়ে সিসিইউতে হেফাজত আমির মুহিব্বুল্লাহ বাবুনগরী",
+          "sum_bn": "ব্যক্তিগত সহকারী আব্দুল খালেক জানান, দীর্ঘদিন ধরে বার্ধক্যজনিত নানা শারীরিক সমস্যায় ভুগছেন মাওলানা মুহিব্বুল্লাহ বাবুনগরী...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/politics/news/1190276",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T12:09:08Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "pol",
+          "title_en": "Sheikh Hasina&#039;s former personal driver placed on 3-day remand",
+          "title_bn": "মূল ইংরেজি শিরোনাম: Sheikh Hasina&#039;s former personal driver placed on 3-day remand",
+          "sum_bn": "ইংরেজি সূত্রের মূল বিবরণ: Police allege Ali Hossain provided financial support to activities-banned Awami League-affiliated organisations and amassed illegal wealth by abusing his position.",
+          "src": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/court/sheikh-hasinas-former-personal-driver-placed-3-day-remand-1633061",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T12:05:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "intl",
+          "title_en": "EU adopts sanctions against Iran over French supermarket cyber attack",
+          "title_bn": "মূল ইংরেজি শিরোনাম: EU adopts sanctions against Iran over French supermarket cyber attack",
+          "sum_bn": "ইংরেজি সূত্রের মূল বিবরণ: French officials alleged in November that Iran&#039;s Revolutionary Guards were behind cyberattacks that disrupted commercial refrigerators and freezers across the country in October.",
+          "src": "The Business Standard",
+          "url": "https://www.tbsnews.net/world/eu-adopts-sanctions-against-iran-over-french-supermarket-cyber-attack-1633051",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T12:00:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: ৯ ঘণ্টা কাঁদার পর কারিনার প্রশ্ন, ‘কে মারা গেছেন?’",
+          "title_bn": "৯ ঘণ্টা কাঁদার পর কারিনার প্রশ্ন, ‘কে মারা গেছেন?’",
+          "sum_bn": "৯ ঘণ্টা কাঁদার পর কারিনার প্রশ্ন, ‘কে মারা গেছেন?’",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/entertainment/bollywood/ltx8memhbd",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T12:00:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "hlt",
+          "title_en": "Original Bangla headline: পাকিস্তানে পোলিও টিকাদান কর্মসূচির ২ কর্মীকে গুলি করে হত্যা",
+          "title_bn": "পাকিস্তানে পোলিও টিকাদান কর্মসূচির ২ কর্মীকে গুলি করে হত্যা",
+          "sum_bn": "পাকিস্তানের বাজাউর জেলায় পোলিও টিকাদান কর্মসূচির দুই কর্মীকে গুলি করে হত্যা করেছে দুর্বৃত্তরা। এ ঘটনায় তদন্ত শুরু হয়েছে। দেশজুড়ে টিকাদান কর্মসূচির মধ্যে স্বাস্থ্যকর্মীদের নিরাপত্তা জোরদার করা হয়েছে...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/international/news/1190272",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T11:59:07Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: চট্টগ্রামের আগ্রাবাদ ও চমেক এলাকায় চসিকের অভিযান, উচ্ছেদ শতাধিক দোকান",
+          "title_bn": "চট্টগ্রামের আগ্রাবাদ ও চমেক এলাকায় চসিকের অভিযান, উচ্ছেদ শতাধিক দোকান",
+          "sum_bn": "অভিযানের প্রথম পর্যায়ে আগ্রাবাদ বাণিজ্যিক এলাকার বিভিন্ন সড়কের ফুটপাত দখল করে গড়ে তোলা প্রায় শতাধিক অস্থায়ী দোকান উচ্ছেদ করা হয়...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1190271",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T11:58:09Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "sport",
+          "title_en": "Original Bangla headline: বাংলাদেশের সাবেক কোচের মৃত্যুতে শোক জানালো ইংল্যান্ডের ক্লাব",
+          "title_bn": "বাংলাদেশের সাবেক কোচের মৃত্যুতে শোক জানালো ইংল্যান্ডের ক্লাব",
+          "sum_bn": "বাংলাদেশ নারী ফুটবল দলের সাবেক ব্রিটিশ কোচ পিটার বাটলারের মৃত্যুতে গভীর শোক প্রকাশ করেছে তার সাবেক ক্লাব ইংলিশ প্রিমিয়ার লিগের ওয়েস্ট হ্যাম ইউনাইটেড...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/sports/football/1190270",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T11:57:38Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: শেষ বিকেলের লোকোমোটিভ",
+          "title_bn": "শেষ বিকেলের লোকোমোটিভ",
+          "sum_bn": "শেষ বিকেলের লোকোমোটিভ",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/onnoalo/poem/5wgsmqrnix",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T11:56:11Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: ঢাকা-চট্টগ্রাম মহাসড়কে পড়ে আছে লোহার যন্ত্রাংশ, বাড়ছে দুর্ঘটনার ঝুঁকি",
+          "title_bn": "ঢাকা-চট্টগ্রাম মহাসড়কে পড়ে আছে লোহার যন্ত্রাংশ, বাড়ছে দুর্ঘটনার ঝুঁকি",
+          "sum_bn": "ঢাকা-চট্টগ্রাম মহাসড়কে পড়ে আছে লোহার যন্ত্রাংশ, বাড়ছে দুর্ঘটনার ঝুঁকি",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1190269",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T11:55:48Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "pol",
+          "title_en": "AL rehabilitation in Liberation War&#039;s name will not be accepted: Nahid",
+          "title_bn": "মূল ইংরেজি শিরোনাম: AL rehabilitation in Liberation War&#039;s name will not be accepted: Nahid",
+          "sum_bn": "ইংরেজি সূত্রের মূল বিবরণ: The lawmaker accuses a section of intellectuals of using the Liberation War narrative to pursue Awami League&#039;s political rehabilitation.",
+          "src": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/politics/al-rehabilitation-liberation-wars-name-will-not-be-accepted-nahid-1633056",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T11:55:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "eco",
+          "title_en": "Original Bangla headline: বেঙ্গল কমার্শিয়াল ব্যাংকে নিয়োগ, ৪০ বছরেও আবেদন",
+          "title_bn": "বেঙ্গল কমার্শিয়াল ব্যাংকে নিয়োগ, ৪০ বছরেও আবেদন",
+          "sum_bn": "বেঙ্গল কমার্শিয়াল ব্যাংকে নিয়োগ, ৪০ বছরেও আবেদন",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/jago-jobs/news/1190268",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T11:54:36Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "hlt",
+          "title_en": "Original Bangla headline: হাসপাতালে চিকিৎসাধীন বিএনপি নেতা সেলিমা রহমানকে দেখতে গেলেন রিজভী",
+          "title_bn": "হাসপাতালে চিকিৎসাধীন বিএনপি নেতা সেলিমা রহমানকে দেখতে গেলেন রিজভী",
+          "sum_bn": "হাসপাতালে চিকিৎসাধীন বিএনপি নেতা সেলিমা রহমানকে দেখতে গেলেন রিজভী",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/politics/sbc8a153sb",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T11:53:27Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: প্যাজেন্ট্রির জন্য একদম রেডি তমা মির্জা, দেখুন তাঁর ১২টি বিউটি কুইন লুক",
+          "title_bn": "প্যাজেন্ট্রির জন্য একদম রেডি তমা মির্জা, দেখুন তাঁর ১২টি বিউটি কুইন লুক",
+          "sum_bn": "প্যাজেন্ট্রির জন্য একদম রেডি তমা মির্জা, দেখুন তাঁর ১২টি বিউটি কুইন লুক",
+          "src": "Prothom Alo",
+          "url": "https://www.haal.fashion/celeb/look/zedi32ipjt",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T11:51:55Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "intl",
+          "title_en": "ACC files charge sheet against 13 over Tk38 crore embezzlement from FAS Finance",
+          "title_bn": "মূল ইংরেজি শিরোনাম: ACC files charge sheet against 13 over Tk38 crore embezzlement from FAS Finance",
+          "sum_bn": "ইংরেজি সূত্রের মূল বিবরণ: The charge sheet names former FAS Finance chairman Md Siddiqur Rahman and former managing director PK Halder among 13 accused over the alleged loan fraud and subsequent laundering of the Tk38 crore.",
+          "src": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/corruption/acc-files-charge-sheet-against-13-over-tk38-crore-embezzlement-fas-finance",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T11:50:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "intl",
+          "title_en": "BP sells UK oil and gas fields to Serica for up to $3.6 billion",
+          "title_bn": "মূল ইংরেজি শিরোনাম: BP sells UK oil and gas fields to Serica for up to $3.6 billion",
+          "sum_bn": "ইংরেজি সূত্রের মূল বিবরণ: O&#039;Neill said the sale was \"an important step in delivering on our priorities\".",
+          "src": "The Business Standard",
+          "url": "https://www.tbsnews.net/world/bp-sells-uk-oil-and-gas-fields-serica-36-billion-1633046",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T11:50:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: নেতানিয়াহু সরকারের ব্যর্থতা খুঁজতে ইসরায়েলে ৭ অক্টোবর হামলার তদন্তে কমিশন গঠন হচ্ছে",
+          "title_bn": "নেতানিয়াহু সরকারের ব্যর্থতা খুঁজতে ইসরায়েলে ৭ অক্টোবর হামলার তদন্তে কমিশন গঠন হচ্ছে",
+          "sum_bn": "নেতানিয়াহু সরকারের ব্যর্থতা খুঁজতে ইসরায়েলে ৭ অক্টোবর হামলার তদন্তে কমিশন গঠন হচ্ছে",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/world/middle-east/hy32h0xw2s",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T11:48:58Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "intl",
+          "title_en": "Original Bangla headline: নারী বিশ্বকাপে নিরাপত্তায় পুলিশের ২১ নারী সদস্যকে প্রস্তুত করছে বিসিবি",
+          "title_bn": "নারী বিশ্বকাপে নিরাপত্তায় পুলিশের ২১ নারী সদস্যকে প্রস্তুত করছে বিসিবি",
+          "sum_bn": "নারী বিশ্বকাপে নিরাপত্তায় পুলিশের ২১ নারী সদস্যকে প্রস্তুত করছে বিসিবি",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/sports/cricket/1190267",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T11:48:50Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: দিল্লিতে রাস্তায় কুকুরের সঙ্গে দুই তরুণের নাচ, পরে তাদের ফ্রিজে মিলল মাংস",
+          "title_bn": "দিল্লিতে রাস্তায় কুকুরের সঙ্গে দুই তরুণের নাচ, পরে তাদের ফ্রিজে মিলল মাংস",
+          "sum_bn": "দিল্লিতে রাস্তায় কুকুরের সঙ্গে দুই তরুণের নাচ, পরে তাদের ফ্রিজে মিলল মাংস",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/world/india/3wx3yyqk9l",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T11:44:26Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "pol",
+          "title_en": "King Mohammed welcomes first Israeli prime minister with Moroccan roots",
+          "title_bn": "মূল ইংরেজি শিরোনাম: King Mohammed welcomes first Israeli prime minister with Moroccan roots",
+          "sum_bn": "ইংরেজি সূত্রের মূল বিবরণ: Gadi Eisenkot is the first prime minister from the Moroccan-Jewish community who make up about 10% of Israelis.",
+          "src": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T10:55:44Z",
           "feed": "rss"
         }
       ],
@@ -44016,55 +45285,63 @@
     ]
   },
   "collectorStatus": {
-    "checkedAt": "2026-12-14T11:47:18Z",
-    "intervalMinutes": 30,
-    "status": "ok",
+    "checkedAt": "2026-12-14T12:20:46Z",
+    "intervalMinutes": 15,
+    "status": "warning",
     "feeds": [
       {
         "source": "The Daily Star",
-        "status": "ok",
-        "items": 0
+        "status": "warning",
+        "items": 0,
+        "seconds": 0.2,
+        "message": "Feed responded, but no recent items could be parsed."
       },
       {
         "source": "bdnews24",
         "status": "ok",
-        "items": 20
+        "items": 20,
+        "seconds": 0.2
       },
       {
         "source": "The Business Standard",
         "status": "ok",
-        "items": 20
+        "items": 20,
+        "seconds": 0.1
       },
       {
         "source": "Prothom Alo",
         "status": "ok",
-        "items": 71
+        "items": 69,
+        "seconds": 0.2
       },
       {
         "source": "Jago News 24",
         "status": "ok",
-        "items": 80
+        "items": 80,
+        "seconds": 1.6
       },
       {
         "source": "BBC World",
         "status": "ok",
-        "items": 23
+        "items": 23,
+        "seconds": 0.1
       },
       {
         "source": "UN News",
         "status": "ok",
-        "items": 9
+        "items": 3,
+        "seconds": 0.1
       }
     ],
-    "feedSuccess": 7,
+    "feedSuccess": 6,
     "feedTotal": 7,
     "jobs": {
       "source": "Teletalk official live jobs list",
       "status": "ok",
       "activeJobs": 39,
-      "checkedAt": "2026-12-14T11:47:18Z"
+      "checkedAt": "2026-12-14T12:20:46Z"
     },
-    "newRssStories": 35,
+    "newRssStories": 27,
     "archiveHeadlinesAdded": 0,
     "jobsChanged": false,
     "result": "published"
