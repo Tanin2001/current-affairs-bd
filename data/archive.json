@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T16:47:07Z",
+  "updatedAt": "2026-12-14T16:47:28Z",
   "language": "bn",
   "description": "২০২৪ থেকে ১৪ ডিসেম্বর ২০২৬ পর্যন্ত বাছাই করা, উৎস-সংযুক্ত গুরুত্বপূর্ণ পরিবর্তন। এটি প্রাথমিক সংস্করণ; আরও যাচাই করা ঘটনা ধাপে ধাপে যোগ হবে।",
   "categories": [
@@ -245,7 +245,7 @@
     }
   ],
   "lastAutomaticCheck": {
-    "checkedAt": "2026-12-14T16:47:07Z",
+    "checkedAt": "2026-12-14T16:47:28Z",
     "feedsOk": 8,
     "feedsTotal": 8,
     "newHeadlines": 0,
