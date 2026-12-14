@@ -40,6 +40,44 @@ FEEDS = [
     ("UN News", "https://news.un.org/feed/subscribe/en/news/all/rss.xml", "en"),
 ]
 TELETALK_URL = "https://vas.teletalk.com.bd/clientLivejobs.php"
+JOB_BN = {
+    "DCFENI": "জেলা প্রশাসকের কার্যালয়, ফেনী",
+    "DPHE": "জনস্বাস্থ্য প্রকৌশল অধিদপ্তর",
+    "DCNARAIL": "জেলা প্রশাসকের কার্যালয়, নড়াইল",
+    "DIGCTG": "রেঞ্জ ডিআইজি কার্যালয়, চট্টগ্রাম",
+    "BACCP": "প্রতিরক্ষা মন্ত্রণালয় / BACCP",
+    "RRFRANGPUR": "রেঞ্জ রিজার্ভ ফোর্স, রংপুর",
+    "DCKC": "জেলা প্রশাসকের কার্যালয়, খাগড়াছড়ি",
+    "DCJASHORE": "জেলা প্রশাসকের কার্যালয়, যশোর",
+    "DCRAJSHAHI": "জেলা প্রশাসকের কার্যালয়, রাজশাহী",
+    "ACC": "দুর্নীতি দমন কমিশন",
+    "HED": "স্বাস্থ্য প্রকৌশল অধিদপ্তর",
+    "DME": "মাদ্রাসা শিক্ষা অধিদপ্তর",
+    "PMGCC": "ডাক বিভাগের কেন্দ্রীয় সার্কেল",
+    "TAX8": "কর অঞ্চল-৮, ঢাকা",
+    "SYLVAT": "কাস্টমস, এক্সাইজ ও ভ্যাট কমিশনারেট, সিলেট",
+    "CSSYLHET": "সিভিল সার্জনের কার্যালয়, সিলেট",
+    "BEPZA": "বাংলাদেশ রপ্তানি প্রক্রিয়াকরণ এলাকা কর্তৃপক্ষ",
+    "BIWTC": "বাংলাদেশ অভ্যন্তরীণ নৌপরিবহন করপোরেশন",
+    "DIVCOMBSL": "বিভাগীয় কমিশনারের কার্যালয়, বরিশাল",
+    "BIAM": "বাংলাদেশ ইনস্টিটিউট অব অ্যাডমিনিস্ট্রেশন অ্যান্ড ম্যানেজমেন্ট ফাউন্ডেশন",
+    "TAX23": "কর অঞ্চল-২৩, ঢাকা",
+    "NDR": "প্রধানমন্ত্রীর কার্যালয়",
+    "SYLTAX": "কর অঞ্চল, সিলেট",
+    "CCB": "বাংলাদেশ প্রতিযোগিতা কমিশন",
+    "TAX10": "কর অঞ্চল-১০, ঢাকা",
+    "TAX24": "কর অঞ্চল-২৪, ঢাকা",
+    "DGI": "কর নিরীক্ষা অধিদপ্তর, ঢাকা",
+    "TAX9": "কর অঞ্চল-৯, ঢাকা",
+    "MSW": "সমাজকল্যাণ মন্ত্রণালয়",
+    "KATAX": "কর আপিল অঞ্চল, খুলনা",
+    "RDA": "পল্লী উন্নয়ন একাডেমি, বগুড়া",
+    "BPC": "বাংলাদেশ পেট্রোলিয়াম করপোরেশন",
+    "DSCC": "ঢাকা দক্ষিণ সিটি করপোরেশন",
+    "DCSIRAJGANJ": "জেলা প্রশাসকের কার্যালয়, সিরাজগঞ্জ",
+    "DCCTG": "জেলা প্রশাসকের কার্যালয়, চট্টগ্রাম",
+    "TAX15": "কর অঞ্চল-১৫, ঢাকা",
+}
 HEADERS = {"User-Agent": "CurrentAffairsBD/1.0 (+https://tanin2001.github.io/current-affairs-bd/)"}
 
 def fetch(url: str, timeout: int = 20) -> bytes:
@@ -159,10 +197,11 @@ def collect_jobs():
             org=next((c for c in cells if c not in dates and c.lower() not in ("live","ongoing","apply")), "")
             short=next((c for c in cells if re.fullmatch(r"[A-Z0-9_-]{2,18}",c) and c.upper() not in {"LIVE","OPEN","ONGOING","APPLY","NEW","ADMIT","DOWNLOAD"}), "")
             label=org or short or "Government recruitment"
+            if label.lower().startswith("ffice of "): label="O"+label
             ident=(short or re.sub(r"[^a-z0-9]+","-",label.lower()).strip("-"))+"-"+end
             items.append({
                 "id":"teletalk-"+ident.lower(),
-                "org_bn":label,
+                "org_bn":JOB_BN.get(short, "অফিসিয়াল বিজ্ঞপ্তিতে দেখুন"),
                 "org_en":label,
                 "cat":"other",
                 "start":start,
