@@ -1,0 +1,33 @@
+name: Validate Current Affairs data
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "data/store.json"
+      - "index.html"
+      - "scripts/validate-store.mjs"
+      - ".github/workflows/validate-content.yml"
+  pull_request:
+    paths:
+      - "data/store.json"
+      - "index.html"
+      - "scripts/validate-store.mjs"
+      - ".github/workflows/validate-content.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Validate data and app
+        run: node scripts/validate-store.mjs
