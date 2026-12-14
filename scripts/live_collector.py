@@ -74,6 +74,7 @@ JOB_BN = {
     "TAX15": "কর অঞ্চল-১৫, ঢাকা",
 }
 HEADERS = {"User-Agent": "CurrentAffairsBD/1.0 (+https://tanin2001.github.io/current-affairs-bd/)"}
+TELETALK_STATUS = {"source": "Teletalk official live jobs list", "status": "unknown", "activeJobs": 0}
 
 def fetch(url: str, timeout: int = 20) -> bytes:
     req = urllib.request.Request(url, headers=HEADERS)
@@ -168,6 +169,7 @@ def parse_date(v: str):
     except Exception: return ""
 
 def collect_jobs():
+    global TELETALK_STATUS
     try:
         try:
             raw=fetch(TELETALK_URL, timeout=25).decode("utf-8","replace")
@@ -209,9 +211,12 @@ def collect_jobs():
             })
         # Some table variants include a logo cell before organization name; prefer a longer readable name.
         if items:
+            TELETALK_STATUS = {"source": "Teletalk official live jobs list", "status": "ok", "activeJobs": len(items)}
             return items
+        TELETALK_STATUS = {"source": "Teletalk official live jobs list", "status": "warning", "activeJobs": 0, "message": "Page loaded, but no active job rows were parsed; the previous list was kept."}
         print("Teletalk page parsed but no live rows were recognized; keeping existing jobs.", file=sys.stderr)
     except Exception as e:
+        TELETALK_STATUS = {"source": "Teletalk official live jobs list", "status": "error", "activeJobs": 0, "message": str(e)[:240]}
         print(f"Teletalk fetch unavailable: {e}", file=sys.stderr)
     return None
 
@@ -408,10 +413,14 @@ def main():
         store.setdefault(k,[])
     archive_added=collect_parliament_clippings(store)
     found=[]
+    feed_status=[]
     for source,url,lang in FEEDS:
         try:
-            found.extend(parse_feed(fetch(url),source,lang))
+            batch=parse_feed(fetch(url),source,lang)
+            found.extend(batch)
+            feed_status.append({"source": source, "status": "ok", "items": len(batch)})
         except Exception as e:
+            feed_status.append({"source": source, "status": "error", "items": 0, "message": str(e)[:240]})
             print(f"Feed skipped ({source}): {e}",file=sys.stderr)
     # Deduplicate RSS entries by article URL, newest first.
     unique={}
@@ -488,6 +497,7 @@ def main():
 
     # Refresh government circulars from the official Teletalk live list.
     jobs=collect_jobs()
+    job_status=dict(TELETALK_STATUS)
     job_changed=False
     if jobs is not None:
         group=next((g for g in store["jobs"] if g.get("id")=="teletalk-live-circulars"),None)
@@ -513,13 +523,31 @@ def main():
     if not had_edition and not added:
         store["editions"]=[x for x in store["editions"] if x.get("date")!=date_id]
     changed=bool(added) or job_changed or bool(archive_added)
+    checked_at=dt.datetime.now(TZ).astimezone(dt.timezone.utc).isoformat(timespec="seconds").replace("+00:00","Z")
+    job_status["checkedAt"]=checked_at
+    successful_feeds=sum(1 for x in feed_status if x["status"]=="ok")
+    store["collectorStatus"]={
+        "checkedAt": checked_at,
+        "intervalMinutes": 30,
+        "status": "ok" if successful_feeds==len(FEEDS) and job_status["status"]=="ok" else "warning",
+        "feeds": feed_status,
+        "feedSuccess": successful_feeds,
+        "feedTotal": len(FEEDS),
+        "jobs": job_status,
+        "newRssStories": len(added),
+        "archiveHeadlinesAdded": archive_added,
+        "jobsChanged": job_changed,
+        "result": "published" if changed else "checked-no-new-content"
+    }
     if changed:
-        store["updatedAt"]=NOW.astimezone(dt.timezone.utc).isoformat(timespec="seconds").replace("+00:00","Z")
-        STORE.write_text(json.dumps(store,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+        store["updatedAt"]=checked_at
         print(f"Live collector published: {len(added)} new RSS stories; {archive_added} Parliament archive headlines; Teletalk changed={job_changed}.")
         print(f"Current day {date_id}; updatedAt={store['updatedAt']}")
     else:
-        print(f"No content change on {date_id}; skipped commit.")
+        print(f"No new content on {date_id}; collector heartbeat will still be published.")
+    # Always publish a heartbeat so a quiet news cycle is distinguishable from a stopped collector.
+    STORE.write_text(json.dumps(store,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+    print(f"Collector check completed at {checked_at}; RSS feeds OK: {successful_feeds}/{len(FEEDS)}; Teletalk: {job_status['status']}.")
 
 if __name__=="__main__":
     main()
