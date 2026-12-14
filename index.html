@@ -81,7 +81,7 @@ a.src{text-decoration:none;color:var(--g1);background:#e7f6f0;margin-left:6px;fo
 @keyframes bl{50%{opacity:.25}}.tk small{font-weight:400;opacity:.9;font-size:12px}
 .mq{overflow:hidden;white-space:nowrap;background:rgba(255,255,255,.16);border-radius:10px;padding:7px 0;margin-top:8px}.mq b{font-size:12px;background:#fff;color:var(--g1);border-radius:6px;padding:1px 7px;margin:0 8px}
 .mq span.in{display:inline-block;padding-left:100%;animation:mqa 90s linear infinite;cursor:pointer}.mq.j span.in{animation-duration:70s}
-.mq.bignews{display:block;width:100%;min-width:0;box-sizing:border-box;overflow:hidden;white-space:nowrap;padding:10px 12px 14px;margin-top:10px;background:rgba(255,255,255,.24);border:1px solid rgba(255,255,255,.35);border-radius:14px;font-size:17px;font-weight:700;min-height:88px}.mq.bignews b{display:table;font-size:14px;line-height:1.4;padding:5px 12px;margin:0 0 12px;background:#fff;color:var(--g1);border-radius:8px}.mq.bignews span.in{display:block;width:max-content;max-width:none;padding-left:100%;white-space:nowrap;animation-duration:65s}@keyframes mqa{to{transform:translateX(-100%)}}
+/* bignews intentionally inherits the exact same dimensions and layout as the jobs ticker */@keyframes mqa{to{transform:translateX(-100%)}}
 .dl2{margin:5px 0;line-height:1.7}.dl2 b{color:var(--g1)}
 .pl{display:flex;gap:8px;flex-wrap:wrap}.pl a{background:#eaf6f1;color:var(--g1);text-decoration:none;border-radius:99px;padding:5px 12px;font-size:13.5px;font-weight:600}
 
@@ -391,7 +391,7 @@ function tickerCard(e,id){var c=h('div','tk'),up='';
   var checked=cs.checkedAt?(L==='en'?'Collector checked ':'সর্বশেষ পরীক্ষা ')+ago(cs.checkedAt):(L==='en'?'Collector check has not been reported yet.':'Collector-এর সর্বশেষ পরীক্ষার সময় এখনো পাওয়া যায়নি।');
   var health=cs.checkedAt?(L==='en'?'RSS sources OK: ':'সচল RSS source: ')+N(good)+'/'+N(feeds.length)+' • Teletalk: '+((cs.jobs&&cs.jobs.status==='ok')?(L==='en'?'OK':'সচল'):(L==='en'?'Needs attention':'পরীক্ষা প্রয়োজন')):'';
   if(cs.checkedAt&&failed.length)health+=' • '+(L==='en'?'Failed: ':'সমস্যা: ')+failed.join(', ');
-  c.appendChild(h('div','src',checked+(health?' • '+health:'')));
+
   function line(label,items,cls,tapTab,tapCat){var m=h('div','mq '+cls),sp=h('span','in');m.appendChild(h('b','',label));
     if(!items.length)sp.appendChild(document.createTextNode(loaded?'—':'…'));items.forEach(function(x,i){if(i)sp.appendChild(document.createTextNode('   •   '));sp.appendChild(document.createTextNode(x))});sp.onclick=function(){goTab(tapTab,tapCat)};m.appendChild(sp);return m}
   var wl=[];ks.slice(0,4).forEach(function(k){(S.daily[k].sections||[]).forEach(function(sc){if(sc.cat==='intl')(sc.items||[]).forEach(function(it){if(wl.length<12)wl.push(L==='en'?(it.en||it.bn):(it.bn||it.en))})})});
