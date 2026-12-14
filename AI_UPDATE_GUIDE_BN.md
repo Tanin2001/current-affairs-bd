@@ -1,0 +1,75 @@
+# ChatGPT + Claude: shared update instructions
+
+**Live website:** https://tanin2001.github.io/current-affairs-bd/  
+**Repository:** https://github.com/Tanin2001/current-affairs-bd  
+**Only shared content file:** `data/store.json`
+
+Both assistants should update this same file. Do not create a second website, do not redesign the app, and do not add paid APIs, Claude runtime dependencies, tokens, or secrets.
+
+## Publishing steps for either assistant
+1. Read the current `data/store.json` from the repository first.
+2. Search current sources. Compare the date an event happened with the date the source published the report.
+3. Write or update the correct daily/monthly/yearly edition using the app schema below.
+4. Preserve all other dates and existing arrays. Do not replace the file with only the current edition.
+5. Validate the JSON and check links before committing to the `main` branch.
+6. Update `updatedAt` in ISO-8601 UTC format.
+7. Tell the owner which date was updated and list the source outlets used.
+
+## Daily/monthly/yearly edition schema
+```json
+{
+  "date": "YYYY-MM-DD",
+  "source": "researched",
+  "updatedAt": "2026-12-14T06:00:00.000Z",
+  "title_en": "Daily Current Affairs — 14 December 2026",
+  "title_bn": "দৈনিক কারেন্ট অ্যাফেয়ার্স — ১৪ ডিসেম্বর ২০২৬",
+  "top": [
+    {"en": "Top headline", "bn": "শীর্ষ শিরোনাম"}
+  ],
+  "sections": [
+    {
+      "cat": "bd",
+      "title_en": "Bangladesh",
+      "title_bn": "বাংলাদেশ",
+      "items": [
+        {
+          "src": "BSS",
+          "url": "https://example.com/article",
+          "en": "Factual English summary.",
+          "bn": "তথ্যভিত্তিক বাংলা সারাংশ।",
+          "d_en": "Background and significance.",
+          "d_bn": "পটভূমি ও গুরুত্ব।"
+        }
+      ]
+    }
+  ],
+  "mcqs": [
+    {
+      "q_en": "Question?",
+      "q_bn": "প্রশ্ন?",
+      "opts_en": ["A", "B", "C", "D"],
+      "opts_bn": ["ক", "খ", "গ", "ঘ"],
+      "ans": 0,
+      "exp_en": "Why this is correct.",
+      "exp_bn": "কেন এটি সঠিক তার ব্যাখ্যা।",
+      "src": "BSS",
+      "date": "YYYY-MM-DD",
+      "url": "https://example.com/article",
+      "cat": "bd"
+    }
+  ]
+}
+```
+
+Valid category keys: `bd`, `pol`, `eco`, `intl`, `sci`, `sport`, `env`, `days`, `awd`, `edu`, `law`, `hlt`, `frn`, `def`.
+
+## Other content collections
+- `digest`: newspaper digest objects with `date`, `topics`, and `mcqs`. Each topic supports `cat`, `title_en`, `title_bn`, `sum_bn`, `src`, `url`, and `date`.
+- `prep`: job-preparation objects, each with a stable `id` and `mcqs`.
+- `jobs`: array of job groups, each with a stable `id`, `checked` date, and `items`. A job item uses `id`, `org_bn`, `org_en`, `cat`, `start`, `end`, `vac`, `note`, `link`, and `added`.
+
+## Source quality
+Prefer primary/official sources, BSS, UNB, Dhaka Tribune, The Daily Star, bdnews24, Reuters, AP, and official institutions. Do not invent URLs, quotes, statistics, dates, or officeholder names. Clearly label forecasts, proposals and allegations. Include both event date and publication date in the explanation when they differ.
+
+## Important architecture
+This is a static GitHub Pages website. News content is read from `data/store.json`. The browser's Admin backup/import stores imported records only on that device; the shared copy changes only when an assistant commits the JSON file to GitHub. The website has no background AI, paid API, or secret runtime dependency.
