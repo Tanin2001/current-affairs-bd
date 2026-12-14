@@ -7,8 +7,8 @@ on:
       - "scripts/live_collector.py"
       - ".github/workflows/live-updates.yml"
   schedule:
-    # Every 5 minutes; GitHub may delay scheduled events during busy periods.
-    - cron: "*/5 * * * *"
+    # Run twice an hour; GitHub may delay or skip scheduled events during busy periods.
+    - cron: "0,30 * * * *"
   workflow_dispatch:
 
 permissions:
