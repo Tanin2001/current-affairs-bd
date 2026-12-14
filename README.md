@@ -22,3 +22,10 @@ The Admin panel exports and imports a JSON backup. An import is stored locally i
 
 ## Privacy
 This repository is public because GitHub Free Pages sites are public. Do not put passwords, API keys, personal data, or private notes in repository files.
+
+
+## Validation
+Every change to `data/store.json` is checked by GitHub Actions using `.github/workflows/validate-content.yml` and `scripts/validate-store.mjs`.
+
+## Old Claude Artifact data
+The HTML export does not include the original Claude Artifact database. See `DATA_RESTORE_GUIDE_BN.md` for the one-time migration steps.
