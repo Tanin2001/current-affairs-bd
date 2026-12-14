@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T05:55:00.000Z",
+  "updatedAt": "2026-12-14T06:15:00.000Z",
   "note": "Shared content store. ChatGPT and Claude may update this file using the original app schema.",
   "editions": [
     {
       "date": "2026-12-14",
       "source": "researched",
-      "updatedAt": "2026-12-14T05:55:00.000Z",
+      "updatedAt": "2026-12-14T06:15:00.000Z",
       "title_en": "Daily Current Affairs — 14 December 2026",
       "title_bn": "দৈনিক কারেন্ট অ্যাফেয়ার্স — ১৪ ডিসেম্বর ২০২৬",
       "top": [
@@ -97,6 +97,81 @@
               "bn": "বাংলাদেশ আবহাওয়া অধিদপ্তর জানিয়েছে, ১৬ ডিসেম্বর থেকে দেশের কোথাও কোথাও শৈত্যপ্রবাহ শুরু হতে পারে। BSS জানায়, পশ্চিমা লঘুচাপের প্রভাবে ১৩ ডিসেম্বর ঢাকায় মেঘ, বৃষ্টি ও দিনের আলো কমে যাওয়ার পরিস্থিতি তৈরি হয়েছিল।",
               "d_en": "This was a forecast, not confirmation that a cold wave had already started. The same report mentioned rainfall in several divisions and possible fog late at night and in the morning.",
               "d_bn": "এটি পূর্বাভাস; শৈত্যপ্রবাহ ইতিমধ্যে শুরু হয়েছে—এমন নিশ্চিত তথ্য নয়। একই প্রতিবেদনে কয়েকটি বিভাগে বৃষ্টি এবং রাত থেকে সকালের মধ্যে কুয়াশার সম্ভাবনার কথাও বলা হয়。"
+            }
+          ]
+        },
+        {
+          "cat": "frn",
+          "title_en": "Foreign Affairs",
+          "title_bn": "পররাষ্ট্র বিষয়ক",
+          "items": [
+            {
+              "src": "BSS",
+              "url": "https://www.bssnews.net/news-flash/456591",
+              "en": "Maldivian President Dr Mohamed Muizzu arrived at the Prime Minister's Office in Tejgaon on 14 December for talks with Prime Minister Tarique Rahman. The two leaders were scheduled to hold a summit meeting and bilateral talks, after which several memorandums of understanding were expected to be signed. Muizzu arrived in Dhaka on 13 December for a three-day state visit.",
+              "bn": "মালদ্বীপের প্রেসিডেন্ট ড. মোহাম্মদ মুইজ্জু ১৪ ডিসেম্বর প্রধানমন্ত্রী তারেক রহমানের সঙ্গে আলোচনার জন্য তেজগাঁওয়ের প্রধানমন্ত্রীর কার্যালয়ে যান। দুই নেতার শীর্ষ বৈঠক ও দ্বিপক্ষীয় আলোচনা হওয়ার কথা ছিল; এরপর কয়েকটি সমঝোতা স্মারক স্বাক্ষরের সম্ভাবনা ছিল। মুইজ্জু ১৩ ডিসেম্বর তিন দিনের রাষ্ট্রীয় সফরে ঢাকায় আসেন।",
+              "d_en": "BSS reported that the Maldivian delegation included 56 members. The expected MoUs were prospective at the time of the report; they should not be described as signed unless a later official announcement confirms it.",
+              "d_bn": "BSS জানায়, মালদ্বীপের প্রতিনিধি দলে ৫৬ জন সদস্য ছিলেন। প্রতিবেদনের সময় সমঝোতা স্মারকগুলো স্বাক্ষরের সম্ভাবনা ছিল; পরবর্তী সরকারি ঘোষণা ছাড়া সেগুলো স্বাক্ষরিত হয়েছে বলা যাবে না।"
+            }
+          ]
+        },
+        {
+          "cat": "law",
+          "title_en": "Law & Order",
+          "title_bn": "আইনশৃঙ্খলা",
+          "items": [
+            {
+              "src": "BSS",
+              "url": "https://www.bssnews.net/others/456585",
+              "en": "The Dhaka Metropolitan Police said 509 people were arrested in separate operations across the capital in the 24 hours preceding its 14 December report. The total included 57 people described by police as linked to banned organisations. The arrests covered separate cases and allegations; each case remains subject to legal process.",
+              "bn": "ঢাকা মহানগর পুলিশ ১৪ ডিসেম্বরের প্রতিবেদনে জানায়, তার আগের ২৪ ঘণ্টায় রাজধানীতে পৃথক অভিযানে ৫০৯ জনকে গ্রেপ্তার করা হয়েছে। তাঁদের মধ্যে ৫৭ জনকে নিষিদ্ধ সংগঠনের সঙ্গে সম্পৃক্ত বলে পুলিশ উল্লেখ করেছে। গ্রেপ্তারগুলো পৃথক মামলা ও অভিযোগের ভিত্তিতে; প্রতিটি বিষয় আইনগত প্রক্রিয়ার অধীন।",
+              "d_en": "The figure refers to arrests reported by DMP for the preceding 24-hour period, not a nationwide total. Allegations and police descriptions should not be treated as convictions.",
+              "d_bn": "সংখ্যাটি DMP-র প্রতিবেদনে উল্লিখিত আগের ২৪ ঘণ্টায় রাজধানীতে গ্রেপ্তারের হিসাব; এটি দেশব্যাপী মোট সংখ্যা নয়। অভিযোগ বা পুলিশের বর্ণনাকে আদালতের দণ্ডাদেশ হিসেবে ধরা যাবে না।"
+            }
+          ]
+        },
+        {
+          "cat": "sport",
+          "title_en": "Sports",
+          "title_bn": "খেলাধুলা",
+          "items": [
+            {
+              "src": "BSS",
+              "url": "https://www.bssnews.net/sports/456582",
+              "en": "The third and final Bangladesh–South Africa T20 international at Centurion was abandoned because of rain and adverse weather on 13 December. South Africa won the three-match T20 series 1–0 after winning the opening match; the second T20 had also been washed out. BSS reported that South Africa had earlier swept the Test and ODI series.",
+              "bn": "১৩ ডিসেম্বর সেঞ্চুরিয়নে বাংলাদেশ–দক্ষিণ আফ্রিকার তৃতীয় ও শেষ টি-টোয়েন্টি ম্যাচটি বৃষ্টি ও প্রতিকূল আবহাওয়ার কারণে পরিত্যক্ত হয়। প্রথম ম্যাচ জেতায় দক্ষিণ আফ্রিকা তিন ম্যাচের টি-টোয়েন্টি সিরিজ ১–০ ব্যবধানে জেতে; দ্বিতীয় ম্যাচটিও বৃষ্টিতে ভেসে গিয়েছিল। BSS জানায়, এর আগে টেস্ট ও ওয়ানডে সিরিজেও দক্ষিণ আফ্রিকা হোয়াইটওয়াশ করেছিল।",
+              "d_en": "The match was abandoned, not a Bangladesh defeat by a match result. The series result came from South Africa's win in the first T20I.",
+              "d_bn": "ম্যাচটি পরিত্যক্ত হয়; এই ম্যাচে বাংলাদেশ হারেনি। প্রথম টি-টোয়েন্টিতে দক্ষিণ আফ্রিকার জয়ের কারণেই সিরিজের ফল ১–০ হয়।"
+            }
+          ]
+        },
+        {
+          "cat": "eco",
+          "title_en": "Economy & Social Protection",
+          "title_bn": "অর্থনীতি ও সামাজিক সুরক্ষা",
+          "items": [
+            {
+              "src": "BSS",
+              "url": "https://www.bssnews.net/news-flash/456429",
+              "en": "On 13 December in Chattogram, Prime Minister Tarique Rahman launched distribution of Family Cards for around one lakh women and Farmers' Cards for nearly 2.17 lakh farmers. BSS reported that the programme covered 45 districts, with 67 upazilas for the Family Card and 105 upazilas for the Farmers' Card. Monthly honorariums for around 11,000 religious personalities were also included in the event.",
+              "bn": "১৩ ডিসেম্বর চট্টগ্রামে প্রধানমন্ত্রী তারেক রহমান প্রায় এক লাখ নারীকে ফ্যামিলি কার্ড এবং প্রায় ২ লাখ ১৭ হাজার কৃষককে কৃষক কার্ড বিতরণ কার্যক্রম উদ্বোধন করেন। BSS জানায়, কর্মসূচিটি ৪৫ জেলায় বিস্তৃত; ফ্যামিলি কার্ডের আওতায় ৬৭টি উপজেলা এবং কৃষক কার্ডের আওতায় ১০৫টি উপজেলা ছিল। প্রায় ১১ হাজার ধর্মীয় ব্যক্তিত্বের মাসিক সম্মানীও ওই অনুষ্ঠানে অন্তর্ভুক্ত ছিল।",
+              "d_en": "The programme was inaugurated on 13 December, so it is a previous-day development included in the 14 December edition. The beneficiary figures describe the announced programme coverage, not proof that every card had already been delivered.",
+              "d_bn": "কর্মসূচিটি ১৩ ডিসেম্বর উদ্বোধন করা হয়, তাই ১৪ ডিসেম্বরের সংখ্যায় আগের দিনের গুরুত্বপূর্ণ ঘটনা হিসেবে রাখা হয়েছে। উপকারভোগীর সংখ্যা ঘোষিত কর্মসূচির আওতা; প্রত্যেকের হাতে কার্ড পৌঁছে গেছে—এমন প্রমাণ নয়।"
+            }
+          ]
+        },
+        {
+          "cat": "def",
+          "title_en": "Security",
+          "title_bn": "নিরাপত্তা",
+          "items": [
+            {
+              "src": "BSS",
+              "url": "https://www.bssnews.net/news-flash/456261",
+              "en": "Border Guard Bangladesh deployed 129 platoons in Dhaka and eight other districts on 13 December to maintain law and order and public security. The districts listed by BSS were Dhaka, Gazipur, Narayanganj, Mymensingh, Gopalganj, Khulna, Madaripur, Shariatpur and Chattogram. Three additional platoons were kept ready for deployment.",
+              "bn": "১৩ ডিসেম্বর আইনশৃঙ্খলা ও জননিরাপত্তা বজায় রাখতে বর্ডার গার্ড বাংলাদেশ ঢাকাসহ আরও আট জেলায় ১২৯ প্লাটুন মোতায়েন করে। BSS-এর তালিকায় ছিল ঢাকা, গাজীপুর, নারায়ণগঞ্জ, ময়মনসিংহ, গোপালগঞ্জ, খুলনা, মাদারীপুর, শরীয়তপুর ও চট্টগ্রাম। অতিরিক্ত তিন প্লাটুন প্রস্তুত রাখা হয়েছিল।",
+              "d_en": "The deployment was reported on 13 December and covered nine districts in total. BGB said it was coordinating with district administrations and other law-enforcement agencies.",
+              "d_bn": "মোতায়েনের খবর ১৩ ডিসেম্বর প্রকাশিত হয় এবং মোট নয়টি জেলা এতে অন্তর্ভুক্ত ছিল। BGB জানায়, জেলা প্রশাসন ও অন্যান্য আইনশৃঙ্খলা বাহিনীর সঙ্গে সমন্বয় করে তারা দায়িত্ব পালন করছে।"
             }
           ]
         }
@@ -216,6 +291,121 @@
           "date": "2026-12-13",
           "url": "https://www.bssnews.net/others/456474",
           "cat": "env"
+        },
+        {
+          "q_en": "How long was Maldivian President Mohamed Muizzu's state visit to Bangladesh?",
+          "q_bn": "মালদ্বীপের প্রেসিডেন্ট মোহাম্মদ মুইজ্জুর বাংলাদেশ সফর কত দিনের ছিল?",
+          "opts_en": [
+            "One day",
+            "Two days",
+            "Three days",
+            "Five days"
+          ],
+          "opts_bn": [
+            "এক দিন",
+            "দুই দিন",
+            "তিন দিন",
+            "পাঁচ দিন"
+          ],
+          "ans": 2,
+          "exp_en": "BSS reported that Muizzu arrived on 13 December for a three-day state visit.",
+          "exp_bn": "BSS জানায়, মুইজ্জু ১৩ ডিসেম্বর তিন দিনের রাষ্ট্রীয় সফরে আসেন।",
+          "src": "BSS",
+          "date": "2026-12-14",
+          "url": "https://www.bssnews.net/news-flash/456591",
+          "cat": "frn"
+        },
+        {
+          "q_en": "How many people did DMP report arresting in the 24 hours before its 14 December statement?",
+          "q_bn": "১৪ ডিসেম্বরের বক্তব্যের আগের ২৪ ঘণ্টায় DMP কতজনকে গ্রেপ্তারের কথা জানায়?",
+          "opts_en": [
+            "209",
+            "309",
+            "409",
+            "509"
+          ],
+          "opts_bn": [
+            "২০৯",
+            "৩০৯",
+            "৪০৯",
+            "৫০৯"
+          ],
+          "ans": 3,
+          "exp_en": "DMP reported 509 arrests in separate operations across Dhaka.",
+          "exp_bn": "DMP ঢাকায় পৃথক অভিযানে ৫০৯ জনকে গ্রেপ্তারের কথা জানায়।",
+          "src": "BSS",
+          "date": "2026-12-14",
+          "url": "https://www.bssnews.net/others/456585",
+          "cat": "law"
+        },
+        {
+          "q_en": "What was the result of the third Bangladesh–South Africa T20I?",
+          "q_bn": "বাংলাদেশ–দক্ষিণ আফ্রিকার তৃতীয় টি-টোয়েন্টি ম্যাচের ফল কী হয়েছিল?",
+          "opts_en": [
+            "Bangladesh won",
+            "South Africa won",
+            "Abandoned due to weather",
+            "Tied"
+          ],
+          "opts_bn": [
+            "বাংলাদেশ জেতে",
+            "দক্ষিণ আফ্রিকা জেতে",
+            "আবহাওয়ার কারণে পরিত্যক্ত",
+            "টাই হয়"
+          ],
+          "ans": 2,
+          "exp_en": "The match was abandoned due to rain and adverse weather; South Africa won the series 1–0.",
+          "exp_bn": "বৃষ্টি ও প্রতিকূল আবহাওয়ায় ম্যাচটি পরিত্যক্ত হয়; দক্ষিণ আফ্রিকা সিরিজ ১–০ ব্যবধানে জেতে।",
+          "src": "BSS",
+          "date": "2026-12-14",
+          "url": "https://www.bssnews.net/sports/456582",
+          "cat": "sport"
+        },
+        {
+          "q_en": "How many farmers were covered by the Farmers' Card programme announced on 13 December?",
+          "q_bn": "১৩ ডিসেম্বর ঘোষিত কৃষক কার্ড কর্মসূচির আওতায় প্রায় কতজন কৃষক থাকার কথা জানানো হয়?",
+          "opts_en": [
+            "1 lakh",
+            "1.5 lakh",
+            "2.17 lakh",
+            "3 lakh"
+          ],
+          "opts_bn": [
+            "১ লাখ",
+            "১.৫ লাখ",
+            "২.১৭ লাখ",
+            "৩ লাখ"
+          ],
+          "ans": 2,
+          "exp_en": "BSS reported nearly 2.17 lakh farmers across 45 districts and 105 upazilas.",
+          "exp_bn": "BSS জানায়, ৪৫ জেলার ১০৫টি উপজেলায় প্রায় ২.১৭ লাখ কৃষক এ কর্মসূচির আওতায় ছিলেন।",
+          "src": "BSS",
+          "date": "2026-12-13",
+          "url": "https://www.bssnews.net/news-flash/456429",
+          "cat": "eco"
+        },
+        {
+          "q_en": "How many BGB platoons were deployed in nine districts on 13 December?",
+          "q_bn": "১৩ ডিসেম্বর নয় জেলায় কত প্লাটুন BGB মোতায়েন করা হয়েছিল?",
+          "opts_en": [
+            "99",
+            "119",
+            "129",
+            "139"
+          ],
+          "opts_bn": [
+            "৯৯",
+            "১১৯",
+            "১২৯",
+            "১৩৯"
+          ],
+          "ans": 2,
+          "exp_en": "BSS reported that 129 platoons were deployed, with three additional platoons ready.",
+          "exp_bn": "BSS জানায়, ১২৯ প্লাটুন মোতায়েন করা হয়েছিল এবং আরও তিন প্লাটুন প্রস্তুত ছিল।",
+          "src": "BSS",
+          "date": "2026-12-13",
+          "url": "https://www.bssnews.net/news-flash/456261",
+          "cat": "def"
         }
       ]
     }
