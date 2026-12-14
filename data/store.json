@@ -46178,7 +46178,7 @@
     ]
   },
   "collectorStatus": {
-    "checkedAt": "2026-12-14T12:28:18Z",
+    "checkedAt": "2026-12-14T12:29:03Z",
     "intervalMinutes": 15,
     "status": "warning",
     "feeds": [
@@ -46211,13 +46211,13 @@
         "source": "Jago News 24",
         "status": "ok",
         "items": 80,
-        "seconds": 0.6
+        "seconds": 0.9
       },
       {
         "source": "Dhaka Tribune",
         "status": "ok",
         "items": 80,
-        "seconds": 0.3
+        "seconds": 0.1
       },
       {
         "source": "BBC World",
@@ -46229,7 +46229,7 @@
         "source": "UN News",
         "status": "ok",
         "items": 4,
-        "seconds": 0.0
+        "seconds": 0.2
       }
     ],
     "feedSuccess": 7,
@@ -46238,11 +46238,11 @@
       "source": "Teletalk official live jobs list",
       "status": "ok",
       "activeJobs": 39,
-      "checkedAt": "2026-12-14T12:28:18Z"
+      "checkedAt": "2026-12-14T12:29:03Z"
     },
-    "newRssStories": 4,
+    "newRssStories": 0,
     "archiveHeadlinesAdded": 0,
     "jobsChanged": false,
-    "result": "published"
+    "result": "checked-no-new-content"
   }
 }
