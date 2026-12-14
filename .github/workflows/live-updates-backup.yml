@@ -1,9 +1,7 @@
-name: Backup live news and job updates
+name: Manual fallback live news and job updates
 
 on:
-  # Runs halfway between the primary workflow's :07 and :37 Bangladesh-time checks.
-  schedule:
-    - cron: "22,52 * * * *"
+  # Manual fallback only. The primary workflow owns the 15-minute schedule.
   workflow_dispatch:
 
 permissions:
@@ -32,7 +30,7 @@ jobs:
             if python scripts/live_collector.py; then
               exit 0
             fi
-            echo "Backup collector attempt $attempt failed; retrying once after 8 seconds."
+            echo "Manual fallback collector attempt $attempt failed; retrying once after 8 seconds."
             sleep 8
           done
           exit 1
@@ -45,7 +43,6 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          # Rebuild on top of the newest main instead of merging two JSON snapshots.
           git fetch origin main
           if [ "$(git rev-parse HEAD)" != "$(git rev-parse origin/main)" ]; then
             echo "Main changed during collection; re-running against the latest shared data."
@@ -60,13 +57,13 @@ jobs:
               echo "No data changes to publish."
               exit 0
             fi
-            git commit -m "chore: publish live news and job updates"
+            git commit -m "chore: publish live news and job updates (manual fallback)"
             if git push origin HEAD:main; then
-              echo "Collector data published successfully."
+              echo "Manual fallback collector data published successfully."
               exit 0
             fi
 
-            echo "Push attempt $attempt was rejected; refreshing main and merging by recollection."
+            echo "Push attempt $attempt was rejected; refreshing main and recollecting."
             git fetch origin main
             git reset --hard origin/main
             python scripts/live_collector.py
