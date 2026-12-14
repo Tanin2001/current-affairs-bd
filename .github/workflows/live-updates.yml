@@ -44,6 +44,36 @@ jobs:
           exit 1
       - name: Validate shared database
         run: python -m json.tool data/store.json > /dev/null
+      - name: Add source health to the run summary
+        if: always()
+        run: |
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          path = Path("data/store.json")
+          summary = Path(os.environ["GITHUB_STEP_SUMMARY"])
+          if not path.exists():
+              summary.write_text("## Collector health\\nNo data/store.json was produced.\\n", encoding="utf-8")
+              raise SystemExit(0)
+          data = json.loads(path.read_text(encoding="utf-8"))
+          status = data.get("collectorStatus", {})
+          feeds = status.get("feeds", [])
+          jobs = status.get("jobs", {})
+          lines = [
+              "## Collector health",
+              f"- Last check: {status.get('checkedAt', 'not recorded')}",
+              f"- Overall: {status.get('status', 'unknown')}",
+              f"- RSS feeds healthy: {status.get('feedSuccess', 0)}/{status.get('feedTotal', len(feeds))}",
+              f"- Official Teletalk source: {jobs.get('status', 'unknown')}",
+              f"- New RSS stories: {status.get('newRssStories', 0)}",
+              "",
+              "| Source | Status | Items |",
+              "|---|---:|---:|",
+          ]
+          for feed in feeds:
+              lines.append(f"| {feed.get('source', 'Unknown')} | {feed.get('status', 'unknown')} | {feed.get('items', 0)} |")
+          summary.write_text("\\n".join(lines) + "\\n", encoding="utf-8")
+          PY
       - name: Safely merge and publish collector data
         shell: bash
         run: |
