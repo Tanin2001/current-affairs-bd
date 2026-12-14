@@ -1,15 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T12:26:24Z",
+  "updatedAt": "2026-12-14T12:28:18Z",
   "note": "The 2026 public archive is reconstructed from Bangladesh Parliament Library e-Clipping: 356 linked headlines across 12 months and daily entries for 22 clipping dates, plus 6 researched key-date snapshots. Monthly archives use a phone-friendly selection of up to 30 linked clippings per month; this is not a full-text export of every original Claude Artifact record or every newspaper clipping. The live collector imports publisher RSS headlines and checks the official Teletalk jobs page every 30 minutes.",
   "editions": [
     {
       "date": "2026-12-14",
       "source": "researched",
-      "updatedAt": "2026-12-14T12:25:41Z",
+      "updatedAt": "2026-12-14T12:28:03Z",
       "title_en": "Daily Current Affairs — 14 December 2026",
       "title_bn": "দৈনিক কারেন্ট অ্যাফেয়ার্স — ১৪ ডিসেম্বর ২০২৬",
       "top": [
+        {
+          "en": "Original Bangla headline: ভোক্তা অধিদপ্তরের অভিযানে তিন প্রতিষ্ঠানকে জরিমানা",
+          "bn": "ভোক্তা অধিদপ্তরের অভিযানে তিন প্রতিষ্ঠানকে জরিমানা"
+        },
         {
           "en": "Original Bangla headline: শহীদ বুদ্ধিজীবীদের স্বপ্নের বাংলাদেশ গড়ার দায়িত্ব তরুণদের: ডিসি ফরিদা",
           "bn": "শহীদ বুদ্ধিজীবীদের স্বপ্নের বাংলাদেশ গড়ার দায়িত্ব তরুণদের: ডিসি ফরিদা"
@@ -21,10 +25,6 @@
         {
           "en": "Original Bangla headline: ককটেল বিস্ফোরণ মামলায় ৩ দিনের রিমান্ডে শেখ হাসিনার সাবেক গাড়িচালক",
           "bn": "ককটেল বিস্ফোরণ মামলায় ৩ দিনের রিমান্ডে শেখ হাসিনার সাবেক গাড়িচালক"
-        },
-        {
-          "en": "Original Bangla headline: বনানীতে সেলুনের আড়ালে কিশোরীকে যৌন নিপীড়ন, বাড়ির মালিকসহ গ্রেফতার ৮",
-          "bn": "বনানীতে সেলুনের আড়ালে কিশোরীকে যৌন নিপীড়ন, বাড়ির মালিকসহ গ্রেফতার ৮"
         }
       ],
       "sections": [
@@ -3099,6 +3099,18 @@
               "language": "bn",
               "publishedAt": "2026-12-14T12:24:47Z",
               "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1190288",
+              "en": "Original Bangla headline: ভোক্তা অধিদপ্তরের অভিযানে তিন প্রতিষ্ঠানকে জরিমানা",
+              "bn": "ভোক্তা অধিদপ্তরের অভিযানে তিন প্রতিষ্ঠানকে জরিমানা",
+              "d_en": "Original Bengali-source description: আসন্ন পবিত্র মাহে রমজানে দ্রব্যমূল্য সহনীয় পর্যায়ে রাখা ও পণ্য সরবরাহ ব্যবস্থা মনিটরিংয়ের লক্ষ্যে নারায়ণগঞ্জে যৌথ বাজার তদারকি অভিযান...",
+              "d_bn": "আসন্ন পবিত্র মাহে রমজানে দ্রব্যমূল্য সহনীয় পর্যায়ে রাখা ও পণ্য সরবরাহ ব্যবস্থা মনিটরিংয়ের লক্ষ্যে নারায়ণগঞ্জে যৌথ বাজার তদারকি অভিযান...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T12:25:46Z",
+              "date": "2026-12-14"
             }
           ]
         },
@@ -4287,6 +4299,18 @@
               "language": "en",
               "publishedAt": "2026-12-14T10:56:54Z",
               "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/acc-files-case-against-journalist-farzana-rupa-failing-submit-wealth-statement-1633031",
+              "en": "ACC files case against journalist Farzana Rupa for failing to submit wealth statement",
+              "bn": "মূল ইংরেজি শিরোনাম: ACC files case against journalist Farzana Rupa for failing to submit wealth statement",
+              "d_en": "The commission says she was asked to submit a statement after finding a discrepancy between her declared sources of income and assets worth Tk1.71 crore.",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: The commission says she was asked to submit a statement after finding a discrepancy between her declared sources of income and assets worth Tk1.71 crore.",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T11:25:00Z",
+              "date": "2026-12-14"
             }
           ]
         },
@@ -4876,6 +4900,30 @@
               "feed": "rss",
               "language": "en",
               "publishedAt": "2026-12-14T10:36:23Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/worldbiz/middle-east/israels-new-government-launches-long-awaited-october-7-inquest-1633066",
+              "en": "Israel&#039;s new government launches long-awaited October 7 inquest",
+              "bn": "মূল ইংরেজি শিরোনাম: Israel&#039;s new government launches long-awaited October 7 inquest",
+              "d_en": "Cabinet ministers voted unanimously in favour of an independent and professional state commission of inquiry into the 7 October Hamas attacks.",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: Cabinet ministers voted unanimously in favour of an independent and professional state commission of inquiry into the 7 October Hamas attacks.",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T12:10:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/court/former-bkttc-accountant-gets-25-years-jail-embezzling-tk30-lakh-1633071",
+              "en": "Former BKTTC accountant gets 25 years in jail for embezzling Tk30 lakh",
+              "bn": "মূল ইংরেজি শিরোনাম: Former BKTTC accountant gets 25 years in jail for embezzling Tk30 lakh",
+              "d_en": "The court sentenced Karim to 14 years in prison in two cases of embezzlement and criminal breach of trust, along with Tk40 lakh in fines.",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: The court sentenced Karim to 14 years in prison in two cases of embezzlement and criminal breach of trust, along with Tk40 lakh in fines.",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T12:10:00Z",
               "date": "2026-12-14"
             }
           ]
@@ -13860,7 +13908,7 @@
     {
       "date": "2026-12",
       "source": "researched-archive",
-      "updatedAt": "2026-12-14T12:25:41Z",
+      "updatedAt": "2026-12-14T12:28:03Z",
       "title_en": "December 2026 — Monthly Affairs",
       "title_bn": "মাসিক কারেন্ট অ্যাফেয়ার্স — ডিসেম্বর ২০২৬",
       "top": [
@@ -16966,6 +17014,18 @@
               "language": "bn",
               "publishedAt": "2026-12-14T12:24:47Z",
               "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1190288",
+              "en": "Original Bangla headline: ভোক্তা অধিদপ্তরের অভিযানে তিন প্রতিষ্ঠানকে জরিমানা",
+              "bn": "ভোক্তা অধিদপ্তরের অভিযানে তিন প্রতিষ্ঠানকে জরিমানা",
+              "d_en": "Original Bengali-source description: আসন্ন পবিত্র মাহে রমজানে দ্রব্যমূল্য সহনীয় পর্যায়ে রাখা ও পণ্য সরবরাহ ব্যবস্থা মনিটরিংয়ের লক্ষ্যে নারায়ণগঞ্জে যৌথ বাজার তদারকি অভিযান...",
+              "d_bn": "আসন্ন পবিত্র মাহে রমজানে দ্রব্যমূল্য সহনীয় পর্যায়ে রাখা ও পণ্য সরবরাহ ব্যবস্থা মনিটরিংয়ের লক্ষ্যে নারায়ণগঞ্জে যৌথ বাজার তদারকি অভিযান...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T12:25:46Z",
+              "date": "2026-12-14"
             }
           ]
         },
@@ -18033,6 +18093,18 @@
               "language": "en",
               "publishedAt": "2026-12-14T10:56:54Z",
               "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/acc-files-case-against-journalist-farzana-rupa-failing-submit-wealth-statement-1633031",
+              "en": "ACC files case against journalist Farzana Rupa for failing to submit wealth statement",
+              "bn": "মূল ইংরেজি শিরোনাম: ACC files case against journalist Farzana Rupa for failing to submit wealth statement",
+              "d_en": "The commission says she was asked to submit a statement after finding a discrepancy between her declared sources of income and assets worth Tk1.71 crore.",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: The commission says she was asked to submit a statement after finding a discrepancy between her declared sources of income and assets worth Tk1.71 crore.",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T11:25:00Z",
+              "date": "2026-12-14"
             }
           ]
         },
@@ -18658,6 +18730,30 @@
               "feed": "rss",
               "language": "en",
               "publishedAt": "2026-12-14T10:36:23Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/worldbiz/middle-east/israels-new-government-launches-long-awaited-october-7-inquest-1633066",
+              "en": "Israel&#039;s new government launches long-awaited October 7 inquest",
+              "bn": "মূল ইংরেজি শিরোনাম: Israel&#039;s new government launches long-awaited October 7 inquest",
+              "d_en": "Cabinet ministers voted unanimously in favour of an independent and professional state commission of inquiry into the 7 October Hamas attacks.",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: Cabinet ministers voted unanimously in favour of an independent and professional state commission of inquiry into the 7 October Hamas attacks.",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T12:10:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/court/former-bkttc-accountant-gets-25-years-jail-embezzling-tk30-lakh-1633071",
+              "en": "Former BKTTC accountant gets 25 years in jail for embezzling Tk30 lakh",
+              "bn": "মূল ইংরেজি শিরোনাম: Former BKTTC accountant gets 25 years in jail for embezzling Tk30 lakh",
+              "d_en": "The court sentenced Karim to 14 years in prison in two cases of embezzlement and criminal breach of trust, along with Tk40 lakh in fines.",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: The court sentenced Karim to 14 years in prison in two cases of embezzlement and criminal breach of trust, along with Tk40 lakh in fines.",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T12:10:00Z",
               "date": "2026-12-14"
             }
           ]
@@ -23331,7 +23427,7 @@
     {
       "date": "2026",
       "source": "researched-archive",
-      "updatedAt": "2026-12-14T12:25:41Z",
+      "updatedAt": "2026-12-14T12:28:03Z",
       "title_en": "Yearly Current Affairs — 2026",
       "title_bn": "বার্ষিক কারেন্ট অ্যাফেয়ার্স — ২০২৬",
       "top": [
@@ -26885,6 +26981,18 @@
               "language": "bn",
               "publishedAt": "2026-12-14T12:24:47Z",
               "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1190288",
+              "en": "Original Bangla headline: ভোক্তা অধিদপ্তরের অভিযানে তিন প্রতিষ্ঠানকে জরিমানা",
+              "bn": "ভোক্তা অধিদপ্তরের অভিযানে তিন প্রতিষ্ঠানকে জরিমানা",
+              "d_en": "Original Bengali-source description: আসন্ন পবিত্র মাহে রমজানে দ্রব্যমূল্য সহনীয় পর্যায়ে রাখা ও পণ্য সরবরাহ ব্যবস্থা মনিটরিংয়ের লক্ষ্যে নারায়ণগঞ্জে যৌথ বাজার তদারকি অভিযান...",
+              "d_bn": "আসন্ন পবিত্র মাহে রমজানে দ্রব্যমূল্য সহনীয় পর্যায়ে রাখা ও পণ্য সরবরাহ ব্যবস্থা মনিটরিংয়ের লক্ষ্যে নারায়ণগঞ্জে যৌথ বাজার তদারকি অভিযান...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T12:25:46Z",
+              "date": "2026-12-14"
             }
           ]
         },
@@ -28527,6 +28635,18 @@
               "feed": "rss",
               "language": "en",
               "publishedAt": "2026-12-14T10:56:54Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/acc-files-case-against-journalist-farzana-rupa-failing-submit-wealth-statement-1633031",
+              "en": "ACC files case against journalist Farzana Rupa for failing to submit wealth statement",
+              "bn": "মূল ইংরেজি শিরোনাম: ACC files case against journalist Farzana Rupa for failing to submit wealth statement",
+              "d_en": "The commission says she was asked to submit a statement after finding a discrepancy between her declared sources of income and assets worth Tk1.71 crore.",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: The commission says she was asked to submit a statement after finding a discrepancy between her declared sources of income and assets worth Tk1.71 crore.",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T11:25:00Z",
               "date": "2026-12-14"
             }
           ]
@@ -32274,6 +32394,30 @@
               "language": "en",
               "publishedAt": "2026-12-14T10:36:23Z",
               "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/worldbiz/middle-east/israels-new-government-launches-long-awaited-october-7-inquest-1633066",
+              "en": "Israel&#039;s new government launches long-awaited October 7 inquest",
+              "bn": "মূল ইংরেজি শিরোনাম: Israel&#039;s new government launches long-awaited October 7 inquest",
+              "d_en": "Cabinet ministers voted unanimously in favour of an independent and professional state commission of inquiry into the 7 October Hamas attacks.",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: Cabinet ministers voted unanimously in favour of an independent and professional state commission of inquiry into the 7 October Hamas attacks.",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T12:10:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/court/former-bkttc-accountant-gets-25-years-jail-embezzling-tk30-lakh-1633071",
+              "en": "Former BKTTC accountant gets 25 years in jail for embezzling Tk30 lakh",
+              "bn": "মূল ইংরেজি শিরোনাম: Former BKTTC accountant gets 25 years in jail for embezzling Tk30 lakh",
+              "d_en": "The court sentenced Karim to 14 years in prison in two cases of embezzlement and criminal breach of trust, along with Tk40 lakh in fines.",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: The court sentenced Karim to 14 years in prison in two cases of embezzlement and criminal breach of trust, along with Tk40 lakh in fines.",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T12:10:00Z",
+              "date": "2026-12-14"
             }
           ]
         },
@@ -34375,7 +34519,7 @@
   "digest": [
     {
       "date": "2026-12-14",
-      "updatedAt": "2026-12-14T12:25:41Z",
+      "updatedAt": "2026-12-14T12:28:03Z",
       "title_en": "Newspaper digest — 14 December 2026",
       "title_bn": "সংবাদপত্রের সারসংক্ষেপ — ১৪ ডিসেম্বর ২০২৬",
       "topics": [
@@ -38695,6 +38839,50 @@
           "url": "https://www.dhakatribune.com/world/north-america/427532/trump-hosts-g20-amid-tensions-over-putin-call",
           "date": "2026-12-14",
           "publishedAt": "2026-12-14T10:36:23Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: ভোক্তা অধিদপ্তরের অভিযানে তিন প্রতিষ্ঠানকে জরিমানা",
+          "title_bn": "ভোক্তা অধিদপ্তরের অভিযানে তিন প্রতিষ্ঠানকে জরিমানা",
+          "sum_bn": "আসন্ন পবিত্র মাহে রমজানে দ্রব্যমূল্য সহনীয় পর্যায়ে রাখা ও পণ্য সরবরাহ ব্যবস্থা মনিটরিংয়ের লক্ষ্যে নারায়ণগঞ্জে যৌথ বাজার তদারকি অভিযান...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1190288",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T12:25:46Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "pol",
+          "title_en": "Israel&#039;s new government launches long-awaited October 7 inquest",
+          "title_bn": "মূল ইংরেজি শিরোনাম: Israel&#039;s new government launches long-awaited October 7 inquest",
+          "sum_bn": "ইংরেজি সূত্রের মূল বিবরণ: Cabinet ministers voted unanimously in favour of an independent and professional state commission of inquiry into the 7 October Hamas attacks.",
+          "src": "The Business Standard",
+          "url": "https://www.tbsnews.net/worldbiz/middle-east/israels-new-government-launches-long-awaited-october-7-inquest-1633066",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T12:10:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "pol",
+          "title_en": "Former BKTTC accountant gets 25 years in jail for embezzling Tk30 lakh",
+          "title_bn": "মূল ইংরেজি শিরোনাম: Former BKTTC accountant gets 25 years in jail for embezzling Tk30 lakh",
+          "sum_bn": "ইংরেজি সূত্রের মূল বিবরণ: The court sentenced Karim to 14 years in prison in two cases of embezzlement and criminal breach of trust, along with Tk40 lakh in fines.",
+          "src": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/court/former-bkttc-accountant-gets-25-years-jail-embezzling-tk30-lakh-1633071",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T12:10:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "intl",
+          "title_en": "ACC files case against journalist Farzana Rupa for failing to submit wealth statement",
+          "title_bn": "মূল ইংরেজি শিরোনাম: ACC files case against journalist Farzana Rupa for failing to submit wealth statement",
+          "sum_bn": "ইংরেজি সূত্রের মূল বিবরণ: The commission says she was asked to submit a statement after finding a discrepancy between her declared sources of income and assets worth Tk1.71 crore.",
+          "src": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/acc-files-case-against-journalist-farzana-rupa-failing-submit-wealth-statement-1633031",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T11:25:00Z",
           "feed": "rss"
         }
       ],
@@ -45990,7 +46178,7 @@
     ]
   },
   "collectorStatus": {
-    "checkedAt": "2026-12-14T12:26:24Z",
+    "checkedAt": "2026-12-14T12:28:18Z",
     "intervalMinutes": 15,
     "status": "warning",
     "feeds": [
@@ -45998,89 +46186,61 @@
         "source": "The Daily Star",
         "status": "warning",
         "items": 0,
-        "seconds": 0.9,
+        "seconds": 0.1,
         "message": "Feed responded, but no recent items could be parsed."
       },
       {
         "source": "bdnews24",
         "status": "ok",
         "items": 20,
-        "seconds": 0.2
+        "seconds": 0.1
       },
       {
         "source": "The Business Standard",
         "status": "ok",
         "items": 20,
-        "seconds": 0.1
+        "seconds": 0.0
       },
       {
         "source": "Prothom Alo",
         "status": "ok",
         "items": 68,
-        "seconds": 0.2
+        "seconds": 0.1
       },
       {
         "source": "Jago News 24",
         "status": "ok",
         "items": 80,
-        "seconds": 0.4
-      },
-      {
-        "source": "Bangla Tribune",
-        "status": "error",
-        "items": 0,
-        "seconds": 6.2,
-        "message": "Request failed after 3 attempts: HTTP Error 403: Forbidden"
+        "seconds": 0.6
       },
       {
         "source": "Dhaka Tribune",
         "status": "ok",
         "items": 80,
-        "seconds": 0.1
-      },
-      {
-        "source": "The Financial Express",
-        "status": "error",
-        "items": 0,
-        "seconds": 7.0,
-        "message": "Request failed after 3 attempts: HTTP Error 404: Not Found"
-      },
-      {
-        "source": "New Age",
-        "status": "error",
-        "items": 0,
-        "seconds": 6.2,
-        "message": "Request failed after 3 attempts: HTTP Error 403: Forbidden"
-      },
-      {
-        "source": "UNB",
-        "status": "error",
-        "items": 0,
-        "seconds": 7.8,
-        "message": "Request failed after 3 attempts: HTTP Error 404: Not Found"
+        "seconds": 0.3
       },
       {
         "source": "BBC World",
         "status": "ok",
         "items": 23,
-        "seconds": 1.3
+        "seconds": 0.2
       },
       {
         "source": "UN News",
         "status": "ok",
-        "items": 3,
-        "seconds": 0.1
+        "items": 4,
+        "seconds": 0.0
       }
     ],
     "feedSuccess": 7,
-    "feedTotal": 12,
+    "feedTotal": 8,
     "jobs": {
       "source": "Teletalk official live jobs list",
       "status": "ok",
       "activeJobs": 39,
-      "checkedAt": "2026-12-14T12:26:24Z"
+      "checkedAt": "2026-12-14T12:28:18Z"
     },
-    "newRssStories": 13,
+    "newRssStories": 4,
     "archiveHeadlinesAdded": 0,
     "jobsChanged": false,
     "result": "published"
