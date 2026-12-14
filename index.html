@@ -293,8 +293,8 @@ function rLive(a){
   var c=h('div','card hero');
   c.appendChild(h('h2','','⚡ '+(L==='en'?'Live News Feed':'লাইভ নিউজ ফিড')));
   c.appendChild(h('p','',L==='en'?'Latest headlines collected from publisher RSS feeds. Publisher wording stays in its original language; translations are not automatically verified. New items are published to the shared database on the scheduled collector run.':'সংবাদমাধ্যমের RSS feed থেকে সংগৃহীত সর্বশেষ শিরোনাম। প্রকাশকের লেখা মূল ভাষায় রাখা হয়; স্বয়ংক্রিয় অনুবাদ যাচাই করা হয় না। Collector নির্ধারিত সময়ে shared database-এ নতুন খবর প্রকাশ করে।'));
-  c.appendChild(h('div','src',L==='en'?'Collector schedule: every 30 minutes • Publisher timestamps are shown where supplied.':'Collector-এর সময়সূচি: প্রতি ৩০ মিনিট • সংবাদমাধ্যমের দেওয়া প্রকাশ-সময় থাকলে তা দেখানো হয়।'));
-  c.appendChild(h('p','',L==='en'?'Refresh reloads the latest published snapshot; it does not start a new collection. GitHub Actions checks publisher RSS feeds and the official Teletalk live-jobs list every 30 minutes. The status above shows when the collector last checked and which sources failed. GitHub may delay scheduled runs.':'Refresh সর্বশেষ প্রকাশিত তথ্য লোড করে; এটি নিজে নতুন সংগ্রহ চালু করে না। GitHub Actions প্রতি ৩০ মিনিটে সংবাদমাধ্যমের RSS ও সরকারি Teletalk-এর চলমান চাকরির তালিকা পরীক্ষা করে। উপরের status-এ সর্বশেষ পরীক্ষার সময় এবং কোন source-এ সমস্যা হয়েছে তা দেখা যাবে। GitHub সময়সূচি পিছিয়ে দিতে পারে।'));
+  c.appendChild(h('div','src',L==='en'?'Collector schedule: every 15 minutes using staggered primary and backup runs • Publisher timestamps are shown where supplied.':'প্রতি ১৫ মিনিটে staggered primary ও backup collector চালানোর সময়সূচি • সংবাদমাধ্যমের দেওয়া প্রকাশ-সময় থাকলে তা দেখানো হয়।'));
+  c.appendChild(h('p','',L==='en'?'Refresh opens the secure GitHub Actions page. Tap “Run workflow” there; this page then checks for a newer published result for up to 3 minutes. The scheduled collector checks publisher RSS feeds and the official Teletalk live-jobs list. A separate ChatGPT publishing task is scheduled daily, but this static website cannot launch a ChatGPT Project directly. GitHub may delay or skip scheduled runs.':'Refresh চাপলে নিরাপদ GitHub Actions পেজ খুলবে। সেখানে “Run workflow” চাপার পর এই পেজ সর্বোচ্চ ৩ মিনিট নতুন প্রকাশিত তথ্য পরীক্ষা করবে। নির্ধারিত collector সংবাদমাধ্যমের RSS feed ও সরকারি Teletalk-এর চাকরির তালিকা পরীক্ষা করে। আলাদা ChatGPT publishing task প্রতিদিন নির্ধারিত আছে, তবে static website থেকে সরাসরি ChatGPT Project চালু করা যায় না। GitHub কখনো সময় পিছিয়ে দিতে বা scheduled run বাদ দিতে পারে।'));
   a.appendChild(c);
   var rows=[];
   var currentDailyKey=keys('daily')[0]||null;
@@ -379,7 +379,7 @@ function rAdmin(a){var c=h('div','card');c.appendChild(h('h3','','⚙️ Admin')
   var ex=h('button','btn o','Export to box');ex.onclick=function(){var o=function(x){return Object.keys(x).map(function(k){return x[k]})};ta.value=JSON.stringify({editions:o(S.daily),months:o(S.monthly),years:o(S.yearly),digest:o(D),prep:o(P),jobs:[{id:'jobs-export',items:Object.keys(J).map(function(k){return J[k]}),checked:JCHK}]},null,2);ta.select()};
   var im=h('button','btn','Import');im.onclick=async function(){var j;try{j=JSON.parse(ta.value)}catch(e){toast('That is not valid JSON.');return}var n=0;['editions','months','years','digest','prep','jobs'].forEach(function(k){if(Array.isArray(j[k]))n+=j[k].length});try{await window.StaticDB.importData(j);toast('Imported '+n+' records on this device. Shared website data changes only when the repository JSON is updated.')}catch(e){toast('Import failed: '+(e.message||'invalid backup'))}};
   rw.appendChild(ex);rw.appendChild(im);bc.appendChild(rw);a.appendChild(bc);
-  var nc=h('div','card');nc.style.fontSize='14px';nc.textContent='This is a static site. ChatGPT and Claude update the shared JSON files in the public repository; the page itself does not run background AI or store secret keys. Monthly and yearly pages currently contain a clearly labelled partial roll-up based on the available 14 December 2026 edition; they are not complete historical archives. The original Claude Artifact database is not in the HTML export, so older records cannot be recovered without its backup.';a.appendChild(nc)}
+  var nc=h('div','card');nc.style.fontSize='14px';nc.textContent='This is a static site. GitHub Actions runs the RSS and official Teletalk collector on staggered primary and backup schedules, about every 15 minutes, and the open page reloads the published snapshot every 5 minutes. A separate ChatGPT publishing task is enabled for a daily research-and-publish run at approximately 8:00 AM Bangladesh time; it can update data/store.json when its scheduled run has GitHub write access. The website Refresh button cannot directly launch a ChatGPT Project or expose a GitHub token, so it opens the secure GitHub Actions page and requires the user to tap Run workflow. Monthly and yearly pages may still contain partial roll-ups rather than complete historical archives.';a.appendChild(nc)}
 
 function ago(iso){if(!iso)return '';var m=Math.round((new Date()-new Date(iso))/6e4);if(m<1)return L==='en'?'just now':'এইমাত্র';if(m<60)return N(m)+(L==='en'?' min ago':' মিনিট আগে');var h2=Math.round(m/60);if(h2<48)return N(h2)+(L==='en'?' hr ago':' ঘণ্টা আগে');return N(Math.round(h2/24))+(L==='en'?' days ago':' দিন আগে')}
 function tickerCard(e,id){var c=h('div','tk'),up='';
@@ -411,29 +411,52 @@ function render(){var a=$('#app');a.textContent='';document.querySelectorAll('na
 async function refresh(){
   if(busy)return;
   var runNow=confirm(L==='en'
-    ?'Open the secure GitHub Actions page to start a fresh news and job collection now? On GitHub, tap “Run workflow”. This requires write access to the repository.'
-    :'এখনই নতুন খবর ও চাকরির তথ্য সংগ্রহ শুরু করতে GitHub Actions খুলবেন? GitHub পেজে “Run workflow” চাপতে হবে। এজন্য repository-তে write access প্রয়োজন।');
+    ?'Open GitHub Actions to start a fresh collection? On GitHub, you must tap “Run workflow”. After that, this page will automatically check for the newly published result for up to 3 minutes.'
+    :'নতুন করে খবর ও চাকরি সংগ্রহ শুরু করতে GitHub Actions খুলবেন? সেখানে “Run workflow” চাপতে হবে। এরপর এই পেজ সর্বোচ্চ ৩ মিনিট স্বয়ংক্রিয়ভাবে নতুন প্রকাশিত তথ্য পরীক্ষা করবে।');
+  var baselineCheck=collectorStatus&&collectorStatus.checkedAt||'';
+  var actionWindow=null;
   if(runNow){
-    window.open('https://github.com/Tanin2001/current-affairs-bd/actions/workflows/live-updates.yml','_blank','noopener');
-    toast(L==='en'?'GitHub Actions opened. Sign in if asked, then tap “Run workflow” to start collection.':'GitHub Actions খোলা হয়েছে। প্রয়োজন হলে sign in করে “Run workflow” চাপুন।');
+    actionWindow=window.open('https://github.com/Tanin2001/current-affairs-bd/actions/workflows/live-updates.yml','_blank','noopener');
+    if(!actionWindow){
+      toast(L==='en'?'The GitHub tab was blocked. Allow pop-ups, then tap Refresh again.':'GitHub ট্যাব খোলেনি। Pop-up অনুমতি দিয়ে আবার Refresh চাপুন।');
+      return;
+    }
   }
   busy=true;$('#ref').textContent='⏳';
   try{
     var before=storeUpdatedAt||'';
     await window.StaticDB.reloadAll();
-    lastSync=new Date();
     if(window.CA_OFFLINE_FALLBACK)throw new Error('Offline fallback is active; connect to the internet and try again.');
+    if(!baselineCheck)baselineCheck=collectorStatus&&collectorStatus.checkedAt||'';
+    var observed=false;
+    if(runNow){
+      toast(L==='en'?'GitHub Actions opened. Tap “Run workflow” there; this page is now watching for publication.':'GitHub Actions খোলা হয়েছে। সেখানে “Run workflow” চাপুন; এই পেজ নতুন প্রকাশের জন্য অপেক্ষা করছে।');
+      for(var attempt=0;attempt<18;attempt++){
+        await new Promise(function(resolve){setTimeout(resolve,10000)});
+        try{await window.StaticDB.reloadAll()}catch(pollError){continue}
+        var latestCheck=collectorStatus&&collectorStatus.checkedAt||'';
+        if(latestCheck&&baselineCheck&&new Date(latestCheck).getTime()>new Date(baselineCheck).getTime()){
+          observed=true;break;
+        }
+      }
+    }
+    lastSync=new Date();
     var changed=storeUpdatedAt!==before;
     var checkedAge=collectorStatus&&collectorStatus.checkedAt?ago(collectorStatus.checkedAt):(L==='en'?'not reported':'সময় পাওয়া যায়নি');
-    toast((runNow
-      ?(L==='en'?'GitHub Actions opened; tap Run workflow there. ':'GitHub Actions খোলা হয়েছে; সেখানে Run workflow চাপুন। ')
-      :'')+(changed
-      ?(L==='en'?'Latest published data loaded. Collector last checked: '+checkedAge+'.':'সর্বশেষ প্রকাশিত তথ্য লোড হয়েছে। Collector সর্বশেষ পরীক্ষা করেছে: '+checkedAge+'।')
-      :(L==='en'?'No newer content was published. Collector last checked: '+checkedAge+'.':'নতুন কোনো তথ্য প্রকাশ হয়নি। Collector সর্বশেষ পরীক্ষা করেছে: '+checkedAge+'।')));
+    if(runNow){
+      toast(observed
+        ?(L==='en'?'A new collector check was published. The latest website data is now loaded. Last checked: '+checkedAge+'.':'নতুন collector check প্রকাশিত হয়েছে। ওয়েবসাইটের সর্বশেষ তথ্য লোড হয়েছে। সর্বশেষ পরীক্ষা: '+checkedAge+'।')
+        :(L==='en'?'No new collector result was detected yet. Make sure you tapped “Run workflow” in the GitHub tab. The latest available data remains loaded.':'এখনো নতুন collector result পাওয়া যায়নি। GitHub ট্যাবে “Run workflow” চাপা হয়েছে কি না দেখুন। আপাতত সর্বশেষ পাওয়া তথ্য দেখানো হচ্ছে।'));
+    }else{
+      toast(changed
+        ?(L==='en'?'Latest published data loaded. Collector last checked: '+checkedAge+'.':'সর্বশেষ প্রকাশিত তথ্য লোড হয়েছে। Collector সর্বশেষ পরীক্ষা করেছে: '+checkedAge+'।')
+        :(L==='en'?'No newer content was published. Collector last checked: '+checkedAge+'.':'নতুন কোনো তথ্য প্রকাশ হয়নি। Collector সর্বশেষ পরীক্ষা করেছে: '+checkedAge+'।'));
+    }
   }catch(e){
     toast(L==='en'?'Could not load the latest published data. Check your internet connection and try again.':'সর্বশেষ প্রকাশিত তথ্য লোড করা যায়নি। ইন্টারনেট সংযোগ পরীক্ষা করে আবার চেষ্টা করুন।');
+  }finally{
+    busy=false;$('#ref').textContent='↻';render();
   }
-  busy=false;$('#ref').textContent='↻';render();
 }
 function scope(s){return s}
 function setLang(l){L=l;ls('ca3-l',l);['en','bn','both'].forEach(function(x){$('#l-'+x).className=x===l?'on':''});render()}
