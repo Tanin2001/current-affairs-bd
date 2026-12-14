@@ -1,30 +1,30 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T19:18:07Z",
+  "updatedAt": "2026-12-14T19:40:53Z",
   "note": "The 2026 public archive is reconstructed from Bangladesh Parliament Library e-Clipping: 356 linked headlines across 12 months and daily entries for 22 clipping dates, plus 6 researched key-date snapshots. Monthly archives use a phone-friendly selection of up to 30 linked clippings per month; this is not a full-text export of every original Claude Artifact record or every newspaper clipping. The live collector imports publisher RSS headlines and checks the official Teletalk jobs page on staggered approximately 15-minute cycles.",
   "editions": [
     {
       "date": "2026-12-15",
       "source": "live-feed",
-      "updatedAt": "2026-12-14T19:17:48Z",
+      "updatedAt": "2026-12-14T19:35:30Z",
       "title_en": "Daily Current Affairs — 2026-12-15",
       "title_bn": "দৈনিক কারেন্ট অ্যাফেয়ার্স — 2026-12-15",
       "top": [
         {
+          "en": "Original Bangla headline: আইজেনকটের ৯ মন্ত্রী পার্লামেন্ট সদস্যপদ ছেড়েছেন নরওয়েজিয়ান আইনে, কী আছে এ আইনে",
+          "bn": "আইজেনকটের ৯ মন্ত্রী পার্লামেন্ট সদস্যপদ ছেড়েছেন নরওয়েজিয়ান আইনে, কী আছে এ আইনে"
+        },
+        {
+          "en": "Original Bangla headline: নাইজার থেকে বহিষ্কার, আশ্রয় হলো নাইজেরিয়ায়, ১৩ হাজার আরব যাযাবরের কী হবে",
+          "bn": "নাইজার থেকে বহিষ্কার, আশ্রয় হলো নাইজেরিয়ায়, ১৩ হাজার আরব যাযাবরের কী হবে"
+        },
+        {
+          "en": "Awami League leader MA Malek arrested in Dhaka",
+          "bn": ""
+        },
+        {
           "en": "One day to freedom: The night before the dawn",
           "bn": "মূল ইংরেজি শিরোনাম: One day to freedom: The night before the dawn"
-        },
-        {
-          "en": "When degrees don&#039;t land jobs, graduates turn street vendors",
-          "bn": "মূল ইংরেজি শিরোনাম: When degrees don&#039;t land jobs, graduates turn street vendors"
-        },
-        {
-          "en": "REHAB Fair begins 24 Dec as housing sector seeks to break out of slump",
-          "bn": "মূল ইংরেজি শিরোনাম: REHAB Fair begins 24 Dec as housing sector seeks to break out of slump"
-        },
-        {
-          "en": "Govt seeks details of 1971 historical sites to build memorials",
-          "bn": "মূল ইংরেজি শিরোনাম: Govt seeks details of 1971 historical sites to build memorials"
         }
       ],
       "sections": [
@@ -38,36 +38,54 @@
               "url": "https://www.tbsnews.net/features/panorama/one-day-freedom-night-dawn-1633486",
               "en": "One day to freedom: The night before the dawn",
               "bn": "মূল ইংরেজি শিরোনাম: One day to freedom: The night before the dawn",
-              "d_en": "People came out of their houses slowly, as if afraid to break the silence. Then they began to whisper the word they had not dared to say aloud for nine months: tomorrow",
+              "d_en": "At 5pm on Wednesday, 15 December 1971, the sky over Dhaka went quiet. For almost two weeks it had roared with jets and cracked with anti-aircraft fire. Now there was only the winter haze, the crows and the call to prayer drifting over the rooftops. People came out of their houses slowly, as if afraid to break the silence. Then they began to whisper the word they had not dared to say aloud for nine months: Tomorrow. The silence was a message. India had announced, as a sign of good faith, that all military action over Dhaka would stop from 1700 hours on 15 December. The occupiers had asked for a ceasefire. They had been told a ceasefire would come only with surrender. The request had gone out the previous afternoon. Lieutenant General AAK Niazi, who days earlier had vowed to fight for every inch, sent an appeal for a ceasefire through the American consul general in Dhaka. The reply came on the afternoon of the 15th, and it was not what he wanted. India's army chief, General Sam Manekshaw, said Pakistan's forces must surrender before there could be any ceasefire. The deadline was nine o'clock the next morning. If they did not surrender unconditionally by then, the air attacks would resume. At Niazi's request, the deadline was later pushed back to 1500 hours on 16 December. The army that had arrived on 25 March to crush a people was now bargaining over the hour of its own surrender. Across Bangladesh, the map was almost entirely green. Gazipur was freed that day. So was Khagrachhari in the hills, Chapainawabganj in the far west, and Sylhet, the land of tea and shrines, in the north-east. At Kumira in Chattogram and in Rangpur, Cumilla, Khulna, Bogura and Faridpur, the last pockets of the occupation army fought, broke and surrendered. In village after village, the scenes were the same. Boys climbed onto rooftops with flags of red and green, the golden map of Bangladesh stitched at the centre. Old men who had hidden fighters in their granaries came out to shake their hands. Mothers searched the faces of the returning guerrillas, hoping to find their sons. Just outside the capital, the Bangalis who had fought longest at home were walking the last miles. That afternoon, Savar fell without a fight. The joint forces and the Kaderia Bahini, Tiger Siddiqui's partisans from Tangail, pushed on towards the Mirpur Bridge, the gateway to Dhaka. Pakistani troops still held the bridge, and the fighting there was fierce. The paratroopers who had landed at Tangail were ordered at six that evening to swing south and take the bridge on the edge of Dhaka. They reached the bridge at about two in the morning on 16 December. Meanwhile, Kaderia Bahini boys from the fields of Tangail were within sight of the city's lights.",
               "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: People came out of their houses slowly, as if afraid to break the silence. Then they began to whisper the word they had not dared to say aloud for nine months: tomorrow",
               "feed": "rss",
               "language": "en",
               "publishedAt": "2026-12-14T19:05:00Z",
-              "date": "2026-12-15"
+              "date": "2026-12-15",
+              "det": {
+                "upd": "2026-12-14T19:05:00Z",
+                "what": "At 5pm on Wednesday, 15 December 1971, the sky over Dhaka went quiet. For almost two weeks it had roared with jets and cracked with anti-aircraft fire. Now there was only the winter haze, the crows and the call to prayer drifting over the rooftops. People came out of their houses slowly, as if afraid to break the silence. Then they began to whisper the word they had not dared to say aloud for nine months: Tomorrow. The silence was a message. India had announced, as a sign of good faith, that all military action over Dhaka would stop from 1700 hours on 15 December. The occupiers had asked for a ceasefire. They had been told a ceasefire would come only with surrender. The request had gone out the previous afternoon. Lieutenant General AAK Niazi, who days earlier had vowed to fight for every inch, sent an appeal for a ceasefire through the American consul general in Dhaka. The reply came on the afternoon of the 15th, and it was not what he wanted. India's army chief, General Sam Manekshaw, said Pakistan's forces must surrender before there could be any ceasefire. The deadline was nine o'clock the next morning. If they did not surrender unconditionally by then, the air attacks would resume. At Niazi's request, the deadline was later pushed back to 1500 hours on 16 December. The army that had arrived on 25 March to crush a people was now bargaining over the hour of its own surrender. Across Bangladesh, the map was almost entirely green. Gazipur was freed that day. So was Khagrachhari in the hills, Chapainawabganj in the far west, and Sylhet, the land of tea and shrines, in the north-east. At Kumira in Chattogram and in Rangpur, Cumilla, Khulna, Bogura and Faridpur, the last pockets of the occupation army fought, broke and surrendered. In village after village, the scenes wer"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             },
             {
               "src": "The Business Standard",
               "url": "https://www.tbsnews.net/features/panorama/when-degrees-dont-land-jobs-graduates-turn-street-vendors-1633476",
               "en": "When degrees don&#039;t land jobs, graduates turn street vendors",
               "bn": "মূল ইংরেজি শিরোনাম: When degrees don&#039;t land jobs, graduates turn street vendors",
-              "d_en": "Dhaka&#039;s footpaths are increasingly seeing vendors coming from a different socioeconomic background than usual: university graduates who spent years chasing formal jobs, only to find that a degree offers little guarantee of one",
+              "d_en": "At half past four in the afternoon, Rafiq unfolds a steel-framed table outside the Farmgate Metro bridge and starts hanging jackets from a rope he ties between a lamp post and a railing. He is 25 and holds a bachelor's degree in Geology from one of the National University's affiliated colleges. Rafiq sells winter wear, mostly cheap jackets and sweaters bought in bulk from wholesalers in Gulistan and Islampur. December is his best month. The rest of the year, he sells whatever the season allows: T-shirts, school bags, cotton panjabis before Eid. He started a little over a year ago, after what he calls the longest wait of his life. Folding a grey sweater with the care of a man who has done it hundreds of times, he says, \"I studied because I believed I'd need a degree for a good job. I never liked studying, but at least I passed. \"Then I sat at home in my village for eight months sending CVs to companies that never wrote back. My father is a retired schoolteacher. He never said anything, but I could hear him not saying it every morning at breakfast,\" he said. When Rafiq came to Dhaka, he stayed with a cousin, and applied for a bank trainee post and a sales officer post. \"At one of them I was told the salary would be Tk11,000 and I should consider it an opportunity. I worked out the rent, the transport, the food. I would have been paying them to employ me. So I took whatever money I had, bought 40 jackets, and started by the grace of God.\" Rafiq is not unusual. The street economy of Dhaka has never been short of people. It has always absorbed the uneducated, the migrant, the thrown out. What has changed, according to the vendors, the market committee men who collect their daily dues, and the older traders who watch the pavement the way farmers watch the sky, is who is standing behind the tables. The newcomers speak better English and know how to market themselves. They carry themselves with grace and use digital services the older generation does not understand. Some even have Facebook pages. Ariful, 24, is one of them. He sells grilled kababs from a cart in Rayerbazar in the evenings, after the offices close for the day. He studied sociology at National University. He wears gloves and a hairnet and treats his customers as if they were in a restaurant. \"People assume that I'm doing this because I failed,\" he says, shaking a basket of chicken over the oil without looking at it. \"I didn't fail. I finished with a good result. The problem is that a good result from my university means nothing in an interview room. They ask which university and then their face changes, just a little, and you know the conversation is already over.\" \"In one of those interviews, they offered me an unpaid trial month. I thought, if I'm going to work for free, I would rather do it for myself. At least here the customer is honest. If the chicken is bad, they tell me straight away. They don't send me an email three weeks later saying they have gone with another candidate,\" he said. The work is not easy money, and he is unromantic about it. Cooking oil costs more every month, and the price of chicken moves in ways he cannot predict. His customers, mostly local students and office workers, are feeling the squeeze too, and some scoff at the price before walking away. He does not complain. He is doing a marketing course on YouTube to learn how to sell better.",
               "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: Dhaka&#039;s footpaths are increasingly seeing vendors coming from a different socioeconomic background than usual: university graduates who spent years chasing formal jobs, only to find that a degree offers little guarantee of one",
               "feed": "rss",
               "language": "en",
               "publishedAt": "2026-12-14T19:00:00Z",
-              "date": "2026-12-15"
+              "date": "2026-12-15",
+              "det": {
+                "upd": "2026-12-14T19:00:00Z",
+                "what": "At half past four in the afternoon, Rafiq unfolds a steel-framed table outside the Farmgate Metro bridge and starts hanging jackets from a rope he ties between a lamp post and a railing. He is 25 and holds a bachelor's degree in Geology from one of the National University's affiliated colleges. Rafiq sells winter wear, mostly cheap jackets and sweaters bought in bulk from wholesalers in Gulistan and Islampur. December is his best month. The rest of the year, he sells whatever the season allows: T-shirts, school bags, cotton panjabis before Eid. He started a little over a year ago, after what he calls the longest wait of his life. Folding a grey sweater with the care of a man who has done it hundreds of times, he says, \"I studied because I believed I'd need a degree for a good job. I never liked studying, but at least I passed. \"Then I sat at home in my village for eight months sending CVs to companies that never wrote back. My father is a retired schoolteacher. He never said anything, but I could hear him not saying it every morning at breakfast,\" he said. When Rafiq came to Dhaka, he stayed with a cousin, and applied for a bank trainee post and a sales officer post. \"At one of them I was told the salary would be Tk11,000 and I should consider it an opportunity. I worked out the rent, the transport, the food. I would have been paying them to employ me. So I took whatever money I had, bought 40 jackets, and started by the grace of God.\" Rafiq is not unusual. The street economy of Dhaka has never been short of people. It has always absorbed the uneducated, the migrant, the thrown out. What has changed, according to the vendors, the market committee men who collect their daily dues, and the older traders who watch the pavement the way farmers watch the sky, is who is stand"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             },
             {
               "src": "The Business Standard",
               "url": "https://www.tbsnews.net/economy/industry/rehab-fair-begins-24-dec-housing-sector-seeks-break-out-slump-1633481",
               "en": "REHAB Fair begins 24 Dec as housing sector seeks to break out of slump",
               "bn": "মূল ইংরেজি শিরোনাম: REHAB Fair begins 24 Dec as housing sector seeks to break out of slump",
-              "d_en": "Flats, plots and housing projects of various real estate companies will be on display at the fair.",
+              "d_en": "The 28th REHAB Fair 2026 will begin on 24 December, aiming to rebuild buyers' confidence and reconnect them with developers at a time when the country's real estate sector is grappling with falling sales, rising construction costs, high interest rates and investment uncertainty. The five-day fair, organised by the Real Estate and Housing Association of Bangladesh (REHAB), will continue until 28 December at the Bangladesh-China Friendship Conference Centre in the capital's Agargaon area, according to a statement issued by REHAB yesterday (14 December). Flats, plots and housing projects of various real estate companies will be on display at the fair. Industry insiders said the sector had come under pressure in recent years due to political and economic uncertainty, high inflation, higher bank lending rates and soaring prices of construction materials. REHAB President Ali Afzal said the sector's current situation was not just a business problem for developers, as it was linked to the national economy, employment and numerous allied industries. \"Industries such as rod, cement, ceramics, tiles, lifts, electrical equipment, furniture, interior and construction technology are directly or indirectly connected to the housing sector. When the sector slows down, these industries are also affected,\" he said. REHAB Senior Vice President Abdur Razzak said although buyers remained interested in purchasing flats, limited purchasing power and financing constraints had become major obstacles for many. He said special discounts, booking facilities and instalment payment options could play an important role, particularly for middle-class and first-time homebuyers. To restore buyers' confidence, project approvals, construction progress, handover timelines and financial transparency must also be highlighted, Razzak added. Besides real estate companies, various linkage industries will take part in the fair, including banks and financial institutions, and firms dealing in construction materials, ceramics, rods, cement, lifts, interior, architecture and construction technology. Visitors will be able to get information on a wide range of housing-related products and services in one place, including those needed for building and furnishing homes. REHAB expects participating companies to offer special discounts, booking facilities and instalment payment options.",
               "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: Flats, plots and housing projects of various real estate companies will be on display at the fair.",
               "feed": "rss",
               "language": "en",
               "publishedAt": "2026-12-14T19:00:00Z",
-              "date": "2026-12-15"
+              "date": "2026-12-15",
+              "det": {
+                "upd": "2026-12-14T19:00:00Z",
+                "what": "The 28th REHAB Fair 2026 will begin on 24 December, aiming to rebuild buyers' confidence and reconnect them with developers at a time when the country's real estate sector is grappling with falling sales, rising construction costs, high interest rates and investment uncertainty. The five-day fair, organised by the Real Estate and Housing Association of Bangladesh (REHAB), will continue until 28 December at the Bangladesh-China Friendship Conference Centre in the capital's Agargaon area, according to a statement issued by REHAB yesterday (14 December). Flats, plots and housing projects of various real estate companies will be on display at the fair. Industry insiders said the sector had come under pressure in recent years due to political and economic uncertainty, high inflation, higher bank lending rates and soaring prices of construction materials. REHAB President Ali Afzal said the sector's current situation was not just a business problem for developers, as it was linked to the national economy, employment and numerous allied industries. \"Industries such as rod, cement, ceramics, tiles, lifts, electrical equipment, furniture, interior and construction technology are directly or indirectly connected to the housing sector. When the sector slows down, these industries are also affected,\" he said. REHAB Senior Vice President Abdur Razzak said although buyers remained interested in purchasing flats, limited purchasing power and financing constraints had become major obstacles for many. He said special discounts, booking facilities and instalment payment options could play an important role, particularly for middle-class and first-time homebuyers. To restore buyers' confidence, project approvals, construction progress, handover timelines and financial transparency must als"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             },
             {
               "src": "Dhaka Tribune",
@@ -79,19 +97,31 @@
               "feed": "rss",
               "language": "en",
               "publishedAt": "2026-12-14T18:56:20Z",
-              "date": "2026-12-15"
+              "date": "2026-12-15",
+              "det": {
+                "upd": "2026-12-14T18:56:20Z",
+                "what": "Letter asks upazila officials to send information in two formats for inclusion in a proposed memorial construction and renovation project Details ]]>"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             },
             {
               "src": "The Business Standard",
               "url": "https://www.tbsnews.net/bangladesh/martyred-intellectuals-day-observed-rich-tributes-1633471",
               "en": "Martyred Intellectuals Day observed with rich tributes",
               "bn": "মূল ইংরেজি শিরোনাম: Martyred Intellectuals Day observed with rich tributes",
-              "d_en": "People from different walks of life started gathering at the Mirpur memorial early in the morning to pay homage to the martyrs.",
+              "d_en": "The nation paid rich tributes to the martyred intellectuals yesterday (14 December) to commemorate the intellectuals killed systematically by Pakistan occupation forces and their local collaborators towards the end of the Liberation War in 1971. Marking this day, President Mirza Fakhrul Islam Alamgir and Prime Minister Tarique Rahman paid homage to the martyrs by placing wreaths at the Martyred Intellectuals Memorial in Mirpur of the capital, according to UNB. They jointly placed wreaths at the memorial altar at 6:58am and stood in solemn silence for a while to show profound respect to the martyred intellectuals. At the moment, a smartly turned-out contingent of the army presented a guard of honour. After paying tributes, the president and the prime minister exchanged greetings and spoke with family members of the martyred intellectuals, wounded freedom fighters and other freedom fighters. As the president left, the prime minister placed a wreath with cabinet members. Later, BNP Chairman Tarique Rahman placed another wreath on behalf of the party, accompanied by its standing committee members Mirza Abbas, Amir Khosru Mahmud Chowdhury, Salahuddin Ahmed, AZM Zahid Hossain, Ruhul Kabir Rizvi and Amanullah Aman, as well as leaders of the party's Dhaka North and South units. Speaker Hafiz Uddin Ahmad and Chief Whip Nurul Islam Moni subsequently paid tribute to the martyrs. Opposition Leader and Ameer of Jamaat-e-Islami Dr Shafiqur Rahman also paid tribute to the martyrs. Besides, family members of the martyred intellectuals and freedom fighters paid homage. People from different walks of life started gathering at the Mirpur memorial early in the morning to pay homage to the martyrs. Many wore black clothes or black badges as symbols of mourning and carried wreaths. Special prayers were offered at mosques, temples and churches marking the day. Bangladesh Television and private television channels broadcast special programmes highlighting the significance of the day. National dailies published special supplements marking the day. Martyred Intellectuals Day is observed across the country on 14 December. On this day in 1971, the nation's finest and brightest sons were killed by the conspirators in a bid to cripple the emerging nation intellectually.",
               "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: People from different walks of life started gathering at the Mirpur memorial early in the morning to pay homage to the martyrs.",
               "feed": "rss",
               "language": "en",
               "publishedAt": "2026-12-14T18:50:00Z",
-              "date": "2026-12-15"
+              "date": "2026-12-15",
+              "det": {
+                "upd": "2026-12-14T18:50:00Z",
+                "what": "The nation paid rich tributes to the martyred intellectuals yesterday (14 December) to commemorate the intellectuals killed systematically by Pakistan occupation forces and their local collaborators towards the end of the Liberation War in 1971. Marking this day, President Mirza Fakhrul Islam Alamgir and Prime Minister Tarique Rahman paid homage to the martyrs by placing wreaths at the Martyred Intellectuals Memorial in Mirpur of the capital, according to UNB. They jointly placed wreaths at the memorial altar at 6:58am and stood in solemn silence for a while to show profound respect to the martyred intellectuals. At the moment, a smartly turned-out contingent of the army presented a guard of honour. After paying tributes, the president and the prime minister exchanged greetings and spoke with family members of the martyred intellectuals, wounded freedom fighters and other freedom fighters. As the president left, the prime minister placed a wreath with cabinet members. Later, BNP Chairman Tarique Rahman placed another wreath on behalf of the party, accompanied by its standing committee members Mirza Abbas, Amir Khosru Mahmud Chowdhury, Salahuddin Ahmed, AZM Zahid Hossain, Ruhul Kabir Rizvi and Amanullah Aman, as well as leaders of the party's Dhaka North and South units. Speaker Hafiz Uddin Ahmad and Chief Whip Nurul Islam Moni subsequently paid tribute to the martyrs. Opposition Leader and Ameer of Jamaat-e-Islami Dr Shafiqur Rahman also paid tribute to the martyrs. Besides, family members of the martyred intellectuals and freedom fighters paid homage. People from different walks of life started gathering at the Mirpur memorial early in the morning to pay homage to the martyrs. Many wore black clothes or black badges as symbols of mourning and carried wreaths. Special p"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             },
             {
               "src": "Dhaka Tribune",
@@ -103,55 +133,85 @@
               "feed": "rss",
               "language": "en",
               "publishedAt": "2026-12-14T18:35:37Z",
-              "date": "2026-12-15"
+              "date": "2026-12-15",
+              "det": {
+                "upd": "2026-12-14T18:35:37Z",
+                "what": "Water entered through a crack in the bottom of the vessel, bound for Noapara in Jessore Details ]]>"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             },
             {
               "src": "BBC World",
               "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
               "en": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
               "bn": "মূল ইংরেজি শিরোনাম: Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
-              "d_en": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
+              "d_en": "President Vladimir Putin has denied that Russia invaded Ukraine in defiant remarks to the G20 summit hosted by President Donald Trump at his Florida golf resort. Speaking to the gathering of world leaders by video link, Putin also criticised Western sanctions against Russia. Moments before the Russian leader spoke, British Prime Minister Andy Burnham condemned the \"illegal invasion\" of Ukraine. Chinese President Xi Jinping, President Macron of France and President Lula of Brazil are among other world leaders at the two-day summit, which Washington says will be about returning the G20 to its \"core mission\" of economic growth. Putin's virtual remarks on Monday as the event kicked off at Trump National Doral in Miami were the first time in years he had the chance to address the leaders of so many countries he now sees as hostile to Russia. It was a typically boisterous message from Putin - trumpeting what he presented as achievements of the Russian economy, despite the huge pressures of the war in Ukraine, massive military spending, high inflation and limited growth. Before his address, the Kremlin had said Putin would focus primarily on economic matters. But a significant part of his speech was dedicated to Ukraine. He questioned the legitimacy of Ukraine's government and institutions, while insisting Russia was \"ready to work towards settling the Ukrainian conflict\". Putin also argued that Russia's invasion of Ukraine was not in fact an invasion. He said: \"Very often we hear condemnation of allegedly illegal invasion of Russian troops into Ukraine. I would like to point out that it's not an invasion of Russian troops. \"This is about the need to observe the legitimate rights of those countries that have recourse to the right to self-determination, which has been enshrined in international law.\" He has previously argued that Russia intervened to \"liberate\" parts of eastern Ukraine when Moscow unleashed its war on the country nearly five years ago.",
               "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
               "feed": "rss",
               "language": "en",
               "publishedAt": "2026-12-14T18:17:42Z",
-              "date": "2026-12-15"
+              "date": "2026-12-15",
+              "det": {
+                "upd": "2026-12-14T18:17:42Z",
+                "what": "President Vladimir Putin has denied that Russia invaded Ukraine in defiant remarks to the G20 summit hosted by President Donald Trump at his Florida golf resort. Speaking to the gathering of world leaders by video link, Putin also criticised Western sanctions against Russia. Moments before the Russian leader spoke, British Prime Minister Andy Burnham condemned the \"illegal invasion\" of Ukraine. Chinese President Xi Jinping, President Macron of France and President Lula of Brazil are among other world leaders at the two-day summit, which Washington says will be about returning the G20 to its \"core mission\" of economic growth. Putin's virtual remarks on Monday as the event kicked off at Trump National Doral in Miami were the first time in years he had the chance to address the leaders of so many countries he now sees as hostile to Russia. It was a typically boisterous message from Putin - trumpeting what he presented as achievements of the Russian economy, despite the huge pressures of the war in Ukraine, massive military spending, high inflation and limited growth. Before his address, the Kremlin had said Putin would focus primarily on economic matters. But a significant part of his speech was dedicated to Ukraine. He questioned the legitimacy of Ukraine's government and institutions, while insisting Russia was \"ready to work towards settling the Ukrainian conflict\". Putin also argued that Russia's invasion of Ukraine was not in fact an invasion. He said: \"Very often we hear condemnation of allegedly illegal invasion of Russian troops into Ukraine. I would like to point out that it's not an invasion of Russian troops. \"This is about the need to observe the legitimate rights of those countries that have recourse to the right to self-determination, which has been enshrined"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             },
             {
               "src": "BBC World",
               "url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
               "en": "At least 13 killed in armed attack in Colombia, president says",
               "bn": "মূল ইংরেজি শিরোনাম: At least 13 killed in armed attack in Colombia, president says",
-              "d_en": "No group has claimed responsibility for the shooting - the latest in a wave of separate attacks across the country.",
+              "d_en": "Colombian President Abelardo de la Espriella said \"violence can't continue to claim lives in Cauca\", where the attack took place At least 13 people have been killed and seven more injured in an armed attack on a village in Colombia, the nation's president has said. Early reports suggested \"several armed men\" had arrived in two pickup trucks at a house where a meeting was being held in Yarumales, to the south of Cali, and \"opened fire on the people who were there\", Abelardo de la Espriella said. It is the latest in a wave of separate attacks across the country in recent days, including two drone strikes that killed six soldiers and injured nine more in northern Colombia on Sunday. None of Colombia's armed groups has so far claimed responsibility for any of the attacks. De la Espriella said authorities were investigating. Armed gangs have stepped up attacks in Colombia recently, in what appears to be retaliation against an offensive ordered against them by the new president, who was elected in August on a promise to crack down on \"narcoterrorism\". \"Violence can't continue to claim lives in Cauca,\" de la Espriella wrote on X following Monday's incident. The area of south-western Colombia in which Yarumales is situated is a stronghold of the Estado Mayor Central (EMC) rebel group, which engages in cocaine production and trafficking. A local official told Colombian radio there was so far no clear indication of who was behind the attack. Local media reports suggest it could be related to a territorial dispute between armed groups. Monday's attack came after the Colombian army said two drone attacks had killed six soldiers and injured nine more in separate incidents on Sunday. The first attack, which killed six and injured four, took place while the military was carrying out an operation in Ábrego, a city in north-east Colombia near the border with Venezuela. A second strike later hit a military battalion in Santa Rosa del Sur, injuring five soldiers, the army said.",
               "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: No group has claimed responsibility for the shooting - the latest in a wave of separate attacks across the country.",
               "feed": "rss",
               "language": "en",
               "publishedAt": "2026-12-14T18:16:02Z",
-              "date": "2026-12-15"
+              "date": "2026-12-15",
+              "det": {
+                "upd": "2026-12-14T18:16:02Z",
+                "what": "Colombian President Abelardo de la Espriella said \"violence can't continue to claim lives in Cauca\", where the attack took place At least 13 people have been killed and seven more injured in an armed attack on a village in Colombia, the nation's president has said. Early reports suggested \"several armed men\" had arrived in two pickup trucks at a house where a meeting was being held in Yarumales, to the south of Cali, and \"opened fire on the people who were there\", Abelardo de la Espriella said. It is the latest in a wave of separate attacks across the country in recent days, including two drone strikes that killed six soldiers and injured nine more in northern Colombia on Sunday. None of Colombia's armed groups has so far claimed responsibility for any of the attacks. De la Espriella said authorities were investigating. Armed gangs have stepped up attacks in Colombia recently, in what appears to be retaliation against an offensive ordered against them by the new president, who was elected in August on a promise to crack down on \"narcoterrorism\". \"Violence can't continue to claim lives in Cauca,\" de la Espriella wrote on X following Monday's incident. The area of south-western Colombia in which Yarumales is situated is a stronghold of the Estado Mayor Central (EMC) rebel group, which engages in cocaine production and trafficking. A local official told Colombian radio there was so far no clear indication of who was behind the attack. Local media reports suggest it could be related to a territorial dispute between armed groups. Monday's attack came after the Colombian army said two drone attacks had killed six soldiers and injured nine more in separate incidents on Sunday. The first attack, which killed six and injured four, took place while the military was carrying out a"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             },
             {
               "src": "The Business Standard",
               "url": "https://www.tbsnews.net/bangladesh/infrastructure/tk16578cr-rural-infrastructure-projects-set-govt-approval-1633446",
               "en": "Tk16,578cr rural infrastructure projects set for govt approval",
               "bn": "মূল ইংরেজি শিরোনাম: Tk16,578cr rural infrastructure projects set for govt approval",
-              "d_en": "The projects will improve road connectivity across all districts, with road development and rehabilitation alongside the construction of bridges and culverts in every upazila of the respective divisions.",
+              "d_en": "The government has taken an initiative to implement eight projects, one in each of the country's eight divisions, under a programme titled \"Important Rural Infrastructure Development Projects\" to modernise and make rural connectivity more durable. Under the projects, roads will be developed and rehabilitated, while bridges and culverts will be constructed in every upazila across all districts of the respective divisions. The projects are scheduled to be implemented between December 2026 and March 2031, at a combined estimated cost of Tk16,578 crore. The entire amount will be financed from government funds. According to Planning Commission sources, the eight proposed projects will be placed before the Executive Committee of the National Economic Council (Ecnec) for approval at its meeting today. The meeting is scheduled to be held at the Cabinet Division conference room at the Secretariat, with Prime Minister Tarique Rahman in the chair. Planning officials said Dhaka Division received the highest infrastructure allocation at Tk3,295 crore, followed by Chattogram with Tk3,172 crore, Rajshahi Tk2,348 crore, Khulna Tk2,050 crore and Rangpur Tk2,000 crore. The remaining allocations are Tk1,343.30 crore for Mymensingh, Tk1,295 crore for Barishal and Tk1,075 crore for Sylhet. The projects will upgrade upazila and union roads with bituminous carpeting (BC) or reinforced cement concrete (RCC), and village roads with BC, RCC, concrete blocks or herringbone bond (HBB). They also include rural road rehabilitation and the construction of bridges, culverts and U-drains. The projects aim to improve uninterrupted connectivity between rural and urban areas through sustainable roads and supporting infrastructure. Officials said relatively disadvantaged, neglected and underdeveloped areas with poor connectivity had been prioritised to ensure balanced infrastructure development nationwide. In Mymensingh division, around 502km of village roads across Mymensingh, Jamalpur, Sherpur and Netrokona districts will be upgraded with bituminous carpeting and another 26km with reinforced cement concrete. The project also includes rehabilitating more than 125km of roads, building 2,080 metres of bridges and 830 metres of culverts, and planting trees along 210km of roads. In Sylhet division, 125.17km of village roads across Sylhet, Moulvibazar, Sunamganj and Habiganj districts will be upgraded with BC and 169.78km with RCC. Another 20km will be developed with concrete blocks or HBB, while 169.78km will be rehabilitated. In Barishal division's six districts, the project will upgrade village roads using BC (86.50km), RCC (89.58km) and concrete blocks (125.17km). It also includes building 204 culverts, three bridges and 8,000 metres of H-drains. In Rajshahi division's eight districts, 868.89km of village roads will be upgraded with BC and 428.37km with concrete blocks. The project also covers rehabilitating 515.79km of roads, building 340 culverts and three bridges, and planting trees along 408km of roads.",
               "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: The projects will improve road connectivity across all districts, with road development and rehabilitation alongside the construction of bridges and culverts in every upazila of the respective divisions.",
               "feed": "rss",
               "language": "en",
               "publishedAt": "2026-12-14T18:10:00Z",
-              "date": "2026-12-15"
+              "date": "2026-12-15",
+              "det": {
+                "upd": "2026-12-14T18:10:00Z",
+                "what": "The government has taken an initiative to implement eight projects, one in each of the country's eight divisions, under a programme titled \"Important Rural Infrastructure Development Projects\" to modernise and make rural connectivity more durable. Under the projects, roads will be developed and rehabilitated, while bridges and culverts will be constructed in every upazila across all districts of the respective divisions. The projects are scheduled to be implemented between December 2026 and March 2031, at a combined estimated cost of Tk16,578 crore. The entire amount will be financed from government funds. According to Planning Commission sources, the eight proposed projects will be placed before the Executive Committee of the National Economic Council (Ecnec) for approval at its meeting today. The meeting is scheduled to be held at the Cabinet Division conference room at the Secretariat, with Prime Minister Tarique Rahman in the chair. Planning officials said Dhaka Division received the highest infrastructure allocation at Tk3,295 crore, followed by Chattogram with Tk3,172 crore, Rajshahi Tk2,348 crore, Khulna Tk2,050 crore and Rangpur Tk2,000 crore. The remaining allocations are Tk1,343.30 crore for Mymensingh, Tk1,295 crore for Barishal and Tk1,075 crore for Sylhet. The projects will upgrade upazila and union roads with bituminous carpeting (BC) or reinforced cement concrete (RCC), and village roads with BC, RCC, concrete blocks or herringbone bond (HBB). They also include rural road rehabilitation and the construction of bridges, culverts and U-drains. The projects aim to improve uninterrupted connectivity between rural and urban areas through sustainable roads and supporting infrastructure. Officials said relatively disadvantaged, neglected and underdeveloped areas"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             },
             {
               "src": "The Business Standard",
               "url": "https://www.tbsnews.net/economy/stocks/6027-policyholders-set-get-tk2578cr-fifth-claims-today-1633296",
               "en": "6,027 policyholders set to get Tk25.78cr in fifth claims today",
               "bn": "মূল ইংরেজি শিরোনাম: 6,027 policyholders set to get Tk25.78cr in fifth claims today",
-              "d_en": "With the payment, the total amount disbursed under the five phases will reach Tk109.85 crore. IDRA has already paid Tk84.06 crore in the first four phases.",
+              "d_en": "Another 6,027 policyholders are set to receive Tk25.78 crore in unpaid insurance claims in the fifth phase of a settlement initiative by the Insurance Development and Regulatory Authority (IDRA). The payments are scheduled to be made today to policyholders of eight life insurance companies, according to an IDRA press release issued yesterday (14 December). With the payment, the total amount disbursed under the five phases will reach Tk109.85 crore. IDRA has already paid Tk84.06 crore in the first four phases. Progressive Life Insurance has the largest share of the latest disbursement, with Tk10.18 crore going to 2,400 policyholders. Golden Life Insurance's 1,675 policyholders will receive Tk5.67 crore, while 1,250 policyholders of Padma Islami Life Insurance will get Tk5 crore. In addition, 664 policyholders of Fareast Islami Life Insurance will receive Tk5.53 crore, while 38 policyholders of Baira Life Insurance will get Tk6.04 lakh. The remaining three companies are Homeland Life Insurance, Sunflower Life Insurance and Sunlife Insurance. The press release did not specify the individual payment amounts for these insurers. In the previous four phases, IDRA disbursed Tk14.51 crore in the first phase, Tk23.03 crore in the second, Tk26.37 crore in the third and Tk20.15 crore in the fourth phase. IDRA said the phased initiative is aimed at settling long-pending legitimate insurance claims, ensuring policyholders receive their rightful dues and strengthening accountability among insurance companies. Insurance Development and Regulatory Authority (IDRA) While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000",
               "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: With the payment, the total amount disbursed under the five phases will reach Tk109.85 crore. IDRA has already paid Tk84.06 crore in the first four phases.",
               "feed": "rss",
               "language": "en",
               "publishedAt": "2026-12-14T18:10:00Z",
-              "date": "2026-12-15"
+              "date": "2026-12-15",
+              "det": {
+                "upd": "2026-12-14T18:10:00Z",
+                "what": "Another 6,027 policyholders are set to receive Tk25.78 crore in unpaid insurance claims in the fifth phase of a settlement initiative by the Insurance Development and Regulatory Authority (IDRA). The payments are scheduled to be made today to policyholders of eight life insurance companies, according to an IDRA press release issued yesterday (14 December). With the payment, the total amount disbursed under the five phases will reach Tk109.85 crore. IDRA has already paid Tk84.06 crore in the first four phases. Progressive Life Insurance has the largest share of the latest disbursement, with Tk10.18 crore going to 2,400 policyholders. Golden Life Insurance's 1,675 policyholders will receive Tk5.67 crore, while 1,250 policyholders of Padma Islami Life Insurance will get Tk5 crore. In addition, 664 policyholders of Fareast Islami Life Insurance will receive Tk5.53 crore, while 38 policyholders of Baira Life Insurance will get Tk6.04 lakh. The remaining three companies are Homeland Life Insurance, Sunflower Life Insurance and Sunlife Insurance. The press release did not specify the individual payment amounts for these insurers. In the previous four phases, IDRA disbursed Tk14.51 crore in the first phase, Tk23.03 crore in the second, Tk26.37 crore in the third and Tk20.15 crore in the fourth phase. IDRA said the phased initiative is aimed at settling long-pending legitimate insurance claims, ensuring policyholders receive their rightful dues and strengthening accountability among insurance companies. Insurance Development and Regulatory Authority (IDRA) While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. M"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             },
             {
               "src": "Dhaka Tribune",
@@ -163,43 +223,67 @@
               "feed": "rss",
               "language": "en",
               "publishedAt": "2026-12-14T18:00:00Z",
-              "date": "2026-12-15"
+              "date": "2026-12-15",
+              "det": {
+                "upd": "2026-12-14T18:00:00Z",
+                "what": "Doctors’ forum leader calls for an end to gifts and benefits, while industry representatives defend promotional activities and seek price adjustments Details ]]>"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             },
             {
               "src": "BBC World",
               "url": "https://www.bbc.co.uk/news/articles/cm702ly4n49eo?at_medium=RSS&at_campaign=rss",
               "en": "In the absence of answers, rumours swirl over deadly Serbian explosion",
               "bn": "মূল ইংরেজি শিরোনাম: In the absence of answers, rumours swirl over deadly Serbian explosion",
-              "d_en": "Human error, mechanical failure or state-sponsored sabotage – whatever the story of Prva Iskra may be, it is a defining one.",
+              "d_en": "More than 2,000 buildings around the Baric factory were damaged or destroyed in Saturday's blast After 14 deaths, 1,700 casualties and thousands of buildings destroyed in Saturday's blast at the Prva Iskra explosives factory, there are many unanswered questions. The highly sensitive nature of the factory - a key part of Serbia's defence industry - means the official information divulged about this fatal blast was always going to be limited. It would also be unrealistic to expect quick and definite answers to the central question of whether the explosives plant blast was due to sabotage and, if it was, who did it - or whether it was the result of human error or an accident. But a lack of clarity over the past 48 hours and a swirl of rumour have created deep unease for many Serbians. What we know about the deadly Serbia factory blast It is a feeling exacerbated by the country being in the middle of a critical political transition. \"We are scared,\" said one father who, with his wife, was taking his youngest daughter to the doctor for a suspected ear infection, or possibly damage from Saturday's explosion. The family told us they did not want to be photographed or give their names because they said they did not know who or what to believe. Six weeks ago, the Russia-friendly government of Aleksandar Vučić, who had been in charge for 14 years, was defeated by a student movement in a dramatic parliamentary election. But a new prime minister is yet to take office and members of the former administration remain as caretakers in key positions of authority. Serbia's interim president, though, is from the winning side and has been plunged into the spotlight as the face of the response to the blast.",
               "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: Human error, mechanical failure or state-sponsored sabotage – whatever the story of Prva Iskra may be, it is a defining one.",
               "feed": "rss",
               "language": "en",
               "publishedAt": "2026-12-14T17:55:28Z",
-              "date": "2026-12-15"
+              "date": "2026-12-15",
+              "det": {
+                "upd": "2026-12-14T17:55:28Z",
+                "what": "More than 2,000 buildings around the Baric factory were damaged or destroyed in Saturday's blast After 14 deaths, 1,700 casualties and thousands of buildings destroyed in Saturday's blast at the Prva Iskra explosives factory, there are many unanswered questions. The highly sensitive nature of the factory - a key part of Serbia's defence industry - means the official information divulged about this fatal blast was always going to be limited. It would also be unrealistic to expect quick and definite answers to the central question of whether the explosives plant blast was due to sabotage and, if it was, who did it - or whether it was the result of human error or an accident. But a lack of clarity over the past 48 hours and a swirl of rumour have created deep unease for many Serbians. What we know about the deadly Serbia factory blast It is a feeling exacerbated by the country being in the middle of a critical political transition. \"We are scared,\" said one father who, with his wife, was taking his youngest daughter to the doctor for a suspected ear infection, or possibly damage from Saturday's explosion. The family told us they did not want to be photographed or give their names because they said they did not know who or what to believe. Six weeks ago, the Russia-friendly government of Aleksandar Vučić, who had been in charge for 14 years, was defeated by a student movement in a dramatic parliamentary election. But a new prime minister is yet to take office and members of the former administration remain as caretakers in key positions of authority. Serbia's interim president, though, is from the winning side and has been plunged into the spotlight as the face of the response to the blast."
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             },
             {
               "src": "The Business Standard",
               "url": "https://www.tbsnews.net/foreign-policy/president-seeks-stronger-bangladesh-maldives-ties-based-friendship-mutual-trust",
               "en": "President seeks stronger Bangladesh-Maldives ties based on friendship, mutual trust",
               "bn": "মূল ইংরেজি শিরোনাম: President seeks stronger Bangladesh-Maldives ties based on friendship, mutual trust",
-              "d_en": "He also expresses optimism about further strengthening cooperation in human resources for the mutual benefit of the two countries.",
+              "d_en": "President Mirza Fakhrul Islam Alamgir today (14 December) expressed hope that Bangladesh and the Maldives would further strengthen their bilateral relations based on friendship, mutual trust and shared aspirations. He made the remarks when Maldivian President Mohamed Muizzu paid a courtesy call on him at Bangabhaban. President Mirza Fakhrul warmly received Muizzu when he arrived at Bangabhaban at 6:25pm. First Lady Rahat Ara Begum was also present. Thanking Muizzu for sending a congratulatory message after he assumed the presidency in August, Mirza Fakhrul said the Maldivian president was the first head of state to be welcomed by him at the historic Bangabhaban since he took office. He described the visit by Muizzu and his wife as particularly significant. The president said the Maldives was a valued friend of Bangladesh in South Asia and the wider Indian Ocean region, adding that relations between the two countries were rooted in shared interests, friendship, solidarity and brotherhood as members of the Muslim Ummah. He said the presence of around 100,000 Bangladeshi workers in the Maldives had further strengthened bilateral ties. Mirza Fakhrul expressed sincere gratitude to Muizzu and his government for providing employment opportunities to Bangladeshi workers and ensuring that they were treated with care and dignity. He also expressed optimism about further strengthening cooperation in human resources for the mutual benefit of the two countries. Highlighting the Maldives' natural beauty, the president said Bangladesh was also blessed with remarkable natural attractions. He expressed hope that the two countries could work together to explore opportunities in the blue economy, sustainable tourism and employment generation for their people. Mirza Fakhrul also expressed his interest in visiting the Maldives at a mutually convenient time.",
               "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: He also expresses optimism about further strengthening cooperation in human resources for the mutual benefit of the two countries.",
               "feed": "rss",
               "language": "en",
               "publishedAt": "2026-12-14T17:55:00Z",
-              "date": "2026-12-15"
+              "date": "2026-12-15",
+              "det": {
+                "upd": "2026-12-14T17:55:00Z",
+                "what": "President Mirza Fakhrul Islam Alamgir today (14 December) expressed hope that Bangladesh and the Maldives would further strengthen their bilateral relations based on friendship, mutual trust and shared aspirations. He made the remarks when Maldivian President Mohamed Muizzu paid a courtesy call on him at Bangabhaban. President Mirza Fakhrul warmly received Muizzu when he arrived at Bangabhaban at 6:25pm. First Lady Rahat Ara Begum was also present. Thanking Muizzu for sending a congratulatory message after he assumed the presidency in August, Mirza Fakhrul said the Maldivian president was the first head of state to be welcomed by him at the historic Bangabhaban since he took office. He described the visit by Muizzu and his wife as particularly significant. The president said the Maldives was a valued friend of Bangladesh in South Asia and the wider Indian Ocean region, adding that relations between the two countries were rooted in shared interests, friendship, solidarity and brotherhood as members of the Muslim Ummah. He said the presence of around 100,000 Bangladeshi workers in the Maldives had further strengthened bilateral ties. Mirza Fakhrul expressed sincere gratitude to Muizzu and his government for providing employment opportunities to Bangladeshi workers and ensuring that they were treated with care and dignity. He also expressed optimism about further strengthening cooperation in human resources for the mutual benefit of the two countries. Highlighting the Maldives' natural beauty, the president said Bangladesh was also blessed with remarkable natural attractions. He expressed hope that the two countries could work together to explore opportunities in the blue economy, sustainable tourism and employment generation for their people. Mirza Fakhrul also expressed "
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             },
             {
               "src": "BBC World",
               "url": "https://www.bbc.co.uk/news/articles/crz9dln5z720o?at_medium=RSS&at_campaign=rss",
               "en": "Has Zambia's president gone from democratic darling to 'ruthless autocrat'?",
               "bn": "মূল ইংরেজি শিরোনাম: Has Zambia's president gone from democratic darling to 'ruthless autocrat'?",
-              "d_en": "Opposition arrests and tensions with the Catholic Church fuel fears for Zambia's democratic future.",
+              "d_en": "Hakainde Hichilema was re-elected in August for a second presidential term Nine years ago, Hakainde Hichilema was languishing in a Zambian prison, facing treason charges. Today, the 64-year-old politician is ensconced in the presidential palace - and his main political rival is behind bars on the same charges. The influential Catholic Church, which fiercely defended Hichilema during his detention at a time when he had become a symbol of resistance against an increasingly heavy-handed government, is now sounding the alarm over his presidency. One of its most outspoken senior clerics faces criminal prosecution. Barely four months after securing a second victory at the polls, President Hichilema is accused by critics of adopting the authoritarian tactics he once opposed - a remarkable reversal for the wealthy businessman whose rise to power in 2021 was celebrated as a triumph of democracy. \"It is a ruthless state because it won't allow any opposition - either political or civil,\" Zambian political scientist Dr Neo Simutanyi told the BBC about his view of the current state of the country's democracy. The BBC reached out to the Zambian government for comment but by the time of publication, it had not responded. Whitney Mulobela, chief communication strategist in the president's office, subsequently sent a statement denying there had been any erosion of the democratic space under Hichilema. \"Having benefited from Zambia's tradition of democratic competition and peaceful transfers of power, we are conscious of our responsibility to preserve and strengthen that inheritance for future generations,\" he said. Earlier this month, presidential spokesman Clayson Hamasaka credited the president with restoring freedoms and curbing political violence, saying: \"There's a breath of fresh air under President Hichilema.\" However, Hichilema's opponents suggest it is becoming increasingly difficult to breathe freely in what was one of Africa's more established multi-party democracies. When Hichilema came to power - on his sixth attempt - expectations were high for the charismatic leader widely known as \"HH\". Young Zambians, frustrated by unemployment, corruption and political repression under his predecessor, the late Edgar Lungu, rallied behind his promise of a \"New Dawn\". He initially delivered reforms, abolishing the death penalty, scrapping a law criminalising defamation of the president and introducing legislation guaranteeing access to information. He has also restructured the country's massive external debt and introduced free school education - but as frustration mounted over the high cost of living and electricity shortages, concerns have grown about his government's tolerance of dissent.",
               "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: Opposition arrests and tensions with the Catholic Church fuel fears for Zambia's democratic future.",
               "feed": "rss",
               "language": "en",
               "publishedAt": "2026-12-14T17:53:53Z",
-              "date": "2026-12-15"
+              "date": "2026-12-15",
+              "det": {
+                "upd": "2026-12-14T17:53:53Z",
+                "what": "Hakainde Hichilema was re-elected in August for a second presidential term Nine years ago, Hakainde Hichilema was languishing in a Zambian prison, facing treason charges. Today, the 64-year-old politician is ensconced in the presidential palace - and his main political rival is behind bars on the same charges. The influential Catholic Church, which fiercely defended Hichilema during his detention at a time when he had become a symbol of resistance against an increasingly heavy-handed government, is now sounding the alarm over his presidency. One of its most outspoken senior clerics faces criminal prosecution. Barely four months after securing a second victory at the polls, President Hichilema is accused by critics of adopting the authoritarian tactics he once opposed - a remarkable reversal for the wealthy businessman whose rise to power in 2021 was celebrated as a triumph of democracy. \"It is a ruthless state because it won't allow any opposition - either political or civil,\" Zambian political scientist Dr Neo Simutanyi told the BBC about his view of the current state of the country's democracy. The BBC reached out to the Zambian government for comment but by the time of publication, it had not responded. Whitney Mulobela, chief communication strategist in the president's office, subsequently sent a statement denying there had been any erosion of the democratic space under Hichilema. \"Having benefited from Zambia's tradition of democratic competition and peaceful transfers of power, we are conscious of our responsibility to preserve and strengthen that inheritance for future generations,\" he said. Earlier this month, presidential spokesman Clayson Hamasaka credited the president with restoring freedoms and curbing political violence, saying: \"There's a breath of fresh "
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             },
             {
               "src": "Prothom Alo",
@@ -223,31 +307,49 @@
               "feed": "rss",
               "language": "en",
               "publishedAt": "2026-12-14T17:17:43Z",
-              "date": "2026-12-15"
+              "date": "2026-12-15",
+              "det": {
+                "upd": "2026-12-14T17:17:43Z",
+                "what": "Deputy opposition leader makes the unsubstantiated claim at a Martyred Intellectuals Day discussion, without challenging the official account Details ]]>"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             },
             {
               "src": "The Business Standard",
               "url": "https://www.tbsnews.net/podcast/cost-living-dhaka-high-yet-why-everyone-heading-towards-dhaka-1633426",
               "en": "The cost of living in Dhaka is high; yet, why is everyone heading towards Dhaka?",
               "bn": "মূল ইংরেজি শিরোনাম: The cost of living in Dhaka is high; yet, why is everyone heading towards Dhaka?",
-              "d_en": "The cost of living in Dhaka is high; yet, why is everyone heading towards Dhaka?",
+              "d_en": "While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000",
               "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: The cost of living in Dhaka is high; yet, why is everyone heading towards Dhaka?",
               "feed": "rss",
               "language": "en",
               "publishedAt": "2026-12-14T17:15:00Z",
-              "date": "2026-12-15"
+              "date": "2026-12-15",
+              "det": {
+                "upd": "2026-12-14T17:15:00Z",
+                "what": "While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             },
             {
               "src": "BBC World",
               "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
               "en": "Russia confirms Christmas and New Year ceasefires in Ukraine",
               "bn": "মূল ইংরেজি শিরোনাম: Russia confirms Christmas and New Year ceasefires in Ukraine",
-              "d_en": "If the December and January ceasefires are observed, Ukraine will have a total of six days of respite.",
+              "d_en": "Volodymyr Zelensky has asked G20 allies to push the US to deliver much-needed interceptor missiles to Ukraine Moscow has agreed to observe a ceasefire in its war with Ukraine over Catholic Christmas, the New Year and Orthodox Christmas, the Russian Ministry of Defence has said. The ceasefire will be observed in three 48-hour stretches: on 24 and 25 December, 31 and 1 January, and 6 and 7 January. Kyiv had already agreed to the proposal, which came from a phone call between US President Donald Trump and Russia's President Vladimir Putin last week. The announcement was made as Putin prepared to remotely take part in the G20 meeting hosted by Trump in Miami. \"This opportunity for a ceasefire is another example of how much can happen when America wants it,\" Ukraine's President Volodymyr Zelensky said last week. He has not been invited to Miami, but earlier on Monday urged his G20 allies to push the US for faster deliveries of anti-ballistic missiles to protect Ukraine's skies as Russia ramps up its aerial attacks on the country. \"Unfortunately, we are seeing the supply of interceptors against Russian missiles being slow-walked again – now not only for Patriots, but also for Nasams,\" Zelensky wrote on Telegram. He said the Defence Ministry had been told that software problems in the US meant the approved delivery of Nasams interceptors could not take place before January, but added this explanation was \"hard to take seriously\". The ongoing shortage of interceptor missiles leaves Ukraine's air defences significantly exposed to Russian ballistic missiles, which have been used primarily to target its energy infrastructure in recent months. Damage to power stations and transmission lines resulted in power cuts starting earlier this winter than last, and they are already lasting longer. Electricity supply has on some days already dipped below the planned four hours in many cities. Ukraine said in November that 60 Patriot interceptor missiles had been ordered, paid for and agreed by the US, but that delivery had been delayed.",
               "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: If the December and January ceasefires are observed, Ukraine will have a total of six days of respite.",
               "feed": "rss",
               "language": "en",
               "publishedAt": "2026-12-14T16:23:19Z",
-              "date": "2026-12-15"
+              "date": "2026-12-15",
+              "det": {
+                "upd": "2026-12-14T16:23:19Z",
+                "what": "Volodymyr Zelensky has asked G20 allies to push the US to deliver much-needed interceptor missiles to Ukraine Moscow has agreed to observe a ceasefire in its war with Ukraine over Catholic Christmas, the New Year and Orthodox Christmas, the Russian Ministry of Defence has said. The ceasefire will be observed in three 48-hour stretches: on 24 and 25 December, 31 and 1 January, and 6 and 7 January. Kyiv had already agreed to the proposal, which came from a phone call between US President Donald Trump and Russia's President Vladimir Putin last week. The announcement was made as Putin prepared to remotely take part in the G20 meeting hosted by Trump in Miami. \"This opportunity for a ceasefire is another example of how much can happen when America wants it,\" Ukraine's President Volodymyr Zelensky said last week. He has not been invited to Miami, but earlier on Monday urged his G20 allies to push the US for faster deliveries of anti-ballistic missiles to protect Ukraine's skies as Russia ramps up its aerial attacks on the country. \"Unfortunately, we are seeing the supply of interceptors against Russian missiles being slow-walked again – now not only for Patriots, but also for Nasams,\" Zelensky wrote on Telegram. He said the Defence Ministry had been told that software problems in the US meant the approved delivery of Nasams interceptors could not take place before January, but added this explanation was \"hard to take seriously\". The ongoing shortage of interceptor missiles leaves Ukraine's air defences significantly exposed to Russian ballistic missiles, which have been used primarily to target its energy infrastructure in recent months. Damage to power stations and transmission lines resulted in power cuts starting earlier this winter than last, and they are already lasting "
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             },
             {
               "src": "Jago News 24",
@@ -271,19 +373,31 @@
               "feed": "rss",
               "language": "en",
               "publishedAt": "2026-12-14T16:13:07Z",
-              "date": "2026-12-15"
+              "date": "2026-12-15",
+              "det": {
+                "upd": "2026-12-14T16:13:07Z",
+                "what": "JSS leader Jupiter Chakma said motorcycle-borne assailants shot Binoy dead at a computer shop near College Gate Details ]]>"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             },
             {
               "src": "BBC World",
               "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
               "en": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
               "bn": "মূল ইংরেজি শিরোনাম: Israel's new cabinet approves inquiry into 7 October 2023 attack",
-              "d_en": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
+              "d_en": "The Hamas-led 7 October 2023 attack was the deadliest in Israel's history Israel's new government has unanimously approved the establishment of the highest level of inquiry into the Hamas-led attack on 7 October 2023. Prime Minister Gadi Eisenkot said his cabinet was \"taking responsibility for our past\". The state commission of inquiry will look at the political and security failures in the decade preceding the unprecedented cross-border attack from Gaza, when about 1,200 people were killed and 251 were taken hostage, as well as what happened during the war it triggered. Former Prime Minister Benjamin Netanyahu called the commission a \"whitewash\". He had vehemently opposed establishing one, arguing the Supreme Court's leaders would form a panel biased against him. But the cabinet's decision was welcomed by families of those killed three years ago, former hostages and many others in Israel. Trump to host new Israeli PM in Florida next week King Mohammed welcomes election of first Israeli PM with Moroccan roots \"We cannot erase the failures of the past and we cannot erase the pain of the war, but we can take responsibility for our past and our future. That is what we seek to do today,\" Eisenkot, whose son was killed in Gaza while fighting for the Israeli military, told the cabinet. \"For too long, we have been left with question marks. For too long, the bereaved families, the survivors of captivity and their families, and the entire people of Israel have been left with an open wound.\" He added: \"The necessary establishment of a state commission of inquiry is the path to healing and fulfilling the supreme imperative, 'to be worthy.'\" The 7 October attack was the deadliest in Israel's history.",
               "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
               "feed": "rss",
               "language": "en",
               "publishedAt": "2026-12-14T16:03:02Z",
-              "date": "2026-12-15"
+              "date": "2026-12-15",
+              "det": {
+                "upd": "2026-12-14T16:03:02Z",
+                "what": "The Hamas-led 7 October 2023 attack was the deadliest in Israel's history Israel's new government has unanimously approved the establishment of the highest level of inquiry into the Hamas-led attack on 7 October 2023. Prime Minister Gadi Eisenkot said his cabinet was \"taking responsibility for our past\". The state commission of inquiry will look at the political and security failures in the decade preceding the unprecedented cross-border attack from Gaza, when about 1,200 people were killed and 251 were taken hostage, as well as what happened during the war it triggered. Former Prime Minister Benjamin Netanyahu called the commission a \"whitewash\". He had vehemently opposed establishing one, arguing the Supreme Court's leaders would form a panel biased against him. But the cabinet's decision was welcomed by families of those killed three years ago, former hostages and many others in Israel. Trump to host new Israeli PM in Florida next week King Mohammed welcomes election of first Israeli PM with Moroccan roots \"We cannot erase the failures of the past and we cannot erase the pain of the war, but we can take responsibility for our past and our future. That is what we seek to do today,\" Eisenkot, whose son was killed in Gaza while fighting for the Israeli military, told the cabinet. \"For too long, we have been left with question marks. For too long, the bereaved families, the survivors of captivity and their families, and the entire people of Israel have been left with an open wound.\" He added: \"The necessary establishment of a state commission of inquiry is the path to healing and fulfilling the supreme imperative, 'to be worthy.'\" The 7 October attack was the deadliest in Israel's history."
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             },
             {
               "src": "Dhaka Tribune",
@@ -295,79 +409,121 @@
               "feed": "rss",
               "language": "en",
               "publishedAt": "2026-12-14T16:00:11Z",
-              "date": "2026-12-15"
+              "date": "2026-12-15",
+              "det": {
+                "upd": "2026-12-14T16:00:11Z",
+                "what": "Investigators examine metallic fragments as questions remain over reported low-flying helicopter and possible link to unidentified aerial object Details ]]>"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             },
             {
               "src": "The Business Standard",
               "url": "https://www.tbsnews.net/nbr/govt-waives-import-duties-taxes-waste-energy-equipment-three-years-1633406",
               "en": "Govt waives import duties, taxes on waste-to-energy equipment for three years",
               "bn": "মূল ইংরেজি শিরোনাম: Govt waives import duties, taxes on waste-to-energy equipment for three years",
-              "d_en": "Concessions cover imported machinery and temporary erection materials, with the SRO effective retrospectively from 1 November.",
+              "d_en": "The government has exempted imports of plant, equipment and erection materials for waste-to-energy power plants from customs duties and other taxes for three years to encourage electricity generation from municipal and other non-hazardous waste. The Internal Resources Division (IRD) of the Finance Ministry issued a statutory regulatory order (SRO) on Sunday (13 December), signed by its secretary and National Board of Revenue (NBR) Chairman Ahsan Habib. The exemption covers customs duty, regulatory duty, supplementary duty, value-added tax (VAT), advance tax and advance income tax. It applies to permanently imported plant and equipment and temporarily imported materials required for setting up and operating the plants. However, 21 categories of consumables, including steel, cement, PVC pipes, electrical fittings, transmission towers and cables, are excluded. Eligible power producers must obtain NBR approval and submit documents detailing imported equipment, quantities, prices and HS codes. The order takes retrospective effect from 1 November 2026 and will remain valid for three years from its issuance. A senior NBR official involved in issuing the order told TBS that the exemption would remove the existing 5% import duty and other taxes, including VAT. The SRO implements a recent Cabinet decision to provide tax relief for machinery and equipment used in waste-to-energy projects. Bangladesh is pursuing projects, particularly in Dhaka's Aminbazar and Matuail, to convert municipal waste into electricity, ease pressure on landfills and generate useful energy. While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000",
               "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: Concessions cover imported machinery and temporary erection materials, with the SRO effective retrospectively from 1 November.",
               "feed": "rss",
               "language": "en",
               "publishedAt": "2026-12-14T16:00:00Z",
-              "date": "2026-12-15"
+              "date": "2026-12-15",
+              "det": {
+                "upd": "2026-12-14T16:00:00Z",
+                "what": "The government has exempted imports of plant, equipment and erection materials for waste-to-energy power plants from customs duties and other taxes for three years to encourage electricity generation from municipal and other non-hazardous waste. The Internal Resources Division (IRD) of the Finance Ministry issued a statutory regulatory order (SRO) on Sunday (13 December), signed by its secretary and National Board of Revenue (NBR) Chairman Ahsan Habib. The exemption covers customs duty, regulatory duty, supplementary duty, value-added tax (VAT), advance tax and advance income tax. It applies to permanently imported plant and equipment and temporarily imported materials required for setting up and operating the plants. However, 21 categories of consumables, including steel, cement, PVC pipes, electrical fittings, transmission towers and cables, are excluded. Eligible power producers must obtain NBR approval and submit documents detailing imported equipment, quantities, prices and HS codes. The order takes retrospective effect from 1 November 2026 and will remain valid for three years from its issuance. A senior NBR official involved in issuing the order told TBS that the exemption would remove the existing 5% import duty and other taxes, including VAT. The SRO implements a recent Cabinet decision to provide tax relief for machinery and equipment used in waste-to-energy projects. Bangladesh is pursuing projects, particularly in Dhaka's Aminbazar and Matuail, to convert municipal waste into electricity, ease pressure on landfills and generate useful energy. While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comm"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             },
             {
               "src": "The Business Standard",
               "url": "https://www.tbsnews.net/bangladesh/nearly-6-tonnes-expired-unauthorised-milk-powder-destroyed-chattogram-1633396",
               "en": "Nearly 6 tonnes of expired, unauthorised milk powder destroyed in Chattogram",
               "bn": "মূল ইংরেজি শিরোনাম: Nearly 6 tonnes of expired, unauthorised milk powder destroyed in Chattogram",
-              "d_en": "The DNCRP says the packets had their original expiry dates erased and replaced with new dates extending to 2027, while the company was also found using the BSTI logo without approval.",
+              "d_en": "The Directorate of National Consumer Rights Protection (DNCRP) has destroyed nearly six tonnes of Dona Instant Full Cream Milk Powder seized from a factory in Chattogram over allegations of expiry-date tampering and unauthorised use of the Bangladesh Standards and Testing Institution (BSTI) logo. The destruction took place today (14 December) under the initiative of the DNCRP's Chattogram divisional office, in the presence of representatives from Chattogram Metropolitan Police, the Customs, Excise and VAT Commissionerate, and BSTI. The milk powder was seized after authorities found that the expiry dates printed on its packets had been erased and replaced with new dates extending to 2027. The product was also being prepared for marketing with the unauthorised use of the BSTI logo. During a drive at Chittagong Dairy Food Industries on 30 August, the DNCRP found the irregularities, along with unhygienic packaging conditions and preparations to market the product as full cream milk powder without following the prescribed formula. The authorities fined the company Tk4.5 lakh and sealed its premises, temporarily suspending operations. Nearly six tonnes of Dona milk powder were seized, and the warehouse containing the products was locked and sealed. To prevent the seized products from re-entering the market, authorities burned the milk powder and then sprayed it with water to destroy it today. During the same drive, the DNCRP also seized 60–70 sacks of expired Kidmil-1 milk powder, each weighing 25kg. However, the relevant warehouse was reopened on 4 November following a High Court order issued on 28 October in response to Writ Petition No 13070/2026. The company said the seized Kidmil-1 milk powder remained in its original condition and that none of it had been removed from the factory or marketed. As the matter is pending before the court, further action will be taken in accordance with its decision, the company said. milk powder / destroyed / Chattogam / Directorate of National Consumer Rights Protection (DNCRP) While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments.",
               "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: The DNCRP says the packets had their original expiry dates erased and replaced with new dates extending to 2027, while the company was also found using the BSTI logo without approval.",
               "feed": "rss",
               "language": "en",
               "publishedAt": "2026-12-14T15:55:00Z",
-              "date": "2026-12-15"
+              "date": "2026-12-15",
+              "det": {
+                "upd": "2026-12-14T15:55:00Z",
+                "what": "The Directorate of National Consumer Rights Protection (DNCRP) has destroyed nearly six tonnes of Dona Instant Full Cream Milk Powder seized from a factory in Chattogram over allegations of expiry-date tampering and unauthorised use of the Bangladesh Standards and Testing Institution (BSTI) logo. The destruction took place today (14 December) under the initiative of the DNCRP's Chattogram divisional office, in the presence of representatives from Chattogram Metropolitan Police, the Customs, Excise and VAT Commissionerate, and BSTI. The milk powder was seized after authorities found that the expiry dates printed on its packets had been erased and replaced with new dates extending to 2027. The product was also being prepared for marketing with the unauthorised use of the BSTI logo. During a drive at Chittagong Dairy Food Industries on 30 August, the DNCRP found the irregularities, along with unhygienic packaging conditions and preparations to market the product as full cream milk powder without following the prescribed formula. The authorities fined the company Tk4.5 lakh and sealed its premises, temporarily suspending operations. Nearly six tonnes of Dona milk powder were seized, and the warehouse containing the products was locked and sealed. To prevent the seized products from re-entering the market, authorities burned the milk powder and then sprayed it with water to destroy it today. During the same drive, the DNCRP also seized 60–70 sacks of expired Kidmil-1 milk powder, each weighing 25kg. However, the relevant warehouse was reopened on 4 November following a High Court order issued on 28 October in response to Writ Petition No 13070/2026. The company said the seized Kidmil-1 milk powder remained in its original condition and that none of it had been removed from t"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             },
             {
               "src": "The Business Standard",
               "url": "https://www.tbsnews.net/bangladesh/bsf-takes-away-bangladeshi-youth-along-lalmonirhat-border-1633401",
               "en": "BSF takes away Bangladeshi youth along Lalmonirhat border",
               "bn": "মূল ইংরেজি শিরোনাম: BSF takes away Bangladeshi youth along Lalmonirhat border",
-              "d_en": "Ashik Islam was detained near the Saniyajan River and later jailed in India after the BSF accused him of illegal border crossing and carrying 12 Yaba pills, a claim disputed by his father.",
+              "d_en": "Members of India's Border Security Force (BSF) have taken away a Bangladeshi youth from the Patgram border area in Lalmonirhat. The youth, Ashik Islam, 22, son of Aktarul Islam of Thakurtari village under Kuchlibari union in Patgram upazila, was later sent to an Indian jail following an order from a court in Mekhliganj of Cooch Behar district in West Bengal state. According to locals, three Bangladeshi youths went to the Kalsirmukh area near sub-pillar No 4 of main border pillar No 808 along the Saniyajan River on Sunday afternoon (13 December). At one stage, a patrol team from the Jigabari camp under BSF's 30th Battalion called them over to talk. As the youths approached, BSF members grabbed Ashik and took him into Indian territory. The other two youths, identified as Arman Ali Anis, 24, son of Aminul Islam of Panbari village, and Malek Mia, 24, son of Hafizul Islam of Thakurtari village, managed to escaped into Bangladesh. Meanwhile, the BSF filed a case against Ashik on charges of illegal entry and drug smuggling before handing him over to Indian police. Ashik's father Aktarul Islam said he went to the BGB's Panbari camp on Sunday night after learning that his son had been detained by the BSF. He said BGB officials initially told him they would contact the BSF to secure his son's return but later informed him that the BSF had filed a case and handed him over to Indian police, following which a court sent him to jail. Aktarul claimed that his son was not involved in smuggling or drug trading. A BGB official of Rangpur 51 Battalion, speaking on condition of anonymity, said BGB officials discussed the matter with an official of the BSF's Jigabari camp at the incident site on Moday (14 December). The BSF claimed that Ashik was chased and detained for illegally crossing the border and that 12 Yaba pills were recovered from him, he said. While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments.",
               "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: Ashik Islam was detained near the Saniyajan River and later jailed in India after the BSF accused him of illegal border crossing and carrying 12 Yaba pills, a claim disputed by his father.",
               "feed": "rss",
               "language": "en",
               "publishedAt": "2026-12-14T15:55:00Z",
-              "date": "2026-12-15"
+              "date": "2026-12-15",
+              "det": {
+                "upd": "2026-12-14T15:55:00Z",
+                "what": "Members of India's Border Security Force (BSF) have taken away a Bangladeshi youth from the Patgram border area in Lalmonirhat. The youth, Ashik Islam, 22, son of Aktarul Islam of Thakurtari village under Kuchlibari union in Patgram upazila, was later sent to an Indian jail following an order from a court in Mekhliganj of Cooch Behar district in West Bengal state. According to locals, three Bangladeshi youths went to the Kalsirmukh area near sub-pillar No 4 of main border pillar No 808 along the Saniyajan River on Sunday afternoon (13 December). At one stage, a patrol team from the Jigabari camp under BSF's 30th Battalion called them over to talk. As the youths approached, BSF members grabbed Ashik and took him into Indian territory. The other two youths, identified as Arman Ali Anis, 24, son of Aminul Islam of Panbari village, and Malek Mia, 24, son of Hafizul Islam of Thakurtari village, managed to escaped into Bangladesh. Meanwhile, the BSF filed a case against Ashik on charges of illegal entry and drug smuggling before handing him over to Indian police. Ashik's father Aktarul Islam said he went to the BGB's Panbari camp on Sunday night after learning that his son had been detained by the BSF. He said BGB officials initially told him they would contact the BSF to secure his son's return but later informed him that the BSF had filed a case and handed him over to Indian police, following which a court sent him to jail. Aktarul claimed that his son was not involved in smuggling or drug trading. A BGB official of Rangpur 51 Battalion, speaking on condition of anonymity, said BGB officials discussed the matter with an official of the BSF's Jigabari camp at the incident site on Moday (14 December). The BSF claimed that Ashik was chased and detained for illegally crossing t"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             },
             {
               "src": "The Business Standard",
               "url": "https://www.tbsnews.net/economy/green-financing-falls-27-sustainable-financing-rises-38-jul-sep-1633391",
               "en": "Green financing falls 27%, sustainable financing rises 38% in Jul-Sep",
               "bn": "মূল ইংরেজি শিরোনাম: Green financing falls 27%, sustainable financing rises 38% in Jul-Sep",
-              "d_en": "Green financing also declined quarter-on-quarter, falling 19.25% from Tk6,158 crore in April-June.",
+              "d_en": "Green financing by banks and financial institutions fell 26.62% year-on-year to Tk4,972 crore in the July-September quarter, while broader sustainable financing, covering environment-friendly projects, SMEs, agriculture and socially responsible sectors, rose 37.66% to Tk1.895 lakh crore. The figures were revealed in Bangladesh Bank's July-September 2026 quarterly report published by its Sustainable Finance Department. Green financing also declined quarter-on-quarter, falling 19.25% from Tk6,158 crore in April-June. The decline was driven by lower disbursements from banks, whose green financing fell from Tk6,113 crore in the July-September quarter last year to Tk4,284 crore this year. Financing by financial institutions, however, edged up from Tk663 crore to Tk688 crore. According to Bangladesh Bank data, the largest share of sustainable financing in the July-September quarter went to sustainable finance-related sectors, which received Tk38,980 crore, or nearly 39% of the total. SMEs received Tk35,424 crore, while sustainable agriculture accounted for Tk10,137 crore and socially responsible financing Tk11,382 crore. Banks and financial institutions served 11.33 lakh borrowers under sustainable financing schemes during the quarter, including 6,44,391 women, or around 57% of the total. Rural borrowers accounted for 81% of the total, reflecting the reach of sustainable financing beyond urban areas. According to Bangladesh Bank, 55 of the country's 61 banks and 13 of its 34 financial institutions participated in sustainable financing during the quarter. Green financing was provided by 42 banks and 11 financial institutions. Bangladesh Bank introduced its Sustainable Finance Policy in 2020 and updated it in 2023, directing banks and financial institutions to expand financing for green projects, sustainable agriculture, SMEs and socially responsible activities. While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000",
               "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: Green financing also declined quarter-on-quarter, falling 19.25% from Tk6,158 crore in April-June.",
               "feed": "rss",
               "language": "en",
               "publishedAt": "2026-12-14T15:55:00Z",
-              "date": "2026-12-15"
+              "date": "2026-12-15",
+              "det": {
+                "upd": "2026-12-14T15:55:00Z",
+                "what": "Green financing by banks and financial institutions fell 26.62% year-on-year to Tk4,972 crore in the July-September quarter, while broader sustainable financing, covering environment-friendly projects, SMEs, agriculture and socially responsible sectors, rose 37.66% to Tk1.895 lakh crore. The figures were revealed in Bangladesh Bank's July-September 2026 quarterly report published by its Sustainable Finance Department. Green financing also declined quarter-on-quarter, falling 19.25% from Tk6,158 crore in April-June. The decline was driven by lower disbursements from banks, whose green financing fell from Tk6,113 crore in the July-September quarter last year to Tk4,284 crore this year. Financing by financial institutions, however, edged up from Tk663 crore to Tk688 crore. According to Bangladesh Bank data, the largest share of sustainable financing in the July-September quarter went to sustainable finance-related sectors, which received Tk38,980 crore, or nearly 39% of the total. SMEs received Tk35,424 crore, while sustainable agriculture accounted for Tk10,137 crore and socially responsible financing Tk11,382 crore. Banks and financial institutions served 11.33 lakh borrowers under sustainable financing schemes during the quarter, including 6,44,391 women, or around 57% of the total. Rural borrowers accounted for 81% of the total, reflecting the reach of sustainable financing beyond urban areas. According to Bangladesh Bank, 55 of the country's 61 banks and 13 of its 34 financial institutions participated in sustainable financing during the quarter. Green financing was provided by 42 banks and 11 financial institutions. Bangladesh Bank introduced its Sustainable Finance Policy in 2020 and updated it in 2023, directing banks and financial institutions to expand financing "
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             },
             {
               "src": "The Business Standard",
               "url": "https://www.tbsnews.net/bangladesh/politics/hegemonic-forces-seek-keep-bangladesh-under-pressure-porwar-1633386",
               "en": "Hegemonic forces seek to keep Bangladesh under pressure: Porwar",
               "bn": "মূল ইংরেজি শিরোনাম: Hegemonic forces seek to keep Bangladesh under pressure: Porwar",
-              "d_en": "If they [India] want to maintain good relations with Bangladesh on the basis of fairness, they should stop making statements against its territorial integrity, he says.",
+              "d_en": "Jamaat-e-Islami Secretary General Mia Golam Porwar has alleged that hegemonic forces are seeking to keep Bangladesh under pressure through water, cultural and border aggression, as well as issues related to transit and corridors. Referring to India, the Jamaat leader said, \"Hegemonic forces always seek to keep our beloved motherland under pressure. We have a moral responsibility to protect every inch of this land. Protecting it is our religious, ideological and political responsibility,\" he said. \"If they [India] want to maintain good relations with Bangladesh on the basis of fairness, they should stop making statements against its territorial integrity,\" he added. Porwar made the remarks while responding to journalists at Jashore Airport tonight (14 December), ahead of a rally at Benapole land port in the border district as part of the party's campaign against terrorism, anarchy, arson and what it describes as fascism. He said people in important border areas needed to be made more aware of what he called the expansionist designs of hegemonic forces, adding that public opinion should be built by highlighting the nature of such aggression. \"Water aggression is ongoing, as are cultural aggression, border aggression and border killings. On issues such as transit and corridors, we have been surrounded by aggression like an octopus,\" he said. On the recent unrest in Gopalganj, Porwar said violence, road blockades, arson and public suffering in the name of political programmes in any part of the country were unacceptable. He said the government must play a responsible role in resolving the instability in Gopalganj and other parts of the country. Porwar further informed that the party had initially planned rallies at six land ports along the border. \"The first rally will be held at Benapole tomorrow, followed by programmes at Sonamasjid in Chapainawabganj, Hili in Dinajpur, Akhaura and Tamabil in Sylhet.\" He urged people not to be alarmed by the developments. Bangladesh Jamaat-e-Islami Secretary General Mia Golam Porwar / India While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments.",
               "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: If they [India] want to maintain good relations with Bangladesh on the basis of fairness, they should stop making statements against its territorial integrity, he says.",
               "feed": "rss",
               "language": "en",
               "publishedAt": "2026-12-14T15:55:00Z",
-              "date": "2026-12-15"
+              "date": "2026-12-15",
+              "det": {
+                "upd": "2026-12-14T15:55:00Z",
+                "what": "Jamaat-e-Islami Secretary General Mia Golam Porwar has alleged that hegemonic forces are seeking to keep Bangladesh under pressure through water, cultural and border aggression, as well as issues related to transit and corridors. Referring to India, the Jamaat leader said, \"Hegemonic forces always seek to keep our beloved motherland under pressure. We have a moral responsibility to protect every inch of this land. Protecting it is our religious, ideological and political responsibility,\" he said. \"If they [India] want to maintain good relations with Bangladesh on the basis of fairness, they should stop making statements against its territorial integrity,\" he added. Porwar made the remarks while responding to journalists at Jashore Airport tonight (14 December), ahead of a rally at Benapole land port in the border district as part of the party's campaign against terrorism, anarchy, arson and what it describes as fascism. He said people in important border areas needed to be made more aware of what he called the expansionist designs of hegemonic forces, adding that public opinion should be built by highlighting the nature of such aggression. \"Water aggression is ongoing, as are cultural aggression, border aggression and border killings. On issues such as transit and corridors, we have been surrounded by aggression like an octopus,\" he said. On the recent unrest in Gopalganj, Porwar said violence, road blockades, arson and public suffering in the name of political programmes in any part of the country were unacceptable. He said the government must play a responsible role in resolving the instability in Gopalganj and other parts of the country. Porwar further informed that the party had initially planned rallies at six land ports along the border. \"The first rally will be h"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             },
             {
               "src": "The Business Standard",
               "url": "https://www.tbsnews.net/bangladesh/crime/passenger-bus-set-fire-dhakas-badda-1633381",
               "en": "Passenger bus set on fire in Dhaka&#039;s Badda",
               "bn": "মূল ইংরেজি শিরোনাম: Passenger bus set on fire in Dhaka&#039;s Badda",
-              "d_en": "Fire Service received the report of the blaze at an Achim Paribahan bus in front of Fuji Tower at 8:25pm and brought it under control an hour later.",
+              "d_en": "A passenger bus was set on fire by unidentified individuals in Dhaka's Badda area tonight (14 December). It was not immediately known whether anyone was injured in the incident. The Fire Service received information about the fire on an Achim Paribahan bus in front of Fuji Tower in Badda at 8:25pm, said Rafi Al Faruk, duty officer at the Fire Service control room. A Fire Service unit reached the spot and extinguished the blaze at 9:25pm. While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000",
               "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: Fire Service received the report of the blaze at an Achim Paribahan bus in front of Fuji Tower at 8:25pm and brought it under control an hour later.",
               "feed": "rss",
               "language": "en",
               "publishedAt": "2026-12-14T15:50:00Z",
-              "date": "2026-12-15"
+              "date": "2026-12-15",
+              "det": {
+                "upd": "2026-12-14T15:50:00Z",
+                "what": "A passenger bus was set on fire by unidentified individuals in Dhaka's Badda area tonight (14 December). It was not immediately known whether anyone was injured in the incident. The Fire Service received information about the fire on an Achim Paribahan bus in front of Fuji Tower in Badda at 8:25pm, said Rafi Al Faruk, duty officer at the Fire Service control room. A Fire Service unit reached the spot and extinguished the blaze at 9:25pm. While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             },
             {
               "src": "Dhaka Tribune",
@@ -379,7 +535,13 @@
               "feed": "rss",
               "language": "en",
               "publishedAt": "2026-12-14T15:42:41Z",
-              "date": "2026-12-15"
+              "date": "2026-12-15",
+              "det": {
+                "upd": "2026-12-14T15:42:41Z",
+                "what": "Convict, absconding since the case began, will serve a maximum of seven years as sentences run concurrently Details ]]>"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             },
             {
               "src": "Jago News 24",
@@ -999,6 +1161,30 @@
               "language": "bn",
               "publishedAt": "2026-12-14T15:39:10Z",
               "date": "2026-12-15"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/world/middle-east/4r7xy0vthd",
+              "en": "Original Bangla headline: আইজেনকটের ৯ মন্ত্রী পার্লামেন্ট সদস্যপদ ছেড়েছেন নরওয়েজিয়ান আইনে, কী আছে এ আইনে",
+              "bn": "আইজেনকটের ৯ মন্ত্রী পার্লামেন্ট সদস্যপদ ছেড়েছেন নরওয়েজিয়ান আইনে, কী আছে এ আইনে",
+              "d_en": "Original Bengali-source description: আইজেনকটের ৯ মন্ত্রী পার্লামেন্ট সদস্যপদ ছেড়েছেন নরওয়েজিয়ান আইনে, কী আছে এ আইনে",
+              "d_bn": "আইজেনকটের ৯ মন্ত্রী পার্লামেন্ট সদস্যপদ ছেড়েছেন নরওয়েজিয়ান আইনে, কী আছে এ আইনে",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T19:22:08Z",
+              "date": "2026-12-15"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/world/africa/9608g8hvpb",
+              "en": "Original Bangla headline: নাইজার থেকে বহিষ্কার, আশ্রয় হলো নাইজেরিয়ায়, ১৩ হাজার আরব যাযাবরের কী হবে",
+              "bn": "নাইজার থেকে বহিষ্কার, আশ্রয় হলো নাইজেরিয়ায়, ১৩ হাজার আরব যাযাবরের কী হবে",
+              "d_en": "Original Bengali-source description: নাইজারের জিন্দার অঞ্চলের গভর্নর স্থানীয় বাসিন্দাদের মাহামিদ জাতিগোষ্ঠীর সদস্যদের শনাক্ত করে কর্তৃপক্ষকে জানানোর আহ্বান জানিয়েছেন।",
+              "d_bn": "নাইজারের জিন্দার অঞ্চলের গভর্নর স্থানীয় বাসিন্দাদের মাহামিদ জাতিগোষ্ঠীর সদস্যদের শনাক্ত করে কর্তৃপক্ষকে জানানোর আহ্বান জানিয়েছেন।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T19:11:13Z",
+              "date": "2026-12-15"
             }
           ]
         },
@@ -1017,19 +1203,31 @@
               "feed": "rss",
               "language": "en",
               "publishedAt": "2026-12-14T18:40:29Z",
-              "date": "2026-12-15"
+              "date": "2026-12-15",
+              "det": {
+                "upd": "2026-12-14T18:40:29Z",
+                "what": "Nearly 10 months have passed since the government took office amid inflation, banking distress, sluggish investment, and revenue shortfalls. How far have you turned the economy around? When we took charge, the economy faced broad distress marked by falling household savings, cash-strapped firms, weak revenues, and around 8 million people slipping into poverty. Our first priority was restoring... Details ]]>"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             },
             {
               "src": "The Business Standard",
               "url": "https://www.tbsnews.net/foreign-policy/bangladesh-eu-begin-fta-exploratory-talks-brussels-today-1633456",
               "en": "Bangladesh, EU begin FTA exploratory talks in Brussels today",
               "bn": "মূল ইংরেজি শিরোনাম: Bangladesh, EU begin FTA exploratory talks in Brussels today",
-              "d_en": "Three-day discussions to focus on market access, rules of origin, labour standards, investment and other trade issues.",
+              "d_en": "Bangladesh and the European Union (EU) will begin three-day exploratory discussions in Brussels, Belgium, today (15 December) to assess the prospects of a Free Trade Agreement (FTA), as the country prepares for the loss of its preferential trade benefits following graduation from the Least Developed Country (LDC) category. The discussions, scheduled for 15-17 December, aim to safeguard Bangladesh's export interests and expand bilateral trade and investment after the country graduates from the LDC category. Bangladesh currently enjoys duty-free and quota-free access to the EU market under the Everything But Arms (EBA) arrangement. However, the country will lose these benefits after a three-year transition period following its graduation in 2026, which will end in December 2029. An eight-member Bangladesh delegation, comprising senior officials from the Ministry of Commerce, Finance Division, National Board of Revenue (NBR) and Bangladesh Public Procurement Authority (BPPA), will attend the discussions. The delegation includes Ahmed Ullah, additional secretary, and Khadiza Nazneen, additional secretary, of the Ministry of Commerce; Saif Uddin Ahamad, Mustafizur Rahman and Mahbuba Khatoon Minu, joint secretaries of the ministry; Mohammad Rezaul Hoque, joint secretary of the Finance Division; Md Khairul Kabir Mia, commissioner of customs at the NBR; and Mohammad Salah Uddin, director (deputy secretary) of the BPPA. The EU is Bangladesh's largest trading partner and a major destination for its ready-made garment (RMG) exports. According to the European Commission, bilateral trade in goods reached 23.3 billion euros in 2025, with Bangladesh exporting goods worth 21.2 billion euros to the EU and importing 2.1 billion euros. Textiles accounted for nearly 94% of EU imports from Bangladesh. Bangladesh Bank data showed that EU countries imported Bangladeshi goods worth around $19.72 billion in FY2025-26, accounting for 45.7% of the country's total export receipts. There is also scope to expand trade in services and investment. Bilateral services trade reached around 1.5 billion euros in 2024, while the EU's foreign direct investment stock in Bangladesh stood at approximately 2.5 billion euros. Bangladesh currently benefits from the EU's EBA arrangement under the Generalised Scheme of Preferences (GSP). Following LDC graduation in 2026, the country will retain these benefits for another three years, until the end of 2029. After the transition period, Bangladeshi exports could face higher tariffs unless the country secures an alternative preferential arrangement, such as GSP+, or an FTA with the EU. A discussion document prepared for a recent meeting estimated that garment exports could face tariffs of around 12% after 2029 in the absence of an FTA or GSP+ arrangement.",
               "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: Three-day discussions to focus on market access, rules of origin, labour standards, investment and other trade issues.",
               "feed": "rss",
               "language": "en",
               "publishedAt": "2026-12-14T18:25:00Z",
-              "date": "2026-12-15"
+              "date": "2026-12-15",
+              "det": {
+                "upd": "2026-12-14T18:25:00Z",
+                "what": "Bangladesh and the European Union (EU) will begin three-day exploratory discussions in Brussels, Belgium, today (15 December) to assess the prospects of a Free Trade Agreement (FTA), as the country prepares for the loss of its preferential trade benefits following graduation from the Least Developed Country (LDC) category. The discussions, scheduled for 15-17 December, aim to safeguard Bangladesh's export interests and expand bilateral trade and investment after the country graduates from the LDC category. Bangladesh currently enjoys duty-free and quota-free access to the EU market under the Everything But Arms (EBA) arrangement. However, the country will lose these benefits after a three-year transition period following its graduation in 2026, which will end in December 2029. An eight-member Bangladesh delegation, comprising senior officials from the Ministry of Commerce, Finance Division, National Board of Revenue (NBR) and Bangladesh Public Procurement Authority (BPPA), will attend the discussions. The delegation includes Ahmed Ullah, additional secretary, and Khadiza Nazneen, additional secretary, of the Ministry of Commerce; Saif Uddin Ahamad, Mustafizur Rahman and Mahbuba Khatoon Minu, joint secretaries of the ministry; Mohammad Rezaul Hoque, joint secretary of the Finance Division; Md Khairul Kabir Mia, commissioner of customs at the NBR; and Mohammad Salah Uddin, director (deputy secretary) of the BPPA. The EU is Bangladesh's largest trading partner and a major destination for its ready-made garment (RMG) exports. According to the European Commission, bilateral trade in goods reached 23.3 billion euros in 2025, with Bangladesh exporting goods worth 21.2 billion euros to the EU and importing 2.1 billion euros. Textiles accounted for nearly 94% of EU imports from "
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             },
             {
               "src": "Dhaka Tribune",
@@ -1041,7 +1239,13 @@
               "feed": "rss",
               "language": "en",
               "publishedAt": "2026-12-14T16:45:28Z",
-              "date": "2026-12-15"
+              "date": "2026-12-15",
+              "det": {
+                "upd": "2026-12-14T16:45:28Z",
+                "what": "The call for boosting meaningful social dialogue and worker agency to accelerate Bangladesh&rsquo;s green transition of its readymade garment (RMG) industry came at a webinar jointly organized by Ethical Trading Initiative (ETI) Bangladesh on Monday, December 14, 2026. The webinar was held with support from Ethical Trade Norway (ETN) and the Norwegian Agency for Development Cooperation... Details ]]>"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             },
             {
               "src": "Dhaka Tribune",
@@ -1053,7 +1257,13 @@
               "feed": "rss",
               "language": "en",
               "publishedAt": "2026-12-14T16:37:48Z",
-              "date": "2026-12-15"
+              "date": "2026-12-15",
+              "det": {
+                "upd": "2026-12-14T16:37:48Z",
+                "what": "NCC Bank PLC has received the &lsquo;Mastercard Excellence Award 2026&rsquo; in recognition of its introduction of innovative banking services through SME card products. The bank received the award in the category of &lsquo;Excellence in Mastercard SME Business 2025&ndash;26&rsquo; at the eighth edition of the Mastercard Excellence Awards. The award recognizes NCC Bank&rsquo;s initiatives to... Details ]]>"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             },
             {
               "src": "Dhaka Tribune",
@@ -1065,7 +1275,13 @@
               "feed": "rss",
               "language": "en",
               "publishedAt": "2026-12-14T16:11:53Z",
-              "date": "2026-12-15"
+              "date": "2026-12-15",
+              "det": {
+                "upd": "2026-12-14T16:11:53Z",
+                "what": "Brac Bank has appointed Samrine Bokhari as chief customer experience officer (CCXO) to head the newly established Customer Experience Division. She will lead the bank's enterprise-wide customer strategy, using insights and digital capabilities to design seamless journeys, deepen relationships, and drive growth. Welcoming Samrine Bokhari to the Brac Bank family, Tareq Refat Ullah Khan,... Details ]]>"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             }
           ]
         },
@@ -1079,12 +1295,18 @@
               "url": "https://www.tbsnews.net/economy/energy/tk60000cr-be-shifted-adp-subsidies-1633461",
               "en": "Tk60,000cr to be shifted from ADP to subsidies",
               "bn": "মূল ইংরেজি শিরোনাম: Tk60,000cr to be shifted from ADP to subsidies",
-              "d_en": "The move will take the government’s subsidy allocation for the current fiscal year to more than Tk1.82 lakh crore.",
+              "d_en": "The government's highest policymaking forum on macroeconomic management has decided to reallocate Tk60,000 crore from the Annual Development Programme (ADP) to directly finance subsidies, as it struggles to manage the mounting subsidy burden in the power and energy sectors. The move will take the government's subsidy allocation for the current fiscal year to more than Tk1.82 lakh crore. However, despite a revenue shortfall of more than Tk50,000 crore in the first four months of the fiscal year, the government has decided to reduce the National Board of Revenue's (NBR) collection target by just Tk3,000 crore while raising the non-tax revenue target by the same amount. The decisions were taken at a meeting of the government's Coordination Council on Fiscal, Monetary and Exchange Rate Policies, held online with Finance Minister Amir Khosru Mahmud Chowdhury in the chair, according to officials. The current fiscal year's budget allocated Tk3 lakh crore for the ADP. Only Tk20,160 crore was spent during the first four months of the fiscal year, recording a 6.53% implementation rate, the lowest in Bangladesh's history. The transfer of Tk60,000 crore from the ADP to subsidies will reduce the ADP allocation to 3.5% of gross domestic product (GDP) from 4.4% now. Borrowing from banks will go up by Tk2,900 crore to Tk1,14,900 crore. Meanwhile, government revenue has failed to increase. On the contrary, pressure to implement a new pay scale has significantly raised the government's operating expenditure. Against this backdrop, the decision was taken to cut the ADP allocation and use the funds to meet subsidy costs. The current budget has allocated Tk6,000 crore in subsidies for LNG imports. However, more than Tk24,000 crore had to be released from the budget for this purpose in the first five months of the fiscal year. Similarly, the power sector received Tk20,000 crore in subsidies in the first four months alone, against a full-year allocation of Tk37,000 crore. Despite having no allocation in the budget, the Bangladesh Petroleum Corporation (BPC) has sought an additional Tk5,000 crore in subsidies to ensure uninterrupted fuel oil supplies through December. In this situation, the slow pace of ADP implementation has proved to be a blessing in disguise for the government as it struggles to meet the mounting subsidy burden in the power and energy sectors. Several officials said the finance minister expressed disappointment at the record-slow pace of ADP implementation during the meeting. They said he directed the authorities to identify the officials responsible and prepare a time-bound action plan to accelerate implementation in the coming months. The current fiscal year's budget expenditure was estimated at Tk9.38 lakh crore, and this figure will remain unchanged. The inflation and economic growth projections have also been kept unchanged. The budget projected an inflation rate of 7.5% and economic growth of 6.5%.",
               "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: The move will take the government’s subsidy allocation for the current fiscal year to more than Tk1.82 lakh crore.",
               "feed": "rss",
               "language": "en",
               "publishedAt": "2026-12-14T18:40:00Z",
-              "date": "2026-12-15"
+              "date": "2026-12-15",
+              "det": {
+                "upd": "2026-12-14T18:40:00Z",
+                "what": "The government's highest policymaking forum on macroeconomic management has decided to reallocate Tk60,000 crore from the Annual Development Programme (ADP) to directly finance subsidies, as it struggles to manage the mounting subsidy burden in the power and energy sectors. The move will take the government's subsidy allocation for the current fiscal year to more than Tk1.82 lakh crore. However, despite a revenue shortfall of more than Tk50,000 crore in the first four months of the fiscal year, the government has decided to reduce the National Board of Revenue's (NBR) collection target by just Tk3,000 crore while raising the non-tax revenue target by the same amount. The decisions were taken at a meeting of the government's Coordination Council on Fiscal, Monetary and Exchange Rate Policies, held online with Finance Minister Amir Khosru Mahmud Chowdhury in the chair, according to officials. The current fiscal year's budget allocated Tk3 lakh crore for the ADP. Only Tk20,160 crore was spent during the first four months of the fiscal year, recording a 6.53% implementation rate, the lowest in Bangladesh's history. The transfer of Tk60,000 crore from the ADP to subsidies will reduce the ADP allocation to 3.5% of gross domestic product (GDP) from 4.4% now. Borrowing from banks will go up by Tk2,900 crore to Tk1,14,900 crore. Meanwhile, government revenue has failed to increase. On the contrary, pressure to implement a new pay scale has significantly raised the government's operating expenditure. Against this backdrop, the decision was taken to cut the ADP allocation and use the funds to meet subsidy costs. The current budget has allocated Tk6,000 crore in subsidies for LNG imports. However, more than Tk24,000 crore had to be released from the budget for this purpose in the f"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             },
             {
               "src": "Dhaka Tribune",
@@ -1096,19 +1318,31 @@
               "feed": "rss",
               "language": "en",
               "publishedAt": "2026-12-14T18:21:28Z",
-              "date": "2026-12-15"
+              "date": "2026-12-15",
+              "det": {
+                "upd": "2026-12-14T18:21:28Z",
+                "what": "Fire Service and police confirmed the incident involving an Achim Paribahan bus on Monday night Details ]]>"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             },
             {
               "src": "BBC World",
               "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
               "en": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
               "bn": "মূল ইংরেজি শিরোনাম: Nigeria is world's second-deadliest conflict nation after Ukraine - report",
-              "d_en": "Violence has also raised concerns ahead of the January 2027 presidential election.",
+              "d_en": "In February, US President Donald Trump sent American troops to Nigeria to support counter-terrorism operations Nigeria was the world's second-deadliest country for armed conflict in 2026, after Ukraine, with someone killed in conflict-related violence every 34 minutes, according to a report by a conflict monitor group. More than 15,400 people were killed in Nigeria in the year to 30 November - an average of 42 a day. Nearly half the country's 244 million people live near areas affected by violence, the Armed Conflict Location and Event Data (Acled) estimates. An adviser to Nigeria's president noted that the data included \"terrorists\" in the overall death count. Olusegun Dada also argued that because Nigeria had such a large population, the risk of being killed by violence was lower than elsewhere. Africa's most populous country faces multiple security threats, ranging from jihadist insurgencies in the north-east and armed gangs in the north-west to farmer-herder clashes in central regions. According to researchers' estimates, more than 100 million Nigerians, or about 45% of the country's population, live within a 5km (three-mile) radius of locations where violent incidents have occurred. The kidnap gangs, jihadists and separatists wreaking havoc in Nigeria 'Peace is a gradual thing': How land, cattle and identity fuel a deadly Nigerian conflict Recent attacks have highlighted the scale of the crisis. In December, gunmen attacked several communities in Plateau state over three days, killing 72 people and burning hundreds of homes. The violence has also raised concerns about security ahead of the January 2027 presidential election, in which President Bola Tinubu is seeking a second term. Acled researchers says they have recorded more than 30 attacks targeting candidates, their supporters and campaign gatherings since campaigning began in August.",
               "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: Violence has also raised concerns ahead of the January 2027 presidential election.",
               "feed": "rss",
               "language": "en",
               "publishedAt": "2026-12-14T18:06:30Z",
-              "date": "2026-12-15"
+              "date": "2026-12-15",
+              "det": {
+                "upd": "2026-12-14T18:06:30Z",
+                "what": "In February, US President Donald Trump sent American troops to Nigeria to support counter-terrorism operations Nigeria was the world's second-deadliest country for armed conflict in 2026, after Ukraine, with someone killed in conflict-related violence every 34 minutes, according to a report by a conflict monitor group. More than 15,400 people were killed in Nigeria in the year to 30 November - an average of 42 a day. Nearly half the country's 244 million people live near areas affected by violence, the Armed Conflict Location and Event Data (Acled) estimates. An adviser to Nigeria's president noted that the data included \"terrorists\" in the overall death count. Olusegun Dada also argued that because Nigeria had such a large population, the risk of being killed by violence was lower than elsewhere. Africa's most populous country faces multiple security threats, ranging from jihadist insurgencies in the north-east and armed gangs in the north-west to farmer-herder clashes in central regions. According to researchers' estimates, more than 100 million Nigerians, or about 45% of the country's population, live within a 5km (three-mile) radius of locations where violent incidents have occurred. The kidnap gangs, jihadists and separatists wreaking havoc in Nigeria 'Peace is a gradual thing': How land, cattle and identity fuel a deadly Nigerian conflict Recent attacks have highlighted the scale of the crisis. In December, gunmen attacked several communities in Plateau state over three days, killing 72 people and burning hundreds of homes. The violence has also raised concerns about security ahead of the January 2027 presidential election, in which President Bola Tinubu is seeking a second term. Acled researchers says they have recorded more than 30 attacks targeting candidates, "
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             },
             {
               "src": "Dhaka Tribune",
@@ -1120,19 +1354,31 @@
               "feed": "rss",
               "language": "en",
               "publishedAt": "2026-12-14T17:58:28Z",
-              "date": "2026-12-15"
+              "date": "2026-12-15",
+              "det": {
+                "upd": "2026-12-14T17:58:28Z",
+                "what": "President, prime minister and citizens pay tribute, while visitors stress educating younger generations about the martyrs’ sacrifices Details ]]>"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             },
             {
               "src": "BBC World",
               "url": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss",
               "en": "Teenager pleads not guilty to murder of chef in New York subway attack",
               "bn": "মূল ইংরেজি শিরোনাম: Teenager pleads not guilty to murder of chef in New York subway attack",
-              "d_en": "A judge also rules that Naizaya Gaddist's case will stay in criminal court rather than family court, where sentencing is less severe.",
+              "d_en": "Many New Yorkers have marched for Liang after the killing A 17-year-old has pleaded not guilty to the murder of Liang Jie Cai after the restaurant chef was attacked in a New York City subway. Naizaya Gaddist will face a trial at the Brooklyn Criminal Court, a judge ruled on Monday. His lawyers had pushed for it to be moved to family court, where sentencing is less severe. The attack on the 42-year-old Chinese immigrant last month - which led to Liang's death in hospital days later - ignited outrage in the US and China. Prosecutors are not pursuing hate-crime charges in the case. A 13-year-old has been charged with murder for his alleged involvement in the attack, while a 15-year-old has been charged with assault. Gaddist is being tried as an adult, while the 13-year-old - who was 12 at the time of the attack - will be tried in family court. Under New York law, 12-year-olds cannot face prosecution as adults, meaning the two boys could face drastically different sentences if convicted. Judge Craig Walker said on Monday that Liang's physical injuries were so severe that Gaddist's case should remain in criminal court. Liang \"lost his life, and that cannot be just washed away\", he said. Liang - called Jacky by his family - was on his way home from work at a Cantonese restaurant on 25 November when he was approached by two boys and a girl on a subway train in Brooklyn. The boys allegedly chased him onto the station platform, where prosecutors say they beat him. The 17-year-old knocked Liang to the ground and punched him in the head, while the younger boy allegedly jumped on his neck \"with the force of his entire body\", prosecutors have said. Prosecutors showed surveillance footage of the attack in court on Monday, narrating key moments that led to Liang's beating and incapacitation on the subway platform.",
               "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: A judge also rules that Naizaya Gaddist's case will stay in criminal court rather than family court, where sentencing is less severe.",
               "feed": "rss",
               "language": "en",
               "publishedAt": "2026-12-14T17:53:10Z",
-              "date": "2026-12-15"
+              "date": "2026-12-15",
+              "det": {
+                "upd": "2026-12-14T17:53:10Z",
+                "what": "Many New Yorkers have marched for Liang after the killing A 17-year-old has pleaded not guilty to the murder of Liang Jie Cai after the restaurant chef was attacked in a New York City subway. Naizaya Gaddist will face a trial at the Brooklyn Criminal Court, a judge ruled on Monday. His lawyers had pushed for it to be moved to family court, where sentencing is less severe. The attack on the 42-year-old Chinese immigrant last month - which led to Liang's death in hospital days later - ignited outrage in the US and China. Prosecutors are not pursuing hate-crime charges in the case. A 13-year-old has been charged with murder for his alleged involvement in the attack, while a 15-year-old has been charged with assault. Gaddist is being tried as an adult, while the 13-year-old - who was 12 at the time of the attack - will be tried in family court. Under New York law, 12-year-olds cannot face prosecution as adults, meaning the two boys could face drastically different sentences if convicted. Judge Craig Walker said on Monday that Liang's physical injuries were so severe that Gaddist's case should remain in criminal court. Liang \"lost his life, and that cannot be just washed away\", he said. Liang - called Jacky by his family - was on his way home from work at a Cantonese restaurant on 25 November when he was approached by two boys and a girl on a subway train in Brooklyn. The boys allegedly chased him onto the station platform, where prosecutors say they beat him. The 17-year-old knocked Liang to the ground and punched him in the head, while the younger boy allegedly jumped on his neck \"with the force of his entire body\", prosecutors have said. Prosecutors showed surveillance footage of the attack in court on Monday, narrating key moments that led to Liang's beating and incapaci"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             },
             {
               "src": "Dhaka Tribune",
@@ -1144,7 +1390,13 @@
               "feed": "rss",
               "language": "en",
               "publishedAt": "2026-12-14T17:10:26Z",
-              "date": "2026-12-15"
+              "date": "2026-12-15",
+              "det": {
+                "upd": "2026-12-14T17:10:26Z",
+                "what": "35 teams participate in three-day event; Dhaka University wins title, while BRAC University finishes third Details ]]>"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             },
             {
               "src": "Dhaka Tribune",
@@ -1156,19 +1408,49 @@
               "feed": "rss",
               "language": "en",
               "publishedAt": "2026-12-14T15:49:44Z",
-              "date": "2026-12-15"
+              "date": "2026-12-15",
+              "det": {
+                "upd": "2026-12-14T15:49:44Z",
+                "what": "The armed group has suspended negotiations and demanded ICRC involvement, while the government continues to pursue a peaceful resolution Details ]]>"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             },
             {
               "src": "The Business Standard",
               "url": "https://www.tbsnews.net/bangladesh/crime/jubo-league-leader-snatched-db-police-custody-kushtia-vehicle-vandalised-1633371",
               "en": "Jubo League leader snatched from DB police custody in Kushtia, vehicle vandalised",
               "bn": "মূল ইংরেজি শিরোনাম: Jubo League leader snatched from DB police custody in Kushtia, vehicle vandalised",
-              "d_en": "A group of villagers allegedly surrounded the police team in Kumarkhali, pelting its vehicle with bricks and stones and helping the accused escape.",
+              "d_en": "A group of villagers allegedly snatched a Jubo League leader from Detective Branch (DB) police custody in Kushtia's Kumarkhali upazila yesterday (13 December), vandalising a police vehicle during the incident. The incident took place in the Ber Kaloa Bazar area, where the group surrounded the DB police team and pelted its vehicle with bricks and stones, breaking its windows, said Kumarkhali Police Station Officer-in-Charge (OC) Jamal Uddin. The leader was identified as Ripon Hossain, 40, joint general secretary of Koya union Jubo League, an associate organisation of the activities-banned Awami League. According to police, Ripon faces at least 10 cases, including murder and cases under the Anti-Terrorism Act. His father, Abdul Khalek, is also involved in local Awami League politics. A team of Kushtia DB police arrested Ripon during a drive in the Ber Kaloa Bazar area. However, a group of residents, including women, surrounded the police team and created a disturbance. Taking advantage of the chaos, Ripon managed to escape from custody. As the situation escalated, Kumarkhali police reached the scene and brought it under control. No one was immediately detained or arrested in connection with the incident. Law enforcement agencies launched an operation in Ber Kaloa this evening (14 December) following the incident. However, no arrests had been reported by the time this report was filed. OC Jamal Uddin said the process of filing a case over the incident was underway. Jubo League Leader / snatched / DB police / Kushtia While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000",
               "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: A group of villagers allegedly surrounded the police team in Kumarkhali, pelting its vehicle with bricks and stones and helping the accused escape.",
               "feed": "rss",
               "language": "en",
               "publishedAt": "2026-12-14T15:40:00Z",
-              "date": "2026-12-15"
+              "date": "2026-12-15",
+              "det": {
+                "upd": "2026-12-14T15:40:00Z",
+                "what": "A group of villagers allegedly snatched a Jubo League leader from Detective Branch (DB) police custody in Kushtia's Kumarkhali upazila yesterday (13 December), vandalising a police vehicle during the incident. The incident took place in the Ber Kaloa Bazar area, where the group surrounded the DB police team and pelted its vehicle with bricks and stones, breaking its windows, said Kumarkhali Police Station Officer-in-Charge (OC) Jamal Uddin. The leader was identified as Ripon Hossain, 40, joint general secretary of Koya union Jubo League, an associate organisation of the activities-banned Awami League. According to police, Ripon faces at least 10 cases, including murder and cases under the Anti-Terrorism Act. His father, Abdul Khalek, is also involved in local Awami League politics. A team of Kushtia DB police arrested Ripon during a drive in the Ber Kaloa Bazar area. However, a group of residents, including women, surrounded the police team and created a disturbance. Taking advantage of the chaos, Ripon managed to escape from custody. As the situation escalated, Kumarkhali police reached the scene and brought it under control. No one was immediately detained or arrested in connection with the incident. Law enforcement agencies launched an operation in Ber Kaloa this evening (14 December) following the incident. However, no arrests had been reported by the time this report was filed. OC Jamal Uddin said the process of filing a case over the incident was underway. Jubo League Leader / snatched / DB police / Kushtia While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dh"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/crime/awami-league-leader-ma-malek-arrested-dhaka-1633496",
+              "en": "Awami League leader MA Malek arrested in Dhaka",
+              "bn": "",
+              "d_en": "Police have arrested MA Malek, a member of the activities-banned Awami League's central sub-committee on industry and commerce, from Dhaka's Uttara area. He was arrested around 6:55pm on Monday (14 December) in Sector 5 under Uttara West Police Station, confirmed Mohammad Khalid Mansur, officer-in-charge of the police station. Malek, 50, is the son of M Ali Dali and Fazilatunnesa Begum. His permanent address is in Sakhipur, Shariatpur. According to a statement sent to the media, Malek had been living in hiding in the area since 5 August 2024. During that time, he was allegedly involved in various subversive activities on behalf of the banned organisation. Legal proceedings against him are currently underway, the statement added. Awami League leader / arrested / ma malek / Uttara While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T19:10:00Z",
+              "date": "2026-12-15",
+              "det": {
+                "upd": "2026-12-14T19:10:00Z",
+                "what": "Police have arrested MA Malek, a member of the activities-banned Awami League's central sub-committee on industry and commerce, from Dhaka's Uttara area. He was arrested around 6:55pm on Monday (14 December) in Sector 5 under Uttara West Police Station, confirmed Mohammad Khalid Mansur, officer-in-charge of the police station. Malek, 50, is the son of M Ali Dali and Fazilatunnesa Begum. His permanent address is in Sakhipur, Shariatpur. According to a statement sent to the media, Malek had been living in hiding in the area since 5 August 2024. During that time, he was allegedly involved in various subversive activities on behalf of the banned organisation. Legal proceedings against him are currently underway, the statement added. Awami League leader / arrested / ma malek / Uttara While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             }
           ]
         },
@@ -1213,12 +1495,18 @@
               "url": "https://www.bbc.co.uk/news/articles/cw7823kyn30xo?at_medium=RSS&at_campaign=rss",
               "en": "Japanese choose 'storm' as nation's word of the year",
               "bn": "মূল ইংরেজি শিরোনাম: Japanese choose 'storm' as nation's word of the year",
-              "d_en": "\"Arashi\" was chosen because it best reflected the mood of the country, after a year of tumult and severe weather.",
+              "d_en": "Members of the public gathered in Kyoto to watch the word of the year be revealed People in Japan have selected \"arashi\", meaning \"storm\", as the word that best represents 2026. It was chosen because it best reflected the mood of the country, which has suffered severe weather throughout the year, as well as the break-up of a well-known boy band of the same name. Members of the public vote each year on which kanji - Chinese pictorial script that Japan adopts as shorthand for certain words - should represent the year. Chief priest of Kyoto's Kiyomizu Buddhist temple, Seihan Mori, scrawled the character on a large calligraphy board, now an annual tradition, on Monday. Written Japanese incorporates a range of scripts, including phonetic characters that represent particular word sounds and pictorial characters taken from Chinese. Japanese citizens are able to vote for the word of the year through the Japan Kanji Aptitude Testing Foundation, which announced on monday that \"arashi\" had received 45,473 of 218,570 votes in this year's poll. Voters cited the damage caused by successive typhoons and record rainfall as reasons for their choice, as well as the impact on daily life of cyber-attacks and inflation, which they likened to that of a storm, local media report. Chart-toppers Arashi also held their final tour after 26 years together in June. The band's final single, released earlier this year, topped Billboard Japan's annual downloaded songs chart. \"Joy, sadness, anxiety and inspiration: people's emotions were stirred by a range of experiences in 2026,\" a 23-year-old voter from Tokyo wrote in their submission, according to the Japan Times. \"I hope that a peaceful and promising future awaits us once the storms have passed.\" The second-most voted kanji was \"ko\", which received 17,076 votes and means \"high\". It was chosen in response to rising prices and interest rates, as well as concerns about climate change.",
               "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: \"Arashi\" was chosen because it best reflected the mood of the country, after a year of tumult and severe weather.",
               "feed": "rss",
               "language": "en",
               "publishedAt": "2026-12-14T17:17:00Z",
-              "date": "2026-12-15"
+              "date": "2026-12-15",
+              "det": {
+                "upd": "2026-12-14T17:17:00Z",
+                "what": "Members of the public gathered in Kyoto to watch the word of the year be revealed People in Japan have selected \"arashi\", meaning \"storm\", as the word that best represents 2026. It was chosen because it best reflected the mood of the country, which has suffered severe weather throughout the year, as well as the break-up of a well-known boy band of the same name. Members of the public vote each year on which kanji - Chinese pictorial script that Japan adopts as shorthand for certain words - should represent the year. Chief priest of Kyoto's Kiyomizu Buddhist temple, Seihan Mori, scrawled the character on a large calligraphy board, now an annual tradition, on Monday. Written Japanese incorporates a range of scripts, including phonetic characters that represent particular word sounds and pictorial characters taken from Chinese. Japanese citizens are able to vote for the word of the year through the Japan Kanji Aptitude Testing Foundation, which announced on monday that \"arashi\" had received 45,473 of 218,570 votes in this year's poll. Voters cited the damage caused by successive typhoons and record rainfall as reasons for their choice, as well as the impact on daily life of cyber-attacks and inflation, which they likened to that of a storm, local media report. Chart-toppers Arashi also held their final tour after 26 years together in June. The band's final single, released earlier this year, topped Billboard Japan's annual downloaded songs chart. \"Joy, sadness, anxiety and inspiration: people's emotions were stirred by a range of experiences in 2026,\" a 23-year-old voter from Tokyo wrote in their submission, according to the Japan Times. \"I hope that a peaceful and promising future awaits us once the storms have passed.\" The second-most voted kanji was \"ko\", which received"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             }
           ]
         },
@@ -1256,12 +1544,18 @@
               "url": "https://www.tbsnews.net/bangladesh/ru-students-clash-ansar-members-attempt-storm-rajshahi-medical-college-hospital-1633416",
               "en": "RU students clash with Ansar members, attempt to storm Rajshahi Medical College Hospital",
               "bn": "মূল ইংরেজি শিরোনাম: RU students clash with Ansar members, attempt to storm Rajshahi Medical College Hospital",
-              "d_en": "A dispute over a bed in the children&#039;s ward left three Ansar members beaten and a hospital gate vandalised before police and hospital authorities brought the situation under control.",
+              "d_en": "A group of Rajshahi University (RU) students attempted to storm Rajshahi Medical College Hospital (RMCH) this evening (14 December) following a physical altercation between a student and an Ansar member, triggering tension on the hospital premises. The situation was brought under control after police and hospital authorities intervened. Three Ansar members were reportedly beaten, while students vandalised a hospital gate after being denied entry. Police, eyewitnesses, university officials and hospital authorities said the incident stemmed from a dispute over a bed in Ward 24 of the hospital's children's unit. A woman, who is a friend of an RU student from the philosophy department, had admitted her child to the ward. With the number of child patients exceeding the available beds, three to four children are sometimes accommodated in a single bed. An argument broke out between the mothers of two children when another patient was to be placed in the same bed as the woman's child. The RU student, who was present, also became involved in the dispute. An Ansar member on duty in the ward intervened, saying the hospital had more patients than beds and that patients had to adjust to the available facilities. He reportedly told them to leave with the child if they were unwilling to accept the arrangement. The argument escalated into a physical altercation between the student and the Ansar member. After news of the incident spread on social media, RU students called on others to go to the hospital. More than 50 students subsequently gathered on the premises. Meanwhile, Ansar members and intern doctors took positions near the hospital's main entrance. Three Ansar members were beaten, and students vandalised one of the gates after being prevented from entering the hospital. Around 150 police personnel and members of the Special Response Battalion (SRB) arrived at the scene to bring the situation under control. Hospital Director Brigadier General Saidur Rahman also reached the scene and held a meeting at his office with representatives of the three parties. The meeting decided that either side could submit a written complaint to the hospital director, after which the authorities would investigate the incident and take appropriate action.",
               "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: A dispute over a bed in the children&#039;s ward left three Ansar members beaten and a hospital gate vandalised before police and hospital authorities brought the situation under control.",
               "feed": "rss",
               "language": "en",
               "publishedAt": "2026-12-14T16:05:00Z",
-              "date": "2026-12-15"
+              "date": "2026-12-15",
+              "det": {
+                "upd": "2026-12-14T16:05:00Z",
+                "what": "A group of Rajshahi University (RU) students attempted to storm Rajshahi Medical College Hospital (RMCH) this evening (14 December) following a physical altercation between a student and an Ansar member, triggering tension on the hospital premises. The situation was brought under control after police and hospital authorities intervened. Three Ansar members were reportedly beaten, while students vandalised a hospital gate after being denied entry. Police, eyewitnesses, university officials and hospital authorities said the incident stemmed from a dispute over a bed in Ward 24 of the hospital's children's unit. A woman, who is a friend of an RU student from the philosophy department, had admitted her child to the ward. With the number of child patients exceeding the available beds, three to four children are sometimes accommodated in a single bed. An argument broke out between the mothers of two children when another patient was to be placed in the same bed as the woman's child. The RU student, who was present, also became involved in the dispute. An Ansar member on duty in the ward intervened, saying the hospital had more patients than beds and that patients had to adjust to the available facilities. He reportedly told them to leave with the child if they were unwilling to accept the arrangement. The argument escalated into a physical altercation between the student and the Ansar member. After news of the incident spread on social media, RU students called on others to go to the hospital. More than 50 students subsequently gathered on the premises. Meanwhile, Ansar members and intern doctors took positions near the hospital's main entrance. Three Ansar members were beaten, and students vandalised one of the gates after being prevented from entering the hospital. Around 1"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             },
             {
               "src": "Jago News 24",
@@ -17520,7 +17814,7 @@
     {
       "date": "2026-12",
       "source": "researched-archive",
-      "updatedAt": "2026-12-14T19:17:48Z",
+      "updatedAt": "2026-12-14T19:35:30Z",
       "title_en": "December 2026 — Monthly Affairs",
       "title_bn": "মাসিক কারেন্ট অ্যাফেয়ার্স — ডিসেম্বর ২০২৬",
       "top": [
@@ -22522,6 +22816,30 @@
               "language": "bn",
               "publishedAt": "2026-12-14T15:39:10Z",
               "date": "2026-12-15"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/world/middle-east/4r7xy0vthd",
+              "en": "Original Bangla headline: আইজেনকটের ৯ মন্ত্রী পার্লামেন্ট সদস্যপদ ছেড়েছেন নরওয়েজিয়ান আইনে, কী আছে এ আইনে",
+              "bn": "আইজেনকটের ৯ মন্ত্রী পার্লামেন্ট সদস্যপদ ছেড়েছেন নরওয়েজিয়ান আইনে, কী আছে এ আইনে",
+              "d_en": "Original Bengali-source description: আইজেনকটের ৯ মন্ত্রী পার্লামেন্ট সদস্যপদ ছেড়েছেন নরওয়েজিয়ান আইনে, কী আছে এ আইনে",
+              "d_bn": "আইজেনকটের ৯ মন্ত্রী পার্লামেন্ট সদস্যপদ ছেড়েছেন নরওয়েজিয়ান আইনে, কী আছে এ আইনে",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T19:22:08Z",
+              "date": "2026-12-15"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/world/africa/9608g8hvpb",
+              "en": "Original Bangla headline: নাইজার থেকে বহিষ্কার, আশ্রয় হলো নাইজেরিয়ায়, ১৩ হাজার আরব যাযাবরের কী হবে",
+              "bn": "নাইজার থেকে বহিষ্কার, আশ্রয় হলো নাইজেরিয়ায়, ১৩ হাজার আরব যাযাবরের কী হবে",
+              "d_en": "Original Bengali-source description: নাইজারের জিন্দার অঞ্চলের গভর্নর স্থানীয় বাসিন্দাদের মাহামিদ জাতিগোষ্ঠীর সদস্যদের শনাক্ত করে কর্তৃপক্ষকে জানানোর আহ্বান জানিয়েছেন।",
+              "d_bn": "নাইজারের জিন্দার অঞ্চলের গভর্নর স্থানীয় বাসিন্দাদের মাহামিদ জাতিগোষ্ঠীর সদস্যদের শনাক্ত করে কর্তৃপক্ষকে জানানোর আহ্বান জানিয়েছেন।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T19:11:13Z",
+              "date": "2026-12-15"
             }
           ]
         },
@@ -25717,6 +26035,24 @@
               "language": "en",
               "publishedAt": "2026-12-14T15:40:00Z",
               "date": "2026-12-15"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/crime/awami-league-leader-ma-malek-arrested-dhaka-1633496",
+              "en": "Awami League leader MA Malek arrested in Dhaka",
+              "bn": "",
+              "d_en": "Police have arrested MA Malek, a member of the activities-banned Awami League's central sub-committee on industry and commerce, from Dhaka's Uttara area. He was arrested around 6:55pm on Monday (14 December) in Sector 5 under Uttara West Police Station, confirmed Mohammad Khalid Mansur, officer-in-charge of the police station. Malek, 50, is the son of M Ali Dali and Fazilatunnesa Begum. His permanent address is in Sakhipur, Shariatpur. According to a statement sent to the media, Malek had been living in hiding in the area since 5 August 2024. During that time, he was allegedly involved in various subversive activities on behalf of the banned organisation. Legal proceedings against him are currently underway, the statement added. Awami League leader / arrested / ma malek / Uttara While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T19:10:00Z",
+              "date": "2026-12-15",
+              "det": {
+                "upd": "2026-12-14T19:10:00Z",
+                "what": "Police have arrested MA Malek, a member of the activities-banned Awami League's central sub-committee on industry and commerce, from Dhaka's Uttara area. He was arrested around 6:55pm on Monday (14 December) in Sector 5 under Uttara West Police Station, confirmed Mohammad Khalid Mansur, officer-in-charge of the police station. Malek, 50, is the son of M Ali Dali and Fazilatunnesa Begum. His permanent address is in Sakhipur, Shariatpur. According to a statement sent to the media, Malek had been living in hiding in the area since 5 August 2024. During that time, he was allegedly involved in various subversive activities on behalf of the banned organisation. Legal proceedings against him are currently underway, the statement added. Awami League leader / arrested / ma malek / Uttara While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             }
           ]
         },
@@ -30553,7 +30889,7 @@
     {
       "date": "2026",
       "source": "researched-archive",
-      "updatedAt": "2026-12-14T19:17:48Z",
+      "updatedAt": "2026-12-14T19:35:30Z",
       "title_en": "Yearly Current Affairs — 2026",
       "title_bn": "বার্ষিক কারেন্ট অ্যাফেয়ার্স — ২০২৬",
       "top": [
@@ -36003,6 +36339,30 @@
               "language": "bn",
               "publishedAt": "2026-12-14T15:39:10Z",
               "date": "2026-12-15"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/world/middle-east/4r7xy0vthd",
+              "en": "Original Bangla headline: আইজেনকটের ৯ মন্ত্রী পার্লামেন্ট সদস্যপদ ছেড়েছেন নরওয়েজিয়ান আইনে, কী আছে এ আইনে",
+              "bn": "আইজেনকটের ৯ মন্ত্রী পার্লামেন্ট সদস্যপদ ছেড়েছেন নরওয়েজিয়ান আইনে, কী আছে এ আইনে",
+              "d_en": "Original Bengali-source description: আইজেনকটের ৯ মন্ত্রী পার্লামেন্ট সদস্যপদ ছেড়েছেন নরওয়েজিয়ান আইনে, কী আছে এ আইনে",
+              "d_bn": "আইজেনকটের ৯ মন্ত্রী পার্লামেন্ট সদস্যপদ ছেড়েছেন নরওয়েজিয়ান আইনে, কী আছে এ আইনে",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T19:22:08Z",
+              "date": "2026-12-15"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/world/africa/9608g8hvpb",
+              "en": "Original Bangla headline: নাইজার থেকে বহিষ্কার, আশ্রয় হলো নাইজেরিয়ায়, ১৩ হাজার আরব যাযাবরের কী হবে",
+              "bn": "নাইজার থেকে বহিষ্কার, আশ্রয় হলো নাইজেরিয়ায়, ১৩ হাজার আরব যাযাবরের কী হবে",
+              "d_en": "Original Bengali-source description: নাইজারের জিন্দার অঞ্চলের গভর্নর স্থানীয় বাসিন্দাদের মাহামিদ জাতিগোষ্ঠীর সদস্যদের শনাক্ত করে কর্তৃপক্ষকে জানানোর আহ্বান জানিয়েছেন।",
+              "d_bn": "নাইজারের জিন্দার অঞ্চলের গভর্নর স্থানীয় বাসিন্দাদের মাহামিদ জাতিগোষ্ঠীর সদস্যদের শনাক্ত করে কর্তৃপক্ষকে জানানোর আহ্বান জানিয়েছেন।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T19:11:13Z",
+              "date": "2026-12-15"
             }
           ]
         },
@@ -42894,6 +43254,24 @@
               "language": "en",
               "publishedAt": "2026-12-14T15:40:00Z",
               "date": "2026-12-15"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/crime/awami-league-leader-ma-malek-arrested-dhaka-1633496",
+              "en": "Awami League leader MA Malek arrested in Dhaka",
+              "bn": "",
+              "d_en": "Police have arrested MA Malek, a member of the activities-banned Awami League's central sub-committee on industry and commerce, from Dhaka's Uttara area. He was arrested around 6:55pm on Monday (14 December) in Sector 5 under Uttara West Police Station, confirmed Mohammad Khalid Mansur, officer-in-charge of the police station. Malek, 50, is the son of M Ali Dali and Fazilatunnesa Begum. His permanent address is in Sakhipur, Shariatpur. According to a statement sent to the media, Malek had been living in hiding in the area since 5 August 2024. During that time, he was allegedly involved in various subversive activities on behalf of the banned organisation. Legal proceedings against him are currently underway, the statement added. Awami League leader / arrested / ma malek / Uttara While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T19:10:00Z",
+              "date": "2026-12-15",
+              "det": {
+                "upd": "2026-12-14T19:10:00Z",
+                "what": "Police have arrested MA Malek, a member of the activities-banned Awami League's central sub-committee on industry and commerce, from Dhaka's Uttara area. He was arrested around 6:55pm on Monday (14 December) in Sector 5 under Uttara West Police Station, confirmed Mohammad Khalid Mansur, officer-in-charge of the police station. Malek, 50, is the son of M Ali Dali and Fazilatunnesa Begum. His permanent address is in Sakhipur, Shariatpur. According to a statement sent to the media, Malek had been living in hiding in the area since 5 August 2024. During that time, he was allegedly involved in various subversive activities on behalf of the banned organisation. Legal proceedings against him are currently underway, the statement added. Awami League leader / arrested / ma malek / Uttara While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             }
           ]
         },
@@ -45151,7 +45529,7 @@
   "digest": [
     {
       "date": "2026-12-15",
-      "updatedAt": "2026-12-14T19:17:48Z",
+      "updatedAt": "2026-12-14T19:35:30Z",
       "topics": [
         {
           "cat": "intl",
@@ -46251,6 +46629,39 @@
           "url": "https://www.jagonews24.com/law-courts/news/1190371",
           "date": "2026-12-15",
           "publishedAt": "2026-12-14T15:39:10Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: আইজেনকটের ৯ মন্ত্রী পার্লামেন্ট সদস্যপদ ছেড়েছেন নরওয়েজিয়ান আইনে, কী আছে এ আইনে",
+          "title_bn": "আইজেনকটের ৯ মন্ত্রী পার্লামেন্ট সদস্যপদ ছেড়েছেন নরওয়েজিয়ান আইনে, কী আছে এ আইনে",
+          "sum_bn": "আইজেনকটের ৯ মন্ত্রী পার্লামেন্ট সদস্যপদ ছেড়েছেন নরওয়েজিয়ান আইনে, কী আছে এ আইনে",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/world/middle-east/4r7xy0vthd",
+          "date": "2026-12-15",
+          "publishedAt": "2026-12-14T19:22:08Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: নাইজার থেকে বহিষ্কার, আশ্রয় হলো নাইজেরিয়ায়, ১৩ হাজার আরব যাযাবরের কী হবে",
+          "title_bn": "নাইজার থেকে বহিষ্কার, আশ্রয় হলো নাইজেরিয়ায়, ১৩ হাজার আরব যাযাবরের কী হবে",
+          "sum_bn": "নাইজারের জিন্দার অঞ্চলের গভর্নর স্থানীয় বাসিন্দাদের মাহামিদ জাতিগোষ্ঠীর সদস্যদের শনাক্ত করে কর্তৃপক্ষকে জানানোর আহ্বান জানিয়েছেন।",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/world/africa/9608g8hvpb",
+          "date": "2026-12-15",
+          "publishedAt": "2026-12-14T19:11:13Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "pol",
+          "title_en": "Awami League leader MA Malek arrested in Dhaka",
+          "title_bn": "",
+          "sum_bn": "",
+          "src": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/crime/awami-league-leader-ma-malek-arrested-dhaka-1633496",
+          "date": "2026-12-15",
+          "publishedAt": "2026-12-14T19:10:00Z",
           "feed": "rss"
         }
       ],
@@ -60290,7 +60701,7 @@
     ]
   },
   "collectorStatus": {
-    "checkedAt": "2026-12-14T19:20:01Z",
+    "checkedAt": "2026-12-14T19:40:53Z",
     "intervalMinutes": 15,
     "status": "warning",
     "feeds": [
@@ -60298,32 +60709,32 @@
         "source": "The Daily Star",
         "status": "warning",
         "items": 0,
-        "seconds": 0.1,
+        "seconds": 1.9,
         "message": "Feed responded, but no recent items could be parsed."
       },
       {
         "source": "bdnews24",
         "status": "ok",
         "items": 20,
-        "seconds": 0.1
+        "seconds": 0.2
       },
       {
         "source": "The Business Standard",
         "status": "ok",
         "items": 20,
-        "seconds": 0.1
+        "seconds": 1.1
       },
       {
         "source": "Prothom Alo",
         "status": "ok",
-        "items": 44,
-        "seconds": 0.1
+        "items": 40,
+        "seconds": 0.3
       },
       {
         "source": "Jago News 24",
         "status": "ok",
         "items": 80,
-        "seconds": 1.0
+        "seconds": 2.6
       },
       {
         "source": "Dhaka Tribune",
@@ -60335,13 +60746,13 @@
         "source": "BBC World",
         "status": "ok",
         "items": 24,
-        "seconds": 0.3
+        "seconds": 0.4
       },
       {
         "source": "UN News",
         "status": "warning",
         "items": 0,
-        "seconds": 0.0,
+        "seconds": 0.1,
         "message": "Feed responded, but no recent items could be parsed."
       }
     ],
@@ -60351,11 +60762,12 @@
       "source": "Teletalk official live jobs list",
       "status": "ok",
       "activeJobs": 38,
-      "checkedAt": "2026-12-14T19:20:01Z"
+      "checkedAt": "2026-12-14T19:40:53Z"
     },
-    "newRssStories": 0,
+    "newRssStories": 3,
+    "existingStoriesEnriched": 42,
     "archiveHeadlinesAdded": 0,
     "jobsChanged": false,
-    "result": "checked-no-new-content"
+    "result": "published"
   }
 }
