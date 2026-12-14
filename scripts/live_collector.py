@@ -32,6 +32,9 @@ FEEDS = [
     ("The Business Standard", "https://www.tbsnews.net/top-news/rss.xml", "en"),
     ("Prothom Alo", "https://www.prothomalo.com/feed/", "bn"),
     ("Jago News 24", "https://www.jagonews24.com/rss/rss.xml", "bn"),
+    ("Bangla News", "https://www.banglanews24.com/rss/rss.xml", "bn"),
+    ("Jugantor", "https://www.jugantor.com/feed/rss.xml", "bn"),
+    ("Kaler Kantho", "https://www.kalerkantho.com/rss.xml", "bn"),
     ("BBC World", "https://feeds.bbci.co.uk/news/world/rss.xml", "en"),
     ("UN News", "https://news.un.org/feed/subscribe/en/news/all/rss.xml", "en"),
 ]
