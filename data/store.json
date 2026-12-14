@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T07:41:17Z",
+  "updatedAt": "2026-12-14T07:42:21Z",
   "note": "Retrospective 2026 monthly and yearly archive rebuilt from public sources. Daily and current newspaper/BCS preparation MCQ banks contain a 90-question bilingual 2026 revision set. Monthly archives contain only month-specific verified highlights; they are not presented as a complete day-by-day private Claude backup. RSS headlines and official Teletalk jobs are collected on a 30-minute GitHub Actions schedule.",
   "editions": [
     {
       "date": "2026-12-14",
       "source": "researched",
-      "updatedAt": "2026-12-14T07:39:09Z",
+      "updatedAt": "2026-12-14T07:42:21Z",
       "title_en": "Daily Current Affairs — 14 December 2026",
       "title_bn": "দৈনিক কারেন্ট অ্যাফেয়ার্স — ১৪ ডিসেম্বর ২০২৬",
       "top": [
@@ -15,16 +15,16 @@
           "bn": "মেয়ের হাতে রুটি খাওয়ার সেই দৃশ্যের অনিক ফিরলেন স্বাভাবিক জীবনে"
         },
         {
+          "en": "Original Bangla headline: পশ্চিমবঙ্গে কয়লার খনিতে বিস্ফোরণে নিহত ১, আটকে আছেন আরও ৪৯ শ্রমিক",
+          "bn": "পশ্চিমবঙ্গে কয়লার খনিতে বিস্ফোরণে নিহত ১, আটকে আছেন আরও ৪৯ শ্রমিক"
+        },
+        {
+          "en": "Original Bangla headline: শীতকাল গরম রাখার প্রেসক্রিপশন",
+          "bn": "শীতকাল গরম রাখার প্রেসক্রিপশন"
+        },
+        {
           "en": "Original Bangla headline: প্রতিবন্ধী ব্যক্তিদের জন্য বিশেষ চাকরি মেলা আয়োজন করবে সরকার",
           "bn": "প্রতিবন্ধী ব্যক্তিদের জন্য বিশেষ চাকরি মেলা আয়োজন করবে সরকার"
-        },
-        {
-          "en": "Original Bangla headline: এবার দুই যাত্রীর অন্তর্বাসে মিললো ৩ কেজি সোনা",
-          "bn": "এবার দুই যাত্রীর অন্তর্বাসে মিললো ৩ কেজি সোনা"
-        },
-        {
-          "en": "Original Bangla headline: অন্যরা পেলেও যুক্তরাষ্ট্রে লালগালিচা পাননি মোদী, ‘লজ্জা’ লুকাচ্ছে ভারত",
-          "bn": "অন্যরা পেলেও যুক্তরাষ্ট্রে লালগালিচা পাননি মোদী, ‘লজ্জা’ লুকাচ্ছে ভারত"
         }
       ],
       "sections": [
@@ -1142,6 +1142,30 @@
               "feed": "rss",
               "language": "bn",
               "publishedAt": "2026-12-14T04:36:34Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/world/india/pfi57u0ah6",
+              "en": "Original Bangla headline: পশ্চিমবঙ্গে কয়লার খনিতে বিস্ফোরণে নিহত ১, আটকে আছেন আরও ৪৯ শ্রমিক",
+              "bn": "পশ্চিমবঙ্গে কয়লার খনিতে বিস্ফোরণে নিহত ১, আটকে আছেন আরও ৪৯ শ্রমিক",
+              "d_en": "Original Bengali-source description: পশ্চিমবঙ্গের মুখ্যমন্ত্রী শুভেন্দু অধিকারী দ্রুত উদ্ধার অভিযান চালানোর নির্দেশ দিয়েছেন। তিনি উদ্ধারকাজের অগ্রগতির ওপর নজর রাখছেন।",
+              "d_bn": "পশ্চিমবঙ্গের মুখ্যমন্ত্রী শুভেন্দু অধিকারী দ্রুত উদ্ধার অভিযান চালানোর নির্দেশ দিয়েছেন। তিনি উদ্ধারকাজের অগ্রগতির ওপর নজর রাখছেন।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T07:30:17Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/fun/oj3jer3r8a",
+              "en": "Original Bangla headline: শীতকাল গরম রাখার প্রেসক্রিপশন",
+              "bn": "শীতকাল গরম রাখার প্রেসক্রিপশন",
+              "d_en": "Original Bengali-source description: শীতকাল গরম রাখার প্রেসক্রিপশন",
+              "d_bn": "শীতকাল গরম রাখার প্রেসক্রিপশন",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T07:30:00Z",
               "date": "2026-12-14"
             }
           ]
@@ -5412,7 +5436,7 @@
     {
       "date": "2026-12",
       "source": "researched-archive",
-      "updatedAt": "2026-12-14T07:39:09Z",
+      "updatedAt": "2026-12-14T07:42:21Z",
       "title_en": "December 2026 — Monthly Affairs",
       "title_bn": "মাসিক কারেন্ট অ্যাফেয়ার্স — ডিসেম্বর ২০২৬",
       "top": [
@@ -6538,6 +6562,30 @@
               "language": "bn",
               "publishedAt": "2026-12-14T04:36:34Z",
               "date": "2026-12-14"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/world/india/pfi57u0ah6",
+              "en": "Original Bangla headline: পশ্চিমবঙ্গে কয়লার খনিতে বিস্ফোরণে নিহত ১, আটকে আছেন আরও ৪৯ শ্রমিক",
+              "bn": "পশ্চিমবঙ্গে কয়লার খনিতে বিস্ফোরণে নিহত ১, আটকে আছেন আরও ৪৯ শ্রমিক",
+              "d_en": "Original Bengali-source description: পশ্চিমবঙ্গের মুখ্যমন্ত্রী শুভেন্দু অধিকারী দ্রুত উদ্ধার অভিযান চালানোর নির্দেশ দিয়েছেন। তিনি উদ্ধারকাজের অগ্রগতির ওপর নজর রাখছেন।",
+              "d_bn": "পশ্চিমবঙ্গের মুখ্যমন্ত্রী শুভেন্দু অধিকারী দ্রুত উদ্ধার অভিযান চালানোর নির্দেশ দিয়েছেন। তিনি উদ্ধারকাজের অগ্রগতির ওপর নজর রাখছেন।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T07:30:17Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/fun/oj3jer3r8a",
+              "en": "Original Bangla headline: শীতকাল গরম রাখার প্রেসক্রিপশন",
+              "bn": "শীতকাল গরম রাখার প্রেসক্রিপশন",
+              "d_en": "Original Bengali-source description: শীতকাল গরম রাখার প্রেসক্রিপশন",
+              "d_bn": "শীতকাল গরম রাখার প্রেসক্রিপশন",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T07:30:00Z",
+              "date": "2026-12-14"
             }
           ]
         },
@@ -7263,7 +7311,7 @@
     {
       "date": "2026",
       "source": "researched-archive",
-      "updatedAt": "2026-12-14T07:39:09Z",
+      "updatedAt": "2026-12-14T07:42:21Z",
       "title_en": "Yearly Current Affairs — 2026",
       "title_bn": "বার্ষিক কারেন্ট অ্যাফেয়ার্স — ২০২৬",
       "top": [
@@ -8632,6 +8680,30 @@
               "feed": "rss",
               "language": "bn",
               "publishedAt": "2026-12-14T04:36:34Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/world/india/pfi57u0ah6",
+              "en": "Original Bangla headline: পশ্চিমবঙ্গে কয়লার খনিতে বিস্ফোরণে নিহত ১, আটকে আছেন আরও ৪৯ শ্রমিক",
+              "bn": "পশ্চিমবঙ্গে কয়লার খনিতে বিস্ফোরণে নিহত ১, আটকে আছেন আরও ৪৯ শ্রমিক",
+              "d_en": "Original Bengali-source description: পশ্চিমবঙ্গের মুখ্যমন্ত্রী শুভেন্দু অধিকারী দ্রুত উদ্ধার অভিযান চালানোর নির্দেশ দিয়েছেন। তিনি উদ্ধারকাজের অগ্রগতির ওপর নজর রাখছেন।",
+              "d_bn": "পশ্চিমবঙ্গের মুখ্যমন্ত্রী শুভেন্দু অধিকারী দ্রুত উদ্ধার অভিযান চালানোর নির্দেশ দিয়েছেন। তিনি উদ্ধারকাজের অগ্রগতির ওপর নজর রাখছেন।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T07:30:17Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/fun/oj3jer3r8a",
+              "en": "Original Bangla headline: শীতকাল গরম রাখার প্রেসক্রিপশন",
+              "bn": "শীতকাল গরম রাখার প্রেসক্রিপশন",
+              "d_en": "Original Bengali-source description: শীতকাল গরম রাখার প্রেসক্রিপশন",
+              "d_bn": "শীতকাল গরম রাখার প্রেসক্রিপশন",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T07:30:00Z",
               "date": "2026-12-14"
             }
           ]
@@ -10883,7 +10955,7 @@
   "digest": [
     {
       "date": "2026-12-14",
-      "updatedAt": "2026-12-14T07:39:09Z",
+      "updatedAt": "2026-12-14T07:42:21Z",
       "title_en": "Newspaper digest — 14 December 2026",
       "title_bn": "সংবাদপত্রের সারসংক্ষেপ — ১৪ ডিসেম্বর ২০২৬",
       "topics": [
@@ -12021,6 +12093,28 @@
           "url": "https://www.jagonews24.com/campus/news/1190092",
           "date": "2026-12-14",
           "publishedAt": "2026-12-14T04:36:34Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: পশ্চিমবঙ্গে কয়লার খনিতে বিস্ফোরণে নিহত ১, আটকে আছেন আরও ৪৯ শ্রমিক",
+          "title_bn": "পশ্চিমবঙ্গে কয়লার খনিতে বিস্ফোরণে নিহত ১, আটকে আছেন আরও ৪৯ শ্রমিক",
+          "sum_bn": "পশ্চিমবঙ্গের মুখ্যমন্ত্রী শুভেন্দু অধিকারী দ্রুত উদ্ধার অভিযান চালানোর নির্দেশ দিয়েছেন। তিনি উদ্ধারকাজের অগ্রগতির ওপর নজর রাখছেন।",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/world/india/pfi57u0ah6",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T07:30:17Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: শীতকাল গরম রাখার প্রেসক্রিপশন",
+          "title_bn": "শীতকাল গরম রাখার প্রেসক্রিপশন",
+          "sum_bn": "শীতকাল গরম রাখার প্রেসক্রিপশন",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/fun/oj3jer3r8a",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T07:30:00Z",
           "feed": "rss"
         }
       ],
@@ -16866,7 +16960,7 @@
       "items": [
         {
           "id": "teletalk-dcfeni-2027-01-17",
-          "org_bn": "DC Office Feni",
+          "org_bn": "জেলা প্রশাসকের কার্যালয়, ফেনী",
           "org_en": "DC Office Feni",
           "cat": "other",
           "start": "2026-12-08",
@@ -16879,7 +16973,7 @@
         },
         {
           "id": "teletalk-dphe-2027-01-12",
-          "org_bn": "Department of Public Health Engineering",
+          "org_bn": "জনস্বাস্থ্য প্রকৌশল অধিদপ্তর",
           "org_en": "Department of Public Health Engineering",
           "cat": "other",
           "start": "2026-12-13",
@@ -16892,7 +16986,7 @@
         },
         {
           "id": "teletalk-dcnarail-2027-01-08",
-          "org_bn": "Office of the Deputy Commissioner, Narail",
+          "org_bn": "জেলা প্রশাসকের কার্যালয়, নড়াইল",
           "org_en": "Office of the Deputy Commissioner, Narail",
           "cat": "other",
           "start": "2026-12-09",
@@ -16905,7 +16999,7 @@
         },
         {
           "id": "teletalk-digctg-2027-01-08",
-          "org_bn": "Office of the Range Deputy Inspector General (DIG)",
+          "org_bn": "রেঞ্জ ডিআইজি কার্যালয়, চট্টগ্রাম",
           "org_en": "Office of the Range Deputy Inspector General (DIG)",
           "cat": "other",
           "start": "2026-12-09",
@@ -16918,7 +17012,7 @@
         },
         {
           "id": "teletalk-baccp-2027-01-08",
-          "org_bn": "Secretary Ministry of Defence",
+          "org_bn": "প্রতিরক্ষা মন্ত্রণালয় / BACCP",
           "org_en": "Secretary Ministry of Defence",
           "cat": "other",
           "start": "2026-12-09",
@@ -16931,8 +17025,8 @@
         },
         {
           "id": "teletalk-rrfrangpur-2027-01-07",
-          "org_bn": "ffice of the Commandant (Additional DIG) RRF,RANGPUR",
-          "org_en": "ffice of the Commandant (Additional DIG) RRF,RANGPUR",
+          "org_bn": "রেঞ্জ রিজার্ভ ফোর্স, রংপুর",
+          "org_en": "Office of the Commandant (Additional DIG) RRF,RANGPUR",
           "cat": "other",
           "start": "2026-12-09",
           "end": "2027-01-07",
@@ -16944,7 +17038,7 @@
         },
         {
           "id": "teletalk-dckc-2027-01-02",
-          "org_bn": "DC Office, khagrachhari",
+          "org_bn": "জেলা প্রশাসকের কার্যালয়, খাগড়াছড়ি",
           "org_en": "DC Office, khagrachhari",
           "cat": "other",
           "start": "2026-12-13",
@@ -16957,7 +17051,7 @@
         },
         {
           "id": "teletalk-dcjashore-2026-12-31",
-          "org_bn": "DC Office Jashore",
+          "org_bn": "জেলা প্রশাসকের কার্যালয়, যশোর",
           "org_en": "DC Office Jashore",
           "cat": "other",
           "start": "2026-12-02",
@@ -16970,7 +17064,7 @@
         },
         {
           "id": "teletalk-dcrajshahi-2026-12-31",
-          "org_bn": "DC Office Rajshahi",
+          "org_bn": "জেলা প্রশাসকের কার্যালয়, রাজশাহী",
           "org_en": "DC Office Rajshahi",
           "cat": "other",
           "start": "2026-12-08",
@@ -16983,7 +17077,7 @@
         },
         {
           "id": "teletalk-acc-2026-12-31",
-          "org_bn": "Anti-Corruption Commission",
+          "org_bn": "দুর্নীতি দমন কমিশন",
           "org_en": "Anti-Corruption Commission",
           "cat": "other",
           "start": "2026-12-09",
@@ -16996,7 +17090,7 @@
         },
         {
           "id": "teletalk-hed-2026-12-31",
-          "org_bn": "Health Engineering Department",
+          "org_bn": "স্বাস্থ্য প্রকৌশল অধিদপ্তর",
           "org_en": "Health Engineering Department",
           "cat": "other",
           "start": "2026-12-10",
@@ -17009,7 +17103,7 @@
         },
         {
           "id": "teletalk-dme-2026-12-31",
-          "org_bn": "Directorate of Madrasha Education",
+          "org_bn": "মাদ্রাসা শিক্ষা অধিদপ্তর",
           "org_en": "Directorate of Madrasha Education",
           "cat": "other",
           "start": "2026-12-10",
@@ -17022,7 +17116,7 @@
         },
         {
           "id": "teletalk-pmgcc-2026-12-30",
-          "org_bn": "Office of the Postmaster General, Central Circle",
+          "org_bn": "ডাক বিভাগের কেন্দ্রীয় সার্কেল",
           "org_en": "Office of the Postmaster General, Central Circle",
           "cat": "other",
           "start": "2026-11-30",
@@ -17035,7 +17129,7 @@
         },
         {
           "id": "teletalk-tax8-2026-12-30",
-          "org_bn": "Office of The Commissioner of Taxes Taxes Zone-8, Dhaka",
+          "org_bn": "কর অঞ্চল-৮, ঢাকা",
           "org_en": "Office of The Commissioner of Taxes Taxes Zone-8, Dhaka",
           "cat": "other",
           "start": "2026-12-10",
@@ -17048,7 +17142,7 @@
         },
         {
           "id": "teletalk-sylvat-2026-12-28",
-          "org_bn": "Customs, Excise & VAT Commissionerate, Sylhet",
+          "org_bn": "কাস্টমস, এক্সাইজ ও ভ্যাট কমিশনারেট, সিলেট",
           "org_en": "Customs, Excise & VAT Commissionerate, Sylhet",
           "cat": "other",
           "start": "2026-12-06",
@@ -17061,7 +17155,7 @@
         },
         {
           "id": "teletalk-cssylhet-2026-12-25",
-          "org_bn": "Civil Surgeon's Office, Sylhet",
+          "org_bn": "সিভিল সার্জনের কার্যালয়, সিলেট",
           "org_en": "Civil Surgeon's Office, Sylhet",
           "cat": "other",
           "start": "2026-11-26",
@@ -17074,7 +17168,7 @@
         },
         {
           "id": "teletalk-bepza-2026-12-24",
-          "org_bn": "Bangladesh Export Processing Zones Authority",
+          "org_bn": "বাংলাদেশ রপ্তানি প্রক্রিয়াকরণ এলাকা কর্তৃপক্ষ",
           "org_en": "Bangladesh Export Processing Zones Authority",
           "cat": "other",
           "start": "2026-11-24",
@@ -17087,7 +17181,7 @@
         },
         {
           "id": "teletalk-biwtc-2026-12-24",
-          "org_bn": "Bangladesh Inland Water Transport Corporation",
+          "org_bn": "বাংলাদেশ অভ্যন্তরীণ নৌপরিবহন করপোরেশন",
           "org_en": "Bangladesh Inland Water Transport Corporation",
           "cat": "other",
           "start": "2026-11-25",
@@ -17100,7 +17194,7 @@
         },
         {
           "id": "teletalk-divcombsl-2026-12-24",
-          "org_bn": "Office Of The Divisional Commissioner, Barishal",
+          "org_bn": "বিভাগীয় কমিশনারের কার্যালয়, বরিশাল",
           "org_en": "Office Of The Divisional Commissioner, Barishal",
           "cat": "other",
           "start": "2026-11-25",
@@ -17113,7 +17207,7 @@
         },
         {
           "id": "teletalk-biam-2026-12-24",
-          "org_bn": "Bangladesh Institute of Administration and Management (BIAM) Foundation",
+          "org_bn": "বাংলাদেশ ইনস্টিটিউট অব অ্যাডমিনিস্ট্রেশন অ্যান্ড ম্যানেজমেন্ট ফাউন্ডেশন",
           "org_en": "Bangladesh Institute of Administration and Management (BIAM) Foundation",
           "cat": "other",
           "start": "2026-12-01",
@@ -17126,7 +17220,7 @@
         },
         {
           "id": "teletalk-tax23-2026-12-23",
-          "org_bn": "Office of The Commissioner of Taxes Taxes Zone-23, Dhaka",
+          "org_bn": "কর অঞ্চল-২৩, ঢাকা",
           "org_en": "Office of The Commissioner of Taxes Taxes Zone-23, Dhaka",
           "cat": "other",
           "start": "2026-12-02",
@@ -17139,7 +17233,7 @@
         },
         {
           "id": "teletalk-ndr-2026-12-23",
-          "org_bn": "Prime Minister's Office",
+          "org_bn": "প্রধানমন্ত্রীর কার্যালয়",
           "org_en": "Prime Minister's Office",
           "cat": "other",
           "start": "2026-12-03",
@@ -17152,7 +17246,7 @@
         },
         {
           "id": "teletalk-syltax-2026-12-22",
-          "org_bn": "Office of the Commissioner of Taxes Taxes Zone - Sylhet",
+          "org_bn": "কর অঞ্চল, সিলেট",
           "org_en": "Office of the Commissioner of Taxes Taxes Zone - Sylhet",
           "cat": "other",
           "start": "2026-12-02",
@@ -17165,7 +17259,7 @@
         },
         {
           "id": "teletalk-ccb-2026-12-21",
-          "org_bn": "Bangladesh Competition Commission",
+          "org_bn": "বাংলাদেশ প্রতিযোগিতা কমিশন",
           "org_en": "Bangladesh Competition Commission",
           "cat": "other",
           "start": "2026-11-22",
@@ -17178,7 +17272,7 @@
         },
         {
           "id": "teletalk-tax10-2026-12-21",
-          "org_bn": "Office of The Commissioner of Taxes Taxes Zone-10, Dhaka",
+          "org_bn": "কর অঞ্চল-১০, ঢাকা",
           "org_en": "Office of The Commissioner of Taxes Taxes Zone-10, Dhaka",
           "cat": "other",
           "start": "2026-11-26",
@@ -17191,7 +17285,7 @@
         },
         {
           "id": "teletalk-tax24-2026-12-21",
-          "org_bn": "Office of The Commissioner of Taxes Taxes Zone-24, Dhaka",
+          "org_bn": "কর অঞ্চল-২৪, ঢাকা",
           "org_en": "Office of The Commissioner of Taxes Taxes Zone-24, Dhaka",
           "cat": "other",
           "start": "2026-12-01",
@@ -17204,7 +17298,7 @@
         },
         {
           "id": "teletalk-dgi-2026-12-21",
-          "org_bn": "Office of The Director General Directorate of Inspection (Taxes), Dhaka",
+          "org_bn": "কর নিরীক্ষা অধিদপ্তর, ঢাকা",
           "org_en": "Office of The Director General Directorate of Inspection (Taxes), Dhaka",
           "cat": "other",
           "start": "2026-12-01",
@@ -17217,7 +17311,7 @@
         },
         {
           "id": "teletalk-tax9-2026-12-20",
-          "org_bn": "Office of The Commissioner of Taxes Taxes Zone-9, Dhaka",
+          "org_bn": "কর অঞ্চল-৯, ঢাকা",
           "org_en": "Office of The Commissioner of Taxes Taxes Zone-9, Dhaka",
           "cat": "other",
           "start": "2026-11-30",
@@ -17230,7 +17324,7 @@
         },
         {
           "id": "teletalk-msw-2026-12-20",
-          "org_bn": "Ministry of Social Welfare",
+          "org_bn": "সমাজকল্যাণ মন্ত্রণালয়",
           "org_en": "Ministry of Social Welfare",
           "cat": "other",
           "start": "2026-11-30",
@@ -17243,7 +17337,7 @@
         },
         {
           "id": "teletalk-katax-2026-12-20",
-          "org_bn": "Office of the Commissioner of Taxes Taxes appeal Zone, Khulna",
+          "org_bn": "কর আপিল অঞ্চল, খুলনা",
           "org_en": "Office of the Commissioner of Taxes Taxes appeal Zone, Khulna",
           "cat": "other",
           "start": "2026-11-30",
@@ -17256,7 +17350,7 @@
         },
         {
           "id": "teletalk-rda-2026-12-20",
-          "org_bn": "Rural Development Academy, Bogura",
+          "org_bn": "পল্লী উন্নয়ন একাডেমি, বগুড়া",
           "org_en": "Rural Development Academy, Bogura",
           "cat": "other",
           "start": "2026-12-01",
@@ -17269,7 +17363,7 @@
         },
         {
           "id": "teletalk-bpc-2026-12-19",
-          "org_bn": "Bangladesh Petroleum Corporation",
+          "org_bn": "বাংলাদেশ পেট্রোলিয়াম করপোরেশন",
           "org_en": "Bangladesh Petroleum Corporation",
           "cat": "other",
           "start": "2026-11-19",
@@ -17295,7 +17389,7 @@
         },
         {
           "id": "teletalk-dscc-2026-12-15",
-          "org_bn": "Dhaka South City Corporation",
+          "org_bn": "ঢাকা দক্ষিণ সিটি করপোরেশন",
           "org_en": "Dhaka South City Corporation",
           "cat": "other",
           "start": "2026-11-24",
@@ -17308,7 +17402,7 @@
         },
         {
           "id": "teletalk-dcsirajganj-2026-12-15",
-          "org_bn": "DC Office Sirajganj",
+          "org_bn": "জেলা প্রশাসকের কার্যালয়, সিরাজগঞ্জ",
           "org_en": "DC Office Sirajganj",
           "cat": "other",
           "start": "2026-11-25",
@@ -17321,7 +17415,7 @@
         },
         {
           "id": "teletalk-dcctg-2026-12-15",
-          "org_bn": "DC Office Chattogram",
+          "org_bn": "জেলা প্রশাসকের কার্যালয়, চট্টগ্রাম",
           "org_en": "DC Office Chattogram",
           "cat": "other",
           "start": "2026-12-01",
@@ -17334,7 +17428,7 @@
         },
         {
           "id": "teletalk-tax15-2026-12-14",
-          "org_bn": "Office of The Commissioner of Taxes Taxes Zone-15, Dhaka",
+          "org_bn": "কর অঞ্চল-১৫, ঢাকা",
           "org_en": "Office of The Commissioner of Taxes Taxes Zone-15, Dhaka",
           "cat": "other",
           "start": "2026-11-24",
@@ -17347,7 +17441,7 @@
         },
         {
           "id": "teletalk-dcjashore-2026-12-17",
-          "org_bn": "DC Office Jashore",
+          "org_bn": "জেলা প্রশাসকের কার্যালয়, যশোর",
           "org_en": "DC Office Jashore",
           "cat": "other",
           "start": "2026-11-18",
