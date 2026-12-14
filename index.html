@@ -416,8 +416,8 @@ async function refresh(){
       ?'One-time setup: paste your Cloudflare Refresh Worker URL. You can find the setup guide in the website repository at worker/README.md. Leave blank to only reload published data.'
       :'একবারের সেটআপ: Cloudflare Refresh Worker URL পেস্ট করুন। সেটআপ গাইড Repository-এর worker/README.md ফাইলে আছে। ফাঁকা রাখলে শুধু প্রকাশিত তথ্য Reload হবে।','');
     if(entered&&entered.trim()){
-      entered=entered.trim().replace(/\\/$/,'');
-      if(!/^https:\/\/[a-z0-9-]+(?:\\.[a-z0-9-]+)*\\.workers\\.dev$/i.test(entered)){
+      entered=entered.trim().replace(/\/$/,'');
+      if(!/^https:\/\/[a-z0-9-]+(?:\.[a-z0-9-]+)*\.workers\.dev$/i.test(entered)){
         toast(L==='en'?'That does not look like a valid Cloudflare workers.dev URL.':'এটি সঠিক Cloudflare workers.dev URL মনে হচ্ছে না।');
         return;
       }
