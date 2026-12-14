@@ -83,6 +83,8 @@ EXAM_EXCLUDE = [
     "raid", "expired milk", "accident", "traffic", "cricket match",
     "celebrity", "entertainment", "weather today",
     "দুর্ঘটনা", "আগুন", "হত্যা", "ছিনতাই", "সংঘর্ষ", "অভিযান",
+    "armed attack", "killed in", "shot dead", "at least", "stocks rise",
+    "goes from", "ruthless autocrat", "call out putin",
     "গ্রেপ্তার", "আটক", "মারা গেছেন", "দাফন", "বিনোদন", "অভিনেতা",
 ]
 def exam_relevance(title: str, description: str = "") -> bool:
