@@ -28,13 +28,8 @@ YEAR_ID = TODAY.strftime("%Y")
 FEEDS = [
     ("The Daily Star", "https://www.thedailystar.net/frontpage/rss.xml", "en"),
     ("bdnews24", "https://prod-qt-images.s3.amazonaws.com/production/bdnews24-english/feed.xml", "en"),
-    ("Dhaka Tribune", "https://www.dhakatribune.com/rss/home", "en"),
     ("The Business Standard", "https://www.tbsnews.net/top-news/rss.xml", "en"),
-    ("The Financial Express", "https://thefinancialexpress.com.bd/feed", "en"),
-    ("New Age", "https://www.newagebd.net/feed", "en"),
     ("Prothom Alo", "https://www.prothomalo.com/feed/", "bn"),
-    ("Samakal", "https://samakal.com/feed", "bn"),
-    ("Dhaka Post", "https://www.dhakapost.com/feed", "bn"),
     ("Jago News 24", "https://www.jagonews24.com/rss/rss.xml", "bn"),
     ("BBC World", "https://feeds.bbci.co.uk/news/world/rss.xml", "en"),
     ("UN News", "https://news.un.org/feed/subscribe/en/news/all/rss.xml", "en"),
