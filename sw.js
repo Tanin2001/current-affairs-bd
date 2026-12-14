@@ -1,5 +1,5 @@
-const CACHE_NAME = "current-affairs-bd-v7";
-const CORE = ["./", "./index.html", "./manifest.webmanifest", "./icon.svg"];
+const CACHE_NAME = "current-affairs-bd-v8";
+const CORE = ["./", "./index.html", "./archive.html", "./data/archive.json", "./manifest.webmanifest", "./icon.svg"];
 const STORE_URL = new URL("./data/store.json", self.registration.scope).href;
 
 self.addEventListener("install", event => {
@@ -53,11 +53,11 @@ self.addEventListener("fetch", event => {
       fetch(request, { cache: "no-cache" }).then(async response => {
         if (response.ok) {
           const cache = await caches.open(CACHE_NAME);
-          await cache.put("./index.html", response.clone());
+          await cache.put(request, response.clone());
         }
         return response;
       }).catch(async () =>
-        (await caches.match("./index.html")) ||
+        (await caches.match(request)) ||\n        (await caches.match("./index.html")) ||
         (await caches.match("./")) ||
         Response.error()
       )
