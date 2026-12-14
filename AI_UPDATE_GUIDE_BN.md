@@ -73,3 +73,10 @@ Prefer primary/official sources, BSS, UNB, Dhaka Tribune, The Daily Star, bdnews
 
 ## Important architecture
 This is a static GitHub Pages website. News content is read from `data/store.json`. The browser's Admin backup/import stores imported records only on that device; the shared copy changes only when an assistant commits the JSON file to GitHub. The website has no background AI, paid API, or secret runtime dependency.
+
+
+## Claude থেকে এই repository-তে write access
+Claude-এর সাধারণ GitHub “Add from GitHub” connector repository-র file পড়ার জন্য। সরাসরি commit/push করতে Claude Code on the web বা GitHub write permission-সহ Claude Code session ব্যবহার করতে হবে। Official setup: https://code.claude.com/docs/en/claude-code-on-the-web এবং https://support.claude.com/en/articles/10167454-use-the-github-integration । Claude-এর account থেকে repository-তে access authorize করতে হবে; ChatGPT-এর connection Claude-কে automatic permission দেয় না.
+
+## পুরোনো Claude Artifact data migration
+HTML export-এ পুরোনো database records থাকে না। পুরোনো Artifact-এ bottom navigation → More → Admin → Backup & Import → Export to box ব্যবহার করে JSON export করুন (Claude-এর top-level three-dot menu নয়)। JSON ChatGPT-কে দিলে সেটি data/store.json-এ merge করা যাবে। বিস্তারিত: DATA_RESTORE_GUIDE_BN.md.
