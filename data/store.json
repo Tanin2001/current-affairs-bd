@@ -1,30 +1,30 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T11:05:22Z",
+  "updatedAt": "2026-12-14T11:47:18Z",
   "note": "The 2026 public archive is reconstructed from Bangladesh Parliament Library e-Clipping: 356 linked headlines across 12 months and daily entries for 22 clipping dates, plus 6 researched key-date snapshots. Monthly archives use a phone-friendly selection of up to 30 linked clippings per month; this is not a full-text export of every original Claude Artifact record or every newspaper clipping. The live collector imports publisher RSS headlines and checks the official Teletalk jobs page every 30 minutes.",
   "editions": [
     {
       "date": "2026-12-14",
       "source": "researched",
-      "updatedAt": "2026-12-14T11:05:14Z",
+      "updatedAt": "2026-12-14T11:47:07Z",
       "title_en": "Daily Current Affairs — 14 December 2026",
       "title_bn": "দৈনিক কারেন্ট অ্যাফেয়ার্স — ১৪ ডিসেম্বর ২০২৬",
       "top": [
         {
-          "en": "Original Bangla headline: শহীদ বুদ্ধিজীবী দিবসে সুপ্রিম কোর্ট আইনজীবী সমিতির শ্রদ্ধা নিবেদন",
-          "bn": "শহীদ বুদ্ধিজীবী দিবসে সুপ্রিম কোর্ট আইনজীবী সমিতির শ্রদ্ধা নিবেদন"
+          "en": "Original Bangla headline: ইউপি নির্বাচনে বাবার প্রতিদ্বন্দ্বী ছেলে",
+          "bn": "ইউপি নির্বাচনে বাবার প্রতিদ্বন্দ্বী ছেলে"
         },
         {
-          "en": "Original Bangla headline: ফুলবাড়ীতে মাদকবিরোধী অভিযানে দুই নারীসহ গ্রেফতার ৪",
-          "bn": "ফুলবাড়ীতে মাদকবিরোধী অভিযানে দুই নারীসহ গ্রেফতার ৪"
+          "en": "Original Bangla headline: কোহিনূর কেমিক্যাল কোম্পানির বিশেষ সাধারণ সভা",
+          "bn": "কোহিনূর কেমিক্যাল কোম্পানির বিশেষ সাধারণ সভা"
         },
         {
-          "en": "Original Bangla headline: আর নয় ছাড়, বিদেশি ক্রিকেটারদের জন্য কঠোর নিয়ম করতে যাচ্ছে আইপিএল!",
-          "bn": "আর নয় ছাড়, বিদেশি ক্রিকেটারদের জন্য কঠোর নিয়ম করতে যাচ্ছে আইপিএল!"
+          "en": "Original Bangla headline: জাবিতে মাদরাসা শিক্ষার্থীদের প্রতি বৈষম্যের প্রতিবাদে মানববন্ধন",
+          "bn": "জাবিতে মাদরাসা শিক্ষার্থীদের প্রতি বৈষম্যের প্রতিবাদে মানববন্ধন"
         },
         {
-          "en": "Original Bangla headline: দিনমজুরের টাকায় পথচারীদের জন্য ১১ যাত্রীছাউনি",
-          "bn": "দিনমজুরের টাকায় পথচারীদের জন্য ১১ যাত্রীছাউনি"
+          "en": "Original Bangla headline: ইব্রাহিমের কাছে ক্ষমা চাইলেন আলিয়া? ভাইরাল পোস্ট ঘিরে বিতর্ক",
+          "bn": "ইব্রাহিমের কাছে ক্ষমা চাইলেন আলিয়া? ভাইরাল পোস্ট ঘিরে বিতর্ক"
         }
       ],
       "sections": [
@@ -2595,6 +2595,294 @@
               "language": "bn",
               "publishedAt": "2026-12-14T11:03:36Z",
               "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1190266",
+              "en": "Original Bangla headline: ইউপি নির্বাচনে বাবার প্রতিদ্বন্দ্বী ছেলে",
+              "bn": "ইউপি নির্বাচনে বাবার প্রতিদ্বন্দ্বী ছেলে",
+              "d_en": "Original Bengali-source description: আসন্ন ইউনিয়ন পরিষদ নির্বাচনকে সামনে রেখে নড়াইল সদর উপজেলার ১৩টি ইউনিয়নে বিএনপির সম্ভাব্য প্রার্থীদের কাছে দলীয় মনোনয়ন ফরম বিক্রি...",
+              "d_bn": "আসন্ন ইউনিয়ন পরিষদ নির্বাচনকে সামনে রেখে নড়াইল সদর উপজেলার ১৩টি ইউনিয়নে বিএনপির সম্ভাব্য প্রার্থীদের কাছে দলীয় মনোনয়ন ফরম বিক্রি...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:46:44Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/economy/news/1190265",
+              "en": "Original Bangla headline: কোহিনূর কেমিক্যাল কোম্পানির বিশেষ সাধারণ সভা",
+              "bn": "কোহিনূর কেমিক্যাল কোম্পানির বিশেষ সাধারণ সভা",
+              "d_en": "Original Bengali-source description: দেশের স্বনামধন্য প্রসাধনী প্রস্তুতকারক ও বিপণনকারী প্রতিষ্ঠান কোহিনূর কেমিক্যাল কোম্পানি (বাংলাদেশ) পিএলসির বিশেষ সাধারণ সভা অনুষ্ঠিত হয়েছে...",
+              "d_bn": "দেশের স্বনামধন্য প্রসাধনী প্রস্তুতকারক ও বিপণনকারী প্রতিষ্ঠান কোহিনূর কেমিক্যাল কোম্পানি (বাংলাদেশ) পিএলসির বিশেষ সাধারণ সভা অনুষ্ঠিত হয়েছে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:44:02Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/entertainment/news/1190263",
+              "en": "Original Bangla headline: ইব্রাহিমের কাছে ক্ষমা চাইলেন আলিয়া? ভাইরাল পোস্ট ঘিরে বিতর্ক",
+              "bn": "ইব্রাহিমের কাছে ক্ষমা চাইলেন আলিয়া? ভাইরাল পোস্ট ঘিরে বিতর্ক",
+              "d_en": "Original Bengali-source description: বলিউড অভিনেত্রী আলিয়া ভাটকে ঘিরে নতুন করে বিতর্ক তৈরি হয়েছে। অভিনেতা ইব্রাহিম আলি খানকে নিয়ে পুরোনো একটি ভিডিও প্রকাশ্যে আসার.....",
+              "d_bn": "বলিউড অভিনেত্রী আলিয়া ভাটকে ঘিরে নতুন করে বিতর্ক তৈরি হয়েছে। অভিনেতা ইব্রাহিম আলি খানকে নিয়ে পুরোনো একটি ভিডিও প্রকাশ্যে আসার.....",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:41:18Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/international/news/1190262",
+              "en": "Original Bangla headline: পথকুকুরকে ধরে নিয়ে হত্যা, ফ্রিজে মিললো রান্না করা মাংস",
+              "bn": "পথকুকুরকে ধরে নিয়ে হত্যা, ফ্রিজে মিললো রান্না করা মাংস",
+              "d_en": "Original Bengali-source description: শনিবার (১২ ডিসেম্বর) রাতে দিল্লির উত্তম নগরের মহারানি এনক্লেভ এলাকায় এ ঘটনা সামনে আসে...",
+              "d_bn": "শনিবার (১২ ডিসেম্বর) রাতে দিল্লির উত্তম নগরের মহারানি এনক্লেভ এলাকায় এ ঘটনা সামনে আসে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:41:09Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/law-courts/news/1190261",
+              "en": "Original Bangla headline: বিএনপিতে ফিরবেন কি না প্রশ্নে ‘কিলাইতে যাব’ বললেন শাহজাহান ওমর",
+              "bn": "বিএনপিতে ফিরবেন কি না প্রশ্নে ‘কিলাইতে যাব’ বললেন শাহজাহান ওমর",
+              "d_en": "Original Bengali-source description: বিএনপিতে আবার যোগ দেবেন কি না, এমন প্রশ্ন শুনে ক্ষুব্ধ প্রতিক্রিয়া দেখিয়েছেন সাবেক সংসদ সদস্য ব্যারিস্টার শাহজাহান ওমর। আদালত চত্বর থেকে হাজতখানায় নেওয়ার পথে এক ব্যক্তির প্রশ্নের জবাবে হাত মুষ্টিবদ্ধ",
+              "d_bn": "বিএনপিতে আবার যোগ দেবেন কি না, এমন প্রশ্ন শুনে ক্ষুব্ধ প্রতিক্রিয়া দেখিয়েছেন সাবেক সংসদ সদস্য ব্যারিস্টার শাহজাহান ওমর। আদালত চত্বর থেকে হাজতখানায় নেওয়ার পথে এক ব্যক্তির প্রশ্নের জবাবে হাত মুষ্টিবদ্ধ",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:39:23Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1190260",
+              "en": "Original Bangla headline: ঘুস নিয়ে প্রশ্ন করায় সাংবাদিককে লাথি মারার হুমকি দিলেন এসআই",
+              "bn": "ঘুস নিয়ে প্রশ্ন করায় সাংবাদিককে লাথি মারার হুমকি দিলেন এসআই",
+              "d_en": "Original Bengali-source description: ঘুসের টাকা নিয়ে প্রশ্ন করায় ব্রাহ্মণবাড়িয়ায় মহসিন পারভেজ নামে এক সাংবাদিককে লাথি মেরে কপাল ছিঁড়ে ফেলার হুমকি দিলেন পুলিশের এক উপপরিদর্শক...",
+              "d_bn": "ঘুসের টাকা নিয়ে প্রশ্ন করায় ব্রাহ্মণবাড়িয়ায় মহসিন পারভেজ নামে এক সাংবাদিককে লাথি মেরে কপাল ছিঁড়ে ফেলার হুমকি দিলেন পুলিশের এক উপপরিদর্শক...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:36:50Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/international/news/1190259",
+              "en": "Original Bangla headline: ভারতের কয়লাখনিতে বিস্ফোরণে নিহত ২, ভূগর্ভে আটকা আরও ৪৮ শ্রমিক",
+              "bn": "ভারতের কয়লাখনিতে বিস্ফোরণে নিহত ২, ভূগর্ভে আটকা আরও ৪৮ শ্রমিক",
+              "d_en": "Original Bengali-source description: ভারতের পশ্চিমবঙ্গের চিনাকুড়ি কয়লাখনিতে বিস্ফোরণে দুজন নিহত হয়েছেন। এ ঘটনায় ভূগর্ভে আটকা পড়েছেন ৪৮ জন শ্রমিক। তাদের উদ্ধারে অভিযান চলছে...",
+              "d_bn": "ভারতের পশ্চিমবঙ্গের চিনাকুড়ি কয়লাখনিতে বিস্ফোরণে দুজন নিহত হয়েছেন। এ ঘটনায় ভূগর্ভে আটকা পড়েছেন ৪৮ জন শ্রমিক। তাদের উদ্ধারে অভিযান চলছে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:34:39Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/ujgcrm1lg0",
+              "en": "Original Bangla headline: টানা তৃতীয়বার সেরা ব্র্যান্ডের স্বীকৃতি পেল আকিজ বোর্ড",
+              "bn": "টানা তৃতীয়বার সেরা ব্র্যান্ডের স্বীকৃতি পেল আকিজ বোর্ড",
+              "d_en": "Original Bengali-source description: টানা তৃতীয়বার সেরা ব্র্যান্ডের স্বীকৃতি পেল আকিজ বোর্ড",
+              "d_bn": "টানা তৃতীয়বার সেরা ব্র্যান্ডের স্বীকৃতি পেল আকিজ বোর্ড",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:31:40Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/economy/news/1190256",
+              "en": "Original Bangla headline: কোহিনূর কেমিক্যালের ৩৯তম বার্ষিক সাধারণ সভা",
+              "bn": "কোহিনূর কেমিক্যালের ৩৯তম বার্ষিক সাধারণ সভা",
+              "d_en": "Original Bengali-source description: দেশের স্বনামধন্য প্রসাধনী প্রস্তুতকারক ও বিপণনকারী প্রতিষ্ঠান কোহিনূর কেমিক্যাল কোম্পানি পিএলসির ৩৯তম বার্ষিক সাধারণ সভা সম্পন্ন হয়েছে। সোমবার (১৪ ডিসেম্বর) বিকেল ৩টা ১৫ মিনিটে ডিজিটাল প্ল্যাটফর্মে এই...",
+              "d_bn": "দেশের স্বনামধন্য প্রসাধনী প্রস্তুতকারক ও বিপণনকারী প্রতিষ্ঠান কোহিনূর কেমিক্যাল কোম্পানি পিএলসির ৩৯তম বার্ষিক সাধারণ সভা সম্পন্ন হয়েছে। সোমবার (১৪ ডিসেম্বর) বিকেল ৩টা ১৫ মিনিটে ডিজিটাল প্ল্যাটফর্মে এই...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:28:22Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/amksjebnv5",
+              "en": "Original Bangla headline: প্রথম শ্রেণিতে ভর্তির লটারি আগামীকাল অন্য শ্রেণিতে পরীক্ষায় ভর্তি",
+              "bn": "প্রথম শ্রেণিতে ভর্তির লটারি আগামীকাল অন্য শ্রেণিতে পরীক্ষায় ভর্তি",
+              "d_en": "Original Bengali-source description: প্রথম শ্রেণিতে লটারিতে ভর্তি। তবে বিদ্যালয়ের অন্যান্য সব শ্রেণিতে ভর্তি পরীক্ষার মাধ্যমে শিক্ষার্থী ভর্তি করা হবে।",
+              "d_bn": "প্রথম শ্রেণিতে লটারিতে ভর্তি। তবে বিদ্যালয়ের অন্যান্য সব শ্রেণিতে ভর্তি পরীক্ষার মাধ্যমে শিক্ষার্থী ভর্তি করা হবে।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:27:09Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1190254",
+              "en": "Original Bangla headline: সড়ক দুর্ঘটনায় শুধু চালককে দায়ী নয়, দরকার পুরো ব্যবস্থার উন্নয়ন",
+              "bn": "সড়ক দুর্ঘটনায় শুধু চালককে দায়ী নয়, দরকার পুরো ব্যবস্থার উন্নয়ন",
+              "d_en": "Original Bengali-source description: সড়ক দুর্ঘটনার ক্ষেত্রে শুধু চালককে দায়ী না করে সড়ক অবকাঠামো, যানবাহন, পরিবেশ ও সড়ক ব্যবহারকারীদের ভূমিকা বিবেচনায় নিয়ে পুরো ব্যবস্থার উন্নয়ন...",
+              "d_bn": "সড়ক দুর্ঘটনার ক্ষেত্রে শুধু চালককে দায়ী না করে সড়ক অবকাঠামো, যানবাহন, পরিবেশ ও সড়ক ব্যবহারকারীদের ভূমিকা বিবেচনায় নিয়ে পুরো ব্যবস্থার উন্নয়ন...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:25:38Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1190252",
+              "en": "Original Bangla headline: নদীভাঙনে নিঃস্ব গোলেনুরের শেষ আশ্রয়েও ভাঙনের শঙ্কা",
+              "bn": "নদীভাঙনে নিঃস্ব গোলেনুরের শেষ আশ্রয়েও ভাঙনের শঙ্কা",
+              "d_en": "Original Bengali-source description: ৭৫ বছর বয়সেও জীবিকার তাগিদে অন্যের জমিতে কৃষিশ্রমিকের কাজ করেন গোলেনুর বেওয়া। স্বামী মারা গেছেন এক বছর আগে, চার ছেলে...",
+              "d_bn": "৭৫ বছর বয়সেও জীবিকার তাগিদে অন্যের জমিতে কৃষিশ্রমিকের কাজ করেন গোলেনুর বেওয়া। স্বামী মারা গেছেন এক বছর আগে, চার ছেলে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:21:53Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/sports/football/wer5q4inw3",
+              "en": "Original Bangla headline: হার, হার, হার, হার, হার, জয়, জয়, জয়, জয়, জয়, ড্র, ড্র, ড্র, ড্র, ড্র",
+              "bn": "হার, হার, হার, হার, হার, জয়, জয়, জয়, জয়, জয়, ড্র, ড্র, ড্র, ড্র, ড্র",
+              "d_en": "Original Bengali-source description: ইংল্যান্ডে দ্বিতীয় স্তরের লিগ চ্যাম্পিয়নশিপে সর্বশেষ ম্যাচে ড্র করে অদ্ভুত এক কীর্তির জন্ম দিয়েছে নরউইচ সিটি।",
+              "d_bn": "ইংল্যান্ডে দ্বিতীয় স্তরের লিগ চ্যাম্পিয়নশিপে সর্বশেষ ম্যাচে ড্র করে অদ্ভুত এক কীর্তির জন্ম দিয়েছে নরউইচ সিটি।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:19:30Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/religion/islam/dgswdjyz14",
+              "en": "Original Bangla headline: মহান আল্লাহ যে দুই শ্রেণির বিরুদ্ধে যুদ্ধ ঘোষণা করেছেন",
+              "bn": "মহান আল্লাহ যে দুই শ্রেণির বিরুদ্ধে যুদ্ধ ঘোষণা করেছেন",
+              "d_en": "Original Bengali-source description: কোরআন–হাদিসে বহু পাপের ভয়াবহ পরিণতির কথা আছে। তবে এর মধ্যে দুই শ্রেণির মানুষের বিরুদ্ধে মহান আল্লাহ সরাসরি নিজের পক্ষ থেকে যুদ্ধের ঘোষণা দিয়েছেন।",
+              "d_bn": "কোরআন–হাদিসে বহু পাপের ভয়াবহ পরিণতির কথা আছে। তবে এর মধ্যে দুই শ্রেণির মানুষের বিরুদ্ধে মহান আল্লাহ সরাসরি নিজের পক্ষ থেকে যুদ্ধের ঘোষণা দিয়েছেন।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:17:30Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/education/news/1190251",
+              "en": "Original Bangla headline: জাবির ভর্তিতে মাদরাসা শিক্ষার্থীদের বৈষম্য নিরসনের দাবি ইউটিএলের",
+              "bn": "জাবির ভর্তিতে মাদরাসা শিক্ষার্থীদের বৈষম্য নিরসনের দাবি ইউটিএলের",
+              "d_en": "Original Bengali-source description: জাবির ভর্তিতে মাদরাসা শিক্ষার্থীদের বৈষম্য নিরসনের দাবি ইউটিএলের",
+              "d_bn": "জাবির ভর্তিতে মাদরাসা শিক্ষার্থীদের বৈষম্য নিরসনের দাবি ইউটিএলের",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:17:23Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1190250",
+              "en": "Original Bangla headline: ভ্রাম্যমাণ ল্যাবে খাদ্য পরীক্ষা, তিন প্রতিষ্ঠান মালিককে জরিমানা",
+              "bn": "ভ্রাম্যমাণ ল্যাবে খাদ্য পরীক্ষা, তিন প্রতিষ্ঠান মালিককে জরিমানা",
+              "d_en": "Original Bengali-source description: ভ্রাম্যমাণ ল্যাবে খাদ্য পরীক্ষা, তিন প্রতিষ্ঠান মালিককে জরিমানা",
+              "d_bn": "ভ্রাম্যমাণ ল্যাবে খাদ্য পরীক্ষা, তিন প্রতিষ্ঠান মালিককে জরিমানা",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:15:24Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1190249",
+              "en": "Original Bangla headline: নারীকে হত্যায় সাবেক স্বামী ও প্রেমিকের যাবজ্জীবন",
+              "bn": "নারীকে হত্যায় সাবেক স্বামী ও প্রেমিকের যাবজ্জীবন",
+              "d_en": "Original Bengali-source description: নারীকে হত্যায় সাবেক স্বামী ও প্রেমিকের যাবজ্জীবন",
+              "d_bn": "নারীকে হত্যায় সাবেক স্বামী ও প্রেমিকের যাবজ্জীবন",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:12:46Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/entertainment/news/1190248",
+              "en": "Original Bangla headline: তিন বিয়ে করেও সম্মানিত রুনা লায়লা, যা বললেন ন্যানসি",
+              "bn": "তিন বিয়ে করেও সম্মানিত রুনা লায়লা, যা বললেন ন্যানসি",
+              "d_en": "Original Bengali-source description: তিন বিয়ে করেও সম্মানিত রুনা লায়লা, যা বললেন ন্যানসি",
+              "d_bn": "তিন বিয়ে করেও সম্মানিত রুনা লায়লা, যা বললেন ন্যানসি",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:12:45Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1190247",
+              "en": "Original Bangla headline: শ্রীবরদী সীমান্ত দিয়ে অনুপ্রবেশের সময় ৭ বাংলাদেশি আটক",
+              "bn": "শ্রীবরদী সীমান্ত দিয়ে অনুপ্রবেশের সময় ৭ বাংলাদেশি আটক",
+              "d_en": "Original Bengali-source description: শ্রীবরদী সীমান্ত দিয়ে অনুপ্রবেশের সময় ৭ বাংলাদেশি আটক",
+              "d_bn": "শ্রীবরদী সীমান্ত দিয়ে অনুপ্রবেশের সময় ৭ বাংলাদেশি আটক",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:10:46Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/international/news/1190246",
+              "en": "Original Bangla headline: গৃহযুদ্ধের পথে ইসরায়েল?",
+              "bn": "গৃহযুদ্ধের পথে ইসরায়েল?",
+              "d_en": "Original Bengali-source description: গৃহযুদ্ধের পথে ইসরায়েল?",
+              "d_bn": "গৃহযুদ্ধের পথে ইসরায়েল?",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:08:49Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1190245",
+              "en": "Original Bangla headline: মেহেরপুরে নিখোঁজের দুইদিন পর নদী থেকে তরুণের মরদেহ উদ্ধার",
+              "bn": "মেহেরপুরে নিখোঁজের দুইদিন পর নদী থেকে তরুণের মরদেহ উদ্ধার",
+              "d_en": "Original Bengali-source description: মেহেরপুরে নিখোঁজের দুইদিন পর নদী থেকে তরুণের মরদেহ উদ্ধার",
+              "d_bn": "মেহেরপুরে নিখোঁজের দুইদিন পর নদী থেকে তরুণের মরদেহ উদ্ধার",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:07:40Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/jago-jobs/news/1190244",
+              "en": "Original Bangla headline: ধান গবেষণা ইনস্টিটিউটে ৯ম গ্রেডে নিয়োগ, আবেদন ফি ২২৩ টাকা",
+              "bn": "ধান গবেষণা ইনস্টিটিউটে ৯ম গ্রেডে নিয়োগ, আবেদন ফি ২২৩ টাকা",
+              "d_en": "Original Bengali-source description: ধান গবেষণা ইনস্টিটিউটে ৯ম গ্রেডে নিয়োগ, আবেদন ফি ২২৩ টাকা",
+              "d_bn": "ধান গবেষণা ইনস্টিটিউটে ৯ম গ্রেডে নিয়োগ, আবেদন ফি ২২৩ টাকা",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:06:53Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/politics/qbnjthvlfb",
+              "en": "Original Bangla headline: বুদ্ধিজীবী হত্যাকাণ্ডের সঙ্গে জামায়াত নয়, ভারত ও তাদের অনুগত বাহিনী জড়িত: তাহের",
+              "bn": "বুদ্ধিজীবী হত্যাকাণ্ডের সঙ্গে জামায়াত নয়, ভারত ও তাদের অনুগত বাহিনী জড়িত: তাহের",
+              "d_en": "Original Bengali-source description: বিরোধীদলীয় উপনেতা বলেন, ১৯৭১ সালের ১৪ ডিসেম্বর যত মেধাবীকে হত্যা করা হয়েছিল, গত ৫৫ বছরে অপশাসনের কারণে তার বহুগুণ মেধাবীকে দেশ ছাড়তে বাধ্য করা হয়েছে।",
+              "d_bn": "বিরোধীদলীয় উপনেতা বলেন, ১৯৭১ সালের ১৪ ডিসেম্বর যত মেধাবীকে হত্যা করা হয়েছিল, গত ৫৫ বছরে অপশাসনের কারণে তার বহুগুণ মেধাবীকে দেশ ছাড়তে বাধ্য করা হয়েছে।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:00:40Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/entertainment/hollywood/2jif5dqbni",
+              "en": "Original Bangla headline: ৬ হাজারে ক্যারিয়ার শুরু, এখন ২০০ কোটির মালিক! ৫ কোটি অনুসারী",
+              "bn": "৬ হাজারে ক্যারিয়ার শুরু, এখন ২০০ কোটির মালিক! ৫ কোটি অনুসারী",
+              "d_en": "Original Bengali-source description: জনপ্রিয় এই অভিনেত্রীর সম্পদের পরিমাণ বাংলাদেশি মুদ্রায় ২০০ কোটি টাকার বেশি। ইনস্টাগ্রামে অনুসারী প্রায় ৪ কোটি ৭৬ লাখ।",
+              "d_bn": "জনপ্রিয় এই অভিনেত্রীর সম্পদের পরিমাণ বাংলাদেশি মুদ্রায় ২০০ কোটি টাকার বেশি। ইনস্টাগ্রামে অনুসারী প্রায় ৪ কোটি ৭৬ লাখ।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:00:00Z",
+              "date": "2026-12-14"
             }
           ]
         },
@@ -2705,6 +2993,30 @@
               "feed": "rss",
               "language": "bn",
               "publishedAt": "2026-12-14T09:54:41Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/chakri/employment/93rygdg683",
+              "en": "Original Bangla headline: স্থায়ী হলে বেতন ৯৮,৪২০ টাকা, মিলবে শহর ভাতা ও সংস্থার গাড়ি—পপিতে চাকরি",
+              "bn": "স্থায়ী হলে বেতন ৯৮,৪২০ টাকা, মিলবে শহর ভাতা ও সংস্থার গাড়ি—পপিতে চাকরি",
+              "d_en": "Original Bengali-source description: পিপলস ওরিয়েন্টেড প্রোগ্রাম ইমপ্লিমেন্টেশন (পপি) সংস্থা সহকারী পরিচালক—ক্ষুদ্রঋণ পদে নিয়োগের জন্য বিজ্ঞপ্তি প্রকাশ করেছে।",
+              "d_bn": "পিপলস ওরিয়েন্টেড প্রোগ্রাম ইমপ্লিমেন্টেশন (পপি) সংস্থা সহকারী পরিচালক—ক্ষুদ্রঋণ পদে নিয়োগের জন্য বিজ্ঞপ্তি প্রকাশ করেছে।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:23:24Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/education/examination/6hyxsnzrg4",
+              "en": "Original Bangla headline: মেডিকেল ও ডেন্টাল ভর্তি পরীক্ষা: শিক্ষার্থীদের যে যে বিষয়ে সতর্ক করল স্বাস্থ্যশিক্ষা অধিদপ্তর",
+              "bn": "মেডিকেল ও ডেন্টাল ভর্তি পরীক্ষা: শিক্ষার্থীদের যে যে বিষয়ে সতর্ক করল স্বাস্থ্যশিক্ষা অধিদপ্তর",
+              "d_en": "Original Bengali-source description: এমবিবিএস ও বিডিএস কোর্সে ২০২৬-২০২৭ শিক্ষাবর্ষের ভর্তি পরীক্ষায় অংশগ্রহণকারীদের জন্য বিশেষ বার্তা ও সতর্কতা জারি করেছে স্বাস্থ্যশিক্ষা অধিদপ্তর।",
+              "d_bn": "এমবিবিএস ও বিডিএস কোর্সে ২০২৬-২০২৭ শিক্ষাবর্ষের ভর্তি পরীক্ষায় অংশগ্রহণকারীদের জন্য বিশেষ বার্তা ও সতর্কতা জারি করেছে স্বাস্থ্যশিক্ষা অধিদপ্তর।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:07:13Z",
               "date": "2026-12-14"
             }
           ]
@@ -3056,6 +3368,30 @@
               "feed": "rss",
               "language": "en",
               "publishedAt": "2026-12-14T08:15:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/business/economics/4adpsu22r9",
+              "en": "Original Bangla headline: ট্রিলিয়ন ডলারের অর্থনীতি গড়তে এভিয়েশন খাতে বিনিয়োগ বাড়াতে চায় সরকার: অর্থমন্ত্রী",
+              "bn": "ট্রিলিয়ন ডলারের অর্থনীতি গড়তে এভিয়েশন খাতে বিনিয়োগ বাড়াতে চায় সরকার: অর্থমন্ত্রী",
+              "d_en": "Original Bengali-source description: ট্রিলিয়ন ডলারের অর্থনীতি গড়তে এভিয়েশন খাতে বিনিয়োগ বাড়াতে চায় সরকার: অর্থমন্ত্রী",
+              "d_bn": "ট্রিলিয়ন ডলারের অর্থনীতি গড়তে এভিয়েশন খাতে বিনিয়োগ বাড়াতে চায় সরকার: অর্থমন্ত্রী",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:37:26Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/snwzfhxgmk",
+              "en": "Original Bangla headline: ব্র্যাক ব্যাংকের চিফ কাস্টমার এক্সপেরিয়েন্স অফিসার সামরিন বোখারী",
+              "bn": "ব্র্যাক ব্যাংকের চিফ কাস্টমার এক্সপেরিয়েন্স অফিসার সামরিন বোখারী",
+              "d_en": "Original Bengali-source description: ব্র্যাক ব্যাংকের গ্রাহককেন্দ্রিক কৌশল বাস্তবায়ন, সেবার উৎকর্ষ সাধন এবং প্রতিটি পর্যায়ে গ্রাহকদের জন্য সহজ ও স্বাচ্ছন্দ্যময় ব্যাংকিং–সেবা নিশ্চিত করতে কাজ করবেন তিনি।",
+              "d_bn": "ব্র্যাক ব্যাংকের গ্রাহককেন্দ্রিক কৌশল বাস্তবায়ন, সেবার উৎকর্ষ সাধন এবং প্রতিটি পর্যায়ে গ্রাহকদের জন্য সহজ ও স্বাচ্ছন্দ্যময় ব্যাংকিং–সেবা নিশ্চিত করতে কাজ করবেন তিনি।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:18:06Z",
               "date": "2026-12-14"
             }
           ]
@@ -3495,6 +3831,42 @@
               "language": "en",
               "publishedAt": "2026-12-14T10:35:00Z",
               "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/campus/news/1190264",
+              "en": "Original Bangla headline: জাবিতে মাদরাসা শিক্ষার্থীদের প্রতি বৈষম্যের প্রতিবাদে মানববন্ধন",
+              "bn": "জাবিতে মাদরাসা শিক্ষার্থীদের প্রতি বৈষম্যের প্রতিবাদে মানববন্ধন",
+              "d_en": "Original Bengali-source description: জাহাঙ্গীরনগর বিশ্ববিদ্যালয়ের (জাবি) ২০২৬–২৭ শিক্ষাবর্ষের স্নাতক (সম্মান) প্রথম বর্ষের ভর্তি পরীক্ষায় মাদ্রাসা শিক্ষার্থীদের প্রতি বৈষম্যের অভিযোগ...",
+              "d_bn": "জাহাঙ্গীরনগর বিশ্ববিদ্যালয়ের (জাবি) ২০২৬–২৭ শিক্ষাবর্ষের স্নাতক (সম্মান) প্রথম বর্ষের ভর্তি পরীক্ষায় মাদ্রাসা শিক্ষার্থীদের প্রতি বৈষম্যের অভিযোগ...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:43:23Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/campus/news/1190253",
+              "en": "Original Bangla headline: জাবিপ্রবিতে যথাযোগ্য মর্যাদায় শহীদ বুদ্ধিজীবী দিবস পালিত",
+              "bn": "জাবিপ্রবিতে যথাযোগ্য মর্যাদায় শহীদ বুদ্ধিজীবী দিবস পালিত",
+              "d_en": "Original Bengali-source description: প্রভাত ফেরির মধ্য দিয়ে এদিনের কর্মসূচি শুরু হয়। পরবর্তীতে সকাল ১০.৩০টায় বিশ্ববিদ্যালয়ের একাডেমিক ভবনের কনফারেন্স রুমে শহীদ বুদ্ধিজীবী দিবসের আলোচনা সভা অনুষ্ঠিত হয়...",
+              "d_bn": "প্রভাত ফেরির মধ্য দিয়ে এদিনের কর্মসূচি শুরু হয়। পরবর্তীতে সকাল ১০.৩০টায় বিশ্ববিদ্যালয়ের একাডেমিক ভবনের কনফারেন্স রুমে শহীদ বুদ্ধিজীবী দিবসের আলোচনা সভা অনুষ্ঠিত হয়...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:25:37Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/acc-files-case-against-journalist-farzana-rupa-over-wealth-statement-1633031",
+              "en": "ACC files case against journalist Farzana Rupa over wealth statement",
+              "bn": "মূল ইংরেজি শিরোনাম: ACC files case against journalist Farzana Rupa over wealth statement",
+              "d_en": "The directive, issued under Section 26(1) of the Anti-Corruption Commission Act, 2004, was sent to Farzana Rupa through the Superintendent of Munshiganj District Jail.",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: The directive, issued under Section 26(1) of the Anti-Corruption Commission Act, 2004, was sent to Farzana Rupa through the Superintendent of Munshiganj District Jail.",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T11:25:00Z",
+              "date": "2026-12-14"
             }
           ]
         },
@@ -3573,6 +3945,18 @@
               "feed": "rss",
               "language": "en",
               "publishedAt": "2026-12-14T09:15:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://trust.prothomalo.com/video/o8g7rg18pi",
+              "en": "Original Bangla headline: প্রতিকূলতার বেড়াজাল পেরিয়ে প্রাণিবিজ্ঞানী হওয়ার পথে জান্নাতুল",
+              "bn": "প্রতিকূলতার বেড়াজাল পেরিয়ে প্রাণিবিজ্ঞানী হওয়ার পথে জান্নাতুল",
+              "d_en": "Original Bengali-source description: প্রতিকূলতার বেড়াজাল পেরিয়ে প্রাণিবিজ্ঞানী হওয়ার পথে জান্নাতুল",
+              "d_bn": "প্রতিকূলতার বেড়াজাল পেরিয়ে প্রাণিবিজ্ঞানী হওয়ার পথে জান্নাতুল",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:30:00Z",
               "date": "2026-12-14"
             }
           ]
@@ -3952,6 +4336,42 @@
               "feed": "rss",
               "language": "en",
               "publishedAt": "2026-12-14T09:20:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/court/former-biman-md-shafiqur-rahman-discharged-wife-2-others-face-trial-child-abuse",
+              "en": "Former Biman MD Shafiqur Rahman discharged; wife, 2 others face trial in child abuse case",
+              "bn": "মূল ইংরেজি শিরোনাম: Former Biman MD Shafiqur Rahman discharged; wife, 2 others face trial in child abuse case",
+              "d_en": "Public Prosecutor Mohammad Shamsuzzaman Dipu said the prosecution would challenge Shafiqur&#039;s discharge before the High Court.",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: Public Prosecutor Mohammad Shamsuzzaman Dipu said the prosecution would challenge Shafiqur&#039;s discharge before the High Court.",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T11:05:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/hadi-murder-case-hc-seeks-explanations-judge-3-others-over-omission-section-302-1633011",
+              "en": "Hadi murder case: HC seeks explanations from judge, 3 others over omission of Section 302",
+              "bn": "মূল ইংরেজি শিরোনাম: Hadi murder case: HC seeks explanations from judge, 3 others over omission of Section 302",
+              "d_en": "They have until 14 January 2027 to explain why the murder provision was missing from court documents.",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: They have until 14 January 2027 to explain why the murder provision was missing from court documents.",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T11:05:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/bangladesh-hopes-sign-new-ganges-water-sharing-treaty-india-anee-1632996",
+              "en": "Bangladesh hopes to sign new Ganges water-sharing treaty with India: Anee",
+              "bn": "মূল ইংরেজি শিরোনাম: Bangladesh hopes to sign new Ganges water-sharing treaty with India: Anee",
+              "d_en": "Bangladesh wants the new treaty to restore the 1977 agreement&#039;s guarantee clause, which the water resources minister says is crucial to securing an equitable share of the river for the country.",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: Bangladesh wants the new treaty to restore the 1977 agreement&#039;s guarantee clause, which the water resources minister says is crucial to securing an equitable share of the river for the country.",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T10:45:00Z",
               "date": "2026-12-14"
             }
           ]
@@ -12936,7 +13356,7 @@
     {
       "date": "2026-12",
       "source": "researched-archive",
-      "updatedAt": "2026-12-14T11:05:14Z",
+      "updatedAt": "2026-12-14T11:47:07Z",
       "title_en": "December 2026 — Monthly Affairs",
       "title_bn": "মাসিক কারেন্ট অ্যাফেয়ার্স — ডিসেম্বর ২০২৬",
       "top": [
@@ -15538,6 +15958,294 @@
               "language": "bn",
               "publishedAt": "2026-12-14T11:03:36Z",
               "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1190266",
+              "en": "Original Bangla headline: ইউপি নির্বাচনে বাবার প্রতিদ্বন্দ্বী ছেলে",
+              "bn": "ইউপি নির্বাচনে বাবার প্রতিদ্বন্দ্বী ছেলে",
+              "d_en": "Original Bengali-source description: আসন্ন ইউনিয়ন পরিষদ নির্বাচনকে সামনে রেখে নড়াইল সদর উপজেলার ১৩টি ইউনিয়নে বিএনপির সম্ভাব্য প্রার্থীদের কাছে দলীয় মনোনয়ন ফরম বিক্রি...",
+              "d_bn": "আসন্ন ইউনিয়ন পরিষদ নির্বাচনকে সামনে রেখে নড়াইল সদর উপজেলার ১৩টি ইউনিয়নে বিএনপির সম্ভাব্য প্রার্থীদের কাছে দলীয় মনোনয়ন ফরম বিক্রি...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:46:44Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/economy/news/1190265",
+              "en": "Original Bangla headline: কোহিনূর কেমিক্যাল কোম্পানির বিশেষ সাধারণ সভা",
+              "bn": "কোহিনূর কেমিক্যাল কোম্পানির বিশেষ সাধারণ সভা",
+              "d_en": "Original Bengali-source description: দেশের স্বনামধন্য প্রসাধনী প্রস্তুতকারক ও বিপণনকারী প্রতিষ্ঠান কোহিনূর কেমিক্যাল কোম্পানি (বাংলাদেশ) পিএলসির বিশেষ সাধারণ সভা অনুষ্ঠিত হয়েছে...",
+              "d_bn": "দেশের স্বনামধন্য প্রসাধনী প্রস্তুতকারক ও বিপণনকারী প্রতিষ্ঠান কোহিনূর কেমিক্যাল কোম্পানি (বাংলাদেশ) পিএলসির বিশেষ সাধারণ সভা অনুষ্ঠিত হয়েছে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:44:02Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/entertainment/news/1190263",
+              "en": "Original Bangla headline: ইব্রাহিমের কাছে ক্ষমা চাইলেন আলিয়া? ভাইরাল পোস্ট ঘিরে বিতর্ক",
+              "bn": "ইব্রাহিমের কাছে ক্ষমা চাইলেন আলিয়া? ভাইরাল পোস্ট ঘিরে বিতর্ক",
+              "d_en": "Original Bengali-source description: বলিউড অভিনেত্রী আলিয়া ভাটকে ঘিরে নতুন করে বিতর্ক তৈরি হয়েছে। অভিনেতা ইব্রাহিম আলি খানকে নিয়ে পুরোনো একটি ভিডিও প্রকাশ্যে আসার.....",
+              "d_bn": "বলিউড অভিনেত্রী আলিয়া ভাটকে ঘিরে নতুন করে বিতর্ক তৈরি হয়েছে। অভিনেতা ইব্রাহিম আলি খানকে নিয়ে পুরোনো একটি ভিডিও প্রকাশ্যে আসার.....",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:41:18Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/international/news/1190262",
+              "en": "Original Bangla headline: পথকুকুরকে ধরে নিয়ে হত্যা, ফ্রিজে মিললো রান্না করা মাংস",
+              "bn": "পথকুকুরকে ধরে নিয়ে হত্যা, ফ্রিজে মিললো রান্না করা মাংস",
+              "d_en": "Original Bengali-source description: শনিবার (১২ ডিসেম্বর) রাতে দিল্লির উত্তম নগরের মহারানি এনক্লেভ এলাকায় এ ঘটনা সামনে আসে...",
+              "d_bn": "শনিবার (১২ ডিসেম্বর) রাতে দিল্লির উত্তম নগরের মহারানি এনক্লেভ এলাকায় এ ঘটনা সামনে আসে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:41:09Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/law-courts/news/1190261",
+              "en": "Original Bangla headline: বিএনপিতে ফিরবেন কি না প্রশ্নে ‘কিলাইতে যাব’ বললেন শাহজাহান ওমর",
+              "bn": "বিএনপিতে ফিরবেন কি না প্রশ্নে ‘কিলাইতে যাব’ বললেন শাহজাহান ওমর",
+              "d_en": "Original Bengali-source description: বিএনপিতে আবার যোগ দেবেন কি না, এমন প্রশ্ন শুনে ক্ষুব্ধ প্রতিক্রিয়া দেখিয়েছেন সাবেক সংসদ সদস্য ব্যারিস্টার শাহজাহান ওমর। আদালত চত্বর থেকে হাজতখানায় নেওয়ার পথে এক ব্যক্তির প্রশ্নের জবাবে হাত মুষ্টিবদ্ধ",
+              "d_bn": "বিএনপিতে আবার যোগ দেবেন কি না, এমন প্রশ্ন শুনে ক্ষুব্ধ প্রতিক্রিয়া দেখিয়েছেন সাবেক সংসদ সদস্য ব্যারিস্টার শাহজাহান ওমর। আদালত চত্বর থেকে হাজতখানায় নেওয়ার পথে এক ব্যক্তির প্রশ্নের জবাবে হাত মুষ্টিবদ্ধ",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:39:23Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1190260",
+              "en": "Original Bangla headline: ঘুস নিয়ে প্রশ্ন করায় সাংবাদিককে লাথি মারার হুমকি দিলেন এসআই",
+              "bn": "ঘুস নিয়ে প্রশ্ন করায় সাংবাদিককে লাথি মারার হুমকি দিলেন এসআই",
+              "d_en": "Original Bengali-source description: ঘুসের টাকা নিয়ে প্রশ্ন করায় ব্রাহ্মণবাড়িয়ায় মহসিন পারভেজ নামে এক সাংবাদিককে লাথি মেরে কপাল ছিঁড়ে ফেলার হুমকি দিলেন পুলিশের এক উপপরিদর্শক...",
+              "d_bn": "ঘুসের টাকা নিয়ে প্রশ্ন করায় ব্রাহ্মণবাড়িয়ায় মহসিন পারভেজ নামে এক সাংবাদিককে লাথি মেরে কপাল ছিঁড়ে ফেলার হুমকি দিলেন পুলিশের এক উপপরিদর্শক...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:36:50Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/international/news/1190259",
+              "en": "Original Bangla headline: ভারতের কয়লাখনিতে বিস্ফোরণে নিহত ২, ভূগর্ভে আটকা আরও ৪৮ শ্রমিক",
+              "bn": "ভারতের কয়লাখনিতে বিস্ফোরণে নিহত ২, ভূগর্ভে আটকা আরও ৪৮ শ্রমিক",
+              "d_en": "Original Bengali-source description: ভারতের পশ্চিমবঙ্গের চিনাকুড়ি কয়লাখনিতে বিস্ফোরণে দুজন নিহত হয়েছেন। এ ঘটনায় ভূগর্ভে আটকা পড়েছেন ৪৮ জন শ্রমিক। তাদের উদ্ধারে অভিযান চলছে...",
+              "d_bn": "ভারতের পশ্চিমবঙ্গের চিনাকুড়ি কয়লাখনিতে বিস্ফোরণে দুজন নিহত হয়েছেন। এ ঘটনায় ভূগর্ভে আটকা পড়েছেন ৪৮ জন শ্রমিক। তাদের উদ্ধারে অভিযান চলছে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:34:39Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/ujgcrm1lg0",
+              "en": "Original Bangla headline: টানা তৃতীয়বার সেরা ব্র্যান্ডের স্বীকৃতি পেল আকিজ বোর্ড",
+              "bn": "টানা তৃতীয়বার সেরা ব্র্যান্ডের স্বীকৃতি পেল আকিজ বোর্ড",
+              "d_en": "Original Bengali-source description: টানা তৃতীয়বার সেরা ব্র্যান্ডের স্বীকৃতি পেল আকিজ বোর্ড",
+              "d_bn": "টানা তৃতীয়বার সেরা ব্র্যান্ডের স্বীকৃতি পেল আকিজ বোর্ড",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:31:40Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/economy/news/1190256",
+              "en": "Original Bangla headline: কোহিনূর কেমিক্যালের ৩৯তম বার্ষিক সাধারণ সভা",
+              "bn": "কোহিনূর কেমিক্যালের ৩৯তম বার্ষিক সাধারণ সভা",
+              "d_en": "Original Bengali-source description: দেশের স্বনামধন্য প্রসাধনী প্রস্তুতকারক ও বিপণনকারী প্রতিষ্ঠান কোহিনূর কেমিক্যাল কোম্পানি পিএলসির ৩৯তম বার্ষিক সাধারণ সভা সম্পন্ন হয়েছে। সোমবার (১৪ ডিসেম্বর) বিকেল ৩টা ১৫ মিনিটে ডিজিটাল প্ল্যাটফর্মে এই...",
+              "d_bn": "দেশের স্বনামধন্য প্রসাধনী প্রস্তুতকারক ও বিপণনকারী প্রতিষ্ঠান কোহিনূর কেমিক্যাল কোম্পানি পিএলসির ৩৯তম বার্ষিক সাধারণ সভা সম্পন্ন হয়েছে। সোমবার (১৪ ডিসেম্বর) বিকেল ৩টা ১৫ মিনিটে ডিজিটাল প্ল্যাটফর্মে এই...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:28:22Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/amksjebnv5",
+              "en": "Original Bangla headline: প্রথম শ্রেণিতে ভর্তির লটারি আগামীকাল অন্য শ্রেণিতে পরীক্ষায় ভর্তি",
+              "bn": "প্রথম শ্রেণিতে ভর্তির লটারি আগামীকাল অন্য শ্রেণিতে পরীক্ষায় ভর্তি",
+              "d_en": "Original Bengali-source description: প্রথম শ্রেণিতে লটারিতে ভর্তি। তবে বিদ্যালয়ের অন্যান্য সব শ্রেণিতে ভর্তি পরীক্ষার মাধ্যমে শিক্ষার্থী ভর্তি করা হবে।",
+              "d_bn": "প্রথম শ্রেণিতে লটারিতে ভর্তি। তবে বিদ্যালয়ের অন্যান্য সব শ্রেণিতে ভর্তি পরীক্ষার মাধ্যমে শিক্ষার্থী ভর্তি করা হবে।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:27:09Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1190254",
+              "en": "Original Bangla headline: সড়ক দুর্ঘটনায় শুধু চালককে দায়ী নয়, দরকার পুরো ব্যবস্থার উন্নয়ন",
+              "bn": "সড়ক দুর্ঘটনায় শুধু চালককে দায়ী নয়, দরকার পুরো ব্যবস্থার উন্নয়ন",
+              "d_en": "Original Bengali-source description: সড়ক দুর্ঘটনার ক্ষেত্রে শুধু চালককে দায়ী না করে সড়ক অবকাঠামো, যানবাহন, পরিবেশ ও সড়ক ব্যবহারকারীদের ভূমিকা বিবেচনায় নিয়ে পুরো ব্যবস্থার উন্নয়ন...",
+              "d_bn": "সড়ক দুর্ঘটনার ক্ষেত্রে শুধু চালককে দায়ী না করে সড়ক অবকাঠামো, যানবাহন, পরিবেশ ও সড়ক ব্যবহারকারীদের ভূমিকা বিবেচনায় নিয়ে পুরো ব্যবস্থার উন্নয়ন...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:25:38Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1190252",
+              "en": "Original Bangla headline: নদীভাঙনে নিঃস্ব গোলেনুরের শেষ আশ্রয়েও ভাঙনের শঙ্কা",
+              "bn": "নদীভাঙনে নিঃস্ব গোলেনুরের শেষ আশ্রয়েও ভাঙনের শঙ্কা",
+              "d_en": "Original Bengali-source description: ৭৫ বছর বয়সেও জীবিকার তাগিদে অন্যের জমিতে কৃষিশ্রমিকের কাজ করেন গোলেনুর বেওয়া। স্বামী মারা গেছেন এক বছর আগে, চার ছেলে...",
+              "d_bn": "৭৫ বছর বয়সেও জীবিকার তাগিদে অন্যের জমিতে কৃষিশ্রমিকের কাজ করেন গোলেনুর বেওয়া। স্বামী মারা গেছেন এক বছর আগে, চার ছেলে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:21:53Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/sports/football/wer5q4inw3",
+              "en": "Original Bangla headline: হার, হার, হার, হার, হার, জয়, জয়, জয়, জয়, জয়, ড্র, ড্র, ড্র, ড্র, ড্র",
+              "bn": "হার, হার, হার, হার, হার, জয়, জয়, জয়, জয়, জয়, ড্র, ড্র, ড্র, ড্র, ড্র",
+              "d_en": "Original Bengali-source description: ইংল্যান্ডে দ্বিতীয় স্তরের লিগ চ্যাম্পিয়নশিপে সর্বশেষ ম্যাচে ড্র করে অদ্ভুত এক কীর্তির জন্ম দিয়েছে নরউইচ সিটি।",
+              "d_bn": "ইংল্যান্ডে দ্বিতীয় স্তরের লিগ চ্যাম্পিয়নশিপে সর্বশেষ ম্যাচে ড্র করে অদ্ভুত এক কীর্তির জন্ম দিয়েছে নরউইচ সিটি।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:19:30Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/religion/islam/dgswdjyz14",
+              "en": "Original Bangla headline: মহান আল্লাহ যে দুই শ্রেণির বিরুদ্ধে যুদ্ধ ঘোষণা করেছেন",
+              "bn": "মহান আল্লাহ যে দুই শ্রেণির বিরুদ্ধে যুদ্ধ ঘোষণা করেছেন",
+              "d_en": "Original Bengali-source description: কোরআন–হাদিসে বহু পাপের ভয়াবহ পরিণতির কথা আছে। তবে এর মধ্যে দুই শ্রেণির মানুষের বিরুদ্ধে মহান আল্লাহ সরাসরি নিজের পক্ষ থেকে যুদ্ধের ঘোষণা দিয়েছেন।",
+              "d_bn": "কোরআন–হাদিসে বহু পাপের ভয়াবহ পরিণতির কথা আছে। তবে এর মধ্যে দুই শ্রেণির মানুষের বিরুদ্ধে মহান আল্লাহ সরাসরি নিজের পক্ষ থেকে যুদ্ধের ঘোষণা দিয়েছেন।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:17:30Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/education/news/1190251",
+              "en": "Original Bangla headline: জাবির ভর্তিতে মাদরাসা শিক্ষার্থীদের বৈষম্য নিরসনের দাবি ইউটিএলের",
+              "bn": "জাবির ভর্তিতে মাদরাসা শিক্ষার্থীদের বৈষম্য নিরসনের দাবি ইউটিএলের",
+              "d_en": "Original Bengali-source description: জাবির ভর্তিতে মাদরাসা শিক্ষার্থীদের বৈষম্য নিরসনের দাবি ইউটিএলের",
+              "d_bn": "জাবির ভর্তিতে মাদরাসা শিক্ষার্থীদের বৈষম্য নিরসনের দাবি ইউটিএলের",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:17:23Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1190250",
+              "en": "Original Bangla headline: ভ্রাম্যমাণ ল্যাবে খাদ্য পরীক্ষা, তিন প্রতিষ্ঠান মালিককে জরিমানা",
+              "bn": "ভ্রাম্যমাণ ল্যাবে খাদ্য পরীক্ষা, তিন প্রতিষ্ঠান মালিককে জরিমানা",
+              "d_en": "Original Bengali-source description: ভ্রাম্যমাণ ল্যাবে খাদ্য পরীক্ষা, তিন প্রতিষ্ঠান মালিককে জরিমানা",
+              "d_bn": "ভ্রাম্যমাণ ল্যাবে খাদ্য পরীক্ষা, তিন প্রতিষ্ঠান মালিককে জরিমানা",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:15:24Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1190249",
+              "en": "Original Bangla headline: নারীকে হত্যায় সাবেক স্বামী ও প্রেমিকের যাবজ্জীবন",
+              "bn": "নারীকে হত্যায় সাবেক স্বামী ও প্রেমিকের যাবজ্জীবন",
+              "d_en": "Original Bengali-source description: নারীকে হত্যায় সাবেক স্বামী ও প্রেমিকের যাবজ্জীবন",
+              "d_bn": "নারীকে হত্যায় সাবেক স্বামী ও প্রেমিকের যাবজ্জীবন",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:12:46Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/entertainment/news/1190248",
+              "en": "Original Bangla headline: তিন বিয়ে করেও সম্মানিত রুনা লায়লা, যা বললেন ন্যানসি",
+              "bn": "তিন বিয়ে করেও সম্মানিত রুনা লায়লা, যা বললেন ন্যানসি",
+              "d_en": "Original Bengali-source description: তিন বিয়ে করেও সম্মানিত রুনা লায়লা, যা বললেন ন্যানসি",
+              "d_bn": "তিন বিয়ে করেও সম্মানিত রুনা লায়লা, যা বললেন ন্যানসি",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:12:45Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1190247",
+              "en": "Original Bangla headline: শ্রীবরদী সীমান্ত দিয়ে অনুপ্রবেশের সময় ৭ বাংলাদেশি আটক",
+              "bn": "শ্রীবরদী সীমান্ত দিয়ে অনুপ্রবেশের সময় ৭ বাংলাদেশি আটক",
+              "d_en": "Original Bengali-source description: শ্রীবরদী সীমান্ত দিয়ে অনুপ্রবেশের সময় ৭ বাংলাদেশি আটক",
+              "d_bn": "শ্রীবরদী সীমান্ত দিয়ে অনুপ্রবেশের সময় ৭ বাংলাদেশি আটক",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:10:46Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/international/news/1190246",
+              "en": "Original Bangla headline: গৃহযুদ্ধের পথে ইসরায়েল?",
+              "bn": "গৃহযুদ্ধের পথে ইসরায়েল?",
+              "d_en": "Original Bengali-source description: গৃহযুদ্ধের পথে ইসরায়েল?",
+              "d_bn": "গৃহযুদ্ধের পথে ইসরায়েল?",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:08:49Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1190245",
+              "en": "Original Bangla headline: মেহেরপুরে নিখোঁজের দুইদিন পর নদী থেকে তরুণের মরদেহ উদ্ধার",
+              "bn": "মেহেরপুরে নিখোঁজের দুইদিন পর নদী থেকে তরুণের মরদেহ উদ্ধার",
+              "d_en": "Original Bengali-source description: মেহেরপুরে নিখোঁজের দুইদিন পর নদী থেকে তরুণের মরদেহ উদ্ধার",
+              "d_bn": "মেহেরপুরে নিখোঁজের দুইদিন পর নদী থেকে তরুণের মরদেহ উদ্ধার",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:07:40Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/jago-jobs/news/1190244",
+              "en": "Original Bangla headline: ধান গবেষণা ইনস্টিটিউটে ৯ম গ্রেডে নিয়োগ, আবেদন ফি ২২৩ টাকা",
+              "bn": "ধান গবেষণা ইনস্টিটিউটে ৯ম গ্রেডে নিয়োগ, আবেদন ফি ২২৩ টাকা",
+              "d_en": "Original Bengali-source description: ধান গবেষণা ইনস্টিটিউটে ৯ম গ্রেডে নিয়োগ, আবেদন ফি ২২৩ টাকা",
+              "d_bn": "ধান গবেষণা ইনস্টিটিউটে ৯ম গ্রেডে নিয়োগ, আবেদন ফি ২২৩ টাকা",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:06:53Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/politics/qbnjthvlfb",
+              "en": "Original Bangla headline: বুদ্ধিজীবী হত্যাকাণ্ডের সঙ্গে জামায়াত নয়, ভারত ও তাদের অনুগত বাহিনী জড়িত: তাহের",
+              "bn": "বুদ্ধিজীবী হত্যাকাণ্ডের সঙ্গে জামায়াত নয়, ভারত ও তাদের অনুগত বাহিনী জড়িত: তাহের",
+              "d_en": "Original Bengali-source description: বিরোধীদলীয় উপনেতা বলেন, ১৯৭১ সালের ১৪ ডিসেম্বর যত মেধাবীকে হত্যা করা হয়েছিল, গত ৫৫ বছরে অপশাসনের কারণে তার বহুগুণ মেধাবীকে দেশ ছাড়তে বাধ্য করা হয়েছে।",
+              "d_bn": "বিরোধীদলীয় উপনেতা বলেন, ১৯৭১ সালের ১৪ ডিসেম্বর যত মেধাবীকে হত্যা করা হয়েছিল, গত ৫৫ বছরে অপশাসনের কারণে তার বহুগুণ মেধাবীকে দেশ ছাড়তে বাধ্য করা হয়েছে।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:00:40Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/entertainment/hollywood/2jif5dqbni",
+              "en": "Original Bangla headline: ৬ হাজারে ক্যারিয়ার শুরু, এখন ২০০ কোটির মালিক! ৫ কোটি অনুসারী",
+              "bn": "৬ হাজারে ক্যারিয়ার শুরু, এখন ২০০ কোটির মালিক! ৫ কোটি অনুসারী",
+              "d_en": "Original Bengali-source description: জনপ্রিয় এই অভিনেত্রীর সম্পদের পরিমাণ বাংলাদেশি মুদ্রায় ২০০ কোটি টাকার বেশি। ইনস্টাগ্রামে অনুসারী প্রায় ৪ কোটি ৭৬ লাখ।",
+              "d_bn": "জনপ্রিয় এই অভিনেত্রীর সম্পদের পরিমাণ বাংলাদেশি মুদ্রায় ২০০ কোটি টাকার বেশি। ইনস্টাগ্রামে অনুসারী প্রায় ৪ কোটি ৭৬ লাখ।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:00:00Z",
+              "date": "2026-12-14"
             }
           ]
         },
@@ -15640,6 +16348,30 @@
               "feed": "rss",
               "language": "bn",
               "publishedAt": "2026-12-14T09:54:41Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/chakri/employment/93rygdg683",
+              "en": "Original Bangla headline: স্থায়ী হলে বেতন ৯৮,৪২০ টাকা, মিলবে শহর ভাতা ও সংস্থার গাড়ি—পপিতে চাকরি",
+              "bn": "স্থায়ী হলে বেতন ৯৮,৪২০ টাকা, মিলবে শহর ভাতা ও সংস্থার গাড়ি—পপিতে চাকরি",
+              "d_en": "Original Bengali-source description: পিপলস ওরিয়েন্টেড প্রোগ্রাম ইমপ্লিমেন্টেশন (পপি) সংস্থা সহকারী পরিচালক—ক্ষুদ্রঋণ পদে নিয়োগের জন্য বিজ্ঞপ্তি প্রকাশ করেছে।",
+              "d_bn": "পিপলস ওরিয়েন্টেড প্রোগ্রাম ইমপ্লিমেন্টেশন (পপি) সংস্থা সহকারী পরিচালক—ক্ষুদ্রঋণ পদে নিয়োগের জন্য বিজ্ঞপ্তি প্রকাশ করেছে।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:23:24Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/education/examination/6hyxsnzrg4",
+              "en": "Original Bangla headline: মেডিকেল ও ডেন্টাল ভর্তি পরীক্ষা: শিক্ষার্থীদের যে যে বিষয়ে সতর্ক করল স্বাস্থ্যশিক্ষা অধিদপ্তর",
+              "bn": "মেডিকেল ও ডেন্টাল ভর্তি পরীক্ষা: শিক্ষার্থীদের যে যে বিষয়ে সতর্ক করল স্বাস্থ্যশিক্ষা অধিদপ্তর",
+              "d_en": "Original Bengali-source description: এমবিবিএস ও বিডিএস কোর্সে ২০২৬-২০২৭ শিক্ষাবর্ষের ভর্তি পরীক্ষায় অংশগ্রহণকারীদের জন্য বিশেষ বার্তা ও সতর্কতা জারি করেছে স্বাস্থ্যশিক্ষা অধিদপ্তর।",
+              "d_bn": "এমবিবিএস ও বিডিএস কোর্সে ২০২৬-২০২৭ শিক্ষাবর্ষের ভর্তি পরীক্ষায় অংশগ্রহণকারীদের জন্য বিশেষ বার্তা ও সতর্কতা জারি করেছে স্বাস্থ্যশিক্ষা অধিদপ্তর।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:07:13Z",
               "date": "2026-12-14"
             }
           ]
@@ -15901,6 +16633,30 @@
               "feed": "rss",
               "language": "en",
               "publishedAt": "2026-12-14T08:15:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/business/economics/4adpsu22r9",
+              "en": "Original Bangla headline: ট্রিলিয়ন ডলারের অর্থনীতি গড়তে এভিয়েশন খাতে বিনিয়োগ বাড়াতে চায় সরকার: অর্থমন্ত্রী",
+              "bn": "ট্রিলিয়ন ডলারের অর্থনীতি গড়তে এভিয়েশন খাতে বিনিয়োগ বাড়াতে চায় সরকার: অর্থমন্ত্রী",
+              "d_en": "Original Bengali-source description: ট্রিলিয়ন ডলারের অর্থনীতি গড়তে এভিয়েশন খাতে বিনিয়োগ বাড়াতে চায় সরকার: অর্থমন্ত্রী",
+              "d_bn": "ট্রিলিয়ন ডলারের অর্থনীতি গড়তে এভিয়েশন খাতে বিনিয়োগ বাড়াতে চায় সরকার: অর্থমন্ত্রী",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:37:26Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/snwzfhxgmk",
+              "en": "Original Bangla headline: ব্র্যাক ব্যাংকের চিফ কাস্টমার এক্সপেরিয়েন্স অফিসার সামরিন বোখারী",
+              "bn": "ব্র্যাক ব্যাংকের চিফ কাস্টমার এক্সপেরিয়েন্স অফিসার সামরিন বোখারী",
+              "d_en": "Original Bengali-source description: ব্র্যাক ব্যাংকের গ্রাহককেন্দ্রিক কৌশল বাস্তবায়ন, সেবার উৎকর্ষ সাধন এবং প্রতিটি পর্যায়ে গ্রাহকদের জন্য সহজ ও স্বাচ্ছন্দ্যময় ব্যাংকিং–সেবা নিশ্চিত করতে কাজ করবেন তিনি।",
+              "d_bn": "ব্র্যাক ব্যাংকের গ্রাহককেন্দ্রিক কৌশল বাস্তবায়ন, সেবার উৎকর্ষ সাধন এবং প্রতিটি পর্যায়ে গ্রাহকদের জন্য সহজ ও স্বাচ্ছন্দ্যময় ব্যাংকিং–সেবা নিশ্চিত করতে কাজ করবেন তিনি।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:18:06Z",
               "date": "2026-12-14"
             }
           ]
@@ -16317,6 +17073,42 @@
               "language": "en",
               "publishedAt": "2026-12-14T10:35:00Z",
               "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/campus/news/1190264",
+              "en": "Original Bangla headline: জাবিতে মাদরাসা শিক্ষার্থীদের প্রতি বৈষম্যের প্রতিবাদে মানববন্ধন",
+              "bn": "জাবিতে মাদরাসা শিক্ষার্থীদের প্রতি বৈষম্যের প্রতিবাদে মানববন্ধন",
+              "d_en": "Original Bengali-source description: জাহাঙ্গীরনগর বিশ্ববিদ্যালয়ের (জাবি) ২০২৬–২৭ শিক্ষাবর্ষের স্নাতক (সম্মান) প্রথম বর্ষের ভর্তি পরীক্ষায় মাদ্রাসা শিক্ষার্থীদের প্রতি বৈষম্যের অভিযোগ...",
+              "d_bn": "জাহাঙ্গীরনগর বিশ্ববিদ্যালয়ের (জাবি) ২০২৬–২৭ শিক্ষাবর্ষের স্নাতক (সম্মান) প্রথম বর্ষের ভর্তি পরীক্ষায় মাদ্রাসা শিক্ষার্থীদের প্রতি বৈষম্যের অভিযোগ...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:43:23Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/campus/news/1190253",
+              "en": "Original Bangla headline: জাবিপ্রবিতে যথাযোগ্য মর্যাদায় শহীদ বুদ্ধিজীবী দিবস পালিত",
+              "bn": "জাবিপ্রবিতে যথাযোগ্য মর্যাদায় শহীদ বুদ্ধিজীবী দিবস পালিত",
+              "d_en": "Original Bengali-source description: প্রভাত ফেরির মধ্য দিয়ে এদিনের কর্মসূচি শুরু হয়। পরবর্তীতে সকাল ১০.৩০টায় বিশ্ববিদ্যালয়ের একাডেমিক ভবনের কনফারেন্স রুমে শহীদ বুদ্ধিজীবী দিবসের আলোচনা সভা অনুষ্ঠিত হয়...",
+              "d_bn": "প্রভাত ফেরির মধ্য দিয়ে এদিনের কর্মসূচি শুরু হয়। পরবর্তীতে সকাল ১০.৩০টায় বিশ্ববিদ্যালয়ের একাডেমিক ভবনের কনফারেন্স রুমে শহীদ বুদ্ধিজীবী দিবসের আলোচনা সভা অনুষ্ঠিত হয়...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:25:37Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/acc-files-case-against-journalist-farzana-rupa-over-wealth-statement-1633031",
+              "en": "ACC files case against journalist Farzana Rupa over wealth statement",
+              "bn": "মূল ইংরেজি শিরোনাম: ACC files case against journalist Farzana Rupa over wealth statement",
+              "d_en": "The directive, issued under Section 26(1) of the Anti-Corruption Commission Act, 2004, was sent to Farzana Rupa through the Superintendent of Munshiganj District Jail.",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: The directive, issued under Section 26(1) of the Anti-Corruption Commission Act, 2004, was sent to Farzana Rupa through the Superintendent of Munshiganj District Jail.",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T11:25:00Z",
+              "date": "2026-12-14"
             }
           ]
         },
@@ -16395,6 +17187,18 @@
               "feed": "rss",
               "language": "en",
               "publishedAt": "2026-12-14T09:15:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://trust.prothomalo.com/video/o8g7rg18pi",
+              "en": "Original Bangla headline: প্রতিকূলতার বেড়াজাল পেরিয়ে প্রাণিবিজ্ঞানী হওয়ার পথে জান্নাতুল",
+              "bn": "প্রতিকূলতার বেড়াজাল পেরিয়ে প্রাণিবিজ্ঞানী হওয়ার পথে জান্নাতুল",
+              "d_en": "Original Bengali-source description: প্রতিকূলতার বেড়াজাল পেরিয়ে প্রাণিবিজ্ঞানী হওয়ার পথে জান্নাতুল",
+              "d_bn": "প্রতিকূলতার বেড়াজাল পেরিয়ে প্রাণিবিজ্ঞানী হওয়ার পথে জান্নাতুল",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:30:00Z",
               "date": "2026-12-14"
             }
           ]
@@ -16810,6 +17614,42 @@
               "feed": "rss",
               "language": "en",
               "publishedAt": "2026-12-14T09:20:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/court/former-biman-md-shafiqur-rahman-discharged-wife-2-others-face-trial-child-abuse",
+              "en": "Former Biman MD Shafiqur Rahman discharged; wife, 2 others face trial in child abuse case",
+              "bn": "মূল ইংরেজি শিরোনাম: Former Biman MD Shafiqur Rahman discharged; wife, 2 others face trial in child abuse case",
+              "d_en": "Public Prosecutor Mohammad Shamsuzzaman Dipu said the prosecution would challenge Shafiqur&#039;s discharge before the High Court.",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: Public Prosecutor Mohammad Shamsuzzaman Dipu said the prosecution would challenge Shafiqur&#039;s discharge before the High Court.",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T11:05:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/hadi-murder-case-hc-seeks-explanations-judge-3-others-over-omission-section-302-1633011",
+              "en": "Hadi murder case: HC seeks explanations from judge, 3 others over omission of Section 302",
+              "bn": "মূল ইংরেজি শিরোনাম: Hadi murder case: HC seeks explanations from judge, 3 others over omission of Section 302",
+              "d_en": "They have until 14 January 2027 to explain why the murder provision was missing from court documents.",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: They have until 14 January 2027 to explain why the murder provision was missing from court documents.",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T11:05:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/bangladesh-hopes-sign-new-ganges-water-sharing-treaty-india-anee-1632996",
+              "en": "Bangladesh hopes to sign new Ganges water-sharing treaty with India: Anee",
+              "bn": "মূল ইংরেজি শিরোনাম: Bangladesh hopes to sign new Ganges water-sharing treaty with India: Anee",
+              "d_en": "Bangladesh wants the new treaty to restore the 1977 agreement&#039;s guarantee clause, which the water resources minister says is crucial to securing an equitable share of the river for the country.",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: Bangladesh wants the new treaty to restore the 1977 agreement&#039;s guarantee clause, which the water resources minister says is crucial to securing an equitable share of the river for the country.",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T10:45:00Z",
               "date": "2026-12-14"
             }
           ]
@@ -21483,7 +22323,7 @@
     {
       "date": "2026",
       "source": "researched-archive",
-      "updatedAt": "2026-12-14T11:05:14Z",
+      "updatedAt": "2026-12-14T11:47:07Z",
       "title_en": "Yearly Current Affairs — 2026",
       "title_bn": "বার্ষিক কারেন্ট অ্যাফেয়ার্স — ২০২৬",
       "top": [
@@ -24533,6 +25373,294 @@
               "language": "bn",
               "publishedAt": "2026-12-14T11:03:36Z",
               "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1190266",
+              "en": "Original Bangla headline: ইউপি নির্বাচনে বাবার প্রতিদ্বন্দ্বী ছেলে",
+              "bn": "ইউপি নির্বাচনে বাবার প্রতিদ্বন্দ্বী ছেলে",
+              "d_en": "Original Bengali-source description: আসন্ন ইউনিয়ন পরিষদ নির্বাচনকে সামনে রেখে নড়াইল সদর উপজেলার ১৩টি ইউনিয়নে বিএনপির সম্ভাব্য প্রার্থীদের কাছে দলীয় মনোনয়ন ফরম বিক্রি...",
+              "d_bn": "আসন্ন ইউনিয়ন পরিষদ নির্বাচনকে সামনে রেখে নড়াইল সদর উপজেলার ১৩টি ইউনিয়নে বিএনপির সম্ভাব্য প্রার্থীদের কাছে দলীয় মনোনয়ন ফরম বিক্রি...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:46:44Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/economy/news/1190265",
+              "en": "Original Bangla headline: কোহিনূর কেমিক্যাল কোম্পানির বিশেষ সাধারণ সভা",
+              "bn": "কোহিনূর কেমিক্যাল কোম্পানির বিশেষ সাধারণ সভা",
+              "d_en": "Original Bengali-source description: দেশের স্বনামধন্য প্রসাধনী প্রস্তুতকারক ও বিপণনকারী প্রতিষ্ঠান কোহিনূর কেমিক্যাল কোম্পানি (বাংলাদেশ) পিএলসির বিশেষ সাধারণ সভা অনুষ্ঠিত হয়েছে...",
+              "d_bn": "দেশের স্বনামধন্য প্রসাধনী প্রস্তুতকারক ও বিপণনকারী প্রতিষ্ঠান কোহিনূর কেমিক্যাল কোম্পানি (বাংলাদেশ) পিএলসির বিশেষ সাধারণ সভা অনুষ্ঠিত হয়েছে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:44:02Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/entertainment/news/1190263",
+              "en": "Original Bangla headline: ইব্রাহিমের কাছে ক্ষমা চাইলেন আলিয়া? ভাইরাল পোস্ট ঘিরে বিতর্ক",
+              "bn": "ইব্রাহিমের কাছে ক্ষমা চাইলেন আলিয়া? ভাইরাল পোস্ট ঘিরে বিতর্ক",
+              "d_en": "Original Bengali-source description: বলিউড অভিনেত্রী আলিয়া ভাটকে ঘিরে নতুন করে বিতর্ক তৈরি হয়েছে। অভিনেতা ইব্রাহিম আলি খানকে নিয়ে পুরোনো একটি ভিডিও প্রকাশ্যে আসার.....",
+              "d_bn": "বলিউড অভিনেত্রী আলিয়া ভাটকে ঘিরে নতুন করে বিতর্ক তৈরি হয়েছে। অভিনেতা ইব্রাহিম আলি খানকে নিয়ে পুরোনো একটি ভিডিও প্রকাশ্যে আসার.....",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:41:18Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/international/news/1190262",
+              "en": "Original Bangla headline: পথকুকুরকে ধরে নিয়ে হত্যা, ফ্রিজে মিললো রান্না করা মাংস",
+              "bn": "পথকুকুরকে ধরে নিয়ে হত্যা, ফ্রিজে মিললো রান্না করা মাংস",
+              "d_en": "Original Bengali-source description: শনিবার (১২ ডিসেম্বর) রাতে দিল্লির উত্তম নগরের মহারানি এনক্লেভ এলাকায় এ ঘটনা সামনে আসে...",
+              "d_bn": "শনিবার (১২ ডিসেম্বর) রাতে দিল্লির উত্তম নগরের মহারানি এনক্লেভ এলাকায় এ ঘটনা সামনে আসে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:41:09Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/law-courts/news/1190261",
+              "en": "Original Bangla headline: বিএনপিতে ফিরবেন কি না প্রশ্নে ‘কিলাইতে যাব’ বললেন শাহজাহান ওমর",
+              "bn": "বিএনপিতে ফিরবেন কি না প্রশ্নে ‘কিলাইতে যাব’ বললেন শাহজাহান ওমর",
+              "d_en": "Original Bengali-source description: বিএনপিতে আবার যোগ দেবেন কি না, এমন প্রশ্ন শুনে ক্ষুব্ধ প্রতিক্রিয়া দেখিয়েছেন সাবেক সংসদ সদস্য ব্যারিস্টার শাহজাহান ওমর। আদালত চত্বর থেকে হাজতখানায় নেওয়ার পথে এক ব্যক্তির প্রশ্নের জবাবে হাত মুষ্টিবদ্ধ",
+              "d_bn": "বিএনপিতে আবার যোগ দেবেন কি না, এমন প্রশ্ন শুনে ক্ষুব্ধ প্রতিক্রিয়া দেখিয়েছেন সাবেক সংসদ সদস্য ব্যারিস্টার শাহজাহান ওমর। আদালত চত্বর থেকে হাজতখানায় নেওয়ার পথে এক ব্যক্তির প্রশ্নের জবাবে হাত মুষ্টিবদ্ধ",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:39:23Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1190260",
+              "en": "Original Bangla headline: ঘুস নিয়ে প্রশ্ন করায় সাংবাদিককে লাথি মারার হুমকি দিলেন এসআই",
+              "bn": "ঘুস নিয়ে প্রশ্ন করায় সাংবাদিককে লাথি মারার হুমকি দিলেন এসআই",
+              "d_en": "Original Bengali-source description: ঘুসের টাকা নিয়ে প্রশ্ন করায় ব্রাহ্মণবাড়িয়ায় মহসিন পারভেজ নামে এক সাংবাদিককে লাথি মেরে কপাল ছিঁড়ে ফেলার হুমকি দিলেন পুলিশের এক উপপরিদর্শক...",
+              "d_bn": "ঘুসের টাকা নিয়ে প্রশ্ন করায় ব্রাহ্মণবাড়িয়ায় মহসিন পারভেজ নামে এক সাংবাদিককে লাথি মেরে কপাল ছিঁড়ে ফেলার হুমকি দিলেন পুলিশের এক উপপরিদর্শক...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:36:50Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/international/news/1190259",
+              "en": "Original Bangla headline: ভারতের কয়লাখনিতে বিস্ফোরণে নিহত ২, ভূগর্ভে আটকা আরও ৪৮ শ্রমিক",
+              "bn": "ভারতের কয়লাখনিতে বিস্ফোরণে নিহত ২, ভূগর্ভে আটকা আরও ৪৮ শ্রমিক",
+              "d_en": "Original Bengali-source description: ভারতের পশ্চিমবঙ্গের চিনাকুড়ি কয়লাখনিতে বিস্ফোরণে দুজন নিহত হয়েছেন। এ ঘটনায় ভূগর্ভে আটকা পড়েছেন ৪৮ জন শ্রমিক। তাদের উদ্ধারে অভিযান চলছে...",
+              "d_bn": "ভারতের পশ্চিমবঙ্গের চিনাকুড়ি কয়লাখনিতে বিস্ফোরণে দুজন নিহত হয়েছেন। এ ঘটনায় ভূগর্ভে আটকা পড়েছেন ৪৮ জন শ্রমিক। তাদের উদ্ধারে অভিযান চলছে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:34:39Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/ujgcrm1lg0",
+              "en": "Original Bangla headline: টানা তৃতীয়বার সেরা ব্র্যান্ডের স্বীকৃতি পেল আকিজ বোর্ড",
+              "bn": "টানা তৃতীয়বার সেরা ব্র্যান্ডের স্বীকৃতি পেল আকিজ বোর্ড",
+              "d_en": "Original Bengali-source description: টানা তৃতীয়বার সেরা ব্র্যান্ডের স্বীকৃতি পেল আকিজ বোর্ড",
+              "d_bn": "টানা তৃতীয়বার সেরা ব্র্যান্ডের স্বীকৃতি পেল আকিজ বোর্ড",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:31:40Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/economy/news/1190256",
+              "en": "Original Bangla headline: কোহিনূর কেমিক্যালের ৩৯তম বার্ষিক সাধারণ সভা",
+              "bn": "কোহিনূর কেমিক্যালের ৩৯তম বার্ষিক সাধারণ সভা",
+              "d_en": "Original Bengali-source description: দেশের স্বনামধন্য প্রসাধনী প্রস্তুতকারক ও বিপণনকারী প্রতিষ্ঠান কোহিনূর কেমিক্যাল কোম্পানি পিএলসির ৩৯তম বার্ষিক সাধারণ সভা সম্পন্ন হয়েছে। সোমবার (১৪ ডিসেম্বর) বিকেল ৩টা ১৫ মিনিটে ডিজিটাল প্ল্যাটফর্মে এই...",
+              "d_bn": "দেশের স্বনামধন্য প্রসাধনী প্রস্তুতকারক ও বিপণনকারী প্রতিষ্ঠান কোহিনূর কেমিক্যাল কোম্পানি পিএলসির ৩৯তম বার্ষিক সাধারণ সভা সম্পন্ন হয়েছে। সোমবার (১৪ ডিসেম্বর) বিকেল ৩টা ১৫ মিনিটে ডিজিটাল প্ল্যাটফর্মে এই...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:28:22Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/amksjebnv5",
+              "en": "Original Bangla headline: প্রথম শ্রেণিতে ভর্তির লটারি আগামীকাল অন্য শ্রেণিতে পরীক্ষায় ভর্তি",
+              "bn": "প্রথম শ্রেণিতে ভর্তির লটারি আগামীকাল অন্য শ্রেণিতে পরীক্ষায় ভর্তি",
+              "d_en": "Original Bengali-source description: প্রথম শ্রেণিতে লটারিতে ভর্তি। তবে বিদ্যালয়ের অন্যান্য সব শ্রেণিতে ভর্তি পরীক্ষার মাধ্যমে শিক্ষার্থী ভর্তি করা হবে।",
+              "d_bn": "প্রথম শ্রেণিতে লটারিতে ভর্তি। তবে বিদ্যালয়ের অন্যান্য সব শ্রেণিতে ভর্তি পরীক্ষার মাধ্যমে শিক্ষার্থী ভর্তি করা হবে।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:27:09Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1190254",
+              "en": "Original Bangla headline: সড়ক দুর্ঘটনায় শুধু চালককে দায়ী নয়, দরকার পুরো ব্যবস্থার উন্নয়ন",
+              "bn": "সড়ক দুর্ঘটনায় শুধু চালককে দায়ী নয়, দরকার পুরো ব্যবস্থার উন্নয়ন",
+              "d_en": "Original Bengali-source description: সড়ক দুর্ঘটনার ক্ষেত্রে শুধু চালককে দায়ী না করে সড়ক অবকাঠামো, যানবাহন, পরিবেশ ও সড়ক ব্যবহারকারীদের ভূমিকা বিবেচনায় নিয়ে পুরো ব্যবস্থার উন্নয়ন...",
+              "d_bn": "সড়ক দুর্ঘটনার ক্ষেত্রে শুধু চালককে দায়ী না করে সড়ক অবকাঠামো, যানবাহন, পরিবেশ ও সড়ক ব্যবহারকারীদের ভূমিকা বিবেচনায় নিয়ে পুরো ব্যবস্থার উন্নয়ন...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:25:38Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1190252",
+              "en": "Original Bangla headline: নদীভাঙনে নিঃস্ব গোলেনুরের শেষ আশ্রয়েও ভাঙনের শঙ্কা",
+              "bn": "নদীভাঙনে নিঃস্ব গোলেনুরের শেষ আশ্রয়েও ভাঙনের শঙ্কা",
+              "d_en": "Original Bengali-source description: ৭৫ বছর বয়সেও জীবিকার তাগিদে অন্যের জমিতে কৃষিশ্রমিকের কাজ করেন গোলেনুর বেওয়া। স্বামী মারা গেছেন এক বছর আগে, চার ছেলে...",
+              "d_bn": "৭৫ বছর বয়সেও জীবিকার তাগিদে অন্যের জমিতে কৃষিশ্রমিকের কাজ করেন গোলেনুর বেওয়া। স্বামী মারা গেছেন এক বছর আগে, চার ছেলে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:21:53Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/sports/football/wer5q4inw3",
+              "en": "Original Bangla headline: হার, হার, হার, হার, হার, জয়, জয়, জয়, জয়, জয়, ড্র, ড্র, ড্র, ড্র, ড্র",
+              "bn": "হার, হার, হার, হার, হার, জয়, জয়, জয়, জয়, জয়, ড্র, ড্র, ড্র, ড্র, ড্র",
+              "d_en": "Original Bengali-source description: ইংল্যান্ডে দ্বিতীয় স্তরের লিগ চ্যাম্পিয়নশিপে সর্বশেষ ম্যাচে ড্র করে অদ্ভুত এক কীর্তির জন্ম দিয়েছে নরউইচ সিটি।",
+              "d_bn": "ইংল্যান্ডে দ্বিতীয় স্তরের লিগ চ্যাম্পিয়নশিপে সর্বশেষ ম্যাচে ড্র করে অদ্ভুত এক কীর্তির জন্ম দিয়েছে নরউইচ সিটি।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:19:30Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/religion/islam/dgswdjyz14",
+              "en": "Original Bangla headline: মহান আল্লাহ যে দুই শ্রেণির বিরুদ্ধে যুদ্ধ ঘোষণা করেছেন",
+              "bn": "মহান আল্লাহ যে দুই শ্রেণির বিরুদ্ধে যুদ্ধ ঘোষণা করেছেন",
+              "d_en": "Original Bengali-source description: কোরআন–হাদিসে বহু পাপের ভয়াবহ পরিণতির কথা আছে। তবে এর মধ্যে দুই শ্রেণির মানুষের বিরুদ্ধে মহান আল্লাহ সরাসরি নিজের পক্ষ থেকে যুদ্ধের ঘোষণা দিয়েছেন।",
+              "d_bn": "কোরআন–হাদিসে বহু পাপের ভয়াবহ পরিণতির কথা আছে। তবে এর মধ্যে দুই শ্রেণির মানুষের বিরুদ্ধে মহান আল্লাহ সরাসরি নিজের পক্ষ থেকে যুদ্ধের ঘোষণা দিয়েছেন।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:17:30Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/education/news/1190251",
+              "en": "Original Bangla headline: জাবির ভর্তিতে মাদরাসা শিক্ষার্থীদের বৈষম্য নিরসনের দাবি ইউটিএলের",
+              "bn": "জাবির ভর্তিতে মাদরাসা শিক্ষার্থীদের বৈষম্য নিরসনের দাবি ইউটিএলের",
+              "d_en": "Original Bengali-source description: জাবির ভর্তিতে মাদরাসা শিক্ষার্থীদের বৈষম্য নিরসনের দাবি ইউটিএলের",
+              "d_bn": "জাবির ভর্তিতে মাদরাসা শিক্ষার্থীদের বৈষম্য নিরসনের দাবি ইউটিএলের",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:17:23Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1190250",
+              "en": "Original Bangla headline: ভ্রাম্যমাণ ল্যাবে খাদ্য পরীক্ষা, তিন প্রতিষ্ঠান মালিককে জরিমানা",
+              "bn": "ভ্রাম্যমাণ ল্যাবে খাদ্য পরীক্ষা, তিন প্রতিষ্ঠান মালিককে জরিমানা",
+              "d_en": "Original Bengali-source description: ভ্রাম্যমাণ ল্যাবে খাদ্য পরীক্ষা, তিন প্রতিষ্ঠান মালিককে জরিমানা",
+              "d_bn": "ভ্রাম্যমাণ ল্যাবে খাদ্য পরীক্ষা, তিন প্রতিষ্ঠান মালিককে জরিমানা",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:15:24Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1190249",
+              "en": "Original Bangla headline: নারীকে হত্যায় সাবেক স্বামী ও প্রেমিকের যাবজ্জীবন",
+              "bn": "নারীকে হত্যায় সাবেক স্বামী ও প্রেমিকের যাবজ্জীবন",
+              "d_en": "Original Bengali-source description: নারীকে হত্যায় সাবেক স্বামী ও প্রেমিকের যাবজ্জীবন",
+              "d_bn": "নারীকে হত্যায় সাবেক স্বামী ও প্রেমিকের যাবজ্জীবন",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:12:46Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/entertainment/news/1190248",
+              "en": "Original Bangla headline: তিন বিয়ে করেও সম্মানিত রুনা লায়লা, যা বললেন ন্যানসি",
+              "bn": "তিন বিয়ে করেও সম্মানিত রুনা লায়লা, যা বললেন ন্যানসি",
+              "d_en": "Original Bengali-source description: তিন বিয়ে করেও সম্মানিত রুনা লায়লা, যা বললেন ন্যানসি",
+              "d_bn": "তিন বিয়ে করেও সম্মানিত রুনা লায়লা, যা বললেন ন্যানসি",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:12:45Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1190247",
+              "en": "Original Bangla headline: শ্রীবরদী সীমান্ত দিয়ে অনুপ্রবেশের সময় ৭ বাংলাদেশি আটক",
+              "bn": "শ্রীবরদী সীমান্ত দিয়ে অনুপ্রবেশের সময় ৭ বাংলাদেশি আটক",
+              "d_en": "Original Bengali-source description: শ্রীবরদী সীমান্ত দিয়ে অনুপ্রবেশের সময় ৭ বাংলাদেশি আটক",
+              "d_bn": "শ্রীবরদী সীমান্ত দিয়ে অনুপ্রবেশের সময় ৭ বাংলাদেশি আটক",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:10:46Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/international/news/1190246",
+              "en": "Original Bangla headline: গৃহযুদ্ধের পথে ইসরায়েল?",
+              "bn": "গৃহযুদ্ধের পথে ইসরায়েল?",
+              "d_en": "Original Bengali-source description: গৃহযুদ্ধের পথে ইসরায়েল?",
+              "d_bn": "গৃহযুদ্ধের পথে ইসরায়েল?",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:08:49Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1190245",
+              "en": "Original Bangla headline: মেহেরপুরে নিখোঁজের দুইদিন পর নদী থেকে তরুণের মরদেহ উদ্ধার",
+              "bn": "মেহেরপুরে নিখোঁজের দুইদিন পর নদী থেকে তরুণের মরদেহ উদ্ধার",
+              "d_en": "Original Bengali-source description: মেহেরপুরে নিখোঁজের দুইদিন পর নদী থেকে তরুণের মরদেহ উদ্ধার",
+              "d_bn": "মেহেরপুরে নিখোঁজের দুইদিন পর নদী থেকে তরুণের মরদেহ উদ্ধার",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:07:40Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/jago-jobs/news/1190244",
+              "en": "Original Bangla headline: ধান গবেষণা ইনস্টিটিউটে ৯ম গ্রেডে নিয়োগ, আবেদন ফি ২২৩ টাকা",
+              "bn": "ধান গবেষণা ইনস্টিটিউটে ৯ম গ্রেডে নিয়োগ, আবেদন ফি ২২৩ টাকা",
+              "d_en": "Original Bengali-source description: ধান গবেষণা ইনস্টিটিউটে ৯ম গ্রেডে নিয়োগ, আবেদন ফি ২২৩ টাকা",
+              "d_bn": "ধান গবেষণা ইনস্টিটিউটে ৯ম গ্রেডে নিয়োগ, আবেদন ফি ২২৩ টাকা",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:06:53Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/politics/qbnjthvlfb",
+              "en": "Original Bangla headline: বুদ্ধিজীবী হত্যাকাণ্ডের সঙ্গে জামায়াত নয়, ভারত ও তাদের অনুগত বাহিনী জড়িত: তাহের",
+              "bn": "বুদ্ধিজীবী হত্যাকাণ্ডের সঙ্গে জামায়াত নয়, ভারত ও তাদের অনুগত বাহিনী জড়িত: তাহের",
+              "d_en": "Original Bengali-source description: বিরোধীদলীয় উপনেতা বলেন, ১৯৭১ সালের ১৪ ডিসেম্বর যত মেধাবীকে হত্যা করা হয়েছিল, গত ৫৫ বছরে অপশাসনের কারণে তার বহুগুণ মেধাবীকে দেশ ছাড়তে বাধ্য করা হয়েছে।",
+              "d_bn": "বিরোধীদলীয় উপনেতা বলেন, ১৯৭১ সালের ১৪ ডিসেম্বর যত মেধাবীকে হত্যা করা হয়েছিল, গত ৫৫ বছরে অপশাসনের কারণে তার বহুগুণ মেধাবীকে দেশ ছাড়তে বাধ্য করা হয়েছে।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:00:40Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/entertainment/hollywood/2jif5dqbni",
+              "en": "Original Bangla headline: ৬ হাজারে ক্যারিয়ার শুরু, এখন ২০০ কোটির মালিক! ৫ কোটি অনুসারী",
+              "bn": "৬ হাজারে ক্যারিয়ার শুরু, এখন ২০০ কোটির মালিক! ৫ কোটি অনুসারী",
+              "d_en": "Original Bengali-source description: জনপ্রিয় এই অভিনেত্রীর সম্পদের পরিমাণ বাংলাদেশি মুদ্রায় ২০০ কোটি টাকার বেশি। ইনস্টাগ্রামে অনুসারী প্রায় ৪ কোটি ৭৬ লাখ।",
+              "d_bn": "জনপ্রিয় এই অভিনেত্রীর সম্পদের পরিমাণ বাংলাদেশি মুদ্রায় ২০০ কোটি টাকার বেশি। ইনস্টাগ্রামে অনুসারী প্রায় ৪ কোটি ৭৬ লাখ।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:00:00Z",
+              "date": "2026-12-14"
             }
           ]
         },
@@ -24647,6 +25775,30 @@
               "feed": "rss",
               "language": "bn",
               "publishedAt": "2026-12-14T09:54:41Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/chakri/employment/93rygdg683",
+              "en": "Original Bangla headline: স্থায়ী হলে বেতন ৯৮,৪২০ টাকা, মিলবে শহর ভাতা ও সংস্থার গাড়ি—পপিতে চাকরি",
+              "bn": "স্থায়ী হলে বেতন ৯৮,৪২০ টাকা, মিলবে শহর ভাতা ও সংস্থার গাড়ি—পপিতে চাকরি",
+              "d_en": "Original Bengali-source description: পিপলস ওরিয়েন্টেড প্রোগ্রাম ইমপ্লিমেন্টেশন (পপি) সংস্থা সহকারী পরিচালক—ক্ষুদ্রঋণ পদে নিয়োগের জন্য বিজ্ঞপ্তি প্রকাশ করেছে।",
+              "d_bn": "পিপলস ওরিয়েন্টেড প্রোগ্রাম ইমপ্লিমেন্টেশন (পপি) সংস্থা সহকারী পরিচালক—ক্ষুদ্রঋণ পদে নিয়োগের জন্য বিজ্ঞপ্তি প্রকাশ করেছে।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:23:24Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/education/examination/6hyxsnzrg4",
+              "en": "Original Bangla headline: মেডিকেল ও ডেন্টাল ভর্তি পরীক্ষা: শিক্ষার্থীদের যে যে বিষয়ে সতর্ক করল স্বাস্থ্যশিক্ষা অধিদপ্তর",
+              "bn": "মেডিকেল ও ডেন্টাল ভর্তি পরীক্ষা: শিক্ষার্থীদের যে যে বিষয়ে সতর্ক করল স্বাস্থ্যশিক্ষা অধিদপ্তর",
+              "d_en": "Original Bengali-source description: এমবিবিএস ও বিডিএস কোর্সে ২০২৬-২০২৭ শিক্ষাবর্ষের ভর্তি পরীক্ষায় অংশগ্রহণকারীদের জন্য বিশেষ বার্তা ও সতর্কতা জারি করেছে স্বাস্থ্যশিক্ষা অধিদপ্তর।",
+              "d_bn": "এমবিবিএস ও বিডিএস কোর্সে ২০২৬-২০২৭ শিক্ষাবর্ষের ভর্তি পরীক্ষায় অংশগ্রহণকারীদের জন্য বিশেষ বার্তা ও সতর্কতা জারি করেছে স্বাস্থ্যশিক্ষা অধিদপ্তর।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:07:13Z",
               "date": "2026-12-14"
             }
           ]
@@ -24932,6 +26084,30 @@
               "feed": "rss",
               "language": "en",
               "publishedAt": "2026-12-14T08:15:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/business/economics/4adpsu22r9",
+              "en": "Original Bangla headline: ট্রিলিয়ন ডলারের অর্থনীতি গড়তে এভিয়েশন খাতে বিনিয়োগ বাড়াতে চায় সরকার: অর্থমন্ত্রী",
+              "bn": "ট্রিলিয়ন ডলারের অর্থনীতি গড়তে এভিয়েশন খাতে বিনিয়োগ বাড়াতে চায় সরকার: অর্থমন্ত্রী",
+              "d_en": "Original Bengali-source description: ট্রিলিয়ন ডলারের অর্থনীতি গড়তে এভিয়েশন খাতে বিনিয়োগ বাড়াতে চায় সরকার: অর্থমন্ত্রী",
+              "d_bn": "ট্রিলিয়ন ডলারের অর্থনীতি গড়তে এভিয়েশন খাতে বিনিয়োগ বাড়াতে চায় সরকার: অর্থমন্ত্রী",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:37:26Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/snwzfhxgmk",
+              "en": "Original Bangla headline: ব্র্যাক ব্যাংকের চিফ কাস্টমার এক্সপেরিয়েন্স অফিসার সামরিন বোখারী",
+              "bn": "ব্র্যাক ব্যাংকের চিফ কাস্টমার এক্সপেরিয়েন্স অফিসার সামরিন বোখারী",
+              "d_en": "Original Bengali-source description: ব্র্যাক ব্যাংকের গ্রাহককেন্দ্রিক কৌশল বাস্তবায়ন, সেবার উৎকর্ষ সাধন এবং প্রতিটি পর্যায়ে গ্রাহকদের জন্য সহজ ও স্বাচ্ছন্দ্যময় ব্যাংকিং–সেবা নিশ্চিত করতে কাজ করবেন তিনি।",
+              "d_bn": "ব্র্যাক ব্যাংকের গ্রাহককেন্দ্রিক কৌশল বাস্তবায়ন, সেবার উৎকর্ষ সাধন এবং প্রতিটি পর্যায়ে গ্রাহকদের জন্য সহজ ও স্বাচ্ছন্দ্যময় ব্যাংকিং–সেবা নিশ্চিত করতে কাজ করবেন তিনি।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:18:06Z",
               "date": "2026-12-14"
             }
           ]
@@ -25888,6 +27064,42 @@
               "language": "en",
               "publishedAt": "2026-12-14T10:35:00Z",
               "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/campus/news/1190264",
+              "en": "Original Bangla headline: জাবিতে মাদরাসা শিক্ষার্থীদের প্রতি বৈষম্যের প্রতিবাদে মানববন্ধন",
+              "bn": "জাবিতে মাদরাসা শিক্ষার্থীদের প্রতি বৈষম্যের প্রতিবাদে মানববন্ধন",
+              "d_en": "Original Bengali-source description: জাহাঙ্গীরনগর বিশ্ববিদ্যালয়ের (জাবি) ২০২৬–২৭ শিক্ষাবর্ষের স্নাতক (সম্মান) প্রথম বর্ষের ভর্তি পরীক্ষায় মাদ্রাসা শিক্ষার্থীদের প্রতি বৈষম্যের অভিযোগ...",
+              "d_bn": "জাহাঙ্গীরনগর বিশ্ববিদ্যালয়ের (জাবি) ২০২৬–২৭ শিক্ষাবর্ষের স্নাতক (সম্মান) প্রথম বর্ষের ভর্তি পরীক্ষায় মাদ্রাসা শিক্ষার্থীদের প্রতি বৈষম্যের অভিযোগ...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:43:23Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/campus/news/1190253",
+              "en": "Original Bangla headline: জাবিপ্রবিতে যথাযোগ্য মর্যাদায় শহীদ বুদ্ধিজীবী দিবস পালিত",
+              "bn": "জাবিপ্রবিতে যথাযোগ্য মর্যাদায় শহীদ বুদ্ধিজীবী দিবস পালিত",
+              "d_en": "Original Bengali-source description: প্রভাত ফেরির মধ্য দিয়ে এদিনের কর্মসূচি শুরু হয়। পরবর্তীতে সকাল ১০.৩০টায় বিশ্ববিদ্যালয়ের একাডেমিক ভবনের কনফারেন্স রুমে শহীদ বুদ্ধিজীবী দিবসের আলোচনা সভা অনুষ্ঠিত হয়...",
+              "d_bn": "প্রভাত ফেরির মধ্য দিয়ে এদিনের কর্মসূচি শুরু হয়। পরবর্তীতে সকাল ১০.৩০টায় বিশ্ববিদ্যালয়ের একাডেমিক ভবনের কনফারেন্স রুমে শহীদ বুদ্ধিজীবী দিবসের আলোচনা সভা অনুষ্ঠিত হয়...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:25:37Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/acc-files-case-against-journalist-farzana-rupa-over-wealth-statement-1633031",
+              "en": "ACC files case against journalist Farzana Rupa over wealth statement",
+              "bn": "মূল ইংরেজি শিরোনাম: ACC files case against journalist Farzana Rupa over wealth statement",
+              "d_en": "The directive, issued under Section 26(1) of the Anti-Corruption Commission Act, 2004, was sent to Farzana Rupa through the Superintendent of Munshiganj District Jail.",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: The directive, issued under Section 26(1) of the Anti-Corruption Commission Act, 2004, was sent to Farzana Rupa through the Superintendent of Munshiganj District Jail.",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T11:25:00Z",
+              "date": "2026-12-14"
             }
           ]
         },
@@ -25966,6 +27178,18 @@
               "feed": "rss",
               "language": "en",
               "publishedAt": "2026-12-14T09:15:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://trust.prothomalo.com/video/o8g7rg18pi",
+              "en": "Original Bangla headline: প্রতিকূলতার বেড়াজাল পেরিয়ে প্রাণিবিজ্ঞানী হওয়ার পথে জান্নাতুল",
+              "bn": "প্রতিকূলতার বেড়াজাল পেরিয়ে প্রাণিবিজ্ঞানী হওয়ার পথে জান্নাতুল",
+              "d_en": "Original Bengali-source description: প্রতিকূলতার বেড়াজাল পেরিয়ে প্রাণিবিজ্ঞানী হওয়ার পথে জান্নাতুল",
+              "d_bn": "প্রতিকূলতার বেড়াজাল পেরিয়ে প্রাণিবিজ্ঞানী হওয়ার পথে জান্নাতুল",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T11:30:00Z",
               "date": "2026-12-14"
             }
           ]
@@ -29502,6 +30726,42 @@
               "language": "en",
               "publishedAt": "2026-12-14T09:20:00Z",
               "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/court/former-biman-md-shafiqur-rahman-discharged-wife-2-others-face-trial-child-abuse",
+              "en": "Former Biman MD Shafiqur Rahman discharged; wife, 2 others face trial in child abuse case",
+              "bn": "মূল ইংরেজি শিরোনাম: Former Biman MD Shafiqur Rahman discharged; wife, 2 others face trial in child abuse case",
+              "d_en": "Public Prosecutor Mohammad Shamsuzzaman Dipu said the prosecution would challenge Shafiqur&#039;s discharge before the High Court.",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: Public Prosecutor Mohammad Shamsuzzaman Dipu said the prosecution would challenge Shafiqur&#039;s discharge before the High Court.",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T11:05:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/hadi-murder-case-hc-seeks-explanations-judge-3-others-over-omission-section-302-1633011",
+              "en": "Hadi murder case: HC seeks explanations from judge, 3 others over omission of Section 302",
+              "bn": "মূল ইংরেজি শিরোনাম: Hadi murder case: HC seeks explanations from judge, 3 others over omission of Section 302",
+              "d_en": "They have until 14 January 2027 to explain why the murder provision was missing from court documents.",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: They have until 14 January 2027 to explain why the murder provision was missing from court documents.",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T11:05:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/bangladesh-hopes-sign-new-ganges-water-sharing-treaty-india-anee-1632996",
+              "en": "Bangladesh hopes to sign new Ganges water-sharing treaty with India: Anee",
+              "bn": "মূল ইংরেজি শিরোনাম: Bangladesh hopes to sign new Ganges water-sharing treaty with India: Anee",
+              "d_en": "Bangladesh wants the new treaty to restore the 1977 agreement&#039;s guarantee clause, which the water resources minister says is crucial to securing an equitable share of the river for the country.",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: Bangladesh wants the new treaty to restore the 1977 agreement&#039;s guarantee clause, which the water resources minister says is crucial to securing an equitable share of the river for the country.",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T10:45:00Z",
+              "date": "2026-12-14"
             }
           ]
         },
@@ -31603,7 +32863,7 @@
   "digest": [
     {
       "date": "2026-12-14",
-      "updatedAt": "2026-12-14T11:05:14Z",
+      "updatedAt": "2026-12-14T11:47:07Z",
       "title_en": "Newspaper digest — 14 December 2026",
       "title_bn": "সংবাদপত্রের সারসংক্ষেপ — ১৪ ডিসেম্বর ২০২৬",
       "topics": [
@@ -35076,6 +36336,391 @@
           "url": "https://www.tbsnews.net/splash/universal-becomes-first-studio-cross-2b-domestic-box-office-mark-2026-1632981",
           "date": "2026-12-14",
           "publishedAt": "2026-12-14T10:35:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: ইউপি নির্বাচনে বাবার প্রতিদ্বন্দ্বী ছেলে",
+          "title_bn": "ইউপি নির্বাচনে বাবার প্রতিদ্বন্দ্বী ছেলে",
+          "sum_bn": "আসন্ন ইউনিয়ন পরিষদ নির্বাচনকে সামনে রেখে নড়াইল সদর উপজেলার ১৩টি ইউনিয়নে বিএনপির সম্ভাব্য প্রার্থীদের কাছে দলীয় মনোনয়ন ফরম বিক্রি...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1190266",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T11:46:44Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: কোহিনূর কেমিক্যাল কোম্পানির বিশেষ সাধারণ সভা",
+          "title_bn": "কোহিনূর কেমিক্যাল কোম্পানির বিশেষ সাধারণ সভা",
+          "sum_bn": "দেশের স্বনামধন্য প্রসাধনী প্রস্তুতকারক ও বিপণনকারী প্রতিষ্ঠান কোহিনূর কেমিক্যাল কোম্পানি (বাংলাদেশ) পিএলসির বিশেষ সাধারণ সভা অনুষ্ঠিত হয়েছে...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/economy/news/1190265",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T11:44:02Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "intl",
+          "title_en": "Original Bangla headline: জাবিতে মাদরাসা শিক্ষার্থীদের প্রতি বৈষম্যের প্রতিবাদে মানববন্ধন",
+          "title_bn": "জাবিতে মাদরাসা শিক্ষার্থীদের প্রতি বৈষম্যের প্রতিবাদে মানববন্ধন",
+          "sum_bn": "জাহাঙ্গীরনগর বিশ্ববিদ্যালয়ের (জাবি) ২০২৬–২৭ শিক্ষাবর্ষের স্নাতক (সম্মান) প্রথম বর্ষের ভর্তি পরীক্ষায় মাদ্রাসা শিক্ষার্থীদের প্রতি বৈষম্যের অভিযোগ...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/campus/news/1190264",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T11:43:23Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: ইব্রাহিমের কাছে ক্ষমা চাইলেন আলিয়া? ভাইরাল পোস্ট ঘিরে বিতর্ক",
+          "title_bn": "ইব্রাহিমের কাছে ক্ষমা চাইলেন আলিয়া? ভাইরাল পোস্ট ঘিরে বিতর্ক",
+          "sum_bn": "বলিউড অভিনেত্রী আলিয়া ভাটকে ঘিরে নতুন করে বিতর্ক তৈরি হয়েছে। অভিনেতা ইব্রাহিম আলি খানকে নিয়ে পুরোনো একটি ভিডিও প্রকাশ্যে আসার.....",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/entertainment/news/1190263",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T11:41:18Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: পথকুকুরকে ধরে নিয়ে হত্যা, ফ্রিজে মিললো রান্না করা মাংস",
+          "title_bn": "পথকুকুরকে ধরে নিয়ে হত্যা, ফ্রিজে মিললো রান্না করা মাংস",
+          "sum_bn": "শনিবার (১২ ডিসেম্বর) রাতে দিল্লির উত্তম নগরের মহারানি এনক্লেভ এলাকায় এ ঘটনা সামনে আসে...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/international/news/1190262",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T11:41:09Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: বিএনপিতে ফিরবেন কি না প্রশ্নে ‘কিলাইতে যাব’ বললেন শাহজাহান ওমর",
+          "title_bn": "বিএনপিতে ফিরবেন কি না প্রশ্নে ‘কিলাইতে যাব’ বললেন শাহজাহান ওমর",
+          "sum_bn": "বিএনপিতে আবার যোগ দেবেন কি না, এমন প্রশ্ন শুনে ক্ষুব্ধ প্রতিক্রিয়া দেখিয়েছেন সাবেক সংসদ সদস্য ব্যারিস্টার শাহজাহান ওমর। আদালত চত্বর থেকে হাজতখানায় নেওয়ার পথে এক ব্যক্তির প্রশ্নের জবাবে হাত মুষ্টিবদ্ধ",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/law-courts/news/1190261",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T11:39:23Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "eco",
+          "title_en": "Original Bangla headline: ট্রিলিয়ন ডলারের অর্থনীতি গড়তে এভিয়েশন খাতে বিনিয়োগ বাড়াতে চায় সরকার: অর্থমন্ত্রী",
+          "title_bn": "ট্রিলিয়ন ডলারের অর্থনীতি গড়তে এভিয়েশন খাতে বিনিয়োগ বাড়াতে চায় সরকার: অর্থমন্ত্রী",
+          "sum_bn": "ট্রিলিয়ন ডলারের অর্থনীতি গড়তে এভিয়েশন খাতে বিনিয়োগ বাড়াতে চায় সরকার: অর্থমন্ত্রী",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/business/economics/4adpsu22r9",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T11:37:26Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: ঘুস নিয়ে প্রশ্ন করায় সাংবাদিককে লাথি মারার হুমকি দিলেন এসআই",
+          "title_bn": "ঘুস নিয়ে প্রশ্ন করায় সাংবাদিককে লাথি মারার হুমকি দিলেন এসআই",
+          "sum_bn": "ঘুসের টাকা নিয়ে প্রশ্ন করায় ব্রাহ্মণবাড়িয়ায় মহসিন পারভেজ নামে এক সাংবাদিককে লাথি মেরে কপাল ছিঁড়ে ফেলার হুমকি দিলেন পুলিশের এক উপপরিদর্শক...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1190260",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T11:36:50Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: ভারতের কয়লাখনিতে বিস্ফোরণে নিহত ২, ভূগর্ভে আটকা আরও ৪৮ শ্রমিক",
+          "title_bn": "ভারতের কয়লাখনিতে বিস্ফোরণে নিহত ২, ভূগর্ভে আটকা আরও ৪৮ শ্রমিক",
+          "sum_bn": "ভারতের পশ্চিমবঙ্গের চিনাকুড়ি কয়লাখনিতে বিস্ফোরণে দুজন নিহত হয়েছেন। এ ঘটনায় ভূগর্ভে আটকা পড়েছেন ৪৮ জন শ্রমিক। তাদের উদ্ধারে অভিযান চলছে...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/international/news/1190259",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T11:34:39Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: টানা তৃতীয়বার সেরা ব্র্যান্ডের স্বীকৃতি পেল আকিজ বোর্ড",
+          "title_bn": "টানা তৃতীয়বার সেরা ব্র্যান্ডের স্বীকৃতি পেল আকিজ বোর্ড",
+          "sum_bn": "টানা তৃতীয়বার সেরা ব্র্যান্ডের স্বীকৃতি পেল আকিজ বোর্ড",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/bangladesh/ujgcrm1lg0",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T11:31:40Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "sci",
+          "title_en": "Original Bangla headline: প্রতিকূলতার বেড়াজাল পেরিয়ে প্রাণিবিজ্ঞানী হওয়ার পথে জান্নাতুল",
+          "title_bn": "প্রতিকূলতার বেড়াজাল পেরিয়ে প্রাণিবিজ্ঞানী হওয়ার পথে জান্নাতুল",
+          "sum_bn": "প্রতিকূলতার বেড়াজাল পেরিয়ে প্রাণিবিজ্ঞানী হওয়ার পথে জান্নাতুল",
+          "src": "Prothom Alo",
+          "url": "https://trust.prothomalo.com/video/o8g7rg18pi",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T11:30:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: কোহিনূর কেমিক্যালের ৩৯তম বার্ষিক সাধারণ সভা",
+          "title_bn": "কোহিনূর কেমিক্যালের ৩৯তম বার্ষিক সাধারণ সভা",
+          "sum_bn": "দেশের স্বনামধন্য প্রসাধনী প্রস্তুতকারক ও বিপণনকারী প্রতিষ্ঠান কোহিনূর কেমিক্যাল কোম্পানি পিএলসির ৩৯তম বার্ষিক সাধারণ সভা সম্পন্ন হয়েছে। সোমবার (১৪ ডিসেম্বর) বিকেল ৩টা ১৫ মিনিটে ডিজিটাল প্ল্যাটফর্মে এই...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/economy/news/1190256",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T11:28:22Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: প্রথম শ্রেণিতে ভর্তির লটারি আগামীকাল অন্য শ্রেণিতে পরীক্ষায় ভর্তি",
+          "title_bn": "প্রথম শ্রেণিতে ভর্তির লটারি আগামীকাল অন্য শ্রেণিতে পরীক্ষায় ভর্তি",
+          "sum_bn": "প্রথম শ্রেণিতে লটারিতে ভর্তি। তবে বিদ্যালয়ের অন্যান্য সব শ্রেণিতে ভর্তি পরীক্ষার মাধ্যমে শিক্ষার্থী ভর্তি করা হবে।",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/bangladesh/amksjebnv5",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T11:27:09Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: সড়ক দুর্ঘটনায় শুধু চালককে দায়ী নয়, দরকার পুরো ব্যবস্থার উন্নয়ন",
+          "title_bn": "সড়ক দুর্ঘটনায় শুধু চালককে দায়ী নয়, দরকার পুরো ব্যবস্থার উন্নয়ন",
+          "sum_bn": "সড়ক দুর্ঘটনার ক্ষেত্রে শুধু চালককে দায়ী না করে সড়ক অবকাঠামো, যানবাহন, পরিবেশ ও সড়ক ব্যবহারকারীদের ভূমিকা বিবেচনায় নিয়ে পুরো ব্যবস্থার উন্নয়ন...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1190254",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T11:25:38Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "intl",
+          "title_en": "Original Bangla headline: জাবিপ্রবিতে যথাযোগ্য মর্যাদায় শহীদ বুদ্ধিজীবী দিবস পালিত",
+          "title_bn": "জাবিপ্রবিতে যথাযোগ্য মর্যাদায় শহীদ বুদ্ধিজীবী দিবস পালিত",
+          "sum_bn": "প্রভাত ফেরির মধ্য দিয়ে এদিনের কর্মসূচি শুরু হয়। পরবর্তীতে সকাল ১০.৩০টায় বিশ্ববিদ্যালয়ের একাডেমিক ভবনের কনফারেন্স রুমে শহীদ বুদ্ধিজীবী দিবসের আলোচনা সভা অনুষ্ঠিত হয়...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/campus/news/1190253",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T11:25:37Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "intl",
+          "title_en": "ACC files case against journalist Farzana Rupa over wealth statement",
+          "title_bn": "মূল ইংরেজি শিরোনাম: ACC files case against journalist Farzana Rupa over wealth statement",
+          "sum_bn": "ইংরেজি সূত্রের মূল বিবরণ: The directive, issued under Section 26(1) of the Anti-Corruption Commission Act, 2004, was sent to Farzana Rupa through the Superintendent of Munshiganj District Jail.",
+          "src": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/acc-files-case-against-journalist-farzana-rupa-over-wealth-statement-1633031",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T11:25:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "hlt",
+          "title_en": "Original Bangla headline: স্থায়ী হলে বেতন ৯৮,৪২০ টাকা, মিলবে শহর ভাতা ও সংস্থার গাড়ি—পপিতে চাকরি",
+          "title_bn": "স্থায়ী হলে বেতন ৯৮,৪২০ টাকা, মিলবে শহর ভাতা ও সংস্থার গাড়ি—পপিতে চাকরি",
+          "sum_bn": "পিপলস ওরিয়েন্টেড প্রোগ্রাম ইমপ্লিমেন্টেশন (পপি) সংস্থা সহকারী পরিচালক—ক্ষুদ্রঋণ পদে নিয়োগের জন্য বিজ্ঞপ্তি প্রকাশ করেছে।",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/chakri/employment/93rygdg683",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T11:23:24Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: নদীভাঙনে নিঃস্ব গোলেনুরের শেষ আশ্রয়েও ভাঙনের শঙ্কা",
+          "title_bn": "নদীভাঙনে নিঃস্ব গোলেনুরের শেষ আশ্রয়েও ভাঙনের শঙ্কা",
+          "sum_bn": "৭৫ বছর বয়সেও জীবিকার তাগিদে অন্যের জমিতে কৃষিশ্রমিকের কাজ করেন গোলেনুর বেওয়া। স্বামী মারা গেছেন এক বছর আগে, চার ছেলে...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1190252",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T11:21:53Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: হার, হার, হার, হার, হার, জয়, জয়, জয়, জয়, জয়, ড্র, ড্র, ড্র, ড্র, ড্র",
+          "title_bn": "হার, হার, হার, হার, হার, জয়, জয়, জয়, জয়, জয়, ড্র, ড্র, ড্র, ড্র, ড্র",
+          "sum_bn": "ইংল্যান্ডে দ্বিতীয় স্তরের লিগ চ্যাম্পিয়নশিপে সর্বশেষ ম্যাচে ড্র করে অদ্ভুত এক কীর্তির জন্ম দিয়েছে নরউইচ সিটি।",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/sports/football/wer5q4inw3",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T11:19:30Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "eco",
+          "title_en": "Original Bangla headline: ব্র্যাক ব্যাংকের চিফ কাস্টমার এক্সপেরিয়েন্স অফিসার সামরিন বোখারী",
+          "title_bn": "ব্র্যাক ব্যাংকের চিফ কাস্টমার এক্সপেরিয়েন্স অফিসার সামরিন বোখারী",
+          "sum_bn": "ব্র্যাক ব্যাংকের গ্রাহককেন্দ্রিক কৌশল বাস্তবায়ন, সেবার উৎকর্ষ সাধন এবং প্রতিটি পর্যায়ে গ্রাহকদের জন্য সহজ ও স্বাচ্ছন্দ্যময় ব্যাংকিং–সেবা নিশ্চিত করতে কাজ করবেন তিনি।",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/bangladesh/snwzfhxgmk",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T11:18:06Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: মহান আল্লাহ যে দুই শ্রেণির বিরুদ্ধে যুদ্ধ ঘোষণা করেছেন",
+          "title_bn": "মহান আল্লাহ যে দুই শ্রেণির বিরুদ্ধে যুদ্ধ ঘোষণা করেছেন",
+          "sum_bn": "কোরআন–হাদিসে বহু পাপের ভয়াবহ পরিণতির কথা আছে। তবে এর মধ্যে দুই শ্রেণির মানুষের বিরুদ্ধে মহান আল্লাহ সরাসরি নিজের পক্ষ থেকে যুদ্ধের ঘোষণা দিয়েছেন।",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/religion/islam/dgswdjyz14",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T11:17:30Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: জাবির ভর্তিতে মাদরাসা শিক্ষার্থীদের বৈষম্য নিরসনের দাবি ইউটিএলের",
+          "title_bn": "জাবির ভর্তিতে মাদরাসা শিক্ষার্থীদের বৈষম্য নিরসনের দাবি ইউটিএলের",
+          "sum_bn": "জাবির ভর্তিতে মাদরাসা শিক্ষার্থীদের বৈষম্য নিরসনের দাবি ইউটিএলের",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/education/news/1190251",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T11:17:23Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: ভ্রাম্যমাণ ল্যাবে খাদ্য পরীক্ষা, তিন প্রতিষ্ঠান মালিককে জরিমানা",
+          "title_bn": "ভ্রাম্যমাণ ল্যাবে খাদ্য পরীক্ষা, তিন প্রতিষ্ঠান মালিককে জরিমানা",
+          "sum_bn": "ভ্রাম্যমাণ ল্যাবে খাদ্য পরীক্ষা, তিন প্রতিষ্ঠান মালিককে জরিমানা",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1190250",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T11:15:24Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: নারীকে হত্যায় সাবেক স্বামী ও প্রেমিকের যাবজ্জীবন",
+          "title_bn": "নারীকে হত্যায় সাবেক স্বামী ও প্রেমিকের যাবজ্জীবন",
+          "sum_bn": "নারীকে হত্যায় সাবেক স্বামী ও প্রেমিকের যাবজ্জীবন",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1190249",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T11:12:46Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: তিন বিয়ে করেও সম্মানিত রুনা লায়লা, যা বললেন ন্যানসি",
+          "title_bn": "তিন বিয়ে করেও সম্মানিত রুনা লায়লা, যা বললেন ন্যানসি",
+          "sum_bn": "তিন বিয়ে করেও সম্মানিত রুনা লায়লা, যা বললেন ন্যানসি",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/entertainment/news/1190248",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T11:12:45Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: শ্রীবরদী সীমান্ত দিয়ে অনুপ্রবেশের সময় ৭ বাংলাদেশি আটক",
+          "title_bn": "শ্রীবরদী সীমান্ত দিয়ে অনুপ্রবেশের সময় ৭ বাংলাদেশি আটক",
+          "sum_bn": "শ্রীবরদী সীমান্ত দিয়ে অনুপ্রবেশের সময় ৭ বাংলাদেশি আটক",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1190247",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T11:10:46Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: গৃহযুদ্ধের পথে ইসরায়েল?",
+          "title_bn": "গৃহযুদ্ধের পথে ইসরায়েল?",
+          "sum_bn": "গৃহযুদ্ধের পথে ইসরায়েল?",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/international/news/1190246",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T11:08:49Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: মেহেরপুরে নিখোঁজের দুইদিন পর নদী থেকে তরুণের মরদেহ উদ্ধার",
+          "title_bn": "মেহেরপুরে নিখোঁজের দুইদিন পর নদী থেকে তরুণের মরদেহ উদ্ধার",
+          "sum_bn": "মেহেরপুরে নিখোঁজের দুইদিন পর নদী থেকে তরুণের মরদেহ উদ্ধার",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1190245",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T11:07:40Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "hlt",
+          "title_en": "Original Bangla headline: মেডিকেল ও ডেন্টাল ভর্তি পরীক্ষা: শিক্ষার্থীদের যে যে বিষয়ে সতর্ক করল স্বাস্থ্যশিক্ষা অধিদপ্তর",
+          "title_bn": "মেডিকেল ও ডেন্টাল ভর্তি পরীক্ষা: শিক্ষার্থীদের যে যে বিষয়ে সতর্ক করল স্বাস্থ্যশিক্ষা অধিদপ্তর",
+          "sum_bn": "এমবিবিএস ও বিডিএস কোর্সে ২০২৬-২০২৭ শিক্ষাবর্ষের ভর্তি পরীক্ষায় অংশগ্রহণকারীদের জন্য বিশেষ বার্তা ও সতর্কতা জারি করেছে স্বাস্থ্যশিক্ষা অধিদপ্তর।",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/education/examination/6hyxsnzrg4",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T11:07:13Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: ধান গবেষণা ইনস্টিটিউটে ৯ম গ্রেডে নিয়োগ, আবেদন ফি ২২৩ টাকা",
+          "title_bn": "ধান গবেষণা ইনস্টিটিউটে ৯ম গ্রেডে নিয়োগ, আবেদন ফি ২২৩ টাকা",
+          "sum_bn": "ধান গবেষণা ইনস্টিটিউটে ৯ম গ্রেডে নিয়োগ, আবেদন ফি ২২৩ টাকা",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/jago-jobs/news/1190244",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T11:06:53Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "pol",
+          "title_en": "Former Biman MD Shafiqur Rahman discharged; wife, 2 others face trial in child abuse case",
+          "title_bn": "মূল ইংরেজি শিরোনাম: Former Biman MD Shafiqur Rahman discharged; wife, 2 others face trial in child abuse case",
+          "sum_bn": "ইংরেজি সূত্রের মূল বিবরণ: Public Prosecutor Mohammad Shamsuzzaman Dipu said the prosecution would challenge Shafiqur&#039;s discharge before the High Court.",
+          "src": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/court/former-biman-md-shafiqur-rahman-discharged-wife-2-others-face-trial-child-abuse",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T11:05:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "pol",
+          "title_en": "Hadi murder case: HC seeks explanations from judge, 3 others over omission of Section 302",
+          "title_bn": "মূল ইংরেজি শিরোনাম: Hadi murder case: HC seeks explanations from judge, 3 others over omission of Section 302",
+          "sum_bn": "ইংরেজি সূত্রের মূল বিবরণ: They have until 14 January 2027 to explain why the murder provision was missing from court documents.",
+          "src": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/hadi-murder-case-hc-seeks-explanations-judge-3-others-over-omission-section-302-1633011",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T11:05:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: বুদ্ধিজীবী হত্যাকাণ্ডের সঙ্গে জামায়াত নয়, ভারত ও তাদের অনুগত বাহিনী জড়িত: তাহের",
+          "title_bn": "বুদ্ধিজীবী হত্যাকাণ্ডের সঙ্গে জামায়াত নয়, ভারত ও তাদের অনুগত বাহিনী জড়িত: তাহের",
+          "sum_bn": "বিরোধীদলীয় উপনেতা বলেন, ১৯৭১ সালের ১৪ ডিসেম্বর যত মেধাবীকে হত্যা করা হয়েছিল, গত ৫৫ বছরে অপশাসনের কারণে তার বহুগুণ মেধাবীকে দেশ ছাড়তে বাধ্য করা হয়েছে।",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/politics/qbnjthvlfb",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T11:00:40Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: ৬ হাজারে ক্যারিয়ার শুরু, এখন ২০০ কোটির মালিক! ৫ কোটি অনুসারী",
+          "title_bn": "৬ হাজারে ক্যারিয়ার শুরু, এখন ২০০ কোটির মালিক! ৫ কোটি অনুসারী",
+          "sum_bn": "জনপ্রিয় এই অভিনেত্রীর সম্পদের পরিমাণ বাংলাদেশি মুদ্রায় ২০০ কোটি টাকার বেশি। ইনস্টাগ্রামে অনুসারী প্রায় ৪ কোটি ৭৬ লাখ।",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/entertainment/hollywood/2jif5dqbni",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T11:00:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "pol",
+          "title_en": "Bangladesh hopes to sign new Ganges water-sharing treaty with India: Anee",
+          "title_bn": "মূল ইংরেজি শিরোনাম: Bangladesh hopes to sign new Ganges water-sharing treaty with India: Anee",
+          "sum_bn": "ইংরেজি সূত্রের মূল বিবরণ: Bangladesh wants the new treaty to restore the 1977 agreement&#039;s guarantee clause, which the water resources minister says is crucial to securing an equitable share of the river for the country.",
+          "src": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/bangladesh-hopes-sign-new-ganges-water-sharing-treaty-india-anee-1632996",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T10:45:00Z",
           "feed": "rss"
         }
       ],
@@ -42371,7 +44016,7 @@
     ]
   },
   "collectorStatus": {
-    "checkedAt": "2026-12-14T11:05:22Z",
+    "checkedAt": "2026-12-14T11:47:18Z",
     "intervalMinutes": 30,
     "status": "ok",
     "feeds": [
@@ -42393,7 +44038,7 @@
       {
         "source": "Prothom Alo",
         "status": "ok",
-        "items": 75
+        "items": 71
       },
       {
         "source": "Jago News 24",
@@ -42417,9 +44062,9 @@
       "source": "Teletalk official live jobs list",
       "status": "ok",
       "activeJobs": 39,
-      "checkedAt": "2026-12-14T11:05:22Z"
+      "checkedAt": "2026-12-14T11:47:18Z"
     },
-    "newRssStories": 2,
+    "newRssStories": 35,
     "archiveHeadlinesAdded": 0,
     "jobsChanged": false,
     "result": "published"
