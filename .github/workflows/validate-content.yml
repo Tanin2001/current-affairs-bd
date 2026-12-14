@@ -5,8 +5,14 @@ on:
     branches: [main]
     paths:
       - "data/store.json"
+      - "data/archive.json"
+      - "archive.html"
+      - "scripts/update_archive.py"
+      - ".github/workflows/archive-updates.yml"
       - "scripts/live_collector.py"
       - "index.html"
+      - "archive.html"
+      - "data/archive.json"
       - "scripts/validate-store.mjs"
       - ".github/workflows/validate-content.yml"
   pull_request:
@@ -32,5 +38,7 @@ jobs:
           node-version: 20
       - name: Validate data and app
         run: node scripts/validate-store.mjs
-      - name: Validate live collector Python syntax
-        run: python -m py_compile scripts/live_collector.py
+      - name: Validate live collector and archive updater Python syntax
+        run: python -m py_compile scripts/live_collector.py scripts/update_archive.py
+      - name: Validate archive JSON
+        run: python -m json.tool data/archive.json > /dev/null
