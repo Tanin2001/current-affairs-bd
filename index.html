@@ -89,7 +89,7 @@ a.src{text-decoration:none;color:var(--g1);background:#e7f6f0;margin-left:6px;fo
 </head>
 <body>
 <div class="top"><div class="logo">📘 কারেন্ট অ্যাফেয়ার্স<small>Current Affairs • Bangladesh & World</small></div>
-<div class="row" style="flex-wrap:nowrap;align-items:center"><div class="seg"><button id="l-en">EN</button><button id="l-bn">বাং</button><button id="l-both" class="on">দুটোই</button></div><button class="ib" id="srch">🔍</button><button class="ib" id="inst" style="display:none">⬇</button><button class="ib" id="ref" title="Load the latest published news, quizzes, archives and job circulars">↻</button></div></div>
+<div class="row" style="flex-wrap:nowrap;align-items:center"><div class="seg"><button id="l-en">EN</button><button id="l-bn">বাং</button><button id="l-both" class="on">দুটোই</button></div><button class="ib" id="srch">🔍</button><button class="ib" id="inst" style="display:none">⬇</button><button class="ib" id="ref" title="Load the latest published news, quizzes, archives and job circulars">↻</button><button class="ib" id="ai-update" title="Start a complete live website update">⚡</button></div></div>
 <main id="app"></main>
 <nav><button data-t="home"><i>🏠</i>হোম</button><button data-t="daily"><i>📘</i>দৈনিক</button><button data-t="newsToday"><i>📰</i>আজকের খবর</button><button data-t="jobs"><i>💼</i>চাকরি</button><button data-t="quiz"><i>🎯</i>কুইজ</button><button data-t="more"><i>☰</i>আরও</button></nav>
 <div id="toast"></div>
@@ -456,7 +456,36 @@ async function refresh(){
 }
 function scope(s){return s}
 function setLang(l){L=l;ls('ca3-l',l);['en','bn','both'].forEach(function(x){$('#l-'+x).className=x===l?'on':''});render()}
-$('#l-en').onclick=function(){setLang('en')};$('#l-bn').onclick=function(){setLang('bn')};$('#l-both').onclick=function(){setLang('both')};$('#ref').onclick=refresh;$('#srch').onclick=function(){goTab('search')};
+async function runFullUpdate(){
+  if(window.CA_AI_BUSY)return;
+  window.CA_AI_BUSY=true;
+  var btn=$('#ai-update');btn.textContent='…';btn.disabled=true;
+  try{
+    var response=await fetch('https://current-affairs-one-click.current-affairs-bd-tanin.workers.dev/update',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({source:'website'})});
+    var result={};try{result=await response.json()}catch(e){}
+    if(!response.ok){
+      if(response.status===503)throw new Error(L==='en'?'One-time setup required: add the private GitHub token to the Cloudflare Worker.':'একবারের সেটআপ বাকি: Cloudflare Worker-এ private GitHub token যোগ করতে হবে।');
+      if(response.status===429)throw new Error(L==='en'?'An update was requested recently. Please wait a moment.':'সম্প্রতি একটি আপডেট চালু হয়েছে। কিছুক্ষণ অপেক্ষা করুন।');
+      throw new Error(result.message||result.error||('Update request failed ('+response.status+').'));
+    }
+    var before=storeUpdatedAt||'';
+    toast(L==='en'?'Full update started. Waiting for fresh data…':'সম্পূর্ণ আপডেট শুরু হয়েছে। নতুন তথ্যের অপেক্ষা করছি…');
+    var completed=false;
+    for(var attempt=0;attempt<18;attempt++){
+      await new Promise(function(resolve){setTimeout(resolve,10000)});
+      await window.StaticDB.reloadAll();
+      if(storeUpdatedAt&&storeUpdatedAt!==before){completed=true;break;}
+    }
+    toast(completed
+      ?(L==='en'?'Website data updated successfully.':'ওয়েবসাইটের তথ্য সফলভাবে আপডেট হয়েছে।')
+      :(L==='en'?'The collector was started, but new published data is not visible yet. Check again shortly.':'Collector চালু হয়েছে, তবে নতুন প্রকাশিত তথ্য এখনো পাওয়া যায়নি। কিছুক্ষণ পর আবার দেখুন।'));
+  }catch(e){
+    toast(e.message|| (L==='en'?'Could not start the full update.':'সম্পূর্ণ আপডেট শুরু করা যায়নি।'));
+  }finally{
+    window.CA_AI_BUSY=false;btn.textContent='⚡';btn.disabled=false;render();
+  }
+}
+$('#l-en').onclick=function(){setLang('en')};$('#l-bn').onclick=function(){setLang('bn')};$('#l-both').onclick=function(){setLang('both')};$('#ref').onclick=refresh;$('#ai-update').onclick=runFullUpdate;$('#srch').onclick=function(){goTab('search')};
 document.querySelectorAll('nav button').forEach(function(b){b.onclick=function(){goTab(b.dataset.t)}});
 window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();defer=e;$('#inst').style.display='inline-block'});$('#inst').onclick=function(){if(defer){defer.prompt();defer=null}};
 try{BM=JSON.parse(ls('ca3-bm')||'{}')||{}}catch(e){BM={}}try{HI=JSON.parse(ls('ca4-hist')||'[]')||[];WR=JSON.parse(ls('ca4-wr')||'[]')||[];MB=JSON.parse(ls('ca4-mb')||'[]')||[]}catch(e){}var sl=ls('ca3-l');if(sl)setLang(sl);else render();
