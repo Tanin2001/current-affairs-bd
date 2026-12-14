@@ -1,0 +1,21 @@
+{
+  "id": "./",
+  "name": "কারেন্ট অ্যাফেয়ার্স – Current Affairs BD",
+  "short_name": "Current Affairs BD",
+  "description": "বাংলাদেশ ও বিশ্বের দৈনিক, মাসিক ও বার্ষিক সাম্প্রতিক বিষয়াবলি, চাকরি, সংবাদপত্র ও MCQ প্রস্তুতি।",
+  "lang": "bn",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f2f6fa",
+  "theme_color": "#0b7a5a",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
