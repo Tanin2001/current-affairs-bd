@@ -10,6 +10,7 @@ import json
 import re
 import sys
 import subprocess
+import time
 import urllib.request
 from html.parser import HTMLParser
 from pathlib import Path
@@ -76,10 +77,28 @@ JOB_BN = {
 HEADERS = {"User-Agent": "CurrentAffairsBD/1.0 (+https://tanin2001.github.io/current-affairs-bd/)"}
 TELETALK_STATUS = {"source": "Teletalk official live jobs list", "status": "unknown", "activeJobs": 0}
 
-def fetch(url: str, timeout: int = 20) -> bytes:
+def fetch(url: str, timeout: int = 20, retries: int = 3) -> bytes:
+    """Fetch a public source with bounded retries and exponential backoff."""
     req = urllib.request.Request(url, headers=HEADERS)
-    with urllib.request.urlopen(req, timeout=timeout) as response:
-        return response.read()
+    last_error = None
+    for attempt in range(1, retries + 1):
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as response:
+                body = response.read()
+                if not body:
+                    raise ValueError("empty response body")
+                return body
+        except Exception as exc:
+            last_error = exc
+            if attempt >= retries:
+                break
+            delay = min(2 ** attempt, 8)
+            print(
+                f"Request failed ({attempt}/{retries}) for {url}: {exc}; retrying in {delay}s.",
+                file=sys.stderr,
+            )
+            time.sleep(delay)
+    raise RuntimeError(f"Request failed after {retries} attempts: {last_error}") from last_error
 
 def clean(s: str) -> str:
     s = re.sub(r"<[^>]+>", " ", s or "")
@@ -415,12 +434,20 @@ def main():
     found=[]
     feed_status=[]
     for source,url,lang in FEEDS:
+        started = time.monotonic()
         try:
             batch=parse_feed(fetch(url),source,lang)
             found.extend(batch)
-            feed_status.append({"source": source, "status": "ok", "items": len(batch)})
+            status = "ok" if batch else "warning"
+            entry = {"source": source, "status": status, "items": len(batch),
+                     "seconds": round(time.monotonic() - started, 1)}
+            if not batch:
+                entry["message"] = "Feed responded, but no recent items could be parsed."
+            feed_status.append(entry)
         except Exception as e:
-            feed_status.append({"source": source, "status": "error", "items": 0, "message": str(e)[:240]})
+            feed_status.append({"source": source, "status": "error", "items": 0,
+                                "seconds": round(time.monotonic() - started, 1),
+                                "message": str(e)[:240]})
             print(f"Feed skipped ({source}): {e}",file=sys.stderr)
     # Deduplicate RSS entries by article URL, newest first.
     unique={}
@@ -528,7 +555,7 @@ def main():
     successful_feeds=sum(1 for x in feed_status if x["status"]=="ok")
     store["collectorStatus"]={
         "checkedAt": checked_at,
-        "intervalMinutes": 30,
+        "intervalMinutes": 15,
         "status": "ok" if successful_feeds==len(FEEDS) and job_status["status"]=="ok" else "warning",
         "feeds": feed_status,
         "feedSuccess": successful_feeds,
