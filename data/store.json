@@ -1,34 +1,34 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T06:30:00.000Z",
+  "updatedAt": "2026-12-14T06:37:57.531Z",
   "note": "Shared content store. ChatGPT and Claude may update this file using the original app schema.",
   "editions": [
     {
       "date": "2026-12-14",
       "source": "researched",
-      "updatedAt": "2026-12-14T05:53:00.000Z",
+      "updatedAt": "2026-12-14T06:37:57.531Z",
       "title_en": "Daily Current Affairs — 14 December 2026",
       "title_bn": "দৈনিক কারেন্ট অ্যাফেয়ার্স — ১৪ ডিসেম্বর ২০২৬",
       "top": [
         {
-          "en": "President and Prime Minister pay tribute on Martyred Intellectuals Day",
-          "bn": "শহীদ বুদ্ধিজীবী দিবসে রাষ্ট্রপতি ও প্রধানমন্ত্রীর শ্রদ্ধা নিবেদন"
+          "en": "Bangladesh and Maldives hold high-level bilateral talks; 11 MoUs expected",
+          "bn": "বাংলাদেশ–মালদ্বীপ উচ্চপর্যায়ের আলোচনা; ১১টি সমঝোতা স্মারকের প্রত্যাশা"
         },
         {
-          "en": "Dhaka ranked third among the world's most polluted cities",
-          "bn": "বিশ্বের দূষিত শহরের তালিকায় ঢাকা তৃতীয়"
+          "en": "Maldivian President pays tribute at Savar National Martyrs' Memorial",
+          "bn": "সাভারের জাতীয় স্মৃতিসৌধে মালদ্বীপের প্রেসিডেন্টের শ্রদ্ধা নিবেদন"
         },
         {
-          "en": "HIV testing services planned for all 64 districts",
-          "bn": "৬৪ জেলায় এইচআইভি পরীক্ষার সেবা চালুর পরিকল্পনা"
+          "en": "Magnitude 5.8 earthquake strikes China's Gansu province",
+          "bn": "চীনের গানসু প্রদেশে ৫.৮ মাত্রার ভূমিকম্প"
         },
         {
-          "en": "Cold wave may begin in parts of Bangladesh from 16 December",
-          "bn": "১৬ ডিসেম্বর থেকে দেশের কোথাও কোথাও শৈত্যপ্রবাহের সম্ভাবনা"
+          "en": "G20 leaders' summit opens in Florida",
+          "bn": "ফ্লোরিডায় G20 নেতাদের সম্মেলন শুরু"
         },
         {
-          "en": "Eight furniture shops gutted in Tongi market fire",
-          "bn": "টঙ্গীর বাজারে অগ্নিকাণ্ডে আটটি আসবাবের দোকান পুড়ে গেছে"
+          "en": "Bangladesh gazette lists draft garment minimum-wage recommendation",
+          "bn": "পোশাকশ্রমিকদের ন্যূনতম মজুরি নিয়ে খসড়া সুপারিশের গেজেট প্রকাশ"
         }
       ],
       "sections": [
@@ -83,6 +83,14 @@
           "title_bn": "আবহাওয়া ও পরিবেশ",
           "items": [
             {
+              "src": "Reuters",
+              "url": "https://www.reuters.com/business/environment/earthquake-northwest-china-kills-14-state-media-reports-2026-12-14/",
+              "en": "A magnitude 5.8 earthquake struck China's northwestern Gansu province on 14 December. Reuters reported casualties and damage to thousands of homes, while rescue and damage assessments continued. Early casualty figures in reports differed as information was updated.",
+              "bn": "১৪ ডিসেম্বর চীনের উত্তর-পশ্চিমাঞ্চলীয় গানসু প্রদেশে ৫.৮ মাত্রার ভূমিকম্প আঘাত হানে। Reuters হতাহত ও হাজারো বাড়িঘরের ক্ষয়ক্ষতির খবর জানায়; উদ্ধার ও ক্ষয়ক্ষতি মূল্যায়ন চলছিল। তথ্য হালনাগাদের সঙ্গে প্রাথমিক হতাহতের সংখ্যায় বিভিন্ন প্রতিবেদনে পার্থক্য ছিল।",
+              "d_en": "Magnitude and impact figures are preliminary and may be revised by authorities. This item avoids treating early totals as final.",
+              "d_bn": "ভূমিকম্পের মাত্রা ও ক্ষয়ক্ষতির পরিসংখ্যান প্রাথমিক; কর্তৃপক্ষের হালনাগাদে তা পরিবর্তিত হতে পারে।"
+            },
+            {
               "src": "UNB",
               "url": "https://unb.com.bd/newstoday/",
               "en": "Dhaka ranked third among the world's most polluted cities on the morning of 14 December, with an Air Quality Index (AQI) score of 167 at 9:30 am. The reported category was 'unhealthy'.",
@@ -105,6 +113,22 @@
           "title_en": "Foreign Affairs",
           "title_bn": "পররাষ্ট্র বিষয়ক",
           "items": [
+            {
+              "src": "UNB",
+              "url": "https://unb.com.bd/newstoday/",
+              "en": "Maldivian President Dr Mohamed Muizzu and First Lady Sajidha Mohamed visited the National Martyrs' Memorial at Savar on 14 December. Muizzu laid a wreath in tribute to the martyrs of Bangladesh's Liberation War and the couple planted a sapling at the memorial premises.",
+              "bn": "১৪ ডিসেম্বর মালদ্বীপের প্রেসিডেন্ট ড. মোহাম্মদ মুইজ্জু ও ফার্স্ট লেডি সাজিদা মোহাম্মদ সাভারের জাতীয় স্মৃতিসৌধে যান। মুইজ্জু বাংলাদেশের মুক্তিযুদ্ধের শহীদদের প্রতি শ্রদ্ধা জানিয়ে পুষ্পস্তবক অর্পণ করেন এবং তাঁরা স্মৃতিসৌধ প্রাঙ্গণে একটি চারা রোপণ করেন।",
+              "d_en": "UNB's 14 December news page reported the visit as part of the Maldivian President's state visit to Bangladesh.",
+              "d_bn": "UNB-এর ১৪ ডিসেম্বরের সংবাদে ঘটনাটি মালদ্বীপের প্রেসিডেন্টের বাংলাদেশ রাষ্ট্রীয় সফরের অংশ হিসেবে প্রকাশিত হয়।"
+            },
+            {
+              "src": "BSS",
+              "url": "https://www.bssnews.net/news-flash/456591",
+              "en": "Bangladesh Prime Minister Tarique Rahman and visiting Maldivian President Dr Mohamed Muizzu held a one-to-one meeting before high-level bilateral talks at the Prime Minister's Office in Dhaka on 14 December. The talks covered strengthening cooperation; 11 memorandums of understanding were expected to be signed after the discussions.",
+              "bn": "১৪ ডিসেম্বর ঢাকার প্রধানমন্ত্রীর কার্যালয়ে উচ্চপর্যায়ের দ্বিপক্ষীয় আলোচনার আগে প্রধানমন্ত্রী তারেক রহমান ও সফররত মালদ্বীপের প্রেসিডেন্ট ড. মোহাম্মদ মুইজ্জু একান্ত বৈঠক করেন। আলোচনায় সহযোগিতা জোরদারের বিষয় ছিল; বৈঠকের পর ১১টি সমঝোতা স্মারক স্বাক্ষরের কথা জানানো হয়।",
+              "d_en": "The BSS report described the MoUs as expected after the talks; this summary does not claim that all 11 had already been signed.",
+              "d_bn": "BSS প্রতিবেদনে আলোচনার পর সমঝোতা স্মারকগুলো স্বাক্ষরের প্রত্যাশার কথা বলা হয়েছে; এখানে ১১টি ইতোমধ্যে স্বাক্ষরিত হয়েছে—এমন দাবি করা হচ্ছে না।"
+            },
             {
               "src": "BSS",
               "url": "https://www.bssnews.net/news-flash/456591",
@@ -151,6 +175,14 @@
           "title_bn": "অর্থনীতি ও সামাজিক সুরক্ষা",
           "items": [
             {
+              "src": "Bangladesh Government Press",
+              "url": "https://www.dpp.gov.bd/bgpress/index.php/document/extraordinary_gazettes_monthly/2026-12-02",
+              "en": "Bangladesh's Government Press listed a 12 December 2026 extraordinary gazette containing a draft recommendation on minimum wage rates for workers and employees in the garment industry. The gazette entry identifies it as a draft recommendation, not a final wage order.",
+              "bn": "বাংলাদেশ সরকারি মুদ্রণালয়ের তালিকায় ১২ ডিসেম্বর ২০২৬-এর একটি বিশেষ গেজেটে পোশাকশিল্পের শ্রমিক-কর্মচারীদের ন্যূনতম মজুরি হার-সংক্রান্ত খসড়া সুপারিশ প্রকাশের তথ্য রয়েছে। গেজেটের বর্ণনায় এটি খসড়া সুপারিশ; চূড়ান্ত মজুরি আদেশ নয়।",
+              "d_en": "The official gazette listing is the source. The entry says the recommendation is a draft and should not be described as an implemented wage rate.",
+              "d_bn": "তথ্যটির উৎস সরকারি গেজেট তালিকা। সেখানে সুপারিশটিকে খসড়া বলা হয়েছে; কার্যকর চূড়ান্ত মজুরি হার হিসেবে উপস্থাপন করা যাবে না।"
+            },
+            {
               "src": "BSS",
               "url": "https://www.bssnews.net/news-flash/456429",
               "en": "On 13 December in Chattogram, Prime Minister Tarique Rahman launched distribution of Family Cards for around one lakh women and Farmers' Cards for nearly 2.17 lakh farmers. BSS reported that the programme covered 45 districts, with 67 upazilas for the Family Card and 105 upazilas for the Farmers' Card. Monthly honorariums for around 11,000 religious personalities were also included in the event.",
@@ -172,6 +204,21 @@
               "bn": "১৩ ডিসেম্বর আইনশৃঙ্খলা ও জননিরাপত্তা বজায় রাখতে বর্ডার গার্ড বাংলাদেশ ঢাকাসহ আরও আট জেলায় ১২৯ প্লাটুন মোতায়েন করে। BSS-এর তালিকায় ছিল ঢাকা, গাজীপুর, নারায়ণগঞ্জ, ময়মনসিংহ, গোপালগঞ্জ, খুলনা, মাদারীপুর, শরীয়তপুর ও চট্টগ্রাম। অতিরিক্ত তিন প্লাটুন প্রস্তুত রাখা হয়েছিল।",
               "d_en": "The deployment was reported on 13 December and covered nine districts in total. BGB said it was coordinating with district administrations and other law-enforcement agencies.",
               "d_bn": "মোতায়েনের খবর ১৩ ডিসেম্বর প্রকাশিত হয় এবং মোট নয়টি জেলা এতে অন্তর্ভুক্ত ছিল। BGB জানায়, জেলা প্রশাসন ও অন্যান্য আইনশৃঙ্খলা বাহিনীর সঙ্গে সমন্বয় করে তারা দায়িত্ব পালন করছে।"
+            }
+          ]
+        },
+        {
+          "cat": "intl",
+          "title_en": "G20 leaders meet in Florida",
+          "title_bn": "ফ্লোরিডায় G20 নেতাদের সম্মেলন",
+          "items": [
+            {
+              "src": "Associated Press",
+              "url": "https://apnews.com/article/57633b4da949fe97cfe275ca7741b48d",
+              "en": "The G20 leaders' summit opened in Florida on 14 December, hosted by US President Donald Trump. AP reported that discussions were expected to cover trade, artificial intelligence, economic growth and Ukraine, while some leaders were absent or participating remotely.",
+              "bn": "১৪ ডিসেম্বর যুক্তরাষ্ট্রের ফ্লোরিডায় প্রেসিডেন্ট ডোনাল্ড ট্রাম্পের আয়োজনে G20 নেতাদের সম্মেলন শুরু হয়। AP জানায়, আলোচ্যসূচিতে বাণিজ্য, কৃত্রিম বুদ্ধিমত্তা, অর্থনৈতিক প্রবৃদ্ধি ও ইউক্রেন পরিস্থিতি ছিল; কয়েকজন নেতা অনুপস্থিত ছিলেন বা দূর থেকে অংশ নেন।",
+              "d_en": "This summary reflects the summit's opening-day reporting and does not imply that every expected discussion produced an agreement.",
+              "d_bn": "এটি সম্মেলনের উদ্বোধনী দিনের প্রতিবেদনভিত্তিক সারাংশ; আলোচ্য প্রতিটি বিষয়ে চুক্তি হয়েছে—এমন অর্থ নয়।"
             }
           ]
         }
@@ -406,6 +453,121 @@
           "date": "2026-12-13",
           "url": "https://www.bssnews.net/news-flash/456261",
           "cat": "def"
+        },
+        {
+          "q_en": "How many memorandums of understanding were expected after the Bangladesh–Maldives talks?",
+          "q_bn": "বাংলাদেশ–মালদ্বীপ আলোচনার পর কতটি সমঝোতা স্মারক স্বাক্ষরের কথা জানানো হয়?",
+          "opts_en": [
+            "5",
+            "8",
+            "11",
+            "15"
+          ],
+          "opts_bn": [
+            "৫টি",
+            "৮টি",
+            "১১টি",
+            "১৫টি"
+          ],
+          "ans": 2,
+          "exp_en": "BSS reported that 11 MoUs were expected after the bilateral talks.",
+          "exp_bn": "BSS জানায়, দ্বিপক্ষীয় আলোচনার পর ১১টি সমঝোতা স্মারক স্বাক্ষরের কথা ছিল।",
+          "src": "BSS",
+          "date": "2026-12-14",
+          "url": "https://www.bssnews.net/news-flash/456591",
+          "cat": "frn"
+        },
+        {
+          "q_en": "Where did the Maldivian President pay tribute to Bangladesh's Liberation War martyrs?",
+          "q_bn": "মালদ্বীপের প্রেসিডেন্ট বাংলাদেশের মুক্তিযুদ্ধের শহীদদের কোথায় শ্রদ্ধা জানান?",
+          "opts_en": [
+            "Central Shaheed Minar",
+            "National Martyrs' Memorial, Savar",
+            "Martyred Intellectuals Memorial, Mirpur",
+            "Suhrawardy Udyan"
+          ],
+          "opts_bn": [
+            "কেন্দ্রীয় শহীদ মিনার",
+            "জাতীয় স্মৃতিসৌধ, সাভার",
+            "শহীদ বুদ্ধিজীবী স্মৃতিসৌধ, মিরপুর",
+            "সোহরাওয়ার্দী উদ্যান"
+          ],
+          "ans": 1,
+          "exp_en": "He visited the National Martyrs' Memorial at Savar.",
+          "exp_bn": "তিনি সাভারের জাতীয় স্মৃতিসৌধে শ্রদ্ধা জানান।",
+          "src": "UNB",
+          "date": "2026-12-14",
+          "url": "https://unb.com.bd/newstoday/",
+          "cat": "frn"
+        },
+        {
+          "q_en": "In which Chinese province did the 14 December 2026 earthquake occur?",
+          "q_bn": "১৪ ডিসেম্বর ২০২৬-এর ভূমিকম্প চীনের কোন প্রদেশে আঘাত হানে?",
+          "opts_en": [
+            "Sichuan",
+            "Yunnan",
+            "Gansu",
+            "Guangdong"
+          ],
+          "opts_bn": [
+            "সিচুয়ান",
+            "ইউনান",
+            "গানসু",
+            "গুয়াংডং"
+          ],
+          "ans": 2,
+          "exp_en": "Reuters reported the earthquake in Gansu province in northwestern China.",
+          "exp_bn": "Reuters জানায়, চীনের উত্তর-পশ্চিমাঞ্চলের গানসু প্রদেশে ভূমিকম্পটি আঘাত হানে।",
+          "src": "Reuters",
+          "date": "2026-12-14",
+          "url": "https://www.reuters.com/business/environment/earthquake-northwest-china-kills-14-state-media-reports-2026-12-14/",
+          "cat": "env"
+        },
+        {
+          "q_en": "Which organisation's leaders' summit opened in Florida on 14 December 2026?",
+          "q_bn": "১৪ ডিসেম্বর ২০২৬ ফ্লোরিডায় কোন সংস্থার নেতাদের সম্মেলন শুরু হয়?",
+          "opts_en": [
+            "ASEAN",
+            "G7",
+            "G20",
+            "BRICS"
+          ],
+          "opts_bn": [
+            "আসিয়ান",
+            "জি৭",
+            "জি২০",
+            "ব্রিকস"
+          ],
+          "ans": 2,
+          "exp_en": "The G20 leaders' summit opened in Florida, hosted by US President Donald Trump.",
+          "exp_bn": "যুক্তরাষ্ট্রের প্রেসিডেন্ট ডোনাল্ড ট্রাম্পের আয়োজনে ফ্লোরিডায় G20 নেতাদের সম্মেলন শুরু হয়।",
+          "src": "Associated Press",
+          "date": "2026-12-14",
+          "url": "https://apnews.com/article/57633b4da949fe97cfe275ca7741b48d",
+          "cat": "intl"
+        },
+        {
+          "q_en": "What was the status of the garment-sector minimum-wage recommendation listed in Bangladesh's 12 December gazette?",
+          "q_bn": "বাংলাদেশের ১২ ডিসেম্বরের গেজেটে পোশাকশিল্পের ন্যূনতম মজুরি-সংক্রান্ত সুপারিশটির অবস্থা কী ছিল?",
+          "opts_en": [
+            "Final implemented order",
+            "Draft recommendation",
+            "Court verdict",
+            "Expired circular"
+          ],
+          "opts_bn": [
+            "চূড়ান্ত কার্যকর আদেশ",
+            "খসড়া সুপারিশ",
+            "আদালতের রায়",
+            "মেয়াদোত্তীর্ণ বিজ্ঞপ্তি"
+          ],
+          "ans": 1,
+          "exp_en": "The official gazette described it as a draft recommendation, not a final wage order.",
+          "exp_bn": "সরকারি গেজেটে এটিকে খসড়া সুপারিশ বলা হয়েছে, চূড়ান্ত মজুরি আদেশ নয়।",
+          "src": "Bangladesh Government Press",
+          "date": "2026-12-14",
+          "url": "https://www.dpp.gov.bd/bgpress/index.php/document/extraordinary_gazettes_monthly/2026-12-02",
+          "cat": "eco"
         }
       ]
     }
@@ -414,29 +576,29 @@
     {
       "date": "2026-12",
       "source": "partial-rollup",
-      "updatedAt": "2026-12-14T06:30:00.000Z",
-      "title_en": "December 2026 — partial edition (through 14 December)",
-      "title_bn": "ডিসেম্বর ২০২৬ — আংশিক সংকলন (১৪ ডিসেম্বর পর্যন্ত)",
+      "updatedAt": "2026-12-14T06:37:57.531Z",
+      "title_en": "December 2026 — partial edition through 14 December",
+      "title_bn": "ডিসেম্বর ২০২৬ — ১৪ ডিসেম্বর পর্যন্ত আংশিক সংকলন",
       "top": [
         {
-          "en": "President and Prime Minister pay tribute on Martyred Intellectuals Day",
-          "bn": "শহীদ বুদ্ধিজীবী দিবসে রাষ্ট্রপতি ও প্রধানমন্ত্রীর শ্রদ্ধা নিবেদন"
+          "en": "Bangladesh and Maldives hold high-level bilateral talks; 11 MoUs expected",
+          "bn": "বাংলাদেশ–মালদ্বীপ উচ্চপর্যায়ের আলোচনা; ১১টি সমঝোতা স্মারকের প্রত্যাশা"
         },
         {
-          "en": "Dhaka ranked third among the world's most polluted cities",
-          "bn": "বিশ্বের দূষিত শহরের তালিকায় ঢাকা তৃতীয়"
+          "en": "Maldivian President pays tribute at Savar National Martyrs' Memorial",
+          "bn": "সাভারের জাতীয় স্মৃতিসৌধে মালদ্বীপের প্রেসিডেন্টের শ্রদ্ধা নিবেদন"
         },
         {
-          "en": "HIV testing services planned for all 64 districts",
-          "bn": "৬৪ জেলায় এইচআইভি পরীক্ষার সেবা চালুর পরিকল্পনা"
+          "en": "Magnitude 5.8 earthquake strikes China's Gansu province",
+          "bn": "চীনের গানসু প্রদেশে ৫.৮ মাত্রার ভূমিকম্প"
         },
         {
-          "en": "Cold wave may begin in parts of Bangladesh from 16 December",
-          "bn": "১৬ ডিসেম্বর থেকে দেশের কোথাও কোথাও শৈত্যপ্রবাহের সম্ভাবনা"
+          "en": "G20 leaders' summit opens in Florida",
+          "bn": "ফ্লোরিডায় G20 নেতাদের সম্মেলন শুরু"
         },
         {
-          "en": "Eight furniture shops gutted in Tongi market fire",
-          "bn": "টঙ্গীর বাজারে অগ্নিকাণ্ডে আটটি আসবাবের দোকান পুড়ে গেছে"
+          "en": "Bangladesh gazette lists draft garment minimum-wage recommendation",
+          "bn": "পোশাকশ্রমিকদের ন্যূনতম মজুরি নিয়ে খসড়া সুপারিশের গেজেট প্রকাশ"
         }
       ],
       "sections": [
@@ -491,6 +653,14 @@
           "title_bn": "আবহাওয়া ও পরিবেশ",
           "items": [
             {
+              "src": "Reuters",
+              "url": "https://www.reuters.com/business/environment/earthquake-northwest-china-kills-14-state-media-reports-2026-12-14/",
+              "en": "A magnitude 5.8 earthquake struck China's northwestern Gansu province on 14 December. Reuters reported casualties and damage to thousands of homes, while rescue and damage assessments continued. Early casualty figures in reports differed as information was updated.",
+              "bn": "১৪ ডিসেম্বর চীনের উত্তর-পশ্চিমাঞ্চলীয় গানসু প্রদেশে ৫.৮ মাত্রার ভূমিকম্প আঘাত হানে। Reuters হতাহত ও হাজারো বাড়িঘরের ক্ষয়ক্ষতির খবর জানায়; উদ্ধার ও ক্ষয়ক্ষতি মূল্যায়ন চলছিল। তথ্য হালনাগাদের সঙ্গে প্রাথমিক হতাহতের সংখ্যায় বিভিন্ন প্রতিবেদনে পার্থক্য ছিল।",
+              "d_en": "Magnitude and impact figures are preliminary and may be revised by authorities. This item avoids treating early totals as final.",
+              "d_bn": "ভূমিকম্পের মাত্রা ও ক্ষয়ক্ষতির পরিসংখ্যান প্রাথমিক; কর্তৃপক্ষের হালনাগাদে তা পরিবর্তিত হতে পারে।"
+            },
+            {
               "src": "UNB",
               "url": "https://unb.com.bd/newstoday/",
               "en": "Dhaka ranked third among the world's most polluted cities on the morning of 14 December, with an Air Quality Index (AQI) score of 167 at 9:30 am. The reported category was 'unhealthy'.",
@@ -513,6 +683,22 @@
           "title_en": "Foreign Affairs",
           "title_bn": "পররাষ্ট্র বিষয়ক",
           "items": [
+            {
+              "src": "UNB",
+              "url": "https://unb.com.bd/newstoday/",
+              "en": "Maldivian President Dr Mohamed Muizzu and First Lady Sajidha Mohamed visited the National Martyrs' Memorial at Savar on 14 December. Muizzu laid a wreath in tribute to the martyrs of Bangladesh's Liberation War and the couple planted a sapling at the memorial premises.",
+              "bn": "১৪ ডিসেম্বর মালদ্বীপের প্রেসিডেন্ট ড. মোহাম্মদ মুইজ্জু ও ফার্স্ট লেডি সাজিদা মোহাম্মদ সাভারের জাতীয় স্মৃতিসৌধে যান। মুইজ্জু বাংলাদেশের মুক্তিযুদ্ধের শহীদদের প্রতি শ্রদ্ধা জানিয়ে পুষ্পস্তবক অর্পণ করেন এবং তাঁরা স্মৃতিসৌধ প্রাঙ্গণে একটি চারা রোপণ করেন।",
+              "d_en": "UNB's 14 December news page reported the visit as part of the Maldivian President's state visit to Bangladesh.",
+              "d_bn": "UNB-এর ১৪ ডিসেম্বরের সংবাদে ঘটনাটি মালদ্বীপের প্রেসিডেন্টের বাংলাদেশ রাষ্ট্রীয় সফরের অংশ হিসেবে প্রকাশিত হয়।"
+            },
+            {
+              "src": "BSS",
+              "url": "https://www.bssnews.net/news-flash/456591",
+              "en": "Bangladesh Prime Minister Tarique Rahman and visiting Maldivian President Dr Mohamed Muizzu held a one-to-one meeting before high-level bilateral talks at the Prime Minister's Office in Dhaka on 14 December. The talks covered strengthening cooperation; 11 memorandums of understanding were expected to be signed after the discussions.",
+              "bn": "১৪ ডিসেম্বর ঢাকার প্রধানমন্ত্রীর কার্যালয়ে উচ্চপর্যায়ের দ্বিপক্ষীয় আলোচনার আগে প্রধানমন্ত্রী তারেক রহমান ও সফররত মালদ্বীপের প্রেসিডেন্ট ড. মোহাম্মদ মুইজ্জু একান্ত বৈঠক করেন। আলোচনায় সহযোগিতা জোরদারের বিষয় ছিল; বৈঠকের পর ১১টি সমঝোতা স্মারক স্বাক্ষরের কথা জানানো হয়।",
+              "d_en": "The BSS report described the MoUs as expected after the talks; this summary does not claim that all 11 had already been signed.",
+              "d_bn": "BSS প্রতিবেদনে আলোচনার পর সমঝোতা স্মারকগুলো স্বাক্ষরের প্রত্যাশার কথা বলা হয়েছে; এখানে ১১টি ইতোমধ্যে স্বাক্ষরিত হয়েছে—এমন দাবি করা হচ্ছে না।"
+            },
             {
               "src": "BSS",
               "url": "https://www.bssnews.net/news-flash/456591",
@@ -559,6 +745,14 @@
           "title_bn": "অর্থনীতি ও সামাজিক সুরক্ষা",
           "items": [
             {
+              "src": "Bangladesh Government Press",
+              "url": "https://www.dpp.gov.bd/bgpress/index.php/document/extraordinary_gazettes_monthly/2026-12-02",
+              "en": "Bangladesh's Government Press listed a 12 December 2026 extraordinary gazette containing a draft recommendation on minimum wage rates for workers and employees in the garment industry. The gazette entry identifies it as a draft recommendation, not a final wage order.",
+              "bn": "বাংলাদেশ সরকারি মুদ্রণালয়ের তালিকায় ১২ ডিসেম্বর ২০২৬-এর একটি বিশেষ গেজেটে পোশাকশিল্পের শ্রমিক-কর্মচারীদের ন্যূনতম মজুরি হার-সংক্রান্ত খসড়া সুপারিশ প্রকাশের তথ্য রয়েছে। গেজেটের বর্ণনায় এটি খসড়া সুপারিশ; চূড়ান্ত মজুরি আদেশ নয়।",
+              "d_en": "The official gazette listing is the source. The entry says the recommendation is a draft and should not be described as an implemented wage rate.",
+              "d_bn": "তথ্যটির উৎস সরকারি গেজেট তালিকা। সেখানে সুপারিশটিকে খসড়া বলা হয়েছে; কার্যকর চূড়ান্ত মজুরি হার হিসেবে উপস্থাপন করা যাবে না।"
+            },
+            {
               "src": "BSS",
               "url": "https://www.bssnews.net/news-flash/456429",
               "en": "On 13 December in Chattogram, Prime Minister Tarique Rahman launched distribution of Family Cards for around one lakh women and Farmers' Cards for nearly 2.17 lakh farmers. BSS reported that the programme covered 45 districts, with 67 upazilas for the Family Card and 105 upazilas for the Farmers' Card. Monthly honorariums for around 11,000 religious personalities were also included in the event.",
@@ -580,6 +774,21 @@
               "bn": "১৩ ডিসেম্বর আইনশৃঙ্খলা ও জননিরাপত্তা বজায় রাখতে বর্ডার গার্ড বাংলাদেশ ঢাকাসহ আরও আট জেলায় ১২৯ প্লাটুন মোতায়েন করে। BSS-এর তালিকায় ছিল ঢাকা, গাজীপুর, নারায়ণগঞ্জ, ময়মনসিংহ, গোপালগঞ্জ, খুলনা, মাদারীপুর, শরীয়তপুর ও চট্টগ্রাম। অতিরিক্ত তিন প্লাটুন প্রস্তুত রাখা হয়েছিল।",
               "d_en": "The deployment was reported on 13 December and covered nine districts in total. BGB said it was coordinating with district administrations and other law-enforcement agencies.",
               "d_bn": "মোতায়েনের খবর ১৩ ডিসেম্বর প্রকাশিত হয় এবং মোট নয়টি জেলা এতে অন্তর্ভুক্ত ছিল। BGB জানায়, জেলা প্রশাসন ও অন্যান্য আইনশৃঙ্খলা বাহিনীর সঙ্গে সমন্বয় করে তারা দায়িত্ব পালন করছে।"
+            }
+          ]
+        },
+        {
+          "cat": "intl",
+          "title_en": "G20 leaders meet in Florida",
+          "title_bn": "ফ্লোরিডায় G20 নেতাদের সম্মেলন",
+          "items": [
+            {
+              "src": "Associated Press",
+              "url": "https://apnews.com/article/57633b4da949fe97cfe275ca7741b48d",
+              "en": "The G20 leaders' summit opened in Florida on 14 December, hosted by US President Donald Trump. AP reported that discussions were expected to cover trade, artificial intelligence, economic growth and Ukraine, while some leaders were absent or participating remotely.",
+              "bn": "১৪ ডিসেম্বর যুক্তরাষ্ট্রের ফ্লোরিডায় প্রেসিডেন্ট ডোনাল্ড ট্রাম্পের আয়োজনে G20 নেতাদের সম্মেলন শুরু হয়। AP জানায়, আলোচ্যসূচিতে বাণিজ্য, কৃত্রিম বুদ্ধিমত্তা, অর্থনৈতিক প্রবৃদ্ধি ও ইউক্রেন পরিস্থিতি ছিল; কয়েকজন নেতা অনুপস্থিত ছিলেন বা দূর থেকে অংশ নেন।",
+              "d_en": "This summary reflects the summit's opening-day reporting and does not imply that every expected discussion produced an agreement.",
+              "d_bn": "এটি সম্মেলনের উদ্বোধনী দিনের প্রতিবেদনভিত্তিক সারাংশ; আলোচ্য প্রতিটি বিষয়ে চুক্তি হয়েছে—এমন অর্থ নয়।"
             }
           ]
         }
@@ -814,6 +1023,121 @@
           "date": "2026-12-13",
           "url": "https://www.bssnews.net/news-flash/456261",
           "cat": "def"
+        },
+        {
+          "q_en": "How many memorandums of understanding were expected after the Bangladesh–Maldives talks?",
+          "q_bn": "বাংলাদেশ–মালদ্বীপ আলোচনার পর কতটি সমঝোতা স্মারক স্বাক্ষরের কথা জানানো হয়?",
+          "opts_en": [
+            "5",
+            "8",
+            "11",
+            "15"
+          ],
+          "opts_bn": [
+            "৫টি",
+            "৮টি",
+            "১১টি",
+            "১৫টি"
+          ],
+          "ans": 2,
+          "exp_en": "BSS reported that 11 MoUs were expected after the bilateral talks.",
+          "exp_bn": "BSS জানায়, দ্বিপক্ষীয় আলোচনার পর ১১টি সমঝোতা স্মারক স্বাক্ষরের কথা ছিল।",
+          "src": "BSS",
+          "date": "2026-12-14",
+          "url": "https://www.bssnews.net/news-flash/456591",
+          "cat": "frn"
+        },
+        {
+          "q_en": "Where did the Maldivian President pay tribute to Bangladesh's Liberation War martyrs?",
+          "q_bn": "মালদ্বীপের প্রেসিডেন্ট বাংলাদেশের মুক্তিযুদ্ধের শহীদদের কোথায় শ্রদ্ধা জানান?",
+          "opts_en": [
+            "Central Shaheed Minar",
+            "National Martyrs' Memorial, Savar",
+            "Martyred Intellectuals Memorial, Mirpur",
+            "Suhrawardy Udyan"
+          ],
+          "opts_bn": [
+            "কেন্দ্রীয় শহীদ মিনার",
+            "জাতীয় স্মৃতিসৌধ, সাভার",
+            "শহীদ বুদ্ধিজীবী স্মৃতিসৌধ, মিরপুর",
+            "সোহরাওয়ার্দী উদ্যান"
+          ],
+          "ans": 1,
+          "exp_en": "He visited the National Martyrs' Memorial at Savar.",
+          "exp_bn": "তিনি সাভারের জাতীয় স্মৃতিসৌধে শ্রদ্ধা জানান।",
+          "src": "UNB",
+          "date": "2026-12-14",
+          "url": "https://unb.com.bd/newstoday/",
+          "cat": "frn"
+        },
+        {
+          "q_en": "In which Chinese province did the 14 December 2026 earthquake occur?",
+          "q_bn": "১৪ ডিসেম্বর ২০২৬-এর ভূমিকম্প চীনের কোন প্রদেশে আঘাত হানে?",
+          "opts_en": [
+            "Sichuan",
+            "Yunnan",
+            "Gansu",
+            "Guangdong"
+          ],
+          "opts_bn": [
+            "সিচুয়ান",
+            "ইউনান",
+            "গানসু",
+            "গুয়াংডং"
+          ],
+          "ans": 2,
+          "exp_en": "Reuters reported the earthquake in Gansu province in northwestern China.",
+          "exp_bn": "Reuters জানায়, চীনের উত্তর-পশ্চিমাঞ্চলের গানসু প্রদেশে ভূমিকম্পটি আঘাত হানে।",
+          "src": "Reuters",
+          "date": "2026-12-14",
+          "url": "https://www.reuters.com/business/environment/earthquake-northwest-china-kills-14-state-media-reports-2026-12-14/",
+          "cat": "env"
+        },
+        {
+          "q_en": "Which organisation's leaders' summit opened in Florida on 14 December 2026?",
+          "q_bn": "১৪ ডিসেম্বর ২০২৬ ফ্লোরিডায় কোন সংস্থার নেতাদের সম্মেলন শুরু হয়?",
+          "opts_en": [
+            "ASEAN",
+            "G7",
+            "G20",
+            "BRICS"
+          ],
+          "opts_bn": [
+            "আসিয়ান",
+            "জি৭",
+            "জি২০",
+            "ব্রিকস"
+          ],
+          "ans": 2,
+          "exp_en": "The G20 leaders' summit opened in Florida, hosted by US President Donald Trump.",
+          "exp_bn": "যুক্তরাষ্ট্রের প্রেসিডেন্ট ডোনাল্ড ট্রাম্পের আয়োজনে ফ্লোরিডায় G20 নেতাদের সম্মেলন শুরু হয়।",
+          "src": "Associated Press",
+          "date": "2026-12-14",
+          "url": "https://apnews.com/article/57633b4da949fe97cfe275ca7741b48d",
+          "cat": "intl"
+        },
+        {
+          "q_en": "What was the status of the garment-sector minimum-wage recommendation listed in Bangladesh's 12 December gazette?",
+          "q_bn": "বাংলাদেশের ১২ ডিসেম্বরের গেজেটে পোশাকশিল্পের ন্যূনতম মজুরি-সংক্রান্ত সুপারিশটির অবস্থা কী ছিল?",
+          "opts_en": [
+            "Final implemented order",
+            "Draft recommendation",
+            "Court verdict",
+            "Expired circular"
+          ],
+          "opts_bn": [
+            "চূড়ান্ত কার্যকর আদেশ",
+            "খসড়া সুপারিশ",
+            "আদালতের রায়",
+            "মেয়াদোত্তীর্ণ বিজ্ঞপ্তি"
+          ],
+          "ans": 1,
+          "exp_en": "The official gazette described it as a draft recommendation, not a final wage order.",
+          "exp_bn": "সরকারি গেজেটে এটিকে খসড়া সুপারিশ বলা হয়েছে, চূড়ান্ত মজুরি আদেশ নয়।",
+          "src": "Bangladesh Government Press",
+          "date": "2026-12-14",
+          "url": "https://www.dpp.gov.bd/bgpress/index.php/document/extraordinary_gazettes_monthly/2026-12-02",
+          "cat": "eco"
         }
       ]
     }
@@ -822,29 +1146,29 @@
     {
       "date": "2026",
       "source": "partial-rollup",
-      "updatedAt": "2026-12-14T06:30:00.000Z",
-      "title_en": "2026 — partial year-to-date edition (through 14 December)",
+      "updatedAt": "2026-12-14T06:37:57.531Z",
+      "title_en": "2026 — partial year-to-date edition through 14 December",
       "title_bn": "২০২৬ — ১৪ ডিসেম্বর পর্যন্ত আংশিক বার্ষিক সংকলন",
       "top": [
         {
-          "en": "President and Prime Minister pay tribute on Martyred Intellectuals Day",
-          "bn": "শহীদ বুদ্ধিজীবী দিবসে রাষ্ট্রপতি ও প্রধানমন্ত্রীর শ্রদ্ধা নিবেদন"
+          "en": "Bangladesh and Maldives hold high-level bilateral talks; 11 MoUs expected",
+          "bn": "বাংলাদেশ–মালদ্বীপ উচ্চপর্যায়ের আলোচনা; ১১টি সমঝোতা স্মারকের প্রত্যাশা"
         },
         {
-          "en": "Dhaka ranked third among the world's most polluted cities",
-          "bn": "বিশ্বের দূষিত শহরের তালিকায় ঢাকা তৃতীয়"
+          "en": "Maldivian President pays tribute at Savar National Martyrs' Memorial",
+          "bn": "সাভারের জাতীয় স্মৃতিসৌধে মালদ্বীপের প্রেসিডেন্টের শ্রদ্ধা নিবেদন"
         },
         {
-          "en": "HIV testing services planned for all 64 districts",
-          "bn": "৬৪ জেলায় এইচআইভি পরীক্ষার সেবা চালুর পরিকল্পনা"
+          "en": "Magnitude 5.8 earthquake strikes China's Gansu province",
+          "bn": "চীনের গানসু প্রদেশে ৫.৮ মাত্রার ভূমিকম্প"
         },
         {
-          "en": "Cold wave may begin in parts of Bangladesh from 16 December",
-          "bn": "১৬ ডিসেম্বর থেকে দেশের কোথাও কোথাও শৈত্যপ্রবাহের সম্ভাবনা"
+          "en": "G20 leaders' summit opens in Florida",
+          "bn": "ফ্লোরিডায় G20 নেতাদের সম্মেলন শুরু"
         },
         {
-          "en": "Eight furniture shops gutted in Tongi market fire",
-          "bn": "টঙ্গীর বাজারে অগ্নিকাণ্ডে আটটি আসবাবের দোকান পুড়ে গেছে"
+          "en": "Bangladesh gazette lists draft garment minimum-wage recommendation",
+          "bn": "পোশাকশ্রমিকদের ন্যূনতম মজুরি নিয়ে খসড়া সুপারিশের গেজেট প্রকাশ"
         }
       ],
       "sections": [
@@ -899,6 +1223,14 @@
           "title_bn": "আবহাওয়া ও পরিবেশ",
           "items": [
             {
+              "src": "Reuters",
+              "url": "https://www.reuters.com/business/environment/earthquake-northwest-china-kills-14-state-media-reports-2026-12-14/",
+              "en": "A magnitude 5.8 earthquake struck China's northwestern Gansu province on 14 December. Reuters reported casualties and damage to thousands of homes, while rescue and damage assessments continued. Early casualty figures in reports differed as information was updated.",
+              "bn": "১৪ ডিসেম্বর চীনের উত্তর-পশ্চিমাঞ্চলীয় গানসু প্রদেশে ৫.৮ মাত্রার ভূমিকম্প আঘাত হানে। Reuters হতাহত ও হাজারো বাড়িঘরের ক্ষয়ক্ষতির খবর জানায়; উদ্ধার ও ক্ষয়ক্ষতি মূল্যায়ন চলছিল। তথ্য হালনাগাদের সঙ্গে প্রাথমিক হতাহতের সংখ্যায় বিভিন্ন প্রতিবেদনে পার্থক্য ছিল।",
+              "d_en": "Magnitude and impact figures are preliminary and may be revised by authorities. This item avoids treating early totals as final.",
+              "d_bn": "ভূমিকম্পের মাত্রা ও ক্ষয়ক্ষতির পরিসংখ্যান প্রাথমিক; কর্তৃপক্ষের হালনাগাদে তা পরিবর্তিত হতে পারে।"
+            },
+            {
               "src": "UNB",
               "url": "https://unb.com.bd/newstoday/",
               "en": "Dhaka ranked third among the world's most polluted cities on the morning of 14 December, with an Air Quality Index (AQI) score of 167 at 9:30 am. The reported category was 'unhealthy'.",
@@ -921,6 +1253,22 @@
           "title_en": "Foreign Affairs",
           "title_bn": "পররাষ্ট্র বিষয়ক",
           "items": [
+            {
+              "src": "UNB",
+              "url": "https://unb.com.bd/newstoday/",
+              "en": "Maldivian President Dr Mohamed Muizzu and First Lady Sajidha Mohamed visited the National Martyrs' Memorial at Savar on 14 December. Muizzu laid a wreath in tribute to the martyrs of Bangladesh's Liberation War and the couple planted a sapling at the memorial premises.",
+              "bn": "১৪ ডিসেম্বর মালদ্বীপের প্রেসিডেন্ট ড. মোহাম্মদ মুইজ্জু ও ফার্স্ট লেডি সাজিদা মোহাম্মদ সাভারের জাতীয় স্মৃতিসৌধে যান। মুইজ্জু বাংলাদেশের মুক্তিযুদ্ধের শহীদদের প্রতি শ্রদ্ধা জানিয়ে পুষ্পস্তবক অর্পণ করেন এবং তাঁরা স্মৃতিসৌধ প্রাঙ্গণে একটি চারা রোপণ করেন।",
+              "d_en": "UNB's 14 December news page reported the visit as part of the Maldivian President's state visit to Bangladesh.",
+              "d_bn": "UNB-এর ১৪ ডিসেম্বরের সংবাদে ঘটনাটি মালদ্বীপের প্রেসিডেন্টের বাংলাদেশ রাষ্ট্রীয় সফরের অংশ হিসেবে প্রকাশিত হয়।"
+            },
+            {
+              "src": "BSS",
+              "url": "https://www.bssnews.net/news-flash/456591",
+              "en": "Bangladesh Prime Minister Tarique Rahman and visiting Maldivian President Dr Mohamed Muizzu held a one-to-one meeting before high-level bilateral talks at the Prime Minister's Office in Dhaka on 14 December. The talks covered strengthening cooperation; 11 memorandums of understanding were expected to be signed after the discussions.",
+              "bn": "১৪ ডিসেম্বর ঢাকার প্রধানমন্ত্রীর কার্যালয়ে উচ্চপর্যায়ের দ্বিপক্ষীয় আলোচনার আগে প্রধানমন্ত্রী তারেক রহমান ও সফররত মালদ্বীপের প্রেসিডেন্ট ড. মোহাম্মদ মুইজ্জু একান্ত বৈঠক করেন। আলোচনায় সহযোগিতা জোরদারের বিষয় ছিল; বৈঠকের পর ১১টি সমঝোতা স্মারক স্বাক্ষরের কথা জানানো হয়।",
+              "d_en": "The BSS report described the MoUs as expected after the talks; this summary does not claim that all 11 had already been signed.",
+              "d_bn": "BSS প্রতিবেদনে আলোচনার পর সমঝোতা স্মারকগুলো স্বাক্ষরের প্রত্যাশার কথা বলা হয়েছে; এখানে ১১টি ইতোমধ্যে স্বাক্ষরিত হয়েছে—এমন দাবি করা হচ্ছে না।"
+            },
             {
               "src": "BSS",
               "url": "https://www.bssnews.net/news-flash/456591",
@@ -967,6 +1315,14 @@
           "title_bn": "অর্থনীতি ও সামাজিক সুরক্ষা",
           "items": [
             {
+              "src": "Bangladesh Government Press",
+              "url": "https://www.dpp.gov.bd/bgpress/index.php/document/extraordinary_gazettes_monthly/2026-12-02",
+              "en": "Bangladesh's Government Press listed a 12 December 2026 extraordinary gazette containing a draft recommendation on minimum wage rates for workers and employees in the garment industry. The gazette entry identifies it as a draft recommendation, not a final wage order.",
+              "bn": "বাংলাদেশ সরকারি মুদ্রণালয়ের তালিকায় ১২ ডিসেম্বর ২০২৬-এর একটি বিশেষ গেজেটে পোশাকশিল্পের শ্রমিক-কর্মচারীদের ন্যূনতম মজুরি হার-সংক্রান্ত খসড়া সুপারিশ প্রকাশের তথ্য রয়েছে। গেজেটের বর্ণনায় এটি খসড়া সুপারিশ; চূড়ান্ত মজুরি আদেশ নয়।",
+              "d_en": "The official gazette listing is the source. The entry says the recommendation is a draft and should not be described as an implemented wage rate.",
+              "d_bn": "তথ্যটির উৎস সরকারি গেজেট তালিকা। সেখানে সুপারিশটিকে খসড়া বলা হয়েছে; কার্যকর চূড়ান্ত মজুরি হার হিসেবে উপস্থাপন করা যাবে না।"
+            },
+            {
               "src": "BSS",
               "url": "https://www.bssnews.net/news-flash/456429",
               "en": "On 13 December in Chattogram, Prime Minister Tarique Rahman launched distribution of Family Cards for around one lakh women and Farmers' Cards for nearly 2.17 lakh farmers. BSS reported that the programme covered 45 districts, with 67 upazilas for the Family Card and 105 upazilas for the Farmers' Card. Monthly honorariums for around 11,000 religious personalities were also included in the event.",
@@ -988,6 +1344,21 @@
               "bn": "১৩ ডিসেম্বর আইনশৃঙ্খলা ও জননিরাপত্তা বজায় রাখতে বর্ডার গার্ড বাংলাদেশ ঢাকাসহ আরও আট জেলায় ১২৯ প্লাটুন মোতায়েন করে। BSS-এর তালিকায় ছিল ঢাকা, গাজীপুর, নারায়ণগঞ্জ, ময়মনসিংহ, গোপালগঞ্জ, খুলনা, মাদারীপুর, শরীয়তপুর ও চট্টগ্রাম। অতিরিক্ত তিন প্লাটুন প্রস্তুত রাখা হয়েছিল।",
               "d_en": "The deployment was reported on 13 December and covered nine districts in total. BGB said it was coordinating with district administrations and other law-enforcement agencies.",
               "d_bn": "মোতায়েনের খবর ১৩ ডিসেম্বর প্রকাশিত হয় এবং মোট নয়টি জেলা এতে অন্তর্ভুক্ত ছিল। BGB জানায়, জেলা প্রশাসন ও অন্যান্য আইনশৃঙ্খলা বাহিনীর সঙ্গে সমন্বয় করে তারা দায়িত্ব পালন করছে।"
+            }
+          ]
+        },
+        {
+          "cat": "intl",
+          "title_en": "G20 leaders meet in Florida",
+          "title_bn": "ফ্লোরিডায় G20 নেতাদের সম্মেলন",
+          "items": [
+            {
+              "src": "Associated Press",
+              "url": "https://apnews.com/article/57633b4da949fe97cfe275ca7741b48d",
+              "en": "The G20 leaders' summit opened in Florida on 14 December, hosted by US President Donald Trump. AP reported that discussions were expected to cover trade, artificial intelligence, economic growth and Ukraine, while some leaders were absent or participating remotely.",
+              "bn": "১৪ ডিসেম্বর যুক্তরাষ্ট্রের ফ্লোরিডায় প্রেসিডেন্ট ডোনাল্ড ট্রাম্পের আয়োজনে G20 নেতাদের সম্মেলন শুরু হয়। AP জানায়, আলোচ্যসূচিতে বাণিজ্য, কৃত্রিম বুদ্ধিমত্তা, অর্থনৈতিক প্রবৃদ্ধি ও ইউক্রেন পরিস্থিতি ছিল; কয়েকজন নেতা অনুপস্থিত ছিলেন বা দূর থেকে অংশ নেন।",
+              "d_en": "This summary reflects the summit's opening-day reporting and does not imply that every expected discussion produced an agreement.",
+              "d_bn": "এটি সম্মেলনের উদ্বোধনী দিনের প্রতিবেদনভিত্তিক সারাংশ; আলোচ্য প্রতিটি বিষয়ে চুক্তি হয়েছে—এমন অর্থ নয়।"
             }
           ]
         }
@@ -1222,6 +1593,121 @@
           "date": "2026-12-13",
           "url": "https://www.bssnews.net/news-flash/456261",
           "cat": "def"
+        },
+        {
+          "q_en": "How many memorandums of understanding were expected after the Bangladesh–Maldives talks?",
+          "q_bn": "বাংলাদেশ–মালদ্বীপ আলোচনার পর কতটি সমঝোতা স্মারক স্বাক্ষরের কথা জানানো হয়?",
+          "opts_en": [
+            "5",
+            "8",
+            "11",
+            "15"
+          ],
+          "opts_bn": [
+            "৫টি",
+            "৮টি",
+            "১১টি",
+            "১৫টি"
+          ],
+          "ans": 2,
+          "exp_en": "BSS reported that 11 MoUs were expected after the bilateral talks.",
+          "exp_bn": "BSS জানায়, দ্বিপক্ষীয় আলোচনার পর ১১টি সমঝোতা স্মারক স্বাক্ষরের কথা ছিল।",
+          "src": "BSS",
+          "date": "2026-12-14",
+          "url": "https://www.bssnews.net/news-flash/456591",
+          "cat": "frn"
+        },
+        {
+          "q_en": "Where did the Maldivian President pay tribute to Bangladesh's Liberation War martyrs?",
+          "q_bn": "মালদ্বীপের প্রেসিডেন্ট বাংলাদেশের মুক্তিযুদ্ধের শহীদদের কোথায় শ্রদ্ধা জানান?",
+          "opts_en": [
+            "Central Shaheed Minar",
+            "National Martyrs' Memorial, Savar",
+            "Martyred Intellectuals Memorial, Mirpur",
+            "Suhrawardy Udyan"
+          ],
+          "opts_bn": [
+            "কেন্দ্রীয় শহীদ মিনার",
+            "জাতীয় স্মৃতিসৌধ, সাভার",
+            "শহীদ বুদ্ধিজীবী স্মৃতিসৌধ, মিরপুর",
+            "সোহরাওয়ার্দী উদ্যান"
+          ],
+          "ans": 1,
+          "exp_en": "He visited the National Martyrs' Memorial at Savar.",
+          "exp_bn": "তিনি সাভারের জাতীয় স্মৃতিসৌধে শ্রদ্ধা জানান।",
+          "src": "UNB",
+          "date": "2026-12-14",
+          "url": "https://unb.com.bd/newstoday/",
+          "cat": "frn"
+        },
+        {
+          "q_en": "In which Chinese province did the 14 December 2026 earthquake occur?",
+          "q_bn": "১৪ ডিসেম্বর ২০২৬-এর ভূমিকম্প চীনের কোন প্রদেশে আঘাত হানে?",
+          "opts_en": [
+            "Sichuan",
+            "Yunnan",
+            "Gansu",
+            "Guangdong"
+          ],
+          "opts_bn": [
+            "সিচুয়ান",
+            "ইউনান",
+            "গানসু",
+            "গুয়াংডং"
+          ],
+          "ans": 2,
+          "exp_en": "Reuters reported the earthquake in Gansu province in northwestern China.",
+          "exp_bn": "Reuters জানায়, চীনের উত্তর-পশ্চিমাঞ্চলের গানসু প্রদেশে ভূমিকম্পটি আঘাত হানে।",
+          "src": "Reuters",
+          "date": "2026-12-14",
+          "url": "https://www.reuters.com/business/environment/earthquake-northwest-china-kills-14-state-media-reports-2026-12-14/",
+          "cat": "env"
+        },
+        {
+          "q_en": "Which organisation's leaders' summit opened in Florida on 14 December 2026?",
+          "q_bn": "১৪ ডিসেম্বর ২০২৬ ফ্লোরিডায় কোন সংস্থার নেতাদের সম্মেলন শুরু হয়?",
+          "opts_en": [
+            "ASEAN",
+            "G7",
+            "G20",
+            "BRICS"
+          ],
+          "opts_bn": [
+            "আসিয়ান",
+            "জি৭",
+            "জি২০",
+            "ব্রিকস"
+          ],
+          "ans": 2,
+          "exp_en": "The G20 leaders' summit opened in Florida, hosted by US President Donald Trump.",
+          "exp_bn": "যুক্তরাষ্ট্রের প্রেসিডেন্ট ডোনাল্ড ট্রাম্পের আয়োজনে ফ্লোরিডায় G20 নেতাদের সম্মেলন শুরু হয়।",
+          "src": "Associated Press",
+          "date": "2026-12-14",
+          "url": "https://apnews.com/article/57633b4da949fe97cfe275ca7741b48d",
+          "cat": "intl"
+        },
+        {
+          "q_en": "What was the status of the garment-sector minimum-wage recommendation listed in Bangladesh's 12 December gazette?",
+          "q_bn": "বাংলাদেশের ১২ ডিসেম্বরের গেজেটে পোশাকশিল্পের ন্যূনতম মজুরি-সংক্রান্ত সুপারিশটির অবস্থা কী ছিল?",
+          "opts_en": [
+            "Final implemented order",
+            "Draft recommendation",
+            "Court verdict",
+            "Expired circular"
+          ],
+          "opts_bn": [
+            "চূড়ান্ত কার্যকর আদেশ",
+            "খসড়া সুপারিশ",
+            "আদালতের রায়",
+            "মেয়াদোত্তীর্ণ বিজ্ঞপ্তি"
+          ],
+          "ans": 1,
+          "exp_en": "The official gazette described it as a draft recommendation, not a final wage order.",
+          "exp_bn": "সরকারি গেজেটে এটিকে খসড়া সুপারিশ বলা হয়েছে, চূড়ান্ত মজুরি আদেশ নয়।",
+          "src": "Bangladesh Government Press",
+          "date": "2026-12-14",
+          "url": "https://www.dpp.gov.bd/bgpress/index.php/document/extraordinary_gazettes_monthly/2026-12-02",
+          "cat": "eco"
         }
       ]
     }
@@ -1229,7 +1715,7 @@
   "digest": [
     {
       "date": "2026-12-14",
-      "updatedAt": "2026-12-14T06:30:00.000Z",
+      "updatedAt": "2026-12-14T06:37:57.531Z",
       "title_en": "Newspaper digest — 14 December 2026",
       "title_bn": "সংবাদপত্রের সারসংক্ষেপ — ১৪ ডিসেম্বর ২০২৬",
       "topics": [
@@ -1264,18 +1750,18 @@
           "cat": "env",
           "title_en": "Weather & Environment",
           "title_bn": "আবহাওয়া ও পরিবেশ",
-          "sum_bn": "১৪ ডিসেম্বর সকাল ৯টা ৩০ মিনিটে ১৬৭ AQI স্কোর নিয়ে বিশ্বের সবচেয়ে দূষিত শহরের তালিকায় ঢাকা তৃতীয় স্থানে ছিল। প্রতিবেদনে বায়ুমানের শ্রেণি ‘অস্বাস্থ্যকর’ বলা হয়। বাংলাদেশ আবহাওয়া অধিদপ্তর জানিয়েছে, ১৬ ডিসেম্বর থেকে দেশের কোথাও কোথাও শৈত্যপ্রবাহ শুরু হতে পারে। BSS জানায়, পশ্চিমা লঘুচাপের প্রভাবে ১৩ ডিসেম্বর ঢাকায় মেঘ, বৃষ্টি ও দিনের আলো কমে যাওয়ার পরিস্থিতি তৈরি হয়েছিল।",
-          "src": "UNB, BSS",
-          "url": "https://unb.com.bd/newstoday/",
+          "sum_bn": "১৪ ডিসেম্বর চীনের উত্তর-পশ্চিমাঞ্চলীয় গানসু প্রদেশে ৫.৮ মাত্রার ভূমিকম্প আঘাত হানে। Reuters হতাহত ও হাজারো বাড়িঘরের ক্ষয়ক্ষতির খবর জানায়; উদ্ধার ও ক্ষয়ক্ষতি মূল্যায়ন চলছিল। তথ্য হালনাগাদের সঙ্গে প্রাথমিক হতাহতের সংখ্যায় বিভিন্ন প্রতিবেদনে পার্থক্য ছিল। ১৪ ডিসেম্বর সকাল ৯টা ৩০ মিনিটে ১৬৭ AQI স্কোর নিয়ে বিশ্বের সবচেয়ে দূষিত শহরের তালিকায় ঢাকা তৃতীয় স্থানে ছিল। প্রতিবেদনে বায়ুমানের শ্রেণি ‘অস্বাস্থ্যকর’ বলা হয়। বাংলাদেশ আবহাওয়া অধিদপ্তর জানিয়েছে, ১৬ ডিসেম্বর থেকে দেশের কোথাও কোথাও শৈত্যপ্রবাহ শুরু হতে পারে। BSS জানায়, পশ্চিমা লঘুচাপের প্রভাবে ১৩ ডিসেম্বর ঢাকায় মেঘ, বৃষ্টি ও দিনের আলো কমে যাওয়ার পরিস্থিতি তৈরি হয়েছিল।",
+          "src": "Reuters, UNB, BSS",
+          "url": "https://www.reuters.com/business/environment/earthquake-northwest-china-kills-14-state-media-reports-2026-12-14/",
           "date": "2026-12-14"
         },
         {
           "cat": "frn",
           "title_en": "Foreign Affairs",
           "title_bn": "পররাষ্ট্র বিষয়ক",
-          "sum_bn": "মালদ্বীপের প্রেসিডেন্ট ড. মোহাম্মদ মুইজ্জু ১৪ ডিসেম্বর প্রধানমন্ত্রী তারেক রহমানের সঙ্গে আলোচনার জন্য তেজগাঁওয়ের প্রধানমন্ত্রীর কার্যালয়ে যান। দুই নেতার শীর্ষ বৈঠক ও দ্বিপক্ষীয় আলোচনা হওয়ার কথা ছিল; এরপর কয়েকটি সমঝোতা স্মারক স্বাক্ষরের সম্ভাবনা ছিল। মুইজ্জু ১৩ ডিসেম্বর তিন দিনের রাষ্ট্রীয় সফরে ঢাকায় আসেন।",
-          "src": "BSS",
-          "url": "https://www.bssnews.net/news-flash/456591",
+          "sum_bn": "১৪ ডিসেম্বর মালদ্বীপের প্রেসিডেন্ট ড. মোহাম্মদ মুইজ্জু ও ফার্স্ট লেডি সাজিদা মোহাম্মদ সাভারের জাতীয় স্মৃতিসৌধে যান। মুইজ্জু বাংলাদেশের মুক্তিযুদ্ধের শহীদদের প্রতি শ্রদ্ধা জানিয়ে পুষ্পস্তবক অর্পণ করেন এবং তাঁরা স্মৃতিসৌধ প্রাঙ্গণে একটি চারা রোপণ করেন। ১৪ ডিসেম্বর ঢাকার প্রধানমন্ত্রীর কার্যালয়ে উচ্চপর্যায়ের দ্বিপক্ষীয় আলোচনার আগে প্রধানমন্ত্রী তারেক রহমান ও সফররত মালদ্বীপের প্রেসিডেন্ট ড. মোহাম্মদ মুইজ্জু একান্ত বৈঠক করেন। আলোচনায় সহযোগিতা জোরদারের বিষয় ছিল; বৈঠকের পর ১১টি সমঝোতা স্মারক স্বাক্ষরের কথা জানানো হয়। মালদ্বীপের প্রেসিডেন্ট ড. মোহাম্মদ মুইজ্জু ১৪ ডিসেম্বর প্রধানমন্ত্রী তারেক রহমানের সঙ্গে আলোচনার জন্য তেজগাঁওয়ের প্রধানমন্ত্রীর কার্যালয়ে যান। দুই নেতার শীর্ষ বৈঠক ও দ্বিপক্ষীয় আলোচনা হওয়ার কথা ছিল; এরপর কয়েকটি সমঝোতা স্মারক স্বাক্ষরের সম্ভাবনা ছিল। মুইজ্জু ১৩ ডিসেম্বর তিন দিনের রাষ্ট্রীয় সফরে ঢাকায় আসেন।",
+          "src": "UNB, BSS",
+          "url": "https://unb.com.bd/newstoday/",
           "date": "2026-12-14"
         },
         {
@@ -1300,9 +1786,9 @@
           "cat": "eco",
           "title_en": "Economy & Social Protection",
           "title_bn": "অর্থনীতি ও সামাজিক সুরক্ষা",
-          "sum_bn": "১৩ ডিসেম্বর চট্টগ্রামে প্রধানমন্ত্রী তারেক রহমান প্রায় এক লাখ নারীকে ফ্যামিলি কার্ড এবং প্রায় ২ লাখ ১৭ হাজার কৃষককে কৃষক কার্ড বিতরণ কার্যক্রম উদ্বোধন করেন। BSS জানায়, কর্মসূচিটি ৪৫ জেলায় বিস্তৃত; ফ্যামিলি কার্ডের আওতায় ৬৭টি উপজেলা এবং কৃষক কার্ডের আওতায় ১০৫টি উপজেলা ছিল। প্রায় ১১ হাজার ধর্মীয় ব্যক্তিত্বের মাসিক সম্মানীও ওই অনুষ্ঠানে অন্তর্ভুক্ত ছিল।",
-          "src": "BSS",
-          "url": "https://www.bssnews.net/news-flash/456429",
+          "sum_bn": "বাংলাদেশ সরকারি মুদ্রণালয়ের তালিকায় ১২ ডিসেম্বর ২০২৬-এর একটি বিশেষ গেজেটে পোশাকশিল্পের শ্রমিক-কর্মচারীদের ন্যূনতম মজুরি হার-সংক্রান্ত খসড়া সুপারিশ প্রকাশের তথ্য রয়েছে। গেজেটের বর্ণনায় এটি খসড়া সুপারিশ; চূড়ান্ত মজুরি আদেশ নয়। ১৩ ডিসেম্বর চট্টগ্রামে প্রধানমন্ত্রী তারেক রহমান প্রায় এক লাখ নারীকে ফ্যামিলি কার্ড এবং প্রায় ২ লাখ ১৭ হাজার কৃষককে কৃষক কার্ড বিতরণ কার্যক্রম উদ্বোধন করেন। BSS জানায়, কর্মসূচিটি ৪৫ জেলায় বিস্তৃত; ফ্যামিলি কার্ডের আওতায় ৬৭টি উপজেলা এবং কৃষক কার্ডের আওতায় ১০৫টি উপজেলা ছিল। প্রায় ১১ হাজার ধর্মীয় ব্যক্তিত্বের মাসিক সম্মানীও ওই অনুষ্ঠানে অন্তর্ভুক্ত ছিল।",
+          "src": "Bangladesh Government Press, BSS",
+          "url": "https://www.dpp.gov.bd/bgpress/index.php/document/extraordinary_gazettes_monthly/2026-12-02",
           "date": "2026-12-14"
         },
         {
@@ -1312,6 +1798,15 @@
           "sum_bn": "১৩ ডিসেম্বর আইনশৃঙ্খলা ও জননিরাপত্তা বজায় রাখতে বর্ডার গার্ড বাংলাদেশ ঢাকাসহ আরও আট জেলায় ১২৯ প্লাটুন মোতায়েন করে। BSS-এর তালিকায় ছিল ঢাকা, গাজীপুর, নারায়ণগঞ্জ, ময়মনসিংহ, গোপালগঞ্জ, খুলনা, মাদারীপুর, শরীয়তপুর ও চট্টগ্রাম। অতিরিক্ত তিন প্লাটুন প্রস্তুত রাখা হয়েছিল।",
           "src": "BSS",
           "url": "https://www.bssnews.net/news-flash/456261",
+          "date": "2026-12-14"
+        },
+        {
+          "cat": "intl",
+          "title_en": "G20 leaders meet in Florida",
+          "title_bn": "ফ্লোরিডায় G20 নেতাদের সম্মেলন",
+          "sum_bn": "১৪ ডিসেম্বর যুক্তরাষ্ট্রের ফ্লোরিডায় প্রেসিডেন্ট ডোনাল্ড ট্রাম্পের আয়োজনে G20 নেতাদের সম্মেলন শুরু হয়। AP জানায়, আলোচ্যসূচিতে বাণিজ্য, কৃত্রিম বুদ্ধিমত্তা, অর্থনৈতিক প্রবৃদ্ধি ও ইউক্রেন পরিস্থিতি ছিল; কয়েকজন নেতা অনুপস্থিত ছিলেন বা দূর থেকে অংশ নেন।",
+          "src": "Associated Press",
+          "url": "https://apnews.com/article/57633b4da949fe97cfe275ca7741b48d",
           "date": "2026-12-14"
         }
       ],
@@ -1545,6 +2040,121 @@
           "date": "2026-12-13",
           "url": "https://www.bssnews.net/news-flash/456261",
           "cat": "def"
+        },
+        {
+          "q_en": "How many memorandums of understanding were expected after the Bangladesh–Maldives talks?",
+          "q_bn": "বাংলাদেশ–মালদ্বীপ আলোচনার পর কতটি সমঝোতা স্মারক স্বাক্ষরের কথা জানানো হয়?",
+          "opts_en": [
+            "5",
+            "8",
+            "11",
+            "15"
+          ],
+          "opts_bn": [
+            "৫টি",
+            "৮টি",
+            "১১টি",
+            "১৫টি"
+          ],
+          "ans": 2,
+          "exp_en": "BSS reported that 11 MoUs were expected after the bilateral talks.",
+          "exp_bn": "BSS জানায়, দ্বিপক্ষীয় আলোচনার পর ১১টি সমঝোতা স্মারক স্বাক্ষরের কথা ছিল।",
+          "src": "BSS",
+          "date": "2026-12-14",
+          "url": "https://www.bssnews.net/news-flash/456591",
+          "cat": "frn"
+        },
+        {
+          "q_en": "Where did the Maldivian President pay tribute to Bangladesh's Liberation War martyrs?",
+          "q_bn": "মালদ্বীপের প্রেসিডেন্ট বাংলাদেশের মুক্তিযুদ্ধের শহীদদের কোথায় শ্রদ্ধা জানান?",
+          "opts_en": [
+            "Central Shaheed Minar",
+            "National Martyrs' Memorial, Savar",
+            "Martyred Intellectuals Memorial, Mirpur",
+            "Suhrawardy Udyan"
+          ],
+          "opts_bn": [
+            "কেন্দ্রীয় শহীদ মিনার",
+            "জাতীয় স্মৃতিসৌধ, সাভার",
+            "শহীদ বুদ্ধিজীবী স্মৃতিসৌধ, মিরপুর",
+            "সোহরাওয়ার্দী উদ্যান"
+          ],
+          "ans": 1,
+          "exp_en": "He visited the National Martyrs' Memorial at Savar.",
+          "exp_bn": "তিনি সাভারের জাতীয় স্মৃতিসৌধে শ্রদ্ধা জানান।",
+          "src": "UNB",
+          "date": "2026-12-14",
+          "url": "https://unb.com.bd/newstoday/",
+          "cat": "frn"
+        },
+        {
+          "q_en": "In which Chinese province did the 14 December 2026 earthquake occur?",
+          "q_bn": "১৪ ডিসেম্বর ২০২৬-এর ভূমিকম্প চীনের কোন প্রদেশে আঘাত হানে?",
+          "opts_en": [
+            "Sichuan",
+            "Yunnan",
+            "Gansu",
+            "Guangdong"
+          ],
+          "opts_bn": [
+            "সিচুয়ান",
+            "ইউনান",
+            "গানসু",
+            "গুয়াংডং"
+          ],
+          "ans": 2,
+          "exp_en": "Reuters reported the earthquake in Gansu province in northwestern China.",
+          "exp_bn": "Reuters জানায়, চীনের উত্তর-পশ্চিমাঞ্চলের গানসু প্রদেশে ভূমিকম্পটি আঘাত হানে।",
+          "src": "Reuters",
+          "date": "2026-12-14",
+          "url": "https://www.reuters.com/business/environment/earthquake-northwest-china-kills-14-state-media-reports-2026-12-14/",
+          "cat": "env"
+        },
+        {
+          "q_en": "Which organisation's leaders' summit opened in Florida on 14 December 2026?",
+          "q_bn": "১৪ ডিসেম্বর ২০২৬ ফ্লোরিডায় কোন সংস্থার নেতাদের সম্মেলন শুরু হয়?",
+          "opts_en": [
+            "ASEAN",
+            "G7",
+            "G20",
+            "BRICS"
+          ],
+          "opts_bn": [
+            "আসিয়ান",
+            "জি৭",
+            "জি২০",
+            "ব্রিকস"
+          ],
+          "ans": 2,
+          "exp_en": "The G20 leaders' summit opened in Florida, hosted by US President Donald Trump.",
+          "exp_bn": "যুক্তরাষ্ট্রের প্রেসিডেন্ট ডোনাল্ড ট্রাম্পের আয়োজনে ফ্লোরিডায় G20 নেতাদের সম্মেলন শুরু হয়।",
+          "src": "Associated Press",
+          "date": "2026-12-14",
+          "url": "https://apnews.com/article/57633b4da949fe97cfe275ca7741b48d",
+          "cat": "intl"
+        },
+        {
+          "q_en": "What was the status of the garment-sector minimum-wage recommendation listed in Bangladesh's 12 December gazette?",
+          "q_bn": "বাংলাদেশের ১২ ডিসেম্বরের গেজেটে পোশাকশিল্পের ন্যূনতম মজুরি-সংক্রান্ত সুপারিশটির অবস্থা কী ছিল?",
+          "opts_en": [
+            "Final implemented order",
+            "Draft recommendation",
+            "Court verdict",
+            "Expired circular"
+          ],
+          "opts_bn": [
+            "চূড়ান্ত কার্যকর আদেশ",
+            "খসড়া সুপারিশ",
+            "আদালতের রায়",
+            "মেয়াদোত্তীর্ণ বিজ্ঞপ্তি"
+          ],
+          "ans": 1,
+          "exp_en": "The official gazette described it as a draft recommendation, not a final wage order.",
+          "exp_bn": "সরকারি গেজেটে এটিকে খসড়া সুপারিশ বলা হয়েছে, চূড়ান্ত মজুরি আদেশ নয়।",
+          "src": "Bangladesh Government Press",
+          "date": "2026-12-14",
+          "url": "https://www.dpp.gov.bd/bgpress/index.php/document/extraordinary_gazettes_monthly/2026-12-02",
+          "cat": "eco"
         }
       ]
     }
@@ -1784,6 +2394,121 @@
           "date": "2026-12-13",
           "url": "https://www.bssnews.net/news-flash/456261",
           "cat": "def"
+        },
+        {
+          "q_en": "How many memorandums of understanding were expected after the Bangladesh–Maldives talks?",
+          "q_bn": "বাংলাদেশ–মালদ্বীপ আলোচনার পর কতটি সমঝোতা স্মারক স্বাক্ষরের কথা জানানো হয়?",
+          "opts_en": [
+            "5",
+            "8",
+            "11",
+            "15"
+          ],
+          "opts_bn": [
+            "৫টি",
+            "৮টি",
+            "১১টি",
+            "১৫টি"
+          ],
+          "ans": 2,
+          "exp_en": "BSS reported that 11 MoUs were expected after the bilateral talks.",
+          "exp_bn": "BSS জানায়, দ্বিপক্ষীয় আলোচনার পর ১১টি সমঝোতা স্মারক স্বাক্ষরের কথা ছিল।",
+          "src": "BSS",
+          "date": "2026-12-14",
+          "url": "https://www.bssnews.net/news-flash/456591",
+          "cat": "frn"
+        },
+        {
+          "q_en": "Where did the Maldivian President pay tribute to Bangladesh's Liberation War martyrs?",
+          "q_bn": "মালদ্বীপের প্রেসিডেন্ট বাংলাদেশের মুক্তিযুদ্ধের শহীদদের কোথায় শ্রদ্ধা জানান?",
+          "opts_en": [
+            "Central Shaheed Minar",
+            "National Martyrs' Memorial, Savar",
+            "Martyred Intellectuals Memorial, Mirpur",
+            "Suhrawardy Udyan"
+          ],
+          "opts_bn": [
+            "কেন্দ্রীয় শহীদ মিনার",
+            "জাতীয় স্মৃতিসৌধ, সাভার",
+            "শহীদ বুদ্ধিজীবী স্মৃতিসৌধ, মিরপুর",
+            "সোহরাওয়ার্দী উদ্যান"
+          ],
+          "ans": 1,
+          "exp_en": "He visited the National Martyrs' Memorial at Savar.",
+          "exp_bn": "তিনি সাভারের জাতীয় স্মৃতিসৌধে শ্রদ্ধা জানান।",
+          "src": "UNB",
+          "date": "2026-12-14",
+          "url": "https://unb.com.bd/newstoday/",
+          "cat": "frn"
+        },
+        {
+          "q_en": "In which Chinese province did the 14 December 2026 earthquake occur?",
+          "q_bn": "১৪ ডিসেম্বর ২০২৬-এর ভূমিকম্প চীনের কোন প্রদেশে আঘাত হানে?",
+          "opts_en": [
+            "Sichuan",
+            "Yunnan",
+            "Gansu",
+            "Guangdong"
+          ],
+          "opts_bn": [
+            "সিচুয়ান",
+            "ইউনান",
+            "গানসু",
+            "গুয়াংডং"
+          ],
+          "ans": 2,
+          "exp_en": "Reuters reported the earthquake in Gansu province in northwestern China.",
+          "exp_bn": "Reuters জানায়, চীনের উত্তর-পশ্চিমাঞ্চলের গানসু প্রদেশে ভূমিকম্পটি আঘাত হানে।",
+          "src": "Reuters",
+          "date": "2026-12-14",
+          "url": "https://www.reuters.com/business/environment/earthquake-northwest-china-kills-14-state-media-reports-2026-12-14/",
+          "cat": "env"
+        },
+        {
+          "q_en": "Which organisation's leaders' summit opened in Florida on 14 December 2026?",
+          "q_bn": "১৪ ডিসেম্বর ২০২৬ ফ্লোরিডায় কোন সংস্থার নেতাদের সম্মেলন শুরু হয়?",
+          "opts_en": [
+            "ASEAN",
+            "G7",
+            "G20",
+            "BRICS"
+          ],
+          "opts_bn": [
+            "আসিয়ান",
+            "জি৭",
+            "জি২০",
+            "ব্রিকস"
+          ],
+          "ans": 2,
+          "exp_en": "The G20 leaders' summit opened in Florida, hosted by US President Donald Trump.",
+          "exp_bn": "যুক্তরাষ্ট্রের প্রেসিডেন্ট ডোনাল্ড ট্রাম্পের আয়োজনে ফ্লোরিডায় G20 নেতাদের সম্মেলন শুরু হয়।",
+          "src": "Associated Press",
+          "date": "2026-12-14",
+          "url": "https://apnews.com/article/57633b4da949fe97cfe275ca7741b48d",
+          "cat": "intl"
+        },
+        {
+          "q_en": "What was the status of the garment-sector minimum-wage recommendation listed in Bangladesh's 12 December gazette?",
+          "q_bn": "বাংলাদেশের ১২ ডিসেম্বরের গেজেটে পোশাকশিল্পের ন্যূনতম মজুরি-সংক্রান্ত সুপারিশটির অবস্থা কী ছিল?",
+          "opts_en": [
+            "Final implemented order",
+            "Draft recommendation",
+            "Court verdict",
+            "Expired circular"
+          ],
+          "opts_bn": [
+            "চূড়ান্ত কার্যকর আদেশ",
+            "খসড়া সুপারিশ",
+            "আদালতের রায়",
+            "মেয়াদোত্তীর্ণ বিজ্ঞপ্তি"
+          ],
+          "ans": 1,
+          "exp_en": "The official gazette described it as a draft recommendation, not a final wage order.",
+          "exp_bn": "সরকারি গেজেটে এটিকে খসড়া সুপারিশ বলা হয়েছে, চূড়ান্ত মজুরি আদেশ নয়।",
+          "src": "Bangladesh Government Press",
+          "date": "2026-12-14",
+          "url": "https://www.dpp.gov.bd/bgpress/index.php/document/extraordinary_gazettes_monthly/2026-12-02",
+          "cat": "eco"
         }
       ]
     }
@@ -1798,12 +2523,26 @@
           "org_bn": "সমাজকল্যাণ মন্ত্রণালয়",
           "org_en": "Ministry of Social Welfare",
           "cat": "other",
-          "start": "2026-11-30",
-          "end": "2026-12-20",
+          "start": "2026-11-23",
+          "end": "2026-12-20T16:59:59+06:00",
           "vac": 33,
-          "note": "৩৩টি পদ, ৭ ক্যাটাগরি। শেষ সময়: ২০ ডিসেম্বর ২০২৬, বিকেল ৫টা। আবেদন করার আগে অফিসিয়াল বিজ্ঞপ্তি যাচাই করুন।",
+          "note": "অফিসিয়াল Teletalk পোর্টালে আবেদন চালু; শেষ সময় ২০ ডিসেম্বর ২০২৬ বিকেল ৪:৫৯:৫৯। ৩৩টি পদ, ৭ ক্যাটাগরি (আগের সংরক্ষিত তথ্য); বিজ্ঞপ্তির শর্ত যাচাই করে আবেদন করুন।",
           "link": "https://msw.teletalk.com.bd/msw2026/",
-          "added": "2026-12-14"
+          "added": "2026-12-14",
+          "status": "open"
+        },
+        {
+          "id": "acc-2026-recruitment",
+          "org_bn": "দুর্নীতি দমন কমিশন",
+          "org_en": "Anti-Corruption Commission (ACC)",
+          "cat": "other",
+          "start": "2026-12-09T10:00:00+06:00",
+          "end": "2026-12-31T17:00:00+06:00",
+          "vac": 159,
+          "note": "৩ ডিসেম্বর ২০২৬-এর অফিসিয়াল বিজ্ঞপ্তি: ৬টি পদে মোট ১৫৯টি শূন্যপদ। আবেদন শুরু ৯ ডিসেম্বর সকাল ১০টা; শেষ ৩১ ডিসেম্বর বিকেল ৫টা। অফিসিয়াল সার্কুলার ও Teletalk পোর্টাল দেখে যোগ্যতা/ফি যাচাই করুন।",
+          "link": "https://acc.teletalk.com.bd/acc_2026/index.php",
+          "added": "2026-12-14",
+          "status": "open"
         }
       ]
     }
