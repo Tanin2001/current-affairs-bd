@@ -64,6 +64,7 @@ def main() -> int:
             raw = collector.fetch(feed_url, timeout=20, retries=2)
             entries = collector.parse_feed(raw, source, lang)
             accepted = 0
+            entries = sorted(entries, key=lambda x: x.get("publishedAt", ""), reverse=True)[:15]
             for item in entries:
                 if not item.get("publishedAt") or not item.get("url"):
                     continue
@@ -85,7 +86,10 @@ def main() -> int:
                 if len(text) > 420:
                     text = text[:417].rsplit(" ", 1)[0] + "..."
                 event_date = published.date().isoformat()
-                cat_id = "bangladesh" if lang == "bn" else "world"
+                local_markers = ["bangladesh", "dhaka", "chattogram", "chittagong", "sylhet", "khulna", "rajshahi", "rangpur", "cox's bazar", "বাংলাদেশ", "ঢাকা", "চট্টগ্রাম", "সিলেট", "খুলনা", "রাজশাহী"]
+                combined = (title + " " + (item.get("description") or "")).casefold()
+                local_source = source in {"The Daily Star", "bdnews24", "The Business Standard", "Dhaka Tribune"}
+                cat_id = "bangladesh" if lang == "bn" or (local_source and any(marker in combined for marker in local_markers)) else "world"
                 event = {
                     "date": event_date,
                     "category": category_for(title, lang),
