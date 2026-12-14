@@ -1,25 +1,24 @@
 # Current Affairs BD
 
-The original bilingual Current Affairs app is preserved in its existing HTML design and features.
+A free, independent GitHub Pages website based on the original Claude-exported HTML. The original design, navigation and study features are retained; the app no longer requires Claude's artifact runtime.
 
-## Website files
-- `index.html` — website entry point (same app as the original exported HTML).
-- `কারেন্ট অ্যাফেয়ার্স – Current Affairs.html` — retained original filename.
-- `data/store.json` — shared content store.
+## Live website
+https://tanin2001.github.io/current-affairs-bd/
 
-## Shared updates with ChatGPT and Claude
-Both assistants should update **the same** `data/store.json` file in this repository. Keep this data model:
+## Files
+- `index.html`: hosted website entry point.
+- `কারেন্ট অ্যাফেয়ার্স – Current Affairs.html`: retained original export, kept in sync.
+- `data/store.json`: shared news, quiz, digest, job-prep and job circular data.
+- `manifest.webmanifest`, `sw.js`, `icon.svg`: installable PWA manifest, offline shell and app icon.
+- `AI_UPDATE_GUIDE_BN.md`: detailed publishing instructions for ChatGPT and Claude.
 
-- `editions`: daily editions; each record uses the app's original format and must have a `date` field, `sections`, and `mcqs`.
-- `months`: monthly editions, same record format.
-- `years`: yearly editions, same record format.
-- `digest`: newspaper digests; each record has a `date`.
-- `prep`: job-preparation sets; each record has an `id`.
-- `jobs`: an array of job collection documents, normally `{ "id": "main", "items": [...], "checked": "YYYY-MM-DD" }`. Use a stable `id` so the full job list can be replaced cleanly.
+## Shared updates
+ChatGPT and Claude must both edit the same `data/store.json` file in this repository. The website reads that file at startup, on the refresh button, and every 30 minutes. It does not call a paid AI API or rely on the Claude artifact runtime.
 
-Update `updatedAt` whenever the shared file changes. Do not invent source URLs or facts. Verify current affairs against reliable, dated sources before publishing.
+Read `AI_UPDATE_GUIDE_BN.md` before preparing an edition. Preserve the existing JSON arrays, verify sources, and commit updates to `main`.
 
-The Admin backup/import function saves imported records to the current browser only. To make data shared across devices and both assistants, update and commit `data/store.json` in GitHub.
+## Browser backup
+The Admin panel exports and imports a JSON backup. An import is stored locally in that browser/device; it does not automatically commit to GitHub. For updates visible to everyone, update `data/store.json` in the repository.
 
-## Hosting limitation
-This repository is currently private. GitHub Pages on GitHub Free requires a public repository; GitHub Pages sites are publicly accessible. Do not change repository visibility without the owner's explicit approval. See [GitHub Pages requirements](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site).
+## Privacy
+This repository is public because GitHub Free Pages sites are public. Do not put passwords, API keys, personal data, or private notes in repository files.
