@@ -183,7 +183,7 @@ function keys(m){return Object.keys(S[m]).sort().reverse()}
 function cc(s){return (CAT[s.cat]||[])[3]||'#0a7556'}
 function bi(par,en,bn){var w=h('div','tx'),sE=L!=='bn'||!bn,sB=L!=='en'||!en;if(sE&&en)w.appendChild(h('div','e',en));if(sB&&bn)w.appendChild(h('div','b',bn));par.appendChild(w);return w}
 function count(e){var n=0;(e.sections||[]).forEach(function(s){n+=(s.items||[]).length});return n}
-var DL={date:'ঘটনার তারিখ',upd:'প্রকাশ/আপডেট',what:'ঘটনা',pos:'বাংলাদেশের অবস্থান',why:'কেন গুরুত্বপূর্ণ',bg:'পটভূমি'};
+var DL={date:'ঘটনার তারিখ',upd:'প্রকাশ/আপডেটের তারিখ',where:'ঘটনাস্থল',what:'কী ঘটেছে',cause:'কারণ',bg:'পটভূমি ও প্রেক্ষাপট',actors:'সংশ্লিষ্ট ব্যক্তি ও প্রতিষ্ঠান',pos:'বাংলাদেশের অবস্থান',why:'কেন গুরুত্বপূর্ণ',impact:'প্রভাব ও পরিণতি'};
 function point(par,it,i,s,key){
   var d=h('div','it');d.style.setProperty('--cc',cc(s));var r=h('div','pt');r.appendChild(h('div','n',N(i+1)));var w=bi(r,it.en,it.bn);
   if(it.src)w.appendChild(h('span','src','📰 '+it.src));if(it.url)w.appendChild(link('src','🔗 '+(L==='en'?'Original':'মূল সূত্র'),it.url));
