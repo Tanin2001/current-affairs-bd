@@ -1,15 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T19:52:27Z",
+  "updatedAt": "2026-12-14T20:03:49Z",
   "note": "The 2026 public archive is reconstructed from Bangladesh Parliament Library e-Clipping: 356 linked headlines across 12 months and daily entries for 22 clipping dates, plus 6 researched key-date snapshots. Monthly archives use a phone-friendly selection of up to 30 linked clippings per month; this is not a full-text export of every original Claude Artifact record or every newspaper clipping. The live collector imports publisher RSS headlines and checks the official Teletalk jobs page on staggered approximately 15-minute cycles.",
   "editions": [
     {
       "date": "2026-12-15",
       "source": "live-feed",
-      "updatedAt": "2026-12-14T19:46:39Z",
+      "updatedAt": "2026-12-14T19:58:23Z",
       "title_en": "Daily Current Affairs — 2026-12-15",
       "title_bn": "দৈনিক কারেন্ট অ্যাফেয়ার্স — 2026-12-15",
       "top": [
+        {
+          "en": "Original Bangla headline: ‘আমি যে বেঁচে আছি, এটাই অনেক’, চাঁদাবাজির প্রতিবাদ করায় হামলার শিকার বাস সুপারভাইজার",
+          "bn": "‘আমি যে বেঁচে আছি, এটাই অনেক’, চাঁদাবাজির প্রতিবাদ করায় হামলার শিকার বাস সুপারভাইজার"
+        },
         {
           "en": "Three Awami League leaders arrested in Mirpur over sabotage allegations",
           "bn": ""
@@ -20,10 +24,6 @@
         },
         {
           "en": "Some UK defence capabilities will soon be at lowest point, military chief warns",
-          "bn": ""
-        },
-        {
-          "en": "Thousands dress up as Santa for annual Mexico City race",
           "bn": ""
         }
       ],
@@ -578,7 +578,7 @@
               "url": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
               "en": "Some UK defence capabilities will soon be at lowest point, military chief warns",
               "bn": "",
-              "d_en": "Sir Richard Knighton says the UK is increasing defence investment but the capabilities Nato needs will not be ready \"overnight\" Some of the UK's defence capabilities will be at their \"lowest point in the next year or so\", the head of the UK's armed forces has said as he warned Russia was \"highly likely\" to soon step up its hybrid warfare campaign against Europe. Air Chief Marshall Sir Richard Knighton said there would be \"gaps\" as old equipment was retired and replacements were not ready to be deployed. Sir Richard said Vladimir Putin \"almost certainly\" did not want war with Ukraine's allies but the risk of conflict would grow, as would the prospect of Moscow's increased alignment with other adversaries. It follows the publication of a damning report into the UK's preparedness which concluded the UK would not be ready to fight a war within the next 1,000 days. The chief of defence staff said the UK military was \"transitioning to a more modern and lethal force but \"the reality is that whatever the profile of increases in defence spending we won't speed up delivery of these major programmes over the next two to three years.\" Sir Richard was giving his annual speech at the Royal United Services Institute, hours after a declassified Joint Intelligence Committee assessment on Russia's growing threat to the UK was released. The report said strikes on Ukraine and hybrid warfare against Europe were likely to intensify in 2027. Hybrid warfare includes cyber-attacks - and the UK government earlier said Russia \"almost certainly\" carried out one on the British energy sector in June , claims the Kremlin has described as \"utterly baseless\". The UK has sanctioned a branch of Russia's domestic intelligence service, the FSB, who the British government believe carried out the cyber-attack. The UK said the impact was limited. \"We can't predict what Russia will do and when, but we can predict that the readier we are, the more we will deter Russia from testing us,\" Sir Richard said. He said in order to do so, \"we must be honest about the risks we face, the gaps we have and fill them quickly and in the right order\". He also warned that since Russia launched its full-scale invasion of Ukraine in 2022, co-operation had deepened between Moscow and Iran, China and North Korea - adding that he was \"most worried\" about the advantage artificial intelligence (AI) might give them.",
+              "d_en": "Sir Richard Knighton says the UK is increasing defence investment but the capabilities Nato needs will not be ready \"overnight\" Some of the UK's defence capabilities will be at their \"lowest point in the next year or so\", the head of the UK's armed forces has said as he warned Russia was \"highly likely\" to soon step up its hybrid warfare campaign against Europe. Air Chief Marshall Sir Richard Knighton said there would be \"gaps\" as old equipment was retired and replacements were not ready to be deployed. Sir Richard said Vladimir Putin \"almost certainly\" did not want war with Ukraine's allies but the risk of conflict would grow, as would the prospect of Moscow's increased alignment with other adversaries. It follows the publication of a damning report into the UK's preparedness which concluded the UK would not be ready to fight a war within the next 1,000 days. The chief of defence staff said the UK military was \"transitioning to a more modern and lethal force” but \"the reality is that whatever the profile of increases in defence spending we won't speed up delivery of these major programmes over the next two to three years”. Sir Richard was giving his annual speech at the Royal United Services Institute, hours after a declassified Joint Intelligence Committee assessment on Russia's growing threat to the UK was released. The report said strikes on Ukraine and hybrid warfare against Europe were likely to intensify in 2027. Hybrid warfare includes cyber-attacks - and the UK government earlier said Russia \"almost certainly\" carried out one on the British energy sector in June , claims the Kremlin has described as \"utterly baseless\". The UK has sanctioned a branch of Russia's domestic intelligence service, the FSB, who the British government believe carried out the cyber-attack. The UK said the impact was limited. \"We can't predict what Russia will do and when, but we can predict that the readier we are, the more we will deter Russia from testing us,\" Sir Richard said. He said in order to do so, \"we must be honest about the risks we face, the gaps we have and fill them quickly and in the right order\". He also warned that since Russia launched its full-scale invasion of Ukraine in 2022, co-operation had deepened between Moscow and Iran, China and North Korea - adding that he was \"most worried\" about the advantage artificial intelligence (AI) might give them.",
               "d_bn": "",
               "feed": "rss",
               "language": "en",
@@ -1250,6 +1250,18 @@
               "feed": "rss",
               "language": "bn",
               "publishedAt": "2026-12-14T19:44:33Z",
+              "date": "2026-12-15"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/crime/dtx97z12ds",
+              "en": "Original Bangla headline: ‘আমি যে বেঁচে আছি, এটাই অনেক’, চাঁদাবাজির প্রতিবাদ করায় হামলার শিকার বাস সুপারভাইজার",
+              "bn": "‘আমি যে বেঁচে আছি, এটাই অনেক’, চাঁদাবাজির প্রতিবাদ করায় হামলার শিকার বাস সুপারভাইজার",
+              "d_en": "Original Bengali-source description: বিহঙ্গ পরিবহনের বাসটির মালিক ও সুপারভাইজারের অভিযোগ, বাসের চালক বাহাদুরশাহ পার্ক–সংলগ্ন পাম্পে তেল আনতে গেলে অভিযুক্ত ব্যক্তিরা বাস থেকে পাঁচ হাজার টাকা নিয়ে যান।",
+              "d_bn": "বিহঙ্গ পরিবহনের বাসটির মালিক ও সুপারভাইজারের অভিযোগ, বাসের চালক বাহাদুরশাহ পার্ক–সংলগ্ন পাম্পে তেল আনতে গেলে অভিযুক্ত ব্যক্তিরা বাস থেকে পাঁচ হাজার টাকা নিয়ে যান।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T19:49:38Z",
               "date": "2026-12-15"
             }
           ]
@@ -17880,7 +17892,7 @@
     {
       "date": "2026-12",
       "source": "researched-archive",
-      "updatedAt": "2026-12-14T19:46:39Z",
+      "updatedAt": "2026-12-14T19:58:23Z",
       "title_en": "December 2026 — Monthly Affairs",
       "title_bn": "মাসিক কারেন্ট অ্যাফেয়ার্স — ডিসেম্বর ২০২৬",
       "top": [
@@ -22917,6 +22929,18 @@
               "feed": "rss",
               "language": "bn",
               "publishedAt": "2026-12-14T19:44:33Z",
+              "date": "2026-12-15"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/crime/dtx97z12ds",
+              "en": "Original Bangla headline: ‘আমি যে বেঁচে আছি, এটাই অনেক’, চাঁদাবাজির প্রতিবাদ করায় হামলার শিকার বাস সুপারভাইজার",
+              "bn": "‘আমি যে বেঁচে আছি, এটাই অনেক’, চাঁদাবাজির প্রতিবাদ করায় হামলার শিকার বাস সুপারভাইজার",
+              "d_en": "Original Bengali-source description: বিহঙ্গ পরিবহনের বাসটির মালিক ও সুপারভাইজারের অভিযোগ, বাসের চালক বাহাদুরশাহ পার্ক–সংলগ্ন পাম্পে তেল আনতে গেলে অভিযুক্ত ব্যক্তিরা বাস থেকে পাঁচ হাজার টাকা নিয়ে যান।",
+              "d_bn": "বিহঙ্গ পরিবহনের বাসটির মালিক ও সুপারভাইজারের অভিযোগ, বাসের চালক বাহাদুরশাহ পার্ক–সংলগ্ন পাম্পে তেল আনতে গেলে অভিযুক্ত ব্যক্তিরা বাস থেকে পাঁচ হাজার টাকা নিয়ে যান।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T19:49:38Z",
               "date": "2026-12-15"
             }
           ]
@@ -31003,7 +31027,7 @@
     {
       "date": "2026",
       "source": "researched-archive",
-      "updatedAt": "2026-12-14T19:46:39Z",
+      "updatedAt": "2026-12-14T19:58:23Z",
       "title_en": "Yearly Current Affairs — 2026",
       "title_bn": "বার্ষিক কারেন্ট অ্যাফেয়ার্স — ২০২৬",
       "top": [
@@ -36488,6 +36512,18 @@
               "feed": "rss",
               "language": "bn",
               "publishedAt": "2026-12-14T19:44:33Z",
+              "date": "2026-12-15"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/crime/dtx97z12ds",
+              "en": "Original Bangla headline: ‘আমি যে বেঁচে আছি, এটাই অনেক’, চাঁদাবাজির প্রতিবাদ করায় হামলার শিকার বাস সুপারভাইজার",
+              "bn": "‘আমি যে বেঁচে আছি, এটাই অনেক’, চাঁদাবাজির প্রতিবাদ করায় হামলার শিকার বাস সুপারভাইজার",
+              "d_en": "Original Bengali-source description: বিহঙ্গ পরিবহনের বাসটির মালিক ও সুপারভাইজারের অভিযোগ, বাসের চালক বাহাদুরশাহ পার্ক–সংলগ্ন পাম্পে তেল আনতে গেলে অভিযুক্ত ব্যক্তিরা বাস থেকে পাঁচ হাজার টাকা নিয়ে যান।",
+              "d_bn": "বিহঙ্গ পরিবহনের বাসটির মালিক ও সুপারভাইজারের অভিযোগ, বাসের চালক বাহাদুরশাহ পার্ক–সংলগ্ন পাম্পে তেল আনতে গেলে অভিযুক্ত ব্যক্তিরা বাস থেকে পাঁচ হাজার টাকা নিয়ে যান।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T19:49:38Z",
               "date": "2026-12-15"
             }
           ]
@@ -45691,7 +45727,7 @@
   "digest": [
     {
       "date": "2026-12-15",
-      "updatedAt": "2026-12-14T19:46:39Z",
+      "updatedAt": "2026-12-14T19:58:23Z",
       "topics": [
         {
           "cat": "intl",
@@ -46868,6 +46904,17 @@
           "url": "https://www.bbc.co.uk/news/videos/c5gm3rke4ywro?at_medium=RSS&at_campaign=rss",
           "date": "2026-12-15",
           "publishedAt": "2026-12-14T19:31:20Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: ‘আমি যে বেঁচে আছি, এটাই অনেক’, চাঁদাবাজির প্রতিবাদ করায় হামলার শিকার বাস সুপারভাইজার",
+          "title_bn": "‘আমি যে বেঁচে আছি, এটাই অনেক’, চাঁদাবাজির প্রতিবাদ করায় হামলার শিকার বাস সুপারভাইজার",
+          "sum_bn": "বিহঙ্গ পরিবহনের বাসটির মালিক ও সুপারভাইজারের অভিযোগ, বাসের চালক বাহাদুরশাহ পার্ক–সংলগ্ন পাম্পে তেল আনতে গেলে অভিযুক্ত ব্যক্তিরা বাস থেকে পাঁচ হাজার টাকা নিয়ে যান।",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/bangladesh/crime/dtx97z12ds",
+          "date": "2026-12-15",
+          "publishedAt": "2026-12-14T19:49:38Z",
           "feed": "rss"
         }
       ],
@@ -60907,7 +60954,7 @@
     ]
   },
   "collectorStatus": {
-    "checkedAt": "2026-12-14T19:52:27Z",
+    "checkedAt": "2026-12-14T20:03:49Z",
     "intervalMinutes": 15,
     "status": "warning",
     "feeds": [
@@ -60915,32 +60962,32 @@
         "source": "The Daily Star",
         "status": "warning",
         "items": 0,
-        "seconds": 1.8,
+        "seconds": 0.1,
         "message": "Feed responded, but no recent items could be parsed."
       },
       {
         "source": "bdnews24",
         "status": "ok",
         "items": 20,
-        "seconds": 0.1
+        "seconds": 0.2
       },
       {
         "source": "The Business Standard",
         "status": "ok",
         "items": 20,
-        "seconds": 0.0
+        "seconds": 0.1
       },
       {
         "source": "Prothom Alo",
         "status": "ok",
-        "items": 36,
+        "items": 34,
         "seconds": 0.1
       },
       {
         "source": "Jago News 24",
         "status": "ok",
         "items": 80,
-        "seconds": 1.6
+        "seconds": 0.4
       },
       {
         "source": "Dhaka Tribune",
@@ -60958,7 +61005,7 @@
         "source": "UN News",
         "status": "warning",
         "items": 0,
-        "seconds": 0.0,
+        "seconds": 0.1,
         "message": "Feed responded, but no recent items could be parsed."
       }
     ],
@@ -60968,10 +61015,10 @@
       "source": "Teletalk official live jobs list",
       "status": "ok",
       "activeJobs": 38,
-      "checkedAt": "2026-12-14T19:52:27Z"
+      "checkedAt": "2026-12-14T20:03:49Z"
     },
-    "newRssStories": 4,
-    "existingStoriesEnriched": 0,
+    "newRssStories": 1,
+    "existingStoriesEnriched": 1,
     "archiveHeadlinesAdded": 0,
     "jobsChanged": false,
     "result": "published"
