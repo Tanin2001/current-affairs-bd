@@ -1,69 +1,50 @@
 import { readFileSync } from "node:fs";
 import { strict as assert } from "node:assert";
-
 const store = JSON.parse(readFileSync("data/store.json", "utf8"));
-assert.equal(store.schemaVersion, 1, "schemaVersion must be 1");
-for (const key of ["editions", "months", "years", "digest", "prep", "jobs"]) {
-  assert.ok(Array.isArray(store[key]), `${key} must be an array`);
+assert.equal(store.schemaVersion, 1);
+for (const k of ["editions","months","years","digest","prep","jobs"]) assert.ok(Array.isArray(store[k]), k+" must be an array");
+assert.ok(!Number.isNaN(Date.parse(store.updatedAt)), "invalid store updatedAt");
+const cats = new Set(["bd","pol","eco","intl","sci","sport","env","days","awd","edu","law","hlt","frn","def"]);
+function url(v,label){if(!v)return;const u=new URL(v);assert.ok(["https:","http:"].includes(u.protocol),label+" must be http(s)");}
+function mcq(q,label){
+ for(const k of ["q_en","q_bn","exp_en","exp_bn"])assert.ok(typeof q[k]==="string"&&q[k].trim(),label+" missing "+k);
+ for(const k of ["opts_en","opts_bn"])assert.ok(Array.isArray(q[k])&&q[k].length===4,label+" needs four "+k);
+ assert.ok(Number.isInteger(q.ans)&&q.ans>=0&&q.ans<4,label+" invalid answer index");
+ url(q.url,label+" source");
 }
-assert.ok(typeof store.updatedAt === "string" && !Number.isNaN(Date.parse(store.updatedAt)), "updatedAt must be a valid ISO date");
-
-const categories = new Set(["bd","pol","eco","intl","sci","sport","env","days","awd","edu","law","hlt","frn","def"]);
-const dateRe = /^\d{4}-\d{2}-\d{2}$/;
-const seen = new Set();
-
-function urlOrEmpty(value, label) {
-  if (value == null || value === "") return;
-  let parsed;
-  try { parsed = new URL(value); } catch { throw new Error(`${label}: invalid URL ${value}`); }
-  assert.ok(parsed.protocol === "https:" || parsed.protocol === "http:", `${label}: URL must be http(s)`);
+function edition(e,kind,i){
+ const label=kind+"["+i+"]";
+ const valid=kind==="months"?/^\d{4}-\d{2}$/.test(e.date||""):kind==="years"?/^\d{4}$/.test(e.date||""):/^\d{4}-\d{2}-\d{2}$/.test(e.date||"");
+ assert.ok(valid,label+" invalid date");
+ assert.ok(e.title_en&&e.title_bn,label+" missing bilingual title");
+ assert.ok(Array.isArray(e.sections)&&Array.isArray(e.mcqs),label+" missing sections/mcqs");
+ for(const [si,s] of e.sections.entries()){
+  assert.ok(cats.has(s.cat),label+" invalid category "+s.cat);
+  assert.ok(s.title_en&&s.title_bn&&Array.isArray(s.items),label+" invalid section "+si);
+  for(const [ii,it] of s.items.entries()){assert.ok(it.en&&it.bn&&it.src,label+" invalid item "+si+"/"+ii);url(it.url,label+" item URL");}
+ }
+ e.mcqs.forEach((q,qi)=>mcq(q,label+" MCQ "+qi));
 }
-function checkMcq(q, label) {
-  for (const field of ["q_en","q_bn","exp_en","exp_bn"]) {
-    assert.ok(typeof q[field] === "string" && q[field].trim(), `${label}: missing ${field}`);
-  }
-  for (const field of ["opts_en","opts_bn"]) {
-    assert.ok(Array.isArray(q[field]) && q[field].length === 4, `${label}: ${field} must contain four options`);
-  }
-  assert.ok(Number.isInteger(q.ans) && q.ans >= 0 && q.ans <= 3, `${label}: ans must be 0..3`);
-  urlOrEmpty(q.url, label + " source");
+for(const k of ["editions","months","years"])store[k].forEach((e,i)=>edition(e,k,i));
+const dates=new Set();
+for(const [i,d] of store.digest.entries()){
+ assert.ok(/^\d{4}-\d{2}-\d{2}$/.test(d.date||""),"digest invalid date");
+ assert.ok(!dates.has(d.date),"duplicate digest date "+d.date);dates.add(d.date);
+ assert.ok(Array.isArray(d.topics)&&Array.isArray(d.mcqs),"digest missing arrays");
+ d.topics.forEach((t,j)=>{assert.ok(cats.has(t.cat)&&t.title_en&&t.title_bn,"invalid digest topic "+i+"/"+j);url(t.url,"digest URL");});
+ d.mcqs.forEach((q,j)=>mcq(q,"digest MCQ "+i+"/"+j));
 }
-function checkEdition(e, kind, i) {
-  const label = `${kind}[${i}]`;
-  const validDate = kind === "months" ? /^\d{4}-\d{2}$/.test(e.date || "") : kind === "years" ? /^\d{4}$/.test(e.date || "") : dateRe.test(e.date || "");
-  assert.ok(validDate, `${label}: invalid date format for ${kind}`);
-  assert.ok(!digestDates.has(digest.date), `digest[${i}]: duplicate date`);
-  digestDates.add(digest.date);
-  assert.ok(Array.isArray(digest.topics) && Array.isArray(digest.mcqs), `digest[${i}]: topics and mcqs arrays required`);
-  digest.topics.forEach((topic, ti) => {
-    assert.ok(categories.has(topic.cat), `digest[${i}].topics[${ti}]: invalid category`);
-    assert.ok(topic.title_en && topic.title_bn, `digest[${i}].topics[${ti}]: bilingual titles required`);
-    urlOrEmpty(topic.url, "digest topic");
-  });
-  digest.mcqs.forEach((q, qi) => checkMcq(q, `digest[${i}].mcqs[${qi}]`));
+for(const [i,p] of store.prep.entries()){assert.ok(p.id&&Array.isArray(p.mcqs),"invalid prep group "+i);p.mcqs.forEach((q,j)=>mcq(q,"prep MCQ "+i+"/"+j));}
+const jobIds=new Set();
+for(const [i,g] of store.jobs.entries()){
+ assert.ok(g.id&&!jobIds.has(g.id)&&Array.isArray(g.items),"invalid job group "+i);jobIds.add(g.id);
+ for(const [j,x] of g.items.entries()){assert.ok(x.id&&(x.org_bn||x.org_en)&&x.link,"invalid job "+i+"/"+j);url(x.link,"job link");}
 }
-for (const [i, prep] of store.prep.entries()) {
-  assert.ok(prep.id, `prep[${i}]: stable id required`);
-  assert.ok(Array.isArray(prep.mcqs), `prep[${i}]: mcqs array required`);
-  prep.mcqs.forEach((q, qi) => checkMcq(q, `prep[${i}].mcqs[${qi}]`));
-}
-const jobIds = new Set();
-for (const [i, group] of store.jobs.entries()) {
-  assert.ok(group.id, `jobs[${i}]: stable id required`);
-  assert.ok(!jobIds.has(group.id), `jobs[${i}]: duplicate id ${group.id}`);
-  jobIds.add(group.id);
-  assert.ok(Array.isArray(group.items), `jobs[${i}]: items array required`);
-  for (const [ji, job] of group.items.entries()) {
-    assert.ok(job.id && (job.org_bn || job.org_en) && job.link, `jobs[${i}].items[${ji}]: id, organization and link required`);
-    urlOrEmpty(job.link, "job circular");
-  }
-}
-
-const html = readFileSync("index.html", "utf8");
-const match = html.match(/<script>([\s\S]*?)<\/script>/);
-assert.ok(match, "index.html must contain the application script");
-new Function(match[1]);
-assert.ok(html.includes("data/store.json"), "app must load the shared store");
-assert.ok(!html.includes("claude.use(") && !html.includes("sample.json("), "Claude Artifact runtime must not be required");
+const html=readFileSync("index.html","utf8");
+const match=html.match(/<script>([\s\S]*?)<\/script>/);
+assert.ok(match,"missing app script");new Function(match[1]);
+assert.ok(html.includes("data/store.json"),"missing shared data loader");
+assert.ok(html.includes('id="ca-offline-data"'),"missing offline fallback");
+assert.ok(!html.includes("claude.use(")&&!html.includes("sample.json("),"Claude runtime dependency remains");
 console.log("Current Affairs BD validation passed.");
-console.log(`Editions: ${store.editions.length}; digest: ${store.digest.length}; prep groups: ${store.prep.length}; job groups: ${store.jobs.length}`);
+console.log("Daily "+store.editions.length+" | Monthly "+store.months.length+" | Yearly "+store.years.length+" | Digest "+store.digest.length+" | Prep "+store.prep.length+" | Jobs "+store.jobs.reduce((n,g)=>n+g.items.length,0));
