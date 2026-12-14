@@ -7,8 +7,9 @@ on:
       - "scripts/live_collector.py"
       - ".github/workflows/live-updates.yml"
   schedule:
-    # GitHub Actions cron is UTC. Run every 15 minutes, staggered away from the hour.
-    - cron: "7,22,37,52 * * * *"
+    # GitHub Actions uses UTC. A simple recurring expression is easier to audit.
+    # GitHub may still delay scheduled runs during periods of high load.
+    - cron: "*/15 * * * *"
   workflow_dispatch:
 
 permissions:
