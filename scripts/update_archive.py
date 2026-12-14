@@ -43,6 +43,48 @@ def category_for(text: str, lang: str) -> str:
             return name
     return "বাংলাদেশ" if lang == "bn" else "আন্তর্জাতিক"
 
+# Exam-focused filter: retain only topics with clear BCS/GK relevance.
+EXAM_TERMS = [
+    "election", "parliament", "constitution", "prime minister", "president",
+    "foreign minister", "diplomatic", "bilateral", "treaty", "agreement",
+    "embassy", "recognition", "summit", "united nations", "security council",
+    "unesco", "who ", "imf", "world bank", "wto", "brics", "g20", "g7",
+    "nato", "asean", "saarc", "bimstec", "oic", "eu ", "african union",
+    "membership", "member state", "headquarters", "ceasefire", "peace deal",
+    "sanction", "nuclear", "missile", "border agreement", "peacekeeping",
+    "climate change", "cop30", "cop31", "paris agreement", "global warming",
+    "gdp", "inflation", "budget", "foreign reserve", "remittance", "export",
+    "economic growth", "per capita", "population census", "poverty rate",
+    "currency", "central bank", "interest rate", "trade deal", "fta",
+    "metro rail", "padma bridge", "rooppur", "deep sea port", "blue economy",
+    "national award", "nobel", "unesco world heritage", "independence",
+    "national day", "first woman", "first ever", "appointed as chief",
+    "chief justice", "chief election commissioner", "army chief", "navy chief",
+    "air chief", "igp", "বাংলাদেশ ব্যাংক", "নির্বাচন", "জাতীয় সংসদ",
+    "সংবিধান", "প্রধানমন্ত্রী", "রাষ্ট্রপতি", "পররাষ্ট্র", "কূটনৈতিক",
+    "চুক্তি", "সমঝোতা", "দ্বিপাক্ষিক", "সফর", "শীর্ষ সম্মেলন",
+    "জাতিসংঘ", "নিরাপত্তা পরিষদ", "সদস্যপদ", "সদস্য রাষ্ট্র",
+    "সার্ক", "বিমসটেক", "ওআইসি", "ব্রিকস", "জি২০", "ন্যাটো",
+    "বিশ্বব্যাংক", "আইএমএফ", "বিশ্ব বাণিজ্য সংস্থা", "ইউনেস্কো",
+    "জিডিপি", "মূল্যস্ফীতি", "বাজেট", "রিজার্ভ", "রেমিট্যান্স",
+    "রপ্তানি", "জনশুমারি", "জনসংখ্যা", "মুদ্রা", "অর্থনৈতিক প্রবৃদ্ধি",
+    "পারমাণবিক", "যুদ্ধবিরতি", "শান্তিচুক্তি", "জলবায়ু", "কপ২৯",
+    "কপ৩০", "কপ৩১", "নোবেল", "জাতীয় পুরস্কার", "প্রথম নারী",
+    "সেনাপ্রধান", "নৌবাহিনী প্রধান", "বিমানবাহিনী প্রধান",
+]
+EXAM_EXCLUDE = [
+    "fire", "clash", "snatched", "shot dead", "murder", "robbery",
+    "raid", "expired milk", "accident", "traffic", "bus", "cricket match",
+    "celebrity", "actor", "actress", "entertainment", "weather today",
+    "দুর্ঘটনা", "আগুন", "হত্যা", "ছিনতাই", "সংঘর্ষ", "অভিযান",
+    "গ্রেপ্তার", "আটক", "মারা গেছেন", "দাফন", "বিনোদন", "অভিনেতা",
+]
+def exam_relevance(title: str, description: str = "") -> bool:
+    t = (title + " " + description).casefold()
+    if any(word in t for word in EXAM_EXCLUDE):
+        return False
+    return any(word in t for word in EXAM_TERMS)
+
 def main() -> int:
     if not ARCHIVE.exists():
         raise SystemExit("data/archive.json is missing")
@@ -119,9 +161,9 @@ def main() -> int:
         "feeds": feed_status
     }
     data["updatePolicy"] = {
-        "mode": "scheduled-source-monitor",
+        "mode": "exam-focused-current-affairs",
         "targetIntervalHours": 6,
-        "note": "Public RSS headlines are appended with source links. Historical numeric facts and officeholder records are not silently overwritten; changes require a reliable primary source and editorial verification."
+        "note": "Only headlines matching BCS/general-knowledge exam-relevant themes are retained. Routine local incidents and crime reports are excluded. Publisher headlines remain unverified leads; numeric facts and officeholder changes require primary-source verification."
     }
     ARCHIVE.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(json.dumps({"newHeadlines": len(added), "feeds": feed_status}, ensure_ascii=False, indent=2))
