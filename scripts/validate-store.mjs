@@ -30,7 +30,7 @@ function checkMcq(q, label) {
 }
 function checkEdition(e, kind, i) {
   const label = `${kind}[${i}]`;
-  assert.ok(dateRe.test(e.date || ""), `${label}: date must be YYYY-MM-DD`);
+  const validDate = kind === "months" ? /^\\d{4}-\\d{2}$/.test(e.date || "") : kind === "years" ? /^\\d{4}$/.test(e.date || "") : dateRe.test(e.date || "");\n  assert.ok(validDate, `${label}: invalid date format for ${kind}`);
   const unique = kind + ":" + e.date;
   assert.ok(!seen.has(unique), `${label}: duplicate date ${e.date}`);
   seen.add(unique);
