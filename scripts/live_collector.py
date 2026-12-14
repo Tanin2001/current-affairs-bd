@@ -577,5 +577,11 @@ def main():
     STORE.write_text(json.dumps(store,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     print(f"Collector check completed at {checked_at}; RSS feeds OK: {successful_feeds}/{len(FEEDS)}; Teletalk: {job_status['status']}.")
 
+    # Treat a total upstream outage as a failed attempt so the workflow-level
+    # retry can try again. Partial outages remain publishable with a warning.
+    if successful_feeds == 0 and job_status.get("status") != "ok":
+        print("All news feeds and the official jobs source are unavailable; requesting a workflow retry.", file=sys.stderr)
+        sys.exit(1)
+
 if __name__=="__main__":
     main()
