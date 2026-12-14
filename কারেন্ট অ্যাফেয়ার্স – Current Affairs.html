@@ -92,10 +92,69 @@ a.src{text-decoration:none;color:var(--g1);background:#e7f6f0;margin-left:6px;fo
 (function(){
 var CAT={bd:['🇧🇩','Bangladesh','বাংলাদেশ','#0a7556'],pol:['🏛','Politics','রাজনীতি','#6d4bd1'],eco:['💹','Economy','অর্থনীতি','#e08a00'],intl:['🌍','International','আন্তর্জাতিক','#1e6fd9'],sci:['🔬','Science & Tech','বিজ্ঞান ও প্রযুক্তি','#0f9aa8'],sport:['🏏','Sports','ক্রীড়া','#e5484d'],env:['🌱','Environment','পরিবেশ','#4f9d2d'],days:['📌','Important Days','গুরুত্বপূর্ণ দিবস','#a15c1b'],awd:['🏆','Awards & Books','পুরস্কার ও বই','#c2336f'],edu:['🎓','Education & Jobs','শিক্ষা ও চাকরি','#3f51b5'],law:['⚖️','Law & Justice','আইন ও বিচার','#7a5230'],hlt:['🩺','Health','স্বাস্থ্য','#d6336c'],frn:['🤝','Foreign Affairs','পররাষ্ট্র','#0b7285'],def:['🛡️','Defence','প্রতিরক্ষা','#475569']};
 var COL={daily:'editions',monthly:'months',yearly:'years'},NM={daily:['Daily','দৈনিক'],monthly:['Monthly','মাসিক'],yearly:['Yearly','বার্ষিক']};
-var L='both',tab='home',cat='all',J={},P={},D={},dg='all',dsel=null,sq='',sd='',HI=[],WR=[],MB=[],autoDone=false,calD=null,calOpen=false,lastSync=null,JCHK='',jf='latest',jc='all',AI={q:'',en:'',bn:'',busy:false},S={daily:{},monthly:{},yearly:{}},C={daily:null,monthly:null,yearly:null},BM={},db=null,sample=null,loaded=false,busy=false,defer=null,Q=null;
+var L='both',tab='home',cat='all',J={},P={},D={},dg='all',dsel=null,sq='',sd='',HI=[],WR=[],MB=[],autoDone=false,calD=null,calOpen=false,lastSync=null,JCHK='',jf='latest',jc='all',AI={q:'',en:'',bn:'',busy:false},S={daily:{},monthly:{},yearly:{}},C={daily:null,monthly:null,yearly:null},BM={},loaded=false,storeUpdatedAt=null,busy=false,defer=null,Q=null;
 var $=function(s){return document.querySelector(s)};
 function h(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
 function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){}return null}
+
+function mergeDocs(base,extra,key){
+  var map={},order=[];
+  (base||[]).concat(extra||[]).forEach(function(v){
+    if(!v)return;
+    var k=v[key]!=null?String(v[key]):JSON.stringify(v);
+    if(!Object.prototype.hasOwnProperty.call(map,k))order.push(k);
+    map[k]=v;
+  });
+  return order.map(function(k){return map[k]});
+}
+function getStaticOverlay(){try{return JSON.parse(ls('ca-static-overlay-v1')||'{}')||{}}catch(e){return {}}}
+window.StaticDB={
+  async reloadAll(){
+    var response=await fetch('data/store.json?ts='+Date.now(),{cache:'no-store'});
+    if(!response.ok)throw new Error('Shared data file could not be loaded: '+response.status);
+    var raw=await response.json(),overlay=getStaticOverlay(),data={};
+    ['editions','months','years','digest','prep','jobs'].forEach(function(k){
+      var key=k==='prep'?'id':(k==='jobs'?'id':'date');
+      data[k]=mergeDocs(raw[k]||[],overlay[k]||[],key);
+    });
+    storeUpdatedAt=raw.updatedAt||null;
+    S.daily={};S.monthly={};S.yearly={};D={};P={};J={};JCHK='';
+    (data.editions||[]).forEach(function(v){if(v&&v.date)S.daily[v.date]=v});
+    (data.months||[]).forEach(function(v){if(v&&v.date)S.monthly[v.date]=v});
+    (data.years||[]).forEach(function(v){if(v&&v.date)S.yearly[v.date]=v});
+    (data.digest||[]).forEach(function(v){if(v&&v.date)D[v.date]=v});
+    (data.prep||[]).forEach(function(v){if(v&&v.id)P[v.id]=v});
+    (data.jobs||[]).forEach(function(group){
+      if(!group)return;
+      if(Array.isArray(group.items))group.items.forEach(function(j){if(j&&j.id)J[j.id]=j});
+      else if(group.id)J[group.id]=group;
+      if(group.checked)JCHK=group.checked;
+    });
+    ['daily','monthly','yearly'].forEach(function(m){if(!C[m]||!S[m][C[m]])C[m]=keys(m)[0]||null});
+    var digestKeys=Object.keys(D).sort().reverse();
+    if(!dsel||!D[dsel])dsel=digestKeys[0]||null;
+    loaded=true;
+    return data;
+  },
+  async importData(input){
+    if(!input||typeof input!=='object')throw new Error('Invalid backup');
+    var overlay=getStaticOverlay();
+    ['editions','months','years','digest','prep'].forEach(function(k){
+      var key=k==='prep'?'id':'date';
+      overlay[k]=mergeDocs(overlay[k]||[],Array.isArray(input[k])?input[k]:[],key);
+    });
+    if(Array.isArray(input.jobs)){
+      var incoming=input.jobs;
+      if(incoming.length&&!incoming.some(function(x){return x&&Array.isArray(x.items)}))
+        incoming=[{id:'local-import-jobs',items:incoming}];
+      overlay.jobs=mergeDocs(overlay.jobs||[],incoming,'id');
+    }
+    ls('ca-static-overlay-v1',JSON.stringify(overlay));
+    await this.reloadAll();
+    return true;
+  }
+};
+
 function toast(m){var t=$('#toast');t.textContent=m;t.style.display='block';clearTimeout(toast.t);toast.t=setTimeout(function(){t.style.display='none'},3500)}
 function bnN(n){return String(n).replace(/\d/g,function(d){return '০১২৩৪৫৬৭৮৯'[d]})}
 function N(n){return L==='bn'?bnN(n):n}
@@ -179,18 +238,17 @@ function searchBar(a){var w=h('div','sb'),inp=document.createElement('input');in
   mic.onclick=function(){var SR=window.SpeechRecognition||window.webkitSpeechRecognition;var msg=L==='en'?'Voice search is not available here – use your keyboard mic 🎤':'এখানে ভয়েস সার্চ চালু নেই – কিবোর্ডের 🎤 ব্যবহার করুন';if(!SR){toast(msg);return}
     try{var r=new SR();r.lang=L==='en'?'en-US':'bn-BD';r.interimResults=false;mic.className='mic on';r.onresult=function(e){inp.value=e.results[0][0].transcript;go()};r.onerror=function(){mic.className='mic';toast(msg)};r.onend=function(){mic.className='mic'};r.start()}catch(x){toast(msg)}};
   w.appendChild(inp);w.appendChild(mic);w.appendChild(g);a.appendChild(w)}
-async function askAI(){if(!sample){toast('Ask Claude needs the Claude viewer (sign in to claude.ai).');return}AI={q:sq,en:'',bn:'',busy:true};render();
-  try{var x=await sample.json('Answer this for a Bangladeshi job/BCS exam candidate: "'+sq+'". Be factual and well organised with numbered points, about 120 words. You have no live web access; if the topic may have changed recently, say so. Return ONLY JSON {"en":"","bn":""} giving the same answer in English and in Bangla.',{cache:false,modelTier:'complex'});AI={q:sq,en:x.en||'',bn:x.bn||'',busy:false}}catch(e){AI={q:sq,en:'Could not answer right now.',bn:'এখন উত্তর দেওয়া যায়নি।',busy:false}}render()}
+function askAI(){toast(L==='en'?'This website has no paid AI connection. Ask ChatGPT or Claude to update the shared data file in the GitHub repository.':'এই ওয়েবসাইটে কোনো paid AI service যুক্ত নেই। ChatGPT বা Claude-কে GitHub repository-র shared data file আপডেট করতে বলুন।')}
 function rSearch(a){searchBar(a);dateRow(a);
-  if(!sq&&!sd){var c=h('div','card');c.appendChild(h('div','',L==='en'?'Search every edition and job circular, search Google, or ask Claude. Try:':'সব সংস্করণ ও চাকরির বিজ্ঞপ্তিতে খুঁজুন, গুগলে খুঁজুন, বা Claude-কে জিজ্ঞেস করুন। যেমন:'));var cr=h('div','chips');cr.style.paddingTop='8px';['গঙ্গা চুক্তি','Tarique Rahman','ডলার','LDC','ব্যাংক','বিসিএস'].forEach(function(t){var b=h('button','chip',t);b.onclick=function(){sq=t;render()};cr.appendChild(b)});c.appendChild(cr);a.appendChild(c);return}
+  if(!sq&&!sd){var c=h('div','card');c.appendChild(h('div','',L==='en'?'Search saved editions and job circulars, or open Google and News. Shared updates are published by ChatGPT or Claude. Try:':'সংরক্ষিত সংস্করণ ও চাকরির বিজ্ঞপ্তি খুঁজুন, অথবা Google ও News খুলুন। ChatGPT বা Claude shared data আপডেট করতে পারে। যেমন:'));var cr=h('div','chips');cr.style.paddingTop='8px';['গঙ্গা চুক্তি','Tarique Rahman','ডলার','LDC','ব্যাংক','বিসিএস'].forEach(function(t){var b=h('button','chip',t);b.onclick=function(){sq=t;render()};cr.appendChild(b)});c.appendChild(cr);a.appendChild(c);return}
   var ql=(sq||'').toLowerCase(),hits=[];
   ['daily','monthly','yearly'].forEach(function(m){keys(m).forEach(function(k){if(sd&&!(m==='daily'&&k===sd))return;var e=S[m][k];(e.sections||[]).forEach(function(s){(s.items||[]).forEach(function(it){var t=((it.en||'')+' '+(it.bn||'')+' '+(it.d_en||'')+' '+(it.d_bn||'')+' '+(it.src||'')).toLowerCase();if(t.indexOf(ql)>-1)hits.push({it:it,s:s,tag:lbl(m,k,'en')})})})})});
   var jh=Object.keys(J).map(function(k){return J[k]}).filter(function(j){return ((j.org_bn||'')+' '+(j.org_en||'')).toLowerCase().indexOf(ql)>-1});
   var act=h('div','card');act.appendChild(h('b','',(sq?'“'+sq+'”':'')+(sd?' 📅 '+sd:'')));var r=h('div','row');r.style.marginTop='8px';
-  if(sq){r.appendChild(link('btn o','🌐 Google',gurl(sq)));r.appendChild(link('btn o','📰 News',gurl(sq)+'&tbm=nws'))}var ak=h('button','btn','🤖 '+(L==='en'?'Ask Claude':'Claude-কে জিজ্ঞেস'));ak.onclick=askAI;if(sq)r.appendChild(ak);act.appendChild(r);a.appendChild(act);
-  if(AI.busy||AI.en||AI.bn){var ac=h('div','card');ac.appendChild(h('b','','🤖 Claude'));if(AI.busy)ac.appendChild(h('p','','…'));else{bi(ac,AI.en,AI.bn);ac.appendChild(h('div','src','AI answer from Claude’s knowledge – no live web, please verify'))}a.appendChild(ac)}
+  if(sq){r.appendChild(link('btn o','🌐 Google',gurl(sq)));r.appendChild(link('btn o','📰 News',gurl(sq)+'&tbm=nws'))}var ak=h('button','btn','🤖 '+(L==='en'?'AI update info':'AI আপডেট তথ্য'));ak.onclick=askAI;if(sq)r.appendChild(ak);act.appendChild(r);a.appendChild(act);
+  
   var hc=h('div','card');hc.appendChild(h('b','',(L==='en'?'Found in this app: ':'অ্যাপে পাওয়া গেছে: ')+N(hits.length)+(jh.length?' + '+N(jh.length)+' 💼':'')));
-  if(!hits.length&&!jh.length)hc.appendChild(h('p','',L==='en'?'Nothing in the editions yet – try Google or Ask Claude above.':'সংস্করণগুলোতে কিছু নেই – উপরে গুগল বা Claude ব্যবহার করুন।'));
+  if(!hits.length&&!jh.length)hc.appendChild(h('p','',L==='en'?'Nothing in the editions yet – try Google or News above.':'সংস্করণগুলোতে কিছু নেই – উপরে Google বা News ব্যবহার করুন।'));
   hits.slice(0,sd&&!sq?120:40).forEach(function(x){point(hc,x.it,hc.querySelectorAll('.it').length,x.s,'s|'+x.tag+'|'+(x.it.en||'').slice(0,40));hc.lastChild.appendChild(h('span','src','🗓 '+x.tag))});a.appendChild(hc);
   jh.forEach(function(j){jobCard(a,j)})}
 function dleft(j){if(!j.end)return 999;return Math.ceil((new Date(j.end+'T23:59:59')-new Date())/864e5)}
@@ -212,7 +270,7 @@ function rJobs(a){var all=jlist(),open=all.filter(function(j){return dleft(j)>=0
   var l=all.filter(function(j){var d=dleft(j);return (jf==='all'||((jf==='open'||jf==='latest')&&d>=0)||(jf==='soon'&&d>=0&&d<=7)||(jf==='exp'&&d<0))&&(jc==='all'||j.cat===jc)});
   if(!l.length){var e=h('div','card empty');e.appendChild(h('div','big','💼'));e.appendChild(h('p','',loaded?(L==='en'?'No circulars here.':'এখানে কোনো বিজ্ঞপ্তি নেই।'):'…'));a.appendChild(e)}
   l.forEach(function(j){jobCard(a,j)});
-  var n=h('div','card');n.style.fontSize='13.5px';n.style.color='var(--mute)';n.textContent=L==='en'?'Dates come from published circulars and job lists; always confirm the start/end date and eligibility on the official circular before paying any fee. New circulars are added when you ask Claude to update jobs — this page cannot watch the web by itself.':'তারিখগুলো প্রকাশিত বিজ্ঞপ্তি ও চাকরির তালিকা থেকে নেওয়া; ফি দেওয়ার আগে অফিসিয়াল বিজ্ঞপ্তিতে শুরু/শেষ তারিখ ও যোগ্যতা মিলিয়ে নিন। নতুন বিজ্ঞপ্তি তখনই যোগ হয় যখন আপনি Claude-কে জব আপডেট করতে বলেন — এই পেজ নিজে থেকে ওয়েব দেখতে পারে না।';a.appendChild(n)}
+  var n=h('div','card');n.style.fontSize='13.5px';n.style.color='var(--mute)';n.textContent=L==='en'?'Dates come from published circulars and job lists; always confirm the start/end date and eligibility on the official circular before paying any fee. New circulars are added when you ask Claude to update jobs — this page cannot watch the web by itself.':'তারিখগুলো প্রকাশিত বিজ্ঞপ্তি ও চাকরির তালিকা থেকে নেওয়া; ফি দেওয়ার আগে অফিসিয়াল বিজ্ঞপ্তিতে শুরু/শেষ তারিখ ও যোগ্যতা মিলিয়ে নিন। ChatGPT বা Claude shared repository-তে প্রকাশ করলে নতুন বিজ্ঞপ্তি যোগ হয় — এই পেজ নিজে থেকে ওয়েব দেখতে পারে না।';a.appendChild(n)}
 function rNews(a){var c0=h('div','card hero');c0.appendChild(h('h2','','📰 '+(L==='en'?'Newspapers':'সংবাদপত্র')));c0.appendChild(h('p','',L==='en'?'Tap a paper to open its official site in a new tab.':'পত্রিকায় ট্যাপ করলে অফিসিয়াল সাইট নতুন ট্যাবে খুলবে।'));a.appendChild(c0);
   NEWS.forEach(function(g){var c=h('div','card');c.appendChild(h('b','',g[0]+' '+(L==='en'?g[2]:g[1])));g[3].forEach(function(p){var x=link('nl',L==='en'?p[1]:p[0],p[2]);x.textContent='';x.appendChild(document.createTextNode(L==='en'?p[1]:p[0]));x.appendChild(h('span','',L==='both'?p[1]+' ↗':'↗'));c.appendChild(x)});a.appendChild(c)})}
 function rMore(a){a.appendChild(h('h3','sh','☰ '+(L==='en'?'More':'আরও')));var g=h('div','grid');[['intl','🌍','বিশ্ব খবর','World news'],['monthly','🗓','মাসিক','Monthly'],['yearly','📅','বার্ষিক','Yearly'],['news','📰','সংবাদপত্র','Newspapers'],['search','🔍','সার্চ','Search'],['saved','⭐','সংরক্ষিত','Saved'],['quiz','🎯','কুইজ','Quiz'],['admin','⚙️','অ্যাডমিন','Admin']].forEach(function(t){var x=h('div','tile');x.appendChild(h('i','',t[1]));x.appendChild(document.createTextNode(L==='en'?t[3]:t[2]));x.onclick=function(){t[0]==='intl'?goTab('daily','intl'):goTab(t[0])};g.appendChild(x)});a.appendChild(g)}
@@ -245,18 +303,21 @@ function rAdmin(a){var c=h('div','card');c.appendChild(h('h3','','⚙️ Admin')
   var pm=0;Object.keys(P).forEach(function(k){pm+=(P[k].mcqs||[]).length});var dm=0,dt=0;Object.keys(D).forEach(function(k){dm+=(D[k].mcqs||[]).length;dt+=(D[k].topics||[]).length});
   [['Editions saved',nE],['News points',pts],['Newspaper topics',dt],['MCQs – editions',mq],['MCQs – newspaper digest',dm],['MCQs – job prep',pm],['Job circulars',Object.keys(J).length]].forEach(function(x){var r=h('div','lrow');r.style.cursor='default';r.appendChild(h('span','',x[0]));r.appendChild(h('b','',x[1]));c.appendChild(r)});
   c.appendChild(h('div','src','Latest daily edition: '+(keys('daily')[0]||'—')+' • Latest digest: '+(Object.keys(D).sort().reverse()[0]||'—')));a.appendChild(c);
-  var ac=h('div','card');ac.appendChild(h('b','','🤖 AI (optional)'));var st=h('p','',sample?'Claude helper is available in this viewer. Nothing else depends on it.':'No AI helper here. All saved news, MCQs, jobs and archives still work.');ac.appendChild(st);var tb=h('button','btn o','Test AI now');tb.onclick=async function(){if(!sample){st.textContent='✖ No AI helper in this view – the app keeps working without it.';return}tb.disabled=true;tb.textContent='…';try{var x=await sample.json('Return ONLY JSON {"ok":true}',{cache:false});st.textContent=x&&x.ok?'✔ AI responded.':'AI replied unexpectedly.'}catch(e){st.textContent='✖ AI unavailable or limit reached – the app keeps working without it.'}tb.disabled=false;tb.textContent='Test AI now'};ac.appendChild(tb);var at=h('button','btn o',(ls('ca-auto')==='1'?'AI auto-draft when no edition today: ON':'AI auto-draft when no edition today: OFF'));at.style.marginLeft='8px';at.onclick=function(){ls('ca-auto',ls('ca-auto')==='1'?'0':'1');render()};ac.appendChild(at);ac.appendChild(h('div','src','AI drafts have no live web access and can be out of date, so they are OFF by default.'));a.appendChild(ac);
+  var ac=h('div','card');ac.appendChild(h('b','','🤝 Shared updates — ChatGPT + Claude'));
+  ac.appendChild(h('p','',L==='en'?'This website reads shared content from data/store.json in your GitHub repository. ChatGPT and Claude can both update that same file. No paid AI API, Claude runtime, or secret key is required.':'এই ওয়েবসাইট GitHub repository-র data/store.json থেকে shared তথ্য পড়ে। ChatGPT ও Claude—দুজনই একই ফাইল আপডেট করতে পারবে। কোনো paid AI API, Claude runtime বা secret key দরকার নেই।'));
+  ac.appendChild(h('div','src','Shared source: data/store.json • Browser imports are saved only on this device.'));
+  a.appendChild(ac);
   var bc=h('div','card');bc.appendChild(h('b','','💾 Backup & Import'));bc.appendChild(h('p','','Export copies every saved edition, digest and job-prep set as JSON (keep it somewhere safe). Import accepts that backup or the file produced by the collector kit (out/app-import.json).'));
   var ta=document.createElement('textarea');ta.style.cssText='width:100%;height:120px;border:1.5px solid var(--line);border-radius:10px;padding:8px;font:12px monospace';ta.placeholder='Paste JSON here to import…';bc.appendChild(ta);var rw=h('div','row');rw.style.marginTop='8px';
-  var ex=h('button','btn o','Export to box');ex.onclick=function(){var o=function(x){return Object.keys(x).map(function(k){return x[k]})};ta.value=JSON.stringify({editions:o(S.daily),months:o(S.monthly),years:o(S.yearly),digest:o(D),prep:o(P)});ta.select()};
-  var im=h('button','btn','Import');im.onclick=async function(){if(!db){toast('Database not available.');return}var j;try{j=JSON.parse(ta.value)}catch(e){toast('That is not valid JSON.');return}var n=0;try{var map={editions:['editions','date'],months:['months','date'],years:['years','date'],digest:['digest','date'],prep:['prep','id']};for(var k in map){var arr=j[k]||[];for(var i=0;i<arr.length;i++){var v=arr[i];if(v&&v[map[k][1]]){await db.doc(map[k][0]+'/'+v[map[k][1]]).set(v);n++}}}toast('Imported '+n+' documents.')}catch(e){toast('Import failed after '+n+' documents.')}};
+  var ex=h('button','btn o','Export to box');ex.onclick=function(){var o=function(x){return Object.keys(x).map(function(k){return x[k]})};ta.value=JSON.stringify({editions:o(S.daily),months:o(S.monthly),years:o(S.yearly),digest:o(D),prep:o(P),jobs:[{id:'jobs-export',items:Object.keys(J).map(function(k){return J[k]}),checked:JCHK}]},null,2);ta.select()};
+  var im=h('button','btn','Import');im.onclick=async function(){var j;try{j=JSON.parse(ta.value)}catch(e){toast('That is not valid JSON.');return}var n=0;['editions','months','years','digest','prep','jobs'].forEach(function(k){if(Array.isArray(j[k]))n+=j[k].length});try{await window.StaticDB.importData(j);toast('Imported '+n+' records on this device. Shared website data changes only when the repository JSON is updated.')}catch(e){toast('Import failed: '+(e.message||'invalid backup'))}};
   rw.appendChild(ex);rw.appendChild(im);bc.appendChild(rw);a.appendChild(bc);
-  var nc=h('div','card');nc.style.fontSize='14px';nc.textContent='RSS collection, multi-provider AI and scheduling run outside this page (see the collector kit). This page cannot fetch RSS or keep secret API keys. Do not share this app’s link if you want Admin to stay private.';a.appendChild(nc)}
+  var nc=h('div','card');nc.style.fontSize='14px';nc.textContent='This is a static site. ChatGPT and Claude update the shared JSON files in the repository; the page itself does not run background AI or store secret keys. Keep the Admin page private if you later add sensitive information.';a.appendChild(nc)}
 
 function ago(iso){if(!iso)return '';var m=Math.round((new Date()-new Date(iso))/6e4);if(m<1)return L==='en'?'just now':'এইমাত্র';if(m<60)return N(m)+(L==='en'?' min ago':' মিনিট আগে');var h2=Math.round(m/60);if(h2<48)return N(h2)+(L==='en'?' hr ago':' ঘণ্টা আগে');return N(Math.round(h2/24))+(L==='en'?' days ago':' দিন আগে')}
 function tickerCard(e,id){var c=h('div','tk'),up='';
   var ks=keys('daily'),news=[];ks.slice(0,3).forEach(function(k){var ed=S.daily[k];if(ed.updatedAt&&ed.updatedAt>up)up=ed.updatedAt;(ed.sections||[]).forEach(function(sc){(sc.items||[]).forEach(function(it){if(news.length<14)news.push({t:L==='en'?(it.en||it.bn):(it.bn||it.en),d:k})})})});
-  var dg=Object.keys(D).sort().reverse()[0];if(dg&&D[dg].updatedAt&&D[dg].updatedAt>up)up=D[dg].updatedAt;
+  var dg=Object.keys(D).sort().reverse()[0];if(dg&&D[dg].updatedAt&&D[dg].updatedAt>up)up=D[dg].updatedAt;if(storeUpdatedAt&&storeUpdatedAt>up)up=storeUpdatedAt;
   var jobs=jlist().filter(function(j){return dleft(j)>=0}).sort(function(x,y){return lkey(y)<lkey(x)?-1:1}).slice(0,10);if(JCHK&&JCHK>up)up=JCHK;
   var lv=h('div','live');var l1=h('span','');l1.appendChild(h('span','dot'));l1.appendChild(document.createTextNode(L==='en'?'LIVE UPDATES':'লাইভ আপডেট'));lv.appendChild(l1);lv.appendChild(h('small','',(L==='en'?'Data updated ':'ডেটা আপডেট ')+(up?ago(up):'—')));c.appendChild(lv);
   function line(label,items,cls,tapTab,tapCat){var m=h('div','mq '+cls),sp=h('span','in');m.appendChild(h('b','',label));
@@ -273,17 +334,18 @@ function navOf(t){return {monthly:'more',yearly:'more',saved:'more',news:'more',
 function render(){var a=$('#app');a.textContent='';document.querySelectorAll('nav button').forEach(function(b){b.className=b.dataset.t===navOf(tab)?'on':''});
   var NB={home:'হোম',daily:'দৈনিক',jobs:'চাকরি',quiz:'কুইজ',more:'আরও'};document.querySelectorAll('nav button').forEach(function(b){b.lastChild.textContent=L==='en'?{home:'Home',daily:'Daily',jobs:'Jobs',quiz:'Quiz',more:'More'}[b.dataset.t]:NB[b.dataset.t]});
   if(tab==='home')rHome(a);else if(tab==='saved')rSaved(a);else if(tab==='quiz')rQuiz(a);else if(tab==='search')rSearch(a);else if(tab==='jobs')rJobs(a);else if(tab==='news')rNews(a);else if(tab==='more')rMore(a);else if(tab==='admin')rAdmin(a);else rRead(a,tab);window.scrollTo(0,0)}
-async function refresh(auto){
-  if(window.StaticDB&&!auto){if(busy)return;busy=true;$('#ref').textContent='⏳';try{await window.StaticDB.reloadAll();lastSync=new Date();toast((L==='en'?'Updated at ':'আপডেট হয়েছে ')+lastSync.toLocaleTimeString(L==='en'?'en-GB':'bn-BD',{hour:'2-digit',minute:'2-digit'}))}catch(e){toast(L==='en'?'Could not reach the update files – showing saved data.':'আপডেট ফাইল পাওয়া যায়নি – সংরক্ষিত তথ্য দেখানো হচ্ছে।')}busy=false;$('#ref').textContent='↻';render();return}
-  if(!auto&&!window.StaticDB){lastSync=new Date();render();toast(L==='en'?'Synced with the app database. New news appears here only when it is published to it – use the hosted live version for hourly automatic updates.':'অ্যাপের ডেটাবেসের সঙ্গে সিঙ্ক হয়েছে। নতুন খবর প্রকাশ হলেই এখানে আসে – প্রতি ঘণ্টার অটো-আপডেটের জন্য হোস্টেড লাইভ ভার্সন ব্যবহার করুন।');return}
-  var m=(!auto&&(tab==='monthly'||tab==='yearly'))?tab:'daily';if(busy)return;var id=nowId(m);
-  if(S[m][id]){C[m]=id;goTab(m);toast(L==='en'?'Already up to date':'আগে থেকেই হালনাগাদ');return}
-  if(!sample||!db){toast('Refresh needs the Claude viewer (sign in to claude.ai).');return}
+async function refresh(){
+  if(busy)return;
   busy=true;$('#ref').textContent='⏳';
-  var sc=m==='daily'?'the day '+id:m==='monthly'?'the month '+id+' (so far)':'the year '+id+' (so far)';
-  var pr='You are the editor of a bilingual (English + Bangla) current affairs book like the popular Bangladeshi exam guides for BCS, bank and job candidates. Write the '+m+' edition for '+scope(sc)+'. Cover Bangladesh in depth plus the world. Never invent links or URLs. Use only events you are confident about; hedge with "reported" if unsure. Return ONLY JSON: {"date":"'+id+'","source":"ai","title_en":"","title_bn":"","top":[{"en":"","bn":""}],"sections":[{"cat":"bd|pol|eco|intl|sci|sport|env|days|edu","title_en":"","title_bn":"","items":[{"src":"outlet name only if sure, else empty","en":"fact with date and names","bn":"same in Bangla","d_en":"2-3 sentence background","d_bn":"same in Bangla"}]}],"mcqs":[{"q_en":"","q_bn":"","opts_en":["","","",""],"opts_bn":["","","",""],"ans":0,"exp_en":"","exp_bn":""}]}. 4 top headlines, 7 sections with 5-6 items each, then 15 MCQs strictly from the items, answers spread over 0-3.';
-  try{var x=await sample.json(pr,{cache:false,modelTier:'complex'});if(!x||!x.sections||!x.mcqs)throw 0;x.date=id;x.source='ai';await db.doc(COL[m]+'/'+id).set(x);S[m][id]=x;C[m]=id;if(auto){if(!Q)render();toast(L==='en'?'Today’s new edition was created automatically':'আজকের নতুন সংস্করণ নিজে থেকেই তৈরি হয়েছে')}else{goTab(m);toast(L==='en'?'Ready!':'তৈরি হয়েছে!')}}catch(e){if(!auto)toast('Could not create it now. Try again shortly.')}
-  busy=false;$('#ref').textContent='↻'}
+  try{
+    await window.StaticDB.reloadAll();
+    lastSync=new Date();
+    toast((L==='en'?'Shared data refreshed at ':'শেয়ার করা ডেটা আপডেট হয়েছে ')+lastSync.toLocaleTimeString(L==='en'?'en-GB':'bn-BD',{hour:'2-digit',minute:'2-digit'}));
+  }catch(e){
+    toast(L==='en'?'Could not load data/store.json. Check the website connection.':'data/store.json লোড হয়নি। ওয়েবসাইটের সংযোগ পরীক্ষা করুন।');
+  }
+  busy=false;$('#ref').textContent='↻';render();
+}
 function scope(s){return s}
 function setLang(l){L=l;ls('ca3-l',l);['en','bn','both'].forEach(function(x){$('#l-'+x).className=x===l?'on':''});render()}
 $('#l-en').onclick=function(){setLang('en')};$('#l-bn').onclick=function(){setLang('bn')};$('#l-both').onclick=function(){setLang('both')};$('#ref').onclick=refresh;$('#srch').onclick=function(){goTab('search')};
@@ -293,12 +355,16 @@ try{BM=JSON.parse(ls('ca3-bm')||'{}')||{}}catch(e){BM={}}try{HI=JSON.parse(ls('c
 setInterval(function(){if(tab==='home'&&!Q)render()},30*60*1000);
 var timer=setTimeout(function(){loaded=true;render()},10000);
 (async function(){
-  try{sample=await claude.use('sample')}catch(e){}try{db=await claude.use('db')}catch(e){}
-  if(!db){clearTimeout(timer);loaded=true;render();return}
-  db.collection('jobs').onSnapshot(function(sn){J={};sn.docs.forEach(function(d){var v=d.data();if(!v)return;(v.items||[]).forEach(function(j){J[j.id]=j});if(v.checked)JCHK=v.checked});if(!Q&&tab!=='search')render()});
-  db.collection('digest').onSnapshot(function(sn){D={};sn.docs.forEach(function(d){var v=d.data();if(v&&v.date)D[v.date]=v});var ks=Object.keys(D).sort().reverse();if(!dsel||!D[dsel])dsel=ks[0]||null;if(!Q&&tab!=='search')render()});
-  db.collection('prep').onSnapshot(function(sn){P={};sn.docs.forEach(function(d){var v=d.data();if(v&&v.id)P[v.id]=v});if(!Q&&tab!=='search')render()});
-  ['daily','monthly','yearly'].forEach(function(m){var first=true;db.collection(COL[m]).onSnapshot(function(snap){clearTimeout(timer);S[m]={};snap.docs.forEach(function(d){var v=d.data();if(v&&v.date)S[m][v.date]=v});var ks=keys(m);if(first||!S[m][C[m]])C[m]=ks[0]||null;first=false;loaded=true;if(!Q)render();if(m==='daily'&&!autoDone&&sample&&ls('ca-auto')==='1'&&!S.daily[nowId('daily')]){autoDone=true;refresh(true)}},function(){clearTimeout(timer);loaded=true;render()})})
+  try{
+    await window.StaticDB.reloadAll();
+    loaded=true;
+    render();
+  }catch(e){
+    clearTimeout(timer);
+    loaded=true;
+    render();
+    toast('Shared data could not be loaded. The site needs to be hosted over HTTPS.');
+  }
 })();
 })();
 </script>
