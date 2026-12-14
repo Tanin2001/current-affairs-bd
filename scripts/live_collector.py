@@ -16,7 +16,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 from email.utils import parsedate_to_datetime
 from zoneinfo import ZoneInfo
-from urllib.parse import urlparse, urljoin
+from urllib.parse import urlparse, urljoin, quote
 
 ROOT = Path(__file__).resolve().parents[1]
 STORE = ROOT / "data" / "store.json"
@@ -155,6 +155,97 @@ def parse_feed(xml: bytes, source: str, lang: str):
         desc = desc[:900]
         out.append({"title": title, "description": desc, "url": link, "source": source, "language": lang, "publishedAt": published})
     return out
+
+class ArticleParagraphs(HTMLParser):
+    """Extract readable article paragraphs without executing page content."""
+    def __init__(self):
+        super().__init__()
+        self.in_p = False
+        self.parts = []
+        self.current = []
+    def handle_starttag(self, tag, attrs):
+        if tag.lower() == "p":
+            self.in_p = True
+            self.current = []
+    def handle_data(self, data):
+        if self.in_p:
+            self.current.append(data)
+    def handle_endtag(self, tag):
+        if tag.lower() == "p" and self.in_p:
+            value = clean(" ".join(self.current))
+            if len(value) >= 45:
+                self.parts.append(value)
+            self.in_p = False
+            self.current = []
+
+def translate_to_bangla(text: str) -> str:
+    """Use Google's publicly accessible web-translation endpoint; no API key."""
+    text = (text or "").strip()
+    if not text:
+        return ""
+    chunks = []
+    # Keep requests bounded; split at sentence boundaries where possible.
+    while text:
+        part = text[:3000]
+        if len(text) > 3000:
+            cut = max(part.rfind(". "), part.rfind("? "), part.rfind("! "))
+            if cut > 1200:
+                part = part[:cut + 1]
+        chunks.append(part)
+        text = text[len(part):].lstrip()
+    translated = []
+    for part in chunks[:4]:
+        url = "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=bn&dt=t&q=" + quote(part)
+        try:
+            payload = json.loads(fetch(url, timeout=18, retries=2).decode("utf-8"))
+            translated.append("".join(segment[0] for segment in payload[0] if segment and segment[0]))
+        except Exception as exc:
+            print(f"Bangla translation unavailable: {exc}", file=sys.stderr)
+            return ""
+    return " ".join(translated).strip()
+
+def enrich_rss_item(item: dict) -> bool:
+    """Translate English RSS content and add source-grounded detail fields."""
+    if item.get("language") == "bn":
+        return False
+    changed = False
+    title = item.get("en") or ""
+    description = item.get("d_en") or title
+    if not item.get("bn") or item.get("bn", "").startswith("মূল ইংরেজি শিরোনাম:"):
+        translated = translate_to_bangla(title)
+        if translated:
+            item["bn"] = translated
+            changed = True
+    # Fetch the linked report for a fuller, source-grounded detail section.
+    body = ""
+    try:
+        raw = fetch(item.get("url", ""), timeout=18, retries=2).decode("utf-8", "replace")
+        parser = ArticleParagraphs()
+        parser.feed(raw)
+        body = " ".join(parser.parts[:12])[:6500]
+    except Exception as exc:
+        print(f"Article detail fetch skipped ({item.get('url','')}): {exc}", file=sys.stderr)
+    source_text = body or description or title
+    if body and (not item.get("d_en") or len(item.get("d_en", "")) < len(body)):
+        item["d_en"] = body
+        changed = True
+    if not item.get("d_bn") or item.get("d_bn", "").startswith("ইংরেজি সূত্রের মূল বিবরণ:"):
+        translated_detail = translate_to_bangla(source_text)
+        if translated_detail:
+            item["d_bn"] = translated_detail
+            changed = True
+    published = item.get("publishedAt") or item.get("date") or ""
+    det = item.setdefault("det", {})
+    if published and not det.get("upd"):
+        det["upd"] = published
+        changed = True
+    if source_text and not det.get("what"):
+        det["what"] = source_text[:1800]
+        changed = True
+    if changed:
+        item["detailSource"] = "Original linked report / RSS source"
+        item["translationStatus"] = "translated" if item.get("bn") and not item.get("bn", "").startswith("মূল ইংরেজি") else "source-language-only"
+    return changed
 
 def category(text: str, source_lang: str) -> str:
     t = text.lower()
@@ -470,14 +561,25 @@ def main():
             db=x["description"] or x["title"]
         else:
             en=x["title"]
-            bn="মূল ইংরেজি শিরোনাম: "+x["title"]
+            bn=""
             de=x["description"] or x["title"]
-            db="ইংরেজি সূত্রের মূল বিবরণ: "+(x["description"] or x["title"])
+            db=""
         item={"src":x["source"],"url":x["url"],"en":en,"bn":bn,"d_en":de,"d_bn":db,
               "feed":"rss","language":x["language"],"publishedAt":x["publishedAt"],"date":date_id}
+        if x["language"] == "en":
+            enrich_rss_item(item)
         ensure_section(ed,cat)["items"].append(item)
         added.append({"cat":cat,"title_en":en,"title_bn":bn,"sum_bn":db,"src":x["source"],"url":x["url"],"date":date_id,"publishedAt":x["publishedAt"],"feed":"rss"})
         seen.add(x["url"])
+
+    # Backfill English RSS stories already in today's edition so the language/detail
+    # fix also applies to existing entries, not only future headlines.
+    enriched_existing = 0
+    for section in ed.get("sections", []):
+        for existing_item in section.get("items", []):
+            if existing_item.get("feed") == "rss" and existing_item.get("language") == "en":
+                if enrich_rss_item(existing_item):
+                    enriched_existing += 1
 
     # Only touch news timestamps and archive roll-ups when new stories arrived.
     if added:
@@ -563,6 +665,7 @@ def main():
         "feedTotal": len(FEEDS),
         "jobs": job_status,
         "newRssStories": len(added),
+        "existingStoriesEnriched": enriched_existing,
         "archiveHeadlinesAdded": archive_added,
         "jobsChanged": job_changed,
         "result": "published" if changed else "checked-no-new-content"
