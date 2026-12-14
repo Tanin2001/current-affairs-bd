@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T16:46:35Z",
+  "updatedAt": "2026-12-14T16:47:07Z",
   "language": "bn",
   "description": "২০২৪ থেকে ১৪ ডিসেম্বর ২০২৬ পর্যন্ত বাছাই করা, উৎস-সংযুক্ত গুরুত্বপূর্ণ পরিবর্তন। এটি প্রাথমিক সংস্করণ; আরও যাচাই করা ঘটনা ধাপে ধাপে যোগ হবে।",
   "categories": [
@@ -10,26 +10,6 @@
       "subtitle": "রাজনীতি, সরকার, প্রশাসন, কূটনীতি, অর্থনীতি, আইন ও জাতীয় পরিবর্তন",
       "icon": "🇧🇩",
       "events": [
-        {
-          "date": "2026-12-14",
-          "category": "কূটনীতি ও আন্তর্জাতিক সম্পর্ক",
-          "text": "জিম্মিদের মুক্তি দিতে কেএনএফ–কে সময় বেঁধে দেওয়া হয়েছে: পররাষ্ট্র প্রতিমন্ত্রী",
-          "source": "Prothom Alo",
-          "url": "https://www.prothomalo.com/bangladesh/4nlxhvze4y",
-          "verified": false,
-          "recordType": "publisher-headline",
-          "language": "bn"
-        },
-        {
-          "date": "2026-12-14",
-          "category": "বাংলাদেশ",
-          "text": "বিজয় দিবসকে ‘স্বাধীনতা দিবস’ বলে বিজ্ঞপ্তি, হল প্রভোস্টকে অব্যাহতি",
-          "source": "Jago News 24",
-          "url": "https://www.jagonews24.com/campus/news/1190375",
-          "verified": false,
-          "recordType": "publisher-headline",
-          "language": "bn"
-        },
         {
           "date": "2026-08-05",
           "category": "সংস্কার",
@@ -158,26 +138,6 @@
           "language": "en"
         },
         {
-          "date": "2026-12-14",
-          "category": "নির্বাচন ও রাজনীতি",
-          "text": "King Mohammed welcomes election of first Israeli PM with Moroccan roots",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
-          "verified": false,
-          "recordType": "publisher-headline",
-          "language": "en"
-        },
-        {
-          "date": "2026-12-14",
-          "category": "আন্তর্জাতিক",
-          "text": "Bondi surf lifesavers reflect on first anniversary of shooting",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/videos/cmq5vx3195lyo?at_medium=RSS&at_campaign=rss",
-          "verified": false,
-          "recordType": "publisher-headline",
-          "language": "en"
-        },
-        {
           "date": "2026-11-09",
           "category": "জলবায়ু ও পরিবেশ",
           "text": "তুরস্কের আনতালিয়ায় COP31 জলবায়ু সম্মেলন অনুষ্ঠিত হওয়ার সময় নির্ধারিত হয়েছে ৯–২০ নভেম্বর ২০২৬।",
@@ -285,7 +245,7 @@
     }
   ],
   "lastAutomaticCheck": {
-    "checkedAt": "2026-12-14T16:46:35Z",
+    "checkedAt": "2026-12-14T16:47:07Z",
     "feedsOk": 8,
     "feedsTotal": 8,
     "newHeadlines": 0,
