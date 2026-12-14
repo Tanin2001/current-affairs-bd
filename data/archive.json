@@ -1,0 +1,237 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-14",
+  "language": "bn",
+  "description": "২০২৪ থেকে ১৪ ডিসেম্বর ২০২৬ পর্যন্ত বাছাই করা, উৎস-সংযুক্ত গুরুত্বপূর্ণ পরিবর্তন। এটি প্রাথমিক সংস্করণ; আরও যাচাই করা ঘটনা ধাপে ধাপে যোগ হবে।",
+  "categories": [
+    {
+      "id": "bangladesh",
+      "title": "সাম্প্রতিক বাংলাদেশ",
+      "subtitle": "রাজনীতি, সরকার, প্রশাসন, কূটনীতি, অর্থনীতি, আইন ও জাতীয় পরিবর্তন",
+      "icon": "🇧🇩",
+      "events": [
+        {
+          "date": "2024-01-07",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "দ্বাদশ জাতীয় সংসদ নির্বাচন অনুষ্ঠিত হয়; আওয়ামী লীগ সংখ্যাগরিষ্ঠতা পেয়ে সরকার গঠন করে।",
+          "source": "আল জাজিরা",
+          "url": "https://www.aljazeera.com/news/2026/2/8/timeline-of-past-bangladesh-elections-and-the-countrys-leaders",
+          "verified": true
+        },
+        {
+          "date": "2024-07",
+          "category": "রাজনীতি ও আন্দোলন",
+          "text": "সরকারি চাকরির কোটা সংস্কারের দাবিতে শিক্ষার্থীদের আন্দোলন দেশব্যাপী বিস্তৃত হয়ে বৃহত্তর গণআন্দোলনে রূপ নেয়।",
+          "source": "জাতিসংঘ বাংলাদেশ",
+          "url": "https://bangladesh.un.org/sites/default/files/2025-05/Bangladesh%20UNCT%20Results%20Report%202024.pdf",
+          "verified": true,
+          "datePrecision": "month"
+        },
+        {
+          "date": "2024-08-05",
+          "category": "সরকার পরিবর্তন",
+          "text": "গণআন্দোলনের মুখে শেখ হাসিনা প্রধানমন্ত্রীর পদ ছাড়েন এবং দেশত্যাগ করেন।",
+          "source": "যুক্তরাজ্য সরকারের প্রতিবেদন",
+          "url": "https://www.gov.uk/government/publications/bangladesh-country-policy-and-information-notes/country-policy-and-information-note-political-situation-bangladesh-october-2026-accessible",
+          "verified": true
+        },
+        {
+          "date": "2024-08-08",
+          "category": "সরকার ও প্রশাসন",
+          "text": "অধ্যাপক মুহাম্মদ ইউনূসের নেতৃত্বে অন্তর্বর্তী সরকার শপথ নেয়।",
+          "source": "জাতিসংঘ বাংলাদেশ",
+          "url": "https://bangladesh.un.org/sites/default/files/2025-05/Bangladesh%20UNCT%20Results%20Report%202024.pdf",
+          "verified": true
+        },
+        {
+          "date": "2024-09",
+          "category": "সংস্কার",
+          "text": "অন্তর্বর্তী সরকার বিচার বিভাগ, নির্বাচন, প্রশাসন, পুলিশ, দুর্নীতি দমন ও সংবিধানসহ গুরুত্বপূর্ণ ক্ষেত্রে সংস্কার কমিশন গঠনের উদ্যোগ নেয়।",
+          "source": "Congressional Research Service",
+          "url": "https://www.everycrsreport.com/reports/R48975.html",
+          "verified": true,
+          "datePrecision": "month"
+        },
+        {
+          "date": "2025-02",
+          "category": "সংস্কার",
+          "text": "সংস্কার কমিশনগুলোর প্রতিবেদন প্রকাশিত হয়; রাজনৈতিক ও প্রাতিষ্ঠানিক সংস্কার নিয়ে জাতীয় পর্যায়ে আলোচনা এগোয়।",
+          "source": "যুক্তরাজ্য সরকারের প্রতিবেদন",
+          "url": "https://www.gov.uk/government/publications/bangladesh-country-policy-and-information-notes/country-policy-and-information-note-political-situation-bangladesh-october-2026-accessible",
+          "verified": true,
+          "datePrecision": "month"
+        },
+        {
+          "date": "2025-05",
+          "category": "রাজনীতি ও আইন",
+          "text": "অন্তর্বর্তী সরকার আওয়ামী লীগ ও সংশ্লিষ্ট সংগঠনগুলোর কার্যক্রম নিষিদ্ধ করে।",
+          "source": "যুক্তরাজ্য সরকারের প্রতিবেদন",
+          "url": "https://www.gov.uk/government/publications/bangladesh-country-policy-and-information-notes/country-policy-and-information-note-political-situation-bangladesh-october-2026-accessible",
+          "verified": true,
+          "datePrecision": "month"
+        },
+        {
+          "date": "2025-07-17",
+          "category": "আন্তর্জাতিক চুক্তি",
+          "text": "বাংলাদেশ নির্যাতনবিরোধী জাতিসংঘ কনভেনশনের Optional Protocol (OPCAT)-এ যোগ দেয়।",
+          "source": "যুক্তরাজ্য সরকারের প্রতিবেদন",
+          "url": "https://www.gov.uk/government/publications/bangladesh-country-policy-and-information-notes/country-policy-and-information-note-political-situation-bangladesh-october-2026-accessible",
+          "verified": true
+        },
+        {
+          "date": "2025-10",
+          "category": "সংস্কার ও রাজনীতি",
+          "text": "জুলাই জাতীয় সনদে ৮৪টি সংস্কার প্রস্তাব অন্তর্ভুক্ত হয়; অক্টোবর ২০২৫-এ ২৪টি রাজনৈতিক দল এটি সমর্থন করে।",
+          "source": "যুক্তরাজ্য সরকারের প্রতিবেদন",
+          "url": "https://www.gov.uk/government/publications/bangladesh-country-policy-and-information-notes/country-policy-and-information-note-political-situation-bangladesh-october-2026-accessible",
+          "verified": true,
+          "datePrecision": "month"
+        },
+        {
+          "date": "2026-02-12",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "ত্রয়োদশ জাতীয় সংসদ নির্বাচন অনুষ্ঠিত হয়; বিএনপি সংখ্যাগরিষ্ঠতা অর্জন করে।",
+          "source": "যুক্তরাজ্য সরকারের প্রতিবেদন",
+          "url": "https://www.gov.uk/government/publications/bangladesh-country-policy-and-information-notes/country-policy-and-information-note-political-situation-bangladesh-october-2026-accessible",
+          "verified": true
+        },
+        {
+          "date": "2026-02-17",
+          "category": "সরকার পরিবর্তন",
+          "text": "তারেক রহমান প্রধানমন্ত্রী হিসেবে শপথ নেন এবং বিএনপি-নেতৃত্বাধীন নতুন সরকার দায়িত্ব গ্রহণ করে।",
+          "source": "যুক্তরাজ্য সরকারের প্রতিবেদন",
+          "url": "https://www.gov.uk/government/publications/bangladesh-country-policy-and-information-notes/country-policy-and-information-note-political-situation-bangladesh-october-2026-accessible",
+          "verified": true
+        },
+        {
+          "date": "2026-08-05",
+          "category": "সংস্কার",
+          "text": "জুলাই গণঅভ্যুত্থানের দুই বছর পূর্তিতে প্রকাশিত প্রতিবেদনে জানানো হয়, সংস্কার-সংশ্লিষ্ট ১৩৩টি অধ্যাদেশের মধ্যে ১২০টি কার্যকর হয়েছে।",
+          "source": "bdnews24.com",
+          "url": "https://bdnews24.com/bangladesh/799a887de2f6",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "সাম্প্রতিক বিশ্ব",
+      "subtitle": "আন্তর্জাতিক রাজনীতি, সংস্থা, চুক্তি, সম্মেলন, বিজ্ঞান ও বৈশ্বিক পরিবর্তন",
+      "icon": "🌍",
+      "events": [
+        {
+          "date": "2024-01-01",
+          "category": "আন্তর্জাতিক সংস্থা",
+          "text": "BRICS সম্প্রসারিত হয়ে মিশর, ইথিওপিয়া, ইরান ও সংযুক্ত আরব আমিরাতকে নতুন সদস্য হিসেবে অন্তর্ভুক্ত করে; সৌদি আরবের অবস্থান নিয়ে পরবর্তী সময়ে ভিন্নতা দেখা যায়।",
+          "source": "Europa World",
+          "url": "https://api.pageplace.de/preview/DT0400.9781040092828_A48484119/preview-9781040092828_A48484119.pdf",
+          "verified": true
+        },
+        {
+          "date": "2024-03-07",
+          "category": "নিরাপত্তা ও সামরিক জোট",
+          "text": "সুইডেন NATO-র ৩২তম সদস্য হয়।",
+          "source": "NATO",
+          "url": "https://www.nato.int/cps/en/natohq/news_223446.htm",
+          "verified": true
+        },
+        {
+          "date": "2024-06-13",
+          "category": "আন্তর্জাতিক সম্মেলন",
+          "text": "ইতালিতে G7-এর ৫০তম শীর্ষ সম্মেলন অনুষ্ঠিত হয় (১৩–১৫ জুন)।",
+          "source": "ইউরোপীয় কাউন্সিল",
+          "url": "https://www.consilium.europa.eu/en/meetings/calendar/",
+          "verified": true
+        },
+        {
+          "date": "2024-07-26",
+          "category": "খেলাধুলা",
+          "text": "ফ্রান্সের প্যারিসে ২০২৪ গ্রীষ্মকালীন অলিম্পিক শুরু হয়; প্রতিযোগিতা চলে ১১ আগস্ট পর্যন্ত।",
+          "source": "International Olympic Committee",
+          "url": "https://olympics.com/en/olympic-games/paris-2024",
+          "verified": true
+        },
+        {
+          "date": "2024-11-11",
+          "category": "জলবায়ু ও পরিবেশ",
+          "text": "আজারবাইজানের বাকুতে COP29 জলবায়ু সম্মেলন শুরু হয়; সম্মেলন চলে ২২ নভেম্বর পর্যন্ত।",
+          "source": "UNFCCC",
+          "url": "https://unfccc.int/cop29",
+          "verified": true
+        },
+        {
+          "date": "2024-11-18",
+          "category": "আন্তর্জাতিক সম্মেলন",
+          "text": "ব্রাজিলের রিও ডি জেনেইরোতে G20 নেতাদের শীর্ষ সম্মেলন অনুষ্ঠিত হয় (১৮–১৯ নভেম্বর)।",
+          "source": "G20 Information Centre",
+          "url": "https://www.g20.utoronto.ca/",
+          "verified": true
+        },
+        {
+          "date": "2025-01-20",
+          "category": "বিশ্ব রাজনীতি",
+          "text": "ডোনাল্ড ট্রাম্প যুক্তরাষ্ট্রের ৪৭তম প্রেসিডেন্ট হিসেবে দ্বিতীয় মেয়াদে শপথ নেন।",
+          "source": "The White House",
+          "url": "https://www.whitehouse.gov/administration/donald-j-trump/",
+          "verified": true
+        },
+        {
+          "date": "2025-06-24",
+          "category": "নিরাপত্তা ও সামরিক জোট",
+          "text": "নেদারল্যান্ডসের দ্য হেগে NATO-র ২০২৫ শীর্ষ সম্মেলন অনুষ্ঠিত হয় (২৪–২৫ জুন)।",
+          "source": "NATO",
+          "url": "https://www.nato.int/cps/en/natohq/news_235555.htm",
+          "verified": true
+        },
+        {
+          "date": "2025-11-10",
+          "category": "জলবায়ু ও পরিবেশ",
+          "text": "ব্রাজিলের বেলেমে COP30 জলবায়ু সম্মেলন শুরু হয়; সম্মেলনের নির্ধারিত সময় ছিল ১০–২১ নভেম্বর।",
+          "source": "UNEP",
+          "url": "https://resolutions.unep.org/resolutions/uploads/overview_of_cop30_outcomes_1.pdf",
+          "verified": true
+        },
+        {
+          "date": "2025-11-22",
+          "category": "আন্তর্জাতিক সম্মেলন",
+          "text": "দক্ষিণ আফ্রিকার জোহানেসবার্গে G20 নেতাদের শীর্ষ সম্মেলন অনুষ্ঠিত হয় (২২–২৩ নভেম্বর); আফ্রিকা মহাদেশে এটিই প্রথম G20 Leaders' Summit।",
+          "source": "G20 Information Centre",
+          "url": "https://www.g20.utoronto.ca/",
+          "verified": true
+        },
+        {
+          "date": "2026-01-27",
+          "category": "জলবায়ু ও আন্তর্জাতিক চুক্তি",
+          "text": "UNFCCC-এর তথ্য অনুযায়ী, প্যারিস জলবায়ু চুক্তির পক্ষসংখ্যা ১৯৪-এ পৌঁছায়।",
+          "source": "UNFCCC",
+          "url": "https://unfccc.int/process-and-meetings/the-paris-agreement",
+          "verified": true
+        },
+        {
+          "date": "2026-02-06",
+          "category": "খেলাধুলা",
+          "text": "ইতালিতে Milano Cortina ২০২৬ শীতকালীন অলিম্পিক শুরু হয় (৬–২২ ফেব্রুয়ারি)।",
+          "source": "International Olympic Committee",
+          "url": "https://olympics.com/en/olympic-games/milano-cortina-2026",
+          "verified": true
+        },
+        {
+          "date": "2026-11-09",
+          "category": "জলবায়ু ও পরিবেশ",
+          "text": "তুরস্কের আনতালিয়ায় COP31 জলবায়ু সম্মেলন অনুষ্ঠিত হওয়ার সময় নির্ধারিত হয়েছে ৯–২০ নভেম্বর ২০২৬।",
+          "source": "ইউরোপীয় কাউন্সিল",
+          "url": "https://www.consilium.europa.eu/en/policies/paris-agreement-climate/timeline-paris-agreement/",
+          "verified": true
+        },
+        {
+          "date": "2026-12-14",
+          "category": "আন্তর্জাতিক সম্মেলন",
+          "text": "যুক্তরাষ্ট্রের ২০২৬ G20 সভাপতিত্বের অধীনে মায়ামিতে G20 Leaders' Summit ১৪–১৫ ডিসেম্বর অনুষ্ঠিত হওয়ার সময়সূচি নির্ধারিত। (১৪ ডিসেম্বর পর্যন্ত এটি চলমান/নির্ধারিত সম্মেলন; সমাপ্ত ফলাফল নয়।)",
+          "source": "G20 Information Centre",
+          "url": "https://www.g20.utoronto.ca/",
+          "verified": true
+        }
+      ]
+    }
+  ]
+}
