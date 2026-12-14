@@ -1,71 +1,64 @@
 /**
- * Current Affairs BD — secure GitHub Actions refresh proxy
- *
- * Cloudflare Worker bindings/secrets:
- *   GITHUB_TOKEN  Secret: fine-grained PAT with Actions: Read and write
- *   REPO_OWNER    Variable: Tanin2001
- *   REPO_NAME     Variable: current-affairs-bd
- *   ALLOWED_ORIGIN Variable: https://tanin2001.github.io
- *   REFRESH_KV    KV namespace binding (create namespace named REFRESH_KV)
- *
- * Deploy this file as the Worker entry point. Never put GITHUB_TOKEN in the website.
+ * Current Affairs BD — Cloudflare one-click update Worker.
+ * Deploy as a module Worker named current-affairs-one-click.
+ * Required secret: GITHUB_TOKEN (fine-grained PAT for this repository,
+ * Actions: Read and write; Metadata: Read-only).
  */
-const corsHeaders = (origin) => ({
-  "Access-Control-Allow-Origin": origin,
-  "Access-Control-Allow-Methods": "POST, OPTIONS",
-  "Access-Control-Allow-Headers": "Content-Type",
-  "Vary": "Origin",
-});
-
 export default {
   async fetch(request, env) {
     const origin = request.headers.get("Origin") || "";
-    const allowed = env.ALLOWED_ORIGIN || "https://tanin2001.github.io";
-    if (origin !== allowed) return new Response("Forbidden", { status: 403 });
+    const allowed = "https://tanin2001.github.io";
+    const cors = {
+      "Access-Control-Allow-Origin": allowed,
+      "Access-Control-Allow-Methods": "GET, POST, OPTIONS",
+      "Access-Control-Allow-Headers": "Content-Type",
+      "Vary": "Origin"
+    };
+    if (origin && origin !== allowed) return new Response("Forbidden", { status: 403 });
+    if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: cors });
 
-    if (request.method === "OPTIONS") {
-      return new Response(null, { status: 204, headers: corsHeaders(origin) });
+    const url = new URL(request.url);
+    if (url.pathname === "/health" && request.method === "GET") {
+      return Response.json({
+        service: "Current Affairs BD One-Click Manager",
+        ready: Boolean(env.GITHUB_TOKEN),
+        message: env.GITHUB_TOKEN ? "Backend configured" : "GitHub credential setup required"
+      }, { headers: cors });
     }
-    if (request.method !== "POST") {
-      return new Response("Method not allowed", { status: 405, headers: corsHeaders(origin) });
+    if (url.pathname !== "/update" || request.method !== "POST") {
+      return new Response("Not found", { status: 404, headers: cors });
     }
-    if (!env.GITHUB_TOKEN || !env.REFRESH_KV || !env.REPO_OWNER || !env.REPO_NAME) {
-      return new Response(JSON.stringify({ ok: false, error: "Worker setup is incomplete." }), {
-        status: 503, headers: { ...corsHeaders(origin), "Content-Type": "application/json" }
-      });
-    }
-
-    const key = "last-refresh";
-    const last = await env.REFRESH_KV.get(key);
-    if (last && Date.now() - Number(last) < 5 * 60 * 1000) {
-      return new Response(JSON.stringify({ ok: false, error: "Please wait before starting another collection." }), {
-        status: 429, headers: { ...corsHeaders(origin), "Content-Type": "application/json" }
-      });
-    }
-
-    const api = `https://api.github.com/repos/${env.REPO_OWNER}/${env.REPO_NAME}/actions/workflows/live-updates.yml/dispatches`;
-    const gh = await fetch(api, {
-      method: "POST",
-      headers: {
-        "Authorization": `Bearer ${env.GITHUB_TOKEN}`,
-        "Accept": "application/vnd.github+json",
-        "X-GitHub-Api-Version": "2022-11-28",
-        "Content-Type": "application/json",
-        "User-Agent": "Current-Affairs-BD-Refresh"
-      },
-      body: JSON.stringify({ ref: "main" })
-    });
-
-    if (gh.status !== 204) {
-      const detail = (await gh.text()).slice(0, 500);
-      return new Response(JSON.stringify({ ok: false, error: "GitHub did not accept the workflow request.", detail }), {
-        status: 502, headers: { ...corsHeaders(origin), "Content-Type": "application/json" }
-      });
+    if (!env.GITHUB_TOKEN) {
+      return Response.json({
+        ok: false,
+        code: "SETUP_REQUIRED",
+        message: "Add the GITHUB_TOKEN Worker secret before updates can run."
+      }, { status: 503, headers: { ...cors, "Content-Type": "application/json" } });
     }
 
-    await env.REFRESH_KV.put(key, String(Date.now()), { expirationTtl: 600 });
-    return new Response(JSON.stringify({ ok: true, message: "Collector started." }), {
-      status: 200, headers: { ...corsHeaders(origin), "Content-Type": "application/json" }
-    });
+    const github = await fetch(
+      "https://api.github.com/repos/Tanin2001/current-affairs-bd/actions/workflows/live-updates.yml/dispatches",
+      {
+        method: "POST",
+        headers: {
+          "Authorization": "Bearer " + env.GITHUB_TOKEN,
+          "Accept": "application/vnd.github+json",
+          "X-GitHub-Api-Version": "2022-11-28",
+          "Content-Type": "application/json",
+          "User-Agent": "Current-Affairs-BD-One-Click-Manager"
+        },
+        body: JSON.stringify({ ref: "main" })
+      }
+    );
+
+    if (github.status !== 204) {
+      return Response.json({
+        ok: false,
+        code: "GITHUB_ERROR",
+        status: github.status,
+        detail: (await github.text()).slice(0, 300)
+      }, { status: 502, headers: { ...cors, "Content-Type": "application/json" } });
+    }
+    return Response.json({ ok: true, status: "queued" }, { headers: cors });
   }
 };
