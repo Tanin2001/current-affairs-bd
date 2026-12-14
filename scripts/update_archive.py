@@ -121,7 +121,7 @@ def main() -> int:
                     continue
                 known.add(url)
                 title = (item.get("title") or "").strip()
-                if not title:
+                if not title or not exam_relevance(title, item.get("description") or ""):
                     continue
                 # Keep the publisher's actual headline. No fabricated translation or claim.
                 text = title.replace("\n", " ").strip()
@@ -149,7 +149,10 @@ def main() -> int:
         except Exception as exc:
             feed_status.append({"source": source, "status": "error", "message": str(exc)[:180]})
 
+    # Remove previously collected publisher headlines that do not meet the exam-relevance rule.
+    # Retain manually curated archive records.
     for cat in categories.values():
+        cat["events"] = [event for event in cat.get("events", []) if event.get("recordType") != "publisher-headline" or exam_relevance(event.get("text", ""))]
         cat["events"].sort(key=lambda e: e.get("date", ""), reverse=True)
 
     data["updatedAt"] = NOW.isoformat(timespec="seconds").replace("+00:00", "Z")
