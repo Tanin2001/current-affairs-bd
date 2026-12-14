@@ -1,4 +1,4 @@
-const CACHE_NAME = "current-affairs-bd-v8";
+const CACHE_NAME = "current-affairs-bd-v9";
 const CORE = ["./", "./index.html", "./archive.html", "./data/archive.json", "./manifest.webmanifest", "./icon.svg"];
 const STORE_URL = new URL("./data/store.json", self.registration.scope).href;
 
@@ -34,6 +34,21 @@ self.addEventListener("fetch", event => {
 
   const isStore = url.pathname.endsWith("/data/store.json");
   const isNavigation = request.mode === "navigate";
+
+  // The historical archive must be network-first so scheduled publications appear promptly.
+  const isArchiveData = url.pathname.endsWith("/data/archive.json");
+  if (isArchiveData) {
+    event.respondWith(
+      fetch(request, { cache: "no-store" }).then(async response => {
+        if (response.ok) {
+          const cache = await caches.open(CACHE_NAME);
+          await cache.put(request, response.clone());
+        }
+        return response;
+      }).catch(async () => (await caches.match(request)) || Response.error())
+    );
+    return;
+  }
 
   if (isStore) {
     event.respondWith(
