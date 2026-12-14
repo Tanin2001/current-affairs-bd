@@ -44,5 +44,7 @@ jobs:
             echo "No new content; nothing to publish."
           else
             git commit -m "chore: refresh live news and job listings"
+            # Rebase if another site/data edit landed while this collector was running.
+            git pull --rebase origin main
             git push
           fi
