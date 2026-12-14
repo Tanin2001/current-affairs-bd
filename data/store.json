@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T15:32:13Z",
+  "updatedAt": "2026-12-14T15:32:57Z",
   "note": "The 2026 public archive is reconstructed from Bangladesh Parliament Library e-Clipping: 356 linked headlines across 12 months and daily entries for 22 clipping dates, plus 6 researched key-date snapshots. Monthly archives use a phone-friendly selection of up to 30 linked clippings per month; this is not a full-text export of every original Claude Artifact record or every newspaper clipping. The live collector imports publisher RSS headlines and checks the official Teletalk jobs page on staggered approximately 15-minute cycles.",
   "editions": [
     {
       "date": "2026-12-14",
       "source": "researched",
-      "updatedAt": "2026-12-14T15:31:57Z",
+      "updatedAt": "2026-12-14T15:32:42Z",
       "title_en": "Daily Current Affairs — 14 December 2026",
       "title_bn": "দৈনিক কারেন্ট অ্যাফেয়ার্স — ১৪ ডিসেম্বর ২০২৬",
       "top": [
@@ -4383,6 +4383,18 @@
               "language": "bn",
               "publishedAt": "2026-12-14T15:30:18Z",
               "date": "2026-12-14"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/world/usa/hnfd2qbji2",
+              "en": "Original Bangla headline: ‘এটা ছিল নিপীড়ন’: ব্যক্তিগত ভিডিও ফাঁসের যন্ত্রণা থেকে অন্যের অধিকার রক্ষার লড়াইয়ে প্যারিস হিলটন",
+              "bn": "‘এটা ছিল নিপীড়ন’: ব্যক্তিগত ভিডিও ফাঁসের যন্ত্রণা থেকে অন্যের অধিকার রক্ষার লড়াইয়ে প্যারিস হিলটন",
+              "d_en": "Original Bengali-source description: ‘এটা ছিল নিপীড়ন’: ব্যক্তিগত ভিডিও ফাঁসের যন্ত্রণা থেকে অন্যের অধিকার রক্ষার লড়াইয়ে প্যারিস হিলটন",
+              "d_bn": "‘এটা ছিল নিপীড়ন’: ব্যক্তিগত ভিডিও ফাঁসের যন্ত্রণা থেকে অন্যের অধিকার রক্ষার লড়াইয়ে প্যারিস হিলটন",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T15:18:28Z",
+              "date": "2026-12-14"
             }
           ]
         },
@@ -6489,6 +6501,18 @@
               "feed": "rss",
               "language": "en",
               "publishedAt": "2026-12-14T14:55:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/world/usa/cjt94nycmy",
+              "en": "Original Bangla headline: নাসাসহ ৮০ মার্কিন সংস্থায় এআই-চালিত সাইবার হামলা",
+              "bn": "নাসাসহ ৮০ মার্কিন সংস্থায় এআই-চালিত সাইবার হামলা",
+              "d_en": "Original Bengali-source description: নাসাসহ ৮০ মার্কিন সংস্থায় এআই-চালিত সাইবার হামলা",
+              "d_bn": "নাসাসহ ৮০ মার্কিন সংস্থায় এআই-চালিত সাইবার হামলা",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T15:24:19Z",
               "date": "2026-12-14"
             }
           ]
@@ -16219,7 +16243,7 @@
     {
       "date": "2026-12",
       "source": "researched-archive",
-      "updatedAt": "2026-12-14T15:31:57Z",
+      "updatedAt": "2026-12-14T15:32:42Z",
       "title_en": "December 2026 — Monthly Affairs",
       "title_bn": "মাসিক কারেন্ট অ্যাফেয়ার্স — ডিসেম্বর ২০২৬",
       "top": [
@@ -20609,6 +20633,18 @@
               "language": "bn",
               "publishedAt": "2026-12-14T15:30:18Z",
               "date": "2026-12-14"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/world/usa/hnfd2qbji2",
+              "en": "Original Bangla headline: ‘এটা ছিল নিপীড়ন’: ব্যক্তিগত ভিডিও ফাঁসের যন্ত্রণা থেকে অন্যের অধিকার রক্ষার লড়াইয়ে প্যারিস হিলটন",
+              "bn": "‘এটা ছিল নিপীড়ন’: ব্যক্তিগত ভিডিও ফাঁসের যন্ত্রণা থেকে অন্যের অধিকার রক্ষার লড়াইয়ে প্যারিস হিলটন",
+              "d_en": "Original Bengali-source description: ‘এটা ছিল নিপীড়ন’: ব্যক্তিগত ভিডিও ফাঁসের যন্ত্রণা থেকে অন্যের অধিকার রক্ষার লড়াইয়ে প্যারিস হিলটন",
+              "d_bn": "‘এটা ছিল নিপীড়ন’: ব্যক্তিগত ভিডিও ফাঁসের যন্ত্রণা থেকে অন্যের অধিকার রক্ষার লড়াইয়ে প্যারিস হিলটন",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T15:18:28Z",
+              "date": "2026-12-14"
             }
           ]
         },
@@ -22560,6 +22596,18 @@
               "feed": "rss",
               "language": "en",
               "publishedAt": "2026-12-14T14:55:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/world/usa/cjt94nycmy",
+              "en": "Original Bangla headline: নাসাসহ ৮০ মার্কিন সংস্থায় এআই-চালিত সাইবার হামলা",
+              "bn": "নাসাসহ ৮০ মার্কিন সংস্থায় এআই-চালিত সাইবার হামলা",
+              "d_en": "Original Bengali-source description: নাসাসহ ৮০ মার্কিন সংস্থায় এআই-চালিত সাইবার হামলা",
+              "d_bn": "নাসাসহ ৮০ মার্কিন সংস্থায় এআই-চালিত সাইবার হামলা",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T15:24:19Z",
               "date": "2026-12-14"
             }
           ]
@@ -28064,7 +28112,7 @@
     {
       "date": "2026",
       "source": "researched-archive",
-      "updatedAt": "2026-12-14T15:31:57Z",
+      "updatedAt": "2026-12-14T15:32:42Z",
       "title_en": "Yearly Current Affairs — 2026",
       "title_bn": "বার্ষিক কারেন্ট অ্যাফেয়ার্স — ২০২৬",
       "top": [
@@ -32902,6 +32950,18 @@
               "language": "bn",
               "publishedAt": "2026-12-14T15:30:18Z",
               "date": "2026-12-14"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/world/usa/hnfd2qbji2",
+              "en": "Original Bangla headline: ‘এটা ছিল নিপীড়ন’: ব্যক্তিগত ভিডিও ফাঁসের যন্ত্রণা থেকে অন্যের অধিকার রক্ষার লড়াইয়ে প্যারিস হিলটন",
+              "bn": "‘এটা ছিল নিপীড়ন’: ব্যক্তিগত ভিডিও ফাঁসের যন্ত্রণা থেকে অন্যের অধিকার রক্ষার লড়াইয়ে প্যারিস হিলটন",
+              "d_en": "Original Bengali-source description: ‘এটা ছিল নিপীড়ন’: ব্যক্তিগত ভিডিও ফাঁসের যন্ত্রণা থেকে অন্যের অধিকার রক্ষার লড়াইয়ে প্যারিস হিলটন",
+              "d_bn": "‘এটা ছিল নিপীড়ন’: ব্যক্তিগত ভিডিও ফাঁসের যন্ত্রণা থেকে অন্যের অধিকার রক্ষার লড়াইয়ে প্যারিস হিলটন",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T15:18:28Z",
+              "date": "2026-12-14"
             }
           ]
         },
@@ -35429,6 +35489,18 @@
               "feed": "rss",
               "language": "en",
               "publishedAt": "2026-12-14T14:55:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/world/usa/cjt94nycmy",
+              "en": "Original Bangla headline: নাসাসহ ৮০ মার্কিন সংস্থায় এআই-চালিত সাইবার হামলা",
+              "bn": "নাসাসহ ৮০ মার্কিন সংস্থায় এআই-চালিত সাইবার হামলা",
+              "d_en": "Original Bengali-source description: নাসাসহ ৮০ মার্কিন সংস্থায় এআই-চালিত সাইবার হামলা",
+              "d_bn": "নাসাসহ ৮০ মার্কিন সংস্থায় এআই-চালিত সাইবার হামলা",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T15:24:19Z",
               "date": "2026-12-14"
             }
           ]
@@ -41474,7 +41546,7 @@
   "digest": [
     {
       "date": "2026-12-14",
-      "updatedAt": "2026-12-14T15:31:57Z",
+      "updatedAt": "2026-12-14T15:32:42Z",
       "title_en": "Newspaper digest — 14 December 2026",
       "title_bn": "সংবাদপত্রের সারসংক্ষেপ — ১৪ ডিসেম্বর ২০২৬",
       "topics": [
@@ -47844,6 +47916,28 @@
           "url": "https://www.jagonews24.com/national/news/1190367",
           "date": "2026-12-14",
           "publishedAt": "2026-12-14T15:30:18Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "sci",
+          "title_en": "Original Bangla headline: নাসাসহ ৮০ মার্কিন সংস্থায় এআই-চালিত সাইবার হামলা",
+          "title_bn": "নাসাসহ ৮০ মার্কিন সংস্থায় এআই-চালিত সাইবার হামলা",
+          "sum_bn": "নাসাসহ ৮০ মার্কিন সংস্থায় এআই-চালিত সাইবার হামলা",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/world/usa/cjt94nycmy",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T15:24:19Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: ‘এটা ছিল নিপীড়ন’: ব্যক্তিগত ভিডিও ফাঁসের যন্ত্রণা থেকে অন্যের অধিকার রক্ষার লড়াইয়ে প্যারিস হিলটন",
+          "title_bn": "‘এটা ছিল নিপীড়ন’: ব্যক্তিগত ভিডিও ফাঁসের যন্ত্রণা থেকে অন্যের অধিকার রক্ষার লড়াইয়ে প্যারিস হিলটন",
+          "sum_bn": "‘এটা ছিল নিপীড়ন’: ব্যক্তিগত ভিডিও ফাঁসের যন্ত্রণা থেকে অন্যের অধিকার রক্ষার লড়াইয়ে প্যারিস হিলটন",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/world/usa/hnfd2qbji2",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T15:18:28Z",
           "feed": "rss"
         }
       ],
@@ -55484,7 +55578,7 @@
     ]
   },
   "collectorStatus": {
-    "checkedAt": "2026-12-14T15:32:13Z",
+    "checkedAt": "2026-12-14T15:32:57Z",
     "intervalMinutes": 15,
     "status": "warning",
     "feeds": [
@@ -55510,20 +55604,20 @@
       {
         "source": "Prothom Alo",
         "status": "ok",
-        "items": 75,
+        "items": 73,
         "seconds": 0.1
       },
       {
         "source": "Jago News 24",
         "status": "ok",
         "items": 80,
-        "seconds": 1.6
+        "seconds": 0.5
       },
       {
         "source": "Dhaka Tribune",
         "status": "ok",
         "items": 80,
-        "seconds": 0.2
+        "seconds": 0.5
       },
       {
         "source": "BBC World",
@@ -55535,7 +55629,7 @@
         "source": "UN News",
         "status": "warning",
         "items": 0,
-        "seconds": 0.0,
+        "seconds": 0.2,
         "message": "Feed responded, but no recent items could be parsed."
       }
     ],
@@ -55545,9 +55639,9 @@
       "source": "Teletalk official live jobs list",
       "status": "ok",
       "activeJobs": 39,
-      "checkedAt": "2026-12-14T15:32:13Z"
+      "checkedAt": "2026-12-14T15:32:57Z"
     },
-    "newRssStories": 1,
+    "newRssStories": 2,
     "archiveHeadlinesAdded": 0,
     "jobsChanged": false,
     "result": "published"
