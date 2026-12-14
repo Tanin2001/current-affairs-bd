@@ -447,7 +447,7 @@ async function refresh(){
     var checkedAge=checked?ago(checked):(L==='en'?'not reported':'সময় পাওয়া যায়নি');
     toast(changed
       ?(L==='en'?'Latest published data loaded successfully.':'সর্বশেষ প্রকাশিত তথ্য সফলভাবে লোড হয়েছে।')
-      :(L==='en'?'Latest published data loaded. The collector automatically checks for new information every 15 minutes. Last check: '+checkedAge+'.':'সর্বশেষ প্রকাশিত তথ্য লোড হয়েছে। Collector প্রতি ১৫ মিনিটে স্বয়ংক্রিয়ভাবে নতুন তথ্য পরীক্ষা করে। সর্বশেষ পরীক্ষা: '+checkedAge+'।'));
+      :(L==='en'?'Latest published data loaded. Collector last checked: '+checkedAge+'.':'সর্বশেষ প্রকাশিত তথ্য লোড হয়েছে। Collector-এর সর্বশেষ পরীক্ষা: '+checkedAge+'।'));
   }catch(e){
     toast(L==='en'?'Could not load the latest published data. Check your internet connection and try again.':'সর্বশেষ প্রকাশিত তথ্য লোড করা যায়নি। ইন্টারনেট সংযোগ পরীক্ষা করে আবার চেষ্টা করুন।');
   }finally{
