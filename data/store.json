@@ -1,15 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T07:42:21Z",
+  "updatedAt": "2026-12-14T07:44:24Z",
   "note": "Retrospective 2026 monthly and yearly archive rebuilt from public sources. Daily and current newspaper/BCS preparation MCQ banks contain a 90-question bilingual 2026 revision set. Monthly archives contain only month-specific verified highlights; they are not presented as a complete day-by-day private Claude backup. RSS headlines and official Teletalk jobs are collected on a 30-minute GitHub Actions schedule.",
   "editions": [
     {
       "date": "2026-12-14",
       "source": "researched",
-      "updatedAt": "2026-12-14T07:42:21Z",
+      "updatedAt": "2026-12-14T07:44:24Z",
       "title_en": "Daily Current Affairs — 14 December 2026",
       "title_bn": "দৈনিক কারেন্ট অ্যাফেয়ার্স — ১৪ ডিসেম্বর ২০২৬",
       "top": [
+        {
+          "en": "South Korea to launch free home-grown AI service taking on foreign rivals",
+          "bn": "মূল ইংরেজি শিরোনাম: South Korea to launch free home-grown AI service taking on foreign rivals"
+        },
         {
           "en": "Original Bangla headline: মেয়ের হাতে রুটি খাওয়ার সেই দৃশ্যের অনিক ফিরলেন স্বাভাবিক জীবনে",
           "bn": "মেয়ের হাতে রুটি খাওয়ার সেই দৃশ্যের অনিক ফিরলেন স্বাভাবিক জীবনে"
@@ -21,10 +25,6 @@
         {
           "en": "Original Bangla headline: শীতকাল গরম রাখার প্রেসক্রিপশন",
           "bn": "শীতকাল গরম রাখার প্রেসক্রিপশন"
-        },
-        {
-          "en": "Original Bangla headline: প্রতিবন্ধী ব্যক্তিদের জন্য বিশেষ চাকরি মেলা আয়োজন করবে সরকার",
-          "bn": "প্রতিবন্ধী ব্যক্তিদের জন্য বিশেষ চাকরি মেলা আয়োজন করবে সরকার"
         }
       ],
       "sections": [
@@ -1237,6 +1237,18 @@
               "language": "en",
               "publishedAt": "2026-12-14T05:33:36Z",
               "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/rain-likely-barishal-chattogram-sylhet-divisions-1632556",
+              "en": "Rain likely in Barishal, Chattogram, Sylhet divisions",
+              "bn": "মূল ইংরেজি শিরোনাম: Rain likely in Barishal, Chattogram, Sylhet divisions",
+              "d_en": "Weather may remain mainly dry with temporary partly cloudy sky elsewhere over the country.",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: Weather may remain mainly dry with temporary partly cloudy sky elsewhere over the country.",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T05:40:00Z",
+              "date": "2026-12-14"
             }
           ]
         },
@@ -1353,6 +1365,54 @@
               "language": "bn",
               "publishedAt": "2026-12-14T06:57:09Z",
               "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/world/meta-faces-fifth-service-disruption-year-facebook-instagram-whatsapp-go-down-1632641",
+              "en": "Meta faces fifth service disruption this year as Facebook, Instagram, WhatsApp go down",
+              "bn": "মূল ইংরেজি শিরোনাম: Meta faces fifth service disruption this year as Facebook, Instagram, WhatsApp go down",
+              "d_en": "Today&#039;s outage also affected Meta&#039;s business tools and AI agent Muse, according to Reuters",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: Today&#039;s outage also affected Meta&#039;s business tools and AI agent Muse, according to Reuters",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T07:30:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/foreign-policy/pm-proposes-raising-bangladesh-maldives-trade-50m-five-years-1632626",
+              "en": "PM proposes raising Bangladesh-Maldives trade to $50m in five years",
+              "bn": "মূল ইংরেজি শিরোনাম: PM proposes raising Bangladesh-Maldives trade to $50m in five years",
+              "d_en": "Tarique Rahman seeks better jobs, working conditions, welfare for Bangladeshis in Maldives.",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: Tarique Rahman seeks better jobs, working conditions, welfare for Bangladeshis in Maldives.",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T07:25:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/explainer/lula-seeks-strengthen-brazils-global-position-amid-tensions-us-1632621",
+              "en": "Lula seeks to strengthen Brazil&#039;s global position amid tensions with US",
+              "bn": "মূল ইংরেজি শিরোনাম: Lula seeks to strengthen Brazil&#039;s global position amid tensions with US",
+              "d_en": "Lula’s planned meetings with Chinese President Xi Jinping and the leaders of Canada and Mexico highlight Brazil’s efforts to diversify its economic partnerships as US trade measures and geopolitical disagreements complicate relations with Washington",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: Lula’s planned meetings with Chinese President Xi Jinping and the leaders of Canada and Mexico highlight Brazil’s efforts to diversify its economic partnerships as US trade measures and geopolitical disagreements complicate relations with Washington",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T07:15:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/world/south-asia/indias-banks-face-rising-cyber-risks-fraud-losses-mount-despite-fewer-cases-1632561",
+              "en": "India&#039;s banks face rising cyber risks as fraud losses mount despite fewer cases",
+              "bn": "মূল ইংরেজি শিরোনাম: India&#039;s banks face rising cyber risks as fraud losses mount despite fewer cases",
+              "d_en": "Bank customers are also questioning the resilience of financial institutions amid reports of cyber threats and scams around the world",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: Bank customers are also questioning the resilience of financial institutions amid reports of cyber threats and scams around the world",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T05:50:00Z",
+              "date": "2026-12-14"
             }
           ]
         },
@@ -1431,6 +1491,102 @@
               "language": "bn",
               "publishedAt": "2026-12-14T04:51:54Z",
               "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/ex-mp-shajahan-omar-shown-arrested-july-uprising-attempted-murder-case-1632636",
+              "en": "Ex-MP Shajahan Omar shown arrested in July Uprising attempted murder case",
+              "bn": "মূল ইংরেজি শিরোনাম: Ex-MP Shajahan Omar shown arrested in July Uprising attempted murder case",
+              "d_en": "Shahjahan Omar was arrested from Rajapur in Jhalakathi on 21 November 2024.",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: Shahjahan Omar was arrested from Rajapur in Jhalakathi on 21 November 2024.",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T07:30:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/explainer/what-we-know-about-serbias-deadly-explosives-factory-blast-and-its-arms-industry-1632631",
+              "en": "What we know about Serbia&#039;s deadly explosives factory blast and its arms industry",
+              "bn": "মূল ইংরেজি শিরোনাম: What we know about Serbia&#039;s deadly explosives factory blast and its arms industry",
+              "d_en": "The blasts occurred early on Saturday at the factory, located about 30 km (18 miles) south-west of Belgrade. Fires triggered by the explosions had still not been fully contained by midday on Sunday",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: The blasts occurred early on Saturday at the factory, located about 30 km (18 miles) south-west of Belgrade. Fires triggered by the explosions had still not been fully contained by midday on Sunday",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T07:25:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/explainer/what-know-about-trumps-g20-summit-its-agenda-and-controversies-1632611",
+              "en": "What to know about Trump&#039;s G20 summit, its agenda and the controversies",
+              "bn": "মূল ইংরেজি শিরোনাম: What to know about Trump&#039;s G20 summit, its agenda and the controversies",
+              "d_en": "The gathering, which begins on Monday at the Trump National Doral Miami resort, comes amid controversy over the exclusion of South Africa, a founding G20 member, as well as Ukraine and several international organisations",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: The gathering, which begins on Monday at the Trump National Doral Miami resort, comes amid controversy over the exclusion of South Africa, a founding G20 member, as well as Ukraine and several international organisations",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T07:05:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/selina-parvin-voice-bengali-literature-silenced-1971-1632476",
+              "en": "Selina Parvin: A voice for Bengali literature, silenced in 1971",
+              "bn": "মূল ইংরেজি শিরোনাম: Selina Parvin: A voice for Bengali literature, silenced in 1971",
+              "d_en": "Through her literary magazine &#039;Shilalipi&#039;, she created a platform for Bengali writers and intellectuals at a time when independent thought and cultural expression were increasingly under threat.",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: Through her literary magazine &#039;Shilalipi&#039;, she created a platform for Bengali writers and intellectuals at a time when independent thought and cultural expression were increasingly under threat.",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T07:00:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/re-admission-fees-banned-public-private-educational-institutions-what-do-guidelines-say",
+              "en": "Re-admission fees banned at public, private edu institutions: What do the guidelines say?",
+              "bn": "মূল ইংরেজি শিরোনাম: Re-admission fees banned at public, private edu institutions: What do the guidelines say?",
+              "d_en": "The policy explicitly states that no re-admission fee may be collected from existing students under any circumstances.",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: The policy explicitly states that no re-admission fee may be collected from existing students under any circumstances.",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T06:20:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/voices-they-silenced-remembering-martyred-journalists-intellectuals-day-1632466",
+              "en": "The voices collaborators silenced: Remembering the martyred journalists on Intellectuals Day",
+              "bn": "মূল ইংরেজি শিরোনাম: The voices collaborators silenced: Remembering the martyred journalists on Intellectuals Day",
+              "d_en": "According to Banglapedia, an estimated 1,111 intellectuals were killed during the war, including 13 journalists.",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: According to Banglapedia, an estimated 1,111 intellectuals were killed during the war, including 13 journalists.",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T06:00:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/worldbiz/europe/russia-intensify-ukraine-attacks-and-hybrid-warfare-2027-uk-military-chief-warn",
+              "en": "Russia to intensify Ukraine attacks and hybrid warfare in 2027, UK military chief to warn",
+              "bn": "মূল ইংরেজি শিরোনাম: Russia to intensify Ukraine attacks and hybrid warfare in 2027, UK military chief to warn",
+              "d_en": "The assessment, which Britain has declassified, comes from the Joint Intelligence Committee, representing the collective view of all its intelligence agencies",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: The assessment, which Britain has declassified, comes from the Joint Intelligence Committee, representing the collective view of all its intelligence agencies",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T05:35:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/worldbiz/usa/muslim-leaders-condemn-anti-muslim-rhetoric-after-deadly-milwaukee-mosque-shooting",
+              "en": "Muslim leaders condemn anti-Muslim rhetoric after deadly Milwaukee mosque shooting",
+              "bn": "মূল ইংরেজি শিরোনাম: Muslim leaders condemn anti-Muslim rhetoric after deadly Milwaukee mosque shooting",
+              "d_en": "Leaders from the local Muslim community joined the Council on American-Islamic Relations (CAIR) at a press conference to condemn language they said was contributing to anti-Muslim sentiment and violence.",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: Leaders from the local Muslim community joined the Council on American-Islamic Relations (CAIR) at a press conference to condemn language they said was contributing to anti-Muslim sentiment and violence.",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T05:25:00Z",
+              "date": "2026-12-14"
             }
           ]
         },
@@ -1450,6 +1606,18 @@
               "language": "bn",
               "publishedAt": "2026-12-14T05:33:32Z",
               "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/worldbiz/asia/south-korea-launch-free-home-grown-ai-service-taking-foreign-rivals-1632651",
+              "en": "South Korea to launch free home-grown AI service taking on foreign rivals",
+              "bn": "মূল ইংরেজি শিরোনাম: South Korea to launch free home-grown AI service taking on foreign rivals",
+              "d_en": "The science ministry rolled out the initial services, dubbed \"AI for All\", at an event in Seoul, alongside telecoms companies SK Telecom and KT, and technology company Kakao, all using domestically developed AI models",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: The science ministry rolled out the initial services, dubbed \"AI for All\", at an event in Seoul, alongside telecoms companies SK Telecom and KT, and technology company Kakao, all using domestically developed AI models",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T07:35:00Z",
+              "date": "2026-12-14"
             }
           ]
         },
@@ -1468,6 +1636,42 @@
               "feed": "rss",
               "language": "en",
               "publishedAt": "2026-12-14T05:17:58Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/crime/unidentified-assailants-open-fire-ctg-6-mp-giasuddin-quaders-raozan-home-1632596",
+              "en": "Unidentified assailants open fire on Ctg-6 MP Gias Uddin Quader&#039;s Raozan home",
+              "bn": "মূল ইংরেজি শিরোনাম: Unidentified assailants open fire on Ctg-6 MP Gias Uddin Quader&#039;s Raozan home",
+              "d_en": "Police say six to seven rounds were fired in the pre-dawn attack, while six shotgun cartridge shells were recovered from the scene.",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: Police say six to seven rounds were fired in the pre-dawn attack, while six shotgun cartridge shells were recovered from the scene.",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T06:55:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/worldbiz/europe/swedish-muslim-groups-accuse-government-institutionalising-islamophobia-1632601",
+              "en": "Swedish Muslim groups accuse government of institutionalising Islamophobia",
+              "bn": "মূল ইংরেজি শিরোনাম: Swedish Muslim groups accuse government of institutionalising Islamophobia",
+              "d_en": "The allegations were made by the Swedish Muslims in Cooperation Network in a shadow report submitted to the UN Committee on the Elimination of Racial Discrimination (CERD)",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: The allegations were made by the Swedish Muslims in Cooperation Network in a shadow report submitted to the UN Committee on the Elimination of Racial Discrimination (CERD)",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T06:55:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/worldbiz/usa/trump-tells-saudi-defence-minister-he-unhappy-houthi-attacks-kingdom-1632591",
+              "en": "Trump tells Saudi defence minister he is unhappy with Houthi attacks on kingdom",
+              "bn": "মূল ইংরেজি শিরোনাম: Trump tells Saudi defence minister he is unhappy with Houthi attacks on kingdom",
+              "d_en": "The meeting on December 13 was attended by US Secretary of State Marco Rubio, Defence Secretary Pete Hegseth, White House Chief of Staff Stephen Miller and US Special Envoy Steve Witkoff",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: The meeting on December 13 was attended by US Secretary of State Marco Rubio, Defence Secretary Pete Hegseth, White House Chief of Staff Stephen Miller and US Special Envoy Steve Witkoff",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T06:15:00Z",
               "date": "2026-12-14"
             }
           ]
@@ -5436,7 +5640,7 @@
     {
       "date": "2026-12",
       "source": "researched-archive",
-      "updatedAt": "2026-12-14T07:42:21Z",
+      "updatedAt": "2026-12-14T07:44:24Z",
       "title_en": "December 2026 — Monthly Affairs",
       "title_bn": "মাসিক কারেন্ট অ্যাফেয়ার্স — ডিসেম্বর ২০২৬",
       "top": [
@@ -6624,6 +6828,18 @@
               "language": "en",
               "publishedAt": "2026-12-14T05:33:36Z",
               "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/rain-likely-barishal-chattogram-sylhet-divisions-1632556",
+              "en": "Rain likely in Barishal, Chattogram, Sylhet divisions",
+              "bn": "মূল ইংরেজি শিরোনাম: Rain likely in Barishal, Chattogram, Sylhet divisions",
+              "d_en": "Weather may remain mainly dry with temporary partly cloudy sky elsewhere over the country.",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: Weather may remain mainly dry with temporary partly cloudy sky elsewhere over the country.",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T05:40:00Z",
+              "date": "2026-12-14"
             }
           ]
         },
@@ -6661,6 +6877,54 @@
               "feed": "rss",
               "language": "bn",
               "publishedAt": "2026-12-14T06:57:09Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/world/meta-faces-fifth-service-disruption-year-facebook-instagram-whatsapp-go-down-1632641",
+              "en": "Meta faces fifth service disruption this year as Facebook, Instagram, WhatsApp go down",
+              "bn": "মূল ইংরেজি শিরোনাম: Meta faces fifth service disruption this year as Facebook, Instagram, WhatsApp go down",
+              "d_en": "Today&#039;s outage also affected Meta&#039;s business tools and AI agent Muse, according to Reuters",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: Today&#039;s outage also affected Meta&#039;s business tools and AI agent Muse, according to Reuters",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T07:30:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/foreign-policy/pm-proposes-raising-bangladesh-maldives-trade-50m-five-years-1632626",
+              "en": "PM proposes raising Bangladesh-Maldives trade to $50m in five years",
+              "bn": "মূল ইংরেজি শিরোনাম: PM proposes raising Bangladesh-Maldives trade to $50m in five years",
+              "d_en": "Tarique Rahman seeks better jobs, working conditions, welfare for Bangladeshis in Maldives.",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: Tarique Rahman seeks better jobs, working conditions, welfare for Bangladeshis in Maldives.",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T07:25:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/explainer/lula-seeks-strengthen-brazils-global-position-amid-tensions-us-1632621",
+              "en": "Lula seeks to strengthen Brazil&#039;s global position amid tensions with US",
+              "bn": "মূল ইংরেজি শিরোনাম: Lula seeks to strengthen Brazil&#039;s global position amid tensions with US",
+              "d_en": "Lula’s planned meetings with Chinese President Xi Jinping and the leaders of Canada and Mexico highlight Brazil’s efforts to diversify its economic partnerships as US trade measures and geopolitical disagreements complicate relations with Washington",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: Lula’s planned meetings with Chinese President Xi Jinping and the leaders of Canada and Mexico highlight Brazil’s efforts to diversify its economic partnerships as US trade measures and geopolitical disagreements complicate relations with Washington",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T07:15:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/world/south-asia/indias-banks-face-rising-cyber-risks-fraud-losses-mount-despite-fewer-cases-1632561",
+              "en": "India&#039;s banks face rising cyber risks as fraud losses mount despite fewer cases",
+              "bn": "মূল ইংরেজি শিরোনাম: India&#039;s banks face rising cyber risks as fraud losses mount despite fewer cases",
+              "d_en": "Bank customers are also questioning the resilience of financial institutions amid reports of cyber threats and scams around the world",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: Bank customers are also questioning the resilience of financial institutions amid reports of cyber threats and scams around the world",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T05:50:00Z",
               "date": "2026-12-14"
             }
           ]
@@ -6717,6 +6981,102 @@
               "language": "bn",
               "publishedAt": "2026-12-14T04:51:54Z",
               "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/ex-mp-shajahan-omar-shown-arrested-july-uprising-attempted-murder-case-1632636",
+              "en": "Ex-MP Shajahan Omar shown arrested in July Uprising attempted murder case",
+              "bn": "মূল ইংরেজি শিরোনাম: Ex-MP Shajahan Omar shown arrested in July Uprising attempted murder case",
+              "d_en": "Shahjahan Omar was arrested from Rajapur in Jhalakathi on 21 November 2024.",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: Shahjahan Omar was arrested from Rajapur in Jhalakathi on 21 November 2024.",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T07:30:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/explainer/what-we-know-about-serbias-deadly-explosives-factory-blast-and-its-arms-industry-1632631",
+              "en": "What we know about Serbia&#039;s deadly explosives factory blast and its arms industry",
+              "bn": "মূল ইংরেজি শিরোনাম: What we know about Serbia&#039;s deadly explosives factory blast and its arms industry",
+              "d_en": "The blasts occurred early on Saturday at the factory, located about 30 km (18 miles) south-west of Belgrade. Fires triggered by the explosions had still not been fully contained by midday on Sunday",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: The blasts occurred early on Saturday at the factory, located about 30 km (18 miles) south-west of Belgrade. Fires triggered by the explosions had still not been fully contained by midday on Sunday",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T07:25:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/explainer/what-know-about-trumps-g20-summit-its-agenda-and-controversies-1632611",
+              "en": "What to know about Trump&#039;s G20 summit, its agenda and the controversies",
+              "bn": "মূল ইংরেজি শিরোনাম: What to know about Trump&#039;s G20 summit, its agenda and the controversies",
+              "d_en": "The gathering, which begins on Monday at the Trump National Doral Miami resort, comes amid controversy over the exclusion of South Africa, a founding G20 member, as well as Ukraine and several international organisations",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: The gathering, which begins on Monday at the Trump National Doral Miami resort, comes amid controversy over the exclusion of South Africa, a founding G20 member, as well as Ukraine and several international organisations",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T07:05:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/selina-parvin-voice-bengali-literature-silenced-1971-1632476",
+              "en": "Selina Parvin: A voice for Bengali literature, silenced in 1971",
+              "bn": "মূল ইংরেজি শিরোনাম: Selina Parvin: A voice for Bengali literature, silenced in 1971",
+              "d_en": "Through her literary magazine &#039;Shilalipi&#039;, she created a platform for Bengali writers and intellectuals at a time when independent thought and cultural expression were increasingly under threat.",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: Through her literary magazine &#039;Shilalipi&#039;, she created a platform for Bengali writers and intellectuals at a time when independent thought and cultural expression were increasingly under threat.",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T07:00:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/re-admission-fees-banned-public-private-educational-institutions-what-do-guidelines-say",
+              "en": "Re-admission fees banned at public, private edu institutions: What do the guidelines say?",
+              "bn": "মূল ইংরেজি শিরোনাম: Re-admission fees banned at public, private edu institutions: What do the guidelines say?",
+              "d_en": "The policy explicitly states that no re-admission fee may be collected from existing students under any circumstances.",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: The policy explicitly states that no re-admission fee may be collected from existing students under any circumstances.",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T06:20:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/voices-they-silenced-remembering-martyred-journalists-intellectuals-day-1632466",
+              "en": "The voices collaborators silenced: Remembering the martyred journalists on Intellectuals Day",
+              "bn": "মূল ইংরেজি শিরোনাম: The voices collaborators silenced: Remembering the martyred journalists on Intellectuals Day",
+              "d_en": "According to Banglapedia, an estimated 1,111 intellectuals were killed during the war, including 13 journalists.",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: According to Banglapedia, an estimated 1,111 intellectuals were killed during the war, including 13 journalists.",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T06:00:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/worldbiz/europe/russia-intensify-ukraine-attacks-and-hybrid-warfare-2027-uk-military-chief-warn",
+              "en": "Russia to intensify Ukraine attacks and hybrid warfare in 2027, UK military chief to warn",
+              "bn": "মূল ইংরেজি শিরোনাম: Russia to intensify Ukraine attacks and hybrid warfare in 2027, UK military chief to warn",
+              "d_en": "The assessment, which Britain has declassified, comes from the Joint Intelligence Committee, representing the collective view of all its intelligence agencies",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: The assessment, which Britain has declassified, comes from the Joint Intelligence Committee, representing the collective view of all its intelligence agencies",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T05:35:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/worldbiz/usa/muslim-leaders-condemn-anti-muslim-rhetoric-after-deadly-milwaukee-mosque-shooting",
+              "en": "Muslim leaders condemn anti-Muslim rhetoric after deadly Milwaukee mosque shooting",
+              "bn": "মূল ইংরেজি শিরোনাম: Muslim leaders condemn anti-Muslim rhetoric after deadly Milwaukee mosque shooting",
+              "d_en": "Leaders from the local Muslim community joined the Council on American-Islamic Relations (CAIR) at a press conference to condemn language they said was contributing to anti-Muslim sentiment and violence.",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: Leaders from the local Muslim community joined the Council on American-Islamic Relations (CAIR) at a press conference to condemn language they said was contributing to anti-Muslim sentiment and violence.",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T05:25:00Z",
+              "date": "2026-12-14"
             }
           ]
         },
@@ -6736,6 +7096,18 @@
               "language": "bn",
               "publishedAt": "2026-12-14T05:33:32Z",
               "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/worldbiz/asia/south-korea-launch-free-home-grown-ai-service-taking-foreign-rivals-1632651",
+              "en": "South Korea to launch free home-grown AI service taking on foreign rivals",
+              "bn": "মূল ইংরেজি শিরোনাম: South Korea to launch free home-grown AI service taking on foreign rivals",
+              "d_en": "The science ministry rolled out the initial services, dubbed \"AI for All\", at an event in Seoul, alongside telecoms companies SK Telecom and KT, and technology company Kakao, all using domestically developed AI models",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: The science ministry rolled out the initial services, dubbed \"AI for All\", at an event in Seoul, alongside telecoms companies SK Telecom and KT, and technology company Kakao, all using domestically developed AI models",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T07:35:00Z",
+              "date": "2026-12-14"
             }
           ]
         },
@@ -6754,6 +7126,42 @@
               "feed": "rss",
               "language": "en",
               "publishedAt": "2026-12-14T05:17:58Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/crime/unidentified-assailants-open-fire-ctg-6-mp-giasuddin-quaders-raozan-home-1632596",
+              "en": "Unidentified assailants open fire on Ctg-6 MP Gias Uddin Quader&#039;s Raozan home",
+              "bn": "মূল ইংরেজি শিরোনাম: Unidentified assailants open fire on Ctg-6 MP Gias Uddin Quader&#039;s Raozan home",
+              "d_en": "Police say six to seven rounds were fired in the pre-dawn attack, while six shotgun cartridge shells were recovered from the scene.",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: Police say six to seven rounds were fired in the pre-dawn attack, while six shotgun cartridge shells were recovered from the scene.",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T06:55:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/worldbiz/europe/swedish-muslim-groups-accuse-government-institutionalising-islamophobia-1632601",
+              "en": "Swedish Muslim groups accuse government of institutionalising Islamophobia",
+              "bn": "মূল ইংরেজি শিরোনাম: Swedish Muslim groups accuse government of institutionalising Islamophobia",
+              "d_en": "The allegations were made by the Swedish Muslims in Cooperation Network in a shadow report submitted to the UN Committee on the Elimination of Racial Discrimination (CERD)",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: The allegations were made by the Swedish Muslims in Cooperation Network in a shadow report submitted to the UN Committee on the Elimination of Racial Discrimination (CERD)",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T06:55:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/worldbiz/usa/trump-tells-saudi-defence-minister-he-unhappy-houthi-attacks-kingdom-1632591",
+              "en": "Trump tells Saudi defence minister he is unhappy with Houthi attacks on kingdom",
+              "bn": "মূল ইংরেজি শিরোনাম: Trump tells Saudi defence minister he is unhappy with Houthi attacks on kingdom",
+              "d_en": "The meeting on December 13 was attended by US Secretary of State Marco Rubio, Defence Secretary Pete Hegseth, White House Chief of Staff Stephen Miller and US Special Envoy Steve Witkoff",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: The meeting on December 13 was attended by US Secretary of State Marco Rubio, Defence Secretary Pete Hegseth, White House Chief of Staff Stephen Miller and US Special Envoy Steve Witkoff",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T06:15:00Z",
               "date": "2026-12-14"
             }
           ]
@@ -7311,7 +7719,7 @@
     {
       "date": "2026",
       "source": "researched-archive",
-      "updatedAt": "2026-12-14T07:42:21Z",
+      "updatedAt": "2026-12-14T07:44:24Z",
       "title_en": "Yearly Current Affairs — 2026",
       "title_bn": "বার্ষিক কারেন্ট অ্যাফেয়ার্স — ২০২৬",
       "top": [
@@ -8743,6 +9151,18 @@
               "language": "en",
               "publishedAt": "2026-12-14T05:33:36Z",
               "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/rain-likely-barishal-chattogram-sylhet-divisions-1632556",
+              "en": "Rain likely in Barishal, Chattogram, Sylhet divisions",
+              "bn": "মূল ইংরেজি শিরোনাম: Rain likely in Barishal, Chattogram, Sylhet divisions",
+              "d_en": "Weather may remain mainly dry with temporary partly cloudy sky elsewhere over the country.",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: Weather may remain mainly dry with temporary partly cloudy sky elsewhere over the country.",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T05:40:00Z",
+              "date": "2026-12-14"
             }
           ]
         },
@@ -8780,6 +9200,54 @@
               "feed": "rss",
               "language": "bn",
               "publishedAt": "2026-12-14T06:57:09Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/world/meta-faces-fifth-service-disruption-year-facebook-instagram-whatsapp-go-down-1632641",
+              "en": "Meta faces fifth service disruption this year as Facebook, Instagram, WhatsApp go down",
+              "bn": "মূল ইংরেজি শিরোনাম: Meta faces fifth service disruption this year as Facebook, Instagram, WhatsApp go down",
+              "d_en": "Today&#039;s outage also affected Meta&#039;s business tools and AI agent Muse, according to Reuters",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: Today&#039;s outage also affected Meta&#039;s business tools and AI agent Muse, according to Reuters",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T07:30:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/foreign-policy/pm-proposes-raising-bangladesh-maldives-trade-50m-five-years-1632626",
+              "en": "PM proposes raising Bangladesh-Maldives trade to $50m in five years",
+              "bn": "মূল ইংরেজি শিরোনাম: PM proposes raising Bangladesh-Maldives trade to $50m in five years",
+              "d_en": "Tarique Rahman seeks better jobs, working conditions, welfare for Bangladeshis in Maldives.",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: Tarique Rahman seeks better jobs, working conditions, welfare for Bangladeshis in Maldives.",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T07:25:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/explainer/lula-seeks-strengthen-brazils-global-position-amid-tensions-us-1632621",
+              "en": "Lula seeks to strengthen Brazil&#039;s global position amid tensions with US",
+              "bn": "মূল ইংরেজি শিরোনাম: Lula seeks to strengthen Brazil&#039;s global position amid tensions with US",
+              "d_en": "Lula’s planned meetings with Chinese President Xi Jinping and the leaders of Canada and Mexico highlight Brazil’s efforts to diversify its economic partnerships as US trade measures and geopolitical disagreements complicate relations with Washington",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: Lula’s planned meetings with Chinese President Xi Jinping and the leaders of Canada and Mexico highlight Brazil’s efforts to diversify its economic partnerships as US trade measures and geopolitical disagreements complicate relations with Washington",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T07:15:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/world/south-asia/indias-banks-face-rising-cyber-risks-fraud-losses-mount-despite-fewer-cases-1632561",
+              "en": "India&#039;s banks face rising cyber risks as fraud losses mount despite fewer cases",
+              "bn": "মূল ইংরেজি শিরোনাম: India&#039;s banks face rising cyber risks as fraud losses mount despite fewer cases",
+              "d_en": "Bank customers are also questioning the resilience of financial institutions amid reports of cyber threats and scams around the world",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: Bank customers are also questioning the resilience of financial institutions amid reports of cyber threats and scams around the world",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T05:50:00Z",
               "date": "2026-12-14"
             }
           ]
@@ -8836,6 +9304,102 @@
               "language": "bn",
               "publishedAt": "2026-12-14T04:51:54Z",
               "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/ex-mp-shajahan-omar-shown-arrested-july-uprising-attempted-murder-case-1632636",
+              "en": "Ex-MP Shajahan Omar shown arrested in July Uprising attempted murder case",
+              "bn": "মূল ইংরেজি শিরোনাম: Ex-MP Shajahan Omar shown arrested in July Uprising attempted murder case",
+              "d_en": "Shahjahan Omar was arrested from Rajapur in Jhalakathi on 21 November 2024.",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: Shahjahan Omar was arrested from Rajapur in Jhalakathi on 21 November 2024.",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T07:30:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/explainer/what-we-know-about-serbias-deadly-explosives-factory-blast-and-its-arms-industry-1632631",
+              "en": "What we know about Serbia&#039;s deadly explosives factory blast and its arms industry",
+              "bn": "মূল ইংরেজি শিরোনাম: What we know about Serbia&#039;s deadly explosives factory blast and its arms industry",
+              "d_en": "The blasts occurred early on Saturday at the factory, located about 30 km (18 miles) south-west of Belgrade. Fires triggered by the explosions had still not been fully contained by midday on Sunday",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: The blasts occurred early on Saturday at the factory, located about 30 km (18 miles) south-west of Belgrade. Fires triggered by the explosions had still not been fully contained by midday on Sunday",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T07:25:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/explainer/what-know-about-trumps-g20-summit-its-agenda-and-controversies-1632611",
+              "en": "What to know about Trump&#039;s G20 summit, its agenda and the controversies",
+              "bn": "মূল ইংরেজি শিরোনাম: What to know about Trump&#039;s G20 summit, its agenda and the controversies",
+              "d_en": "The gathering, which begins on Monday at the Trump National Doral Miami resort, comes amid controversy over the exclusion of South Africa, a founding G20 member, as well as Ukraine and several international organisations",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: The gathering, which begins on Monday at the Trump National Doral Miami resort, comes amid controversy over the exclusion of South Africa, a founding G20 member, as well as Ukraine and several international organisations",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T07:05:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/selina-parvin-voice-bengali-literature-silenced-1971-1632476",
+              "en": "Selina Parvin: A voice for Bengali literature, silenced in 1971",
+              "bn": "মূল ইংরেজি শিরোনাম: Selina Parvin: A voice for Bengali literature, silenced in 1971",
+              "d_en": "Through her literary magazine &#039;Shilalipi&#039;, she created a platform for Bengali writers and intellectuals at a time when independent thought and cultural expression were increasingly under threat.",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: Through her literary magazine &#039;Shilalipi&#039;, she created a platform for Bengali writers and intellectuals at a time when independent thought and cultural expression were increasingly under threat.",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T07:00:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/re-admission-fees-banned-public-private-educational-institutions-what-do-guidelines-say",
+              "en": "Re-admission fees banned at public, private edu institutions: What do the guidelines say?",
+              "bn": "মূল ইংরেজি শিরোনাম: Re-admission fees banned at public, private edu institutions: What do the guidelines say?",
+              "d_en": "The policy explicitly states that no re-admission fee may be collected from existing students under any circumstances.",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: The policy explicitly states that no re-admission fee may be collected from existing students under any circumstances.",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T06:20:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/voices-they-silenced-remembering-martyred-journalists-intellectuals-day-1632466",
+              "en": "The voices collaborators silenced: Remembering the martyred journalists on Intellectuals Day",
+              "bn": "মূল ইংরেজি শিরোনাম: The voices collaborators silenced: Remembering the martyred journalists on Intellectuals Day",
+              "d_en": "According to Banglapedia, an estimated 1,111 intellectuals were killed during the war, including 13 journalists.",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: According to Banglapedia, an estimated 1,111 intellectuals were killed during the war, including 13 journalists.",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T06:00:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/worldbiz/europe/russia-intensify-ukraine-attacks-and-hybrid-warfare-2027-uk-military-chief-warn",
+              "en": "Russia to intensify Ukraine attacks and hybrid warfare in 2027, UK military chief to warn",
+              "bn": "মূল ইংরেজি শিরোনাম: Russia to intensify Ukraine attacks and hybrid warfare in 2027, UK military chief to warn",
+              "d_en": "The assessment, which Britain has declassified, comes from the Joint Intelligence Committee, representing the collective view of all its intelligence agencies",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: The assessment, which Britain has declassified, comes from the Joint Intelligence Committee, representing the collective view of all its intelligence agencies",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T05:35:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/worldbiz/usa/muslim-leaders-condemn-anti-muslim-rhetoric-after-deadly-milwaukee-mosque-shooting",
+              "en": "Muslim leaders condemn anti-Muslim rhetoric after deadly Milwaukee mosque shooting",
+              "bn": "মূল ইংরেজি শিরোনাম: Muslim leaders condemn anti-Muslim rhetoric after deadly Milwaukee mosque shooting",
+              "d_en": "Leaders from the local Muslim community joined the Council on American-Islamic Relations (CAIR) at a press conference to condemn language they said was contributing to anti-Muslim sentiment and violence.",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: Leaders from the local Muslim community joined the Council on American-Islamic Relations (CAIR) at a press conference to condemn language they said was contributing to anti-Muslim sentiment and violence.",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T05:25:00Z",
+              "date": "2026-12-14"
             }
           ]
         },
@@ -8855,6 +9419,18 @@
               "language": "bn",
               "publishedAt": "2026-12-14T05:33:32Z",
               "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/worldbiz/asia/south-korea-launch-free-home-grown-ai-service-taking-foreign-rivals-1632651",
+              "en": "South Korea to launch free home-grown AI service taking on foreign rivals",
+              "bn": "মূল ইংরেজি শিরোনাম: South Korea to launch free home-grown AI service taking on foreign rivals",
+              "d_en": "The science ministry rolled out the initial services, dubbed \"AI for All\", at an event in Seoul, alongside telecoms companies SK Telecom and KT, and technology company Kakao, all using domestically developed AI models",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: The science ministry rolled out the initial services, dubbed \"AI for All\", at an event in Seoul, alongside telecoms companies SK Telecom and KT, and technology company Kakao, all using domestically developed AI models",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T07:35:00Z",
+              "date": "2026-12-14"
             }
           ]
         },
@@ -8873,6 +9449,42 @@
               "feed": "rss",
               "language": "en",
               "publishedAt": "2026-12-14T05:17:58Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/crime/unidentified-assailants-open-fire-ctg-6-mp-giasuddin-quaders-raozan-home-1632596",
+              "en": "Unidentified assailants open fire on Ctg-6 MP Gias Uddin Quader&#039;s Raozan home",
+              "bn": "মূল ইংরেজি শিরোনাম: Unidentified assailants open fire on Ctg-6 MP Gias Uddin Quader&#039;s Raozan home",
+              "d_en": "Police say six to seven rounds were fired in the pre-dawn attack, while six shotgun cartridge shells were recovered from the scene.",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: Police say six to seven rounds were fired in the pre-dawn attack, while six shotgun cartridge shells were recovered from the scene.",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T06:55:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/worldbiz/europe/swedish-muslim-groups-accuse-government-institutionalising-islamophobia-1632601",
+              "en": "Swedish Muslim groups accuse government of institutionalising Islamophobia",
+              "bn": "মূল ইংরেজি শিরোনাম: Swedish Muslim groups accuse government of institutionalising Islamophobia",
+              "d_en": "The allegations were made by the Swedish Muslims in Cooperation Network in a shadow report submitted to the UN Committee on the Elimination of Racial Discrimination (CERD)",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: The allegations were made by the Swedish Muslims in Cooperation Network in a shadow report submitted to the UN Committee on the Elimination of Racial Discrimination (CERD)",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T06:55:00Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/worldbiz/usa/trump-tells-saudi-defence-minister-he-unhappy-houthi-attacks-kingdom-1632591",
+              "en": "Trump tells Saudi defence minister he is unhappy with Houthi attacks on kingdom",
+              "bn": "মূল ইংরেজি শিরোনাম: Trump tells Saudi defence minister he is unhappy with Houthi attacks on kingdom",
+              "d_en": "The meeting on December 13 was attended by US Secretary of State Marco Rubio, Defence Secretary Pete Hegseth, White House Chief of Staff Stephen Miller and US Special Envoy Steve Witkoff",
+              "d_bn": "ইংরেজি সূত্রের মূল বিবরণ: The meeting on December 13 was attended by US Secretary of State Marco Rubio, Defence Secretary Pete Hegseth, White House Chief of Staff Stephen Miller and US Special Envoy Steve Witkoff",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-14T06:15:00Z",
               "date": "2026-12-14"
             }
           ]
@@ -10955,7 +11567,7 @@
   "digest": [
     {
       "date": "2026-12-14",
-      "updatedAt": "2026-12-14T07:42:21Z",
+      "updatedAt": "2026-12-14T07:44:24Z",
       "title_en": "Newspaper digest — 14 December 2026",
       "title_bn": "সংবাদপত্রের সারসংক্ষেপ — ১৪ ডিসেম্বর ২০২৬",
       "topics": [
@@ -12115,6 +12727,193 @@
           "url": "https://www.prothomalo.com/fun/oj3jer3r8a",
           "date": "2026-12-14",
           "publishedAt": "2026-12-14T07:30:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "sci",
+          "title_en": "South Korea to launch free home-grown AI service taking on foreign rivals",
+          "title_bn": "মূল ইংরেজি শিরোনাম: South Korea to launch free home-grown AI service taking on foreign rivals",
+          "sum_bn": "ইংরেজি সূত্রের মূল বিবরণ: The science ministry rolled out the initial services, dubbed \"AI for All\", at an event in Seoul, alongside telecoms companies SK Telecom and KT, and technology company Kakao, all using domestically developed AI models",
+          "src": "The Business Standard",
+          "url": "https://www.tbsnews.net/worldbiz/asia/south-korea-launch-free-home-grown-ai-service-taking-foreign-rivals-1632651",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T07:35:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "eco",
+          "title_en": "Meta faces fifth service disruption this year as Facebook, Instagram, WhatsApp go down",
+          "title_bn": "মূল ইংরেজি শিরোনাম: Meta faces fifth service disruption this year as Facebook, Instagram, WhatsApp go down",
+          "sum_bn": "ইংরেজি সূত্রের মূল বিবরণ: Today&#039;s outage also affected Meta&#039;s business tools and AI agent Muse, according to Reuters",
+          "src": "The Business Standard",
+          "url": "https://www.tbsnews.net/world/meta-faces-fifth-service-disruption-year-facebook-instagram-whatsapp-go-down-1632641",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T07:30:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "intl",
+          "title_en": "Ex-MP Shajahan Omar shown arrested in July Uprising attempted murder case",
+          "title_bn": "মূল ইংরেজি শিরোনাম: Ex-MP Shajahan Omar shown arrested in July Uprising attempted murder case",
+          "sum_bn": "ইংরেজি সূত্রের মূল বিবরণ: Shahjahan Omar was arrested from Rajapur in Jhalakathi on 21 November 2024.",
+          "src": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/ex-mp-shajahan-omar-shown-arrested-july-uprising-attempted-murder-case-1632636",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T07:30:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "intl",
+          "title_en": "What we know about Serbia&#039;s deadly explosives factory blast and its arms industry",
+          "title_bn": "মূল ইংরেজি শিরোনাম: What we know about Serbia&#039;s deadly explosives factory blast and its arms industry",
+          "sum_bn": "ইংরেজি সূত্রের মূল বিবরণ: The blasts occurred early on Saturday at the factory, located about 30 km (18 miles) south-west of Belgrade. Fires triggered by the explosions had still not been fully contained by midday on Sunday",
+          "src": "The Business Standard",
+          "url": "https://www.tbsnews.net/explainer/what-we-know-about-serbias-deadly-explosives-factory-blast-and-its-arms-industry-1632631",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T07:25:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "eco",
+          "title_en": "PM proposes raising Bangladesh-Maldives trade to $50m in five years",
+          "title_bn": "মূল ইংরেজি শিরোনাম: PM proposes raising Bangladesh-Maldives trade to $50m in five years",
+          "sum_bn": "ইংরেজি সূত্রের মূল বিবরণ: Tarique Rahman seeks better jobs, working conditions, welfare for Bangladeshis in Maldives.",
+          "src": "The Business Standard",
+          "url": "https://www.tbsnews.net/foreign-policy/pm-proposes-raising-bangladesh-maldives-trade-50m-five-years-1632626",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T07:25:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "eco",
+          "title_en": "Lula seeks to strengthen Brazil&#039;s global position amid tensions with US",
+          "title_bn": "মূল ইংরেজি শিরোনাম: Lula seeks to strengthen Brazil&#039;s global position amid tensions with US",
+          "sum_bn": "ইংরেজি সূত্রের মূল বিবরণ: Lula’s planned meetings with Chinese President Xi Jinping and the leaders of Canada and Mexico highlight Brazil’s efforts to diversify its economic partnerships as US trade measures and geopolitical disagreements complicate relations with Washington",
+          "src": "The Business Standard",
+          "url": "https://www.tbsnews.net/explainer/lula-seeks-strengthen-brazils-global-position-amid-tensions-us-1632621",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T07:15:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "intl",
+          "title_en": "What to know about Trump&#039;s G20 summit, its agenda and the controversies",
+          "title_bn": "মূল ইংরেজি শিরোনাম: What to know about Trump&#039;s G20 summit, its agenda and the controversies",
+          "sum_bn": "ইংরেজি সূত্রের মূল বিবরণ: The gathering, which begins on Monday at the Trump National Doral Miami resort, comes amid controversy over the exclusion of South Africa, a founding G20 member, as well as Ukraine and several international organisations",
+          "src": "The Business Standard",
+          "url": "https://www.tbsnews.net/explainer/what-know-about-trumps-g20-summit-its-agenda-and-controversies-1632611",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T07:05:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "intl",
+          "title_en": "Selina Parvin: A voice for Bengali literature, silenced in 1971",
+          "title_bn": "মূল ইংরেজি শিরোনাম: Selina Parvin: A voice for Bengali literature, silenced in 1971",
+          "sum_bn": "ইংরেজি সূত্রের মূল বিবরণ: Through her literary magazine &#039;Shilalipi&#039;, she created a platform for Bengali writers and intellectuals at a time when independent thought and cultural expression were increasingly under threat.",
+          "src": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/selina-parvin-voice-bengali-literature-silenced-1971-1632476",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T07:00:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "pol",
+          "title_en": "Unidentified assailants open fire on Ctg-6 MP Gias Uddin Quader&#039;s Raozan home",
+          "title_bn": "মূল ইংরেজি শিরোনাম: Unidentified assailants open fire on Ctg-6 MP Gias Uddin Quader&#039;s Raozan home",
+          "sum_bn": "ইংরেজি সূত্রের মূল বিবরণ: Police say six to seven rounds were fired in the pre-dawn attack, while six shotgun cartridge shells were recovered from the scene.",
+          "src": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/crime/unidentified-assailants-open-fire-ctg-6-mp-giasuddin-quaders-raozan-home-1632596",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T06:55:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "pol",
+          "title_en": "Swedish Muslim groups accuse government of institutionalising Islamophobia",
+          "title_bn": "মূল ইংরেজি শিরোনাম: Swedish Muslim groups accuse government of institutionalising Islamophobia",
+          "sum_bn": "ইংরেজি সূত্রের মূল বিবরণ: The allegations were made by the Swedish Muslims in Cooperation Network in a shadow report submitted to the UN Committee on the Elimination of Racial Discrimination (CERD)",
+          "src": "The Business Standard",
+          "url": "https://www.tbsnews.net/worldbiz/europe/swedish-muslim-groups-accuse-government-institutionalising-islamophobia-1632601",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T06:55:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "intl",
+          "title_en": "Re-admission fees banned at public, private edu institutions: What do the guidelines say?",
+          "title_bn": "মূল ইংরেজি শিরোনাম: Re-admission fees banned at public, private edu institutions: What do the guidelines say?",
+          "sum_bn": "ইংরেজি সূত্রের মূল বিবরণ: The policy explicitly states that no re-admission fee may be collected from existing students under any circumstances.",
+          "src": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/re-admission-fees-banned-public-private-educational-institutions-what-do-guidelines-say",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T06:20:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "pol",
+          "title_en": "Trump tells Saudi defence minister he is unhappy with Houthi attacks on kingdom",
+          "title_bn": "মূল ইংরেজি শিরোনাম: Trump tells Saudi defence minister he is unhappy with Houthi attacks on kingdom",
+          "sum_bn": "ইংরেজি সূত্রের মূল বিবরণ: The meeting on December 13 was attended by US Secretary of State Marco Rubio, Defence Secretary Pete Hegseth, White House Chief of Staff Stephen Miller and US Special Envoy Steve Witkoff",
+          "src": "The Business Standard",
+          "url": "https://www.tbsnews.net/worldbiz/usa/trump-tells-saudi-defence-minister-he-unhappy-houthi-attacks-kingdom-1632591",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T06:15:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "intl",
+          "title_en": "The voices collaborators silenced: Remembering the martyred journalists on Intellectuals Day",
+          "title_bn": "মূল ইংরেজি শিরোনাম: The voices collaborators silenced: Remembering the martyred journalists on Intellectuals Day",
+          "sum_bn": "ইংরেজি সূত্রের মূল বিবরণ: According to Banglapedia, an estimated 1,111 intellectuals were killed during the war, including 13 journalists.",
+          "src": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/voices-they-silenced-remembering-martyred-journalists-intellectuals-day-1632466",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T06:00:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "eco",
+          "title_en": "India&#039;s banks face rising cyber risks as fraud losses mount despite fewer cases",
+          "title_bn": "মূল ইংরেজি শিরোনাম: India&#039;s banks face rising cyber risks as fraud losses mount despite fewer cases",
+          "sum_bn": "ইংরেজি সূত্রের মূল বিবরণ: Bank customers are also questioning the resilience of financial institutions amid reports of cyber threats and scams around the world",
+          "src": "The Business Standard",
+          "url": "https://www.tbsnews.net/world/south-asia/indias-banks-face-rising-cyber-risks-fraud-losses-mount-despite-fewer-cases-1632561",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T05:50:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "env",
+          "title_en": "Rain likely in Barishal, Chattogram, Sylhet divisions",
+          "title_bn": "মূল ইংরেজি শিরোনাম: Rain likely in Barishal, Chattogram, Sylhet divisions",
+          "sum_bn": "ইংরেজি সূত্রের মূল বিবরণ: Weather may remain mainly dry with temporary partly cloudy sky elsewhere over the country.",
+          "src": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/rain-likely-barishal-chattogram-sylhet-divisions-1632556",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T05:40:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "intl",
+          "title_en": "Russia to intensify Ukraine attacks and hybrid warfare in 2027, UK military chief to warn",
+          "title_bn": "মূল ইংরেজি শিরোনাম: Russia to intensify Ukraine attacks and hybrid warfare in 2027, UK military chief to warn",
+          "sum_bn": "ইংরেজি সূত্রের মূল বিবরণ: The assessment, which Britain has declassified, comes from the Joint Intelligence Committee, representing the collective view of all its intelligence agencies",
+          "src": "The Business Standard",
+          "url": "https://www.tbsnews.net/worldbiz/europe/russia-intensify-ukraine-attacks-and-hybrid-warfare-2027-uk-military-chief-warn",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T05:35:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "intl",
+          "title_en": "Muslim leaders condemn anti-Muslim rhetoric after deadly Milwaukee mosque shooting",
+          "title_bn": "মূল ইংরেজি শিরোনাম: Muslim leaders condemn anti-Muslim rhetoric after deadly Milwaukee mosque shooting",
+          "sum_bn": "ইংরেজি সূত্রের মূল বিবরণ: Leaders from the local Muslim community joined the Council on American-Islamic Relations (CAIR) at a press conference to condemn language they said was contributing to anti-Muslim sentiment and violence.",
+          "src": "The Business Standard",
+          "url": "https://www.tbsnews.net/worldbiz/usa/muslim-leaders-condemn-anti-muslim-rhetoric-after-deadly-milwaukee-mosque-shooting",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T05:25:00Z",
           "feed": "rss"
         }
       ],
