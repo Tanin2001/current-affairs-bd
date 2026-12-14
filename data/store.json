@@ -1,15 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T12:48:17Z",
+  "updatedAt": "2026-12-14T12:49:02Z",
   "note": "The 2026 public archive is reconstructed from Bangladesh Parliament Library e-Clipping: 356 linked headlines across 12 months and daily entries for 22 clipping dates, plus 6 researched key-date snapshots. Monthly archives use a phone-friendly selection of up to 30 linked clippings per month; this is not a full-text export of every original Claude Artifact record or every newspaper clipping. The live collector imports publisher RSS headlines and checks the official Teletalk jobs page on staggered approximately 15-minute cycles.",
   "editions": [
     {
       "date": "2026-12-14",
       "source": "researched",
-      "updatedAt": "2026-12-14T12:48:02Z",
+      "updatedAt": "2026-12-14T12:48:44Z",
       "title_en": "Daily Current Affairs — 14 December 2026",
       "title_bn": "দৈনিক কারেন্ট অ্যাফেয়ার্স — ১৪ ডিসেম্বর ২০২৬",
       "top": [
+        {
+          "en": "Original Bangla headline: ইসলামিক ফাউন্ডেশনের ১১ শূন্য পদে নিয়োগে হাইকোর্টের স্থিতাবস্থা",
+          "bn": "ইসলামিক ফাউন্ডেশনের ১১ শূন্য পদে নিয়োগে হাইকোর্টের স্থিতাবস্থা"
+        },
         {
           "en": "Original Bangla headline: সরকারি চাকরির সুযোগ, আবেদন ফি ১১২ টাকা",
           "bn": "সরকারি চাকরির সুযোগ, আবেদন ফি ১১২ টাকা"
@@ -21,10 +25,6 @@
         {
           "en": "Hasina’s ex-driver on three-day remand over crude bomb blast",
           "bn": "মূল ইংরেজি শিরোনাম: Hasina’s ex-driver on three-day remand over crude bomb blast"
-        },
-        {
-          "en": "Norway urges Bangladesh to remove barriers to merchant renewable power investment",
-          "bn": "মূল ইংরেজি শিরোনাম: Norway urges Bangladesh to remove barriers to merchant renewable power investment"
         }
       ],
       "sections": [
@@ -3206,6 +3206,18 @@
               "feed": "rss",
               "language": "bn",
               "publishedAt": "2026-12-14T12:18:06Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/law-courts/news/1190298",
+              "en": "Original Bangla headline: ইসলামিক ফাউন্ডেশনের ১১ শূন্য পদে নিয়োগে হাইকোর্টের স্থিতাবস্থা",
+              "bn": "ইসলামিক ফাউন্ডেশনের ১১ শূন্য পদে নিয়োগে হাইকোর্টের স্থিতাবস্থা",
+              "d_en": "Original Bengali-source description: ইসলামিক ফাউন্ডেশনের নিয়োগ নিয়ে নতুন করে আইনি জটিলতা তৈরি হয়েছে। দীর্ঘ প্রতীক্ষা, চাকরি পাওয়ার স্বপ্ন আর অনিশ্চয়তার মধ্যে থাকা নিয়োগ বাতিল হওয়া ব্যক্তিদের করা রিট আবেদনের পরিপ্রেক্ষিতে ১১টি শূন্য...",
+              "d_bn": "ইসলামিক ফাউন্ডেশনের নিয়োগ নিয়ে নতুন করে আইনি জটিলতা তৈরি হয়েছে। দীর্ঘ প্রতীক্ষা, চাকরি পাওয়ার স্বপ্ন আর অনিশ্চয়তার মধ্যে থাকা নিয়োগ বাতিল হওয়া ব্যক্তিদের করা রিট আবেদনের পরিপ্রেক্ষিতে ১১টি শূন্য...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T12:47:57Z",
               "date": "2026-12-14"
             }
           ]
@@ -14335,7 +14347,7 @@
     {
       "date": "2026-12",
       "source": "researched-archive",
-      "updatedAt": "2026-12-14T12:48:02Z",
+      "updatedAt": "2026-12-14T12:48:44Z",
       "title_en": "December 2026 — Monthly Affairs",
       "title_bn": "মাসিক কারেন্ট অ্যাফেয়ার্স — ডিসেম্বর ২০২৬",
       "top": [
@@ -17548,6 +17560,18 @@
               "feed": "rss",
               "language": "bn",
               "publishedAt": "2026-12-14T12:18:06Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/law-courts/news/1190298",
+              "en": "Original Bangla headline: ইসলামিক ফাউন্ডেশনের ১১ শূন্য পদে নিয়োগে হাইকোর্টের স্থিতাবস্থা",
+              "bn": "ইসলামিক ফাউন্ডেশনের ১১ শূন্য পদে নিয়োগে হাইকোর্টের স্থিতাবস্থা",
+              "d_en": "Original Bengali-source description: ইসলামিক ফাউন্ডেশনের নিয়োগ নিয়ে নতুন করে আইনি জটিলতা তৈরি হয়েছে। দীর্ঘ প্রতীক্ষা, চাকরি পাওয়ার স্বপ্ন আর অনিশ্চয়তার মধ্যে থাকা নিয়োগ বাতিল হওয়া ব্যক্তিদের করা রিট আবেদনের পরিপ্রেক্ষিতে ১১টি শূন্য...",
+              "d_bn": "ইসলামিক ফাউন্ডেশনের নিয়োগ নিয়ে নতুন করে আইনি জটিলতা তৈরি হয়েছে। দীর্ঘ প্রতীক্ষা, চাকরি পাওয়ার স্বপ্ন আর অনিশ্চয়তার মধ্যে থাকা নিয়োগ বাতিল হওয়া ব্যক্তিদের করা রিট আবেদনের পরিপ্রেক্ষিতে ১১টি শূন্য...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T12:47:57Z",
               "date": "2026-12-14"
             }
           ]
@@ -24296,7 +24320,7 @@
     {
       "date": "2026",
       "source": "researched-archive",
-      "updatedAt": "2026-12-14T12:48:02Z",
+      "updatedAt": "2026-12-14T12:48:44Z",
       "title_en": "Yearly Current Affairs — 2026",
       "title_bn": "বার্ষিক কারেন্ট অ্যাফেয়ার্স — ২০২৬",
       "top": [
@@ -27957,6 +27981,18 @@
               "feed": "rss",
               "language": "bn",
               "publishedAt": "2026-12-14T12:18:06Z",
+              "date": "2026-12-14"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/law-courts/news/1190298",
+              "en": "Original Bangla headline: ইসলামিক ফাউন্ডেশনের ১১ শূন্য পদে নিয়োগে হাইকোর্টের স্থিতাবস্থা",
+              "bn": "ইসলামিক ফাউন্ডেশনের ১১ শূন্য পদে নিয়োগে হাইকোর্টের স্থিতাবস্থা",
+              "d_en": "Original Bengali-source description: ইসলামিক ফাউন্ডেশনের নিয়োগ নিয়ে নতুন করে আইনি জটিলতা তৈরি হয়েছে। দীর্ঘ প্রতীক্ষা, চাকরি পাওয়ার স্বপ্ন আর অনিশ্চয়তার মধ্যে থাকা নিয়োগ বাতিল হওয়া ব্যক্তিদের করা রিট আবেদনের পরিপ্রেক্ষিতে ১১টি শূন্য...",
+              "d_bn": "ইসলামিক ফাউন্ডেশনের নিয়োগ নিয়ে নতুন করে আইনি জটিলতা তৈরি হয়েছে। দীর্ঘ প্রতীক্ষা, চাকরি পাওয়ার স্বপ্ন আর অনিশ্চয়তার মধ্যে থাকা নিয়োগ বাতিল হওয়া ব্যক্তিদের করা রিট আবেদনের পরিপ্রেক্ষিতে ১১টি শূন্য...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-14T12:47:57Z",
               "date": "2026-12-14"
             }
           ]
@@ -35822,7 +35858,7 @@
   "digest": [
     {
       "date": "2026-12-14",
-      "updatedAt": "2026-12-14T12:48:02Z",
+      "updatedAt": "2026-12-14T12:48:44Z",
       "title_en": "Newspaper digest — 14 December 2026",
       "title_bn": "সংবাদপত্রের সারসংক্ষেপ — ১৪ ডিসেম্বর ২০২৬",
       "topics": [
@@ -40465,6 +40501,17 @@
           "url": "https://www.tbsnews.net/bangladesh/politics/people-wont-accept-hypocrisy-rehabilitating-al-name-liberation-war-nahid-1633056",
           "date": "2026-12-14",
           "publishedAt": "2026-12-14T11:55:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: ইসলামিক ফাউন্ডেশনের ১১ শূন্য পদে নিয়োগে হাইকোর্টের স্থিতাবস্থা",
+          "title_bn": "ইসলামিক ফাউন্ডেশনের ১১ শূন্য পদে নিয়োগে হাইকোর্টের স্থিতাবস্থা",
+          "sum_bn": "ইসলামিক ফাউন্ডেশনের নিয়োগ নিয়ে নতুন করে আইনি জটিলতা তৈরি হয়েছে। দীর্ঘ প্রতীক্ষা, চাকরি পাওয়ার স্বপ্ন আর অনিশ্চয়তার মধ্যে থাকা নিয়োগ বাতিল হওয়া ব্যক্তিদের করা রিট আবেদনের পরিপ্রেক্ষিতে ১১টি শূন্য...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/law-courts/news/1190298",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T12:47:57Z",
           "feed": "rss"
         }
       ],
@@ -48105,7 +48152,7 @@
     ]
   },
   "collectorStatus": {
-    "checkedAt": "2026-12-14T12:48:17Z",
+    "checkedAt": "2026-12-14T12:49:02Z",
     "intervalMinutes": 15,
     "status": "warning",
     "feeds": [
@@ -48113,50 +48160,50 @@
         "source": "The Daily Star",
         "status": "warning",
         "items": 0,
-        "seconds": 0.2,
+        "seconds": 0.9,
         "message": "Feed responded, but no recent items could be parsed."
       },
       {
         "source": "bdnews24",
         "status": "ok",
         "items": 20,
-        "seconds": 0.3
+        "seconds": 0.1
       },
       {
         "source": "The Business Standard",
         "status": "ok",
         "items": 20,
-        "seconds": 1.0
+        "seconds": 0.0
       },
       {
         "source": "Prothom Alo",
         "status": "ok",
         "items": 65,
-        "seconds": 0.2
+        "seconds": 0.1
       },
       {
         "source": "Jago News 24",
         "status": "ok",
         "items": 80,
-        "seconds": 0.4
+        "seconds": 2.8
       },
       {
         "source": "Dhaka Tribune",
         "status": "ok",
         "items": 80,
-        "seconds": 0.4
+        "seconds": 0.3
       },
       {
         "source": "BBC World",
         "status": "ok",
         "items": 23,
-        "seconds": 0.3
+        "seconds": 0.1
       },
       {
         "source": "UN News",
         "status": "ok",
-        "items": 3,
-        "seconds": 0.1
+        "items": 4,
+        "seconds": 0.0
       }
     ],
     "feedSuccess": 7,
@@ -48165,9 +48212,9 @@
       "source": "Teletalk official live jobs list",
       "status": "ok",
       "activeJobs": 39,
-      "checkedAt": "2026-12-14T12:48:17Z"
+      "checkedAt": "2026-12-14T12:49:02Z"
     },
-    "newRssStories": 22,
+    "newRssStories": 1,
     "archiveHeadlinesAdded": 0,
     "jobsChanged": false,
     "result": "published"
