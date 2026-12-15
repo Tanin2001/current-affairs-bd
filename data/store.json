@@ -1,29 +1,29 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T06:22:29Z",
+  "updatedAt": "2026-12-15T06:30:27Z",
   "note": "The 2026 public archive is reconstructed from Bangladesh Parliament Library e-Clipping: 356 linked headlines across 12 months and daily entries for 22 clipping dates, plus 6 researched key-date snapshots. Monthly archives use a phone-friendly selection of up to 30 linked clippings per month; this is not a full-text export of every original Claude Artifact record or every newspaper clipping. The live collector imports publisher RSS headlines and checks the official Teletalk jobs page on staggered approximately 15-minute cycles.",
   "editions": [
     {
       "date": "2026-12-15",
       "source": "live-feed",
-      "updatedAt": "2026-12-15T06:17:28Z",
+      "updatedAt": "2026-12-15T06:27:27Z",
       "title_en": "Daily Current Affairs — 2026-12-15",
       "title_bn": "দৈনিক কারেন্ট অ্যাফেয়ার্স — 2026-12-15",
       "top": [
         {
-          "en": "Original Bangla headline: বিনা পারিশ্রমিকে ২১ বছর ধরে বধ্যভূমি পরিষ্কার করছেন গোলাম নবী",
-          "bn": "বিনা পারিশ্রমিকে ২১ বছর ধরে বধ্যভূমি পরিষ্কার করছেন গোলাম নবী"
+          "en": "Original Bangla headline: আওয়ামী লীগ আল-কায়েদার মতো জঙ্গি সংগঠনে পরিণত হয়েছে: রাশেদ খাঁন",
+          "bn": "আওয়ামী লীগ আল-কায়েদার মতো জঙ্গি সংগঠনে পরিণত হয়েছে: রাশেদ খাঁন"
         },
         {
-          "en": "Original Bangla headline: নিখোঁজ মিরাজ শেখকে ১৪ জানুয়ারির মধ্যে হাইকোর্টে হাজিরের নির্দেশ",
-          "bn": "নিখোঁজ মিরাজ শেখকে ১৪ জানুয়ারির মধ্যে হাইকোর্টে হাজিরের নির্দেশ"
+          "en": "Original Bangla headline: অ্যাকশনএইডের নিয়োগ বিজ্ঞপ্তি, কর্মস্থল কক্সবাজার",
+          "bn": "অ্যাকশনএইডের নিয়োগ বিজ্ঞপ্তি, কর্মস্থল কক্সবাজার"
         },
         {
-          "en": "Original Bangla headline: মালয়েশিয়ায় অভিবাসী পাচারের অভিযোগে দুইজনের বিরুদ্ধে মামলা",
-          "bn": "মালয়েশিয়ায় অভিবাসী পাচারের অভিযোগে দুইজনের বিরুদ্ধে মামলা"
+          "en": "Original Bangla headline: আদালতের সামনে সন্দহজনক ঘোরাফেরা, তরুণকে পুলিশে দিলেন জবি ছাত্রদল নেতা",
+          "bn": "আদালতের সামনে সন্দহজনক ঘোরাফেরা, তরুণকে পুলিশে দিলেন জবি ছাত্রদল নেতা"
         },
         {
-          "en": "St Martin’s pays Tk42-52 per unit for just 3-4hrs of electricity",
+          "en": "World’s 10 busiest airports in 2026: Which countries dominate the list?",
           "bn": ""
         }
       ],
@@ -1109,6 +1109,24 @@
               "det": {
                 "upd": "2026-12-15T05:35:00Z",
                 "what": "US President Donald Trump hosted world leaders at his Florida golf resort on Monday for a Group of 20 summit focused on trade, artificial intelligence and global conflicts, with Russia's war in Ukraine dominating much of the discussions. Russian President Vladimir Putin joined the gathering remotely and faced criticism from Western leaders over the war, while Trump was preparing for a fourth meeting this year with Chinese President Xi Jinping on the sidelines of the summit on Tuesday. The two-day gathering also highlighted a shift towards bilateral trade agreements, with Trump signing separate deals with Vietnam and India, although key details on tariffs remain unresolved. Meanwhile, the US president turned his own properties into the centrepiece of the diplomatic event. Putin's remote participation did not shield him from criticism by Western leaders, who called on Moscow to end its nearly five-year war in Ukraine. Trump had hoped to announce a ceasefire at the summit, but negotiations have repeatedly stalled. The US president brokered shorter ceasefires during the holiday period last week, although Ukrainian officials remain sceptical that Russia will stop attacking Ukraine's energy infrastructure. Australian Prime Minister Anthony Albanese welcomed the proposed pauses in fighting but called for a permanent solution. German Chancellor Friedrich Merz warned that Putin would find new excuses to avoid negotiations. Merz was particularly frustrated that Putin ended his video link after delivering remarks in which the Russian leader said Moscow was ready to work with Ukraine, the United States and Europe on a peace settlement. \"He does not listen; he talks, and he keeps finding new reasons to continue this war,\" Merz said. \"He is playing for time.\" Trump did not invite Ukr"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Dhaka Tribune",
+              "url": "https://www.dhakatribune.com/feature/427606/world%E2%80%99s-10-busiest-airports-in-2026-which",
+              "en": "World’s 10 busiest airports in 2026: Which countries dominate the list?",
+              "bn": "",
+              "d_en": "All 10 airports featured in last year's ranking have retained their places in the top 10, although their positions have changed Details ]]>",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-15T06:22:05Z",
+              "date": "2026-12-15",
+              "det": {
+                "upd": "2026-12-15T06:22:05Z",
+                "what": "All 10 airports featured in last year's ranking have retained their places in the top 10, although their positions have changed Details ]]>"
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "source-language-only"
@@ -2990,6 +3008,66 @@
               "feed": "rss",
               "language": "bn",
               "publishedAt": "2026-12-15T05:30:00Z",
+              "date": "2026-12-15"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/politics/news/1190483",
+              "en": "Original Bangla headline: আওয়ামী লীগ আল-কায়েদার মতো জঙ্গি সংগঠনে পরিণত হয়েছে: রাশেদ খাঁন",
+              "bn": "আওয়ামী লীগ আল-কায়েদার মতো জঙ্গি সংগঠনে পরিণত হয়েছে: রাশেদ খাঁন",
+              "d_en": "Original Bengali-source description: আওয়ামী লীগ আল-কায়েদার মতো একটি জঙ্গি সংগঠনে পরিণত হয়েছে বলে মন্তব্য করেছেন প্রধানমন্ত্রীর রাজনৈতিক সহকারী মোহাম্মদ রাশেদ খাঁন...",
+              "d_bn": "আওয়ামী লীগ আল-কায়েদার মতো একটি জঙ্গি সংগঠনে পরিণত হয়েছে বলে মন্তব্য করেছেন প্রধানমন্ত্রীর রাজনৈতিক সহকারী মোহাম্মদ রাশেদ খাঁন...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-15T06:25:26Z",
+              "date": "2026-12-15"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/jago-jobs/news/1190481",
+              "en": "Original Bangla headline: অ্যাকশনএইডের নিয়োগ বিজ্ঞপ্তি, কর্মস্থল কক্সবাজার",
+              "bn": "অ্যাকশনএইডের নিয়োগ বিজ্ঞপ্তি, কর্মস্থল কক্সবাজার",
+              "d_en": "Original Bengali-source description: যুক্তরাজ্যভিত্তিক আন্তর্জাতিক উন্নয়ন প্রতিষ্ঠান অ্যাকশনএইড বাংলাদেশ (এএবি) ‘অ্যাসোসিয়েট অফিসার’ পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ করেছে। এরই মধ্যে আবেদন...",
+              "d_bn": "যুক্তরাজ্যভিত্তিক আন্তর্জাতিক উন্নয়ন প্রতিষ্ঠান অ্যাকশনএইড বাংলাদেশ (এএবি) ‘অ্যাসোসিয়েট অফিসার’ পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ করেছে। এরই মধ্যে আবেদন...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-15T06:24:13Z",
+              "date": "2026-12-15"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/campus/news/1190480",
+              "en": "Original Bangla headline: আদালতের সামনে সন্দহজনক ঘোরাফেরা, তরুণকে পুলিশে দিলেন জবি ছাত্রদল নেতা",
+              "bn": "আদালতের সামনে সন্দহজনক ঘোরাফেরা, তরুণকে পুলিশে দিলেন জবি ছাত্রদল নেতা",
+              "d_en": "Original Bengali-source description: ঢাকার চিফ মেট্রোপলিটন ম্যাজিস্ট্রেট (সিএমএম) আদালতের সামনে সন্দেহজনক আচরণের অভিযোগে এক তরুণকে আটক করে পুলিশের হাতে তুলে দিয়েছেন জগন্নাথ বিশ্ববিদ্যালয় (জবি) শাখা ছাত্রদলের যুগ্ম আহ্বায়ক সুমন সরদার...",
+              "d_bn": "ঢাকার চিফ মেট্রোপলিটন ম্যাজিস্ট্রেট (সিএমএম) আদালতের সামনে সন্দেহজনক আচরণের অভিযোগে এক তরুণকে আটক করে পুলিশের হাতে তুলে দিয়েছেন জগন্নাথ বিশ্ববিদ্যালয় (জবি) শাখা ছাত্রদলের যুগ্ম আহ্বায়ক সুমন সরদার...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-15T06:22:51Z",
+              "date": "2026-12-15"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/international/news/1190479",
+              "en": "Original Bangla headline: লালগালিচার পর থেকে গ্রুপ ছবি, জি-২০ সম্মেলনে আবারও ‘লজ্জায়’ মোদী",
+              "bn": "লালগালিচার পর থেকে গ্রুপ ছবি, জি-২০ সম্মেলনে আবারও ‘লজ্জায়’ মোদী",
+              "d_en": "Original Bengali-source description: জি-২০ সম্মেলনে বিমানবন্দরে লালগালিচা অভ্যর্থনা না পাওয়া ও গ্রুপ ছবিতে তৃতীয় সারিতে অবস্থান নিয়ে বিতর্কে পড়েছেন ভারতের প্রধানমন্ত্রী মোদী।",
+              "d_bn": "জি-২০ সম্মেলনে বিমানবন্দরে লালগালিচা অভ্যর্থনা না পাওয়া ও গ্রুপ ছবিতে তৃতীয় সারিতে অবস্থান নিয়ে বিতর্কে পড়েছেন ভারতের প্রধানমন্ত্রী মোদী।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-15T06:21:47Z",
+              "date": "2026-12-15"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1190478",
+              "en": "Original Bangla headline: চট্টগ্রামে সিএনজিচালিত দুই অটোরিকশার মুখোমুখি সংঘর্ষ, আহত ৫",
+              "bn": "চট্টগ্রামে সিএনজিচালিত দুই অটোরিকশার মুখোমুখি সংঘর্ষ, আহত ৫",
+              "d_en": "Original Bengali-source description: চট্টগ্রামের আনোয়ারায় সিএনজিচালিত দুটি অটোরিকশার মুখোমুখি সংঘর্ষে নারীসহ পাঁচজন আহত হয়েছেন। মঙ্গলবার (১৫ ডিসেম্বর) সকাল সাড়ে ৯টার দিকে...",
+              "d_bn": "চট্টগ্রামের আনোয়ারায় সিএনজিচালিত দুটি অটোরিকশার মুখোমুখি সংঘর্ষে নারীসহ পাঁচজন আহত হয়েছেন। মঙ্গলবার (১৫ ডিসেম্বর) সকাল সাড়ে ৯টার দিকে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-15T06:18:18Z",
               "date": "2026-12-15"
             }
           ]
@@ -20155,7 +20233,7 @@
     {
       "date": "2026-12",
       "source": "researched-archive",
-      "updatedAt": "2026-12-15T06:17:28Z",
+      "updatedAt": "2026-12-15T06:27:27Z",
       "title_en": "December 2026 — Monthly Affairs",
       "title_bn": "মাসিক কারেন্ট অ্যাফেয়ার্স — ডিসেম্বর ২০২৬",
       "top": [
@@ -26429,6 +26507,66 @@
               "language": "bn",
               "publishedAt": "2026-12-15T05:30:00Z",
               "date": "2026-12-15"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/politics/news/1190483",
+              "en": "Original Bangla headline: আওয়ামী লীগ আল-কায়েদার মতো জঙ্গি সংগঠনে পরিণত হয়েছে: রাশেদ খাঁন",
+              "bn": "আওয়ামী লীগ আল-কায়েদার মতো জঙ্গি সংগঠনে পরিণত হয়েছে: রাশেদ খাঁন",
+              "d_en": "Original Bengali-source description: আওয়ামী লীগ আল-কায়েদার মতো একটি জঙ্গি সংগঠনে পরিণত হয়েছে বলে মন্তব্য করেছেন প্রধানমন্ত্রীর রাজনৈতিক সহকারী মোহাম্মদ রাশেদ খাঁন...",
+              "d_bn": "আওয়ামী লীগ আল-কায়েদার মতো একটি জঙ্গি সংগঠনে পরিণত হয়েছে বলে মন্তব্য করেছেন প্রধানমন্ত্রীর রাজনৈতিক সহকারী মোহাম্মদ রাশেদ খাঁন...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-15T06:25:26Z",
+              "date": "2026-12-15"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/jago-jobs/news/1190481",
+              "en": "Original Bangla headline: অ্যাকশনএইডের নিয়োগ বিজ্ঞপ্তি, কর্মস্থল কক্সবাজার",
+              "bn": "অ্যাকশনএইডের নিয়োগ বিজ্ঞপ্তি, কর্মস্থল কক্সবাজার",
+              "d_en": "Original Bengali-source description: যুক্তরাজ্যভিত্তিক আন্তর্জাতিক উন্নয়ন প্রতিষ্ঠান অ্যাকশনএইড বাংলাদেশ (এএবি) ‘অ্যাসোসিয়েট অফিসার’ পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ করেছে। এরই মধ্যে আবেদন...",
+              "d_bn": "যুক্তরাজ্যভিত্তিক আন্তর্জাতিক উন্নয়ন প্রতিষ্ঠান অ্যাকশনএইড বাংলাদেশ (এএবি) ‘অ্যাসোসিয়েট অফিসার’ পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ করেছে। এরই মধ্যে আবেদন...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-15T06:24:13Z",
+              "date": "2026-12-15"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/campus/news/1190480",
+              "en": "Original Bangla headline: আদালতের সামনে সন্দহজনক ঘোরাফেরা, তরুণকে পুলিশে দিলেন জবি ছাত্রদল নেতা",
+              "bn": "আদালতের সামনে সন্দহজনক ঘোরাফেরা, তরুণকে পুলিশে দিলেন জবি ছাত্রদল নেতা",
+              "d_en": "Original Bengali-source description: ঢাকার চিফ মেট্রোপলিটন ম্যাজিস্ট্রেট (সিএমএম) আদালতের সামনে সন্দেহজনক আচরণের অভিযোগে এক তরুণকে আটক করে পুলিশের হাতে তুলে দিয়েছেন জগন্নাথ বিশ্ববিদ্যালয় (জবি) শাখা ছাত্রদলের যুগ্ম আহ্বায়ক সুমন সরদার...",
+              "d_bn": "ঢাকার চিফ মেট্রোপলিটন ম্যাজিস্ট্রেট (সিএমএম) আদালতের সামনে সন্দেহজনক আচরণের অভিযোগে এক তরুণকে আটক করে পুলিশের হাতে তুলে দিয়েছেন জগন্নাথ বিশ্ববিদ্যালয় (জবি) শাখা ছাত্রদলের যুগ্ম আহ্বায়ক সুমন সরদার...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-15T06:22:51Z",
+              "date": "2026-12-15"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/international/news/1190479",
+              "en": "Original Bangla headline: লালগালিচার পর থেকে গ্রুপ ছবি, জি-২০ সম্মেলনে আবারও ‘লজ্জায়’ মোদী",
+              "bn": "লালগালিচার পর থেকে গ্রুপ ছবি, জি-২০ সম্মেলনে আবারও ‘লজ্জায়’ মোদী",
+              "d_en": "Original Bengali-source description: জি-২০ সম্মেলনে বিমানবন্দরে লালগালিচা অভ্যর্থনা না পাওয়া ও গ্রুপ ছবিতে তৃতীয় সারিতে অবস্থান নিয়ে বিতর্কে পড়েছেন ভারতের প্রধানমন্ত্রী মোদী।",
+              "d_bn": "জি-২০ সম্মেলনে বিমানবন্দরে লালগালিচা অভ্যর্থনা না পাওয়া ও গ্রুপ ছবিতে তৃতীয় সারিতে অবস্থান নিয়ে বিতর্কে পড়েছেন ভারতের প্রধানমন্ত্রী মোদী।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-15T06:21:47Z",
+              "date": "2026-12-15"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1190478",
+              "en": "Original Bangla headline: চট্টগ্রামে সিএনজিচালিত দুই অটোরিকশার মুখোমুখি সংঘর্ষ, আহত ৫",
+              "bn": "চট্টগ্রামে সিএনজিচালিত দুই অটোরিকশার মুখোমুখি সংঘর্ষ, আহত ৫",
+              "d_en": "Original Bengali-source description: চট্টগ্রামের আনোয়ারায় সিএনজিচালিত দুটি অটোরিকশার মুখোমুখি সংঘর্ষে নারীসহ পাঁচজন আহত হয়েছেন। মঙ্গলবার (১৫ ডিসেম্বর) সকাল সাড়ে ৯টার দিকে...",
+              "d_bn": "চট্টগ্রামের আনোয়ারায় সিএনজিচালিত দুটি অটোরিকশার মুখোমুখি সংঘর্ষে নারীসহ পাঁচজন আহত হয়েছেন। মঙ্গলবার (১৫ ডিসেম্বর) সকাল সাড়ে ৯টার দিকে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-15T06:18:18Z",
+              "date": "2026-12-15"
             }
           ]
         },
@@ -29595,6 +29733,24 @@
               "det": {
                 "upd": "2026-12-15T05:35:00Z",
                 "what": "US President Donald Trump hosted world leaders at his Florida golf resort on Monday for a Group of 20 summit focused on trade, artificial intelligence and global conflicts, with Russia's war in Ukraine dominating much of the discussions. Russian President Vladimir Putin joined the gathering remotely and faced criticism from Western leaders over the war, while Trump was preparing for a fourth meeting this year with Chinese President Xi Jinping on the sidelines of the summit on Tuesday. The two-day gathering also highlighted a shift towards bilateral trade agreements, with Trump signing separate deals with Vietnam and India, although key details on tariffs remain unresolved. Meanwhile, the US president turned his own properties into the centrepiece of the diplomatic event. Putin's remote participation did not shield him from criticism by Western leaders, who called on Moscow to end its nearly five-year war in Ukraine. Trump had hoped to announce a ceasefire at the summit, but negotiations have repeatedly stalled. The US president brokered shorter ceasefires during the holiday period last week, although Ukrainian officials remain sceptical that Russia will stop attacking Ukraine's energy infrastructure. Australian Prime Minister Anthony Albanese welcomed the proposed pauses in fighting but called for a permanent solution. German Chancellor Friedrich Merz warned that Putin would find new excuses to avoid negotiations. Merz was particularly frustrated that Putin ended his video link after delivering remarks in which the Russian leader said Moscow was ready to work with Ukraine, the United States and Europe on a peace settlement. \"He does not listen; he talks, and he keeps finding new reasons to continue this war,\" Merz said. \"He is playing for time.\" Trump did not invite Ukr"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Dhaka Tribune",
+              "url": "https://www.dhakatribune.com/feature/427606/world%E2%80%99s-10-busiest-airports-in-2026-which",
+              "en": "World’s 10 busiest airports in 2026: Which countries dominate the list?",
+              "bn": "",
+              "d_en": "All 10 airports featured in last year's ranking have retained their places in the top 10, although their positions have changed Details ]]>",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-15T06:22:05Z",
+              "date": "2026-12-15",
+              "det": {
+                "upd": "2026-12-15T06:22:05Z",
+                "what": "All 10 airports featured in last year's ranking have retained their places in the top 10, although their positions have changed Details ]]>"
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "source-language-only"
@@ -35546,7 +35702,7 @@
     {
       "date": "2026",
       "source": "researched-archive",
-      "updatedAt": "2026-12-15T06:17:28Z",
+      "updatedAt": "2026-12-15T06:27:27Z",
       "title_en": "Yearly Current Affairs — 2026",
       "title_bn": "বার্ষিক কারেন্ট অ্যাফেয়ার্স — ২০২৬",
       "top": [
@@ -42268,6 +42424,66 @@
               "language": "bn",
               "publishedAt": "2026-12-15T05:30:00Z",
               "date": "2026-12-15"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/politics/news/1190483",
+              "en": "Original Bangla headline: আওয়ামী লীগ আল-কায়েদার মতো জঙ্গি সংগঠনে পরিণত হয়েছে: রাশেদ খাঁন",
+              "bn": "আওয়ামী লীগ আল-কায়েদার মতো জঙ্গি সংগঠনে পরিণত হয়েছে: রাশেদ খাঁন",
+              "d_en": "Original Bengali-source description: আওয়ামী লীগ আল-কায়েদার মতো একটি জঙ্গি সংগঠনে পরিণত হয়েছে বলে মন্তব্য করেছেন প্রধানমন্ত্রীর রাজনৈতিক সহকারী মোহাম্মদ রাশেদ খাঁন...",
+              "d_bn": "আওয়ামী লীগ আল-কায়েদার মতো একটি জঙ্গি সংগঠনে পরিণত হয়েছে বলে মন্তব্য করেছেন প্রধানমন্ত্রীর রাজনৈতিক সহকারী মোহাম্মদ রাশেদ খাঁন...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-15T06:25:26Z",
+              "date": "2026-12-15"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/jago-jobs/news/1190481",
+              "en": "Original Bangla headline: অ্যাকশনএইডের নিয়োগ বিজ্ঞপ্তি, কর্মস্থল কক্সবাজার",
+              "bn": "অ্যাকশনএইডের নিয়োগ বিজ্ঞপ্তি, কর্মস্থল কক্সবাজার",
+              "d_en": "Original Bengali-source description: যুক্তরাজ্যভিত্তিক আন্তর্জাতিক উন্নয়ন প্রতিষ্ঠান অ্যাকশনএইড বাংলাদেশ (এএবি) ‘অ্যাসোসিয়েট অফিসার’ পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ করেছে। এরই মধ্যে আবেদন...",
+              "d_bn": "যুক্তরাজ্যভিত্তিক আন্তর্জাতিক উন্নয়ন প্রতিষ্ঠান অ্যাকশনএইড বাংলাদেশ (এএবি) ‘অ্যাসোসিয়েট অফিসার’ পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ করেছে। এরই মধ্যে আবেদন...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-15T06:24:13Z",
+              "date": "2026-12-15"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/campus/news/1190480",
+              "en": "Original Bangla headline: আদালতের সামনে সন্দহজনক ঘোরাফেরা, তরুণকে পুলিশে দিলেন জবি ছাত্রদল নেতা",
+              "bn": "আদালতের সামনে সন্দহজনক ঘোরাফেরা, তরুণকে পুলিশে দিলেন জবি ছাত্রদল নেতা",
+              "d_en": "Original Bengali-source description: ঢাকার চিফ মেট্রোপলিটন ম্যাজিস্ট্রেট (সিএমএম) আদালতের সামনে সন্দেহজনক আচরণের অভিযোগে এক তরুণকে আটক করে পুলিশের হাতে তুলে দিয়েছেন জগন্নাথ বিশ্ববিদ্যালয় (জবি) শাখা ছাত্রদলের যুগ্ম আহ্বায়ক সুমন সরদার...",
+              "d_bn": "ঢাকার চিফ মেট্রোপলিটন ম্যাজিস্ট্রেট (সিএমএম) আদালতের সামনে সন্দেহজনক আচরণের অভিযোগে এক তরুণকে আটক করে পুলিশের হাতে তুলে দিয়েছেন জগন্নাথ বিশ্ববিদ্যালয় (জবি) শাখা ছাত্রদলের যুগ্ম আহ্বায়ক সুমন সরদার...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-15T06:22:51Z",
+              "date": "2026-12-15"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/international/news/1190479",
+              "en": "Original Bangla headline: লালগালিচার পর থেকে গ্রুপ ছবি, জি-২০ সম্মেলনে আবারও ‘লজ্জায়’ মোদী",
+              "bn": "লালগালিচার পর থেকে গ্রুপ ছবি, জি-২০ সম্মেলনে আবারও ‘লজ্জায়’ মোদী",
+              "d_en": "Original Bengali-source description: জি-২০ সম্মেলনে বিমানবন্দরে লালগালিচা অভ্যর্থনা না পাওয়া ও গ্রুপ ছবিতে তৃতীয় সারিতে অবস্থান নিয়ে বিতর্কে পড়েছেন ভারতের প্রধানমন্ত্রী মোদী।",
+              "d_bn": "জি-২০ সম্মেলনে বিমানবন্দরে লালগালিচা অভ্যর্থনা না পাওয়া ও গ্রুপ ছবিতে তৃতীয় সারিতে অবস্থান নিয়ে বিতর্কে পড়েছেন ভারতের প্রধানমন্ত্রী মোদী।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-15T06:21:47Z",
+              "date": "2026-12-15"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1190478",
+              "en": "Original Bangla headline: চট্টগ্রামে সিএনজিচালিত দুই অটোরিকশার মুখোমুখি সংঘর্ষ, আহত ৫",
+              "bn": "চট্টগ্রামে সিএনজিচালিত দুই অটোরিকশার মুখোমুখি সংঘর্ষ, আহত ৫",
+              "d_en": "Original Bengali-source description: চট্টগ্রামের আনোয়ারায় সিএনজিচালিত দুটি অটোরিকশার মুখোমুখি সংঘর্ষে নারীসহ পাঁচজন আহত হয়েছেন। মঙ্গলবার (১৫ ডিসেম্বর) সকাল সাড়ে ৯টার দিকে...",
+              "d_bn": "চট্টগ্রামের আনোয়ারায় সিএনজিচালিত দুটি অটোরিকশার মুখোমুখি সংঘর্ষে নারীসহ পাঁচজন আহত হয়েছেন। মঙ্গলবার (১৫ ডিসেম্বর) সকাল সাড়ে ৯টার দিকে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-15T06:18:18Z",
+              "date": "2026-12-15"
             }
           ]
         },
@@ -46010,6 +46226,24 @@
               "det": {
                 "upd": "2026-12-15T05:35:00Z",
                 "what": "US President Donald Trump hosted world leaders at his Florida golf resort on Monday for a Group of 20 summit focused on trade, artificial intelligence and global conflicts, with Russia's war in Ukraine dominating much of the discussions. Russian President Vladimir Putin joined the gathering remotely and faced criticism from Western leaders over the war, while Trump was preparing for a fourth meeting this year with Chinese President Xi Jinping on the sidelines of the summit on Tuesday. The two-day gathering also highlighted a shift towards bilateral trade agreements, with Trump signing separate deals with Vietnam and India, although key details on tariffs remain unresolved. Meanwhile, the US president turned his own properties into the centrepiece of the diplomatic event. Putin's remote participation did not shield him from criticism by Western leaders, who called on Moscow to end its nearly five-year war in Ukraine. Trump had hoped to announce a ceasefire at the summit, but negotiations have repeatedly stalled. The US president brokered shorter ceasefires during the holiday period last week, although Ukrainian officials remain sceptical that Russia will stop attacking Ukraine's energy infrastructure. Australian Prime Minister Anthony Albanese welcomed the proposed pauses in fighting but called for a permanent solution. German Chancellor Friedrich Merz warned that Putin would find new excuses to avoid negotiations. Merz was particularly frustrated that Putin ended his video link after delivering remarks in which the Russian leader said Moscow was ready to work with Ukraine, the United States and Europe on a peace settlement. \"He does not listen; he talks, and he keeps finding new reasons to continue this war,\" Merz said. \"He is playing for time.\" Trump did not invite Ukr"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Dhaka Tribune",
+              "url": "https://www.dhakatribune.com/feature/427606/world%E2%80%99s-10-busiest-airports-in-2026-which",
+              "en": "World’s 10 busiest airports in 2026: Which countries dominate the list?",
+              "bn": "",
+              "d_en": "All 10 airports featured in last year's ranking have retained their places in the top 10, although their positions have changed Details ]]>",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-15T06:22:05Z",
+              "date": "2026-12-15",
+              "det": {
+                "upd": "2026-12-15T06:22:05Z",
+                "what": "All 10 airports featured in last year's ranking have retained their places in the top 10, although their positions have changed Details ]]>"
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "source-language-only"
@@ -52502,7 +52736,7 @@
   "digest": [
     {
       "date": "2026-12-15",
-      "updatedAt": "2026-12-15T06:17:28Z",
+      "updatedAt": "2026-12-15T06:27:27Z",
       "topics": [
         {
           "cat": "intl",
@@ -55494,6 +55728,72 @@
           "url": "https://trust.prothomalo.com/activities/drug-abuse/5xamdws48e",
           "date": "2026-12-15",
           "publishedAt": "2026-12-15T05:30:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: আওয়ামী লীগ আল-কায়েদার মতো জঙ্গি সংগঠনে পরিণত হয়েছে: রাশেদ খাঁন",
+          "title_bn": "আওয়ামী লীগ আল-কায়েদার মতো জঙ্গি সংগঠনে পরিণত হয়েছে: রাশেদ খাঁন",
+          "sum_bn": "আওয়ামী লীগ আল-কায়েদার মতো একটি জঙ্গি সংগঠনে পরিণত হয়েছে বলে মন্তব্য করেছেন প্রধানমন্ত্রীর রাজনৈতিক সহকারী মোহাম্মদ রাশেদ খাঁন...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/politics/news/1190483",
+          "date": "2026-12-15",
+          "publishedAt": "2026-12-15T06:25:26Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: অ্যাকশনএইডের নিয়োগ বিজ্ঞপ্তি, কর্মস্থল কক্সবাজার",
+          "title_bn": "অ্যাকশনএইডের নিয়োগ বিজ্ঞপ্তি, কর্মস্থল কক্সবাজার",
+          "sum_bn": "যুক্তরাজ্যভিত্তিক আন্তর্জাতিক উন্নয়ন প্রতিষ্ঠান অ্যাকশনএইড বাংলাদেশ (এএবি) ‘অ্যাসোসিয়েট অফিসার’ পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ করেছে। এরই মধ্যে আবেদন...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/jago-jobs/news/1190481",
+          "date": "2026-12-15",
+          "publishedAt": "2026-12-15T06:24:13Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: আদালতের সামনে সন্দহজনক ঘোরাফেরা, তরুণকে পুলিশে দিলেন জবি ছাত্রদল নেতা",
+          "title_bn": "আদালতের সামনে সন্দহজনক ঘোরাফেরা, তরুণকে পুলিশে দিলেন জবি ছাত্রদল নেতা",
+          "sum_bn": "ঢাকার চিফ মেট্রোপলিটন ম্যাজিস্ট্রেট (সিএমএম) আদালতের সামনে সন্দেহজনক আচরণের অভিযোগে এক তরুণকে আটক করে পুলিশের হাতে তুলে দিয়েছেন জগন্নাথ বিশ্ববিদ্যালয় (জবি) শাখা ছাত্রদলের যুগ্ম আহ্বায়ক সুমন সরদার...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/campus/news/1190480",
+          "date": "2026-12-15",
+          "publishedAt": "2026-12-15T06:22:51Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "intl",
+          "title_en": "World’s 10 busiest airports in 2026: Which countries dominate the list?",
+          "title_bn": "",
+          "sum_bn": "",
+          "src": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/feature/427606/world%E2%80%99s-10-busiest-airports-in-2026-which",
+          "date": "2026-12-15",
+          "publishedAt": "2026-12-15T06:22:05Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: লালগালিচার পর থেকে গ্রুপ ছবি, জি-২০ সম্মেলনে আবারও ‘লজ্জায়’ মোদী",
+          "title_bn": "লালগালিচার পর থেকে গ্রুপ ছবি, জি-২০ সম্মেলনে আবারও ‘লজ্জায়’ মোদী",
+          "sum_bn": "জি-২০ সম্মেলনে বিমানবন্দরে লালগালিচা অভ্যর্থনা না পাওয়া ও গ্রুপ ছবিতে তৃতীয় সারিতে অবস্থান নিয়ে বিতর্কে পড়েছেন ভারতের প্রধানমন্ত্রী মোদী।",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/international/news/1190479",
+          "date": "2026-12-15",
+          "publishedAt": "2026-12-15T06:21:47Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: চট্টগ্রামে সিএনজিচালিত দুই অটোরিকশার মুখোমুখি সংঘর্ষ, আহত ৫",
+          "title_bn": "চট্টগ্রামে সিএনজিচালিত দুই অটোরিকশার মুখোমুখি সংঘর্ষ, আহত ৫",
+          "sum_bn": "চট্টগ্রামের আনোয়ারায় সিএনজিচালিত দুটি অটোরিকশার মুখোমুখি সংঘর্ষে নারীসহ পাঁচজন আহত হয়েছেন। মঙ্গলবার (১৫ ডিসেম্বর) সকাল সাড়ে ৯টার দিকে...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1190478",
+          "date": "2026-12-15",
+          "publishedAt": "2026-12-15T06:18:18Z",
           "feed": "rss"
         }
       ],
@@ -69729,7 +70029,7 @@
     ]
   },
   "collectorStatus": {
-    "checkedAt": "2026-12-15T06:22:29Z",
+    "checkedAt": "2026-12-15T06:30:27Z",
     "intervalMinutes": 15,
     "status": "warning",
     "feeds": [
@@ -69737,50 +70037,50 @@
         "source": "The Daily Star",
         "status": "warning",
         "items": 0,
-        "seconds": 0.2,
+        "seconds": 0.1,
         "message": "Feed responded, but no recent items could be parsed."
       },
       {
         "source": "bdnews24",
         "status": "ok",
         "items": 20,
-        "seconds": 0.2
+        "seconds": 0.0
       },
       {
         "source": "The Business Standard",
         "status": "ok",
         "items": 20,
-        "seconds": 0.1
+        "seconds": 0.0
       },
       {
         "source": "Prothom Alo",
         "status": "ok",
         "items": 79,
-        "seconds": 0.2
+        "seconds": 0.1
       },
       {
         "source": "Jago News 24",
         "status": "ok",
         "items": 80,
-        "seconds": 0.4
+        "seconds": 0.5
       },
       {
         "source": "Dhaka Tribune",
         "status": "ok",
         "items": 80,
-        "seconds": 0.3
+        "seconds": 0.0
       },
       {
         "source": "BBC World",
         "status": "ok",
-        "items": 31,
-        "seconds": 0.2
+        "items": 32,
+        "seconds": 0.0
       },
       {
         "source": "UN News",
         "status": "ok",
         "items": 10,
-        "seconds": 0.1
+        "seconds": 0.0
       }
     ],
     "feedSuccess": 7,
@@ -69789,9 +70089,9 @@
       "source": "Teletalk official live jobs list",
       "status": "ok",
       "activeJobs": 46,
-      "checkedAt": "2026-12-15T06:22:29Z"
+      "checkedAt": "2026-12-15T06:30:27Z"
     },
-    "newRssStories": 41,
+    "newRssStories": 6,
     "existingStoriesEnriched": 0,
     "archiveHeadlinesAdded": 0,
     "jobsChanged": false,
