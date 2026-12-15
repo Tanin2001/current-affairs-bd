@@ -309,8 +309,10 @@ def collect_jobs():
             ident=(short or re.sub(r"[^a-z0-9]+","-",label.lower()).strip("-"))+"-"+end
             items.append({
                 "id":"teletalk-"+ident.lower(),
-                "org_bn":JOB_BN.get(short, "অফিসিয়াল বিজ্ঞপ্তিতে দেখুন"),
+                "org_bn":JOB_BN.get(short, ""),
                 "org_en":label,
+                "title_en":label,
+                "title_bn":JOB_BN.get(short, ""),
                 "cat":"other",
                 "start":start,
                 "end":end,
