@@ -1,15 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T05:29:40Z",
+  "updatedAt": "2026-12-15T05:33:48Z",
   "note": "The 2026 public archive is reconstructed from Bangladesh Parliament Library e-Clipping: 356 linked headlines across 12 months and daily entries for 22 clipping dates, plus 6 researched key-date snapshots. Monthly archives use a phone-friendly selection of up to 30 linked clippings per month; this is not a full-text export of every original Claude Artifact record or every newspaper clipping. The live collector imports publisher RSS headlines and checks the official Teletalk jobs page on staggered approximately 15-minute cycles.",
   "editions": [
     {
       "date": "2026-12-15",
       "source": "live-feed",
-      "updatedAt": "2026-12-15T05:27:31Z",
+      "updatedAt": "2026-12-15T05:32:18Z",
       "title_en": "Daily Current Affairs — 2026-12-15",
       "title_bn": "দৈনিক কারেন্ট অ্যাফেয়ার্স — 2026-12-15",
       "top": [
+        {
+          "en": "Original Bangla headline: নেতাদের ভয় দেখাতে না পেরে তাদের বাবা-মাকে নিশানা করছে আওয়ামী লীগ",
+          "bn": "নেতাদের ভয় দেখাতে না পেরে তাদের বাবা-মাকে নিশানা করছে আওয়ামী লীগ"
+        },
         {
           "en": "Original Bangla headline: প্রথম শ্রেণিতে ভর্তির লটারি আজ, সরকারি স্কুলে তীব্র প্রতিযোগিতা",
           "bn": "প্রথম শ্রেণিতে ভর্তির লটারি আজ, সরকারি স্কুলে তীব্র প্রতিযোগিতা"
@@ -21,10 +25,6 @@
         {
           "en": "Original Bangla headline: বাবার কিনে দেওয়া মোটরসাইকেলেই প্রাণ গেল ছেলের",
           "bn": "বাবার কিনে দেওয়া মোটরসাইকেলেই প্রাণ গেল ছেলের"
-        },
-        {
-          "en": "Deliberate or accidental? Serbian officials probe devastating munitions factory blast",
-          "bn": "ইচ্ছাকৃত নাকি আকস্মিক? সার্বিয়ান কর্মকর্তারা ধ্বংসাত্মক অস্ত্র কারখানায় বিস্ফোরণের তদন্ত করছেন"
         }
       ],
       "sections": [
@@ -2516,6 +2516,18 @@
               "feed": "rss",
               "language": "bn",
               "publishedAt": "2026-12-15T04:50:29Z",
+              "date": "2026-12-15"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/politics/news/1190461",
+              "en": "Original Bangla headline: নেতাদের ভয় দেখাতে না পেরে তাদের বাবা-মাকে নিশানা করছে আওয়ামী লীগ",
+              "bn": "নেতাদের ভয় দেখাতে না পেরে তাদের বাবা-মাকে নিশানা করছে আওয়ামী লীগ",
+              "d_en": "Original Bengali-source description: জাতীয় নাগরিক পার্টির (এনসিপি) সিনিয়র যুগ্ম সদস্যসচিব সারজিস আলমের বাড়িতে পেট্রোল ও গানপাউডার দিয়ে অগ্নিসংযোগের ঘটনায় আওয়ামী লীগের বিরুদ্ধে অভিযোগ তুলেছেন আসিফ মাহমুদ সজীব ভূঁইয়া...",
+              "d_bn": "জাতীয় নাগরিক পার্টির (এনসিপি) সিনিয়র যুগ্ম সদস্যসচিব সারজিস আলমের বাড়িতে পেট্রোল ও গানপাউডার দিয়ে অগ্নিসংযোগের ঘটনায় আওয়ামী লীগের বিরুদ্ধে অভিযোগ তুলেছেন আসিফ মাহমুদ সজীব ভূঁইয়া...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-15T05:29:56Z",
               "date": "2026-12-15"
             }
           ]
@@ -19531,7 +19543,7 @@
     {
       "date": "2026-12",
       "source": "researched-archive",
-      "updatedAt": "2026-12-15T05:27:31Z",
+      "updatedAt": "2026-12-15T05:32:18Z",
       "title_en": "December 2026 — Monthly Affairs",
       "title_bn": "মাসিক কারেন্ট অ্যাফেয়ার্স — ডিসেম্বর ২০২৬",
       "top": [
@@ -25492,6 +25504,18 @@
               "feed": "rss",
               "language": "bn",
               "publishedAt": "2026-12-15T04:50:29Z",
+              "date": "2026-12-15"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/politics/news/1190461",
+              "en": "Original Bangla headline: নেতাদের ভয় দেখাতে না পেরে তাদের বাবা-মাকে নিশানা করছে আওয়ামী লীগ",
+              "bn": "নেতাদের ভয় দেখাতে না পেরে তাদের বাবা-মাকে নিশানা করছে আওয়ামী লীগ",
+              "d_en": "Original Bengali-source description: জাতীয় নাগরিক পার্টির (এনসিপি) সিনিয়র যুগ্ম সদস্যসচিব সারজিস আলমের বাড়িতে পেট্রোল ও গানপাউডার দিয়ে অগ্নিসংযোগের ঘটনায় আওয়ামী লীগের বিরুদ্ধে অভিযোগ তুলেছেন আসিফ মাহমুদ সজীব ভূঁইয়া...",
+              "d_bn": "জাতীয় নাগরিক পার্টির (এনসিপি) সিনিয়র যুগ্ম সদস্যসচিব সারজিস আলমের বাড়িতে পেট্রোল ও গানপাউডার দিয়ে অগ্নিসংযোগের ঘটনায় আওয়ামী লীগের বিরুদ্ধে অভিযোগ তুলেছেন আসিফ মাহমুদ সজীব ভূঁইয়া...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-15T05:29:56Z",
               "date": "2026-12-15"
             }
           ]
@@ -34298,7 +34322,7 @@
     {
       "date": "2026",
       "source": "researched-archive",
-      "updatedAt": "2026-12-15T05:27:31Z",
+      "updatedAt": "2026-12-15T05:32:18Z",
       "title_en": "Yearly Current Affairs — 2026",
       "title_bn": "বার্ষিক কারেন্ট অ্যাফেয়ার্স — ২০২৬",
       "top": [
@@ -40707,6 +40731,18 @@
               "feed": "rss",
               "language": "bn",
               "publishedAt": "2026-12-15T04:50:29Z",
+              "date": "2026-12-15"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/politics/news/1190461",
+              "en": "Original Bangla headline: নেতাদের ভয় দেখাতে না পেরে তাদের বাবা-মাকে নিশানা করছে আওয়ামী লীগ",
+              "bn": "নেতাদের ভয় দেখাতে না পেরে তাদের বাবা-মাকে নিশানা করছে আওয়ামী লীগ",
+              "d_en": "Original Bengali-source description: জাতীয় নাগরিক পার্টির (এনসিপি) সিনিয়র যুগ্ম সদস্যসচিব সারজিস আলমের বাড়িতে পেট্রোল ও গানপাউডার দিয়ে অগ্নিসংযোগের ঘটনায় আওয়ামী লীগের বিরুদ্ধে অভিযোগ তুলেছেন আসিফ মাহমুদ সজীব ভূঁইয়া...",
+              "d_bn": "জাতীয় নাগরিক পার্টির (এনসিপি) সিনিয়র যুগ্ম সদস্যসচিব সারজিস আলমের বাড়িতে পেট্রোল ও গানপাউডার দিয়ে অগ্নিসংযোগের ঘটনায় আওয়ামী লীগের বিরুদ্ধে অভিযোগ তুলেছেন আসিফ মাহমুদ সজীব ভূঁইয়া...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-15T05:29:56Z",
               "date": "2026-12-15"
             }
           ]
@@ -50630,7 +50666,7 @@
   "digest": [
     {
       "date": "2026-12-15",
-      "updatedAt": "2026-12-15T05:27:31Z",
+      "updatedAt": "2026-12-15T05:32:18Z",
       "topics": [
         {
           "cat": "intl",
@@ -53127,6 +53163,17 @@
           "url": "https://www.prothomalo.com/sports/ol17xri9ci",
           "date": "2026-12-15",
           "publishedAt": "2026-12-15T04:50:29Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: নেতাদের ভয় দেখাতে না পেরে তাদের বাবা-মাকে নিশানা করছে আওয়ামী লীগ",
+          "title_bn": "নেতাদের ভয় দেখাতে না পেরে তাদের বাবা-মাকে নিশানা করছে আওয়ামী লীগ",
+          "sum_bn": "জাতীয় নাগরিক পার্টির (এনসিপি) সিনিয়র যুগ্ম সদস্যসচিব সারজিস আলমের বাড়িতে পেট্রোল ও গানপাউডার দিয়ে অগ্নিসংযোগের ঘটনায় আওয়ামী লীগের বিরুদ্ধে অভিযোগ তুলেছেন আসিফ মাহমুদ সজীব ভূঁইয়া...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/politics/news/1190461",
+          "date": "2026-12-15",
+          "publishedAt": "2026-12-15T05:29:56Z",
           "feed": "rss"
         }
       ],
@@ -67270,7 +67317,7 @@
     ]
   },
   "collectorStatus": {
-    "checkedAt": "2026-12-15T05:29:40Z",
+    "checkedAt": "2026-12-15T05:33:48Z",
     "intervalMinutes": 15,
     "status": "warning",
     "feeds": [
@@ -67278,50 +67325,50 @@
         "source": "The Daily Star",
         "status": "warning",
         "items": 0,
-        "seconds": 0.1,
+        "seconds": 0.2,
         "message": "Feed responded, but no recent items could be parsed."
       },
       {
         "source": "bdnews24",
         "status": "ok",
         "items": 20,
-        "seconds": 0.3
+        "seconds": 0.2
       },
       {
         "source": "The Business Standard",
         "status": "ok",
         "items": 20,
-        "seconds": 1.0
+        "seconds": 0.1
       },
       {
         "source": "Prothom Alo",
         "status": "ok",
         "items": 65,
-        "seconds": 0.2
+        "seconds": 0.3
       },
       {
         "source": "Jago News 24",
         "status": "ok",
         "items": 80,
-        "seconds": 0.3
+        "seconds": 0.4
       },
       {
         "source": "Dhaka Tribune",
         "status": "ok",
         "items": 80,
-        "seconds": 0.4
+        "seconds": 0.1
       },
       {
         "source": "BBC World",
         "status": "ok",
         "items": 31,
-        "seconds": 0.2
+        "seconds": 0.4
       },
       {
         "source": "UN News",
         "status": "warning",
         "items": 0,
-        "seconds": 0.2,
+        "seconds": 0.1,
         "message": "Feed responded, but no recent items could be parsed."
       }
     ],
@@ -67331,9 +67378,9 @@
       "source": "Teletalk official live jobs list",
       "status": "ok",
       "activeJobs": 46,
-      "checkedAt": "2026-12-15T05:29:40Z"
+      "checkedAt": "2026-12-15T05:33:48Z"
     },
-    "newRssStories": 19,
+    "newRssStories": 1,
     "existingStoriesEnriched": 0,
     "archiveHeadlinesAdded": 0,
     "jobsChanged": false,
