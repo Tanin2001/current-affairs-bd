@@ -1,30 +1,30 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T05:33:48Z",
+  "updatedAt": "2026-12-15T05:41:08Z",
   "note": "The 2026 public archive is reconstructed from Bangladesh Parliament Library e-Clipping: 356 linked headlines across 12 months and daily entries for 22 clipping dates, plus 6 researched key-date snapshots. Monthly archives use a phone-friendly selection of up to 30 linked clippings per month; this is not a full-text export of every original Claude Artifact record or every newspaper clipping. The live collector imports publisher RSS headlines and checks the official Teletalk jobs page on staggered approximately 15-minute cycles.",
   "editions": [
     {
       "date": "2026-12-15",
       "source": "live-feed",
-      "updatedAt": "2026-12-15T05:32:18Z",
+      "updatedAt": "2026-12-15T05:39:42Z",
       "title_en": "Daily Current Affairs — 2026-12-15",
       "title_bn": "দৈনিক কারেন্ট অ্যাফেয়ার্স — 2026-12-15",
       "top": [
+        {
+          "en": "Original Bangla headline: প্রধানমন্ত্রীর সভাপতিত্বে একনেকের বৈঠক চলছে",
+          "bn": "প্রধানমন্ত্রীর সভাপতিত্বে একনেকের বৈঠক চলছে"
+        },
         {
           "en": "Original Bangla headline: নেতাদের ভয় দেখাতে না পেরে তাদের বাবা-মাকে নিশানা করছে আওয়ামী লীগ",
           "bn": "নেতাদের ভয় দেখাতে না পেরে তাদের বাবা-মাকে নিশানা করছে আওয়ামী লীগ"
         },
         {
+          "en": "Original Bangla headline: আইজেনকটের নতুন সরকার আসার পর লেবাননে প্রথম হামলা চালাল ইসরায়েল",
+          "bn": "আইজেনকটের নতুন সরকার আসার পর লেবাননে প্রথম হামলা চালাল ইসরায়েল"
+        },
+        {
           "en": "Original Bangla headline: প্রথম শ্রেণিতে ভর্তির লটারি আজ, সরকারি স্কুলে তীব্র প্রতিযোগিতা",
           "bn": "প্রথম শ্রেণিতে ভর্তির লটারি আজ, সরকারি স্কুলে তীব্র প্রতিযোগিতা"
-        },
-        {
-          "en": "India digs trenches along Bangladesh border in West Bengal",
-          "bn": "পশ্চিমবঙ্গে বাংলাদেশ সীমান্তে পরিখা খনন করছে ভারত"
-        },
-        {
-          "en": "Original Bangla headline: বাবার কিনে দেওয়া মোটরসাইকেলেই প্রাণ গেল ছেলের",
-          "bn": "বাবার কিনে দেওয়া মোটরসাইকেলেই প্রাণ গেল ছেলের"
         }
       ],
       "sections": [
@@ -2529,6 +2529,30 @@
               "language": "bn",
               "publishedAt": "2026-12-15T05:29:56Z",
               "date": "2026-12-15"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1190462",
+              "en": "Original Bangla headline: প্রধানমন্ত্রীর সভাপতিত্বে একনেকের বৈঠক চলছে",
+              "bn": "প্রধানমন্ত্রীর সভাপতিত্বে একনেকের বৈঠক চলছে",
+              "d_en": "Original Bengali-source description: প্রধানমন্ত্রী তারেক রহমানের সভাপতিত্বে জাতীয় অর্থনৈতিক পরিষদের নির্বাহী কমিটির (একনেক) বৈঠক চলছে...",
+              "d_bn": "প্রধানমন্ত্রী তারেক রহমানের সভাপতিত্বে জাতীয় অর্থনৈতিক পরিষদের নির্বাহী কমিটির (একনেক) বৈঠক চলছে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-15T05:38:52Z",
+              "date": "2026-12-15"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/world/middle-east/b3kohobemc",
+              "en": "Original Bangla headline: আইজেনকটের নতুন সরকার আসার পর লেবাননে প্রথম হামলা চালাল ইসরায়েল",
+              "bn": "আইজেনকটের নতুন সরকার আসার পর লেবাননে প্রথম হামলা চালাল ইসরায়েল",
+              "d_en": "Original Bengali-source description: এক্সে দেওয়া এক বিবৃতিতে ইসরায়েলি সামরিক বাহিনী বলেছে, ‘হিজবুল্লাহ যাতে তাদের অস্ত্র উৎপাদনের সক্ষমতা পুনরুদ্ধার করতে না পারে, সে জন্য এ হামলা চালানো হয়েছে।’",
+              "d_bn": "এক্সে দেওয়া এক বিবৃতিতে ইসরায়েলি সামরিক বাহিনী বলেছে, ‘হিজবুল্লাহ যাতে তাদের অস্ত্র উৎপাদনের সক্ষমতা পুনরুদ্ধার করতে না পারে, সে জন্য এ হামলা চালানো হয়েছে।’",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-15T05:26:24Z",
+              "date": "2026-12-15"
             }
           ]
         },
@@ -2725,6 +2749,24 @@
               "det": {
                 "upd": "2026-12-15T05:00:00Z",
                 "what": "The United States and Vietnam have signed a trade agreement that includes the purchase of Boeing aircraft and the removal of tariffs on almost all US goods, President Donald Trump said yesterday (14 December) on the sidelines of the Group of 20 summit. Under the agreement, Sun PhuQuoc Airways, a major Vietnamese airline, will purchase more than 20 Boeing 777 aircraft in a deal worth $13.2 billion, according to a White House statement. The deal is expected to support more than 51,000 manufacturing jobs in the United States. Trump also said US companies would provide engine maintenance services for several Vietnamese commercial airlines. Vietnam has further agreed to purchase record amounts of US defence equipment and more than $2.6 billion worth of American agricultural products. The agreement gives Trump a tangible outcome from the G20 summit, where leaders of the world's largest economies are discussing trade, artificial intelligence, conflicts and other global issues amid growing divisions. Trump also announced that a similar trade agreement had been signed with India later on Monday. However, US Trade Representative Jamieson Greer subsequently clarified that the ceremony was intended to recognise progress on an interim trade arrangement with New Delhi, rather than formalise a comprehensive trade deal. Earlier this year, the White House announced India's intention to purchase $500 billion worth of American products. Meanwhile, Vietnamese authorities approved plans for a $920 million Trump Tower project in Hanoi on Friday, shortly before Vietnamese President To Lam departed for the G20 summit at Trump's Doral golf resort near Miami. Vietnam has become a major US trading partner over the past decade, with American imports of Vietnamese goods rising sharply to $194 billi"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "translated"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/world/global-economy/ai-reality-check-shifts-asia-2027-ipo-spotlight-safer-bets-1633636",
+              "en": "AI reality check shifts Asia 2027 IPO spotlight to safer bets",
+              "bn": "এআই রিয়েলিটি চেক এশিয়া 2027 আইপিও স্পটলাইটকে নিরাপদ বাজিতে স্থানান্তরিত করে",
+              "d_en": "Healthcare, consumer and other traditional businesses are likely to gain ground in Asia's IPO market in 2027 as stretched artificial intelligence valuations and mounting debt drive investors towards companies with steadier earnings and cash flows, bankers said. The shift comes as investors assess the sustainability of the last few years' AI infrastructure building boom, fuelled by heavy borrowing, with rising interest rates and chip export curbs weighing on markets from China to South Korea and leading to a pause in some financing deals. While AI-related listings are expected to remain a major part of Asia's IPO pipeline, bankers and analysts said investors will be more selective, scrutinising valuations, debt levels and earnings prospects while seeking to diversify beyond the sector. Among the companies looking to capitalise on that demand is Malaysian private hospital operator Asia OneHealthcare, which is seeking to raise more than $2 billion as early as the first quarter, two people with knowledge of the matter said. The people spoke on condition of anonymity as the deals are confidential. Asia OneHealthcare told Reuters it had started the application process with Malaysia's Securities Commission for a potential IPO, but declined to give further details. Advisers to Swiss-Chinese agrochemicals group Syngenta are targeting a valuation of at least $66 billion for its planned Hong Kong IPO, likely to take place early next year, Reuters reported in October, citing people familiar with the matter. \"An IPO remains a strategic option,\" a Syngenta spokesman told Reuters, but declined to go into further details. In the property sector, Mapletree Investments is considering a Singapore IPO of at least S$1 billion ($771 million) as early as the first quarter, while Asset World Corp's AWC Lifestyle Property REIT is looking to raise up to $1 billion in Thailand, two people with direct knowledge of the plans said. Mapletree declined to comment, while Asset World did not respond to requests for comment. Asia-Pacific IPOs raised $106.7 billion in the first 11 months of 2026, up 28% from the same period a year earlier, LSEG data showed. Technology, media and telecoms companies accounted for 53% of the total, nearly four times the amount raised a year earlier and the highest ever. Major AI and semiconductor-linked listings in Asia this year included Chinese chipmaker CXMT, which raised $8.6 billion, Chinese humanoid robot maker Unitree, which raised about $900 million, and Chinese AI chip designer Biren, which raised about $720 million in Hong Kong.",
+              "d_bn": "স্বাস্থ্যসেবা, ভোক্তা এবং অন্যান্য ঐতিহ্যবাহী ব্যবসাগুলি 2027 সালে এশিয়ার আইপিও বাজারে স্থান লাভ করবে কারণ কৃত্রিম বুদ্ধিমত্তার প্রসারিত মূল্যায়ন এবং স্থির আয় এবং নগদ প্রবাহ সহ কোম্পানিগুলির দিকে বিনিয়োগকারীদের ঋণ চালনা করা, ব্যাংকাররা বলেছেন। ক্রমবর্ধমান সুদের হার এবং চিপ রপ্তানি নিষেধাজ্ঞার সাথে চীন থেকে দক্ষিণ কোরিয়ার বাজারের উপর ওজনের এবং কিছু অর্থায়নের চুক্তিতে বিরতির দিকে নিয়ে যাওয়ার কারণে, বিনিয়োগকারীরা গত কয়েক বছরের AI অবকাঠামো নির্মাণের বুমের স্থায়িত্ব মূল্যায়ন করার সময় এসেছে। যদিও এআই-সম্পর্কিত তালিকাগুলি এশিয়ার আইপিও পাইপলাইনের একটি প্রধান অংশ হিসাবে থাকবে বলে আশা করা হচ্ছে, ব্যাঙ্কার এবং বিশ্লেষকরা বলেছেন যে বিনিয়োগকারীরা আরও বেশি নির্বাচনী হবে, মূল্যায়ন, ঋণের মাত্রা এবং উপার্জনের সম্ভাবনা যাচাই করে খাতের বাইরে বৈচিত্র্য আনতে চাইবে। এই চাহিদাকে পুঁজি করতে চাওয়া সংস্থাগুলির মধ্যে রয়েছে মালয়েশিয়ার বেসরকারি হাসপাতাল অপারেটর এশিয়া ওয়ানহেলথকেয়ার, যা প্রথম প্রান্তিকের প্রথম দিকে 2 বিলিয়ন ডলারেরও বেশি সংগ্রহ করতে চাইছে, বিষয়টি সম্পর্কে জ্ঞানী দুই ব্যক্তি জানিয়েছেন। চুক্তিগুলি গোপনীয় হওয়ায় লোকেরা নাম প্রকাশ না করার শর্তে কথা বলেছেন। এশিয়া ওয়ানহেলথকেয়ার রয়টার্সকে বলেছে যে এটি একটি সম্ভাব্য আইপিওর জন্য মালয়েশিয়ার সিকিউরিটিজ কমিশনের সাথে আবেদন প্রক্রিয়া শুরু করেছে, তবে আরও বিস্তারিত জানাতে অস্বীকার করেছে। সুইস-চীনা কৃষি রাসায়নিক গ্রুপ সিনজেনটার উপদেষ্টারা তার পরিকল্পিত হংকং আইপিওর জন্য কমপক্ষে $66 বিলিয়ন মূল্য নির্ধারণের লক্ষ্যমাত্রা নিচ্ছেন, যা আগামী বছরের শুরুতে হতে পারে, রয়টার্স অক্টোবরে বিষয়টির সাথে পরিচিত ব্যক্তিদের উদ্ধৃত করে রিপোর্ট করেছে। \"একটি আইপিও একটি কৌশলগত বিকল্প রয়ে গেছে,\" সিনজেনটার একজন মুখপাত্র রয়টার্সকে বলেছেন, তবে আরও বিশদে যেতে অস্বীকার করেছেন। সম্পত্তি সেক্টরে, ম্যাপলেট্রি ইনভেস্টমেন্টস প্রথম ত্রৈমাসিকের প্রথম দিকে কমপক্ষে S$1 বিলিয়ন ($771 মিলিয়ন) একটি সিঙ্গাপুর আইপিও বিবেচনা করছে, যখন অ্যাসেট ওয়ার্ল্ড কর্পোরেশনের AWC লাইফস্টাইল প্রপার্টি REIT থাইল্যান্ডে $1 বিলিয়ন পর্যন্ত সংগ্রহ করতে চাইছে, পরিকল্পনার প্রত্যক্ষ জ্ঞান থাকা দুই ব্যক্তি বলেছেন। ম্যাপলেট্রি মন্তব্য করতে অস্বীকৃতি জানায়, যখন অ্যাসেট ওয়ার্ল্ড মন্তব্যের অনুরোধে সাড়া দেয়নি। এশিয়া-প্যাসিফিক আইপিও 2026 সালের প্রথম 11 মাসে $ 106.7 বিলিয়ন সংগ্রহ করেছে, যা এক বছর আগের একই সময়ের থেকে 28% বেশি, LSEG ডেটা দেখায়। প্রযুক্তি, মিডিয়া এবং টেলিকম কোম্পানিগুলি মোটের 53% এর জন্য দায়ী, যা এক বছর আগের উত্থাপিত পরিমাণের প্রায় চারগুণ এবং এখন পর্যন্ত সর্বোচ্চ। এই বছর এশিয়ার প্রধান AI এবং সেমিকন্ডাক্টর-সংযুক্ত তালিকার মধ্যে রয়েছে চীনা চিপমেকার CXMT, যা $8.6 বিলিয়ন, চাইনিজ হিউম্যানয়েড রোবট নির্মাতা Unitree, যেটি প্রায় $900 মিলিয়ন, এবং চীনা AI চিপ ডিজাইনার বীরেন, যা হংকংয়ে প্রায় $720 মিলিয়ন সংগ্রহ করেছে।",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-15T05:25:00Z",
+              "date": "2026-12-15",
+              "det": {
+                "upd": "2026-12-15T05:25:00Z",
+                "what": "Healthcare, consumer and other traditional businesses are likely to gain ground in Asia's IPO market in 2027 as stretched artificial intelligence valuations and mounting debt drive investors towards companies with steadier earnings and cash flows, bankers said. The shift comes as investors assess the sustainability of the last few years' AI infrastructure building boom, fuelled by heavy borrowing, with rising interest rates and chip export curbs weighing on markets from China to South Korea and leading to a pause in some financing deals. While AI-related listings are expected to remain a major part of Asia's IPO pipeline, bankers and analysts said investors will be more selective, scrutinising valuations, debt levels and earnings prospects while seeking to diversify beyond the sector. Among the companies looking to capitalise on that demand is Malaysian private hospital operator Asia OneHealthcare, which is seeking to raise more than $2 billion as early as the first quarter, two people with knowledge of the matter said. The people spoke on condition of anonymity as the deals are confidential. Asia OneHealthcare told Reuters it had started the application process with Malaysia's Securities Commission for a potential IPO, but declined to give further details. Advisers to Swiss-Chinese agrochemicals group Syngenta are targeting a valuation of at least $66 billion for its planned Hong Kong IPO, likely to take place early next year, Reuters reported in October, citing people familiar with the matter. \"An IPO remains a strategic option,\" a Syngenta spokesman told Reuters, but declined to go into further details. In the property sector, Mapletree Investments is considering a Singapore IPO of at least S$1 billion ($771 million) as early as the first quarter, while Asset World C"
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "translated"
@@ -19543,7 +19585,7 @@
     {
       "date": "2026-12",
       "source": "researched-archive",
-      "updatedAt": "2026-12-15T05:32:18Z",
+      "updatedAt": "2026-12-15T05:39:42Z",
       "title_en": "December 2026 — Monthly Affairs",
       "title_bn": "মাসিক কারেন্ট অ্যাফেয়ার্স — ডিসেম্বর ২০২৬",
       "top": [
@@ -25517,6 +25559,30 @@
               "language": "bn",
               "publishedAt": "2026-12-15T05:29:56Z",
               "date": "2026-12-15"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1190462",
+              "en": "Original Bangla headline: প্রধানমন্ত্রীর সভাপতিত্বে একনেকের বৈঠক চলছে",
+              "bn": "প্রধানমন্ত্রীর সভাপতিত্বে একনেকের বৈঠক চলছে",
+              "d_en": "Original Bengali-source description: প্রধানমন্ত্রী তারেক রহমানের সভাপতিত্বে জাতীয় অর্থনৈতিক পরিষদের নির্বাহী কমিটির (একনেক) বৈঠক চলছে...",
+              "d_bn": "প্রধানমন্ত্রী তারেক রহমানের সভাপতিত্বে জাতীয় অর্থনৈতিক পরিষদের নির্বাহী কমিটির (একনেক) বৈঠক চলছে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-15T05:38:52Z",
+              "date": "2026-12-15"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/world/middle-east/b3kohobemc",
+              "en": "Original Bangla headline: আইজেনকটের নতুন সরকার আসার পর লেবাননে প্রথম হামলা চালাল ইসরায়েল",
+              "bn": "আইজেনকটের নতুন সরকার আসার পর লেবাননে প্রথম হামলা চালাল ইসরায়েল",
+              "d_en": "Original Bengali-source description: এক্সে দেওয়া এক বিবৃতিতে ইসরায়েলি সামরিক বাহিনী বলেছে, ‘হিজবুল্লাহ যাতে তাদের অস্ত্র উৎপাদনের সক্ষমতা পুনরুদ্ধার করতে না পারে, সে জন্য এ হামলা চালানো হয়েছে।’",
+              "d_bn": "এক্সে দেওয়া এক বিবৃতিতে ইসরায়েলি সামরিক বাহিনী বলেছে, ‘হিজবুল্লাহ যাতে তাদের অস্ত্র উৎপাদনের সক্ষমতা পুনরুদ্ধার করতে না পারে, সে জন্য এ হামলা চালানো হয়েছে।’",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-15T05:26:24Z",
+              "date": "2026-12-15"
             }
           ]
         },
@@ -26690,6 +26756,24 @@
               "det": {
                 "upd": "2026-12-15T05:00:00Z",
                 "what": "The United States and Vietnam have signed a trade agreement that includes the purchase of Boeing aircraft and the removal of tariffs on almost all US goods, President Donald Trump said yesterday (14 December) on the sidelines of the Group of 20 summit. Under the agreement, Sun PhuQuoc Airways, a major Vietnamese airline, will purchase more than 20 Boeing 777 aircraft in a deal worth $13.2 billion, according to a White House statement. The deal is expected to support more than 51,000 manufacturing jobs in the United States. Trump also said US companies would provide engine maintenance services for several Vietnamese commercial airlines. Vietnam has further agreed to purchase record amounts of US defence equipment and more than $2.6 billion worth of American agricultural products. The agreement gives Trump a tangible outcome from the G20 summit, where leaders of the world's largest economies are discussing trade, artificial intelligence, conflicts and other global issues amid growing divisions. Trump also announced that a similar trade agreement had been signed with India later on Monday. However, US Trade Representative Jamieson Greer subsequently clarified that the ceremony was intended to recognise progress on an interim trade arrangement with New Delhi, rather than formalise a comprehensive trade deal. Earlier this year, the White House announced India's intention to purchase $500 billion worth of American products. Meanwhile, Vietnamese authorities approved plans for a $920 million Trump Tower project in Hanoi on Friday, shortly before Vietnamese President To Lam departed for the G20 summit at Trump's Doral golf resort near Miami. Vietnam has become a major US trading partner over the past decade, with American imports of Vietnamese goods rising sharply to $194 billi"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "translated"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/world/global-economy/ai-reality-check-shifts-asia-2027-ipo-spotlight-safer-bets-1633636",
+              "en": "AI reality check shifts Asia 2027 IPO spotlight to safer bets",
+              "bn": "এআই রিয়েলিটি চেক এশিয়া 2027 আইপিও স্পটলাইটকে নিরাপদ বাজিতে স্থানান্তরিত করে",
+              "d_en": "Healthcare, consumer and other traditional businesses are likely to gain ground in Asia's IPO market in 2027 as stretched artificial intelligence valuations and mounting debt drive investors towards companies with steadier earnings and cash flows, bankers said. The shift comes as investors assess the sustainability of the last few years' AI infrastructure building boom, fuelled by heavy borrowing, with rising interest rates and chip export curbs weighing on markets from China to South Korea and leading to a pause in some financing deals. While AI-related listings are expected to remain a major part of Asia's IPO pipeline, bankers and analysts said investors will be more selective, scrutinising valuations, debt levels and earnings prospects while seeking to diversify beyond the sector. Among the companies looking to capitalise on that demand is Malaysian private hospital operator Asia OneHealthcare, which is seeking to raise more than $2 billion as early as the first quarter, two people with knowledge of the matter said. The people spoke on condition of anonymity as the deals are confidential. Asia OneHealthcare told Reuters it had started the application process with Malaysia's Securities Commission for a potential IPO, but declined to give further details. Advisers to Swiss-Chinese agrochemicals group Syngenta are targeting a valuation of at least $66 billion for its planned Hong Kong IPO, likely to take place early next year, Reuters reported in October, citing people familiar with the matter. \"An IPO remains a strategic option,\" a Syngenta spokesman told Reuters, but declined to go into further details. In the property sector, Mapletree Investments is considering a Singapore IPO of at least S$1 billion ($771 million) as early as the first quarter, while Asset World Corp's AWC Lifestyle Property REIT is looking to raise up to $1 billion in Thailand, two people with direct knowledge of the plans said. Mapletree declined to comment, while Asset World did not respond to requests for comment. Asia-Pacific IPOs raised $106.7 billion in the first 11 months of 2026, up 28% from the same period a year earlier, LSEG data showed. Technology, media and telecoms companies accounted for 53% of the total, nearly four times the amount raised a year earlier and the highest ever. Major AI and semiconductor-linked listings in Asia this year included Chinese chipmaker CXMT, which raised $8.6 billion, Chinese humanoid robot maker Unitree, which raised about $900 million, and Chinese AI chip designer Biren, which raised about $720 million in Hong Kong.",
+              "d_bn": "স্বাস্থ্যসেবা, ভোক্তা এবং অন্যান্য ঐতিহ্যবাহী ব্যবসাগুলি 2027 সালে এশিয়ার আইপিও বাজারে স্থান লাভ করবে কারণ কৃত্রিম বুদ্ধিমত্তার প্রসারিত মূল্যায়ন এবং স্থির আয় এবং নগদ প্রবাহ সহ কোম্পানিগুলির দিকে বিনিয়োগকারীদের ঋণ চালনা করা, ব্যাংকাররা বলেছেন। ক্রমবর্ধমান সুদের হার এবং চিপ রপ্তানি নিষেধাজ্ঞার সাথে চীন থেকে দক্ষিণ কোরিয়ার বাজারের উপর ওজনের এবং কিছু অর্থায়নের চুক্তিতে বিরতির দিকে নিয়ে যাওয়ার কারণে, বিনিয়োগকারীরা গত কয়েক বছরের AI অবকাঠামো নির্মাণের বুমের স্থায়িত্ব মূল্যায়ন করার সময় এসেছে। যদিও এআই-সম্পর্কিত তালিকাগুলি এশিয়ার আইপিও পাইপলাইনের একটি প্রধান অংশ হিসাবে থাকবে বলে আশা করা হচ্ছে, ব্যাঙ্কার এবং বিশ্লেষকরা বলেছেন যে বিনিয়োগকারীরা আরও বেশি নির্বাচনী হবে, মূল্যায়ন, ঋণের মাত্রা এবং উপার্জনের সম্ভাবনা যাচাই করে খাতের বাইরে বৈচিত্র্য আনতে চাইবে। এই চাহিদাকে পুঁজি করতে চাওয়া সংস্থাগুলির মধ্যে রয়েছে মালয়েশিয়ার বেসরকারি হাসপাতাল অপারেটর এশিয়া ওয়ানহেলথকেয়ার, যা প্রথম প্রান্তিকের প্রথম দিকে 2 বিলিয়ন ডলারেরও বেশি সংগ্রহ করতে চাইছে, বিষয়টি সম্পর্কে জ্ঞানী দুই ব্যক্তি জানিয়েছেন। চুক্তিগুলি গোপনীয় হওয়ায় লোকেরা নাম প্রকাশ না করার শর্তে কথা বলেছেন। এশিয়া ওয়ানহেলথকেয়ার রয়টার্সকে বলেছে যে এটি একটি সম্ভাব্য আইপিওর জন্য মালয়েশিয়ার সিকিউরিটিজ কমিশনের সাথে আবেদন প্রক্রিয়া শুরু করেছে, তবে আরও বিস্তারিত জানাতে অস্বীকার করেছে। সুইস-চীনা কৃষি রাসায়নিক গ্রুপ সিনজেনটার উপদেষ্টারা তার পরিকল্পিত হংকং আইপিওর জন্য কমপক্ষে $66 বিলিয়ন মূল্য নির্ধারণের লক্ষ্যমাত্রা নিচ্ছেন, যা আগামী বছরের শুরুতে হতে পারে, রয়টার্স অক্টোবরে বিষয়টির সাথে পরিচিত ব্যক্তিদের উদ্ধৃত করে রিপোর্ট করেছে। \"একটি আইপিও একটি কৌশলগত বিকল্প রয়ে গেছে,\" সিনজেনটার একজন মুখপাত্র রয়টার্সকে বলেছেন, তবে আরও বিশদে যেতে অস্বীকার করেছেন। সম্পত্তি সেক্টরে, ম্যাপলেট্রি ইনভেস্টমেন্টস প্রথম ত্রৈমাসিকের প্রথম দিকে কমপক্ষে S$1 বিলিয়ন ($771 মিলিয়ন) একটি সিঙ্গাপুর আইপিও বিবেচনা করছে, যখন অ্যাসেট ওয়ার্ল্ড কর্পোরেশনের AWC লাইফস্টাইল প্রপার্টি REIT থাইল্যান্ডে $1 বিলিয়ন পর্যন্ত সংগ্রহ করতে চাইছে, পরিকল্পনার প্রত্যক্ষ জ্ঞান থাকা দুই ব্যক্তি বলেছেন। ম্যাপলেট্রি মন্তব্য করতে অস্বীকৃতি জানায়, যখন অ্যাসেট ওয়ার্ল্ড মন্তব্যের অনুরোধে সাড়া দেয়নি। এশিয়া-প্যাসিফিক আইপিও 2026 সালের প্রথম 11 মাসে $ 106.7 বিলিয়ন সংগ্রহ করেছে, যা এক বছর আগের একই সময়ের থেকে 28% বেশি, LSEG ডেটা দেখায়। প্রযুক্তি, মিডিয়া এবং টেলিকম কোম্পানিগুলি মোটের 53% এর জন্য দায়ী, যা এক বছর আগের উত্থাপিত পরিমাণের প্রায় চারগুণ এবং এখন পর্যন্ত সর্বোচ্চ। এই বছর এশিয়ার প্রধান AI এবং সেমিকন্ডাক্টর-সংযুক্ত তালিকার মধ্যে রয়েছে চীনা চিপমেকার CXMT, যা $8.6 বিলিয়ন, চাইনিজ হিউম্যানয়েড রোবট নির্মাতা Unitree, যেটি প্রায় $900 মিলিয়ন, এবং চীনা AI চিপ ডিজাইনার বীরেন, যা হংকংয়ে প্রায় $720 মিলিয়ন সংগ্রহ করেছে।",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-15T05:25:00Z",
+              "date": "2026-12-15",
+              "det": {
+                "upd": "2026-12-15T05:25:00Z",
+                "what": "Healthcare, consumer and other traditional businesses are likely to gain ground in Asia's IPO market in 2027 as stretched artificial intelligence valuations and mounting debt drive investors towards companies with steadier earnings and cash flows, bankers said. The shift comes as investors assess the sustainability of the last few years' AI infrastructure building boom, fuelled by heavy borrowing, with rising interest rates and chip export curbs weighing on markets from China to South Korea and leading to a pause in some financing deals. While AI-related listings are expected to remain a major part of Asia's IPO pipeline, bankers and analysts said investors will be more selective, scrutinising valuations, debt levels and earnings prospects while seeking to diversify beyond the sector. Among the companies looking to capitalise on that demand is Malaysian private hospital operator Asia OneHealthcare, which is seeking to raise more than $2 billion as early as the first quarter, two people with knowledge of the matter said. The people spoke on condition of anonymity as the deals are confidential. Asia OneHealthcare told Reuters it had started the application process with Malaysia's Securities Commission for a potential IPO, but declined to give further details. Advisers to Swiss-Chinese agrochemicals group Syngenta are targeting a valuation of at least $66 billion for its planned Hong Kong IPO, likely to take place early next year, Reuters reported in October, citing people familiar with the matter. \"An IPO remains a strategic option,\" a Syngenta spokesman told Reuters, but declined to go into further details. In the property sector, Mapletree Investments is considering a Singapore IPO of at least S$1 billion ($771 million) as early as the first quarter, while Asset World C"
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "translated"
@@ -34322,7 +34406,7 @@
     {
       "date": "2026",
       "source": "researched-archive",
-      "updatedAt": "2026-12-15T05:32:18Z",
+      "updatedAt": "2026-12-15T05:39:42Z",
       "title_en": "Yearly Current Affairs — 2026",
       "title_bn": "বার্ষিক কারেন্ট অ্যাফেয়ার্স — ২০২৬",
       "top": [
@@ -40744,6 +40828,30 @@
               "language": "bn",
               "publishedAt": "2026-12-15T05:29:56Z",
               "date": "2026-12-15"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1190462",
+              "en": "Original Bangla headline: প্রধানমন্ত্রীর সভাপতিত্বে একনেকের বৈঠক চলছে",
+              "bn": "প্রধানমন্ত্রীর সভাপতিত্বে একনেকের বৈঠক চলছে",
+              "d_en": "Original Bengali-source description: প্রধানমন্ত্রী তারেক রহমানের সভাপতিত্বে জাতীয় অর্থনৈতিক পরিষদের নির্বাহী কমিটির (একনেক) বৈঠক চলছে...",
+              "d_bn": "প্রধানমন্ত্রী তারেক রহমানের সভাপতিত্বে জাতীয় অর্থনৈতিক পরিষদের নির্বাহী কমিটির (একনেক) বৈঠক চলছে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-15T05:38:52Z",
+              "date": "2026-12-15"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/world/middle-east/b3kohobemc",
+              "en": "Original Bangla headline: আইজেনকটের নতুন সরকার আসার পর লেবাননে প্রথম হামলা চালাল ইসরায়েল",
+              "bn": "আইজেনকটের নতুন সরকার আসার পর লেবাননে প্রথম হামলা চালাল ইসরায়েল",
+              "d_en": "Original Bengali-source description: এক্সে দেওয়া এক বিবৃতিতে ইসরায়েলি সামরিক বাহিনী বলেছে, ‘হিজবুল্লাহ যাতে তাদের অস্ত্র উৎপাদনের সক্ষমতা পুনরুদ্ধার করতে না পারে, সে জন্য এ হামলা চালানো হয়েছে।’",
+              "d_bn": "এক্সে দেওয়া এক বিবৃতিতে ইসরায়েলি সামরিক বাহিনী বলেছে, ‘হিজবুল্লাহ যাতে তাদের অস্ত্র উৎপাদনের সক্ষমতা পুনরুদ্ধার করতে না পারে, সে জন্য এ হামলা চালানো হয়েছে।’",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-15T05:26:24Z",
+              "date": "2026-12-15"
             }
           ]
         },
@@ -41953,6 +42061,24 @@
               "det": {
                 "upd": "2026-12-15T05:00:00Z",
                 "what": "The United States and Vietnam have signed a trade agreement that includes the purchase of Boeing aircraft and the removal of tariffs on almost all US goods, President Donald Trump said yesterday (14 December) on the sidelines of the Group of 20 summit. Under the agreement, Sun PhuQuoc Airways, a major Vietnamese airline, will purchase more than 20 Boeing 777 aircraft in a deal worth $13.2 billion, according to a White House statement. The deal is expected to support more than 51,000 manufacturing jobs in the United States. Trump also said US companies would provide engine maintenance services for several Vietnamese commercial airlines. Vietnam has further agreed to purchase record amounts of US defence equipment and more than $2.6 billion worth of American agricultural products. The agreement gives Trump a tangible outcome from the G20 summit, where leaders of the world's largest economies are discussing trade, artificial intelligence, conflicts and other global issues amid growing divisions. Trump also announced that a similar trade agreement had been signed with India later on Monday. However, US Trade Representative Jamieson Greer subsequently clarified that the ceremony was intended to recognise progress on an interim trade arrangement with New Delhi, rather than formalise a comprehensive trade deal. Earlier this year, the White House announced India's intention to purchase $500 billion worth of American products. Meanwhile, Vietnamese authorities approved plans for a $920 million Trump Tower project in Hanoi on Friday, shortly before Vietnamese President To Lam departed for the G20 summit at Trump's Doral golf resort near Miami. Vietnam has become a major US trading partner over the past decade, with American imports of Vietnamese goods rising sharply to $194 billi"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "translated"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/world/global-economy/ai-reality-check-shifts-asia-2027-ipo-spotlight-safer-bets-1633636",
+              "en": "AI reality check shifts Asia 2027 IPO spotlight to safer bets",
+              "bn": "এআই রিয়েলিটি চেক এশিয়া 2027 আইপিও স্পটলাইটকে নিরাপদ বাজিতে স্থানান্তরিত করে",
+              "d_en": "Healthcare, consumer and other traditional businesses are likely to gain ground in Asia's IPO market in 2027 as stretched artificial intelligence valuations and mounting debt drive investors towards companies with steadier earnings and cash flows, bankers said. The shift comes as investors assess the sustainability of the last few years' AI infrastructure building boom, fuelled by heavy borrowing, with rising interest rates and chip export curbs weighing on markets from China to South Korea and leading to a pause in some financing deals. While AI-related listings are expected to remain a major part of Asia's IPO pipeline, bankers and analysts said investors will be more selective, scrutinising valuations, debt levels and earnings prospects while seeking to diversify beyond the sector. Among the companies looking to capitalise on that demand is Malaysian private hospital operator Asia OneHealthcare, which is seeking to raise more than $2 billion as early as the first quarter, two people with knowledge of the matter said. The people spoke on condition of anonymity as the deals are confidential. Asia OneHealthcare told Reuters it had started the application process with Malaysia's Securities Commission for a potential IPO, but declined to give further details. Advisers to Swiss-Chinese agrochemicals group Syngenta are targeting a valuation of at least $66 billion for its planned Hong Kong IPO, likely to take place early next year, Reuters reported in October, citing people familiar with the matter. \"An IPO remains a strategic option,\" a Syngenta spokesman told Reuters, but declined to go into further details. In the property sector, Mapletree Investments is considering a Singapore IPO of at least S$1 billion ($771 million) as early as the first quarter, while Asset World Corp's AWC Lifestyle Property REIT is looking to raise up to $1 billion in Thailand, two people with direct knowledge of the plans said. Mapletree declined to comment, while Asset World did not respond to requests for comment. Asia-Pacific IPOs raised $106.7 billion in the first 11 months of 2026, up 28% from the same period a year earlier, LSEG data showed. Technology, media and telecoms companies accounted for 53% of the total, nearly four times the amount raised a year earlier and the highest ever. Major AI and semiconductor-linked listings in Asia this year included Chinese chipmaker CXMT, which raised $8.6 billion, Chinese humanoid robot maker Unitree, which raised about $900 million, and Chinese AI chip designer Biren, which raised about $720 million in Hong Kong.",
+              "d_bn": "স্বাস্থ্যসেবা, ভোক্তা এবং অন্যান্য ঐতিহ্যবাহী ব্যবসাগুলি 2027 সালে এশিয়ার আইপিও বাজারে স্থান লাভ করবে কারণ কৃত্রিম বুদ্ধিমত্তার প্রসারিত মূল্যায়ন এবং স্থির আয় এবং নগদ প্রবাহ সহ কোম্পানিগুলির দিকে বিনিয়োগকারীদের ঋণ চালনা করা, ব্যাংকাররা বলেছেন। ক্রমবর্ধমান সুদের হার এবং চিপ রপ্তানি নিষেধাজ্ঞার সাথে চীন থেকে দক্ষিণ কোরিয়ার বাজারের উপর ওজনের এবং কিছু অর্থায়নের চুক্তিতে বিরতির দিকে নিয়ে যাওয়ার কারণে, বিনিয়োগকারীরা গত কয়েক বছরের AI অবকাঠামো নির্মাণের বুমের স্থায়িত্ব মূল্যায়ন করার সময় এসেছে। যদিও এআই-সম্পর্কিত তালিকাগুলি এশিয়ার আইপিও পাইপলাইনের একটি প্রধান অংশ হিসাবে থাকবে বলে আশা করা হচ্ছে, ব্যাঙ্কার এবং বিশ্লেষকরা বলেছেন যে বিনিয়োগকারীরা আরও বেশি নির্বাচনী হবে, মূল্যায়ন, ঋণের মাত্রা এবং উপার্জনের সম্ভাবনা যাচাই করে খাতের বাইরে বৈচিত্র্য আনতে চাইবে। এই চাহিদাকে পুঁজি করতে চাওয়া সংস্থাগুলির মধ্যে রয়েছে মালয়েশিয়ার বেসরকারি হাসপাতাল অপারেটর এশিয়া ওয়ানহেলথকেয়ার, যা প্রথম প্রান্তিকের প্রথম দিকে 2 বিলিয়ন ডলারেরও বেশি সংগ্রহ করতে চাইছে, বিষয়টি সম্পর্কে জ্ঞানী দুই ব্যক্তি জানিয়েছেন। চুক্তিগুলি গোপনীয় হওয়ায় লোকেরা নাম প্রকাশ না করার শর্তে কথা বলেছেন। এশিয়া ওয়ানহেলথকেয়ার রয়টার্সকে বলেছে যে এটি একটি সম্ভাব্য আইপিওর জন্য মালয়েশিয়ার সিকিউরিটিজ কমিশনের সাথে আবেদন প্রক্রিয়া শুরু করেছে, তবে আরও বিস্তারিত জানাতে অস্বীকার করেছে। সুইস-চীনা কৃষি রাসায়নিক গ্রুপ সিনজেনটার উপদেষ্টারা তার পরিকল্পিত হংকং আইপিওর জন্য কমপক্ষে $66 বিলিয়ন মূল্য নির্ধারণের লক্ষ্যমাত্রা নিচ্ছেন, যা আগামী বছরের শুরুতে হতে পারে, রয়টার্স অক্টোবরে বিষয়টির সাথে পরিচিত ব্যক্তিদের উদ্ধৃত করে রিপোর্ট করেছে। \"একটি আইপিও একটি কৌশলগত বিকল্প রয়ে গেছে,\" সিনজেনটার একজন মুখপাত্র রয়টার্সকে বলেছেন, তবে আরও বিশদে যেতে অস্বীকার করেছেন। সম্পত্তি সেক্টরে, ম্যাপলেট্রি ইনভেস্টমেন্টস প্রথম ত্রৈমাসিকের প্রথম দিকে কমপক্ষে S$1 বিলিয়ন ($771 মিলিয়ন) একটি সিঙ্গাপুর আইপিও বিবেচনা করছে, যখন অ্যাসেট ওয়ার্ল্ড কর্পোরেশনের AWC লাইফস্টাইল প্রপার্টি REIT থাইল্যান্ডে $1 বিলিয়ন পর্যন্ত সংগ্রহ করতে চাইছে, পরিকল্পনার প্রত্যক্ষ জ্ঞান থাকা দুই ব্যক্তি বলেছেন। ম্যাপলেট্রি মন্তব্য করতে অস্বীকৃতি জানায়, যখন অ্যাসেট ওয়ার্ল্ড মন্তব্যের অনুরোধে সাড়া দেয়নি। এশিয়া-প্যাসিফিক আইপিও 2026 সালের প্রথম 11 মাসে $ 106.7 বিলিয়ন সংগ্রহ করেছে, যা এক বছর আগের একই সময়ের থেকে 28% বেশি, LSEG ডেটা দেখায়। প্রযুক্তি, মিডিয়া এবং টেলিকম কোম্পানিগুলি মোটের 53% এর জন্য দায়ী, যা এক বছর আগের উত্থাপিত পরিমাণের প্রায় চারগুণ এবং এখন পর্যন্ত সর্বোচ্চ। এই বছর এশিয়ার প্রধান AI এবং সেমিকন্ডাক্টর-সংযুক্ত তালিকার মধ্যে রয়েছে চীনা চিপমেকার CXMT, যা $8.6 বিলিয়ন, চাইনিজ হিউম্যানয়েড রোবট নির্মাতা Unitree, যেটি প্রায় $900 মিলিয়ন, এবং চীনা AI চিপ ডিজাইনার বীরেন, যা হংকংয়ে প্রায় $720 মিলিয়ন সংগ্রহ করেছে।",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-15T05:25:00Z",
+              "date": "2026-12-15",
+              "det": {
+                "upd": "2026-12-15T05:25:00Z",
+                "what": "Healthcare, consumer and other traditional businesses are likely to gain ground in Asia's IPO market in 2027 as stretched artificial intelligence valuations and mounting debt drive investors towards companies with steadier earnings and cash flows, bankers said. The shift comes as investors assess the sustainability of the last few years' AI infrastructure building boom, fuelled by heavy borrowing, with rising interest rates and chip export curbs weighing on markets from China to South Korea and leading to a pause in some financing deals. While AI-related listings are expected to remain a major part of Asia's IPO pipeline, bankers and analysts said investors will be more selective, scrutinising valuations, debt levels and earnings prospects while seeking to diversify beyond the sector. Among the companies looking to capitalise on that demand is Malaysian private hospital operator Asia OneHealthcare, which is seeking to raise more than $2 billion as early as the first quarter, two people with knowledge of the matter said. The people spoke on condition of anonymity as the deals are confidential. Asia OneHealthcare told Reuters it had started the application process with Malaysia's Securities Commission for a potential IPO, but declined to give further details. Advisers to Swiss-Chinese agrochemicals group Syngenta are targeting a valuation of at least $66 billion for its planned Hong Kong IPO, likely to take place early next year, Reuters reported in October, citing people familiar with the matter. \"An IPO remains a strategic option,\" a Syngenta spokesman told Reuters, but declined to go into further details. In the property sector, Mapletree Investments is considering a Singapore IPO of at least S$1 billion ($771 million) as early as the first quarter, while Asset World C"
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "translated"
@@ -50666,7 +50792,7 @@
   "digest": [
     {
       "date": "2026-12-15",
-      "updatedAt": "2026-12-15T05:32:18Z",
+      "updatedAt": "2026-12-15T05:39:42Z",
       "topics": [
         {
           "cat": "intl",
@@ -53174,6 +53300,39 @@
           "url": "https://www.jagonews24.com/politics/news/1190461",
           "date": "2026-12-15",
           "publishedAt": "2026-12-15T05:29:56Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: প্রধানমন্ত্রীর সভাপতিত্বে একনেকের বৈঠক চলছে",
+          "title_bn": "প্রধানমন্ত্রীর সভাপতিত্বে একনেকের বৈঠক চলছে",
+          "sum_bn": "প্রধানমন্ত্রী তারেক রহমানের সভাপতিত্বে জাতীয় অর্থনৈতিক পরিষদের নির্বাহী কমিটির (একনেক) বৈঠক চলছে...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1190462",
+          "date": "2026-12-15",
+          "publishedAt": "2026-12-15T05:38:52Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: আইজেনকটের নতুন সরকার আসার পর লেবাননে প্রথম হামলা চালাল ইসরায়েল",
+          "title_bn": "আইজেনকটের নতুন সরকার আসার পর লেবাননে প্রথম হামলা চালাল ইসরায়েল",
+          "sum_bn": "এক্সে দেওয়া এক বিবৃতিতে ইসরায়েলি সামরিক বাহিনী বলেছে, ‘হিজবুল্লাহ যাতে তাদের অস্ত্র উৎপাদনের সক্ষমতা পুনরুদ্ধার করতে না পারে, সে জন্য এ হামলা চালানো হয়েছে।’",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/world/middle-east/b3kohobemc",
+          "date": "2026-12-15",
+          "publishedAt": "2026-12-15T05:26:24Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "eco",
+          "title_en": "AI reality check shifts Asia 2027 IPO spotlight to safer bets",
+          "title_bn": "",
+          "sum_bn": "",
+          "src": "The Business Standard",
+          "url": "https://www.tbsnews.net/world/global-economy/ai-reality-check-shifts-asia-2027-ipo-spotlight-safer-bets-1633636",
+          "date": "2026-12-15",
+          "publishedAt": "2026-12-15T05:25:00Z",
           "feed": "rss"
         }
       ],
@@ -66677,6 +66836,8 @@
           "id": "teletalk-dcfeni-2027-01-17",
           "org_bn": "জেলা প্রশাসকের কার্যালয়, ফেনী",
           "org_en": "DC Office Feni",
+          "title_en": "DC Office Feni",
+          "title_bn": "জেলা প্রশাসকের কার্যালয়, ফেনী",
           "cat": "other",
           "start": "2026-12-08",
           "end": "2027-01-17",
@@ -66690,6 +66851,8 @@
           "id": "teletalk-dphe-2027-01-12",
           "org_bn": "জনস্বাস্থ্য প্রকৌশল অধিদপ্তর",
           "org_en": "Department of Public Health Engineering",
+          "title_en": "Department of Public Health Engineering",
+          "title_bn": "জনস্বাস্থ্য প্রকৌশল অধিদপ্তর",
           "cat": "other",
           "start": "2026-12-13",
           "end": "2027-01-12",
@@ -66703,6 +66866,8 @@
           "id": "teletalk-dcnarail-2027-01-08",
           "org_bn": "জেলা প্রশাসকের কার্যালয়, নড়াইল",
           "org_en": "Office of the Deputy Commissioner, Narail",
+          "title_en": "Office of the Deputy Commissioner, Narail",
+          "title_bn": "জেলা প্রশাসকের কার্যালয়, নড়াইল",
           "cat": "other",
           "start": "2026-12-09",
           "end": "2027-01-08",
@@ -66716,6 +66881,8 @@
           "id": "teletalk-digctg-2027-01-08",
           "org_bn": "রেঞ্জ ডিআইজি কার্যালয়, চট্টগ্রাম",
           "org_en": "Office of the Range Deputy Inspector General (DIG)",
+          "title_en": "Office of the Range Deputy Inspector General (DIG)",
+          "title_bn": "রেঞ্জ ডিআইজি কার্যালয়, চট্টগ্রাম",
           "cat": "other",
           "start": "2026-12-09",
           "end": "2027-01-08",
@@ -66729,6 +66896,8 @@
           "id": "teletalk-baccp-2027-01-08",
           "org_bn": "প্রতিরক্ষা মন্ত্রণালয় / BACCP",
           "org_en": "Secretary Ministry of Defence",
+          "title_en": "Secretary Ministry of Defence",
+          "title_bn": "প্রতিরক্ষা মন্ত্রণালয় / BACCP",
           "cat": "other",
           "start": "2026-12-09",
           "end": "2027-01-08",
@@ -66742,6 +66911,8 @@
           "id": "teletalk-rrfrangpur-2027-01-07",
           "org_bn": "রেঞ্জ রিজার্ভ ফোর্স, রংপুর",
           "org_en": "Office of the Commandant (Additional DIG) RRF,RANGPUR",
+          "title_en": "Office of the Commandant (Additional DIG) RRF,RANGPUR",
+          "title_bn": "রেঞ্জ রিজার্ভ ফোর্স, রংপুর",
           "cat": "other",
           "start": "2026-12-09",
           "end": "2027-01-07",
@@ -66755,6 +66926,8 @@
           "id": "teletalk-dckc-2027-01-02",
           "org_bn": "জেলা প্রশাসকের কার্যালয়, খাগড়াছড়ি",
           "org_en": "DC Office, khagrachhari",
+          "title_en": "DC Office, khagrachhari",
+          "title_bn": "জেলা প্রশাসকের কার্যালয়, খাগড়াছড়ি",
           "cat": "other",
           "start": "2026-12-13",
           "end": "2027-01-02",
@@ -66768,6 +66941,8 @@
           "id": "teletalk-dcjashore-2026-12-31",
           "org_bn": "জেলা প্রশাসকের কার্যালয়, যশোর",
           "org_en": "DC Office Jashore",
+          "title_en": "DC Office Jashore",
+          "title_bn": "জেলা প্রশাসকের কার্যালয়, যশোর",
           "cat": "other",
           "start": "2026-12-02",
           "end": "2026-12-31",
@@ -66781,6 +66956,8 @@
           "id": "teletalk-dcrajshahi-2026-12-31",
           "org_bn": "জেলা প্রশাসকের কার্যালয়, রাজশাহী",
           "org_en": "DC Office Rajshahi",
+          "title_en": "DC Office Rajshahi",
+          "title_bn": "জেলা প্রশাসকের কার্যালয়, রাজশাহী",
           "cat": "other",
           "start": "2026-12-08",
           "end": "2026-12-31",
@@ -66794,6 +66971,8 @@
           "id": "teletalk-acc-2026-12-31",
           "org_bn": "দুর্নীতি দমন কমিশন",
           "org_en": "Anti-Corruption Commission",
+          "title_en": "Anti-Corruption Commission",
+          "title_bn": "দুর্নীতি দমন কমিশন",
           "cat": "other",
           "start": "2026-12-09",
           "end": "2026-12-31",
@@ -66807,6 +66986,8 @@
           "id": "teletalk-hed-2026-12-31",
           "org_bn": "স্বাস্থ্য প্রকৌশল অধিদপ্তর",
           "org_en": "Health Engineering Department",
+          "title_en": "Health Engineering Department",
+          "title_bn": "স্বাস্থ্য প্রকৌশল অধিদপ্তর",
           "cat": "other",
           "start": "2026-12-10",
           "end": "2026-12-31",
@@ -66820,6 +67001,8 @@
           "id": "teletalk-dme-2026-12-31",
           "org_bn": "মাদ্রাসা শিক্ষা অধিদপ্তর",
           "org_en": "Directorate of Madrasha Education",
+          "title_en": "Directorate of Madrasha Education",
+          "title_bn": "মাদ্রাসা শিক্ষা অধিদপ্তর",
           "cat": "other",
           "start": "2026-12-10",
           "end": "2026-12-31",
@@ -66833,6 +67016,8 @@
           "id": "teletalk-pmgcc-2026-12-30",
           "org_bn": "ডাক বিভাগের কেন্দ্রীয় সার্কেল",
           "org_en": "Office of the Postmaster General, Central Circle",
+          "title_en": "Office of the Postmaster General, Central Circle",
+          "title_bn": "ডাক বিভাগের কেন্দ্রীয় সার্কেল",
           "cat": "other",
           "start": "2026-11-30",
           "end": "2026-12-30",
@@ -66846,6 +67031,8 @@
           "id": "teletalk-tax8-2026-12-30",
           "org_bn": "কর অঞ্চল-৮, ঢাকা",
           "org_en": "Office of The Commissioner of Taxes Taxes Zone-8, Dhaka",
+          "title_en": "Office of The Commissioner of Taxes Taxes Zone-8, Dhaka",
+          "title_bn": "কর অঞ্চল-৮, ঢাকা",
           "cat": "other",
           "start": "2026-12-10",
           "end": "2026-12-30",
@@ -66859,6 +67046,8 @@
           "id": "teletalk-sylvat-2026-12-28",
           "org_bn": "কাস্টমস, এক্সাইজ ও ভ্যাট কমিশনারেট, সিলেট",
           "org_en": "Customs, Excise & VAT Commissionerate, Sylhet",
+          "title_en": "Customs, Excise & VAT Commissionerate, Sylhet",
+          "title_bn": "কাস্টমস, এক্সাইজ ও ভ্যাট কমিশনারেট, সিলেট",
           "cat": "other",
           "start": "2026-12-06",
           "end": "2026-12-28",
@@ -66872,6 +67061,8 @@
           "id": "teletalk-cssylhet-2026-12-25",
           "org_bn": "সিভিল সার্জনের কার্যালয়, সিলেট",
           "org_en": "Civil Surgeon's Office, Sylhet",
+          "title_en": "Civil Surgeon's Office, Sylhet",
+          "title_bn": "সিভিল সার্জনের কার্যালয়, সিলেট",
           "cat": "other",
           "start": "2026-11-26",
           "end": "2026-12-25",
@@ -66885,6 +67076,8 @@
           "id": "teletalk-bepza-2026-12-24",
           "org_bn": "বাংলাদেশ রপ্তানি প্রক্রিয়াকরণ এলাকা কর্তৃপক্ষ",
           "org_en": "Bangladesh Export Processing Zones Authority",
+          "title_en": "Bangladesh Export Processing Zones Authority",
+          "title_bn": "বাংলাদেশ রপ্তানি প্রক্রিয়াকরণ এলাকা কর্তৃপক্ষ",
           "cat": "other",
           "start": "2026-11-24",
           "end": "2026-12-24",
@@ -66898,6 +67091,8 @@
           "id": "teletalk-biwtc-2026-12-24",
           "org_bn": "বাংলাদেশ অভ্যন্তরীণ নৌপরিবহন করপোরেশন",
           "org_en": "Bangladesh Inland Water Transport Corporation",
+          "title_en": "Bangladesh Inland Water Transport Corporation",
+          "title_bn": "বাংলাদেশ অভ্যন্তরীণ নৌপরিবহন করপোরেশন",
           "cat": "other",
           "start": "2026-11-25",
           "end": "2026-12-24",
@@ -66911,6 +67106,8 @@
           "id": "teletalk-divcombsl-2026-12-24",
           "org_bn": "বিভাগীয় কমিশনারের কার্যালয়, বরিশাল",
           "org_en": "Office Of The Divisional Commissioner, Barishal",
+          "title_en": "Office Of The Divisional Commissioner, Barishal",
+          "title_bn": "বিভাগীয় কমিশনারের কার্যালয়, বরিশাল",
           "cat": "other",
           "start": "2026-11-25",
           "end": "2026-12-24",
@@ -66924,6 +67121,8 @@
           "id": "teletalk-biam-2026-12-24",
           "org_bn": "বাংলাদেশ ইনস্টিটিউট অব অ্যাডমিনিস্ট্রেশন অ্যান্ড ম্যানেজমেন্ট ফাউন্ডেশন",
           "org_en": "Bangladesh Institute of Administration and Management (BIAM) Foundation",
+          "title_en": "Bangladesh Institute of Administration and Management (BIAM) Foundation",
+          "title_bn": "বাংলাদেশ ইনস্টিটিউট অব অ্যাডমিনিস্ট্রেশন অ্যান্ড ম্যানেজমেন্ট ফাউন্ডেশন",
           "cat": "other",
           "start": "2026-12-01",
           "end": "2026-12-24",
@@ -66937,6 +67136,8 @@
           "id": "teletalk-tax23-2026-12-23",
           "org_bn": "কর অঞ্চল-২৩, ঢাকা",
           "org_en": "Office of The Commissioner of Taxes Taxes Zone-23, Dhaka",
+          "title_en": "Office of The Commissioner of Taxes Taxes Zone-23, Dhaka",
+          "title_bn": "কর অঞ্চল-২৩, ঢাকা",
           "cat": "other",
           "start": "2026-12-02",
           "end": "2026-12-23",
@@ -66950,6 +67151,8 @@
           "id": "teletalk-ndr-2026-12-23",
           "org_bn": "প্রধানমন্ত্রীর কার্যালয়",
           "org_en": "Prime Minister's Office",
+          "title_en": "Prime Minister's Office",
+          "title_bn": "প্রধানমন্ত্রীর কার্যালয়",
           "cat": "other",
           "start": "2026-12-03",
           "end": "2026-12-23",
@@ -66963,6 +67166,8 @@
           "id": "teletalk-syltax-2026-12-22",
           "org_bn": "কর অঞ্চল, সিলেট",
           "org_en": "Office of the Commissioner of Taxes Taxes Zone - Sylhet",
+          "title_en": "Office of the Commissioner of Taxes Taxes Zone - Sylhet",
+          "title_bn": "কর অঞ্চল, সিলেট",
           "cat": "other",
           "start": "2026-12-02",
           "end": "2026-12-22",
@@ -66976,6 +67181,8 @@
           "id": "teletalk-ccb-2026-12-21",
           "org_bn": "বাংলাদেশ প্রতিযোগিতা কমিশন",
           "org_en": "Bangladesh Competition Commission",
+          "title_en": "Bangladesh Competition Commission",
+          "title_bn": "বাংলাদেশ প্রতিযোগিতা কমিশন",
           "cat": "other",
           "start": "2026-11-22",
           "end": "2026-12-21",
@@ -66989,6 +67196,8 @@
           "id": "teletalk-tax10-2026-12-21",
           "org_bn": "কর অঞ্চল-১০, ঢাকা",
           "org_en": "Office of The Commissioner of Taxes Taxes Zone-10, Dhaka",
+          "title_en": "Office of The Commissioner of Taxes Taxes Zone-10, Dhaka",
+          "title_bn": "কর অঞ্চল-১০, ঢাকা",
           "cat": "other",
           "start": "2026-11-26",
           "end": "2026-12-21",
@@ -67002,6 +67211,8 @@
           "id": "teletalk-tax24-2026-12-21",
           "org_bn": "কর অঞ্চল-২৪, ঢাকা",
           "org_en": "Office of The Commissioner of Taxes Taxes Zone-24, Dhaka",
+          "title_en": "Office of The Commissioner of Taxes Taxes Zone-24, Dhaka",
+          "title_bn": "কর অঞ্চল-২৪, ঢাকা",
           "cat": "other",
           "start": "2026-12-01",
           "end": "2026-12-21",
@@ -67015,6 +67226,8 @@
           "id": "teletalk-dgi-2026-12-21",
           "org_bn": "কর নিরীক্ষা অধিদপ্তর, ঢাকা",
           "org_en": "Office of The Director General Directorate of Inspection (Taxes), Dhaka",
+          "title_en": "Office of The Director General Directorate of Inspection (Taxes), Dhaka",
+          "title_bn": "কর নিরীক্ষা অধিদপ্তর, ঢাকা",
           "cat": "other",
           "start": "2026-12-01",
           "end": "2026-12-21",
@@ -67028,6 +67241,8 @@
           "id": "teletalk-tax9-2026-12-20",
           "org_bn": "কর অঞ্চল-৯, ঢাকা",
           "org_en": "Office of The Commissioner of Taxes Taxes Zone-9, Dhaka",
+          "title_en": "Office of The Commissioner of Taxes Taxes Zone-9, Dhaka",
+          "title_bn": "কর অঞ্চল-৯, ঢাকা",
           "cat": "other",
           "start": "2026-11-30",
           "end": "2026-12-20",
@@ -67041,6 +67256,8 @@
           "id": "teletalk-msw-2026-12-20",
           "org_bn": "সমাজকল্যাণ মন্ত্রণালয়",
           "org_en": "Ministry of Social Welfare",
+          "title_en": "Ministry of Social Welfare",
+          "title_bn": "সমাজকল্যাণ মন্ত্রণালয়",
           "cat": "other",
           "start": "2026-11-30",
           "end": "2026-12-20",
@@ -67054,6 +67271,8 @@
           "id": "teletalk-katax-2026-12-20",
           "org_bn": "কর আপিল অঞ্চল, খুলনা",
           "org_en": "Office of the Commissioner of Taxes Taxes appeal Zone, Khulna",
+          "title_en": "Office of the Commissioner of Taxes Taxes appeal Zone, Khulna",
+          "title_bn": "কর আপিল অঞ্চল, খুলনা",
           "cat": "other",
           "start": "2026-11-30",
           "end": "2026-12-20",
@@ -67067,6 +67286,8 @@
           "id": "teletalk-rda-2026-12-20",
           "org_bn": "পল্লী উন্নয়ন একাডেমি, বগুড়া",
           "org_en": "Rural Development Academy, Bogura",
+          "title_en": "Rural Development Academy, Bogura",
+          "title_bn": "পল্লী উন্নয়ন একাডেমি, বগুড়া",
           "cat": "other",
           "start": "2026-12-01",
           "end": "2026-12-20",
@@ -67080,6 +67301,8 @@
           "id": "teletalk-bpc-2026-12-19",
           "org_bn": "বাংলাদেশ পেট্রোলিয়াম করপোরেশন",
           "org_en": "Bangladesh Petroleum Corporation",
+          "title_en": "Bangladesh Petroleum Corporation",
+          "title_bn": "বাংলাদেশ পেট্রোলিয়াম করপোরেশন",
           "cat": "other",
           "start": "2026-11-19",
           "end": "2026-12-19",
@@ -67106,6 +67329,8 @@
           "id": "teletalk-dscc-2026-12-15",
           "org_bn": "ঢাকা দক্ষিণ সিটি করপোরেশন",
           "org_en": "Dhaka South City Corporation",
+          "title_en": "Dhaka South City Corporation",
+          "title_bn": "ঢাকা দক্ষিণ সিটি করপোরেশন",
           "cat": "other",
           "start": "2026-11-24",
           "end": "2026-12-15",
@@ -67119,6 +67344,8 @@
           "id": "teletalk-dcsirajganj-2026-12-15",
           "org_bn": "জেলা প্রশাসকের কার্যালয়, সিরাজগঞ্জ",
           "org_en": "DC Office Sirajganj",
+          "title_en": "DC Office Sirajganj",
+          "title_bn": "জেলা প্রশাসকের কার্যালয়, সিরাজগঞ্জ",
           "cat": "other",
           "start": "2026-11-25",
           "end": "2026-12-15",
@@ -67132,6 +67359,8 @@
           "id": "teletalk-dcctg-2026-12-15",
           "org_bn": "জেলা প্রশাসকের কার্যালয়, চট্টগ্রাম",
           "org_en": "DC Office Chattogram",
+          "title_en": "DC Office Chattogram",
+          "title_bn": "জেলা প্রশাসকের কার্যালয়, চট্টগ্রাম",
           "cat": "other",
           "start": "2026-12-01",
           "end": "2026-12-15",
@@ -67158,6 +67387,8 @@
           "id": "teletalk-dcjashore-2026-12-17",
           "org_bn": "জেলা প্রশাসকের কার্যালয়, যশোর",
           "org_en": "DC Office Jashore",
+          "title_en": "DC Office Jashore",
+          "title_bn": "জেলা প্রশাসকের কার্যালয়, যশোর",
           "cat": "other",
           "start": "2026-11-18",
           "end": "2026-12-17",
@@ -67169,8 +67400,10 @@
         },
         {
           "id": "teletalk-rnpl-2027-01-13",
-          "org_bn": "অফিসিয়াল বিজ্ঞপ্তিতে দেখুন",
+          "org_bn": "",
           "org_en": "RPCL-NORINCO INTL POWER LIMITED",
+          "title_en": "RPCL-NORINCO INTL POWER LIMITED",
+          "title_bn": "",
           "cat": "other",
           "start": "2026-12-14",
           "end": "2027-01-13",
@@ -67184,6 +67417,8 @@
           "id": "teletalk-ccb-2027-01-05",
           "org_bn": "বাংলাদেশ প্রতিযোগিতা কমিশন",
           "org_en": "Bangladesh Competition Commission",
+          "title_en": "Bangladesh Competition Commission",
+          "title_bn": "বাংলাদেশ প্রতিযোগিতা কমিশন",
           "cat": "other",
           "start": "2026-12-14",
           "end": "2027-01-05",
@@ -67195,8 +67430,10 @@
         },
         {
           "id": "teletalk-erlb-2027-01-14",
-          "org_bn": "অফিসিয়াল বিজ্ঞপ্তিতে দেখুন",
+          "org_bn": "",
           "org_en": "Eastern Refinery PLC",
+          "title_en": "Eastern Refinery PLC",
+          "title_bn": "",
           "cat": "other",
           "start": "2026-12-15",
           "end": "2027-01-14",
@@ -67208,8 +67445,10 @@
         },
         {
           "id": "teletalk-lged-2027-01-14",
-          "org_bn": "অফিসিয়াল বিজ্ঞপ্তিতে দেখুন",
+          "org_bn": "",
           "org_en": "Local Government Engineering Department",
+          "title_en": "Local Government Engineering Department",
+          "title_bn": "",
           "cat": "other",
           "start": "2026-12-15",
           "end": "2027-01-14",
@@ -67221,8 +67460,10 @@
         },
         {
           "id": "teletalk-bitac-2027-01-14",
-          "org_bn": "অফিসিয়াল বিজ্ঞপ্তিতে দেখুন",
+          "org_bn": "",
           "org_en": "Bangladesh Industrial Technical Assistance Center (BITAC)",
+          "title_en": "Bangladesh Industrial Technical Assistance Center (BITAC)",
+          "title_bn": "",
           "cat": "other",
           "start": "2026-12-15",
           "end": "2027-01-14",
@@ -67234,8 +67475,10 @@
         },
         {
           "id": "teletalk-dcnoakhali-2027-01-14",
-          "org_bn": "অফিসিয়াল বিজ্ঞপ্তিতে দেখুন",
+          "org_bn": "",
           "org_en": "DC Office Noakhali",
+          "title_en": "DC Office Noakhali",
+          "title_bn": "",
           "cat": "other",
           "start": "2026-12-15",
           "end": "2027-01-14",
@@ -67247,8 +67490,10 @@
         },
         {
           "id": "teletalk-brri-2027-01-11",
-          "org_bn": "অফিসিয়াল বিজ্ঞপ্তিতে দেখুন",
+          "org_bn": "",
           "org_en": "Bangladesh Rice Research Institute",
+          "title_en": "Bangladesh Rice Research Institute",
+          "title_bn": "",
           "cat": "other",
           "start": "2026-12-15",
           "end": "2027-01-11",
@@ -67260,8 +67505,10 @@
         },
         {
           "id": "teletalk-dckushtia-2027-01-10",
-          "org_bn": "অফিসিয়াল বিজ্ঞপ্তিতে দেখুন",
+          "org_bn": "",
           "org_en": "Office of the Deputy Commissioner, Kushtia",
+          "title_en": "Office of the Deputy Commissioner, Kushtia",
+          "title_bn": "",
           "cat": "other",
           "start": "2026-12-15",
           "end": "2027-01-10",
@@ -67273,8 +67520,10 @@
         },
         {
           "id": "teletalk-sbc-2027-01-05",
-          "org_bn": "অফিসিয়াল বিজ্ঞপ্তিতে দেখুন",
+          "org_bn": "",
           "org_en": "Sadharan Bima Corporation",
+          "title_en": "Sadharan Bima Corporation",
+          "title_bn": "",
           "cat": "other",
           "start": "2026-12-15",
           "end": "2027-01-05",
@@ -67286,8 +67535,10 @@
         },
         {
           "id": "teletalk-dcshariatpur-2027-01-04",
-          "org_bn": "অফিসিয়াল বিজ্ঞপ্তিতে দেখুন",
+          "org_bn": "",
           "org_en": "DC Office Shariatpur",
+          "title_en": "DC Office Shariatpur",
+          "title_bn": "",
           "cat": "other",
           "start": "2026-12-15",
           "end": "2027-01-04",
@@ -67317,7 +67568,7 @@
     ]
   },
   "collectorStatus": {
-    "checkedAt": "2026-12-15T05:33:48Z",
+    "checkedAt": "2026-12-15T05:41:08Z",
     "intervalMinutes": 15,
     "status": "warning",
     "feeds": [
@@ -67325,65 +67576,64 @@
         "source": "The Daily Star",
         "status": "warning",
         "items": 0,
-        "seconds": 0.2,
+        "seconds": 0.1,
         "message": "Feed responded, but no recent items could be parsed."
       },
       {
         "source": "bdnews24",
         "status": "ok",
         "items": 20,
-        "seconds": 0.2
+        "seconds": 0.0
       },
       {
         "source": "The Business Standard",
         "status": "ok",
         "items": 20,
-        "seconds": 0.1
+        "seconds": 1.1
       },
       {
         "source": "Prothom Alo",
         "status": "ok",
-        "items": 65,
-        "seconds": 0.3
+        "items": 74,
+        "seconds": 0.1
       },
       {
         "source": "Jago News 24",
         "status": "ok",
         "items": 80,
-        "seconds": 0.4
+        "seconds": 0.6
       },
       {
         "source": "Dhaka Tribune",
         "status": "ok",
         "items": 80,
-        "seconds": 0.1
+        "seconds": 0.0
       },
       {
         "source": "BBC World",
         "status": "ok",
         "items": 31,
-        "seconds": 0.4
+        "seconds": 0.0
       },
       {
         "source": "UN News",
-        "status": "warning",
-        "items": 0,
-        "seconds": 0.1,
-        "message": "Feed responded, but no recent items could be parsed."
+        "status": "ok",
+        "items": 10,
+        "seconds": 0.0
       }
     ],
-    "feedSuccess": 6,
+    "feedSuccess": 7,
     "feedTotal": 8,
     "jobs": {
       "source": "Teletalk official live jobs list",
       "status": "ok",
       "activeJobs": 46,
-      "checkedAt": "2026-12-15T05:33:48Z"
+      "checkedAt": "2026-12-15T05:41:08Z"
     },
-    "newRssStories": 1,
+    "newRssStories": 3,
     "existingStoriesEnriched": 0,
     "archiveHeadlinesAdded": 0,
-    "jobsChanged": false,
+    "jobsChanged": true,
     "result": "published"
   }
 }
