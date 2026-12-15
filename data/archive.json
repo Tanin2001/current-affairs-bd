@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T16:48:48Z",
+  "updatedAt": "2026-12-15T13:42:58Z",
   "language": "bn",
   "description": "২০২৪ থেকে ১৪ ডিসেম্বর ২০২৬ পর্যন্ত বাছাই করা, উৎস-সংযুক্ত গুরুত্বপূর্ণ পরিবর্তন। এটি প্রাথমিক সংস্করণ; আরও যাচাই করা ঘটনা ধাপে ধাপে যোগ হবে।",
   "categories": [
@@ -10,6 +10,56 @@
       "subtitle": "রাজনীতি, সরকার, প্রশাসন, কূটনীতি, অর্থনীতি, আইন ও জাতীয় পরিবর্তন",
       "icon": "🇧🇩",
       "events": [
+        {
+          "date": "2026-12-15",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "&#039;Look beyond trade&#039;: Maldivian President Muizzu invites Bangladeshi businesses to invest",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/foreign-policy/look-beyond-trade-maldivian-president-muizzu-invites-bangladeshi-businesses-invest",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-15",
+          "category": "আন্তর্জাতিক",
+          "text": "Bangladesh, Russia review Rooppur Nuclear Power Plant progress at 11th joint committee meeting",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/economy/energy/bangladesh-russia-review-rooppur-nuclear-power-plant-progress-11th-joint-committee",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-15",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "জাতীয় সংসদের পঞ্চম অধিবেশন শুরু ৪ জানুয়ারি",
+          "source": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1190685",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-15",
+          "category": "বাংলাদেশ",
+          "text": "এমপিওভুক্ত শিক্ষক হয়েও একসঙ্গে তিন প্রতিষ্ঠানে চাকরি আ’লীগ নেতার",
+          "source": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1190677",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-15",
+          "category": "বাংলাদেশ",
+          "text": "মুক্তিযুদ্ধের সঠিক ইতিহাস সংরক্ষণ করতে হবে: চসিক প্রশাসক",
+          "source": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1190672",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
         {
           "date": "2026-08-05",
           "category": "সংস্কার",
@@ -119,6 +169,66 @@
       "subtitle": "আন্তর্জাতিক রাজনীতি, সংস্থা, চুক্তি, সম্মেলন, বিজ্ঞান ও বৈশ্বিক পরিবর্তন",
       "icon": "🌍",
       "events": [
+        {
+          "date": "2026-12-15",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "13th parliament&#039;s fifth session to begin 4 January",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/13th-parliaments-fifth-session-begin-4-january-1634011",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-15",
+          "category": "আন্তর্জাতিক",
+          "text": "ICC urges EU to act ‘now’ to protect it against US sanctions",
+          "source": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/world/north-america/427653/icc-urges-eu-to-act-%E2%80%98now%E2%80%99-to-protect-it-against-us",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-15",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "13th parliament’s fifth session to begin January 4",
+          "source": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/parliament/427644/13th-parliament%E2%80%99s-fifth-session-to-begin-january-4",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-15",
+          "category": "আন্তর্জাতিক",
+          "text": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-15",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "Ghana's controversial anti-LGBT bill heads to president for approval",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo?at_medium=RSS&at_campaign=rss",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-15",
+          "category": "আন্তর্জাতিক",
+          "text": "'Some of them I do not like': Trump on G20 leaders",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_medium=RSS&at_campaign=rss",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
         {
           "date": "2026-12-14",
           "category": "আন্তর্জাতিক সম্মেলন",
@@ -245,10 +355,10 @@
     }
   ],
   "lastAutomaticCheck": {
-    "checkedAt": "2026-12-14T16:48:48Z",
+    "checkedAt": "2026-12-15T13:42:58Z",
     "feedsOk": 8,
     "feedsTotal": 8,
-    "newHeadlines": 0,
+    "newHeadlines": 11,
     "feeds": [
       {
         "source": "The Daily Star",
@@ -263,7 +373,7 @@
       {
         "source": "The Business Standard",
         "status": "ok",
-        "newItems": 0
+        "newItems": 3
       },
       {
         "source": "Prothom Alo",
@@ -273,17 +383,17 @@
       {
         "source": "Jago News 24",
         "status": "ok",
-        "newItems": 0
+        "newItems": 3
       },
       {
         "source": "Dhaka Tribune",
         "status": "ok",
-        "newItems": 0
+        "newItems": 2
       },
       {
         "source": "BBC World",
         "status": "ok",
-        "newItems": 0
+        "newItems": 3
       },
       {
         "source": "UN News",
