@@ -232,14 +232,15 @@ function rHome(a){
   jobsPreview(a);var ah=h('h3','sh','📚 '+(L==='en'?'Archive':'আর্কাইভ'));var sv=h('a','',(L==='en'?'⭐ Saved ':'⭐ সংরক্ষিত ')+N(Object.keys(BM).length));sv.onclick=function(){goTab('saved')};ah.appendChild(sv);a.appendChild(ah);
   var ac=h('div','card');var ks=keys('daily');if(!ks.length)ac.appendChild(h('div','',loaded?'—':'…'));ks.slice(0,30).forEach(function(k){var r=h('div','lrow');r.appendChild(h('span','',lb2('daily',k)));r.appendChild(h('span','',N(count(S.daily[k]))+' ›'));r.onclick=function(){C.daily=k;goTab('daily')};ac.appendChild(r)});a.appendChild(ac)}
 function isExamRelevantDaily(it,sc){
-  var text=((it&&it.en)||'')+' '+((it&&it.bn)||'')+' '+((it&&it.d_en)||'');
+  var text=((it&&it.en)||'')+' '+((it&&it.bn)||'')+' '+((it&&it.d_en)||'')+' '+((it&&it.d_bn)||'');
   var t=text.toLowerCase();
-  var highCats=['pol','bd','eco','intl','def','law','frn'];
-  if(highCats.indexOf(sc.cat)>=0)return true;
-  var patterns=[
-    /election|parliament|constitution|cabinet|government policy|ordinance|bill passed|supreme court|high court|chief justice|commission|national budget|gdp|inflation|foreign reserve|remittance|export|import|revenue|monetary policy|central bank|diplomatic|bilateral|treaty|agreement|united nations|world bank|imf|wto|brics|g20|bimstec|saarc|oic|nato|war|ceasefire|sanction|summit|climate summit|cop\d+|cyclone|flood|earthquake|epidemic|pandemic|major infrastructure|power plant|national security|defence|border|rohingya|মন্ত্রিসভা|সংসদ|সংবিধান|নির্বাচন|জাতীয় বাজেট|জিডিপি|মূল্যস্ফীতি|রিজার্ভ|রেমিট্যান্স|রপ্তানি|আমদানি|পররাষ্ট্র|চুক্তি|জাতিসংঘ|বিশ্বব্যাংক|আইএমএফ|ব্রিকস|যুদ্ধ|যুদ্ধবিরতি|নিষেধাজ্ঞা|সীমান্ত|রোহিঙ্গা|ঘূর্ণিঝড়|বন্যা|ভূমিকম্প|জাতীয় নিরাপত্তা/i
+  // Category alone is never enough: retain only substantive exam-relevant developments.
+  var critical=[
+    /election|parliament|constitution|cabinet|prime minister|president|government formation|ordinance|bill passed|supreme court|high court|chief justice|election commission|public service commission|national policy|national budget|gdp|inflation|foreign reserve|remittance|export earnings|trade deficit|monetary policy|central bank|interest rate|revenue target|diplomatic|bilateral|foreign minister|treaty|strategic agreement|united nations|world bank|imf|wto|brics|g20|bimstec|saarc|oic|nato|summit|war|ceasefire|sanction|peace deal|refugee crisis|rohingya|border agreement|national security|armed forces chief|defence policy|major infrastructure|megaproject|power plant|nuclear|climate summit|cop\\d+|cyclone|major flood|earthquake|epidemic|pandemic|public health policy|vaccine programme|space mission|nobel prize|major scientific breakthrough|world cup|olympics|asian games|বিশ্বকাপ|অলিম্পিক|এশিয়ান গেমস|নির্বাচন কমিশন|জাতীয় নির্বাচন|সংসদ|সংবিধান|মন্ত্রিসভা|প্রধানমন্ত্রী|রাষ্ট্রপতি|অধ্যাদেশ|আইন পাস|সুপ্রিম কোর্ট|হাইকোর্ট|প্রধান বিচারপতি|বিপিএসসি|জাতীয় বাজেট|জিডিপি|মূল্যস্ফীতি|বৈদেশিক মুদ্রার রিজার্ভ|রেমিট্যান্স|রপ্তানি আয়|বাণিজ্য ঘাটতি|মুদ্রানীতি|বাংলাদেশ ব্যাংক|সুদের হার|রাজস্ব|কূটনৈতিক|দ্বিপক্ষীয়|পররাষ্ট্রমন্ত্রী|চুক্তি|জাতিসংঘ|বিশ্বব্যাংক|আইএমএফ|ডব্লিউটিও|ব্রিকস|জি২০|বিমসটেক|সার্ক|ওআইসি|ন্যাটো|শীর্ষ সম্মেলন|যুদ্ধবিরতি|নিষেধাজ্ঞা|শান্তিচুক্তি|শরণার্থী সংকট|রোহিঙ্গা|সীমান্ত চুক্তি|জাতীয় নিরাপত্তা|সশস্ত্র বাহিনী|প্রতিরক্ষা নীতি|মেগা প্রকল্প|বিদ্যুৎকেন্দ্র|পারমাণবিক|জলবায়ু সম্মেলন|ঘূর্ণিঝড়|বড় বন্যা|ভূমিকম্প|মহামারি|জনস্বাস্থ্য নীতি|টিকাদান কর্মসূচি|মহাকাশ অভিযান|নোবেল|বৈজ্ঞানিক আবিষ্কার/i
   ];
-  return patterns.some(function(re){return re.test(t)});
+  var routine=/routine|daily|traffic|road accident|local clash|shop|market fire|celebrity|entertainment|ordinary match|weather forecast|দৈনন্দিন|যানজট|সড়ক দুর্ঘটনা|দোকান|বাজারে আগুন|বিনোদন|তারকার|সাধারণ ম্যাচ/i;
+  if(routine.test(t)&&!critical.some(function(re){return re.test(t)}))return false;
+  return critical.some(function(re){return re.test(t)});
 }
 function rRead(a,m){
   var ks=keys(m);if(!ks.length||!S[m][C[m]]){var em=h('div','card empty');em.appendChild(h('div','big','📘'));em.appendChild(h('h3','',loaded?(L==='en'?'No edition yet':'এখনো কোনো সংস্করণ নেই'):'…'));if(loaded)em.appendChild(h('p','',L==='en'?'Tap ↻ at the top to create one.':'উপরে ↻ চাপুন।'));a.appendChild(em);return}
@@ -306,7 +307,11 @@ function rSearch(a){searchBar(a);dateRow(a);
 function dleft(j){if(j.status&&j.status!=='open'&&j.status!=='live')return -1;if(!j.end)return 999;return Math.ceil((new Date(j.end+'T23:59:59')-new Date())/864e5)}
 function fd(d){if(!d)return '—';var p=d.split('-'),dt=new Date(+p[0],+p[1]-1,+p[2]);return dt.toLocaleDateString(L==='en'?'en-GB':'bn-BD',{day:'numeric',month:L==='en'?'short':'long',year:'numeric'})}
 function jobCard(par,j){var d=dleft(j),c=h('div','card job'),hd=h('div','jh'),t=h('div','');
-  t.appendChild(h('b','',(L==='en'?j.org_en:j.org_bn)||j.org_bn||j.org_en));if(L==='both'&&j.org_en){var s=h('div','',j.org_en);s.style.cssText='color:var(--mute);font-size:14px';t.appendChild(s)}hd.appendChild(t);
+  var orgBn=(j.org_bn&&j.org_bn!=='অফিসিয়াল বিজ্ঞপ্তিতে দেখুন'&&j.org_bn!=='অফিসিয়াল বিজ্ঞপ্তিতে দেখুন')?j.org_bn:(j.title_bn&&j.title_bn!=='অফিসিয়াল বিজ্ঞপ্তিতে দেখুন'?j.title_bn:'');
+  var orgEn=j.title_en||j.org_en||'Government recruitment';
+  t.appendChild(h('b','',L==='en'?orgEn:(orgBn||orgEn)));
+  if((L==='both'||L==='bn')&&orgBn&&orgEn&&orgBn!==orgEn){var s=h('div','',orgEn);s.style.cssText='color:var(--mute);font-size:14px';t.appendChild(s)}
+  hd.appendChild(t);
   hd.appendChild(h('span','dl '+(d<0?'r':d<=7?'o':'g'),d<0?(j.status==='not-listed'?(L==='en'?'Not currently listed':'বর্তমানে তালিকায় নেই'):(L==='en'?'Closed':'শেষ')):d===0?(L==='en'?'Last day!':'আজই শেষ!'):d>=900?(L==='en'?'Open':'চলমান'):N(d)+(L==='en'?' days left':' দিন বাকি')));c.appendChild(hd);
   var ds=h('div','ds');ds.appendChild(h('span','','📅 '+(L==='en'?'Start: ':'শুরু: ')+(j.start?fd(j.start):(L==='en'?'see circular':'বিজ্ঞপ্তিতে'))));ds.appendChild(h('span','','⏳ '+(L==='en'?'Last date: ':'শেষ তারিখ: ')+fd(j.end)));if(j.vac)ds.appendChild(h('span','','👥 '+N(j.vac)+(L==='en'?' posts':' পদ')));c.appendChild(ds);
   if(j.note)c.appendChild(h('div','src',j.note));var r=h('div','row');r.style.alignItems='center';var k=JC[j.cat]||JC.other;if(isNew(j))r.appendChild(h('span','dl g','🆕 NEW'));r.appendChild(h('span','badge',k[0]+' '+(L==='en'?k[2]:k[1])));r.appendChild(link('ap'+(d<0?' off':''),d<0?'Circular ↗':(L==='en'?'Apply / Details ↗':'আবেদন / বিস্তারিত ↗'),j.link));c.appendChild(r);par.appendChild(c)}
