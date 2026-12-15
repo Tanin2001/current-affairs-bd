@@ -1,30 +1,30 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T05:00:58Z",
+  "updatedAt": "2026-12-15T05:29:40Z",
   "note": "The 2026 public archive is reconstructed from Bangladesh Parliament Library e-Clipping: 356 linked headlines across 12 months and daily entries for 22 clipping dates, plus 6 researched key-date snapshots. Monthly archives use a phone-friendly selection of up to 30 linked clippings per month; this is not a full-text export of every original Claude Artifact record or every newspaper clipping. The live collector imports publisher RSS headlines and checks the official Teletalk jobs page on staggered approximately 15-minute cycles.",
   "editions": [
     {
       "date": "2026-12-15",
       "source": "live-feed",
-      "updatedAt": "2026-12-15T04:57:30Z",
+      "updatedAt": "2026-12-15T05:27:31Z",
       "title_en": "Daily Current Affairs — 2026-12-15",
       "title_bn": "দৈনিক কারেন্ট অ্যাফেয়ার্স — 2026-12-15",
       "top": [
         {
-          "en": "Petrol bombs hurled at Gazipur-3 MP's home",
-          "bn": "গাজীপুর-৩ আসনের সংসদ সদস্যের বাড়িতে পেট্রোল বোমা নিক্ষেপ করা হয়েছে"
+          "en": "Original Bangla headline: প্রথম শ্রেণিতে ভর্তির লটারি আজ, সরকারি স্কুলে তীব্র প্রতিযোগিতা",
+          "bn": "প্রথম শ্রেণিতে ভর্তির লটারি আজ, সরকারি স্কুলে তীব্র প্রতিযোগিতা"
         },
         {
-          "en": "Original Bangla headline: খুলনায় জাতীয় গৃহায়ন কর্তৃপক্ষের কার্যালয়ে আগুন",
-          "bn": "খুলনায় জাতীয় গৃহায়ন কর্তৃপক্ষের কার্যালয়ে আগুন"
+          "en": "India digs trenches along Bangladesh border in West Bengal",
+          "bn": "পশ্চিমবঙ্গে বাংলাদেশ সীমান্তে পরিখা খনন করছে ভারত"
         },
         {
-          "en": "Original Bangla headline: ফরিদপুরে আগুনে পুড়ল ৫ দোকান",
-          "bn": "ফরিদপুরে আগুনে পুড়ল ৫ দোকান"
+          "en": "Original Bangla headline: বাবার কিনে দেওয়া মোটরসাইকেলেই প্রাণ গেল ছেলের",
+          "bn": "বাবার কিনে দেওয়া মোটরসাইকেলেই প্রাণ গেল ছেলের"
         },
         {
-          "en": "Original Bangla headline: মাসুদ উদ্দিন চৌধুরীর চিকিৎসা সিএমএইচে কি না, আদেশ আজ",
-          "bn": "মাসুদ উদ্দিন চৌধুরীর চিকিৎসা সিএমএইচে কি না, আদেশ আজ"
+          "en": "Deliberate or accidental? Serbian officials probe devastating munitions factory blast",
+          "bn": "ইচ্ছাকৃত নাকি আকস্মিক? সার্বিয়ান কর্মকর্তারা ধ্বংসাত্মক অস্ত্র কারখানায় বিস্ফোরণের তদন্ত করছেন"
         }
       ],
       "sections": [
@@ -893,6 +893,60 @@
               "det": {
                 "upd": "2026-12-15T02:35:00Z",
                 "what": "The US-based Catholic League for Religious and Civil Rights has urged the Bangladesh government to exempt Catholic institutions from a directive requiring public and private institutions to display the Islamic profession of faith, saying the mandate violates religious freedom. In a letter dated 14 December to the Cabinet Secretary of Bangladesh, Catholic League President Dr William A. Donohue objected to the absence of exemptions for non-Islamic institutions, including Catholic organisations. Donohue said displaying Kalema Tayyiba, the Islamic profession of faith, would not be controversial if non-Islamic institutions were exempted. However, he said the directive explicitly extends to private, autonomous and Catholic institutions. He argued that requiring non-Islamic institutions to display an Islamic profession of faith amounted to a serious violation of religious liberty. He added that forcing Muslims in a Christian-majority country to commemorate Catholic traditions would be equally objectionable. The letter cited Article 18 of the Bangladesh Constitution, Article 18 of the Universal Declaration of Human Rights and Article 18 of the International Covenant on Civil and Political Rights, adopted in 1966, as provisions the directive violates. Aligning its position with the Dhaka Catholic Archdiocese, the Catholic League formally called for an explicit exemption for all Catholic entities. The letter was also copied to US Ambassador to Bangladesh Brent T. Christensen, UN Human Rights Chief of Mission Sabine Lauber and Archbishop of Dhaka Bejoy N. D'Cruze. The Cabinet Division issued the directive on 3 December through an official memorandum signed by Deputy Secretary Sharmin Yasmin. The memorandum instructed a broad range of public and private institutions to preserve and"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "translated"
+            },
+            {
+              "src": "Dhaka Tribune",
+              "url": "https://www.dhakatribune.com/world/asia/427601/india-digs-trenches-along-bangladesh-border-in",
+              "en": "India digs trenches along Bangladesh border in West Bengal",
+              "bn": "পশ্চিমবঙ্গে বাংলাদেশ সীমান্তে পরিখা খনন করছে ভারত",
+              "d_en": "The Malda district administration in West Bengal, India, has launched a special initiative to strengthen security along the India-Bangladesh border by digging large trenches in border areas to prevent illegal border crossing, smuggling and other illegal activities, alongside existing barbed-wire fencing. The work is planned across five blocks in the district, Kolkata-based media outlets News18... Details ]]>",
+              "d_bn": "ভারতের পশ্চিমবঙ্গের মালদা জেলা প্রশাসন, বিদ্যমান কাঁটাতারের বেড়ার পাশাপাশি অবৈধ সীমান্ত পারাপার, চোরাচালান এবং অন্যান্য অবৈধ কার্যকলাপ রোধ করতে সীমান্ত এলাকায় বড় পরিখা খনন করে ভারত-বাংলাদেশ সীমান্তে নিরাপত্তা জোরদার করার জন্য একটি বিশেষ উদ্যোগ শুরু করেছে। কাজটি জেলার পাঁচটি ব্লক জুড়ে পরিকল্পনা করা হয়েছে, কলকাতা ভিত্তিক সংবাদমাধ্যম নিউজ 18 ... বিস্তারিত ]]>",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-15T05:23:18Z",
+              "date": "2026-12-15",
+              "det": {
+                "upd": "2026-12-15T05:23:18Z",
+                "what": "The Malda district administration in West Bengal, India, has launched a special initiative to strengthen security along the India-Bangladesh border by digging large trenches in border areas to prevent illegal border crossing, smuggling and other illegal activities, alongside existing barbed-wire fencing. The work is planned across five blocks in the district, Kolkata-based media outlets News18... Details ]]>"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "translated"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/worldbiz/europe/deliberate-or-accidental-serbian-officials-probe-devastating-munitions-factory-blast",
+              "en": "Deliberate or accidental? Serbian officials probe devastating munitions factory blast",
+              "bn": "ইচ্ছাকৃত নাকি আকস্মিক? সার্বিয়ান কর্মকর্তারা ধ্বংসাত্মক অস্ত্র কারখানায় বিস্ফোরণের তদন্ত করছেন",
+              "d_en": "Serbian police sealed off the site of an explosives factory on Monday amid an investigation into the cause of a series of blasts that killed 14 people and destroyed hundreds of homes, with authorities not ruling out sabotage. The site is still smouldering two days after the blasts at the facility, run by a state-owned munitions and chemical manufacturing company, ripped roofs, windows and doors off buildings in the Belgrade suburb of Baric, severing power and water supplies and leaving thousands homeless. The plant was one of Europe's few remaining producers of TNT, which is often used in weapons, and its loss puts further strain on regional defence supply chains. The blasts also present an early test for Serbia's student movement, which has yet to form a government after winning an October election. Serbia's outgoing Defence Minister Bratislav Gasic said the Public Prosecutor's Office for Organised Crime was leading the investigation. \"We will not rule out the possibility of sabotage. We will not rule out human error, nor will we rule out whether some measure in the technological process was not properly applied, but it is up to the investigative authorities to get to the truth,\" Gasic told reporters in Baric. Smaller blasts could still be heard on Monday at the Prva Iskra-Namenska Proizvodnja plant, but there was no danger of fires spreading or new ones breaking out, according to Nebojsa Panic, the deputy chief of the Department for Emergency Situations in Belgrade. The local health authority advised people on its website not to spend extended periods in the evacuated zone of Baric, warning that this could cause irritation to their eyes and respiratory systems. The Defence Ministry said on Monday that a fire had also broken out on Saturday at a state-owned defence industry facility in the central Serbian town of Kragujevac, but said the plant had not been operational for 10 years. Firefighters quickly put out the blaze, the ministry added. Security agencies have warned in recent months about threats to European defence companies supplying arms and munitions to Ukraine for its war with Russia, although Serbia denies sending weapons directly to Ukraine. \"Any evidence of Russian involvement would severely strain relations between Moscow and Belgrade, which have been relatively warm until now,\" political risk consultancy Teneo said in a note. Russia has strong cultural and religious ties with Serbia, but it is unclear how that relationship will develop since former President Aleksandar Vucic lost power to a student-led protest movement in an October election.",
+              "d_bn": "সার্বিয়ান পুলিশ সোমবার একটি বিস্ফোরক কারখানার সাইটটি সিল করে দেয় ধারাবাহিক বিস্ফোরণের কারণ অনুসন্ধানের মধ্যে যেটিতে 14 জন নিহত হয়েছিল এবং শত শত বাড়িঘর ধ্বংস হয়েছিল, কর্তৃপক্ষ নাশকতার বিষয়টি অস্বীকার করে না। রাষ্ট্রীয় মালিকানাধীন যুদ্ধাস্ত্র এবং রাসায়নিক উৎপাদনকারী কোম্পানি দ্বারা পরিচালিত স্থাপনায় বিস্ফোরণের দুই দিন পরেও জায়গাটি এখনও ধোঁয়া দিচ্ছে, বারিকের বেলগ্রেড শহরতলিতে ভবনের ছাদ, জানালা এবং দরজা ছিঁড়ে গেছে, বিদ্যুৎ ও জল সরবরাহ বিচ্ছিন্ন করে দিয়েছে এবং হাজার হাজার মানুষকে গৃহহীন করেছে। প্ল্যান্টটি ছিল ইউরোপের টিএনটি-এর অবশিষ্ট কয়েকটি উত্পাদকদের মধ্যে একটি, যা প্রায়শই অস্ত্রে ব্যবহৃত হয় এবং এর ক্ষতি আঞ্চলিক প্রতিরক্ষা সরবরাহ শৃঙ্খলে আরও চাপ সৃষ্টি করে। বিস্ফোরণগুলি সার্বিয়ার ছাত্র আন্দোলনের জন্য একটি প্রাথমিক পরীক্ষাও উপস্থাপন করে, যা অক্টোবরের নির্বাচনে জয়ী হওয়ার পরেও সরকার গঠন করতে পারেনি। সার্বিয়ার বিদায়ী প্রতিরক্ষামন্ত্রী ব্রাতিস্লাভ গ্যাসিক বলেছেন, সংগঠিত অপরাধের জন্য পাবলিক প্রসিকিউটর অফিস তদন্তের নেতৃত্ব দিচ্ছে। \"আমরা নাশকতার সম্ভাবনাকে উড়িয়ে দেব না। আমরা মানবিক ত্রুটিকে উড়িয়ে দেব না, বা প্রযুক্তিগত প্রক্রিয়ায় কিছু পরিমাপ সঠিকভাবে প্রয়োগ করা হয়নি কিনা তাও আমরা উড়িয়ে দেব না, তবে সত্যে পৌঁছানো তদন্তকারী কর্তৃপক্ষের উপর নির্ভর করে,\" গ্যাসিক বারিকে সাংবাদিকদের বলেছেন। বেলগ্রেডের জরুরি পরিস্থিতি বিভাগের উপ-প্রধান নেবোজসা আতঙ্কের মতে, সোমবার প্রভা ইস্রা-নামেনস্কা প্রোইজভোডঞ্জা প্ল্যান্টে ছোট বিস্ফোরণের শব্দ শোনা গিয়েছিল, তবে আগুন ছড়িয়ে পড়ার বা নতুন করে ছড়িয়ে পড়ার কোনও আশঙ্কা ছিল না। স্থানীয় স্বাস্থ্য কর্তৃপক্ষ তার ওয়েবসাইটে লোকেদের বারিকের খালি করা অঞ্চলে বর্ধিত সময় না কাটাতে পরামর্শ দিয়েছে, সতর্ক করে দিয়েছে যে এটি তাদের চোখ এবং শ্বাসযন্ত্রের সিস্টেমে জ্বালা সৃষ্টি করতে পারে। প্রতিরক্ষা মন্ত্রক সোমবার বলেছে যে শনিবার কেন্দ্রীয় সার্বিয়ান শহর ক্রাগুজেভাকের একটি রাষ্ট্রীয় মালিকানাধীন প্রতিরক্ষা শিল্প সুবিধাতেও আগুন লেগেছিল, তবে বলেছে যে 10 বছর ধরে কারখানাটি চালু হয়নি। দমকলকর্মীরা দ্রুত আগুন নিভিয়ে ফেলেন, মন্ত্রণালয় যোগ করেছে। নিরাপত্তা সংস্থাগুলি সাম্প্রতিক মাসগুলিতে রাশিয়ার সাথে যুদ্ধের জন্য ইউক্রেনে অস্ত্র ও গোলাবারুদ সরবরাহকারী ইউরোপীয় প্রতিরক্ষা সংস্থাগুলির হুমকি সম্পর্কে সতর্ক করেছে, যদিও সার্বিয়া সরাসরি ইউক্রেনে অস্ত্র পাঠানোর বিষয়টি অস্বীকার করে। রাজনৈতিক ঝুঁকি পরামর্শদাতা তেনিও একটি নোটে বলেছে, \"রাশিয়ান জড়িত থাকার যে কোনো প্রমাণ মস্কো এবং বেলগ্রেডের মধ্যে সম্পর্ককে গুরুতরভাবে চাপিয়ে দেবে, যা এখন পর্যন্ত তুলনামূলকভাবে উষ্ণ ছিল।\" সার্বিয়ার সাথে রাশিয়ার শক্তিশালী সাংস্কৃতিক এবং ধর্মীয় সম্পর্ক রয়েছে, তবে অক্টোবরের নির্বাচনে সাবেক রাষ্ট্রপতি আলেকসান্ডার ভুসিক ছাত্র-নেতৃত্বাধীন প্রতিবাদ আন্দোলনের কাছে ক্ষমতা হারানোর পর সেই সম্পর্ক কীভাবে গড়ে উঠবে তা স্পষ্ট নয়।",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-15T05:20:00Z",
+              "date": "2026-12-15",
+              "det": {
+                "upd": "2026-12-15T05:20:00Z",
+                "what": "Serbian police sealed off the site of an explosives factory on Monday amid an investigation into the cause of a series of blasts that killed 14 people and destroyed hundreds of homes, with authorities not ruling out sabotage. The site is still smouldering two days after the blasts at the facility, run by a state-owned munitions and chemical manufacturing company, ripped roofs, windows and doors off buildings in the Belgrade suburb of Baric, severing power and water supplies and leaving thousands homeless. The plant was one of Europe's few remaining producers of TNT, which is often used in weapons, and its loss puts further strain on regional defence supply chains. The blasts also present an early test for Serbia's student movement, which has yet to form a government after winning an October election. Serbia's outgoing Defence Minister Bratislav Gasic said the Public Prosecutor's Office for Organised Crime was leading the investigation. \"We will not rule out the possibility of sabotage. We will not rule out human error, nor will we rule out whether some measure in the technological process was not properly applied, but it is up to the investigative authorities to get to the truth,\" Gasic told reporters in Baric. Smaller blasts could still be heard on Monday at the Prva Iskra-Namenska Proizvodnja plant, but there was no danger of fires spreading or new ones breaking out, according to Nebojsa Panic, the deputy chief of the Department for Emergency Situations in Belgrade. The local health authority advised people on its website not to spend extended periods in the evacuated zone of Baric, warning that this could cause irritation to their eyes and respiratory systems. The Defence Ministry said on Monday that a fire had also broken out on Saturday at a state-owned defence ind"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "translated"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/offbeat/merriam-webster-picks-agency-word-year-1633626",
+              "en": "Merriam-Webster picks &#039;agency&#039; as word of the year",
+              "bn": "মেরিয়াম-ওয়েবস্টার বছরের সেরা শব্দ হিসেবে 'এজেন্সি' বেছে নিয়েছেন",
+              "d_en": "Merriam-Webster has selected \"agency\" as its word of the year, highlighting growing concerns about artificial intelligence and people's ability to maintain control over their choices and actions. The selection reflects a year of increasing anxiety about the potential dangers of AI, with some people preparing for possible worst-case scenarios by storing food, water and generators. Peter Sokolowski, a lexicographer and Merriam-Webster's editor at large, said the word reflects the prevailing sense of uncertainty, as well as people's growing determination to protect their independence. \"We are clearly living in a moment of cultural unease,\" he said ahead of Monday's announcement. The dictionary's selection refers particularly to the ability and freedom to exercise one's own will and influence outcomes through personal actions. Sokolowski said the term captures both the fear of losing human control to AI and the desire to regain or preserve that control. Last year's word of the year was \"slop\", referring to poor-quality material generated by artificial intelligence. He noted that people continue to value human creativity, including original writing, photography and artwork, over content produced by AI, describing this preference as central to the human experience. Merriam-Webster determines its annual word of the year by analysing changes in word searches and usage before selecting a term that best represents the year's developments and public mood. In some years, major news events, public figures or emergencies have triggered sharp increases in searches. The words \"pandemic\" in 2020 and \"vaccine\" in 2021 were examples of this trend. However, searches for \"agency\" increased gradually rather than experiencing a sudden spike or being driven by a particular news event. \"It's just simply on our minds,\" Sokolowski said, describing the growing interest as public curiosity about a broader concept.",
+              "d_bn": "মেরিয়াম-ওয়েবস্টার কৃত্রিম বুদ্ধিমত্তা এবং তাদের পছন্দ এবং কর্মের উপর নিয়ন্ত্রণ বজায় রাখার জন্য মানুষের ক্ষমতা সম্পর্কে ক্রমবর্ধমান উদ্বেগকে তুলে ধরে \"এজেন্সি\"কে বছরের সেরা শব্দ হিসেবে বেছে নিয়েছে। নির্বাচনটি AI এর সম্ভাব্য বিপদ সম্পর্কে ক্রমবর্ধমান উদ্বেগের একটি বছর প্রতিফলিত করে, কিছু লোক খাদ্য, জল এবং জেনারেটর সংরক্ষণ করে সম্ভাব্য সবচেয়ে খারাপ পরিস্থিতির জন্য প্রস্তুতি নিচ্ছে। পিটার সোকোলোস্কি, একজন অভিধানবিদ এবং মেরিয়াম-ওয়েবস্টার-এর সম্পাদক বৃহত্তর, বলেছেন এই শব্দটি বিদ্যমান অনিশ্চয়তার অনুভূতি, সেইসাথে তাদের স্বাধীনতা রক্ষার জন্য মানুষের ক্রমবর্ধমান সংকল্পকে প্রতিফলিত করে। \"আমরা স্পষ্টতই সাংস্কৃতিক অস্বস্তির একটি মুহুর্তে বাস করছি,\" তিনি সোমবারের ঘোষণার আগে বলেছিলেন। অভিধানের নির্বাচন বিশেষ করে নিজের ইচ্ছাকে প্রয়োগ করার ক্ষমতা এবং স্বাধীনতা এবং ব্যক্তিগত কর্মের মাধ্যমে ফলাফলকে প্রভাবিত করে। সোকোলোস্কি বলেছিলেন যে শব্দটি এআই-এর কাছে মানুষের নিয়ন্ত্রণ হারানোর ভয় এবং সেই নিয়ন্ত্রণ পুনরুদ্ধার বা সংরক্ষণ করার ইচ্ছা উভয়কেই ধরে রাখে। কৃত্রিম বুদ্ধিমত্তা দ্বারা উত্পন্ন নিম্ন-মানের উপাদানকে উল্লেখ করে গত বছরের বছরের শব্দটি ছিল \"স্লপ\"। তিনি উল্লেখ করেছেন যে মানুষ এআই দ্বারা উত্পাদিত বিষয়বস্তুর চেয়ে আসল লেখা, ফটোগ্রাফি এবং শিল্পকর্ম সহ মানুষের সৃজনশীলতাকে মূল্য দেয়, এই পছন্দটিকে মানুষের অভিজ্ঞতার কেন্দ্রীয় হিসাবে বর্ণনা করে। মেরিয়াম-ওয়েবস্টার বছরের উন্নয়ন এবং জনসাধারণের মেজাজকে সেরাভাবে উপস্থাপন করে এমন একটি শব্দ নির্বাচন করার আগে শব্দ অনুসন্ধান এবং ব্যবহারের পরিবর্তনগুলি বিশ্লেষণ করে বছরের বার্ষিক শব্দ নির্ধারণ করে। কিছু বছরে, প্রধান সংবাদ ইভেন্ট, পাবলিক ফিগার বা জরুরী অবস্থা অনুসন্ধানে তীব্র বৃদ্ধির সূত্রপাত করেছে। 2020 সালে \"মহামারী\" এবং 2021 সালে \"ভ্যাকসিন\" শব্দগুলি এই প্রবণতার উদাহরণ। যাইহোক, \"এজেন্সি\" এর জন্য অনুসন্ধানগুলি আকস্মিক স্পাইকের অভিজ্ঞতা বা একটি নির্দিষ্ট সংবাদ ইভেন্ট দ্বারা চালিত হওয়ার পরিবর্তে ধীরে ধীরে বৃদ্ধি পেয়েছে৷ \"এটি কেবল আমাদের মনের মধ্যে রয়েছে,\" সোকোলোস্কি বলেন, ক্রমবর্ধমান আগ্রহকে একটি বিস্তৃত ধারণা সম্পর্কে জনসাধারণের কৌতূহল হিসাবে বর্ণনা করে।",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-15T05:10:00Z",
+              "date": "2026-12-15",
+              "det": {
+                "upd": "2026-12-15T05:10:00Z",
+                "what": "Merriam-Webster has selected \"agency\" as its word of the year, highlighting growing concerns about artificial intelligence and people's ability to maintain control over their choices and actions. The selection reflects a year of increasing anxiety about the potential dangers of AI, with some people preparing for possible worst-case scenarios by storing food, water and generators. Peter Sokolowski, a lexicographer and Merriam-Webster's editor at large, said the word reflects the prevailing sense of uncertainty, as well as people's growing determination to protect their independence. \"We are clearly living in a moment of cultural unease,\" he said ahead of Monday's announcement. The dictionary's selection refers particularly to the ability and freedom to exercise one's own will and influence outcomes through personal actions. Sokolowski said the term captures both the fear of losing human control to AI and the desire to regain or preserve that control. Last year's word of the year was \"slop\", referring to poor-quality material generated by artificial intelligence. He noted that people continue to value human creativity, including original writing, photography and artwork, over content produced by AI, describing this preference as central to the human experience. Merriam-Webster determines its annual word of the year by analysing changes in word searches and usage before selecting a term that best represents the year's developments and public mood. In some years, major news events, public figures or emergencies have triggered sharp increases in searches. The words \"pandemic\" in 2020 and \"vaccine\" in 2021 were examples of this trend. However, searches for \"agency\" increased gradually rather than experiencing a sudden spike or being driven by a particular news event. \"It's ju"
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "translated"
@@ -2331,6 +2385,138 @@
               "language": "bn",
               "publishedAt": "2026-12-15T02:30:00Z",
               "date": "2026-12-15"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/education/news/1190459",
+              "en": "Original Bangla headline: প্রথম শ্রেণিতে ভর্তির লটারি আজ, সরকারি স্কুলে তীব্র প্রতিযোগিতা",
+              "bn": "প্রথম শ্রেণিতে ভর্তির লটারি আজ, সরকারি স্কুলে তীব্র প্রতিযোগিতা",
+              "d_en": "Original Bengali-source description: ২০২৭ শিক্ষাবর্ষে সরকারি ও বেসরকারি স্কুলের প্রথম শ্রেণিতে ভর্তির ডিজিটাল লটারি অনুষ্ঠিত হবে আজ। মঙ্গলবার (১৫ ডিসেম্বর) বিকেল ৩টায় এ লটারি...",
+              "d_bn": "২০২৭ শিক্ষাবর্ষে সরকারি ও বেসরকারি স্কুলের প্রথম শ্রেণিতে ভর্তির ডিজিটাল লটারি অনুষ্ঠিত হবে আজ। মঙ্গলবার (১৫ ডিসেম্বর) বিকেল ৩টায় এ লটারি...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-15T05:26:12Z",
+              "date": "2026-12-15"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1190458",
+              "en": "Original Bangla headline: বাবার কিনে দেওয়া মোটরসাইকেলেই প্রাণ গেল ছেলের",
+              "bn": "বাবার কিনে দেওয়া মোটরসাইকেলেই প্রাণ গেল ছেলের",
+              "d_en": "Original Bengali-source description: সাতক্ষীরার তালায় মোটরসাইকেলের নিয়ন্ত্রণ হারিয়ে সড়কের পাশে থাকা বিদ্যুতের খুঁটিতে ধাক্কা লেগে নিহত হন মো. হাসানুর ওরফে হাসান মোড়ল (১৯)।...",
+              "d_bn": "সাতক্ষীরার তালায় মোটরসাইকেলের নিয়ন্ত্রণ হারিয়ে সড়কের পাশে থাকা বিদ্যুতের খুঁটিতে ধাক্কা লেগে নিহত হন মো. হাসানুর ওরফে হাসান মোড়ল (১৯)।...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-15T05:22:49Z",
+              "date": "2026-12-15"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1190457",
+              "en": "Original Bangla headline: ১২০ টাকায় পুলিশে চাকরি পেলেন এক পরিবারের ৩ ছেলে",
+              "bn": "১২০ টাকায় পুলিশে চাকরি পেলেন এক পরিবারের ৩ ছেলে",
+              "d_en": "Original Bengali-source description: মাত্র ১২০ টাকা সরকারি আবেদন ফি দিয়ে বাংলাদেশ পুলিশে চাকরি পেয়েছেন নেত্রকোনার আটপাড়া উপজেলার একই পরিবারের তিন তরুণ।...",
+              "d_bn": "মাত্র ১২০ টাকা সরকারি আবেদন ফি দিয়ে বাংলাদেশ পুলিশে চাকরি পেয়েছেন নেত্রকোনার আটপাড়া উপজেলার একই পরিবারের তিন তরুণ।...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-15T05:19:06Z",
+              "date": "2026-12-15"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/law-courts/news/1190456",
+              "en": "Original Bangla headline: মাসুদ চৌধুরীর চিকিৎসা সিএমএইচে হলে মামলা ঝুলে যেতে পারে ৪-৫ বছর",
+              "bn": "মাসুদ চৌধুরীর চিকিৎসা সিএমএইচে হলে মামলা ঝুলে যেতে পারে ৪-৫ বছর",
+              "d_en": "Original Bengali-source description: ২০২৪ সালের জুলাই গণঅভ্যুত্থানের সময় ফেনীতে সংঘটিত মানবতাবিরোধী অপরাধের মামলায় কারাগারে থাকা লেফটেন্যান্ট জেনারেল (অব.) মাসুদ উদ্দিন...",
+              "d_bn": "২০২৪ সালের জুলাই গণঅভ্যুত্থানের সময় ফেনীতে সংঘটিত মানবতাবিরোধী অপরাধের মামলায় কারাগারে থাকা লেফটেন্যান্ট জেনারেল (অব.) মাসুদ উদ্দিন...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-15T05:16:57Z",
+              "date": "2026-12-15"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/district/4373klll1q",
+              "en": "Original Bangla headline: পঞ্চগড়ে এনপিপি নেতা সারজিসের বাড়িতে গভীর রাতে আগুন দিল দুর্বৃত্তরা",
+              "bn": "পঞ্চগড়ে এনপিপি নেতা সারজিসের বাড়িতে গভীর রাতে আগুন দিল দুর্বৃত্তরা",
+              "d_en": "Original Bengali-source description: সিআইডির ক্রাইম সিন ঘটনাস্থল থেকে আলামত সংগ্রহ করেছে। মামলার প্রক্রিয়া চলছে। জড়িতদের গ্রেপ্তারে তদন্ত ও অভিযান অব্যাহত আছে।",
+              "d_bn": "সিআইডির ক্রাইম সিন ঘটনাস্থল থেকে আলামত সংগ্রহ করেছে। মামলার প্রক্রিয়া চলছে। জড়িতদের গ্রেপ্তারে তদন্ত ও অভিযান অব্যাহত আছে।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-15T05:10:57Z",
+              "date": "2026-12-15"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/politics/news/1190453",
+              "en": "Original Bangla headline: মুক্তিযোদ্ধাদের নিয়ে সমাবেশ করায় জামায়াতকে সাধুবাদ রাশেদ খাঁনের",
+              "bn": "মুক্তিযোদ্ধাদের নিয়ে সমাবেশ করায় জামায়াতকে সাধুবাদ রাশেদ খাঁনের",
+              "d_en": "Original Bengali-source description: জামায়াতে ইসলামী বীর মুক্তিযোদ্ধাদের নিয়ে জাতীয় সমাবেশ আয়োজন করায় সাধুবাদ জানিয়েছেন প্রধানমন্ত্রীর রাজনৈতিক সহকারী রাশেদ খাঁন...",
+              "d_bn": "জামায়াতে ইসলামী বীর মুক্তিযোদ্ধাদের নিয়ে জাতীয় সমাবেশ আয়োজন করায় সাধুবাদ জানিয়েছেন প্রধানমন্ত্রীর রাজনৈতিক সহকারী রাশেদ খাঁন...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-15T05:10:03Z",
+              "date": "2026-12-15"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/district/dtlvnbl62g",
+              "en": "Original Bangla headline: নিখোঁজের সাড়ে ছয় ঘণ্টা পর সেপটিক ট্যাংকে মিলল শিশুর লাশ",
+              "bn": "নিখোঁজের সাড়ে ছয় ঘণ্টা পর সেপটিক ট্যাংকে মিলল শিশুর লাশ",
+              "d_en": "Original Bengali-source description: কবির হোসেন প্রথম আলোকে বলেন, ‘ঘটনাটিকে একটি পরিকল্পিত হত্যাকাণ্ড বলে মনে হয়েছে। কেউ শিশুটিকে হত্যা করে লাশ গুমের উদ্দেশ্যে সেপটিক ট্যাংকে ফেলে গেছে।’",
+              "d_bn": "কবির হোসেন প্রথম আলোকে বলেন, ‘ঘটনাটিকে একটি পরিকল্পিত হত্যাকাণ্ড বলে মনে হয়েছে। কেউ শিশুটিকে হত্যা করে লাশ গুমের উদ্দেশ্যে সেপটিক ট্যাংকে ফেলে গেছে।’",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-15T05:07:03Z",
+              "date": "2026-12-15"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/education/examination/8xco1oe208",
+              "en": "Original Bangla headline: মেডিকেল–ডেন্টালে ভর্তি পরীক্ষা: প্রবেশপত্র ডাউনলোড করবেন যেভাবে",
+              "bn": "মেডিকেল–ডেন্টালে ভর্তি পরীক্ষা: প্রবেশপত্র ডাউনলোড করবেন যেভাবে",
+              "d_en": "Original Bengali-source description: মেডিকেল–ডেন্টালে ভর্তি পরীক্ষা: প্রবেশপত্র ডাউনলোড করবেন যেভাবে",
+              "d_bn": "মেডিকেল–ডেন্টালে ভর্তি পরীক্ষা: প্রবেশপত্র ডাউনলোড করবেন যেভাবে",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-15T05:02:38Z",
+              "date": "2026-12-15"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/district/gslju47gja",
+              "en": "Original Bangla headline: ছয় ঘণ্টা পর দুই নৌপথে ফেরি চলাচল শুরু, কনকনে ঠান্ডায় ভোগান্তি",
+              "bn": "ছয় ঘণ্টা পর দুই নৌপথে ফেরি চলাচল শুরু, কনকনে ঠান্ডায় ভোগান্তি",
+              "d_en": "Original Bengali-source description: ঘন কুয়াশার কারণে দৌলতদিয়া-পাটুরিয়া এবং আরিচা-কাজিরহাট নৌপথে প্রায় ছয় ঘণ্টা বন্ধ থাকার পর আজ মঙ্গলবার সকাল সোয়া ৯টা থেকে ফেরি চলাচল শুরু হয়েছে।",
+              "d_bn": "ঘন কুয়াশার কারণে দৌলতদিয়া-পাটুরিয়া এবং আরিচা-কাজিরহাট নৌপথে প্রায় ছয় ঘণ্টা বন্ধ থাকার পর আজ মঙ্গলবার সকাল সোয়া ৯টা থেকে ফেরি চলাচল শুরু হয়েছে।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-15T05:01:26Z",
+              "date": "2026-12-15"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/technology/science/hgw2z4d6f8",
+              "en": "Original Bangla headline: কানাডায় ড্রাগনের মতো নতুন প্রজাতির ডাইনোসরের জীবাশ্মের সন্ধান",
+              "bn": "কানাডায় ড্রাগনের মতো নতুন প্রজাতির ডাইনোসরের জীবাশ্মের সন্ধান",
+              "d_en": "Original Bengali-source description: কানাডার আলবার্টায় ড্রাগনের মতো দেখতে নতুন এক প্রজাতির ডাইনোসরের জীবাশ্মের সন্ধান পাওয়া গেছে।",
+              "d_bn": "কানাডার আলবার্টায় ড্রাগনের মতো দেখতে নতুন এক প্রজাতির ডাইনোসরের জীবাশ্মের সন্ধান পাওয়া গেছে।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-15T05:00:00Z",
+              "date": "2026-12-15"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/sports/ol17xri9ci",
+              "en": "Original Bangla headline: তিন সিরিজেই হার, শেষ কবে এমন কিছু দেখেছিল বাংলাদেশ",
+              "bn": "তিন সিরিজেই হার, শেষ কবে এমন কিছু দেখেছিল বাংলাদেশ",
+              "d_en": "Original Bengali-source description: তিন সিরিজেই হার, শেষ কবে এমন কিছু দেখেছিল বাংলাদেশ",
+              "d_bn": "তিন সিরিজেই হার, শেষ কবে এমন কিছু দেখেছিল বাংলাদেশ",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-15T04:50:29Z",
+              "date": "2026-12-15"
             }
           ]
         },
@@ -2509,6 +2695,24 @@
               "det": {
                 "upd": "2026-12-15T02:55:00Z",
                 "what": "A wide section of Americans see their country as more divided than united, according to a new Reuters/Ipsos poll, which also found that President Donald Trump's approval rating remains close to the lowest level of his political career. The four-day poll, completed on Sunday (13 December), showed that 32% of Americans approve of Trump's performance in the White House, a figure that has remained unchanged in six consecutive Reuters/Ipsos polls dating back to late October. The lowest approval rating of Trump's career was recorded in mid-October, when 31% of Americans approved of his performance. The latest Reuters/Ipsos poll found that 52% of respondents believed there was more that divided Americans than united them, compared with 44% who felt the country had more unity than division. Unlike many aspects of American political life, Republicans and Democrats appeared to share similar views on the country's lack of unity. Americans were also divided over whether immigration was good for the country, with 48% agreeing with the statement that \"the fewer immigrants coming into the country the better\", while a comparable proportion disagreed. On this issue, however, there was a sharper partisan divide, with 80% of Republicans agreeing with the statement, compared with 23% of Democrats. Some 84% of Democrats surveyed said the economy was rigged to benefit the rich and powerful, compared with 31% of Republicans who shared that view. Around two-thirds of Americans, or 66%, said they would be willing to make sacrifices for the good of the country. A similar proportion said they wished there were more ways to contribute, the poll found. Majorities of both Republicans and Democrats agreed with the statement. The Reuters/Ipsos poll, conducted online, gathered responses from 1,514 US a"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "translated"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/world/us-vietnam-sign-trade-deal-involving-boeing-aircraft-tariff-cuts-1633616",
+              "en": "US, Vietnam sign trade deal involving Boeing aircraft, tariff cuts",
+              "bn": "মার্কিন যুক্তরাষ্ট্র, ভিয়েতনাম বোয়িং বিমান, শুল্ক হ্রাস সহ বাণিজ্য চুক্তি স্বাক্ষর করেছে",
+              "d_en": "The United States and Vietnam have signed a trade agreement that includes the purchase of Boeing aircraft and the removal of tariffs on almost all US goods, President Donald Trump said yesterday (14 December) on the sidelines of the Group of 20 summit. Under the agreement, Sun PhuQuoc Airways, a major Vietnamese airline, will purchase more than 20 Boeing 777 aircraft in a deal worth $13.2 billion, according to a White House statement. The deal is expected to support more than 51,000 manufacturing jobs in the United States. Trump also said US companies would provide engine maintenance services for several Vietnamese commercial airlines. Vietnam has further agreed to purchase record amounts of US defence equipment and more than $2.6 billion worth of American agricultural products. The agreement gives Trump a tangible outcome from the G20 summit, where leaders of the world's largest economies are discussing trade, artificial intelligence, conflicts and other global issues amid growing divisions. Trump also announced that a similar trade agreement had been signed with India later on Monday. However, US Trade Representative Jamieson Greer subsequently clarified that the ceremony was intended to recognise progress on an interim trade arrangement with New Delhi, rather than formalise a comprehensive trade deal. Earlier this year, the White House announced India's intention to purchase $500 billion worth of American products. Meanwhile, Vietnamese authorities approved plans for a $920 million Trump Tower project in Hanoi on Friday, shortly before Vietnamese President To Lam departed for the G20 summit at Trump's Doral golf resort near Miami. Vietnam has become a major US trading partner over the past decade, with American imports of Vietnamese goods rising sharply to $194 billion in 2025 from $38 billion in 2015. The US trade deficit with Vietnam stood at $178 billion in 2025 and increased to $225 billion in the first 10 months of this year, according to trade data. Speaking at the signing ceremony, Trump described the agreement as a \"breakthrough deal\" aimed at addressing the trade imbalance. \"Vietnam will eliminate tariffs on almost all US exports and remove other non-tariff barriers,\" he said. The Trump administration had proposed tariffs of up to 35% on Vietnamese goods. However, neither Trump nor Lam disclosed whether the agreement included any reduction in the proposed tariff rate on Vietnamese exports to the US.",
+              "d_bn": "মার্কিন যুক্তরাষ্ট্র এবং ভিয়েতনাম একটি বাণিজ্য চুক্তি স্বাক্ষর করেছে যার মধ্যে বোয়িং বিমান ক্রয় এবং প্রায় সমস্ত মার্কিন পণ্যের উপর শুল্ক অপসারণ অন্তর্ভুক্ত রয়েছে, রাষ্ট্রপতি ডোনাল্ড ট্রাম্প গতকাল (14 ডিসেম্বর) গ্রুপ অফ 20 শীর্ষ সম্মেলনের ফাঁকে বলেছেন। হোয়াইট হাউসের এক বিবৃতিতে বলা হয়েছে, চুক্তির অধীনে, সান ফুকুক এয়ারওয়েজ, একটি প্রধান ভিয়েতনামের এয়ারলাইন, 13.2 বিলিয়ন ডলারের একটি চুক্তিতে 20টিরও বেশি বোয়িং 777 বিমান ক্রয় করবে। চুক্তিটি মার্কিন যুক্তরাষ্ট্রে 51,000 টিরও বেশি উত্পাদন কর্মকে সমর্থন করবে বলে আশা করা হচ্ছে। ট্রাম্প আরও বলেন, মার্কিন কোম্পানিগুলো বেশ কয়েকটি ভিয়েতনামের বাণিজ্যিক এয়ারলাইন্সের ইঞ্জিন রক্ষণাবেক্ষণ সেবা দেবে। ভিয়েতনাম আরও রেকর্ড পরিমাণ মার্কিন প্রতিরক্ষা সরঞ্জাম এবং 2.6 বিলিয়ন ডলারেরও বেশি মূল্যের আমেরিকান কৃষি পণ্য কিনতে সম্মত হয়েছে। চুক্তিটি ট্রাম্পকে G20 শীর্ষ সম্মেলন থেকে একটি বাস্তব ফলাফল দেয়, যেখানে বিশ্বের বৃহত্তম অর্থনীতির নেতারা ক্রমবর্ধমান বিভাজনের মধ্যে বাণিজ্য, কৃত্রিম বুদ্ধিমত্তা, দ্বন্দ্ব এবং অন্যান্য বৈশ্বিক সমস্যা নিয়ে আলোচনা করছেন। ট্রাম্প আরও ঘোষণা করেছেন যে সোমবার পরে ভারতের সাথে অনুরূপ বাণিজ্য চুক্তি স্বাক্ষরিত হয়েছে। যাইহোক, মার্কিন বাণিজ্য প্রতিনিধি জেমিসন গ্রিয়ার পরবর্তীতে স্পষ্ট করে বলেন যে অনুষ্ঠানটি একটি বিস্তৃত বাণিজ্য চুক্তির আনুষ্ঠানিকতার পরিবর্তে নয়াদিল্লির সাথে একটি অন্তর্বর্তী বাণিজ্য চুক্তির অগ্রগতি স্বীকার করার উদ্দেশ্যে ছিল। এই বছরের শুরুর দিকে, হোয়াইট হাউস 500 বিলিয়ন ডলার মূল্যের আমেরিকান পণ্য কেনার ভারতের ইচ্ছার কথা ঘোষণা করেছিল। এদিকে, ভিয়েতনামের কর্তৃপক্ষ শুক্রবার হ্যানয়ে $920 মিলিয়ন ট্রাম্প টাওয়ার প্রকল্পের পরিকল্পনা অনুমোদন করেছে, ভিয়েতনামের প্রেসিডেন্ট টু লাম মিয়ামির কাছে ট্রাম্পের ডোরাল গল্ফ রিসর্টে G20 শীর্ষ সম্মেলনের জন্য রওনা হওয়ার কিছুক্ষণ আগে। গত এক দশকে ভিয়েতনাম মার্কিন যুক্তরাষ্ট্রের একটি প্রধান বাণিজ্য অংশীদার হয়ে উঠেছে, আমেরিকান ভিয়েতনামের পণ্য আমদানি 2015 সালে 38 বিলিয়ন ডলার থেকে 2025 সালে 194 বিলিয়ন ডলারে উন্নীত হয়েছে। ভিয়েতনামের সাথে মার্কিন বাণিজ্য ঘাটতি 2025 সালে 178 বিলিয়ন ডলারে দাঁড়িয়েছে এবং এই বছরের প্রথম 10 মাসের বাণিজ্য ডেটা অনুসারে 225 বিলিয়ন ডলারে বেড়েছে। চুক্তি স্বাক্ষর অনুষ্ঠানে বক্তৃতায় ট্রাম্প বাণিজ্য ভারসাম্যহীনতা মোকাবেলার লক্ষ্যে চুক্তিটিকে একটি \"ব্রেকথ্রু চুক্তি\" হিসাবে বর্ণনা করেন। \"ভিয়েতনাম প্রায় সব মার্কিন রপ্তানির উপর শুল্ক দূর করবে এবং অন্যান্য অশুল্ক বাধা দূর করবে,\" তিনি বলেছিলেন। ট্রাম্প প্রশাসন ভিয়েতনামের পণ্যের উপর ৩৫% পর্যন্ত শুল্ক আরোপের প্রস্তাব করেছিল। যাইহোক, ট্রাম্প বা লাম কেউই প্রকাশ করেননি যে চুক্তিতে মার্কিন যুক্তরাষ্ট্রে ভিয়েতনামের রপ্তানির প্রস্তাবিত শুল্ক হারে কোনো হ্রাস অন্তর্ভুক্ত রয়েছে কিনা।",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-15T05:00:00Z",
+              "date": "2026-12-15",
+              "det": {
+                "upd": "2026-12-15T05:00:00Z",
+                "what": "The United States and Vietnam have signed a trade agreement that includes the purchase of Boeing aircraft and the removal of tariffs on almost all US goods, President Donald Trump said yesterday (14 December) on the sidelines of the Group of 20 summit. Under the agreement, Sun PhuQuoc Airways, a major Vietnamese airline, will purchase more than 20 Boeing 777 aircraft in a deal worth $13.2 billion, according to a White House statement. The deal is expected to support more than 51,000 manufacturing jobs in the United States. Trump also said US companies would provide engine maintenance services for several Vietnamese commercial airlines. Vietnam has further agreed to purchase record amounts of US defence equipment and more than $2.6 billion worth of American agricultural products. The agreement gives Trump a tangible outcome from the G20 summit, where leaders of the world's largest economies are discussing trade, artificial intelligence, conflicts and other global issues amid growing divisions. Trump also announced that a similar trade agreement had been signed with India later on Monday. However, US Trade Representative Jamieson Greer subsequently clarified that the ceremony was intended to recognise progress on an interim trade arrangement with New Delhi, rather than formalise a comprehensive trade deal. Earlier this year, the White House announced India's intention to purchase $500 billion worth of American products. Meanwhile, Vietnamese authorities approved plans for a $920 million Trump Tower project in Hanoi on Friday, shortly before Vietnamese President To Lam departed for the G20 summit at Trump's Doral golf resort near Miami. Vietnam has become a major US trading partner over the past decade, with American imports of Vietnamese goods rising sharply to $194 billi"
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "translated"
@@ -2771,6 +2975,24 @@
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "translated"
+            },
+            {
+              "src": "Dhaka Tribune",
+              "url": "https://www.dhakatribune.com/bangladesh/427600/igp-warns-against-arson-attacks-sabotage",
+              "en": "IGP warns against arson attacks, sabotage",
+              "bn": "অগ্নিসংযোগ, নাশকতার বিরুদ্ধে সতর্ক আইজিপি",
+              "d_en": "He said the police force remained united in preventing such activities Details ]]>",
+              "d_bn": "তিনি বলেন, এ ধরনের কর্মকাণ্ড প্রতিরোধে পুলিশ বাহিনী ঐক্যবদ্ধ রয়েছে বিস্তারিত]]>",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-15T05:18:33Z",
+              "date": "2026-12-15",
+              "det": {
+                "upd": "2026-12-15T05:18:33Z",
+                "what": "He said the police force remained united in preventing such activities Details ]]>"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "translated"
             }
           ]
         },
@@ -2825,6 +3047,18 @@
               "feed": "rss",
               "language": "bn",
               "publishedAt": "2026-12-15T02:42:21Z",
+              "date": "2026-12-15"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/sports/football/1190454",
+              "en": "Original Bangla headline: ৬ মাসে তৃতীয় সভাপতি পেল ইতালিয়ান ফুটবল",
+              "bn": "৬ মাসে তৃতীয় সভাপতি পেল ইতালিয়ান ফুটবল",
+              "d_en": "Original Bengali-source description: টানা তিন বিশ্বকাপে জায়গা করে নিতে ব্যর্থ হয়েছে ইতালি। এই হতাশায় সমালোচনায় বিদ্ধ দেশটির ফুটবল ফেডারেশন দীর্ঘদিন ধরেই। সময়টা কতটা টালমাটাল যাচ্ছে তা নিশ্চিত হওয়া যায়...",
+              "d_bn": "টানা তিন বিশ্বকাপে জায়গা করে নিতে ব্যর্থ হয়েছে ইতালি। এই হতাশায় সমালোচনায় বিদ্ধ দেশটির ফুটবল ফেডারেশন দীর্ঘদিন ধরেই। সময়টা কতটা টালমাটাল যাচ্ছে তা নিশ্চিত হওয়া যায়...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-15T05:10:03Z",
               "date": "2026-12-15"
             }
           ]
@@ -3002,6 +3236,24 @@
               "language": "bn",
               "publishedAt": "2026-12-15T03:24:12Z",
               "date": "2026-12-15"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/water-facilities-abound-broken-plants-force-people-back-unsafe-pond-water-1633566",
+              "en": "Water facilities abound, but broken plants force people back to unsafe pond water",
+              "bn": "জলের সুবিধা প্রচুর, কিন্তু ভাঙা গাছপালা মানুষকে অনিরাপদ পুকুরের জলে ফিরে যেতে বাধ্য করে",
+              "d_en": "Despite investments in rainwater harvesting, pond sand filters, and solar-powered facilities, residents of Sharankhola in Bagerhat still depend on ponds for drinking water. Many facilities installed to tackle the freshwater crisis have stopped working or operate intermittently, leaving communities without reliable access to safe water. The Public Health Engineering Department (DPHE) in Sharankhola has installed more than 25 water facilities, but only around eight of its 18 nano filters are operational. Of 21 solar-powered pond sand filters (PSFs), 13 to 14 function, though not consistently. The situation is similar with facilities installed under the Local Government Initiative on Climate Change (LoGIC). As of 26 November 2026, 10 of the 30 schemes handed over to local authorities were non-functional. Lovely Begum of Rayenda Union said villagers had dug a pond for household use and collected water from it for four years, using alum (fitkari) to settle impurities. They briefly bought water from a nearby treatment plant during the dry season, but returned to the pond after it stopped working. \"We have no other option except this pond water. But we cook with it and drink it. When we get sick, we see a doctor, and once we recover, we drink the same water again,\" she said. Another resident, Nila Akter, said she filtered water from a pond sand filter again before drinking or cooking because of its smell. Tahmina Tamanna, acting project manager of LoGIC-IP at UNDP Bangladesh, said the 30 schemes comprise 18 pump-operated treatment plants and 12 rainwater harvesting systems. Of the 10 non-functional schemes, six are treatment plants and four are rainwater harvesting facilities. Five had their electricity disconnected over unpaid bills. Others suffered faulty wiring, burnt circuits, leaking pumps, corroded pipes and worn-out machinery. Cyclone Remal damaged one facility, while another stopped operating due to a lack of pond water. Most became non-functional between March and September 2026, after the project closed in December 2025. One such project in Rayenda Union, built in FY23 at nearly Tk20 lakh, included a 20,000-litre rainwater harvesting system and a plant capable of treating 500 litres of saline water per hour. Operator Md Altaf Hossain said he resumed operations after 5 August, borrowed money to clear Tk25,000 in outstanding electricity bills and ran the plant for six to seven months.",
+              "d_bn": "রেইন ওয়াটার হার্ভেস্টিং, পুকুরের বালি ফিল্টার এবং সৌরশক্তি চালিত সুবিধার জন্য বিনিয়োগ সত্ত্বেও বাগেরহাটের শরণখোলার বাসিন্দারা এখনও পানীয় জলের জন্য পুকুরের উপর নির্ভরশীল। মিঠা পানির সংকট মোকাবেলায় স্থাপিত অনেক সুবিধা কাজ করা বন্ধ করে দিয়েছে বা মাঝে মাঝে কাজ করছে, সম্প্রদায়গুলিকে নিরাপদ পানির নির্ভরযোগ্য অ্যাক্সেস ছাড়াই ফেলেছে। শরণখোলায় জনস্বাস্থ্য প্রকৌশল অধিদপ্তর (DPHE) 25টিরও বেশি পানির সুবিধা স্থাপন করেছে, কিন্তু তার 18টি ন্যানো ফিল্টারের মধ্যে মাত্র আটটি চালু আছে। 21টি সৌর-চালিত পুকুর স্যান্ড ফিল্টার (PSFs), 13 থেকে 14টি কাজ করে, যদিও ধারাবাহিকভাবে নয়। লোকাল গভর্নমেন্ট ইনিশিয়েটিভ অন ক্লাইমেট চেঞ্জ (LoGIC)-এর অধীনে স্থাপিত সুবিধাগুলির ক্ষেত্রেও পরিস্থিতি একই রকম। 26 নভেম্বর 2026 পর্যন্ত, স্থানীয় কর্তৃপক্ষের কাছে হস্তান্তর করা 30টি প্রকল্পের মধ্যে 10টি অকার্যকর ছিল। রায়েন্দা ইউনিয়নের লাভলী বেগম জানান, গ্রামবাসীরা গৃহস্থালির ব্যবহারের জন্য একটি পুকুর খনন করে চার বছর ধরে তা থেকে পানি সংগ্রহ করে ফিটকারি (ফিটকারি) ব্যবহার করে ময়লা নিষ্পত্তি করে। শুষ্ক মৌসুমে তারা সংক্ষিপ্ত সময়ের জন্য কাছাকাছি একটি ট্রিটমেন্ট প্ল্যান্ট থেকে জল কিনেছিল, কিন্তু কাজ বন্ধ করার পরে পুকুরে ফিরে আসে। তিনি বলেন, \"এই পুকুরের পানি ছাড়া আমাদের আর কোনো উপায় নেই। কিন্তু আমরা এটা দিয়ে রান্না করে পান করি। আমরা অসুস্থ হয়ে পড়লে ডাক্তার দেখাই, আর সুস্থ হয়ে গেলে আবার একই পানি পান করি।\" নীলা আক্তার নামে আরেক বাসিন্দা জানান, গন্ধের কারণে তিনি পান বা রান্নার আগে পুকুরের বালির ফিল্টার থেকে পানি ফিল্টার করেন। ইউএনডিপি বাংলাদেশের LoGIC-IP-এর ভারপ্রাপ্ত প্রকল্প ব্যবস্থাপক তাহমিনা তামান্না বলেন, ৩০টি প্রকল্পের মধ্যে ১৮টি পাম্প-চালিত ট্রিটমেন্ট প্ল্যান্ট এবং ১২টি রেইন ওয়াটার হার্ভেস্টিং সিস্টেম রয়েছে। 10টি অকার্যকর প্রকল্পের মধ্যে ছয়টি ট্রিটমেন্ট প্ল্যান্ট এবং চারটি রেইন ওয়াটার হার্ভেস্টিং সুবিধা। অপরিশোধিত বিলের কারণে পাঁচজনের বিদ্যুৎ সংযোগ বিচ্ছিন্ন করা হয়েছে। অন্যরা ত্রুটিপূর্ণ তারের, পোড়া সার্কিট, ফুটো পাম্প, ক্ষয়প্রাপ্ত পাইপ এবং জরাজীর্ণ যন্ত্রপাতির শিকার হয়েছে। ঘূর্ণিঝড় রেমাল একটি সুবিধা ক্ষতিগ্রস্ত করেছে, অন্যটি পুকুরের পানির অভাবে কাজ বন্ধ করে দিয়েছে। 2025 সালের ডিসেম্বরে প্রকল্পটি বন্ধ হয়ে যাওয়ার পরে বেশিরভাগই মার্চ থেকে সেপ্টেম্বর 2026 এর মধ্যে অকার্যকর হয়ে পড়ে। রায়েন্দা ইউনিয়নে এরকম একটি প্রকল্প, যা FY23 সালে প্রায় 20 লাখ টাকায় নির্মিত হয়েছিল, এতে একটি 20,000 লিটার বৃষ্টির জল সংগ্রহের ব্যবস্থা এবং প্রতি ঘন্টায় 500 লিটার লবণাক্ত জল শোধন করতে সক্ষম একটি প্ল্যান্ট অন্তর্ভুক্ত ছিল। অপারেটর মোঃ আলতাফ হোসেন জানান, তিনি ৫ আগস্টের পর থেকে পুনরায় কার্যক্রম শুরু করেন, বকেয়া বিদ্যুৎ বিল পরিশোধের জন্য ২৫ হাজার টাকা ধার নেন এবং ছয় থেকে সাত মাস প্ল্যান্টটি চালান।",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-15T05:00:00Z",
+              "date": "2026-12-15",
+              "det": {
+                "upd": "2026-12-15T05:00:00Z",
+                "what": "Despite investments in rainwater harvesting, pond sand filters, and solar-powered facilities, residents of Sharankhola in Bagerhat still depend on ponds for drinking water. Many facilities installed to tackle the freshwater crisis have stopped working or operate intermittently, leaving communities without reliable access to safe water. The Public Health Engineering Department (DPHE) in Sharankhola has installed more than 25 water facilities, but only around eight of its 18 nano filters are operational. Of 21 solar-powered pond sand filters (PSFs), 13 to 14 function, though not consistently. The situation is similar with facilities installed under the Local Government Initiative on Climate Change (LoGIC). As of 26 November 2026, 10 of the 30 schemes handed over to local authorities were non-functional. Lovely Begum of Rayenda Union said villagers had dug a pond for household use and collected water from it for four years, using alum (fitkari) to settle impurities. They briefly bought water from a nearby treatment plant during the dry season, but returned to the pond after it stopped working. \"We have no other option except this pond water. But we cook with it and drink it. When we get sick, we see a doctor, and once we recover, we drink the same water again,\" she said. Another resident, Nila Akter, said she filtered water from a pond sand filter again before drinking or cooking because of its smell. Tahmina Tamanna, acting project manager of LoGIC-IP at UNDP Bangladesh, said the 30 schemes comprise 18 pump-operated treatment plants and 12 rainwater harvesting systems. Of the 10 non-functional schemes, six are treatment plants and four are rainwater harvesting facilities. Five had their electricity disconnected over unpaid bills. Others suffered faulty wiring, burnt circu"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "translated"
             }
           ]
         },
@@ -3020,6 +3272,18 @@
               "feed": "rss",
               "language": "bn",
               "publishedAt": "2026-12-15T04:00:00Z",
+              "date": "2026-12-15"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/capital/wp7vdrcz8p",
+              "en": "Original Bangla headline: তৃতীয় টার্মিনাল থেকে প্রথম ফ্লাইট কাল, চেক-ইন–ইমিগ্রেশন–বোর্ডিং–লাগেজে আধুনিক প্রযুক্তি",
+              "bn": "তৃতীয় টার্মিনাল থেকে প্রথম ফ্লাইট কাল, চেক-ইন–ইমিগ্রেশন–বোর্ডিং–লাগেজে আধুনিক প্রযুক্তি",
+              "d_en": "Original Bengali-source description: শাহজালাল বিমানবন্দরের দুটি টার্মিনালের মাধ্যমে বছরে প্রায় ৮০ লাখ আন্তর্জাতিক যাত্রীকে সেবা দেওয়ার সক্ষমতা আছে।",
+              "d_bn": "শাহজালাল বিমানবন্দরের দুটি টার্মিনালের মাধ্যমে বছরে প্রায় ৮০ লাখ আন্তর্জাতিক যাত্রীকে সেবা দেওয়ার সক্ষমতা আছে।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-15T05:03:37Z",
               "date": "2026-12-15"
             }
           ]
@@ -19267,7 +19531,7 @@
     {
       "date": "2026-12",
       "source": "researched-archive",
-      "updatedAt": "2026-12-15T04:57:30Z",
+      "updatedAt": "2026-12-15T05:27:31Z",
       "title_en": "December 2026 — Monthly Affairs",
       "title_bn": "মাসিক কারেন্ট অ্যাফেয়ার্স — ডিসেম্বর ২০২৬",
       "top": [
@@ -25097,6 +25361,138 @@
               "language": "bn",
               "publishedAt": "2026-12-15T02:30:00Z",
               "date": "2026-12-15"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/education/news/1190459",
+              "en": "Original Bangla headline: প্রথম শ্রেণিতে ভর্তির লটারি আজ, সরকারি স্কুলে তীব্র প্রতিযোগিতা",
+              "bn": "প্রথম শ্রেণিতে ভর্তির লটারি আজ, সরকারি স্কুলে তীব্র প্রতিযোগিতা",
+              "d_en": "Original Bengali-source description: ২০২৭ শিক্ষাবর্ষে সরকারি ও বেসরকারি স্কুলের প্রথম শ্রেণিতে ভর্তির ডিজিটাল লটারি অনুষ্ঠিত হবে আজ। মঙ্গলবার (১৫ ডিসেম্বর) বিকেল ৩টায় এ লটারি...",
+              "d_bn": "২০২৭ শিক্ষাবর্ষে সরকারি ও বেসরকারি স্কুলের প্রথম শ্রেণিতে ভর্তির ডিজিটাল লটারি অনুষ্ঠিত হবে আজ। মঙ্গলবার (১৫ ডিসেম্বর) বিকেল ৩টায় এ লটারি...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-15T05:26:12Z",
+              "date": "2026-12-15"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1190458",
+              "en": "Original Bangla headline: বাবার কিনে দেওয়া মোটরসাইকেলেই প্রাণ গেল ছেলের",
+              "bn": "বাবার কিনে দেওয়া মোটরসাইকেলেই প্রাণ গেল ছেলের",
+              "d_en": "Original Bengali-source description: সাতক্ষীরার তালায় মোটরসাইকেলের নিয়ন্ত্রণ হারিয়ে সড়কের পাশে থাকা বিদ্যুতের খুঁটিতে ধাক্কা লেগে নিহত হন মো. হাসানুর ওরফে হাসান মোড়ল (১৯)।...",
+              "d_bn": "সাতক্ষীরার তালায় মোটরসাইকেলের নিয়ন্ত্রণ হারিয়ে সড়কের পাশে থাকা বিদ্যুতের খুঁটিতে ধাক্কা লেগে নিহত হন মো. হাসানুর ওরফে হাসান মোড়ল (১৯)।...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-15T05:22:49Z",
+              "date": "2026-12-15"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1190457",
+              "en": "Original Bangla headline: ১২০ টাকায় পুলিশে চাকরি পেলেন এক পরিবারের ৩ ছেলে",
+              "bn": "১২০ টাকায় পুলিশে চাকরি পেলেন এক পরিবারের ৩ ছেলে",
+              "d_en": "Original Bengali-source description: মাত্র ১২০ টাকা সরকারি আবেদন ফি দিয়ে বাংলাদেশ পুলিশে চাকরি পেয়েছেন নেত্রকোনার আটপাড়া উপজেলার একই পরিবারের তিন তরুণ।...",
+              "d_bn": "মাত্র ১২০ টাকা সরকারি আবেদন ফি দিয়ে বাংলাদেশ পুলিশে চাকরি পেয়েছেন নেত্রকোনার আটপাড়া উপজেলার একই পরিবারের তিন তরুণ।...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-15T05:19:06Z",
+              "date": "2026-12-15"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/law-courts/news/1190456",
+              "en": "Original Bangla headline: মাসুদ চৌধুরীর চিকিৎসা সিএমএইচে হলে মামলা ঝুলে যেতে পারে ৪-৫ বছর",
+              "bn": "মাসুদ চৌধুরীর চিকিৎসা সিএমএইচে হলে মামলা ঝুলে যেতে পারে ৪-৫ বছর",
+              "d_en": "Original Bengali-source description: ২০২৪ সালের জুলাই গণঅভ্যুত্থানের সময় ফেনীতে সংঘটিত মানবতাবিরোধী অপরাধের মামলায় কারাগারে থাকা লেফটেন্যান্ট জেনারেল (অব.) মাসুদ উদ্দিন...",
+              "d_bn": "২০২৪ সালের জুলাই গণঅভ্যুত্থানের সময় ফেনীতে সংঘটিত মানবতাবিরোধী অপরাধের মামলায় কারাগারে থাকা লেফটেন্যান্ট জেনারেল (অব.) মাসুদ উদ্দিন...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-15T05:16:57Z",
+              "date": "2026-12-15"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/district/4373klll1q",
+              "en": "Original Bangla headline: পঞ্চগড়ে এনপিপি নেতা সারজিসের বাড়িতে গভীর রাতে আগুন দিল দুর্বৃত্তরা",
+              "bn": "পঞ্চগড়ে এনপিপি নেতা সারজিসের বাড়িতে গভীর রাতে আগুন দিল দুর্বৃত্তরা",
+              "d_en": "Original Bengali-source description: সিআইডির ক্রাইম সিন ঘটনাস্থল থেকে আলামত সংগ্রহ করেছে। মামলার প্রক্রিয়া চলছে। জড়িতদের গ্রেপ্তারে তদন্ত ও অভিযান অব্যাহত আছে।",
+              "d_bn": "সিআইডির ক্রাইম সিন ঘটনাস্থল থেকে আলামত সংগ্রহ করেছে। মামলার প্রক্রিয়া চলছে। জড়িতদের গ্রেপ্তারে তদন্ত ও অভিযান অব্যাহত আছে।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-15T05:10:57Z",
+              "date": "2026-12-15"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/politics/news/1190453",
+              "en": "Original Bangla headline: মুক্তিযোদ্ধাদের নিয়ে সমাবেশ করায় জামায়াতকে সাধুবাদ রাশেদ খাঁনের",
+              "bn": "মুক্তিযোদ্ধাদের নিয়ে সমাবেশ করায় জামায়াতকে সাধুবাদ রাশেদ খাঁনের",
+              "d_en": "Original Bengali-source description: জামায়াতে ইসলামী বীর মুক্তিযোদ্ধাদের নিয়ে জাতীয় সমাবেশ আয়োজন করায় সাধুবাদ জানিয়েছেন প্রধানমন্ত্রীর রাজনৈতিক সহকারী রাশেদ খাঁন...",
+              "d_bn": "জামায়াতে ইসলামী বীর মুক্তিযোদ্ধাদের নিয়ে জাতীয় সমাবেশ আয়োজন করায় সাধুবাদ জানিয়েছেন প্রধানমন্ত্রীর রাজনৈতিক সহকারী রাশেদ খাঁন...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-15T05:10:03Z",
+              "date": "2026-12-15"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/district/dtlvnbl62g",
+              "en": "Original Bangla headline: নিখোঁজের সাড়ে ছয় ঘণ্টা পর সেপটিক ট্যাংকে মিলল শিশুর লাশ",
+              "bn": "নিখোঁজের সাড়ে ছয় ঘণ্টা পর সেপটিক ট্যাংকে মিলল শিশুর লাশ",
+              "d_en": "Original Bengali-source description: কবির হোসেন প্রথম আলোকে বলেন, ‘ঘটনাটিকে একটি পরিকল্পিত হত্যাকাণ্ড বলে মনে হয়েছে। কেউ শিশুটিকে হত্যা করে লাশ গুমের উদ্দেশ্যে সেপটিক ট্যাংকে ফেলে গেছে।’",
+              "d_bn": "কবির হোসেন প্রথম আলোকে বলেন, ‘ঘটনাটিকে একটি পরিকল্পিত হত্যাকাণ্ড বলে মনে হয়েছে। কেউ শিশুটিকে হত্যা করে লাশ গুমের উদ্দেশ্যে সেপটিক ট্যাংকে ফেলে গেছে।’",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-15T05:07:03Z",
+              "date": "2026-12-15"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/education/examination/8xco1oe208",
+              "en": "Original Bangla headline: মেডিকেল–ডেন্টালে ভর্তি পরীক্ষা: প্রবেশপত্র ডাউনলোড করবেন যেভাবে",
+              "bn": "মেডিকেল–ডেন্টালে ভর্তি পরীক্ষা: প্রবেশপত্র ডাউনলোড করবেন যেভাবে",
+              "d_en": "Original Bengali-source description: মেডিকেল–ডেন্টালে ভর্তি পরীক্ষা: প্রবেশপত্র ডাউনলোড করবেন যেভাবে",
+              "d_bn": "মেডিকেল–ডেন্টালে ভর্তি পরীক্ষা: প্রবেশপত্র ডাউনলোড করবেন যেভাবে",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-15T05:02:38Z",
+              "date": "2026-12-15"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/district/gslju47gja",
+              "en": "Original Bangla headline: ছয় ঘণ্টা পর দুই নৌপথে ফেরি চলাচল শুরু, কনকনে ঠান্ডায় ভোগান্তি",
+              "bn": "ছয় ঘণ্টা পর দুই নৌপথে ফেরি চলাচল শুরু, কনকনে ঠান্ডায় ভোগান্তি",
+              "d_en": "Original Bengali-source description: ঘন কুয়াশার কারণে দৌলতদিয়া-পাটুরিয়া এবং আরিচা-কাজিরহাট নৌপথে প্রায় ছয় ঘণ্টা বন্ধ থাকার পর আজ মঙ্গলবার সকাল সোয়া ৯টা থেকে ফেরি চলাচল শুরু হয়েছে।",
+              "d_bn": "ঘন কুয়াশার কারণে দৌলতদিয়া-পাটুরিয়া এবং আরিচা-কাজিরহাট নৌপথে প্রায় ছয় ঘণ্টা বন্ধ থাকার পর আজ মঙ্গলবার সকাল সোয়া ৯টা থেকে ফেরি চলাচল শুরু হয়েছে।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-15T05:01:26Z",
+              "date": "2026-12-15"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/technology/science/hgw2z4d6f8",
+              "en": "Original Bangla headline: কানাডায় ড্রাগনের মতো নতুন প্রজাতির ডাইনোসরের জীবাশ্মের সন্ধান",
+              "bn": "কানাডায় ড্রাগনের মতো নতুন প্রজাতির ডাইনোসরের জীবাশ্মের সন্ধান",
+              "d_en": "Original Bengali-source description: কানাডার আলবার্টায় ড্রাগনের মতো দেখতে নতুন এক প্রজাতির ডাইনোসরের জীবাশ্মের সন্ধান পাওয়া গেছে।",
+              "d_bn": "কানাডার আলবার্টায় ড্রাগনের মতো দেখতে নতুন এক প্রজাতির ডাইনোসরের জীবাশ্মের সন্ধান পাওয়া গেছে।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-15T05:00:00Z",
+              "date": "2026-12-15"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/sports/ol17xri9ci",
+              "en": "Original Bangla headline: তিন সিরিজেই হার, শেষ কবে এমন কিছু দেখেছিল বাংলাদেশ",
+              "bn": "তিন সিরিজেই হার, শেষ কবে এমন কিছু দেখেছিল বাংলাদেশ",
+              "d_en": "Original Bengali-source description: তিন সিরিজেই হার, শেষ কবে এমন কিছু দেখেছিল বাংলাদেশ",
+              "d_bn": "তিন সিরিজেই হার, শেষ কবে এমন কিছু দেখেছিল বাংলাদেশ",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-15T04:50:29Z",
+              "date": "2026-12-15"
             }
           ]
         },
@@ -25452,6 +25848,24 @@
               "language": "bn",
               "publishedAt": "2026-12-15T03:24:12Z",
               "date": "2026-12-15"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/water-facilities-abound-broken-plants-force-people-back-unsafe-pond-water-1633566",
+              "en": "Water facilities abound, but broken plants force people back to unsafe pond water",
+              "bn": "জলের সুবিধা প্রচুর, কিন্তু ভাঙা গাছপালা মানুষকে অনিরাপদ পুকুরের জলে ফিরে যেতে বাধ্য করে",
+              "d_en": "Despite investments in rainwater harvesting, pond sand filters, and solar-powered facilities, residents of Sharankhola in Bagerhat still depend on ponds for drinking water. Many facilities installed to tackle the freshwater crisis have stopped working or operate intermittently, leaving communities without reliable access to safe water. The Public Health Engineering Department (DPHE) in Sharankhola has installed more than 25 water facilities, but only around eight of its 18 nano filters are operational. Of 21 solar-powered pond sand filters (PSFs), 13 to 14 function, though not consistently. The situation is similar with facilities installed under the Local Government Initiative on Climate Change (LoGIC). As of 26 November 2026, 10 of the 30 schemes handed over to local authorities were non-functional. Lovely Begum of Rayenda Union said villagers had dug a pond for household use and collected water from it for four years, using alum (fitkari) to settle impurities. They briefly bought water from a nearby treatment plant during the dry season, but returned to the pond after it stopped working. \"We have no other option except this pond water. But we cook with it and drink it. When we get sick, we see a doctor, and once we recover, we drink the same water again,\" she said. Another resident, Nila Akter, said she filtered water from a pond sand filter again before drinking or cooking because of its smell. Tahmina Tamanna, acting project manager of LoGIC-IP at UNDP Bangladesh, said the 30 schemes comprise 18 pump-operated treatment plants and 12 rainwater harvesting systems. Of the 10 non-functional schemes, six are treatment plants and four are rainwater harvesting facilities. Five had their electricity disconnected over unpaid bills. Others suffered faulty wiring, burnt circuits, leaking pumps, corroded pipes and worn-out machinery. Cyclone Remal damaged one facility, while another stopped operating due to a lack of pond water. Most became non-functional between March and September 2026, after the project closed in December 2025. One such project in Rayenda Union, built in FY23 at nearly Tk20 lakh, included a 20,000-litre rainwater harvesting system and a plant capable of treating 500 litres of saline water per hour. Operator Md Altaf Hossain said he resumed operations after 5 August, borrowed money to clear Tk25,000 in outstanding electricity bills and ran the plant for six to seven months.",
+              "d_bn": "রেইন ওয়াটার হার্ভেস্টিং, পুকুরের বালি ফিল্টার এবং সৌরশক্তি চালিত সুবিধার জন্য বিনিয়োগ সত্ত্বেও বাগেরহাটের শরণখোলার বাসিন্দারা এখনও পানীয় জলের জন্য পুকুরের উপর নির্ভরশীল। মিঠা পানির সংকট মোকাবেলায় স্থাপিত অনেক সুবিধা কাজ করা বন্ধ করে দিয়েছে বা মাঝে মাঝে কাজ করছে, সম্প্রদায়গুলিকে নিরাপদ পানির নির্ভরযোগ্য অ্যাক্সেস ছাড়াই ফেলেছে। শরণখোলায় জনস্বাস্থ্য প্রকৌশল অধিদপ্তর (DPHE) 25টিরও বেশি পানির সুবিধা স্থাপন করেছে, কিন্তু তার 18টি ন্যানো ফিল্টারের মধ্যে মাত্র আটটি চালু আছে। 21টি সৌর-চালিত পুকুর স্যান্ড ফিল্টার (PSFs), 13 থেকে 14টি কাজ করে, যদিও ধারাবাহিকভাবে নয়। লোকাল গভর্নমেন্ট ইনিশিয়েটিভ অন ক্লাইমেট চেঞ্জ (LoGIC)-এর অধীনে স্থাপিত সুবিধাগুলির ক্ষেত্রেও পরিস্থিতি একই রকম। 26 নভেম্বর 2026 পর্যন্ত, স্থানীয় কর্তৃপক্ষের কাছে হস্তান্তর করা 30টি প্রকল্পের মধ্যে 10টি অকার্যকর ছিল। রায়েন্দা ইউনিয়নের লাভলী বেগম জানান, গ্রামবাসীরা গৃহস্থালির ব্যবহারের জন্য একটি পুকুর খনন করে চার বছর ধরে তা থেকে পানি সংগ্রহ করে ফিটকারি (ফিটকারি) ব্যবহার করে ময়লা নিষ্পত্তি করে। শুষ্ক মৌসুমে তারা সংক্ষিপ্ত সময়ের জন্য কাছাকাছি একটি ট্রিটমেন্ট প্ল্যান্ট থেকে জল কিনেছিল, কিন্তু কাজ বন্ধ করার পরে পুকুরে ফিরে আসে। তিনি বলেন, \"এই পুকুরের পানি ছাড়া আমাদের আর কোনো উপায় নেই। কিন্তু আমরা এটা দিয়ে রান্না করে পান করি। আমরা অসুস্থ হয়ে পড়লে ডাক্তার দেখাই, আর সুস্থ হয়ে গেলে আবার একই পানি পান করি।\" নীলা আক্তার নামে আরেক বাসিন্দা জানান, গন্ধের কারণে তিনি পান বা রান্নার আগে পুকুরের বালির ফিল্টার থেকে পানি ফিল্টার করেন। ইউএনডিপি বাংলাদেশের LoGIC-IP-এর ভারপ্রাপ্ত প্রকল্প ব্যবস্থাপক তাহমিনা তামান্না বলেন, ৩০টি প্রকল্পের মধ্যে ১৮টি পাম্প-চালিত ট্রিটমেন্ট প্ল্যান্ট এবং ১২টি রেইন ওয়াটার হার্ভেস্টিং সিস্টেম রয়েছে। 10টি অকার্যকর প্রকল্পের মধ্যে ছয়টি ট্রিটমেন্ট প্ল্যান্ট এবং চারটি রেইন ওয়াটার হার্ভেস্টিং সুবিধা। অপরিশোধিত বিলের কারণে পাঁচজনের বিদ্যুৎ সংযোগ বিচ্ছিন্ন করা হয়েছে। অন্যরা ত্রুটিপূর্ণ তারের, পোড়া সার্কিট, ফুটো পাম্প, ক্ষয়প্রাপ্ত পাইপ এবং জরাজীর্ণ যন্ত্রপাতির শিকার হয়েছে। ঘূর্ণিঝড় রেমাল একটি সুবিধা ক্ষতিগ্রস্ত করেছে, অন্যটি পুকুরের পানির অভাবে কাজ বন্ধ করে দিয়েছে। 2025 সালের ডিসেম্বরে প্রকল্পটি বন্ধ হয়ে যাওয়ার পরে বেশিরভাগই মার্চ থেকে সেপ্টেম্বর 2026 এর মধ্যে অকার্যকর হয়ে পড়ে। রায়েন্দা ইউনিয়নে এরকম একটি প্রকল্প, যা FY23 সালে প্রায় 20 লাখ টাকায় নির্মিত হয়েছিল, এতে একটি 20,000 লিটার বৃষ্টির জল সংগ্রহের ব্যবস্থা এবং প্রতি ঘন্টায় 500 লিটার লবণাক্ত জল শোধন করতে সক্ষম একটি প্ল্যান্ট অন্তর্ভুক্ত ছিল। অপারেটর মোঃ আলতাফ হোসেন জানান, তিনি ৫ আগস্টের পর থেকে পুনরায় কার্যক্রম শুরু করেন, বকেয়া বিদ্যুৎ বিল পরিশোধের জন্য ২৫ হাজার টাকা ধার নেন এবং ছয় থেকে সাত মাস প্ল্যান্টটি চালান।",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-15T05:00:00Z",
+              "date": "2026-12-15",
+              "det": {
+                "upd": "2026-12-15T05:00:00Z",
+                "what": "Despite investments in rainwater harvesting, pond sand filters, and solar-powered facilities, residents of Sharankhola in Bagerhat still depend on ponds for drinking water. Many facilities installed to tackle the freshwater crisis have stopped working or operate intermittently, leaving communities without reliable access to safe water. The Public Health Engineering Department (DPHE) in Sharankhola has installed more than 25 water facilities, but only around eight of its 18 nano filters are operational. Of 21 solar-powered pond sand filters (PSFs), 13 to 14 function, though not consistently. The situation is similar with facilities installed under the Local Government Initiative on Climate Change (LoGIC). As of 26 November 2026, 10 of the 30 schemes handed over to local authorities were non-functional. Lovely Begum of Rayenda Union said villagers had dug a pond for household use and collected water from it for four years, using alum (fitkari) to settle impurities. They briefly bought water from a nearby treatment plant during the dry season, but returned to the pond after it stopped working. \"We have no other option except this pond water. But we cook with it and drink it. When we get sick, we see a doctor, and once we recover, we drink the same water again,\" she said. Another resident, Nila Akter, said she filtered water from a pond sand filter again before drinking or cooking because of its smell. Tahmina Tamanna, acting project manager of LoGIC-IP at UNDP Bangladesh, said the 30 schemes comprise 18 pump-operated treatment plants and 12 rainwater harvesting systems. Of the 10 non-functional schemes, six are treatment plants and four are rainwater harvesting facilities. Five had their electricity disconnected over unpaid bills. Others suffered faulty wiring, burnt circu"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "translated"
             }
           ]
         },
@@ -25771,6 +26185,18 @@
               "feed": "rss",
               "language": "bn",
               "publishedAt": "2026-12-15T02:42:21Z",
+              "date": "2026-12-15"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/sports/football/1190454",
+              "en": "Original Bangla headline: ৬ মাসে তৃতীয় সভাপতি পেল ইতালিয়ান ফুটবল",
+              "bn": "৬ মাসে তৃতীয় সভাপতি পেল ইতালিয়ান ফুটবল",
+              "d_en": "Original Bengali-source description: টানা তিন বিশ্বকাপে জায়গা করে নিতে ব্যর্থ হয়েছে ইতালি। এই হতাশায় সমালোচনায় বিদ্ধ দেশটির ফুটবল ফেডারেশন দীর্ঘদিন ধরেই। সময়টা কতটা টালমাটাল যাচ্ছে তা নিশ্চিত হওয়া যায়...",
+              "d_bn": "টানা তিন বিশ্বকাপে জায়গা করে নিতে ব্যর্থ হয়েছে ইতালি। এই হতাশায় সমালোচনায় বিদ্ধ দেশটির ফুটবল ফেডারেশন দীর্ঘদিন ধরেই। সময়টা কতটা টালমাটাল যাচ্ছে তা নিশ্চিত হওয়া যায়...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-15T05:10:03Z",
               "date": "2026-12-15"
             }
           ]
@@ -26222,6 +26648,24 @@
               "det": {
                 "upd": "2026-12-15T02:55:00Z",
                 "what": "A wide section of Americans see their country as more divided than united, according to a new Reuters/Ipsos poll, which also found that President Donald Trump's approval rating remains close to the lowest level of his political career. The four-day poll, completed on Sunday (13 December), showed that 32% of Americans approve of Trump's performance in the White House, a figure that has remained unchanged in six consecutive Reuters/Ipsos polls dating back to late October. The lowest approval rating of Trump's career was recorded in mid-October, when 31% of Americans approved of his performance. The latest Reuters/Ipsos poll found that 52% of respondents believed there was more that divided Americans than united them, compared with 44% who felt the country had more unity than division. Unlike many aspects of American political life, Republicans and Democrats appeared to share similar views on the country's lack of unity. Americans were also divided over whether immigration was good for the country, with 48% agreeing with the statement that \"the fewer immigrants coming into the country the better\", while a comparable proportion disagreed. On this issue, however, there was a sharper partisan divide, with 80% of Republicans agreeing with the statement, compared with 23% of Democrats. Some 84% of Democrats surveyed said the economy was rigged to benefit the rich and powerful, compared with 31% of Republicans who shared that view. Around two-thirds of Americans, or 66%, said they would be willing to make sacrifices for the good of the country. A similar proportion said they wished there were more ways to contribute, the poll found. Majorities of both Republicans and Democrats agreed with the statement. The Reuters/Ipsos poll, conducted online, gathered responses from 1,514 US a"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "translated"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/world/us-vietnam-sign-trade-deal-involving-boeing-aircraft-tariff-cuts-1633616",
+              "en": "US, Vietnam sign trade deal involving Boeing aircraft, tariff cuts",
+              "bn": "মার্কিন যুক্তরাষ্ট্র, ভিয়েতনাম বোয়িং বিমান, শুল্ক হ্রাস সহ বাণিজ্য চুক্তি স্বাক্ষর করেছে",
+              "d_en": "The United States and Vietnam have signed a trade agreement that includes the purchase of Boeing aircraft and the removal of tariffs on almost all US goods, President Donald Trump said yesterday (14 December) on the sidelines of the Group of 20 summit. Under the agreement, Sun PhuQuoc Airways, a major Vietnamese airline, will purchase more than 20 Boeing 777 aircraft in a deal worth $13.2 billion, according to a White House statement. The deal is expected to support more than 51,000 manufacturing jobs in the United States. Trump also said US companies would provide engine maintenance services for several Vietnamese commercial airlines. Vietnam has further agreed to purchase record amounts of US defence equipment and more than $2.6 billion worth of American agricultural products. The agreement gives Trump a tangible outcome from the G20 summit, where leaders of the world's largest economies are discussing trade, artificial intelligence, conflicts and other global issues amid growing divisions. Trump also announced that a similar trade agreement had been signed with India later on Monday. However, US Trade Representative Jamieson Greer subsequently clarified that the ceremony was intended to recognise progress on an interim trade arrangement with New Delhi, rather than formalise a comprehensive trade deal. Earlier this year, the White House announced India's intention to purchase $500 billion worth of American products. Meanwhile, Vietnamese authorities approved plans for a $920 million Trump Tower project in Hanoi on Friday, shortly before Vietnamese President To Lam departed for the G20 summit at Trump's Doral golf resort near Miami. Vietnam has become a major US trading partner over the past decade, with American imports of Vietnamese goods rising sharply to $194 billion in 2025 from $38 billion in 2015. The US trade deficit with Vietnam stood at $178 billion in 2025 and increased to $225 billion in the first 10 months of this year, according to trade data. Speaking at the signing ceremony, Trump described the agreement as a \"breakthrough deal\" aimed at addressing the trade imbalance. \"Vietnam will eliminate tariffs on almost all US exports and remove other non-tariff barriers,\" he said. The Trump administration had proposed tariffs of up to 35% on Vietnamese goods. However, neither Trump nor Lam disclosed whether the agreement included any reduction in the proposed tariff rate on Vietnamese exports to the US.",
+              "d_bn": "মার্কিন যুক্তরাষ্ট্র এবং ভিয়েতনাম একটি বাণিজ্য চুক্তি স্বাক্ষর করেছে যার মধ্যে বোয়িং বিমান ক্রয় এবং প্রায় সমস্ত মার্কিন পণ্যের উপর শুল্ক অপসারণ অন্তর্ভুক্ত রয়েছে, রাষ্ট্রপতি ডোনাল্ড ট্রাম্প গতকাল (14 ডিসেম্বর) গ্রুপ অফ 20 শীর্ষ সম্মেলনের ফাঁকে বলেছেন। হোয়াইট হাউসের এক বিবৃতিতে বলা হয়েছে, চুক্তির অধীনে, সান ফুকুক এয়ারওয়েজ, একটি প্রধান ভিয়েতনামের এয়ারলাইন, 13.2 বিলিয়ন ডলারের একটি চুক্তিতে 20টিরও বেশি বোয়িং 777 বিমান ক্রয় করবে। চুক্তিটি মার্কিন যুক্তরাষ্ট্রে 51,000 টিরও বেশি উত্পাদন কর্মকে সমর্থন করবে বলে আশা করা হচ্ছে। ট্রাম্প আরও বলেন, মার্কিন কোম্পানিগুলো বেশ কয়েকটি ভিয়েতনামের বাণিজ্যিক এয়ারলাইন্সের ইঞ্জিন রক্ষণাবেক্ষণ সেবা দেবে। ভিয়েতনাম আরও রেকর্ড পরিমাণ মার্কিন প্রতিরক্ষা সরঞ্জাম এবং 2.6 বিলিয়ন ডলারেরও বেশি মূল্যের আমেরিকান কৃষি পণ্য কিনতে সম্মত হয়েছে। চুক্তিটি ট্রাম্পকে G20 শীর্ষ সম্মেলন থেকে একটি বাস্তব ফলাফল দেয়, যেখানে বিশ্বের বৃহত্তম অর্থনীতির নেতারা ক্রমবর্ধমান বিভাজনের মধ্যে বাণিজ্য, কৃত্রিম বুদ্ধিমত্তা, দ্বন্দ্ব এবং অন্যান্য বৈশ্বিক সমস্যা নিয়ে আলোচনা করছেন। ট্রাম্প আরও ঘোষণা করেছেন যে সোমবার পরে ভারতের সাথে অনুরূপ বাণিজ্য চুক্তি স্বাক্ষরিত হয়েছে। যাইহোক, মার্কিন বাণিজ্য প্রতিনিধি জেমিসন গ্রিয়ার পরবর্তীতে স্পষ্ট করে বলেন যে অনুষ্ঠানটি একটি বিস্তৃত বাণিজ্য চুক্তির আনুষ্ঠানিকতার পরিবর্তে নয়াদিল্লির সাথে একটি অন্তর্বর্তী বাণিজ্য চুক্তির অগ্রগতি স্বীকার করার উদ্দেশ্যে ছিল। এই বছরের শুরুর দিকে, হোয়াইট হাউস 500 বিলিয়ন ডলার মূল্যের আমেরিকান পণ্য কেনার ভারতের ইচ্ছার কথা ঘোষণা করেছিল। এদিকে, ভিয়েতনামের কর্তৃপক্ষ শুক্রবার হ্যানয়ে $920 মিলিয়ন ট্রাম্প টাওয়ার প্রকল্পের পরিকল্পনা অনুমোদন করেছে, ভিয়েতনামের প্রেসিডেন্ট টু লাম মিয়ামির কাছে ট্রাম্পের ডোরাল গল্ফ রিসর্টে G20 শীর্ষ সম্মেলনের জন্য রওনা হওয়ার কিছুক্ষণ আগে। গত এক দশকে ভিয়েতনাম মার্কিন যুক্তরাষ্ট্রের একটি প্রধান বাণিজ্য অংশীদার হয়ে উঠেছে, আমেরিকান ভিয়েতনামের পণ্য আমদানি 2015 সালে 38 বিলিয়ন ডলার থেকে 2025 সালে 194 বিলিয়ন ডলারে উন্নীত হয়েছে। ভিয়েতনামের সাথে মার্কিন বাণিজ্য ঘাটতি 2025 সালে 178 বিলিয়ন ডলারে দাঁড়িয়েছে এবং এই বছরের প্রথম 10 মাসের বাণিজ্য ডেটা অনুসারে 225 বিলিয়ন ডলারে বেড়েছে। চুক্তি স্বাক্ষর অনুষ্ঠানে বক্তৃতায় ট্রাম্প বাণিজ্য ভারসাম্যহীনতা মোকাবেলার লক্ষ্যে চুক্তিটিকে একটি \"ব্রেকথ্রু চুক্তি\" হিসাবে বর্ণনা করেন। \"ভিয়েতনাম প্রায় সব মার্কিন রপ্তানির উপর শুল্ক দূর করবে এবং অন্যান্য অশুল্ক বাধা দূর করবে,\" তিনি বলেছিলেন। ট্রাম্প প্রশাসন ভিয়েতনামের পণ্যের উপর ৩৫% পর্যন্ত শুল্ক আরোপের প্রস্তাব করেছিল। যাইহোক, ট্রাম্প বা লাম কেউই প্রকাশ করেননি যে চুক্তিতে মার্কিন যুক্তরাষ্ট্রে ভিয়েতনামের রপ্তানির প্রস্তাবিত শুল্ক হারে কোনো হ্রাস অন্তর্ভুক্ত রয়েছে কিনা।",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-15T05:00:00Z",
+              "date": "2026-12-15",
+              "det": {
+                "upd": "2026-12-15T05:00:00Z",
+                "what": "The United States and Vietnam have signed a trade agreement that includes the purchase of Boeing aircraft and the removal of tariffs on almost all US goods, President Donald Trump said yesterday (14 December) on the sidelines of the Group of 20 summit. Under the agreement, Sun PhuQuoc Airways, a major Vietnamese airline, will purchase more than 20 Boeing 777 aircraft in a deal worth $13.2 billion, according to a White House statement. The deal is expected to support more than 51,000 manufacturing jobs in the United States. Trump also said US companies would provide engine maintenance services for several Vietnamese commercial airlines. Vietnam has further agreed to purchase record amounts of US defence equipment and more than $2.6 billion worth of American agricultural products. The agreement gives Trump a tangible outcome from the G20 summit, where leaders of the world's largest economies are discussing trade, artificial intelligence, conflicts and other global issues amid growing divisions. Trump also announced that a similar trade agreement had been signed with India later on Monday. However, US Trade Representative Jamieson Greer subsequently clarified that the ceremony was intended to recognise progress on an interim trade arrangement with New Delhi, rather than formalise a comprehensive trade deal. Earlier this year, the White House announced India's intention to purchase $500 billion worth of American products. Meanwhile, Vietnamese authorities approved plans for a $920 million Trump Tower project in Hanoi on Friday, shortly before Vietnamese President To Lam departed for the G20 summit at Trump's Doral golf resort near Miami. Vietnam has become a major US trading partner over the past decade, with American imports of Vietnamese goods rising sharply to $194 billi"
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "translated"
@@ -27924,6 +28368,60 @@
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "translated"
+            },
+            {
+              "src": "Dhaka Tribune",
+              "url": "https://www.dhakatribune.com/world/asia/427601/india-digs-trenches-along-bangladesh-border-in",
+              "en": "India digs trenches along Bangladesh border in West Bengal",
+              "bn": "পশ্চিমবঙ্গে বাংলাদেশ সীমান্তে পরিখা খনন করছে ভারত",
+              "d_en": "The Malda district administration in West Bengal, India, has launched a special initiative to strengthen security along the India-Bangladesh border by digging large trenches in border areas to prevent illegal border crossing, smuggling and other illegal activities, alongside existing barbed-wire fencing. The work is planned across five blocks in the district, Kolkata-based media outlets News18... Details ]]>",
+              "d_bn": "ভারতের পশ্চিমবঙ্গের মালদা জেলা প্রশাসন, বিদ্যমান কাঁটাতারের বেড়ার পাশাপাশি অবৈধ সীমান্ত পারাপার, চোরাচালান এবং অন্যান্য অবৈধ কার্যকলাপ রোধ করতে সীমান্ত এলাকায় বড় পরিখা খনন করে ভারত-বাংলাদেশ সীমান্তে নিরাপত্তা জোরদার করার জন্য একটি বিশেষ উদ্যোগ শুরু করেছে। কাজটি জেলার পাঁচটি ব্লক জুড়ে পরিকল্পনা করা হয়েছে, কলকাতা ভিত্তিক সংবাদমাধ্যম নিউজ 18 ... বিস্তারিত ]]>",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-15T05:23:18Z",
+              "date": "2026-12-15",
+              "det": {
+                "upd": "2026-12-15T05:23:18Z",
+                "what": "The Malda district administration in West Bengal, India, has launched a special initiative to strengthen security along the India-Bangladesh border by digging large trenches in border areas to prevent illegal border crossing, smuggling and other illegal activities, alongside existing barbed-wire fencing. The work is planned across five blocks in the district, Kolkata-based media outlets News18... Details ]]>"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "translated"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/worldbiz/europe/deliberate-or-accidental-serbian-officials-probe-devastating-munitions-factory-blast",
+              "en": "Deliberate or accidental? Serbian officials probe devastating munitions factory blast",
+              "bn": "ইচ্ছাকৃত নাকি আকস্মিক? সার্বিয়ান কর্মকর্তারা ধ্বংসাত্মক অস্ত্র কারখানায় বিস্ফোরণের তদন্ত করছেন",
+              "d_en": "Serbian police sealed off the site of an explosives factory on Monday amid an investigation into the cause of a series of blasts that killed 14 people and destroyed hundreds of homes, with authorities not ruling out sabotage. The site is still smouldering two days after the blasts at the facility, run by a state-owned munitions and chemical manufacturing company, ripped roofs, windows and doors off buildings in the Belgrade suburb of Baric, severing power and water supplies and leaving thousands homeless. The plant was one of Europe's few remaining producers of TNT, which is often used in weapons, and its loss puts further strain on regional defence supply chains. The blasts also present an early test for Serbia's student movement, which has yet to form a government after winning an October election. Serbia's outgoing Defence Minister Bratislav Gasic said the Public Prosecutor's Office for Organised Crime was leading the investigation. \"We will not rule out the possibility of sabotage. We will not rule out human error, nor will we rule out whether some measure in the technological process was not properly applied, but it is up to the investigative authorities to get to the truth,\" Gasic told reporters in Baric. Smaller blasts could still be heard on Monday at the Prva Iskra-Namenska Proizvodnja plant, but there was no danger of fires spreading or new ones breaking out, according to Nebojsa Panic, the deputy chief of the Department for Emergency Situations in Belgrade. The local health authority advised people on its website not to spend extended periods in the evacuated zone of Baric, warning that this could cause irritation to their eyes and respiratory systems. The Defence Ministry said on Monday that a fire had also broken out on Saturday at a state-owned defence industry facility in the central Serbian town of Kragujevac, but said the plant had not been operational for 10 years. Firefighters quickly put out the blaze, the ministry added. Security agencies have warned in recent months about threats to European defence companies supplying arms and munitions to Ukraine for its war with Russia, although Serbia denies sending weapons directly to Ukraine. \"Any evidence of Russian involvement would severely strain relations between Moscow and Belgrade, which have been relatively warm until now,\" political risk consultancy Teneo said in a note. Russia has strong cultural and religious ties with Serbia, but it is unclear how that relationship will develop since former President Aleksandar Vucic lost power to a student-led protest movement in an October election.",
+              "d_bn": "সার্বিয়ান পুলিশ সোমবার একটি বিস্ফোরক কারখানার সাইটটি সিল করে দেয় ধারাবাহিক বিস্ফোরণের কারণ অনুসন্ধানের মধ্যে যেটিতে 14 জন নিহত হয়েছিল এবং শত শত বাড়িঘর ধ্বংস হয়েছিল, কর্তৃপক্ষ নাশকতার বিষয়টি অস্বীকার করে না। রাষ্ট্রীয় মালিকানাধীন যুদ্ধাস্ত্র এবং রাসায়নিক উৎপাদনকারী কোম্পানি দ্বারা পরিচালিত স্থাপনায় বিস্ফোরণের দুই দিন পরেও জায়গাটি এখনও ধোঁয়া দিচ্ছে, বারিকের বেলগ্রেড শহরতলিতে ভবনের ছাদ, জানালা এবং দরজা ছিঁড়ে গেছে, বিদ্যুৎ ও জল সরবরাহ বিচ্ছিন্ন করে দিয়েছে এবং হাজার হাজার মানুষকে গৃহহীন করেছে। প্ল্যান্টটি ছিল ইউরোপের টিএনটি-এর অবশিষ্ট কয়েকটি উত্পাদকদের মধ্যে একটি, যা প্রায়শই অস্ত্রে ব্যবহৃত হয় এবং এর ক্ষতি আঞ্চলিক প্রতিরক্ষা সরবরাহ শৃঙ্খলে আরও চাপ সৃষ্টি করে। বিস্ফোরণগুলি সার্বিয়ার ছাত্র আন্দোলনের জন্য একটি প্রাথমিক পরীক্ষাও উপস্থাপন করে, যা অক্টোবরের নির্বাচনে জয়ী হওয়ার পরেও সরকার গঠন করতে পারেনি। সার্বিয়ার বিদায়ী প্রতিরক্ষামন্ত্রী ব্রাতিস্লাভ গ্যাসিক বলেছেন, সংগঠিত অপরাধের জন্য পাবলিক প্রসিকিউটর অফিস তদন্তের নেতৃত্ব দিচ্ছে। \"আমরা নাশকতার সম্ভাবনাকে উড়িয়ে দেব না। আমরা মানবিক ত্রুটিকে উড়িয়ে দেব না, বা প্রযুক্তিগত প্রক্রিয়ায় কিছু পরিমাপ সঠিকভাবে প্রয়োগ করা হয়নি কিনা তাও আমরা উড়িয়ে দেব না, তবে সত্যে পৌঁছানো তদন্তকারী কর্তৃপক্ষের উপর নির্ভর করে,\" গ্যাসিক বারিকে সাংবাদিকদের বলেছেন। বেলগ্রেডের জরুরি পরিস্থিতি বিভাগের উপ-প্রধান নেবোজসা আতঙ্কের মতে, সোমবার প্রভা ইস্রা-নামেনস্কা প্রোইজভোডঞ্জা প্ল্যান্টে ছোট বিস্ফোরণের শব্দ শোনা গিয়েছিল, তবে আগুন ছড়িয়ে পড়ার বা নতুন করে ছড়িয়ে পড়ার কোনও আশঙ্কা ছিল না। স্থানীয় স্বাস্থ্য কর্তৃপক্ষ তার ওয়েবসাইটে লোকেদের বারিকের খালি করা অঞ্চলে বর্ধিত সময় না কাটাতে পরামর্শ দিয়েছে, সতর্ক করে দিয়েছে যে এটি তাদের চোখ এবং শ্বাসযন্ত্রের সিস্টেমে জ্বালা সৃষ্টি করতে পারে। প্রতিরক্ষা মন্ত্রক সোমবার বলেছে যে শনিবার কেন্দ্রীয় সার্বিয়ান শহর ক্রাগুজেভাকের একটি রাষ্ট্রীয় মালিকানাধীন প্রতিরক্ষা শিল্প সুবিধাতেও আগুন লেগেছিল, তবে বলেছে যে 10 বছর ধরে কারখানাটি চালু হয়নি। দমকলকর্মীরা দ্রুত আগুন নিভিয়ে ফেলেন, মন্ত্রণালয় যোগ করেছে। নিরাপত্তা সংস্থাগুলি সাম্প্রতিক মাসগুলিতে রাশিয়ার সাথে যুদ্ধের জন্য ইউক্রেনে অস্ত্র ও গোলাবারুদ সরবরাহকারী ইউরোপীয় প্রতিরক্ষা সংস্থাগুলির হুমকি সম্পর্কে সতর্ক করেছে, যদিও সার্বিয়া সরাসরি ইউক্রেনে অস্ত্র পাঠানোর বিষয়টি অস্বীকার করে। রাজনৈতিক ঝুঁকি পরামর্শদাতা তেনিও একটি নোটে বলেছে, \"রাশিয়ান জড়িত থাকার যে কোনো প্রমাণ মস্কো এবং বেলগ্রেডের মধ্যে সম্পর্ককে গুরুতরভাবে চাপিয়ে দেবে, যা এখন পর্যন্ত তুলনামূলকভাবে উষ্ণ ছিল।\" সার্বিয়ার সাথে রাশিয়ার শক্তিশালী সাংস্কৃতিক এবং ধর্মীয় সম্পর্ক রয়েছে, তবে অক্টোবরের নির্বাচনে সাবেক রাষ্ট্রপতি আলেকসান্ডার ভুসিক ছাত্র-নেতৃত্বাধীন প্রতিবাদ আন্দোলনের কাছে ক্ষমতা হারানোর পর সেই সম্পর্ক কীভাবে গড়ে উঠবে তা স্পষ্ট নয়।",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-15T05:20:00Z",
+              "date": "2026-12-15",
+              "det": {
+                "upd": "2026-12-15T05:20:00Z",
+                "what": "Serbian police sealed off the site of an explosives factory on Monday amid an investigation into the cause of a series of blasts that killed 14 people and destroyed hundreds of homes, with authorities not ruling out sabotage. The site is still smouldering two days after the blasts at the facility, run by a state-owned munitions and chemical manufacturing company, ripped roofs, windows and doors off buildings in the Belgrade suburb of Baric, severing power and water supplies and leaving thousands homeless. The plant was one of Europe's few remaining producers of TNT, which is often used in weapons, and its loss puts further strain on regional defence supply chains. The blasts also present an early test for Serbia's student movement, which has yet to form a government after winning an October election. Serbia's outgoing Defence Minister Bratislav Gasic said the Public Prosecutor's Office for Organised Crime was leading the investigation. \"We will not rule out the possibility of sabotage. We will not rule out human error, nor will we rule out whether some measure in the technological process was not properly applied, but it is up to the investigative authorities to get to the truth,\" Gasic told reporters in Baric. Smaller blasts could still be heard on Monday at the Prva Iskra-Namenska Proizvodnja plant, but there was no danger of fires spreading or new ones breaking out, according to Nebojsa Panic, the deputy chief of the Department for Emergency Situations in Belgrade. The local health authority advised people on its website not to spend extended periods in the evacuated zone of Baric, warning that this could cause irritation to their eyes and respiratory systems. The Defence Ministry said on Monday that a fire had also broken out on Saturday at a state-owned defence ind"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "translated"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/offbeat/merriam-webster-picks-agency-word-year-1633626",
+              "en": "Merriam-Webster picks &#039;agency&#039; as word of the year",
+              "bn": "মেরিয়াম-ওয়েবস্টার বছরের সেরা শব্দ হিসেবে 'এজেন্সি' বেছে নিয়েছেন",
+              "d_en": "Merriam-Webster has selected \"agency\" as its word of the year, highlighting growing concerns about artificial intelligence and people's ability to maintain control over their choices and actions. The selection reflects a year of increasing anxiety about the potential dangers of AI, with some people preparing for possible worst-case scenarios by storing food, water and generators. Peter Sokolowski, a lexicographer and Merriam-Webster's editor at large, said the word reflects the prevailing sense of uncertainty, as well as people's growing determination to protect their independence. \"We are clearly living in a moment of cultural unease,\" he said ahead of Monday's announcement. The dictionary's selection refers particularly to the ability and freedom to exercise one's own will and influence outcomes through personal actions. Sokolowski said the term captures both the fear of losing human control to AI and the desire to regain or preserve that control. Last year's word of the year was \"slop\", referring to poor-quality material generated by artificial intelligence. He noted that people continue to value human creativity, including original writing, photography and artwork, over content produced by AI, describing this preference as central to the human experience. Merriam-Webster determines its annual word of the year by analysing changes in word searches and usage before selecting a term that best represents the year's developments and public mood. In some years, major news events, public figures or emergencies have triggered sharp increases in searches. The words \"pandemic\" in 2020 and \"vaccine\" in 2021 were examples of this trend. However, searches for \"agency\" increased gradually rather than experiencing a sudden spike or being driven by a particular news event. \"It's just simply on our minds,\" Sokolowski said, describing the growing interest as public curiosity about a broader concept.",
+              "d_bn": "মেরিয়াম-ওয়েবস্টার কৃত্রিম বুদ্ধিমত্তা এবং তাদের পছন্দ এবং কর্মের উপর নিয়ন্ত্রণ বজায় রাখার জন্য মানুষের ক্ষমতা সম্পর্কে ক্রমবর্ধমান উদ্বেগকে তুলে ধরে \"এজেন্সি\"কে বছরের সেরা শব্দ হিসেবে বেছে নিয়েছে। নির্বাচনটি AI এর সম্ভাব্য বিপদ সম্পর্কে ক্রমবর্ধমান উদ্বেগের একটি বছর প্রতিফলিত করে, কিছু লোক খাদ্য, জল এবং জেনারেটর সংরক্ষণ করে সম্ভাব্য সবচেয়ে খারাপ পরিস্থিতির জন্য প্রস্তুতি নিচ্ছে। পিটার সোকোলোস্কি, একজন অভিধানবিদ এবং মেরিয়াম-ওয়েবস্টার-এর সম্পাদক বৃহত্তর, বলেছেন এই শব্দটি বিদ্যমান অনিশ্চয়তার অনুভূতি, সেইসাথে তাদের স্বাধীনতা রক্ষার জন্য মানুষের ক্রমবর্ধমান সংকল্পকে প্রতিফলিত করে। \"আমরা স্পষ্টতই সাংস্কৃতিক অস্বস্তির একটি মুহুর্তে বাস করছি,\" তিনি সোমবারের ঘোষণার আগে বলেছিলেন। অভিধানের নির্বাচন বিশেষ করে নিজের ইচ্ছাকে প্রয়োগ করার ক্ষমতা এবং স্বাধীনতা এবং ব্যক্তিগত কর্মের মাধ্যমে ফলাফলকে প্রভাবিত করে। সোকোলোস্কি বলেছিলেন যে শব্দটি এআই-এর কাছে মানুষের নিয়ন্ত্রণ হারানোর ভয় এবং সেই নিয়ন্ত্রণ পুনরুদ্ধার বা সংরক্ষণ করার ইচ্ছা উভয়কেই ধরে রাখে। কৃত্রিম বুদ্ধিমত্তা দ্বারা উত্পন্ন নিম্ন-মানের উপাদানকে উল্লেখ করে গত বছরের বছরের শব্দটি ছিল \"স্লপ\"। তিনি উল্লেখ করেছেন যে মানুষ এআই দ্বারা উত্পাদিত বিষয়বস্তুর চেয়ে আসল লেখা, ফটোগ্রাফি এবং শিল্পকর্ম সহ মানুষের সৃজনশীলতাকে মূল্য দেয়, এই পছন্দটিকে মানুষের অভিজ্ঞতার কেন্দ্রীয় হিসাবে বর্ণনা করে। মেরিয়াম-ওয়েবস্টার বছরের উন্নয়ন এবং জনসাধারণের মেজাজকে সেরাভাবে উপস্থাপন করে এমন একটি শব্দ নির্বাচন করার আগে শব্দ অনুসন্ধান এবং ব্যবহারের পরিবর্তনগুলি বিশ্লেষণ করে বছরের বার্ষিক শব্দ নির্ধারণ করে। কিছু বছরে, প্রধান সংবাদ ইভেন্ট, পাবলিক ফিগার বা জরুরী অবস্থা অনুসন্ধানে তীব্র বৃদ্ধির সূত্রপাত করেছে। 2020 সালে \"মহামারী\" এবং 2021 সালে \"ভ্যাকসিন\" শব্দগুলি এই প্রবণতার উদাহরণ। যাইহোক, \"এজেন্সি\" এর জন্য অনুসন্ধানগুলি আকস্মিক স্পাইকের অভিজ্ঞতা বা একটি নির্দিষ্ট সংবাদ ইভেন্ট দ্বারা চালিত হওয়ার পরিবর্তে ধীরে ধীরে বৃদ্ধি পেয়েছে৷ \"এটি কেবল আমাদের মনের মধ্যে রয়েছে,\" সোকোলোস্কি বলেন, ক্রমবর্ধমান আগ্রহকে একটি বিস্তৃত ধারণা সম্পর্কে জনসাধারণের কৌতূহল হিসাবে বর্ণনা করে।",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-15T05:10:00Z",
+              "date": "2026-12-15",
+              "det": {
+                "upd": "2026-12-15T05:10:00Z",
+                "what": "Merriam-Webster has selected \"agency\" as its word of the year, highlighting growing concerns about artificial intelligence and people's ability to maintain control over their choices and actions. The selection reflects a year of increasing anxiety about the potential dangers of AI, with some people preparing for possible worst-case scenarios by storing food, water and generators. Peter Sokolowski, a lexicographer and Merriam-Webster's editor at large, said the word reflects the prevailing sense of uncertainty, as well as people's growing determination to protect their independence. \"We are clearly living in a moment of cultural unease,\" he said ahead of Monday's announcement. The dictionary's selection refers particularly to the ability and freedom to exercise one's own will and influence outcomes through personal actions. Sokolowski said the term captures both the fear of losing human control to AI and the desire to regain or preserve that control. Last year's word of the year was \"slop\", referring to poor-quality material generated by artificial intelligence. He noted that people continue to value human creativity, including original writing, photography and artwork, over content produced by AI, describing this preference as central to the human experience. Merriam-Webster determines its annual word of the year by analysing changes in word searches and usage before selecting a term that best represents the year's developments and public mood. In some years, major news events, public figures or emergencies have triggered sharp increases in searches. The words \"pandemic\" in 2020 and \"vaccine\" in 2021 were examples of this trend. However, searches for \"agency\" increased gradually rather than experiencing a sudden spike or being driven by a particular news event. \"It's ju"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "translated"
             }
           ]
         },
@@ -28074,6 +28572,18 @@
               "feed": "rss",
               "language": "bn",
               "publishedAt": "2026-12-15T04:00:00Z",
+              "date": "2026-12-15"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/capital/wp7vdrcz8p",
+              "en": "Original Bangla headline: তৃতীয় টার্মিনাল থেকে প্রথম ফ্লাইট কাল, চেক-ইন–ইমিগ্রেশন–বোর্ডিং–লাগেজে আধুনিক প্রযুক্তি",
+              "bn": "তৃতীয় টার্মিনাল থেকে প্রথম ফ্লাইট কাল, চেক-ইন–ইমিগ্রেশন–বোর্ডিং–লাগেজে আধুনিক প্রযুক্তি",
+              "d_en": "Original Bengali-source description: শাহজালাল বিমানবন্দরের দুটি টার্মিনালের মাধ্যমে বছরে প্রায় ৮০ লাখ আন্তর্জাতিক যাত্রীকে সেবা দেওয়ার সক্ষমতা আছে।",
+              "d_bn": "শাহজালাল বিমানবন্দরের দুটি টার্মিনালের মাধ্যমে বছরে প্রায় ৮০ লাখ আন্তর্জাতিক যাত্রীকে সেবা দেওয়ার সক্ষমতা আছে।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-15T05:03:37Z",
               "date": "2026-12-15"
             }
           ]
@@ -28931,6 +29441,24 @@
               "det": {
                 "upd": "2026-12-15T03:00:00Z",
                 "what": "While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "translated"
+            },
+            {
+              "src": "Dhaka Tribune",
+              "url": "https://www.dhakatribune.com/bangladesh/427600/igp-warns-against-arson-attacks-sabotage",
+              "en": "IGP warns against arson attacks, sabotage",
+              "bn": "অগ্নিসংযোগ, নাশকতার বিরুদ্ধে সতর্ক আইজিপি",
+              "d_en": "He said the police force remained united in preventing such activities Details ]]>",
+              "d_bn": "তিনি বলেন, এ ধরনের কর্মকাণ্ড প্রতিরোধে পুলিশ বাহিনী ঐক্যবদ্ধ রয়েছে বিস্তারিত]]>",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-15T05:18:33Z",
+              "date": "2026-12-15",
+              "det": {
+                "upd": "2026-12-15T05:18:33Z",
+                "what": "He said the police force remained united in preventing such activities Details ]]>"
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "translated"
@@ -33770,7 +34298,7 @@
     {
       "date": "2026",
       "source": "researched-archive",
-      "updatedAt": "2026-12-15T04:57:30Z",
+      "updatedAt": "2026-12-15T05:27:31Z",
       "title_en": "Yearly Current Affairs — 2026",
       "title_bn": "বার্ষিক কারেন্ট অ্যাফেয়ার্স — ২০২৬",
       "top": [
@@ -40048,6 +40576,138 @@
               "language": "bn",
               "publishedAt": "2026-12-15T02:30:00Z",
               "date": "2026-12-15"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/education/news/1190459",
+              "en": "Original Bangla headline: প্রথম শ্রেণিতে ভর্তির লটারি আজ, সরকারি স্কুলে তীব্র প্রতিযোগিতা",
+              "bn": "প্রথম শ্রেণিতে ভর্তির লটারি আজ, সরকারি স্কুলে তীব্র প্রতিযোগিতা",
+              "d_en": "Original Bengali-source description: ২০২৭ শিক্ষাবর্ষে সরকারি ও বেসরকারি স্কুলের প্রথম শ্রেণিতে ভর্তির ডিজিটাল লটারি অনুষ্ঠিত হবে আজ। মঙ্গলবার (১৫ ডিসেম্বর) বিকেল ৩টায় এ লটারি...",
+              "d_bn": "২০২৭ শিক্ষাবর্ষে সরকারি ও বেসরকারি স্কুলের প্রথম শ্রেণিতে ভর্তির ডিজিটাল লটারি অনুষ্ঠিত হবে আজ। মঙ্গলবার (১৫ ডিসেম্বর) বিকেল ৩টায় এ লটারি...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-15T05:26:12Z",
+              "date": "2026-12-15"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1190458",
+              "en": "Original Bangla headline: বাবার কিনে দেওয়া মোটরসাইকেলেই প্রাণ গেল ছেলের",
+              "bn": "বাবার কিনে দেওয়া মোটরসাইকেলেই প্রাণ গেল ছেলের",
+              "d_en": "Original Bengali-source description: সাতক্ষীরার তালায় মোটরসাইকেলের নিয়ন্ত্রণ হারিয়ে সড়কের পাশে থাকা বিদ্যুতের খুঁটিতে ধাক্কা লেগে নিহত হন মো. হাসানুর ওরফে হাসান মোড়ল (১৯)।...",
+              "d_bn": "সাতক্ষীরার তালায় মোটরসাইকেলের নিয়ন্ত্রণ হারিয়ে সড়কের পাশে থাকা বিদ্যুতের খুঁটিতে ধাক্কা লেগে নিহত হন মো. হাসানুর ওরফে হাসান মোড়ল (১৯)।...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-15T05:22:49Z",
+              "date": "2026-12-15"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1190457",
+              "en": "Original Bangla headline: ১২০ টাকায় পুলিশে চাকরি পেলেন এক পরিবারের ৩ ছেলে",
+              "bn": "১২০ টাকায় পুলিশে চাকরি পেলেন এক পরিবারের ৩ ছেলে",
+              "d_en": "Original Bengali-source description: মাত্র ১২০ টাকা সরকারি আবেদন ফি দিয়ে বাংলাদেশ পুলিশে চাকরি পেয়েছেন নেত্রকোনার আটপাড়া উপজেলার একই পরিবারের তিন তরুণ।...",
+              "d_bn": "মাত্র ১২০ টাকা সরকারি আবেদন ফি দিয়ে বাংলাদেশ পুলিশে চাকরি পেয়েছেন নেত্রকোনার আটপাড়া উপজেলার একই পরিবারের তিন তরুণ।...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-15T05:19:06Z",
+              "date": "2026-12-15"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/law-courts/news/1190456",
+              "en": "Original Bangla headline: মাসুদ চৌধুরীর চিকিৎসা সিএমএইচে হলে মামলা ঝুলে যেতে পারে ৪-৫ বছর",
+              "bn": "মাসুদ চৌধুরীর চিকিৎসা সিএমএইচে হলে মামলা ঝুলে যেতে পারে ৪-৫ বছর",
+              "d_en": "Original Bengali-source description: ২০২৪ সালের জুলাই গণঅভ্যুত্থানের সময় ফেনীতে সংঘটিত মানবতাবিরোধী অপরাধের মামলায় কারাগারে থাকা লেফটেন্যান্ট জেনারেল (অব.) মাসুদ উদ্দিন...",
+              "d_bn": "২০২৪ সালের জুলাই গণঅভ্যুত্থানের সময় ফেনীতে সংঘটিত মানবতাবিরোধী অপরাধের মামলায় কারাগারে থাকা লেফটেন্যান্ট জেনারেল (অব.) মাসুদ উদ্দিন...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-15T05:16:57Z",
+              "date": "2026-12-15"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/district/4373klll1q",
+              "en": "Original Bangla headline: পঞ্চগড়ে এনপিপি নেতা সারজিসের বাড়িতে গভীর রাতে আগুন দিল দুর্বৃত্তরা",
+              "bn": "পঞ্চগড়ে এনপিপি নেতা সারজিসের বাড়িতে গভীর রাতে আগুন দিল দুর্বৃত্তরা",
+              "d_en": "Original Bengali-source description: সিআইডির ক্রাইম সিন ঘটনাস্থল থেকে আলামত সংগ্রহ করেছে। মামলার প্রক্রিয়া চলছে। জড়িতদের গ্রেপ্তারে তদন্ত ও অভিযান অব্যাহত আছে।",
+              "d_bn": "সিআইডির ক্রাইম সিন ঘটনাস্থল থেকে আলামত সংগ্রহ করেছে। মামলার প্রক্রিয়া চলছে। জড়িতদের গ্রেপ্তারে তদন্ত ও অভিযান অব্যাহত আছে।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-15T05:10:57Z",
+              "date": "2026-12-15"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/politics/news/1190453",
+              "en": "Original Bangla headline: মুক্তিযোদ্ধাদের নিয়ে সমাবেশ করায় জামায়াতকে সাধুবাদ রাশেদ খাঁনের",
+              "bn": "মুক্তিযোদ্ধাদের নিয়ে সমাবেশ করায় জামায়াতকে সাধুবাদ রাশেদ খাঁনের",
+              "d_en": "Original Bengali-source description: জামায়াতে ইসলামী বীর মুক্তিযোদ্ধাদের নিয়ে জাতীয় সমাবেশ আয়োজন করায় সাধুবাদ জানিয়েছেন প্রধানমন্ত্রীর রাজনৈতিক সহকারী রাশেদ খাঁন...",
+              "d_bn": "জামায়াতে ইসলামী বীর মুক্তিযোদ্ধাদের নিয়ে জাতীয় সমাবেশ আয়োজন করায় সাধুবাদ জানিয়েছেন প্রধানমন্ত্রীর রাজনৈতিক সহকারী রাশেদ খাঁন...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-15T05:10:03Z",
+              "date": "2026-12-15"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/district/dtlvnbl62g",
+              "en": "Original Bangla headline: নিখোঁজের সাড়ে ছয় ঘণ্টা পর সেপটিক ট্যাংকে মিলল শিশুর লাশ",
+              "bn": "নিখোঁজের সাড়ে ছয় ঘণ্টা পর সেপটিক ট্যাংকে মিলল শিশুর লাশ",
+              "d_en": "Original Bengali-source description: কবির হোসেন প্রথম আলোকে বলেন, ‘ঘটনাটিকে একটি পরিকল্পিত হত্যাকাণ্ড বলে মনে হয়েছে। কেউ শিশুটিকে হত্যা করে লাশ গুমের উদ্দেশ্যে সেপটিক ট্যাংকে ফেলে গেছে।’",
+              "d_bn": "কবির হোসেন প্রথম আলোকে বলেন, ‘ঘটনাটিকে একটি পরিকল্পিত হত্যাকাণ্ড বলে মনে হয়েছে। কেউ শিশুটিকে হত্যা করে লাশ গুমের উদ্দেশ্যে সেপটিক ট্যাংকে ফেলে গেছে।’",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-15T05:07:03Z",
+              "date": "2026-12-15"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/education/examination/8xco1oe208",
+              "en": "Original Bangla headline: মেডিকেল–ডেন্টালে ভর্তি পরীক্ষা: প্রবেশপত্র ডাউনলোড করবেন যেভাবে",
+              "bn": "মেডিকেল–ডেন্টালে ভর্তি পরীক্ষা: প্রবেশপত্র ডাউনলোড করবেন যেভাবে",
+              "d_en": "Original Bengali-source description: মেডিকেল–ডেন্টালে ভর্তি পরীক্ষা: প্রবেশপত্র ডাউনলোড করবেন যেভাবে",
+              "d_bn": "মেডিকেল–ডেন্টালে ভর্তি পরীক্ষা: প্রবেশপত্র ডাউনলোড করবেন যেভাবে",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-15T05:02:38Z",
+              "date": "2026-12-15"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/district/gslju47gja",
+              "en": "Original Bangla headline: ছয় ঘণ্টা পর দুই নৌপথে ফেরি চলাচল শুরু, কনকনে ঠান্ডায় ভোগান্তি",
+              "bn": "ছয় ঘণ্টা পর দুই নৌপথে ফেরি চলাচল শুরু, কনকনে ঠান্ডায় ভোগান্তি",
+              "d_en": "Original Bengali-source description: ঘন কুয়াশার কারণে দৌলতদিয়া-পাটুরিয়া এবং আরিচা-কাজিরহাট নৌপথে প্রায় ছয় ঘণ্টা বন্ধ থাকার পর আজ মঙ্গলবার সকাল সোয়া ৯টা থেকে ফেরি চলাচল শুরু হয়েছে।",
+              "d_bn": "ঘন কুয়াশার কারণে দৌলতদিয়া-পাটুরিয়া এবং আরিচা-কাজিরহাট নৌপথে প্রায় ছয় ঘণ্টা বন্ধ থাকার পর আজ মঙ্গলবার সকাল সোয়া ৯টা থেকে ফেরি চলাচল শুরু হয়েছে।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-15T05:01:26Z",
+              "date": "2026-12-15"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/technology/science/hgw2z4d6f8",
+              "en": "Original Bangla headline: কানাডায় ড্রাগনের মতো নতুন প্রজাতির ডাইনোসরের জীবাশ্মের সন্ধান",
+              "bn": "কানাডায় ড্রাগনের মতো নতুন প্রজাতির ডাইনোসরের জীবাশ্মের সন্ধান",
+              "d_en": "Original Bengali-source description: কানাডার আলবার্টায় ড্রাগনের মতো দেখতে নতুন এক প্রজাতির ডাইনোসরের জীবাশ্মের সন্ধান পাওয়া গেছে।",
+              "d_bn": "কানাডার আলবার্টায় ড্রাগনের মতো দেখতে নতুন এক প্রজাতির ডাইনোসরের জীবাশ্মের সন্ধান পাওয়া গেছে।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-15T05:00:00Z",
+              "date": "2026-12-15"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/sports/ol17xri9ci",
+              "en": "Original Bangla headline: তিন সিরিজেই হার, শেষ কবে এমন কিছু দেখেছিল বাংলাদেশ",
+              "bn": "তিন সিরিজেই হার, শেষ কবে এমন কিছু দেখেছিল বাংলাদেশ",
+              "d_en": "Original Bengali-source description: তিন সিরিজেই হার, শেষ কবে এমন কিছু দেখেছিল বাংলাদেশ",
+              "d_bn": "তিন সিরিজেই হার, শেষ কবে এমন কিছু দেখেছিল বাংলাদেশ",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-15T04:50:29Z",
+              "date": "2026-12-15"
             }
           ]
         },
@@ -40415,6 +41075,24 @@
               "language": "bn",
               "publishedAt": "2026-12-15T03:24:12Z",
               "date": "2026-12-15"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/water-facilities-abound-broken-plants-force-people-back-unsafe-pond-water-1633566",
+              "en": "Water facilities abound, but broken plants force people back to unsafe pond water",
+              "bn": "জলের সুবিধা প্রচুর, কিন্তু ভাঙা গাছপালা মানুষকে অনিরাপদ পুকুরের জলে ফিরে যেতে বাধ্য করে",
+              "d_en": "Despite investments in rainwater harvesting, pond sand filters, and solar-powered facilities, residents of Sharankhola in Bagerhat still depend on ponds for drinking water. Many facilities installed to tackle the freshwater crisis have stopped working or operate intermittently, leaving communities without reliable access to safe water. The Public Health Engineering Department (DPHE) in Sharankhola has installed more than 25 water facilities, but only around eight of its 18 nano filters are operational. Of 21 solar-powered pond sand filters (PSFs), 13 to 14 function, though not consistently. The situation is similar with facilities installed under the Local Government Initiative on Climate Change (LoGIC). As of 26 November 2026, 10 of the 30 schemes handed over to local authorities were non-functional. Lovely Begum of Rayenda Union said villagers had dug a pond for household use and collected water from it for four years, using alum (fitkari) to settle impurities. They briefly bought water from a nearby treatment plant during the dry season, but returned to the pond after it stopped working. \"We have no other option except this pond water. But we cook with it and drink it. When we get sick, we see a doctor, and once we recover, we drink the same water again,\" she said. Another resident, Nila Akter, said she filtered water from a pond sand filter again before drinking or cooking because of its smell. Tahmina Tamanna, acting project manager of LoGIC-IP at UNDP Bangladesh, said the 30 schemes comprise 18 pump-operated treatment plants and 12 rainwater harvesting systems. Of the 10 non-functional schemes, six are treatment plants and four are rainwater harvesting facilities. Five had their electricity disconnected over unpaid bills. Others suffered faulty wiring, burnt circuits, leaking pumps, corroded pipes and worn-out machinery. Cyclone Remal damaged one facility, while another stopped operating due to a lack of pond water. Most became non-functional between March and September 2026, after the project closed in December 2025. One such project in Rayenda Union, built in FY23 at nearly Tk20 lakh, included a 20,000-litre rainwater harvesting system and a plant capable of treating 500 litres of saline water per hour. Operator Md Altaf Hossain said he resumed operations after 5 August, borrowed money to clear Tk25,000 in outstanding electricity bills and ran the plant for six to seven months.",
+              "d_bn": "রেইন ওয়াটার হার্ভেস্টিং, পুকুরের বালি ফিল্টার এবং সৌরশক্তি চালিত সুবিধার জন্য বিনিয়োগ সত্ত্বেও বাগেরহাটের শরণখোলার বাসিন্দারা এখনও পানীয় জলের জন্য পুকুরের উপর নির্ভরশীল। মিঠা পানির সংকট মোকাবেলায় স্থাপিত অনেক সুবিধা কাজ করা বন্ধ করে দিয়েছে বা মাঝে মাঝে কাজ করছে, সম্প্রদায়গুলিকে নিরাপদ পানির নির্ভরযোগ্য অ্যাক্সেস ছাড়াই ফেলেছে। শরণখোলায় জনস্বাস্থ্য প্রকৌশল অধিদপ্তর (DPHE) 25টিরও বেশি পানির সুবিধা স্থাপন করেছে, কিন্তু তার 18টি ন্যানো ফিল্টারের মধ্যে মাত্র আটটি চালু আছে। 21টি সৌর-চালিত পুকুর স্যান্ড ফিল্টার (PSFs), 13 থেকে 14টি কাজ করে, যদিও ধারাবাহিকভাবে নয়। লোকাল গভর্নমেন্ট ইনিশিয়েটিভ অন ক্লাইমেট চেঞ্জ (LoGIC)-এর অধীনে স্থাপিত সুবিধাগুলির ক্ষেত্রেও পরিস্থিতি একই রকম। 26 নভেম্বর 2026 পর্যন্ত, স্থানীয় কর্তৃপক্ষের কাছে হস্তান্তর করা 30টি প্রকল্পের মধ্যে 10টি অকার্যকর ছিল। রায়েন্দা ইউনিয়নের লাভলী বেগম জানান, গ্রামবাসীরা গৃহস্থালির ব্যবহারের জন্য একটি পুকুর খনন করে চার বছর ধরে তা থেকে পানি সংগ্রহ করে ফিটকারি (ফিটকারি) ব্যবহার করে ময়লা নিষ্পত্তি করে। শুষ্ক মৌসুমে তারা সংক্ষিপ্ত সময়ের জন্য কাছাকাছি একটি ট্রিটমেন্ট প্ল্যান্ট থেকে জল কিনেছিল, কিন্তু কাজ বন্ধ করার পরে পুকুরে ফিরে আসে। তিনি বলেন, \"এই পুকুরের পানি ছাড়া আমাদের আর কোনো উপায় নেই। কিন্তু আমরা এটা দিয়ে রান্না করে পান করি। আমরা অসুস্থ হয়ে পড়লে ডাক্তার দেখাই, আর সুস্থ হয়ে গেলে আবার একই পানি পান করি।\" নীলা আক্তার নামে আরেক বাসিন্দা জানান, গন্ধের কারণে তিনি পান বা রান্নার আগে পুকুরের বালির ফিল্টার থেকে পানি ফিল্টার করেন। ইউএনডিপি বাংলাদেশের LoGIC-IP-এর ভারপ্রাপ্ত প্রকল্প ব্যবস্থাপক তাহমিনা তামান্না বলেন, ৩০টি প্রকল্পের মধ্যে ১৮টি পাম্প-চালিত ট্রিটমেন্ট প্ল্যান্ট এবং ১২টি রেইন ওয়াটার হার্ভেস্টিং সিস্টেম রয়েছে। 10টি অকার্যকর প্রকল্পের মধ্যে ছয়টি ট্রিটমেন্ট প্ল্যান্ট এবং চারটি রেইন ওয়াটার হার্ভেস্টিং সুবিধা। অপরিশোধিত বিলের কারণে পাঁচজনের বিদ্যুৎ সংযোগ বিচ্ছিন্ন করা হয়েছে। অন্যরা ত্রুটিপূর্ণ তারের, পোড়া সার্কিট, ফুটো পাম্প, ক্ষয়প্রাপ্ত পাইপ এবং জরাজীর্ণ যন্ত্রপাতির শিকার হয়েছে। ঘূর্ণিঝড় রেমাল একটি সুবিধা ক্ষতিগ্রস্ত করেছে, অন্যটি পুকুরের পানির অভাবে কাজ বন্ধ করে দিয়েছে। 2025 সালের ডিসেম্বরে প্রকল্পটি বন্ধ হয়ে যাওয়ার পরে বেশিরভাগই মার্চ থেকে সেপ্টেম্বর 2026 এর মধ্যে অকার্যকর হয়ে পড়ে। রায়েন্দা ইউনিয়নে এরকম একটি প্রকল্প, যা FY23 সালে প্রায় 20 লাখ টাকায় নির্মিত হয়েছিল, এতে একটি 20,000 লিটার বৃষ্টির জল সংগ্রহের ব্যবস্থা এবং প্রতি ঘন্টায় 500 লিটার লবণাক্ত জল শোধন করতে সক্ষম একটি প্ল্যান্ট অন্তর্ভুক্ত ছিল। অপারেটর মোঃ আলতাফ হোসেন জানান, তিনি ৫ আগস্টের পর থেকে পুনরায় কার্যক্রম শুরু করেন, বকেয়া বিদ্যুৎ বিল পরিশোধের জন্য ২৫ হাজার টাকা ধার নেন এবং ছয় থেকে সাত মাস প্ল্যান্টটি চালান।",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-15T05:00:00Z",
+              "date": "2026-12-15",
+              "det": {
+                "upd": "2026-12-15T05:00:00Z",
+                "what": "Despite investments in rainwater harvesting, pond sand filters, and solar-powered facilities, residents of Sharankhola in Bagerhat still depend on ponds for drinking water. Many facilities installed to tackle the freshwater crisis have stopped working or operate intermittently, leaving communities without reliable access to safe water. The Public Health Engineering Department (DPHE) in Sharankhola has installed more than 25 water facilities, but only around eight of its 18 nano filters are operational. Of 21 solar-powered pond sand filters (PSFs), 13 to 14 function, though not consistently. The situation is similar with facilities installed under the Local Government Initiative on Climate Change (LoGIC). As of 26 November 2026, 10 of the 30 schemes handed over to local authorities were non-functional. Lovely Begum of Rayenda Union said villagers had dug a pond for household use and collected water from it for four years, using alum (fitkari) to settle impurities. They briefly bought water from a nearby treatment plant during the dry season, but returned to the pond after it stopped working. \"We have no other option except this pond water. But we cook with it and drink it. When we get sick, we see a doctor, and once we recover, we drink the same water again,\" she said. Another resident, Nila Akter, said she filtered water from a pond sand filter again before drinking or cooking because of its smell. Tahmina Tamanna, acting project manager of LoGIC-IP at UNDP Bangladesh, said the 30 schemes comprise 18 pump-operated treatment plants and 12 rainwater harvesting systems. Of the 10 non-functional schemes, six are treatment plants and four are rainwater harvesting facilities. Five had their electricity disconnected over unpaid bills. Others suffered faulty wiring, burnt circu"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "translated"
             }
           ]
         },
@@ -40746,6 +41424,18 @@
               "feed": "rss",
               "language": "bn",
               "publishedAt": "2026-12-15T02:42:21Z",
+              "date": "2026-12-15"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/sports/football/1190454",
+              "en": "Original Bangla headline: ৬ মাসে তৃতীয় সভাপতি পেল ইতালিয়ান ফুটবল",
+              "bn": "৬ মাসে তৃতীয় সভাপতি পেল ইতালিয়ান ফুটবল",
+              "d_en": "Original Bengali-source description: টানা তিন বিশ্বকাপে জায়গা করে নিতে ব্যর্থ হয়েছে ইতালি। এই হতাশায় সমালোচনায় বিদ্ধ দেশটির ফুটবল ফেডারেশন দীর্ঘদিন ধরেই। সময়টা কতটা টালমাটাল যাচ্ছে তা নিশ্চিত হওয়া যায়...",
+              "d_bn": "টানা তিন বিশ্বকাপে জায়গা করে নিতে ব্যর্থ হয়েছে ইতালি। এই হতাশায় সমালোচনায় বিদ্ধ দেশটির ফুটবল ফেডারেশন দীর্ঘদিন ধরেই। সময়টা কতটা টালমাটাল যাচ্ছে তা নিশ্চিত হওয়া যায়...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-15T05:10:03Z",
               "date": "2026-12-15"
             }
           ]
@@ -41209,6 +41899,24 @@
               "det": {
                 "upd": "2026-12-15T02:55:00Z",
                 "what": "A wide section of Americans see their country as more divided than united, according to a new Reuters/Ipsos poll, which also found that President Donald Trump's approval rating remains close to the lowest level of his political career. The four-day poll, completed on Sunday (13 December), showed that 32% of Americans approve of Trump's performance in the White House, a figure that has remained unchanged in six consecutive Reuters/Ipsos polls dating back to late October. The lowest approval rating of Trump's career was recorded in mid-October, when 31% of Americans approved of his performance. The latest Reuters/Ipsos poll found that 52% of respondents believed there was more that divided Americans than united them, compared with 44% who felt the country had more unity than division. Unlike many aspects of American political life, Republicans and Democrats appeared to share similar views on the country's lack of unity. Americans were also divided over whether immigration was good for the country, with 48% agreeing with the statement that \"the fewer immigrants coming into the country the better\", while a comparable proportion disagreed. On this issue, however, there was a sharper partisan divide, with 80% of Republicans agreeing with the statement, compared with 23% of Democrats. Some 84% of Democrats surveyed said the economy was rigged to benefit the rich and powerful, compared with 31% of Republicans who shared that view. Around two-thirds of Americans, or 66%, said they would be willing to make sacrifices for the good of the country. A similar proportion said they wished there were more ways to contribute, the poll found. Majorities of both Republicans and Democrats agreed with the statement. The Reuters/Ipsos poll, conducted online, gathered responses from 1,514 US a"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "translated"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/world/us-vietnam-sign-trade-deal-involving-boeing-aircraft-tariff-cuts-1633616",
+              "en": "US, Vietnam sign trade deal involving Boeing aircraft, tariff cuts",
+              "bn": "মার্কিন যুক্তরাষ্ট্র, ভিয়েতনাম বোয়িং বিমান, শুল্ক হ্রাস সহ বাণিজ্য চুক্তি স্বাক্ষর করেছে",
+              "d_en": "The United States and Vietnam have signed a trade agreement that includes the purchase of Boeing aircraft and the removal of tariffs on almost all US goods, President Donald Trump said yesterday (14 December) on the sidelines of the Group of 20 summit. Under the agreement, Sun PhuQuoc Airways, a major Vietnamese airline, will purchase more than 20 Boeing 777 aircraft in a deal worth $13.2 billion, according to a White House statement. The deal is expected to support more than 51,000 manufacturing jobs in the United States. Trump also said US companies would provide engine maintenance services for several Vietnamese commercial airlines. Vietnam has further agreed to purchase record amounts of US defence equipment and more than $2.6 billion worth of American agricultural products. The agreement gives Trump a tangible outcome from the G20 summit, where leaders of the world's largest economies are discussing trade, artificial intelligence, conflicts and other global issues amid growing divisions. Trump also announced that a similar trade agreement had been signed with India later on Monday. However, US Trade Representative Jamieson Greer subsequently clarified that the ceremony was intended to recognise progress on an interim trade arrangement with New Delhi, rather than formalise a comprehensive trade deal. Earlier this year, the White House announced India's intention to purchase $500 billion worth of American products. Meanwhile, Vietnamese authorities approved plans for a $920 million Trump Tower project in Hanoi on Friday, shortly before Vietnamese President To Lam departed for the G20 summit at Trump's Doral golf resort near Miami. Vietnam has become a major US trading partner over the past decade, with American imports of Vietnamese goods rising sharply to $194 billion in 2025 from $38 billion in 2015. The US trade deficit with Vietnam stood at $178 billion in 2025 and increased to $225 billion in the first 10 months of this year, according to trade data. Speaking at the signing ceremony, Trump described the agreement as a \"breakthrough deal\" aimed at addressing the trade imbalance. \"Vietnam will eliminate tariffs on almost all US exports and remove other non-tariff barriers,\" he said. The Trump administration had proposed tariffs of up to 35% on Vietnamese goods. However, neither Trump nor Lam disclosed whether the agreement included any reduction in the proposed tariff rate on Vietnamese exports to the US.",
+              "d_bn": "মার্কিন যুক্তরাষ্ট্র এবং ভিয়েতনাম একটি বাণিজ্য চুক্তি স্বাক্ষর করেছে যার মধ্যে বোয়িং বিমান ক্রয় এবং প্রায় সমস্ত মার্কিন পণ্যের উপর শুল্ক অপসারণ অন্তর্ভুক্ত রয়েছে, রাষ্ট্রপতি ডোনাল্ড ট্রাম্প গতকাল (14 ডিসেম্বর) গ্রুপ অফ 20 শীর্ষ সম্মেলনের ফাঁকে বলেছেন। হোয়াইট হাউসের এক বিবৃতিতে বলা হয়েছে, চুক্তির অধীনে, সান ফুকুক এয়ারওয়েজ, একটি প্রধান ভিয়েতনামের এয়ারলাইন, 13.2 বিলিয়ন ডলারের একটি চুক্তিতে 20টিরও বেশি বোয়িং 777 বিমান ক্রয় করবে। চুক্তিটি মার্কিন যুক্তরাষ্ট্রে 51,000 টিরও বেশি উত্পাদন কর্মকে সমর্থন করবে বলে আশা করা হচ্ছে। ট্রাম্প আরও বলেন, মার্কিন কোম্পানিগুলো বেশ কয়েকটি ভিয়েতনামের বাণিজ্যিক এয়ারলাইন্সের ইঞ্জিন রক্ষণাবেক্ষণ সেবা দেবে। ভিয়েতনাম আরও রেকর্ড পরিমাণ মার্কিন প্রতিরক্ষা সরঞ্জাম এবং 2.6 বিলিয়ন ডলারেরও বেশি মূল্যের আমেরিকান কৃষি পণ্য কিনতে সম্মত হয়েছে। চুক্তিটি ট্রাম্পকে G20 শীর্ষ সম্মেলন থেকে একটি বাস্তব ফলাফল দেয়, যেখানে বিশ্বের বৃহত্তম অর্থনীতির নেতারা ক্রমবর্ধমান বিভাজনের মধ্যে বাণিজ্য, কৃত্রিম বুদ্ধিমত্তা, দ্বন্দ্ব এবং অন্যান্য বৈশ্বিক সমস্যা নিয়ে আলোচনা করছেন। ট্রাম্প আরও ঘোষণা করেছেন যে সোমবার পরে ভারতের সাথে অনুরূপ বাণিজ্য চুক্তি স্বাক্ষরিত হয়েছে। যাইহোক, মার্কিন বাণিজ্য প্রতিনিধি জেমিসন গ্রিয়ার পরবর্তীতে স্পষ্ট করে বলেন যে অনুষ্ঠানটি একটি বিস্তৃত বাণিজ্য চুক্তির আনুষ্ঠানিকতার পরিবর্তে নয়াদিল্লির সাথে একটি অন্তর্বর্তী বাণিজ্য চুক্তির অগ্রগতি স্বীকার করার উদ্দেশ্যে ছিল। এই বছরের শুরুর দিকে, হোয়াইট হাউস 500 বিলিয়ন ডলার মূল্যের আমেরিকান পণ্য কেনার ভারতের ইচ্ছার কথা ঘোষণা করেছিল। এদিকে, ভিয়েতনামের কর্তৃপক্ষ শুক্রবার হ্যানয়ে $920 মিলিয়ন ট্রাম্প টাওয়ার প্রকল্পের পরিকল্পনা অনুমোদন করেছে, ভিয়েতনামের প্রেসিডেন্ট টু লাম মিয়ামির কাছে ট্রাম্পের ডোরাল গল্ফ রিসর্টে G20 শীর্ষ সম্মেলনের জন্য রওনা হওয়ার কিছুক্ষণ আগে। গত এক দশকে ভিয়েতনাম মার্কিন যুক্তরাষ্ট্রের একটি প্রধান বাণিজ্য অংশীদার হয়ে উঠেছে, আমেরিকান ভিয়েতনামের পণ্য আমদানি 2015 সালে 38 বিলিয়ন ডলার থেকে 2025 সালে 194 বিলিয়ন ডলারে উন্নীত হয়েছে। ভিয়েতনামের সাথে মার্কিন বাণিজ্য ঘাটতি 2025 সালে 178 বিলিয়ন ডলারে দাঁড়িয়েছে এবং এই বছরের প্রথম 10 মাসের বাণিজ্য ডেটা অনুসারে 225 বিলিয়ন ডলারে বেড়েছে। চুক্তি স্বাক্ষর অনুষ্ঠানে বক্তৃতায় ট্রাম্প বাণিজ্য ভারসাম্যহীনতা মোকাবেলার লক্ষ্যে চুক্তিটিকে একটি \"ব্রেকথ্রু চুক্তি\" হিসাবে বর্ণনা করেন। \"ভিয়েতনাম প্রায় সব মার্কিন রপ্তানির উপর শুল্ক দূর করবে এবং অন্যান্য অশুল্ক বাধা দূর করবে,\" তিনি বলেছিলেন। ট্রাম্প প্রশাসন ভিয়েতনামের পণ্যের উপর ৩৫% পর্যন্ত শুল্ক আরোপের প্রস্তাব করেছিল। যাইহোক, ট্রাম্প বা লাম কেউই প্রকাশ করেননি যে চুক্তিতে মার্কিন যুক্তরাষ্ট্রে ভিয়েতনামের রপ্তানির প্রস্তাবিত শুল্ক হারে কোনো হ্রাস অন্তর্ভুক্ত রয়েছে কিনা।",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-15T05:00:00Z",
+              "date": "2026-12-15",
+              "det": {
+                "upd": "2026-12-15T05:00:00Z",
+                "what": "The United States and Vietnam have signed a trade agreement that includes the purchase of Boeing aircraft and the removal of tariffs on almost all US goods, President Donald Trump said yesterday (14 December) on the sidelines of the Group of 20 summit. Under the agreement, Sun PhuQuoc Airways, a major Vietnamese airline, will purchase more than 20 Boeing 777 aircraft in a deal worth $13.2 billion, according to a White House statement. The deal is expected to support more than 51,000 manufacturing jobs in the United States. Trump also said US companies would provide engine maintenance services for several Vietnamese commercial airlines. Vietnam has further agreed to purchase record amounts of US defence equipment and more than $2.6 billion worth of American agricultural products. The agreement gives Trump a tangible outcome from the G20 summit, where leaders of the world's largest economies are discussing trade, artificial intelligence, conflicts and other global issues amid growing divisions. Trump also announced that a similar trade agreement had been signed with India later on Monday. However, US Trade Representative Jamieson Greer subsequently clarified that the ceremony was intended to recognise progress on an interim trade arrangement with New Delhi, rather than formalise a comprehensive trade deal. Earlier this year, the White House announced India's intention to purchase $500 billion worth of American products. Meanwhile, Vietnamese authorities approved plans for a $920 million Trump Tower project in Hanoi on Friday, shortly before Vietnamese President To Lam departed for the G20 summit at Trump's Doral golf resort near Miami. Vietnam has become a major US trading partner over the past decade, with American imports of Vietnamese goods rising sharply to $194 billi"
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "translated"
@@ -43451,6 +44159,60 @@
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "translated"
+            },
+            {
+              "src": "Dhaka Tribune",
+              "url": "https://www.dhakatribune.com/world/asia/427601/india-digs-trenches-along-bangladesh-border-in",
+              "en": "India digs trenches along Bangladesh border in West Bengal",
+              "bn": "পশ্চিমবঙ্গে বাংলাদেশ সীমান্তে পরিখা খনন করছে ভারত",
+              "d_en": "The Malda district administration in West Bengal, India, has launched a special initiative to strengthen security along the India-Bangladesh border by digging large trenches in border areas to prevent illegal border crossing, smuggling and other illegal activities, alongside existing barbed-wire fencing. The work is planned across five blocks in the district, Kolkata-based media outlets News18... Details ]]>",
+              "d_bn": "ভারতের পশ্চিমবঙ্গের মালদা জেলা প্রশাসন, বিদ্যমান কাঁটাতারের বেড়ার পাশাপাশি অবৈধ সীমান্ত পারাপার, চোরাচালান এবং অন্যান্য অবৈধ কার্যকলাপ রোধ করতে সীমান্ত এলাকায় বড় পরিখা খনন করে ভারত-বাংলাদেশ সীমান্তে নিরাপত্তা জোরদার করার জন্য একটি বিশেষ উদ্যোগ শুরু করেছে। কাজটি জেলার পাঁচটি ব্লক জুড়ে পরিকল্পনা করা হয়েছে, কলকাতা ভিত্তিক সংবাদমাধ্যম নিউজ 18 ... বিস্তারিত ]]>",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-15T05:23:18Z",
+              "date": "2026-12-15",
+              "det": {
+                "upd": "2026-12-15T05:23:18Z",
+                "what": "The Malda district administration in West Bengal, India, has launched a special initiative to strengthen security along the India-Bangladesh border by digging large trenches in border areas to prevent illegal border crossing, smuggling and other illegal activities, alongside existing barbed-wire fencing. The work is planned across five blocks in the district, Kolkata-based media outlets News18... Details ]]>"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "translated"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/worldbiz/europe/deliberate-or-accidental-serbian-officials-probe-devastating-munitions-factory-blast",
+              "en": "Deliberate or accidental? Serbian officials probe devastating munitions factory blast",
+              "bn": "ইচ্ছাকৃত নাকি আকস্মিক? সার্বিয়ান কর্মকর্তারা ধ্বংসাত্মক অস্ত্র কারখানায় বিস্ফোরণের তদন্ত করছেন",
+              "d_en": "Serbian police sealed off the site of an explosives factory on Monday amid an investigation into the cause of a series of blasts that killed 14 people and destroyed hundreds of homes, with authorities not ruling out sabotage. The site is still smouldering two days after the blasts at the facility, run by a state-owned munitions and chemical manufacturing company, ripped roofs, windows and doors off buildings in the Belgrade suburb of Baric, severing power and water supplies and leaving thousands homeless. The plant was one of Europe's few remaining producers of TNT, which is often used in weapons, and its loss puts further strain on regional defence supply chains. The blasts also present an early test for Serbia's student movement, which has yet to form a government after winning an October election. Serbia's outgoing Defence Minister Bratislav Gasic said the Public Prosecutor's Office for Organised Crime was leading the investigation. \"We will not rule out the possibility of sabotage. We will not rule out human error, nor will we rule out whether some measure in the technological process was not properly applied, but it is up to the investigative authorities to get to the truth,\" Gasic told reporters in Baric. Smaller blasts could still be heard on Monday at the Prva Iskra-Namenska Proizvodnja plant, but there was no danger of fires spreading or new ones breaking out, according to Nebojsa Panic, the deputy chief of the Department for Emergency Situations in Belgrade. The local health authority advised people on its website not to spend extended periods in the evacuated zone of Baric, warning that this could cause irritation to their eyes and respiratory systems. The Defence Ministry said on Monday that a fire had also broken out on Saturday at a state-owned defence industry facility in the central Serbian town of Kragujevac, but said the plant had not been operational for 10 years. Firefighters quickly put out the blaze, the ministry added. Security agencies have warned in recent months about threats to European defence companies supplying arms and munitions to Ukraine for its war with Russia, although Serbia denies sending weapons directly to Ukraine. \"Any evidence of Russian involvement would severely strain relations between Moscow and Belgrade, which have been relatively warm until now,\" political risk consultancy Teneo said in a note. Russia has strong cultural and religious ties with Serbia, but it is unclear how that relationship will develop since former President Aleksandar Vucic lost power to a student-led protest movement in an October election.",
+              "d_bn": "সার্বিয়ান পুলিশ সোমবার একটি বিস্ফোরক কারখানার সাইটটি সিল করে দেয় ধারাবাহিক বিস্ফোরণের কারণ অনুসন্ধানের মধ্যে যেটিতে 14 জন নিহত হয়েছিল এবং শত শত বাড়িঘর ধ্বংস হয়েছিল, কর্তৃপক্ষ নাশকতার বিষয়টি অস্বীকার করে না। রাষ্ট্রীয় মালিকানাধীন যুদ্ধাস্ত্র এবং রাসায়নিক উৎপাদনকারী কোম্পানি দ্বারা পরিচালিত স্থাপনায় বিস্ফোরণের দুই দিন পরেও জায়গাটি এখনও ধোঁয়া দিচ্ছে, বারিকের বেলগ্রেড শহরতলিতে ভবনের ছাদ, জানালা এবং দরজা ছিঁড়ে গেছে, বিদ্যুৎ ও জল সরবরাহ বিচ্ছিন্ন করে দিয়েছে এবং হাজার হাজার মানুষকে গৃহহীন করেছে। প্ল্যান্টটি ছিল ইউরোপের টিএনটি-এর অবশিষ্ট কয়েকটি উত্পাদকদের মধ্যে একটি, যা প্রায়শই অস্ত্রে ব্যবহৃত হয় এবং এর ক্ষতি আঞ্চলিক প্রতিরক্ষা সরবরাহ শৃঙ্খলে আরও চাপ সৃষ্টি করে। বিস্ফোরণগুলি সার্বিয়ার ছাত্র আন্দোলনের জন্য একটি প্রাথমিক পরীক্ষাও উপস্থাপন করে, যা অক্টোবরের নির্বাচনে জয়ী হওয়ার পরেও সরকার গঠন করতে পারেনি। সার্বিয়ার বিদায়ী প্রতিরক্ষামন্ত্রী ব্রাতিস্লাভ গ্যাসিক বলেছেন, সংগঠিত অপরাধের জন্য পাবলিক প্রসিকিউটর অফিস তদন্তের নেতৃত্ব দিচ্ছে। \"আমরা নাশকতার সম্ভাবনাকে উড়িয়ে দেব না। আমরা মানবিক ত্রুটিকে উড়িয়ে দেব না, বা প্রযুক্তিগত প্রক্রিয়ায় কিছু পরিমাপ সঠিকভাবে প্রয়োগ করা হয়নি কিনা তাও আমরা উড়িয়ে দেব না, তবে সত্যে পৌঁছানো তদন্তকারী কর্তৃপক্ষের উপর নির্ভর করে,\" গ্যাসিক বারিকে সাংবাদিকদের বলেছেন। বেলগ্রেডের জরুরি পরিস্থিতি বিভাগের উপ-প্রধান নেবোজসা আতঙ্কের মতে, সোমবার প্রভা ইস্রা-নামেনস্কা প্রোইজভোডঞ্জা প্ল্যান্টে ছোট বিস্ফোরণের শব্দ শোনা গিয়েছিল, তবে আগুন ছড়িয়ে পড়ার বা নতুন করে ছড়িয়ে পড়ার কোনও আশঙ্কা ছিল না। স্থানীয় স্বাস্থ্য কর্তৃপক্ষ তার ওয়েবসাইটে লোকেদের বারিকের খালি করা অঞ্চলে বর্ধিত সময় না কাটাতে পরামর্শ দিয়েছে, সতর্ক করে দিয়েছে যে এটি তাদের চোখ এবং শ্বাসযন্ত্রের সিস্টেমে জ্বালা সৃষ্টি করতে পারে। প্রতিরক্ষা মন্ত্রক সোমবার বলেছে যে শনিবার কেন্দ্রীয় সার্বিয়ান শহর ক্রাগুজেভাকের একটি রাষ্ট্রীয় মালিকানাধীন প্রতিরক্ষা শিল্প সুবিধাতেও আগুন লেগেছিল, তবে বলেছে যে 10 বছর ধরে কারখানাটি চালু হয়নি। দমকলকর্মীরা দ্রুত আগুন নিভিয়ে ফেলেন, মন্ত্রণালয় যোগ করেছে। নিরাপত্তা সংস্থাগুলি সাম্প্রতিক মাসগুলিতে রাশিয়ার সাথে যুদ্ধের জন্য ইউক্রেনে অস্ত্র ও গোলাবারুদ সরবরাহকারী ইউরোপীয় প্রতিরক্ষা সংস্থাগুলির হুমকি সম্পর্কে সতর্ক করেছে, যদিও সার্বিয়া সরাসরি ইউক্রেনে অস্ত্র পাঠানোর বিষয়টি অস্বীকার করে। রাজনৈতিক ঝুঁকি পরামর্শদাতা তেনিও একটি নোটে বলেছে, \"রাশিয়ান জড়িত থাকার যে কোনো প্রমাণ মস্কো এবং বেলগ্রেডের মধ্যে সম্পর্ককে গুরুতরভাবে চাপিয়ে দেবে, যা এখন পর্যন্ত তুলনামূলকভাবে উষ্ণ ছিল।\" সার্বিয়ার সাথে রাশিয়ার শক্তিশালী সাংস্কৃতিক এবং ধর্মীয় সম্পর্ক রয়েছে, তবে অক্টোবরের নির্বাচনে সাবেক রাষ্ট্রপতি আলেকসান্ডার ভুসিক ছাত্র-নেতৃত্বাধীন প্রতিবাদ আন্দোলনের কাছে ক্ষমতা হারানোর পর সেই সম্পর্ক কীভাবে গড়ে উঠবে তা স্পষ্ট নয়।",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-15T05:20:00Z",
+              "date": "2026-12-15",
+              "det": {
+                "upd": "2026-12-15T05:20:00Z",
+                "what": "Serbian police sealed off the site of an explosives factory on Monday amid an investigation into the cause of a series of blasts that killed 14 people and destroyed hundreds of homes, with authorities not ruling out sabotage. The site is still smouldering two days after the blasts at the facility, run by a state-owned munitions and chemical manufacturing company, ripped roofs, windows and doors off buildings in the Belgrade suburb of Baric, severing power and water supplies and leaving thousands homeless. The plant was one of Europe's few remaining producers of TNT, which is often used in weapons, and its loss puts further strain on regional defence supply chains. The blasts also present an early test for Serbia's student movement, which has yet to form a government after winning an October election. Serbia's outgoing Defence Minister Bratislav Gasic said the Public Prosecutor's Office for Organised Crime was leading the investigation. \"We will not rule out the possibility of sabotage. We will not rule out human error, nor will we rule out whether some measure in the technological process was not properly applied, but it is up to the investigative authorities to get to the truth,\" Gasic told reporters in Baric. Smaller blasts could still be heard on Monday at the Prva Iskra-Namenska Proizvodnja plant, but there was no danger of fires spreading or new ones breaking out, according to Nebojsa Panic, the deputy chief of the Department for Emergency Situations in Belgrade. The local health authority advised people on its website not to spend extended periods in the evacuated zone of Baric, warning that this could cause irritation to their eyes and respiratory systems. The Defence Ministry said on Monday that a fire had also broken out on Saturday at a state-owned defence ind"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "translated"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/offbeat/merriam-webster-picks-agency-word-year-1633626",
+              "en": "Merriam-Webster picks &#039;agency&#039; as word of the year",
+              "bn": "মেরিয়াম-ওয়েবস্টার বছরের সেরা শব্দ হিসেবে 'এজেন্সি' বেছে নিয়েছেন",
+              "d_en": "Merriam-Webster has selected \"agency\" as its word of the year, highlighting growing concerns about artificial intelligence and people's ability to maintain control over their choices and actions. The selection reflects a year of increasing anxiety about the potential dangers of AI, with some people preparing for possible worst-case scenarios by storing food, water and generators. Peter Sokolowski, a lexicographer and Merriam-Webster's editor at large, said the word reflects the prevailing sense of uncertainty, as well as people's growing determination to protect their independence. \"We are clearly living in a moment of cultural unease,\" he said ahead of Monday's announcement. The dictionary's selection refers particularly to the ability and freedom to exercise one's own will and influence outcomes through personal actions. Sokolowski said the term captures both the fear of losing human control to AI and the desire to regain or preserve that control. Last year's word of the year was \"slop\", referring to poor-quality material generated by artificial intelligence. He noted that people continue to value human creativity, including original writing, photography and artwork, over content produced by AI, describing this preference as central to the human experience. Merriam-Webster determines its annual word of the year by analysing changes in word searches and usage before selecting a term that best represents the year's developments and public mood. In some years, major news events, public figures or emergencies have triggered sharp increases in searches. The words \"pandemic\" in 2020 and \"vaccine\" in 2021 were examples of this trend. However, searches for \"agency\" increased gradually rather than experiencing a sudden spike or being driven by a particular news event. \"It's just simply on our minds,\" Sokolowski said, describing the growing interest as public curiosity about a broader concept.",
+              "d_bn": "মেরিয়াম-ওয়েবস্টার কৃত্রিম বুদ্ধিমত্তা এবং তাদের পছন্দ এবং কর্মের উপর নিয়ন্ত্রণ বজায় রাখার জন্য মানুষের ক্ষমতা সম্পর্কে ক্রমবর্ধমান উদ্বেগকে তুলে ধরে \"এজেন্সি\"কে বছরের সেরা শব্দ হিসেবে বেছে নিয়েছে। নির্বাচনটি AI এর সম্ভাব্য বিপদ সম্পর্কে ক্রমবর্ধমান উদ্বেগের একটি বছর প্রতিফলিত করে, কিছু লোক খাদ্য, জল এবং জেনারেটর সংরক্ষণ করে সম্ভাব্য সবচেয়ে খারাপ পরিস্থিতির জন্য প্রস্তুতি নিচ্ছে। পিটার সোকোলোস্কি, একজন অভিধানবিদ এবং মেরিয়াম-ওয়েবস্টার-এর সম্পাদক বৃহত্তর, বলেছেন এই শব্দটি বিদ্যমান অনিশ্চয়তার অনুভূতি, সেইসাথে তাদের স্বাধীনতা রক্ষার জন্য মানুষের ক্রমবর্ধমান সংকল্পকে প্রতিফলিত করে। \"আমরা স্পষ্টতই সাংস্কৃতিক অস্বস্তির একটি মুহুর্তে বাস করছি,\" তিনি সোমবারের ঘোষণার আগে বলেছিলেন। অভিধানের নির্বাচন বিশেষ করে নিজের ইচ্ছাকে প্রয়োগ করার ক্ষমতা এবং স্বাধীনতা এবং ব্যক্তিগত কর্মের মাধ্যমে ফলাফলকে প্রভাবিত করে। সোকোলোস্কি বলেছিলেন যে শব্দটি এআই-এর কাছে মানুষের নিয়ন্ত্রণ হারানোর ভয় এবং সেই নিয়ন্ত্রণ পুনরুদ্ধার বা সংরক্ষণ করার ইচ্ছা উভয়কেই ধরে রাখে। কৃত্রিম বুদ্ধিমত্তা দ্বারা উত্পন্ন নিম্ন-মানের উপাদানকে উল্লেখ করে গত বছরের বছরের শব্দটি ছিল \"স্লপ\"। তিনি উল্লেখ করেছেন যে মানুষ এআই দ্বারা উত্পাদিত বিষয়বস্তুর চেয়ে আসল লেখা, ফটোগ্রাফি এবং শিল্পকর্ম সহ মানুষের সৃজনশীলতাকে মূল্য দেয়, এই পছন্দটিকে মানুষের অভিজ্ঞতার কেন্দ্রীয় হিসাবে বর্ণনা করে। মেরিয়াম-ওয়েবস্টার বছরের উন্নয়ন এবং জনসাধারণের মেজাজকে সেরাভাবে উপস্থাপন করে এমন একটি শব্দ নির্বাচন করার আগে শব্দ অনুসন্ধান এবং ব্যবহারের পরিবর্তনগুলি বিশ্লেষণ করে বছরের বার্ষিক শব্দ নির্ধারণ করে। কিছু বছরে, প্রধান সংবাদ ইভেন্ট, পাবলিক ফিগার বা জরুরী অবস্থা অনুসন্ধানে তীব্র বৃদ্ধির সূত্রপাত করেছে। 2020 সালে \"মহামারী\" এবং 2021 সালে \"ভ্যাকসিন\" শব্দগুলি এই প্রবণতার উদাহরণ। যাইহোক, \"এজেন্সি\" এর জন্য অনুসন্ধানগুলি আকস্মিক স্পাইকের অভিজ্ঞতা বা একটি নির্দিষ্ট সংবাদ ইভেন্ট দ্বারা চালিত হওয়ার পরিবর্তে ধীরে ধীরে বৃদ্ধি পেয়েছে৷ \"এটি কেবল আমাদের মনের মধ্যে রয়েছে,\" সোকোলোস্কি বলেন, ক্রমবর্ধমান আগ্রহকে একটি বিস্তৃত ধারণা সম্পর্কে জনসাধারণের কৌতূহল হিসাবে বর্ণনা করে।",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-15T05:10:00Z",
+              "date": "2026-12-15",
+              "det": {
+                "upd": "2026-12-15T05:10:00Z",
+                "what": "Merriam-Webster has selected \"agency\" as its word of the year, highlighting growing concerns about artificial intelligence and people's ability to maintain control over their choices and actions. The selection reflects a year of increasing anxiety about the potential dangers of AI, with some people preparing for possible worst-case scenarios by storing food, water and generators. Peter Sokolowski, a lexicographer and Merriam-Webster's editor at large, said the word reflects the prevailing sense of uncertainty, as well as people's growing determination to protect their independence. \"We are clearly living in a moment of cultural unease,\" he said ahead of Monday's announcement. The dictionary's selection refers particularly to the ability and freedom to exercise one's own will and influence outcomes through personal actions. Sokolowski said the term captures both the fear of losing human control to AI and the desire to regain or preserve that control. Last year's word of the year was \"slop\", referring to poor-quality material generated by artificial intelligence. He noted that people continue to value human creativity, including original writing, photography and artwork, over content produced by AI, describing this preference as central to the human experience. Merriam-Webster determines its annual word of the year by analysing changes in word searches and usage before selecting a term that best represents the year's developments and public mood. In some years, major news events, public figures or emergencies have triggered sharp increases in searches. The words \"pandemic\" in 2020 and \"vaccine\" in 2021 were examples of this trend. However, searches for \"agency\" increased gradually rather than experiencing a sudden spike or being driven by a particular news event. \"It's ju"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "translated"
             }
           ]
         },
@@ -43601,6 +44363,18 @@
               "feed": "rss",
               "language": "bn",
               "publishedAt": "2026-12-15T04:00:00Z",
+              "date": "2026-12-15"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/capital/wp7vdrcz8p",
+              "en": "Original Bangla headline: তৃতীয় টার্মিনাল থেকে প্রথম ফ্লাইট কাল, চেক-ইন–ইমিগ্রেশন–বোর্ডিং–লাগেজে আধুনিক প্রযুক্তি",
+              "bn": "তৃতীয় টার্মিনাল থেকে প্রথম ফ্লাইট কাল, চেক-ইন–ইমিগ্রেশন–বোর্ডিং–লাগেজে আধুনিক প্রযুক্তি",
+              "d_en": "Original Bengali-source description: শাহজালাল বিমানবন্দরের দুটি টার্মিনালের মাধ্যমে বছরে প্রায় ৮০ লাখ আন্তর্জাতিক যাত্রীকে সেবা দেওয়ার সক্ষমতা আছে।",
+              "d_bn": "শাহজালাল বিমানবন্দরের দুটি টার্মিনালের মাধ্যমে বছরে প্রায় ৮০ লাখ আন্তর্জাতিক যাত্রীকে সেবা দেওয়ার সক্ষমতা আছে।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-15T05:03:37Z",
               "date": "2026-12-15"
             }
           ]
@@ -47581,6 +48355,24 @@
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "translated"
+            },
+            {
+              "src": "Dhaka Tribune",
+              "url": "https://www.dhakatribune.com/bangladesh/427600/igp-warns-against-arson-attacks-sabotage",
+              "en": "IGP warns against arson attacks, sabotage",
+              "bn": "অগ্নিসংযোগ, নাশকতার বিরুদ্ধে সতর্ক আইজিপি",
+              "d_en": "He said the police force remained united in preventing such activities Details ]]>",
+              "d_bn": "তিনি বলেন, এ ধরনের কর্মকাণ্ড প্রতিরোধে পুলিশ বাহিনী ঐক্যবদ্ধ রয়েছে বিস্তারিত]]>",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-15T05:18:33Z",
+              "date": "2026-12-15",
+              "det": {
+                "upd": "2026-12-15T05:18:33Z",
+                "what": "He said the police force remained united in preventing such activities Details ]]>"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "translated"
             }
           ]
         },
@@ -49838,7 +50630,7 @@
   "digest": [
     {
       "date": "2026-12-15",
-      "updatedAt": "2026-12-15T04:57:30Z",
+      "updatedAt": "2026-12-15T05:27:31Z",
       "topics": [
         {
           "cat": "intl",
@@ -52126,6 +52918,215 @@
           "url": "https://www.prothomalo.com/bangladesh/district/14dkt67hqd",
           "date": "2026-12-15",
           "publishedAt": "2026-12-15T02:30:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: প্রথম শ্রেণিতে ভর্তির লটারি আজ, সরকারি স্কুলে তীব্র প্রতিযোগিতা",
+          "title_bn": "প্রথম শ্রেণিতে ভর্তির লটারি আজ, সরকারি স্কুলে তীব্র প্রতিযোগিতা",
+          "sum_bn": "২০২৭ শিক্ষাবর্ষে সরকারি ও বেসরকারি স্কুলের প্রথম শ্রেণিতে ভর্তির ডিজিটাল লটারি অনুষ্ঠিত হবে আজ। মঙ্গলবার (১৫ ডিসেম্বর) বিকেল ৩টায় এ লটারি...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/education/news/1190459",
+          "date": "2026-12-15",
+          "publishedAt": "2026-12-15T05:26:12Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "intl",
+          "title_en": "India digs trenches along Bangladesh border in West Bengal",
+          "title_bn": "",
+          "sum_bn": "",
+          "src": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/world/asia/427601/india-digs-trenches-along-bangladesh-border-in",
+          "date": "2026-12-15",
+          "publishedAt": "2026-12-15T05:23:18Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: বাবার কিনে দেওয়া মোটরসাইকেলেই প্রাণ গেল ছেলের",
+          "title_bn": "বাবার কিনে দেওয়া মোটরসাইকেলেই প্রাণ গেল ছেলের",
+          "sum_bn": "সাতক্ষীরার তালায় মোটরসাইকেলের নিয়ন্ত্রণ হারিয়ে সড়কের পাশে থাকা বিদ্যুতের খুঁটিতে ধাক্কা লেগে নিহত হন মো. হাসানুর ওরফে হাসান মোড়ল (১৯)।...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1190458",
+          "date": "2026-12-15",
+          "publishedAt": "2026-12-15T05:22:49Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "intl",
+          "title_en": "Deliberate or accidental? Serbian officials probe devastating munitions factory blast",
+          "title_bn": "",
+          "sum_bn": "",
+          "src": "The Business Standard",
+          "url": "https://www.tbsnews.net/worldbiz/europe/deliberate-or-accidental-serbian-officials-probe-devastating-munitions-factory-blast",
+          "date": "2026-12-15",
+          "publishedAt": "2026-12-15T05:20:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: ১২০ টাকায় পুলিশে চাকরি পেলেন এক পরিবারের ৩ ছেলে",
+          "title_bn": "১২০ টাকায় পুলিশে চাকরি পেলেন এক পরিবারের ৩ ছেলে",
+          "sum_bn": "মাত্র ১২০ টাকা সরকারি আবেদন ফি দিয়ে বাংলাদেশ পুলিশে চাকরি পেয়েছেন নেত্রকোনার আটপাড়া উপজেলার একই পরিবারের তিন তরুণ।...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1190457",
+          "date": "2026-12-15",
+          "publishedAt": "2026-12-15T05:19:06Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "pol",
+          "title_en": "IGP warns against arson attacks, sabotage",
+          "title_bn": "",
+          "sum_bn": "",
+          "src": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/427600/igp-warns-against-arson-attacks-sabotage",
+          "date": "2026-12-15",
+          "publishedAt": "2026-12-15T05:18:33Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: মাসুদ চৌধুরীর চিকিৎসা সিএমএইচে হলে মামলা ঝুলে যেতে পারে ৪-৫ বছর",
+          "title_bn": "মাসুদ চৌধুরীর চিকিৎসা সিএমএইচে হলে মামলা ঝুলে যেতে পারে ৪-৫ বছর",
+          "sum_bn": "২০২৪ সালের জুলাই গণঅভ্যুত্থানের সময় ফেনীতে সংঘটিত মানবতাবিরোধী অপরাধের মামলায় কারাগারে থাকা লেফটেন্যান্ট জেনারেল (অব.) মাসুদ উদ্দিন...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/law-courts/news/1190456",
+          "date": "2026-12-15",
+          "publishedAt": "2026-12-15T05:16:57Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: পঞ্চগড়ে এনপিপি নেতা সারজিসের বাড়িতে গভীর রাতে আগুন দিল দুর্বৃত্তরা",
+          "title_bn": "পঞ্চগড়ে এনপিপি নেতা সারজিসের বাড়িতে গভীর রাতে আগুন দিল দুর্বৃত্তরা",
+          "sum_bn": "সিআইডির ক্রাইম সিন ঘটনাস্থল থেকে আলামত সংগ্রহ করেছে। মামলার প্রক্রিয়া চলছে। জড়িতদের গ্রেপ্তারে তদন্ত ও অভিযান অব্যাহত আছে।",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/bangladesh/district/4373klll1q",
+          "date": "2026-12-15",
+          "publishedAt": "2026-12-15T05:10:57Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "sport",
+          "title_en": "Original Bangla headline: ৬ মাসে তৃতীয় সভাপতি পেল ইতালিয়ান ফুটবল",
+          "title_bn": "৬ মাসে তৃতীয় সভাপতি পেল ইতালিয়ান ফুটবল",
+          "sum_bn": "টানা তিন বিশ্বকাপে জায়গা করে নিতে ব্যর্থ হয়েছে ইতালি। এই হতাশায় সমালোচনায় বিদ্ধ দেশটির ফুটবল ফেডারেশন দীর্ঘদিন ধরেই। সময়টা কতটা টালমাটাল যাচ্ছে তা নিশ্চিত হওয়া যায়...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/sports/football/1190454",
+          "date": "2026-12-15",
+          "publishedAt": "2026-12-15T05:10:03Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: মুক্তিযোদ্ধাদের নিয়ে সমাবেশ করায় জামায়াতকে সাধুবাদ রাশেদ খাঁনের",
+          "title_bn": "মুক্তিযোদ্ধাদের নিয়ে সমাবেশ করায় জামায়াতকে সাধুবাদ রাশেদ খাঁনের",
+          "sum_bn": "জামায়াতে ইসলামী বীর মুক্তিযোদ্ধাদের নিয়ে জাতীয় সমাবেশ আয়োজন করায় সাধুবাদ জানিয়েছেন প্রধানমন্ত্রীর রাজনৈতিক সহকারী রাশেদ খাঁন...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/politics/news/1190453",
+          "date": "2026-12-15",
+          "publishedAt": "2026-12-15T05:10:03Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "intl",
+          "title_en": "Merriam-Webster picks &#039;agency&#039; as word of the year",
+          "title_bn": "",
+          "sum_bn": "",
+          "src": "The Business Standard",
+          "url": "https://www.tbsnews.net/offbeat/merriam-webster-picks-agency-word-year-1633626",
+          "date": "2026-12-15",
+          "publishedAt": "2026-12-15T05:10:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: নিখোঁজের সাড়ে ছয় ঘণ্টা পর সেপটিক ট্যাংকে মিলল শিশুর লাশ",
+          "title_bn": "নিখোঁজের সাড়ে ছয় ঘণ্টা পর সেপটিক ট্যাংকে মিলল শিশুর লাশ",
+          "sum_bn": "কবির হোসেন প্রথম আলোকে বলেন, ‘ঘটনাটিকে একটি পরিকল্পিত হত্যাকাণ্ড বলে মনে হয়েছে। কেউ শিশুটিকে হত্যা করে লাশ গুমের উদ্দেশ্যে সেপটিক ট্যাংকে ফেলে গেছে।’",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/bangladesh/district/dtlvnbl62g",
+          "date": "2026-12-15",
+          "publishedAt": "2026-12-15T05:07:03Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "sci",
+          "title_en": "Original Bangla headline: তৃতীয় টার্মিনাল থেকে প্রথম ফ্লাইট কাল, চেক-ইন–ইমিগ্রেশন–বোর্ডিং–লাগেজে আধুনিক প্রযুক্তি",
+          "title_bn": "তৃতীয় টার্মিনাল থেকে প্রথম ফ্লাইট কাল, চেক-ইন–ইমিগ্রেশন–বোর্ডিং–লাগেজে আধুনিক প্রযুক্তি",
+          "sum_bn": "শাহজালাল বিমানবন্দরের দুটি টার্মিনালের মাধ্যমে বছরে প্রায় ৮০ লাখ আন্তর্জাতিক যাত্রীকে সেবা দেওয়ার সক্ষমতা আছে।",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/bangladesh/capital/wp7vdrcz8p",
+          "date": "2026-12-15",
+          "publishedAt": "2026-12-15T05:03:37Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: মেডিকেল–ডেন্টালে ভর্তি পরীক্ষা: প্রবেশপত্র ডাউনলোড করবেন যেভাবে",
+          "title_bn": "মেডিকেল–ডেন্টালে ভর্তি পরীক্ষা: প্রবেশপত্র ডাউনলোড করবেন যেভাবে",
+          "sum_bn": "মেডিকেল–ডেন্টালে ভর্তি পরীক্ষা: প্রবেশপত্র ডাউনলোড করবেন যেভাবে",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/education/examination/8xco1oe208",
+          "date": "2026-12-15",
+          "publishedAt": "2026-12-15T05:02:38Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: ছয় ঘণ্টা পর দুই নৌপথে ফেরি চলাচল শুরু, কনকনে ঠান্ডায় ভোগান্তি",
+          "title_bn": "ছয় ঘণ্টা পর দুই নৌপথে ফেরি চলাচল শুরু, কনকনে ঠান্ডায় ভোগান্তি",
+          "sum_bn": "ঘন কুয়াশার কারণে দৌলতদিয়া-পাটুরিয়া এবং আরিচা-কাজিরহাট নৌপথে প্রায় ছয় ঘণ্টা বন্ধ থাকার পর আজ মঙ্গলবার সকাল সোয়া ৯টা থেকে ফেরি চলাচল শুরু হয়েছে।",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/bangladesh/district/gslju47gja",
+          "date": "2026-12-15",
+          "publishedAt": "2026-12-15T05:01:26Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "eco",
+          "title_en": "US, Vietnam sign trade deal involving Boeing aircraft, tariff cuts",
+          "title_bn": "",
+          "sum_bn": "",
+          "src": "The Business Standard",
+          "url": "https://www.tbsnews.net/world/us-vietnam-sign-trade-deal-involving-boeing-aircraft-tariff-cuts-1633616",
+          "date": "2026-12-15",
+          "publishedAt": "2026-12-15T05:00:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "hlt",
+          "title_en": "Water facilities abound, but broken plants force people back to unsafe pond water",
+          "title_bn": "",
+          "sum_bn": "",
+          "src": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/water-facilities-abound-broken-plants-force-people-back-unsafe-pond-water-1633566",
+          "date": "2026-12-15",
+          "publishedAt": "2026-12-15T05:00:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: কানাডায় ড্রাগনের মতো নতুন প্রজাতির ডাইনোসরের জীবাশ্মের সন্ধান",
+          "title_bn": "কানাডায় ড্রাগনের মতো নতুন প্রজাতির ডাইনোসরের জীবাশ্মের সন্ধান",
+          "sum_bn": "কানাডার আলবার্টায় ড্রাগনের মতো দেখতে নতুন এক প্রজাতির ডাইনোসরের জীবাশ্মের সন্ধান পাওয়া গেছে।",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/technology/science/hgw2z4d6f8",
+          "date": "2026-12-15",
+          "publishedAt": "2026-12-15T05:00:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: তিন সিরিজেই হার, শেষ কবে এমন কিছু দেখেছিল বাংলাদেশ",
+          "title_bn": "তিন সিরিজেই হার, শেষ কবে এমন কিছু দেখেছিল বাংলাদেশ",
+          "sum_bn": "তিন সিরিজেই হার, শেষ কবে এমন কিছু দেখেছিল বাংলাদেশ",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/sports/ol17xri9ci",
+          "date": "2026-12-15",
+          "publishedAt": "2026-12-15T04:50:29Z",
           "feed": "rss"
         }
       ],
@@ -66269,7 +67270,7 @@
     ]
   },
   "collectorStatus": {
-    "checkedAt": "2026-12-15T05:00:58Z",
+    "checkedAt": "2026-12-15T05:29:40Z",
     "intervalMinutes": 15,
     "status": "warning",
     "feeds": [
@@ -66277,50 +67278,50 @@
         "source": "The Daily Star",
         "status": "warning",
         "items": 0,
-        "seconds": 1.9,
+        "seconds": 0.1,
         "message": "Feed responded, but no recent items could be parsed."
       },
       {
         "source": "bdnews24",
         "status": "ok",
         "items": 20,
-        "seconds": 0.2
+        "seconds": 0.3
       },
       {
         "source": "The Business Standard",
         "status": "ok",
         "items": 20,
-        "seconds": 1.2
+        "seconds": 1.0
       },
       {
         "source": "Prothom Alo",
         "status": "ok",
-        "items": 59,
-        "seconds": 0.3
+        "items": 65,
+        "seconds": 0.2
       },
       {
         "source": "Jago News 24",
         "status": "ok",
         "items": 80,
-        "seconds": 0.6
+        "seconds": 0.3
       },
       {
         "source": "Dhaka Tribune",
         "status": "ok",
         "items": 80,
-        "seconds": 0.2
+        "seconds": 0.4
       },
       {
         "source": "BBC World",
         "status": "ok",
         "items": 31,
-        "seconds": 0.4
+        "seconds": 0.2
       },
       {
         "source": "UN News",
         "status": "warning",
         "items": 0,
-        "seconds": 0.1,
+        "seconds": 0.2,
         "message": "Feed responded, but no recent items could be parsed."
       }
     ],
@@ -66330,12 +67331,12 @@
       "source": "Teletalk official live jobs list",
       "status": "ok",
       "activeJobs": 46,
-      "checkedAt": "2026-12-15T05:00:58Z"
+      "checkedAt": "2026-12-15T05:29:40Z"
     },
-    "newRssStories": 100,
-    "existingStoriesEnriched": 46,
+    "newRssStories": 19,
+    "existingStoriesEnriched": 0,
     "archiveHeadlinesAdded": 0,
-    "jobsChanged": true,
+    "jobsChanged": false,
     "result": "published"
   }
 }
