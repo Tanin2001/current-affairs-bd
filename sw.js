@@ -87,7 +87,8 @@ self.addEventListener("fetch", event => {
         }
         return response;
       }).catch(async () =>
-        (await caches.match(request)) ||\n        (await caches.match("./index.html")) ||
+        (await caches.match(request)) ||
+        (await caches.match("./index.html")) ||
         (await caches.match("./")) ||
         Response.error()
       )
