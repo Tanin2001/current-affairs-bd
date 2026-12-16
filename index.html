@@ -89,7 +89,7 @@ a.src{text-decoration:none;color:var(--g1);background:#e7f6f0;margin-left:6px;fo
 </head>
 <body>
 <div class="top"><div class="logo">📘 কারেন্ট অ্যাফেয়ার্স<small>Current Affairs • Bangladesh & World</small></div>
-<div class="row" style="flex-wrap:nowrap;align-items:center"><div class="seg"><button id="l-en">EN</button><button id="l-bn">বাং</button><button id="l-both" class="on">দুটোই</button></div><button class="ib" id="srch">🔍</button><button class="ib" id="inst" style="display:none">⬇</button><button class="ib" id="ref" title="Load the latest published news, quizzes, archives and job circulars">↻</button><button class="ib" id="ai-update" title="Start a complete live website update">⚡</button></div></div>
+<div class="row" style="flex-wrap:nowrap;align-items:center"><div class="seg"><button id="l-en">EN</button><button id="l-bn">বাং</button><button id="l-both" class="on">দুটোই</button></div><button class="ib" id="srch">🔍</button><button class="ib" id="inst" style="display:none">⬇</button><button class="ib" id="ref" title="Load the latest published news, quizzes, archives and job circulars">↻</button><button class="ib" id="ai-update" title="Run the live RSS, archive and official job collector">⚡</button></div></div>
 <main id="app"></main>
 <nav><button data-t="home"><i>🏠</i>হোম</button><button data-t="affairs"><i>📚</i>কারেন্ট অ্যাফেয়ার্স</button><button data-t="newsToday"><i>📰</i>আজকের খবর</button><button data-t="jobs"><i>💼</i>চাকরি</button><button data-t="quiz"><i>🎯</i>কুইজ</button><button data-t="more"><i>☰</i>আরও</button></nav>
 <div id="toast"></div>
@@ -525,7 +525,7 @@ async function runFullUpdate(){
     }
     var before=storeUpdatedAt||'';
     var beforeCheck=collectorStatus&&collectorStatus.checkedAt||'';
-    toast(L==='en'?'Full update started. Waiting for collector results…':'সম্পূর্ণ আপডেট শুরু হয়েছে। Collector-এর ফলাফলের অপেক্ষা করছি…');
+    toast(L==='en'?'Live news, archive and job collection started. Waiting for results…':'লাইভ খবর, আর্কাইভ ও চাকরির তথ্য সংগ্রহ শুরু হয়েছে। ফলাফলের অপেক্ষা করছি…');
     var completed=false,contentChanged=false;
     for(var attempt=0;attempt<18;attempt++){
       await new Promise(function(resolve){setTimeout(resolve,10000)});
@@ -550,7 +550,7 @@ async function runFullUpdate(){
       toast(L==='en'?'The update request was accepted, but the collector check is not visible yet. Please check GitHub Actions.':'Update request গ্রহণ করা হয়েছে, কিন্তু Collector-এর ফলাফল এখনো পাওয়া যায়নি। GitHub Actions পরীক্ষা করুন।');
     }
   }catch(e){
-    toast(e.message|| (L==='en'?'Could not start the full update.':'সম্পূর্ণ আপডেট শুরু করা যায়নি।'));
+    toast(e.message|| (L==='en'?'Could not start the live collector.':'লাইভ collector চালু করা যায়নি।'));
   }finally{
     window.CA_AI_BUSY=false;btn.textContent='⚡';btn.disabled=false;render();
   }
