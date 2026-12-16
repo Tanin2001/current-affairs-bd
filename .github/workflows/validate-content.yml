@@ -13,6 +13,7 @@ on:
       - ".github/workflows/archive-updates.yml"
       - "scripts/live_collector.py"
       - "index.html"
+      - "sw.js"
       - "archive.html"
       - "data/archive.json"
       - "scripts/validate-store.mjs"
@@ -40,6 +41,8 @@ jobs:
           node-version: 20
       - name: Validate data and app
         run: node scripts/validate-store.mjs
+      - name: Validate service worker syntax
+        run: node --check sw.js
       - name: Validate curated Current Affairs and linked MCQs
         run: python scripts/validate_current_affairs.py
       - name: Validate live collector and archive updater Python syntax
