@@ -5,6 +5,8 @@ on:
     branches: [main]
     paths:
       - "scripts/live_collector.py"
+      - "scripts/validate_current_affairs.py"
+      - "data/current_affairs.json"
       - ".github/workflows/live-updates.yml"
   schedule:
     # GitHub Actions uses UTC. A simple recurring expression is easier to audit.
@@ -44,6 +46,8 @@ jobs:
           exit 1
       - name: Validate shared database
         run: python -m json.tool data/store.json > /dev/null
+      - name: Validate curated Current Affairs and linked MCQs
+        run: python scripts/validate_current_affairs.py
       - name: Add source health to the run summary
         if: always()
         run: |
