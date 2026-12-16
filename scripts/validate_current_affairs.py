@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate the curated Current Affairs data and its linked MCQs."""
+"""Validate the curated Current Affairs data and linked Bangla MCQs."""
 import json
 from pathlib import Path
 
@@ -22,7 +22,7 @@ for i, item in enumerate(items, 1):
     if not questions:
         raise SystemExit(f"item {i}: at least one linked MCQ is required")
     for j, q in enumerate(questions, 1):
-        for key in ("q_bn", "opts_bn", "ans", "exp_bn", "source", "url"):
+        for key in ("q_bn", "opts_bn", "ans", "exp_bn", "src", "url"):
             if key not in q or q[key] in (None, ""):
                 raise SystemExit(f"item {i} MCQ {j}: missing {key}")
         if len(q["opts_bn"]) != 4 or not isinstance(q["ans"], int) or not 0 <= q["ans"] < 4:
