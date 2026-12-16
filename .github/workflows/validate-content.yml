@@ -43,6 +43,6 @@ jobs:
       - name: Validate curated Current Affairs and linked MCQs
         run: python scripts/validate_current_affairs.py
       - name: Validate live collector and archive updater Python syntax
-        run: python -m py_compile scripts/live_collector.py scripts/update_archive.py
+        run: python -m py_compile scripts/live_collector.py scripts/update_archive.py scripts/validate_current_affairs.py
       - name: Validate archive JSON
         run: python -m json.tool data/archive.json > /dev/null
