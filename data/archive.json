@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T13:42:58Z",
+  "updatedAt": "2026-12-16T08:22:46Z",
   "language": "bn",
   "description": "২০২৪ থেকে ১৪ ডিসেম্বর ২০২৬ পর্যন্ত বাছাই করা, উৎস-সংযুক্ত গুরুত্বপূর্ণ পরিবর্তন। এটি প্রাথমিক সংস্করণ; আরও যাচাই করা ঘটনা ধাপে ধাপে যোগ হবে।",
   "categories": [
@@ -10,6 +10,26 @@
       "subtitle": "রাজনীতি, সরকার, প্রশাসন, কূটনীতি, অর্থনীতি, আইন ও জাতীয় পরিবর্তন",
       "icon": "🇧🇩",
       "events": [
+        {
+          "date": "2026-12-16",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "বিজয় দিবসে জাতীয় স্মৃতিসৌধে রাষ্ট্রপতি ও প্রধানমন্ত্রীর ফুলেল শ্রদ্ধা",
+          "source": "Prothom Alo",
+          "url": "https://www.prothomalo.com/video/bangladesh/sj3e4prkdd",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-16",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "মেয়াদোত্তীর্ণ মুক্তিযোদ্ধা সংসদের কমিটিতে প্রশাসক ডিসি ও ইউএনও",
+          "source": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1190868",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
         {
           "date": "2026-12-15",
           "category": "নির্বাচন ও রাজনীতি",
@@ -170,6 +190,56 @@
       "icon": "🌍",
       "events": [
         {
+          "date": "2026-12-16",
+          "category": "আন্তর্জাতিক",
+          "text": "Saudi Arabia intercepts cruise missile launched by Yemen&#039;s Houthis towards Riyadh",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/worldbiz/middle-east/saudi-arabia-intercepts-cruise-missile-launched-yemens-houthis-towards-riyadh",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-16",
+          "category": "কূটনীতি ও আন্তর্জাতিক সম্পর্ক",
+          "text": "South Korea&#039;s Lee, Trump to hold summit at Mar-a-Lago on Friday",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/worldbiz/usa/south-koreas-lee-trump-hold-summit-mar-lago-friday-1634806",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-16",
+          "category": "আন্তর্জাতিক",
+          "text": "Saudi Arabia says it will host G20 in 2030",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/worldbiz/middle-east/saudi-arabia-says-it-will-host-g20-2030-1634796",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-16",
+          "category": "কূটনীতি ও আন্তর্জাতিক সম্পর্ক",
+          "text": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-16",
+          "category": "আন্তর্জাতিক",
+          "text": "G20 exposes rifts between Trump and allies on Russia",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
           "date": "2026-12-15",
           "category": "নির্বাচন ও রাজনীতি",
           "text": "13th parliament&#039;s fifth session to begin 4 January",
@@ -230,6 +300,36 @@
           "language": "en"
         },
         {
+          "date": "2026-12-15",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "Be ‘clear-eyed’ about AI risks, embrace opportunities: General Assembly President",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169009",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-15",
+          "category": "আন্তর্জাতিক",
+          "text": "Security Council LIVE: Young peacebuilders need a seat at the table, funding and protection",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169008",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-15",
+          "category": "আন্তর্জাতিক",
+          "text": "Security Council LIVE: ‘Libya must not become an arena for external conflict’",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169006",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
           "date": "2026-12-14",
           "category": "আন্তর্জাতিক সম্মেলন",
           "text": "যুক্তরাষ্ট্রের ২০২৬ G20 সভাপতিত্বের অধীনে মায়ামিতে G20 Leaders' Summit ১৪–১৫ ডিসেম্বর অনুষ্ঠিত হওয়ার সময়সূচি নির্ধারিত। (১৪ ডিসেম্বর পর্যন্ত এটি চলমান/নির্ধারিত সম্মেলন; সমাপ্ত ফলাফল নয়।)",
@@ -243,6 +343,16 @@
           "text": "Trump hosts G20 amid tensions over Russia",
           "source": "Dhaka Tribune",
           "url": "https://www.dhakatribune.com/world/north-america/427532/trump-hosts-g20-amid-tensions-over-putin-call",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-14",
+          "category": "আন্তর্জাতিক",
+          "text": "Syria finds two more suspected chemical bombs, watchdog tells Security Council",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169002",
           "verified": false,
           "recordType": "publisher-headline",
           "language": "en"
@@ -355,8 +465,8 @@
     }
   ],
   "lastAutomaticCheck": {
-    "checkedAt": "2026-12-15T13:42:58Z",
-    "feedsOk": 8,
+    "checkedAt": "2026-12-16T08:22:46Z",
+    "feedsOk": 7,
     "feedsTotal": 8,
     "newHeadlines": 11,
     "feeds": [
@@ -378,27 +488,27 @@
       {
         "source": "Prothom Alo",
         "status": "ok",
-        "newItems": 0
+        "newItems": 1
       },
       {
         "source": "Jago News 24",
         "status": "ok",
-        "newItems": 3
+        "newItems": 1
       },
       {
         "source": "Dhaka Tribune",
-        "status": "ok",
-        "newItems": 2
+        "status": "error",
+        "message": "Request failed after 2 attempts: HTTP Error 403: Forbidden"
       },
       {
         "source": "BBC World",
         "status": "ok",
-        "newItems": 3
+        "newItems": 2
       },
       {
         "source": "UN News",
         "status": "ok",
-        "newItems": 0
+        "newItems": 4
       }
     ]
   },
