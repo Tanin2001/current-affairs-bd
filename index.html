@@ -390,14 +390,17 @@ function rCurrentAffairs(a){
     var card=h('div','card sec'),title=h('div','pt');title.appendChild(h('div','n',N(idx+1)));var tw=h('div','tx');
     if(L==='en')tw.appendChild(h('div','e',item.title_en||item.title_bn||''));else{tw.appendChild(h('div','b',item.title_bn||item.title_en||''));if(L==='both'&&item.title_en)tw.appendChild(h('div','e',item.title_en))}
     title.appendChild(tw);card.appendChild(title);
-    card.appendChild(h('div','src','📅 '+(L==='en'?'Event date: ':'ঘটনার তারিখ: ')+(item.eventDate||item.date||'')+(item.place_bn?' • '+item.place_bn:'')));
+    var dateMeta='📅 '+(L==='en'?'Event date: ':'ঘটনার তারিখ: ')+(item.eventDate||item.date||'');
+    if(item.publishedDate){var pd=new Date(item.publishedDate+'T00:00:00');dateMeta+=' • '+(L==='en'?'Published: ':'প্রকাশিত: ')+pd.toLocaleDateString(L==='en'?'en-GB':'bn-BD',{day:'numeric',month:'short',year:'numeric'});}
+    if(item.place_bn)dateMeta+=' • '+item.place_bn;
+    card.appendChild(h('div','src',dateMeta));
     if(item.category_bn)card.appendChild(h('span','src','• '+item.category_bn));
     var detail=h('div','det');detail.style.display='none';
     if(L==='en'){if(item.details_en)detail.appendChild(h('div','e',item.details_en));else if(item.details_bn)detail.appendChild(h('div','b',item.details_bn))}
     else{if(item.details_bn)detail.appendChild(h('div','b',item.details_bn));if(L==='both'&&item.details_en)detail.appendChild(h('div','e',item.details_en))}
     (item.facts||[]).forEach(function(f){var line=h('div','dl2');line.appendChild(h('b','',f.label_bn||'গুরুত্বপূর্ণ তথ্য'));line.appendChild(document.createTextNode(' '+(f.value_bn||'')));detail.appendChild(line)});
     if(item.why_bn){var line=h('div','dl2');line.appendChild(h('b','','চাকরির পরীক্ষায় গুরুত্ব: '));line.appendChild(document.createTextNode(item.why_bn));detail.appendChild(line)}
-    if(item.source_url)detail.appendChild(link('src','🔗 '+(L==='en'?'Original source':'মূল সূত্র'),item.source_url));
+    if(item.source_url)detail.appendChild(link('src','🔗 '+(item.source_name|| (L==='en'?'Original source':'মূল সূত্র')),item.source_url));
     var toggle=h('button','more','▾ '+(L==='en'?'See details':'বিস্তারিত'));toggle.onclick=function(){var show=detail.style.display==='none';detail.style.display=show?'block':'none';toggle.textContent=(show?'▴ ':'▾ ')+(show?(L==='en'?'Hide':'বন্ধ করুন'):(L==='en'?'See details':'বিস্তারিত'))};
     card.appendChild(toggle);card.appendChild(detail);a.appendChild(card);
   });
