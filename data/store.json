@@ -1,30 +1,30 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T14:03:40Z",
+  "updatedAt": "2026-12-16T14:19:38Z",
   "note": "The 2026 public archive is reconstructed from Bangladesh Parliament Library e-Clipping: 356 linked headlines across 12 months and daily entries for 22 clipping dates, plus 6 researched key-date snapshots. Monthly archives use a phone-friendly selection of up to 30 linked clippings per month; this is not a full-text export of every original Claude Artifact record or every newspaper clipping. The live collector imports publisher RSS headlines and checks the official Teletalk jobs page on staggered approximately 15-minute cycles.",
   "editions": [
     {
       "date": "2026-12-16",
       "source": "live-feed",
-      "updatedAt": "2026-12-16T14:01:33Z",
+      "updatedAt": "2026-12-16T14:15:56Z",
       "title_en": "Daily Current Affairs — 2026-12-16",
       "title_bn": "দৈনিক কারেন্ট অ্যাফেয়ার্স — 2026-12-16",
       "top": [
         {
-          "en": "Original Bangla headline: ফের সেঞ্চুরিতে রোহিতের ‘দানবীয়’ ১৭৯, ভারতের চারশ ছুঁইছুঁই পুঁজি",
-          "bn": "ফের সেঞ্চুরিতে রোহিতের ‘দানবীয়’ ১৭৯, ভারতের চারশ ছুঁইছুঁই পুঁজি"
+          "en": "Original Bangla headline: অন্যায়-অত্যাচার অব্যাহত থাকলে মুক্তিযুদ্ধের চেতনা বাস্তবায়িত হবে না",
+          "bn": "অন্যায়-অত্যাচার অব্যাহত থাকলে মুক্তিযুদ্ধের চেতনা বাস্তবায়িত হবে না"
         },
         {
-          "en": "Original Bangla headline: ছোট্ট সেই আবিরার নামেই হচ্ছে বগা সেতু",
-          "bn": "ছোট্ট সেই আবিরার নামেই হচ্ছে বগা সেতু"
+          "en": "Original Bangla headline: ‘আমার দৃষ্টিতে দেশের ৯৮ শতাংশ মানুষই মুক্তিযোদ্ধা’",
+          "bn": "‘আমার দৃষ্টিতে দেশের ৯৮ শতাংশ মানুষই মুক্তিযোদ্ধা’"
         },
         {
-          "en": "Original Bangla headline: সীমান্তে হঠাৎ বালুর বস্তার বাঙ্কার, চলছে বিশেষ নজরদারি",
-          "bn": "সীমান্তে হঠাৎ বালুর বস্তার বাঙ্কার, চলছে বিশেষ নজরদারি"
+          "en": "Florida couple charged after pet raccoon kills baby at nursery",
+          "bn": ""
         },
         {
-          "en": "Original Bangla headline: ঢাকা বিশ্ববিদ্যালয়ে নানান আয়োজনে বিজয় দিবস উদযাপন",
-          "bn": "ঢাকা বিশ্ববিদ্যালয়ে নানান আয়োজনে বিজয় দিবস উদযাপন"
+          "en": "Original Bangla headline: বিজয় দিবসে বীরশ্রেষ্ঠ নূর মোহাম্মদকে শ্রদ্ধার সঙ্গে স্মরণ",
+          "bn": "বিজয় দিবসে বীরশ্রেষ্ঠ নূর মোহাম্মদকে শ্রদ্ধার সঙ্গে স্মরণ"
         }
       ],
       "sections": [
@@ -3344,6 +3344,78 @@
               "language": "bn",
               "publishedAt": "2026-12-16T13:54:47Z",
               "date": "2026-12-16"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1190994",
+              "en": "Original Bangla headline: অন্যায়-অত্যাচার অব্যাহত থাকলে মুক্তিযুদ্ধের চেতনা বাস্তবায়িত হবে না",
+              "bn": "অন্যায়-অত্যাচার অব্যাহত থাকলে মুক্তিযুদ্ধের চেতনা বাস্তবায়িত হবে না",
+              "d_en": "Original Bengali-source description: অতীতের জুলুম-অত্যাচার ও অন্যায়-অবিচারের সংস্কৃতি যেন আর ফিরে না আসে, সে জন্য মুক্তিযুদ্ধের চেতনায় সবাইকে ঐক্যবদ্ধ হওয়ার আহ্বান জানিয়েছেন ধর্মমন্ত্রী কাজী শাহ মোফাজ্জাল হোসাইন....",
+              "d_bn": "অতীতের জুলুম-অত্যাচার ও অন্যায়-অবিচারের সংস্কৃতি যেন আর ফিরে না আসে, সে জন্য মুক্তিযুদ্ধের চেতনায় সবাইকে ঐক্যবদ্ধ হওয়ার আহ্বান জানিয়েছেন ধর্মমন্ত্রী কাজী শাহ মোফাজ্জাল হোসাইন....",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-16T14:11:50Z",
+              "date": "2026-12-16"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1190992",
+              "en": "Original Bangla headline: বিজয় দিবসে বীরশ্রেষ্ঠ নূর মোহাম্মদকে শ্রদ্ধার সঙ্গে স্মরণ",
+              "bn": "বিজয় দিবসে বীরশ্রেষ্ঠ নূর মোহাম্মদকে শ্রদ্ধার সঙ্গে স্মরণ",
+              "d_en": "Original Bengali-source description: মহান বিজয় দিবস উপলক্ষে যথাযোগ্য মর্যাদায় বীরশ্রেষ্ঠ ল্যান্স নায়েক নূর মোহাম্মদ শেখের সমাধি সৌধে পুষ্পস্তবক অর্পণ ও গার্ড অব অনার দিয়েছে বিজিবি...",
+              "d_bn": "মহান বিজয় দিবস উপলক্ষে যথাযোগ্য মর্যাদায় বীরশ্রেষ্ঠ ল্যান্স নায়েক নূর মোহাম্মদ শেখের সমাধি সৌধে পুষ্পস্তবক অর্পণ ও গার্ড অব অনার দিয়েছে বিজিবি...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-16T14:02:31Z",
+              "date": "2026-12-16"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1190991",
+              "en": "Original Bangla headline: জুলাই জাদুঘরে ‘বিজয়ের কবিতা ও গান’",
+              "bn": "জুলাই জাদুঘরে ‘বিজয়ের কবিতা ও গান’",
+              "d_en": "Original Bengali-source description: মহান বিজয় দিবস উপলক্ষে জুলাই গণঅভ্যুত্থান স্মৃতি জাদুঘরের উদ্যোগে অনুষ্ঠিত হয়েছে বিশেষ সাংস্কৃতিক অনুষ্ঠান ‘বিজয়ের কবিতা ও গান’। এতে দেশের সমকালীন কবিরা...",
+              "d_bn": "মহান বিজয় দিবস উপলক্ষে জুলাই গণঅভ্যুত্থান স্মৃতি জাদুঘরের উদ্যোগে অনুষ্ঠিত হয়েছে বিশেষ সাংস্কৃতিক অনুষ্ঠান ‘বিজয়ের কবিতা ও গান’। এতে দেশের সমকালীন কবিরা...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-16T14:01:44Z",
+              "date": "2026-12-16"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/2rua0ywcud",
+              "en": "Original Bangla headline: শাহজালাল বিমানবন্দরের তৃতীয় টার্মিনাল উদ্বোধন",
+              "bn": "শাহজালাল বিমানবন্দরের তৃতীয় টার্মিনাল উদ্বোধন",
+              "d_en": "Original Bengali-source description: শাহজালাল বিমানবন্দরের তৃতীয় টার্মিনাল উদ্বোধন",
+              "d_bn": "শাহজালাল বিমানবন্দরের তৃতীয় টার্মিনাল উদ্বোধন",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-16T13:54:21Z",
+              "date": "2026-12-16"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/district/uwk9z5lv7u",
+              "en": "Original Bangla headline: কাঁঠালিয়া নদীর তীরে পতিত জমিতে ক্ষীরা চাষে কৃষকদের বাড়তি আয়",
+              "bn": "কাঁঠালিয়া নদীর তীরে পতিত জমিতে ক্ষীরা চাষে কৃষকদের বাড়তি আয়",
+              "d_en": "Original Bengali-source description: গত রোববার সকালে তিতাসের সাতানী ইউনিয়নের বৈদারকান্দি গ্রামের মাঠে গিয়ে দেখা যায়, নদীর তীরবর্তী বিস্তীর্ণ মাঠজুড়ে সবুজ ক্ষীরাখেত। গাছে গাছে ঝুলছে ক্ষীরা।",
+              "d_bn": "গত রোববার সকালে তিতাসের সাতানী ইউনিয়নের বৈদারকান্দি গ্রামের মাঠে গিয়ে দেখা যায়, নদীর তীরবর্তী বিস্তীর্ণ মাঠজুড়ে সবুজ ক্ষীরাখেত। গাছে গাছে ঝুলছে ক্ষীরা।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-16T13:53:44Z",
+              "date": "2026-12-16"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/education/fdr4esoa2u",
+              "en": "Original Bangla headline: সমান দুই রেখা, তবু একটা বড় দেখায়! মুলার–লায়ার দৃষ্টিভ্রম: চোখ বনাম স্কেল",
+              "bn": "সমান দুই রেখা, তবু একটা বড় দেখায়! মুলার–লায়ার দৃষ্টিভ্রম: চোখ বনাম স্কেল",
+              "d_en": "Original Bengali-source description: সমান দুই রেখা, তবু একটা বড় দেখায়! মুলার–লায়ার দৃষ্টিভ্রম: চোখ বনাম স্কেল",
+              "d_bn": "সমান দুই রেখা, তবু একটা বড় দেখায়! মুলার–লায়ার দৃষ্টিভ্রম: চোখ বনাম স্কেল",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-16T13:51:52Z",
+              "date": "2026-12-16"
             }
           ]
         },
@@ -4480,6 +4552,36 @@
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/campus/news/1190993",
+              "en": "Original Bangla headline: ‘আমার দৃষ্টিতে দেশের ৯৮ শতাংশ মানুষই মুক্তিযোদ্ধা’",
+              "bn": "‘আমার দৃষ্টিতে দেশের ৯৮ শতাংশ মানুষই মুক্তিযোদ্ধা’",
+              "d_en": "Original Bengali-source description: বাংলাদেশ উন্মুক্ত বিশ্ববিদ্যালয়ের সাবেক উপ-উপাচার্য বীর মুক্তিযোদ্ধা অধ্যাপক এম আব্দুর রাজ্জাক বলেছেন, আমার দৃষ্টিতে দেশের ৯৮ শতাংশ মানুষই মুক্তিযোদ্ধা...",
+              "d_bn": "বাংলাদেশ উন্মুক্ত বিশ্ববিদ্যালয়ের সাবেক উপ-উপাচার্য বীর মুক্তিযোদ্ধা অধ্যাপক এম আব্দুর রাজ্জাক বলেছেন, আমার দৃষ্টিতে দেশের ৯৮ শতাংশ মানুষই মুক্তিযোদ্ধা...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-16T14:10:14Z",
+              "date": "2026-12-16"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/videos/tbs-news-day/tbs-news-8-pm-16-december-2026-1635301",
+              "en": "TBS NEWS AT 8 PM, 16 December 2026",
+              "bn": "",
+              "d_en": "While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-16T14:00:00Z",
+              "date": "2026-12-16",
+              "det": {
+                "upd": "2026-12-16T14:00:00Z",
+                "what": "While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             }
           ]
         },
@@ -5073,6 +5175,24 @@
               "det": {
                 "upd": "2026-12-16T12:45:00Z",
                 "what": "President Mirza Fakhrul Islam Alamgir and his spouse Rahat Ara Begum hosted a reception at Bangabhaban today (16 December), marking the Great Victory Day 2026. The reception was held at the North Plaza of Bangabhaban at 3:30pm. Prime Minister Tarique Rahman and First Spouse Dr Zubaida Rahman attended the reception. The president, prime minister, first lady and first spouse jointly cut a cake to mark the 56th Victory Day of Bangladesh before exchanging greetings with the guests. Former Chief Adviser Dr Muhammad Yunus, Speaker Hafiz Uddin Ahmad Bir Bikram, Chief Justice Zubayer Rahman Chowdhury, valiant freedom fighter Bangabir Kader Siddique, family members of wounded freedom fighters and martyrs of the Liberation War, diplomats, cabinet members, lawmakers and senior military and civil officials attended the event. Earlier, the national anthem was played as the president and the prime minister arrived at the venue. The Bangladesh Armed Forces Orchestra also performed on the occasion. Child artistes of the Bangladesh Shilpakala Academy later presented a cultural programme at the reception. Earlier in the day, President Mirza Fakhrul Islam Alamgir paid rich tributes to the martyrs of the Liberation War at the National Memorial in Savar, marking the occasion. While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
+              "en": "Florida couple charged after pet raccoon kills baby at nursery",
+              "bn": "",
+              "d_en": "Police say the raccoon will be euthanised and tested for rabies A couple in Florida has been charged after their pet raccoon killed a four-month-old baby at a nursery they ran at their home. Cynthia Roe, 43, and Robert Roe, 42, have both been charged with aggravated manslaughter of a child - a first-degree felony - and child neglect with great bodily harm or disfigurement. The Highlands County Sheriff's Office has alleged that Monday's attack occurred after the baby was \"left alone for an extended period of time\". It said the raccoon was \"free to roam\" the house where there were 13 children, all under the age of four, who were under the care of Cynthia Roe. The couple are due to appear in court on 22 December for a pretrial hearing. At a press conference on Tuesday, Highlands County Sheriff Paul Blackman said the force was alerted to the attack in Avon Park just before 11:30 local time (16:30 GMT) on Monday, when the baby girl was brought to the emergency room in a \"very serious condition\". She died several hours later, after being transferred to a major hospital in the state, Blackman said. He alleged that Cynthia Roe had bottle fed the baby and left them for between 30-40 minutes in a bedroom. Roe then returned to see the raccoon \"jump out the bassinet and onto the floor\". \"She could immediately tell that there was significant injuries to the child\", Blackman added. The sheriff's office said it had not been able to find a licence on file for the nursery. It said it was turning that part of the investigation over to the Department of Children and Families \"to determine if additional charges are appropriate\".",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-16T14:08:06Z",
+              "date": "2026-12-16",
+              "det": {
+                "upd": "2026-12-16T14:08:06Z",
+                "what": "Police say the raccoon will be euthanised and tested for rabies A couple in Florida has been charged after their pet raccoon killed a four-month-old baby at a nursery they ran at their home. Cynthia Roe, 43, and Robert Roe, 42, have both been charged with aggravated manslaughter of a child - a first-degree felony - and child neglect with great bodily harm or disfigurement. The Highlands County Sheriff's Office has alleged that Monday's attack occurred after the baby was \"left alone for an extended period of time\". It said the raccoon was \"free to roam\" the house where there were 13 children, all under the age of four, who were under the care of Cynthia Roe. The couple are due to appear in court on 22 December for a pretrial hearing. At a press conference on Tuesday, Highlands County Sheriff Paul Blackman said the force was alerted to the attack in Avon Park just before 11:30 local time (16:30 GMT) on Monday, when the baby girl was brought to the emergency room in a \"very serious condition\". She died several hours later, after being transferred to a major hospital in the state, Blackman said. He alleged that Cynthia Roe had bottle fed the baby and left them for between 30-40 minutes in a bedroom. Roe then returned to see the raccoon \"jump out the bassinet and onto the floor\". \"She could immediately tell that there was significant injuries to the child\", Blackman added. The sheriff's office said it had not been able to find a licence on file for the nursery. It said it was turning that part of the investigation over to the Department of Children and Families \"to determine if additional charges are appropriate\"."
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "source-language-only"
@@ -27835,7 +27955,7 @@
     {
       "date": "2026-12",
       "source": "researched-archive",
-      "updatedAt": "2026-12-16T14:01:33Z",
+      "updatedAt": "2026-12-16T14:15:56Z",
       "title_en": "December 2026 — Monthly Affairs",
       "title_bn": "মাসিক কারেন্ট অ্যাফেয়ার্স — ডিসেম্বর ২০২৬",
       "top": [
@@ -38669,6 +38789,78 @@
               "language": "bn",
               "publishedAt": "2026-12-16T13:54:47Z",
               "date": "2026-12-16"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1190994",
+              "en": "Original Bangla headline: অন্যায়-অত্যাচার অব্যাহত থাকলে মুক্তিযুদ্ধের চেতনা বাস্তবায়িত হবে না",
+              "bn": "অন্যায়-অত্যাচার অব্যাহত থাকলে মুক্তিযুদ্ধের চেতনা বাস্তবায়িত হবে না",
+              "d_en": "Original Bengali-source description: অতীতের জুলুম-অত্যাচার ও অন্যায়-অবিচারের সংস্কৃতি যেন আর ফিরে না আসে, সে জন্য মুক্তিযুদ্ধের চেতনায় সবাইকে ঐক্যবদ্ধ হওয়ার আহ্বান জানিয়েছেন ধর্মমন্ত্রী কাজী শাহ মোফাজ্জাল হোসাইন....",
+              "d_bn": "অতীতের জুলুম-অত্যাচার ও অন্যায়-অবিচারের সংস্কৃতি যেন আর ফিরে না আসে, সে জন্য মুক্তিযুদ্ধের চেতনায় সবাইকে ঐক্যবদ্ধ হওয়ার আহ্বান জানিয়েছেন ধর্মমন্ত্রী কাজী শাহ মোফাজ্জাল হোসাইন....",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-16T14:11:50Z",
+              "date": "2026-12-16"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1190992",
+              "en": "Original Bangla headline: বিজয় দিবসে বীরশ্রেষ্ঠ নূর মোহাম্মদকে শ্রদ্ধার সঙ্গে স্মরণ",
+              "bn": "বিজয় দিবসে বীরশ্রেষ্ঠ নূর মোহাম্মদকে শ্রদ্ধার সঙ্গে স্মরণ",
+              "d_en": "Original Bengali-source description: মহান বিজয় দিবস উপলক্ষে যথাযোগ্য মর্যাদায় বীরশ্রেষ্ঠ ল্যান্স নায়েক নূর মোহাম্মদ শেখের সমাধি সৌধে পুষ্পস্তবক অর্পণ ও গার্ড অব অনার দিয়েছে বিজিবি...",
+              "d_bn": "মহান বিজয় দিবস উপলক্ষে যথাযোগ্য মর্যাদায় বীরশ্রেষ্ঠ ল্যান্স নায়েক নূর মোহাম্মদ শেখের সমাধি সৌধে পুষ্পস্তবক অর্পণ ও গার্ড অব অনার দিয়েছে বিজিবি...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-16T14:02:31Z",
+              "date": "2026-12-16"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1190991",
+              "en": "Original Bangla headline: জুলাই জাদুঘরে ‘বিজয়ের কবিতা ও গান’",
+              "bn": "জুলাই জাদুঘরে ‘বিজয়ের কবিতা ও গান’",
+              "d_en": "Original Bengali-source description: মহান বিজয় দিবস উপলক্ষে জুলাই গণঅভ্যুত্থান স্মৃতি জাদুঘরের উদ্যোগে অনুষ্ঠিত হয়েছে বিশেষ সাংস্কৃতিক অনুষ্ঠান ‘বিজয়ের কবিতা ও গান’। এতে দেশের সমকালীন কবিরা...",
+              "d_bn": "মহান বিজয় দিবস উপলক্ষে জুলাই গণঅভ্যুত্থান স্মৃতি জাদুঘরের উদ্যোগে অনুষ্ঠিত হয়েছে বিশেষ সাংস্কৃতিক অনুষ্ঠান ‘বিজয়ের কবিতা ও গান’। এতে দেশের সমকালীন কবিরা...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-16T14:01:44Z",
+              "date": "2026-12-16"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/2rua0ywcud",
+              "en": "Original Bangla headline: শাহজালাল বিমানবন্দরের তৃতীয় টার্মিনাল উদ্বোধন",
+              "bn": "শাহজালাল বিমানবন্দরের তৃতীয় টার্মিনাল উদ্বোধন",
+              "d_en": "Original Bengali-source description: শাহজালাল বিমানবন্দরের তৃতীয় টার্মিনাল উদ্বোধন",
+              "d_bn": "শাহজালাল বিমানবন্দরের তৃতীয় টার্মিনাল উদ্বোধন",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-16T13:54:21Z",
+              "date": "2026-12-16"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/district/uwk9z5lv7u",
+              "en": "Original Bangla headline: কাঁঠালিয়া নদীর তীরে পতিত জমিতে ক্ষীরা চাষে কৃষকদের বাড়তি আয়",
+              "bn": "কাঁঠালিয়া নদীর তীরে পতিত জমিতে ক্ষীরা চাষে কৃষকদের বাড়তি আয়",
+              "d_en": "Original Bengali-source description: গত রোববার সকালে তিতাসের সাতানী ইউনিয়নের বৈদারকান্দি গ্রামের মাঠে গিয়ে দেখা যায়, নদীর তীরবর্তী বিস্তীর্ণ মাঠজুড়ে সবুজ ক্ষীরাখেত। গাছে গাছে ঝুলছে ক্ষীরা।",
+              "d_bn": "গত রোববার সকালে তিতাসের সাতানী ইউনিয়নের বৈদারকান্দি গ্রামের মাঠে গিয়ে দেখা যায়, নদীর তীরবর্তী বিস্তীর্ণ মাঠজুড়ে সবুজ ক্ষীরাখেত। গাছে গাছে ঝুলছে ক্ষীরা।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-16T13:53:44Z",
+              "date": "2026-12-16"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/education/fdr4esoa2u",
+              "en": "Original Bangla headline: সমান দুই রেখা, তবু একটা বড় দেখায়! মুলার–লায়ার দৃষ্টিভ্রম: চোখ বনাম স্কেল",
+              "bn": "সমান দুই রেখা, তবু একটা বড় দেখায়! মুলার–লায়ার দৃষ্টিভ্রম: চোখ বনাম স্কেল",
+              "d_en": "Original Bengali-source description: সমান দুই রেখা, তবু একটা বড় দেখায়! মুলার–লায়ার দৃষ্টিভ্রম: চোখ বনাম স্কেল",
+              "d_bn": "সমান দুই রেখা, তবু একটা বড় দেখায়! মুলার–লায়ার দৃষ্টিভ্রম: চোখ বনাম স্কেল",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-16T13:51:52Z",
+              "date": "2026-12-16"
             }
           ]
         },
@@ -44160,6 +44352,36 @@
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/campus/news/1190993",
+              "en": "Original Bangla headline: ‘আমার দৃষ্টিতে দেশের ৯৮ শতাংশ মানুষই মুক্তিযোদ্ধা’",
+              "bn": "‘আমার দৃষ্টিতে দেশের ৯৮ শতাংশ মানুষই মুক্তিযোদ্ধা’",
+              "d_en": "Original Bengali-source description: বাংলাদেশ উন্মুক্ত বিশ্ববিদ্যালয়ের সাবেক উপ-উপাচার্য বীর মুক্তিযোদ্ধা অধ্যাপক এম আব্দুর রাজ্জাক বলেছেন, আমার দৃষ্টিতে দেশের ৯৮ শতাংশ মানুষই মুক্তিযোদ্ধা...",
+              "d_bn": "বাংলাদেশ উন্মুক্ত বিশ্ববিদ্যালয়ের সাবেক উপ-উপাচার্য বীর মুক্তিযোদ্ধা অধ্যাপক এম আব্দুর রাজ্জাক বলেছেন, আমার দৃষ্টিতে দেশের ৯৮ শতাংশ মানুষই মুক্তিযোদ্ধা...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-16T14:10:14Z",
+              "date": "2026-12-16"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/videos/tbs-news-day/tbs-news-8-pm-16-december-2026-1635301",
+              "en": "TBS NEWS AT 8 PM, 16 December 2026",
+              "bn": "",
+              "d_en": "While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-16T14:00:00Z",
+              "date": "2026-12-16",
+              "det": {
+                "upd": "2026-12-16T14:00:00Z",
+                "what": "While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             }
           ]
         },
@@ -45983,6 +46205,24 @@
               "det": {
                 "upd": "2026-12-16T12:45:00Z",
                 "what": "President Mirza Fakhrul Islam Alamgir and his spouse Rahat Ara Begum hosted a reception at Bangabhaban today (16 December), marking the Great Victory Day 2026. The reception was held at the North Plaza of Bangabhaban at 3:30pm. Prime Minister Tarique Rahman and First Spouse Dr Zubaida Rahman attended the reception. The president, prime minister, first lady and first spouse jointly cut a cake to mark the 56th Victory Day of Bangladesh before exchanging greetings with the guests. Former Chief Adviser Dr Muhammad Yunus, Speaker Hafiz Uddin Ahmad Bir Bikram, Chief Justice Zubayer Rahman Chowdhury, valiant freedom fighter Bangabir Kader Siddique, family members of wounded freedom fighters and martyrs of the Liberation War, diplomats, cabinet members, lawmakers and senior military and civil officials attended the event. Earlier, the national anthem was played as the president and the prime minister arrived at the venue. The Bangladesh Armed Forces Orchestra also performed on the occasion. Child artistes of the Bangladesh Shilpakala Academy later presented a cultural programme at the reception. Earlier in the day, President Mirza Fakhrul Islam Alamgir paid rich tributes to the martyrs of the Liberation War at the National Memorial in Savar, marking the occasion. While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
+              "en": "Florida couple charged after pet raccoon kills baby at nursery",
+              "bn": "",
+              "d_en": "Police say the raccoon will be euthanised and tested for rabies A couple in Florida has been charged after their pet raccoon killed a four-month-old baby at a nursery they ran at their home. Cynthia Roe, 43, and Robert Roe, 42, have both been charged with aggravated manslaughter of a child - a first-degree felony - and child neglect with great bodily harm or disfigurement. The Highlands County Sheriff's Office has alleged that Monday's attack occurred after the baby was \"left alone for an extended period of time\". It said the raccoon was \"free to roam\" the house where there were 13 children, all under the age of four, who were under the care of Cynthia Roe. The couple are due to appear in court on 22 December for a pretrial hearing. At a press conference on Tuesday, Highlands County Sheriff Paul Blackman said the force was alerted to the attack in Avon Park just before 11:30 local time (16:30 GMT) on Monday, when the baby girl was brought to the emergency room in a \"very serious condition\". She died several hours later, after being transferred to a major hospital in the state, Blackman said. He alleged that Cynthia Roe had bottle fed the baby and left them for between 30-40 minutes in a bedroom. Roe then returned to see the raccoon \"jump out the bassinet and onto the floor\". \"She could immediately tell that there was significant injuries to the child\", Blackman added. The sheriff's office said it had not been able to find a licence on file for the nursery. It said it was turning that part of the investigation over to the Department of Children and Families \"to determine if additional charges are appropriate\".",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-16T14:08:06Z",
+              "date": "2026-12-16",
+              "det": {
+                "upd": "2026-12-16T14:08:06Z",
+                "what": "Police say the raccoon will be euthanised and tested for rabies A couple in Florida has been charged after their pet raccoon killed a four-month-old baby at a nursery they ran at their home. Cynthia Roe, 43, and Robert Roe, 42, have both been charged with aggravated manslaughter of a child - a first-degree felony - and child neglect with great bodily harm or disfigurement. The Highlands County Sheriff's Office has alleged that Monday's attack occurred after the baby was \"left alone for an extended period of time\". It said the raccoon was \"free to roam\" the house where there were 13 children, all under the age of four, who were under the care of Cynthia Roe. The couple are due to appear in court on 22 December for a pretrial hearing. At a press conference on Tuesday, Highlands County Sheriff Paul Blackman said the force was alerted to the attack in Avon Park just before 11:30 local time (16:30 GMT) on Monday, when the baby girl was brought to the emergency room in a \"very serious condition\". She died several hours later, after being transferred to a major hospital in the state, Blackman said. He alleged that Cynthia Roe had bottle fed the baby and left them for between 30-40 minutes in a bedroom. Roe then returned to see the raccoon \"jump out the bassinet and onto the floor\". \"She could immediately tell that there was significant injuries to the child\", Blackman added. The sheriff's office said it had not been able to find a licence on file for the nursery. It said it was turning that part of the investigation over to the Department of Children and Families \"to determine if additional charges are appropriate\"."
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "source-language-only"
@@ -50822,7 +51062,7 @@
     {
       "date": "2026",
       "source": "researched-archive",
-      "updatedAt": "2026-12-16T14:01:33Z",
+      "updatedAt": "2026-12-16T14:15:56Z",
       "title_en": "Yearly Current Affairs — 2026",
       "title_bn": "বার্ষিক কারেন্ট অ্যাফেয়ার্স — ২০২৬",
       "top": [
@@ -62104,6 +62344,78 @@
               "language": "bn",
               "publishedAt": "2026-12-16T13:54:47Z",
               "date": "2026-12-16"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1190994",
+              "en": "Original Bangla headline: অন্যায়-অত্যাচার অব্যাহত থাকলে মুক্তিযুদ্ধের চেতনা বাস্তবায়িত হবে না",
+              "bn": "অন্যায়-অত্যাচার অব্যাহত থাকলে মুক্তিযুদ্ধের চেতনা বাস্তবায়িত হবে না",
+              "d_en": "Original Bengali-source description: অতীতের জুলুম-অত্যাচার ও অন্যায়-অবিচারের সংস্কৃতি যেন আর ফিরে না আসে, সে জন্য মুক্তিযুদ্ধের চেতনায় সবাইকে ঐক্যবদ্ধ হওয়ার আহ্বান জানিয়েছেন ধর্মমন্ত্রী কাজী শাহ মোফাজ্জাল হোসাইন....",
+              "d_bn": "অতীতের জুলুম-অত্যাচার ও অন্যায়-অবিচারের সংস্কৃতি যেন আর ফিরে না আসে, সে জন্য মুক্তিযুদ্ধের চেতনায় সবাইকে ঐক্যবদ্ধ হওয়ার আহ্বান জানিয়েছেন ধর্মমন্ত্রী কাজী শাহ মোফাজ্জাল হোসাইন....",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-16T14:11:50Z",
+              "date": "2026-12-16"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1190992",
+              "en": "Original Bangla headline: বিজয় দিবসে বীরশ্রেষ্ঠ নূর মোহাম্মদকে শ্রদ্ধার সঙ্গে স্মরণ",
+              "bn": "বিজয় দিবসে বীরশ্রেষ্ঠ নূর মোহাম্মদকে শ্রদ্ধার সঙ্গে স্মরণ",
+              "d_en": "Original Bengali-source description: মহান বিজয় দিবস উপলক্ষে যথাযোগ্য মর্যাদায় বীরশ্রেষ্ঠ ল্যান্স নায়েক নূর মোহাম্মদ শেখের সমাধি সৌধে পুষ্পস্তবক অর্পণ ও গার্ড অব অনার দিয়েছে বিজিবি...",
+              "d_bn": "মহান বিজয় দিবস উপলক্ষে যথাযোগ্য মর্যাদায় বীরশ্রেষ্ঠ ল্যান্স নায়েক নূর মোহাম্মদ শেখের সমাধি সৌধে পুষ্পস্তবক অর্পণ ও গার্ড অব অনার দিয়েছে বিজিবি...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-16T14:02:31Z",
+              "date": "2026-12-16"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1190991",
+              "en": "Original Bangla headline: জুলাই জাদুঘরে ‘বিজয়ের কবিতা ও গান’",
+              "bn": "জুলাই জাদুঘরে ‘বিজয়ের কবিতা ও গান’",
+              "d_en": "Original Bengali-source description: মহান বিজয় দিবস উপলক্ষে জুলাই গণঅভ্যুত্থান স্মৃতি জাদুঘরের উদ্যোগে অনুষ্ঠিত হয়েছে বিশেষ সাংস্কৃতিক অনুষ্ঠান ‘বিজয়ের কবিতা ও গান’। এতে দেশের সমকালীন কবিরা...",
+              "d_bn": "মহান বিজয় দিবস উপলক্ষে জুলাই গণঅভ্যুত্থান স্মৃতি জাদুঘরের উদ্যোগে অনুষ্ঠিত হয়েছে বিশেষ সাংস্কৃতিক অনুষ্ঠান ‘বিজয়ের কবিতা ও গান’। এতে দেশের সমকালীন কবিরা...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-16T14:01:44Z",
+              "date": "2026-12-16"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/2rua0ywcud",
+              "en": "Original Bangla headline: শাহজালাল বিমানবন্দরের তৃতীয় টার্মিনাল উদ্বোধন",
+              "bn": "শাহজালাল বিমানবন্দরের তৃতীয় টার্মিনাল উদ্বোধন",
+              "d_en": "Original Bengali-source description: শাহজালাল বিমানবন্দরের তৃতীয় টার্মিনাল উদ্বোধন",
+              "d_bn": "শাহজালাল বিমানবন্দরের তৃতীয় টার্মিনাল উদ্বোধন",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-16T13:54:21Z",
+              "date": "2026-12-16"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/district/uwk9z5lv7u",
+              "en": "Original Bangla headline: কাঁঠালিয়া নদীর তীরে পতিত জমিতে ক্ষীরা চাষে কৃষকদের বাড়তি আয়",
+              "bn": "কাঁঠালিয়া নদীর তীরে পতিত জমিতে ক্ষীরা চাষে কৃষকদের বাড়তি আয়",
+              "d_en": "Original Bengali-source description: গত রোববার সকালে তিতাসের সাতানী ইউনিয়নের বৈদারকান্দি গ্রামের মাঠে গিয়ে দেখা যায়, নদীর তীরবর্তী বিস্তীর্ণ মাঠজুড়ে সবুজ ক্ষীরাখেত। গাছে গাছে ঝুলছে ক্ষীরা।",
+              "d_bn": "গত রোববার সকালে তিতাসের সাতানী ইউনিয়নের বৈদারকান্দি গ্রামের মাঠে গিয়ে দেখা যায়, নদীর তীরবর্তী বিস্তীর্ণ মাঠজুড়ে সবুজ ক্ষীরাখেত। গাছে গাছে ঝুলছে ক্ষীরা।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-16T13:53:44Z",
+              "date": "2026-12-16"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/education/fdr4esoa2u",
+              "en": "Original Bangla headline: সমান দুই রেখা, তবু একটা বড় দেখায়! মুলার–লায়ার দৃষ্টিভ্রম: চোখ বনাম স্কেল",
+              "bn": "সমান দুই রেখা, তবু একটা বড় দেখায়! মুলার–লায়ার দৃষ্টিভ্রম: চোখ বনাম স্কেল",
+              "d_en": "Original Bengali-source description: সমান দুই রেখা, তবু একটা বড় দেখায়! মুলার–লায়ার দৃষ্টিভ্রম: চোখ বনাম স্কেল",
+              "d_bn": "সমান দুই রেখা, তবু একটা বড় দেখায়! মুলার–লায়ার দৃষ্টিভ্রম: চোখ বনাম স্কেল",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-16T13:51:52Z",
+              "date": "2026-12-16"
             }
           ]
         },
@@ -68171,6 +68483,36 @@
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/campus/news/1190993",
+              "en": "Original Bangla headline: ‘আমার দৃষ্টিতে দেশের ৯৮ শতাংশ মানুষই মুক্তিযোদ্ধা’",
+              "bn": "‘আমার দৃষ্টিতে দেশের ৯৮ শতাংশ মানুষই মুক্তিযোদ্ধা’",
+              "d_en": "Original Bengali-source description: বাংলাদেশ উন্মুক্ত বিশ্ববিদ্যালয়ের সাবেক উপ-উপাচার্য বীর মুক্তিযোদ্ধা অধ্যাপক এম আব্দুর রাজ্জাক বলেছেন, আমার দৃষ্টিতে দেশের ৯৮ শতাংশ মানুষই মুক্তিযোদ্ধা...",
+              "d_bn": "বাংলাদেশ উন্মুক্ত বিশ্ববিদ্যালয়ের সাবেক উপ-উপাচার্য বীর মুক্তিযোদ্ধা অধ্যাপক এম আব্দুর রাজ্জাক বলেছেন, আমার দৃষ্টিতে দেশের ৯৮ শতাংশ মানুষই মুক্তিযোদ্ধা...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-16T14:10:14Z",
+              "date": "2026-12-16"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/videos/tbs-news-day/tbs-news-8-pm-16-december-2026-1635301",
+              "en": "TBS NEWS AT 8 PM, 16 December 2026",
+              "bn": "",
+              "d_en": "While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-16T14:00:00Z",
+              "date": "2026-12-16",
+              "det": {
+                "upd": "2026-12-16T14:00:00Z",
+                "what": "While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             }
           ]
         },
@@ -73117,6 +73459,24 @@
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "source-language-only"
+            },
+            {
+              "src": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
+              "en": "Florida couple charged after pet raccoon kills baby at nursery",
+              "bn": "",
+              "d_en": "Police say the raccoon will be euthanised and tested for rabies A couple in Florida has been charged after their pet raccoon killed a four-month-old baby at a nursery they ran at their home. Cynthia Roe, 43, and Robert Roe, 42, have both been charged with aggravated manslaughter of a child - a first-degree felony - and child neglect with great bodily harm or disfigurement. The Highlands County Sheriff's Office has alleged that Monday's attack occurred after the baby was \"left alone for an extended period of time\". It said the raccoon was \"free to roam\" the house where there were 13 children, all under the age of four, who were under the care of Cynthia Roe. The couple are due to appear in court on 22 December for a pretrial hearing. At a press conference on Tuesday, Highlands County Sheriff Paul Blackman said the force was alerted to the attack in Avon Park just before 11:30 local time (16:30 GMT) on Monday, when the baby girl was brought to the emergency room in a \"very serious condition\". She died several hours later, after being transferred to a major hospital in the state, Blackman said. He alleged that Cynthia Roe had bottle fed the baby and left them for between 30-40 minutes in a bedroom. Roe then returned to see the raccoon \"jump out the bassinet and onto the floor\". \"She could immediately tell that there was significant injuries to the child\", Blackman added. The sheriff's office said it had not been able to find a licence on file for the nursery. It said it was turning that part of the investigation over to the Department of Children and Families \"to determine if additional charges are appropriate\".",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-16T14:08:06Z",
+              "date": "2026-12-16",
+              "det": {
+                "upd": "2026-12-16T14:08:06Z",
+                "what": "Police say the raccoon will be euthanised and tested for rabies A couple in Florida has been charged after their pet raccoon killed a four-month-old baby at a nursery they ran at their home. Cynthia Roe, 43, and Robert Roe, 42, have both been charged with aggravated manslaughter of a child - a first-degree felony - and child neglect with great bodily harm or disfigurement. The Highlands County Sheriff's Office has alleged that Monday's attack occurred after the baby was \"left alone for an extended period of time\". It said the raccoon was \"free to roam\" the house where there were 13 children, all under the age of four, who were under the care of Cynthia Roe. The couple are due to appear in court on 22 December for a pretrial hearing. At a press conference on Tuesday, Highlands County Sheriff Paul Blackman said the force was alerted to the attack in Avon Park just before 11:30 local time (16:30 GMT) on Monday, when the baby girl was brought to the emergency room in a \"very serious condition\". She died several hours later, after being transferred to a major hospital in the state, Blackman said. He alleged that Cynthia Roe had bottle fed the baby and left them for between 30-40 minutes in a bedroom. Roe then returned to see the raccoon \"jump out the bassinet and onto the floor\". \"She could immediately tell that there was significant injuries to the child\", Blackman added. The sheriff's office said it had not been able to find a licence on file for the nursery. It said it was turning that part of the investigation over to the Department of Children and Families \"to determine if additional charges are appropriate\"."
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             }
           ]
         },
@@ -75374,7 +75734,7 @@
   "digest": [
     {
       "date": "2026-12-16",
-      "updatedAt": "2026-12-16T14:01:33Z",
+      "updatedAt": "2026-12-16T14:15:56Z",
       "topics": [
         {
           "cat": "bd",
@@ -79708,6 +80068,105 @@
           "url": "https://www.tbsnews.net/thoughts/china-shock-20-global-industrial-transformation-and-its-implications-bangladesh-1635326",
           "date": "2026-12-16",
           "publishedAt": "2026-12-16T13:45:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: অন্যায়-অত্যাচার অব্যাহত থাকলে মুক্তিযুদ্ধের চেতনা বাস্তবায়িত হবে না",
+          "title_bn": "অন্যায়-অত্যাচার অব্যাহত থাকলে মুক্তিযুদ্ধের চেতনা বাস্তবায়িত হবে না",
+          "sum_bn": "অতীতের জুলুম-অত্যাচার ও অন্যায়-অবিচারের সংস্কৃতি যেন আর ফিরে না আসে, সে জন্য মুক্তিযুদ্ধের চেতনায় সবাইকে ঐক্যবদ্ধ হওয়ার আহ্বান জানিয়েছেন ধর্মমন্ত্রী কাজী শাহ মোফাজ্জাল হোসাইন....",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1190994",
+          "date": "2026-12-16",
+          "publishedAt": "2026-12-16T14:11:50Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "intl",
+          "title_en": "Original Bangla headline: ‘আমার দৃষ্টিতে দেশের ৯৮ শতাংশ মানুষই মুক্তিযোদ্ধা’",
+          "title_bn": "‘আমার দৃষ্টিতে দেশের ৯৮ শতাংশ মানুষই মুক্তিযোদ্ধা’",
+          "sum_bn": "বাংলাদেশ উন্মুক্ত বিশ্ববিদ্যালয়ের সাবেক উপ-উপাচার্য বীর মুক্তিযোদ্ধা অধ্যাপক এম আব্দুর রাজ্জাক বলেছেন, আমার দৃষ্টিতে দেশের ৯৮ শতাংশ মানুষই মুক্তিযোদ্ধা...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/campus/news/1190993",
+          "date": "2026-12-16",
+          "publishedAt": "2026-12-16T14:10:14Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "pol",
+          "title_en": "Florida couple charged after pet raccoon kills baby at nursery",
+          "title_bn": "",
+          "sum_bn": "",
+          "src": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-16",
+          "publishedAt": "2026-12-16T14:08:06Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: বিজয় দিবসে বীরশ্রেষ্ঠ নূর মোহাম্মদকে শ্রদ্ধার সঙ্গে স্মরণ",
+          "title_bn": "বিজয় দিবসে বীরশ্রেষ্ঠ নূর মোহাম্মদকে শ্রদ্ধার সঙ্গে স্মরণ",
+          "sum_bn": "মহান বিজয় দিবস উপলক্ষে যথাযোগ্য মর্যাদায় বীরশ্রেষ্ঠ ল্যান্স নায়েক নূর মোহাম্মদ শেখের সমাধি সৌধে পুষ্পস্তবক অর্পণ ও গার্ড অব অনার দিয়েছে বিজিবি...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1190992",
+          "date": "2026-12-16",
+          "publishedAt": "2026-12-16T14:02:31Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: জুলাই জাদুঘরে ‘বিজয়ের কবিতা ও গান’",
+          "title_bn": "জুলাই জাদুঘরে ‘বিজয়ের কবিতা ও গান’",
+          "sum_bn": "মহান বিজয় দিবস উপলক্ষে জুলাই গণঅভ্যুত্থান স্মৃতি জাদুঘরের উদ্যোগে অনুষ্ঠিত হয়েছে বিশেষ সাংস্কৃতিক অনুষ্ঠান ‘বিজয়ের কবিতা ও গান’। এতে দেশের সমকালীন কবিরা...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1190991",
+          "date": "2026-12-16",
+          "publishedAt": "2026-12-16T14:01:44Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "intl",
+          "title_en": "TBS NEWS AT 8 PM, 16 December 2026",
+          "title_bn": "",
+          "sum_bn": "",
+          "src": "The Business Standard",
+          "url": "https://www.tbsnews.net/videos/tbs-news-day/tbs-news-8-pm-16-december-2026-1635301",
+          "date": "2026-12-16",
+          "publishedAt": "2026-12-16T14:00:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: শাহজালাল বিমানবন্দরের তৃতীয় টার্মিনাল উদ্বোধন",
+          "title_bn": "শাহজালাল বিমানবন্দরের তৃতীয় টার্মিনাল উদ্বোধন",
+          "sum_bn": "শাহজালাল বিমানবন্দরের তৃতীয় টার্মিনাল উদ্বোধন",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/bangladesh/2rua0ywcud",
+          "date": "2026-12-16",
+          "publishedAt": "2026-12-16T13:54:21Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: কাঁঠালিয়া নদীর তীরে পতিত জমিতে ক্ষীরা চাষে কৃষকদের বাড়তি আয়",
+          "title_bn": "কাঁঠালিয়া নদীর তীরে পতিত জমিতে ক্ষীরা চাষে কৃষকদের বাড়তি আয়",
+          "sum_bn": "গত রোববার সকালে তিতাসের সাতানী ইউনিয়নের বৈদারকান্দি গ্রামের মাঠে গিয়ে দেখা যায়, নদীর তীরবর্তী বিস্তীর্ণ মাঠজুড়ে সবুজ ক্ষীরাখেত। গাছে গাছে ঝুলছে ক্ষীরা।",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/bangladesh/district/uwk9z5lv7u",
+          "date": "2026-12-16",
+          "publishedAt": "2026-12-16T13:53:44Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: সমান দুই রেখা, তবু একটা বড় দেখায়! মুলার–লায়ার দৃষ্টিভ্রম: চোখ বনাম স্কেল",
+          "title_bn": "সমান দুই রেখা, তবু একটা বড় দেখায়! মুলার–লায়ার দৃষ্টিভ্রম: চোখ বনাম স্কেল",
+          "sum_bn": "সমান দুই রেখা, তবু একটা বড় দেখায়! মুলার–লায়ার দৃষ্টিভ্রম: চোখ বনাম স্কেল",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/education/fdr4esoa2u",
+          "date": "2026-12-16",
+          "publishedAt": "2026-12-16T13:51:52Z",
           "feed": "rss"
         }
       ],
@@ -98823,7 +99282,7 @@
     ]
   },
   "collectorStatus": {
-    "checkedAt": "2026-12-16T14:03:40Z",
+    "checkedAt": "2026-12-16T14:19:38Z",
     "intervalMinutes": 15,
     "status": "warning",
     "feeds": [
@@ -98831,14 +99290,14 @@
         "source": "The Daily Star",
         "status": "warning",
         "items": 0,
-        "seconds": 0.8,
+        "seconds": 3.0,
         "message": "Feed responded, but no recent items could be parsed."
       },
       {
         "source": "bdnews24",
         "status": "ok",
         "items": 20,
-        "seconds": 0.2
+        "seconds": 0.3
       },
       {
         "source": "The Business Standard",
@@ -98849,14 +99308,14 @@
       {
         "source": "Prothom Alo",
         "status": "ok",
-        "items": 73,
-        "seconds": 0.1
+        "items": 70,
+        "seconds": 0.2
       },
       {
         "source": "Jago News 24",
         "status": "ok",
         "items": 80,
-        "seconds": 0.4
+        "seconds": 1.1
       },
       {
         "source": "Dhaka Tribune",
@@ -98869,13 +99328,13 @@
         "source": "BBC World",
         "status": "ok",
         "items": 29,
-        "seconds": 0.1
+        "seconds": 0.2
       },
       {
         "source": "UN News",
         "status": "ok",
         "items": 14,
-        "seconds": 0.1
+        "seconds": 0.8
       }
     ],
     "feedSuccess": 6,
@@ -98884,10 +99343,10 @@
       "source": "Teletalk official live jobs list",
       "status": "ok",
       "activeJobs": 43,
-      "checkedAt": "2026-12-16T14:03:40Z"
+      "checkedAt": "2026-12-16T14:19:38Z"
     },
-    "newRssStories": 3,
-    "existingStoriesEnriched": 1,
+    "newRssStories": 9,
+    "existingStoriesEnriched": 0,
     "archiveHeadlinesAdded": 0,
     "jobsChanged": false,
     "result": "published"
