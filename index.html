@@ -121,10 +121,12 @@ window.StaticDB={
       var response=await fetch('data/store.json?ts='+Date.now(),{cache:'no-store'});
       if(!response.ok)throw new Error('Shared data file could not be loaded: '+response.status);
       raw=await response.json();
+      try{var caResponse=await fetch('data/current_affairs.json?ts='+Date.now(),{cache:'no-store'});if(caResponse.ok)raw.currentAffairs=await caResponse.json();}catch(caError){raw.currentAffairs=raw.currentAffairs||[];}
     }catch(networkError){
       var embedded=document.getElementById('ca-offline-data');
       if(!embedded)throw networkError;
       raw=JSON.parse(embedded.textContent);
+      raw.currentAffairs=raw.currentAffairs||[];
       offlineFallback=true;
     }
     var overlay=getStaticOverlay(),data={};
