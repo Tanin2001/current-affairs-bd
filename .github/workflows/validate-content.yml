@@ -5,6 +5,8 @@ on:
     branches: [main]
     paths:
       - "data/store.json"
+      - "data/current_affairs.json"
+      - "scripts/validate_current_affairs.py"
       - "data/archive.json"
       - "archive.html"
       - "scripts/update_archive.py"
@@ -38,6 +40,8 @@ jobs:
           node-version: 20
       - name: Validate data and app
         run: node scripts/validate-store.mjs
+      - name: Validate curated Current Affairs and linked MCQs
+        run: python scripts/validate_current_affairs.py
       - name: Validate live collector and archive updater Python syntax
         run: python -m py_compile scripts/live_collector.py scripts/update_archive.py
       - name: Validate archive JSON
