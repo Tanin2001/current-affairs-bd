@@ -1,89 +1,5 @@
 [
   {
-    "id": "2026-12-15-g20-miami",
-    "date": "2026-12-15",
-    "eventDate": "১৪–১৫ ডিসেম্বর ২০২৬",
-    "category_bn": "আন্তর্জাতিক বিষয়াবলি",
-    "category_en": "International Affairs",
-    "title_bn": "২০২৬ সালের G20 শীর্ষ সম্মেলন অনুষ্ঠিত হয় যুক্তরাষ্ট্রের মায়ামিতে — ১৪–১৫ ডিসেম্বর ২০২৬।",
-    "title_en": "The 2026 G20 Leaders’ Summit was held in Miami, United States, on 14–15 December 2026.",
-    "place_bn": "মায়ামি, যুক্তরাষ্ট্র",
-    "details_bn": "G20-এর ২০২৬ সালের শীর্ষ সম্মেলন যুক্তরাষ্ট্রের আয়োজনে ১৪ ও ১৫ ডিসেম্বর মায়ামিতে অনুষ্ঠিত হয়। সম্মেলনে বৈশ্বিক অর্থনৈতিক প্রবৃদ্ধি, উদ্ভাবন, জ্বালানি এবং কর্মসংস্থানসহ গুরুত্বপূর্ণ অর্থনৈতিক বিষয় আলোচনা করা হয়। সম্মেলন শেষে ‘ডোরাল ঘোষণা’ (Doral Declaration) গৃহীত হয়। ইউরোপীয় কাউন্সিলের তথ্য অনুযায়ী, ২০২৫ সালের আগের সম্মেলনটি দক্ষিণ আফ্রিকার জোহানেসবার্গে অনুষ্ঠিত হয়েছিল।",
-    "details_en": "The US-hosted 2026 G20 Leaders’ Summit took place in Miami on 14–15 December. Leaders discussed growth, innovation and energy, among other priorities. The summit concluded with the adoption of the Doral Declaration. The previous summit was hosted by South Africa in Johannesburg in 2025.",
-    "why_bn": "G20-এর আয়োজক দেশ, সম্মেলনের স্থান-তারিখ, ঘোষণাপত্র এবং পূর্ববর্তী/পরবর্তী সভাপতিত্ব আন্তর্জাতিক বিষয়াবলির গুরুত্বপূর্ণ পরীক্ষার তথ্য।",
-    "source_url": "https://www.consilium.europa.eu/en/meetings/international-summit/2026/12/14-15/",
-    "facts": [
-      {
-        "label_bn": "আয়োজক দেশ",
-        "value_bn": "যুক্তরাষ্ট্র"
-      },
-      {
-        "label_bn": "সম্মেলনের স্থান",
-        "value_bn": "মায়ামি"
-      },
-      {
-        "label_bn": "তারিখ",
-        "value_bn": "১৪–১৫ ডিসেম্বর ২০২৬"
-      },
-      {
-        "label_bn": "গৃহীত ঘোষণা",
-        "value_bn": "ডোরাল ঘোষণা (Doral Declaration)"
-      },
-      {
-        "label_bn": "২০২৫ সালের আয়োজক",
-        "value_bn": "দক্ষিণ আফ্রিকা; স্থান—জোহানেসবার্গ"
-      }
-    ],
-    "mcqs": [
-      {
-        "q_en": "Where was the 2026 G20 Leaders’ Summit held?",
-        "q_bn": "২০২৬ সালের G20 শীর্ষ সম্মেলন কোথায় অনুষ্ঠিত হয়?",
-        "opts_en": [
-          "Miami, United States",
-          "Johannesburg, South Africa",
-          "London, United Kingdom",
-          "Riyadh, Saudi Arabia"
-        ],
-        "opts_bn": [
-          "মায়ামি, যুক্তরাষ্ট্র",
-          "জোহানেসবার্গ, দক্ষিণ আফ্রিকা",
-          "লন্ডন, যুক্তরাজ্য",
-          "রিয়াদ, সৌদি আরব"
-        ],
-        "ans": 0,
-        "exp_en": "The United States hosted the 2026 summit in Miami on 14–15 December.",
-        "exp_bn": "যুক্তরাষ্ট্র ১৪–১৫ ডিসেম্বর ২০২৬ মায়ামিতে সম্মেলনটির আয়োজন করে।",
-        "cat": "intl",
-        "src": "European Council",
-        "date": "2026-12-15",
-        "url": "https://www.consilium.europa.eu/en/meetings/international-summit/2026/12/14-15/"
-      },
-      {
-        "q_en": "What declaration was adopted at the 2026 G20 Summit?",
-        "q_bn": "২০২৬ সালের G20 সম্মেলনে কোন ঘোষণাপত্র গৃহীত হয়?",
-        "opts_en": [
-          "Doral Declaration",
-          "Johannesburg Declaration",
-          "Miami Climate Charter",
-          "Washington Consensus"
-        ],
-        "opts_bn": [
-          "ডোরাল ঘোষণা",
-          "জোহানেসবার্গ ঘোষণা",
-          "মায়ামি জলবায়ু সনদ",
-          "ওয়াশিংটন ঐকমত্য"
-        ],
-        "ans": 0,
-        "exp_en": "The summit concluded with the adoption of the Doral Declaration.",
-        "exp_bn": "সম্মেলন শেষে ডোরাল ঘোষণা গৃহীত হয়।",
-        "cat": "intl",
-        "src": "European Council",
-        "date": "2026-12-15",
-        "url": "https://www.consilium.europa.eu/en/meetings/international-summit/2026/12/14-15/"
-      }
-    ]
-  },
-  {
     "id": "2026-12-15-bangladesh-eu-fta-exploratory",
     "date": "2026-12-16",
     "eventDate": "১৫–১৭ ডিসেম্বর ২০২৬",
@@ -172,6 +88,90 @@
     ]
   },
   {
+    "id": "2026-12-15-g20-miami",
+    "date": "2026-12-15",
+    "eventDate": "১৪–১৫ ডিসেম্বর ২০২৬",
+    "category_bn": "আন্তর্জাতিক বিষয়াবলি",
+    "category_en": "International Affairs",
+    "title_bn": "২০২৬ সালের G20 শীর্ষ সম্মেলন অনুষ্ঠিত হয় যুক্তরাষ্ট্রের মায়ামিতে — ১৪–১৫ ডিসেম্বর ২০২৬।",
+    "title_en": "The 2026 G20 Leaders’ Summit was held in Miami, United States, on 14–15 December 2026.",
+    "place_bn": "মায়ামি, যুক্তরাষ্ট্র",
+    "details_bn": "G20-এর ২০২৬ সালের শীর্ষ সম্মেলন যুক্তরাষ্ট্রের আয়োজনে ১৪ ও ১৫ ডিসেম্বর মায়ামিতে অনুষ্ঠিত হয়। সম্মেলনে বৈশ্বিক অর্থনৈতিক প্রবৃদ্ধি, উদ্ভাবন, জ্বালানি এবং কর্মসংস্থানসহ গুরুত্বপূর্ণ অর্থনৈতিক বিষয় আলোচনা করা হয়। সম্মেলন শেষে ‘ডোরাল ঘোষণা’ (Doral Declaration) গৃহীত হয়। ইউরোপীয় কাউন্সিলের তথ্য অনুযায়ী, ২০২৫ সালের আগের সম্মেলনটি দক্ষিণ আফ্রিকার জোহানেসবার্গে অনুষ্ঠিত হয়েছিল।",
+    "details_en": "The US-hosted 2026 G20 Leaders’ Summit took place in Miami on 14–15 December. Leaders discussed growth, innovation and energy, among other priorities. The summit concluded with the adoption of the Doral Declaration. The previous summit was hosted by South Africa in Johannesburg in 2025.",
+    "why_bn": "G20-এর আয়োজক দেশ, সম্মেলনের স্থান-তারিখ, ঘোষণাপত্র এবং পূর্ববর্তী/পরবর্তী সভাপতিত্ব আন্তর্জাতিক বিষয়াবলির গুরুত্বপূর্ণ পরীক্ষার তথ্য।",
+    "source_url": "https://www.consilium.europa.eu/en/meetings/international-summit/2026/12/14-15/",
+    "facts": [
+      {
+        "label_bn": "আয়োজক দেশ",
+        "value_bn": "যুক্তরাষ্ট্র"
+      },
+      {
+        "label_bn": "সম্মেলনের স্থান",
+        "value_bn": "মায়ামি"
+      },
+      {
+        "label_bn": "তারিখ",
+        "value_bn": "১৪–১৫ ডিসেম্বর ২০২৬"
+      },
+      {
+        "label_bn": "গৃহীত ঘোষণা",
+        "value_bn": "ডোরাল ঘোষণা (Doral Declaration)"
+      },
+      {
+        "label_bn": "২০২৫ সালের আয়োজক",
+        "value_bn": "দক্ষিণ আফ্রিকা; স্থান—জোহানেসবার্গ"
+      }
+    ],
+    "mcqs": [
+      {
+        "q_en": "Where was the 2026 G20 Leaders’ Summit held?",
+        "q_bn": "২০২৬ সালের G20 শীর্ষ সম্মেলন কোথায় অনুষ্ঠিত হয়?",
+        "opts_en": [
+          "Miami, United States",
+          "Johannesburg, South Africa",
+          "London, United Kingdom",
+          "Riyadh, Saudi Arabia"
+        ],
+        "opts_bn": [
+          "মায়ামি, যুক্তরাষ্ট্র",
+          "জোহানেসবার্গ, দক্ষিণ আফ্রিকা",
+          "লন্ডন, যুক্তরাজ্য",
+          "রিয়াদ, সৌদি আরব"
+        ],
+        "ans": 0,
+        "exp_en": "The United States hosted the 2026 summit in Miami on 14–15 December.",
+        "exp_bn": "যুক্তরাষ্ট্র ১৪–১৫ ডিসেম্বর ২০২৬ মায়ামিতে সম্মেলনটির আয়োজন করে।",
+        "cat": "intl",
+        "src": "European Council",
+        "date": "2026-12-15",
+        "url": "https://www.consilium.europa.eu/en/meetings/international-summit/2026/12/14-15/"
+      },
+      {
+        "q_en": "What declaration was adopted at the 2026 G20 Summit?",
+        "q_bn": "২০২৬ সালের G20 সম্মেলনে কোন ঘোষণাপত্র গৃহীত হয়?",
+        "opts_en": [
+          "Doral Declaration",
+          "Johannesburg Declaration",
+          "Miami Climate Charter",
+          "Washington Consensus"
+        ],
+        "opts_bn": [
+          "ডোরাল ঘোষণা",
+          "জোহানেসবার্গ ঘোষণা",
+          "মায়ামি জলবায়ু সনদ",
+          "ওয়াশিংটন ঐকমত্য"
+        ],
+        "ans": 0,
+        "exp_en": "The summit concluded with the adoption of the Doral Declaration.",
+        "exp_bn": "সম্মেলন শেষে ডোরাল ঘোষণা গৃহীত হয়।",
+        "cat": "intl",
+        "src": "European Council",
+        "date": "2026-12-15",
+        "url": "https://www.consilium.europa.eu/en/meetings/international-summit/2026/12/14-15/"
+      }
+    ]
+  },
+  {
     "id": "2026-12-14-bangladesh-maldives-trade",
     "date": "2026-12-14",
     "eventDate": "১৪ ডিসেম্বর ২০২৬",
@@ -252,6 +252,596 @@
         "src": "Maldives President’s Office",
         "date": "2026-12-14",
         "url": "https://presidency.gov.mv/Press/Article/37909"
+      }
+    ]
+  },
+  {
+    "id": "2025-11-10-cop30-belem",
+    "date": "2025-11-10",
+    "eventDate": "১০–২১ নভেম্বর ২০২৫",
+    "category_bn": "আন্তর্জাতিক বিষয়াবলি",
+    "category_en": "International Affairs",
+    "title_bn": "জাতিসংঘ জলবায়ু সম্মেলন COP30 ব্রাজিলের বেলেমে অনুষ্ঠিত — ১০–২১ নভেম্বর ২০২৫।",
+    "title_en": "The UN Climate Change Conference COP30 took place in Belém, Brazil, from 10 to 21 November 2025.",
+    "place_bn": "বেলেম, ব্রাজিল",
+    "details_bn": "জাতিসংঘ জলবায়ু পরিবর্তন কাঠামো সনদের (UNFCCC) ৩০তম Conference of the Parties বা COP30 ১০–২১ নভেম্বর ২০২৫ ব্রাজিলের বেলেম শহরে অনুষ্ঠিত হয়। COP হলো জলবায়ু পরিবর্তন মোকাবিলায় প্রায় সব দেশের অংশগ্রহণে অনুষ্ঠিত বহুপাক্ষিক সিদ্ধান্ত গ্রহণের প্রধান বার্ষিক ফোরাম। ২০২৫ সালের সম্মেলনের আয়োজক দেশ ছিল ব্রাজিল।",
+    "details_en": "The 30th Conference of the Parties to the UN Framework Convention on Climate Change (UNFCCC), known as COP30, took place in Belém, Brazil, from 10–21 November 2025. The COP is the principal annual multilateral decision-making forum for climate action, bringing together nearly every country.",
+    "why_bn": "COP-এর পূর্ণরূপ, ৩০তম সম্মেলন, আয়োজক দেশ, শহর ও তারিখ পরিবেশ ও আন্তর্জাতিক সংস্থাবিষয়ক পরীক্ষার জন্য গুরুত্বপূর্ণ।",
+    "source_name": "UNFCCC",
+    "source_url": "https://unfccc.int/cop30/about-cop30",
+    "publicationDate": "2025-11-10",
+    "facts": [
+      {
+        "label_bn": "সম্মেলন",
+        "value_bn": "COP30"
+      },
+      {
+        "label_bn": "পূর্ণরূপ",
+        "value_bn": "30th Conference of the Parties to the UNFCCC"
+      },
+      {
+        "label_bn": "স্থান",
+        "value_bn": "বেলেম, ব্রাজিল"
+      },
+      {
+        "label_bn": "তারিখ",
+        "value_bn": "১০–২১ নভেম্বর ২০২৫"
+      }
+    ],
+    "mcqs": [
+      {
+        "q_en": "Which city hosted COP30 in 2025?",
+        "q_bn": "২০২৫ সালে COP30 কোন শহরে অনুষ্ঠিত হয়?",
+        "opts_en": [
+          "Belém",
+          "Baku",
+          "Dubai",
+          "Glasgow"
+        ],
+        "opts_bn": [
+          "বেলেম",
+          "বাকু",
+          "দুবাই",
+          "গ্লাসগো"
+        ],
+        "ans": 0,
+        "exp_en": "UNFCCC identifies Belém, Brazil, as the host city for COP30.",
+        "exp_bn": "UNFCCC-এর তথ্য অনুযায়ী COP30-এর আয়োজক শহর ছিল ব্রাজিলের বেলেম।",
+        "cat": "intl",
+        "src": "UNFCCC",
+        "date": "2025-11-10",
+        "url": "https://unfccc.int/cop30/about-cop30"
+      }
+    ]
+  },
+  {
+    "id": "2025-10-17-bd-july-national-charter",
+    "date": "2025-10-17",
+    "eventDate": "১৭ অক্টোবর ২০২৫",
+    "category_bn": "বাংলাদেশ বিষয়াবলি",
+    "category_en": "Bangladesh Affairs",
+    "title_bn": "জুলাই জাতীয় সনদ ২০২৫-এ ২২টি রাজনৈতিক দল স্বাক্ষর করে — ১৭ অক্টোবর ২০২৫।",
+    "title_en": "Twenty-two political parties signed the July National Charter 2025 on 17 October 2025.",
+    "place_bn": "ঢাকা, বাংলাদেশ",
+    "details_bn": "১৭ অক্টোবর ২০২৫ জাতীয় সংসদ ভবনে ২২টি রাজনৈতিক দল ‘জুলাই জাতীয় সনদ ২০২৫’-এ স্বাক্ষর করে। সনদে রাষ্ট্রীয় ও সাংবিধানিক সংস্কারের প্রস্তাব অন্তর্ভুক্ত ছিল; আলোচিত প্রস্তাবের মধ্যে দ্বিকক্ষবিশিষ্ট সংসদ এবং প্রধানমন্ত্রীর মেয়াদসীমার বিষয় ছিল। এগুলোকে স্বাক্ষরের দিন গৃহীত রাজনৈতিক সংস্কার-প্রস্তাব হিসেবে বুঝতে হবে, বাস্তবায়িত আইন হিসেবে নয়।",
+    "details_en": "On 17 October 2025, 22 political parties signed the July National Charter 2025 at the Jatiya Sangsad Bhaban. It proposed wide-ranging state and constitutional reforms, including a bicameral parliament and limits on the prime minister’s tenure. These were proposals in the signed charter, not automatically enacted law.",
+    "why_bn": "সনদের নাম, স্বাক্ষরের তারিখ, স্বাক্ষরকারী দলের সংখ্যা এবং প্রস্তাবিত সংস্কারের বিষয়গুলো বাংলাদেশ রাজনীতি ও সংবিধানবিষয়ক পরীক্ষায় গুরুত্বপূর্ণ।",
+    "source_name": "The Business Standard",
+    "source_url": "https://www.tbsnews.net/bangladesh/2025-review-events-shaped-bangladesh-1321981",
+    "publicationDate": "2025-12-29",
+    "facts": [
+      {
+        "label_bn": "সনদের নাম",
+        "value_bn": "জুলাই জাতীয় সনদ ২০২৫"
+      },
+      {
+        "label_bn": "স্বাক্ষরের তারিখ",
+        "value_bn": "১৭ অক্টোবর ২০২৫"
+      },
+      {
+        "label_bn": "স্বাক্ষরকারী",
+        "value_bn": "২২টি রাজনৈতিক দল"
+      },
+      {
+        "label_bn": "উল্লেখযোগ্য প্রস্তাব",
+        "value_bn": "দ্বিকক্ষবিশিষ্ট সংসদ ও প্রধানমন্ত্রীর মেয়াদসীমা"
+      }
+    ],
+    "mcqs": [
+      {
+        "q_en": "How many political parties signed the July National Charter 2025?",
+        "q_bn": "জুলাই জাতীয় সনদ ২০২৫-এ কতটি রাজনৈতিক দল স্বাক্ষর করে?",
+        "opts_en": [
+          "22",
+          "12",
+          "17",
+          "30"
+        ],
+        "opts_bn": [
+          "২২টি",
+          "১২টি",
+          "১৭টি",
+          "৩০টি"
+        ],
+        "ans": 0,
+        "exp_en": "The year-in-review report says 22 political parties signed the charter on 17 October 2025.",
+        "exp_bn": "বার্ষিক পর্যালোচনা অনুযায়ী ১৭ অক্টোবর ২০২৫ সনদে ২২টি রাজনৈতিক দল স্বাক্ষর করে।",
+        "cat": "bd",
+        "src": "The Business Standard",
+        "date": "2025-10-17",
+        "url": "https://www.tbsnews.net/bangladesh/2025-review-events-shaped-bangladesh-1321981"
+      }
+    ]
+  },
+  {
+    "id": "2025-nobel-prizes",
+    "date": "2025-10-10",
+    "eventDate": "২০২৫ সালের অক্টোবর ২০২৫ (বিভিন্ন তারিখে ঘোষণা)",
+    "category_bn": "আন্তর্জাতিক বিষয়াবলি",
+    "category_en": "International Affairs",
+    "title_bn": "২০২৫ সালের নোবেল পুরস্কার বিজয়ীদের নাম ঘোষণা করা হয় — অক্টোবর ২০২৫।",
+    "title_en": "The 2025 Nobel Prize laureates were announced in October 2025.",
+    "place_bn": "স্টকহোম ও অসলো",
+    "details_bn": "২০২৫ সালে পদার্থবিজ্ঞান, রসায়ন, চিকিৎসাবিজ্ঞান, সাহিত্য, শান্তি এবং অর্থনৈতিক বিজ্ঞানে নোবেল পুরস্কার ঘোষণা করা হয়। নোবেল ফাউন্ডেশনের ২০২৫ সালের বার্ষিক প্রতিবেদন অনুযায়ী, পদার্থবিজ্ঞানে জন ক্লার্ক, মিশেল এইচ. ডেভোরে ও জন এম. মার্টিনিস; রসায়নে সুসুমু কিতাগাওয়া, রিচার্ড রবসন ও ওমর এম. ইয়াঘি; চিকিৎসাবিজ্ঞানে মেরি ই. ব্রাঙ্কো, ফ্রেড র‍্যামসডেল ও শিমন সাকাগুচি; সাহিত্যে লাসলো ক্রাসনাহোরকাই; শান্তিতে মারিয়া কোরিনা মাচাদো; এবং অর্থনৈতিক বিজ্ঞানে জোয়েল মোকির, ফিলিপ আগিওঁ ও পিটার হাউইট পুরস্কার পান।",
+    "details_en": "The 2025 Nobel Prizes were awarded in Physics, Chemistry, Physiology or Medicine, Literature, Peace and Economic Sciences. The Nobel Foundation’s 2025 annual report lists the laureates: John Clarke, Michel H. Devoret and John M. Martinis (Physics); Susumu Kitagawa, Richard Robson and Omar M. Yaghi (Chemistry); Mary E. Brunkow, Fred Ramsdell and Shimon Sakaguchi (Medicine); László Krasznahorkai (Literature); Maria Corina Machado (Peace); and Joel Mokyr, Philippe Aghion and Peter Howitt (Economic Sciences).",
+    "why_bn": "নোবেল পুরস্কারের ছয়টি বিভাগ এবং ২০২৫ সালের বিজয়ীদের নাম আন্তর্জাতিক সাধারণ জ্ঞান ও চাকরির পরীক্ষার জন্য গুরুত্বপূর্ণ।",
+    "source_name": "Nobel Foundation",
+    "source_url": "https://www.nobelprize.org/uploads/2026/04/annual-report-2025.pdf",
+    "publicationDate": "2026-04-01",
+    "facts": [
+      {
+        "label_bn": "পদার্থবিজ্ঞান",
+        "value_bn": "জন ক্লার্ক, মিশেল এইচ. ডেভোরে ও জন এম. মার্টিনিস"
+      },
+      {
+        "label_bn": "রসায়ন",
+        "value_bn": "সুসুমু কিতাগাওয়া, রিচার্ড রবসন ও ওমর এম. ইয়াঘি"
+      },
+      {
+        "label_bn": "চিকিৎসাবিজ্ঞান",
+        "value_bn": "মেরি ই. ব্রাঙ্কো, ফ্রেড র‍্যামসডেল ও শিমন সাকাগুচি"
+      },
+      {
+        "label_bn": "সাহিত্য",
+        "value_bn": "লাসলো ক্রাসনাহোরকাই"
+      },
+      {
+        "label_bn": "শান্তি",
+        "value_bn": "মারিয়া কোরিনা মাচাদো"
+      },
+      {
+        "label_bn": "অর্থনৈতিক বিজ্ঞান",
+        "value_bn": "জোয়েল মোকির, ফিলিপ আগিওঁ ও পিটার হাউইট"
+      }
+    ],
+    "mcqs": [
+      {
+        "q_en": "Who received the 2025 Nobel Peace Prize?",
+        "q_bn": "২০২৫ সালের নোবেল শান্তি পুরস্কার কে পান?",
+        "opts_en": [
+          "Maria Corina Machado",
+          "László Krasznahorkai",
+          "Joel Mokyr",
+          "Omar M. Yaghi"
+        ],
+        "opts_bn": [
+          "মারিয়া কোরিনা মাচাদো",
+          "লাসলো ক্রাসনাহোরকাই",
+          "জোয়েল মোকির",
+          "ওমর এম. ইয়াঘি"
+        ],
+        "ans": 0,
+        "exp_en": "The Nobel Foundation lists Maria Corina Machado as the 2025 Nobel Peace Prize laureate.",
+        "exp_bn": "নোবেল ফাউন্ডেশনের তালিকায় ২০২৫ সালের শান্তি পুরস্কার বিজয়ী হিসেবে মারিয়া কোরিনা মাচাদোর নাম রয়েছে।",
+        "cat": "intl",
+        "src": "Nobel Foundation",
+        "date": "2025-10-10",
+        "url": "https://www.nobelprize.org/uploads/2026/04/annual-report-2025.pdf"
+      }
+    ]
+  },
+  {
+    "id": "2025-09-23-un-unga-80th-session-high-level-week",
+    "date": "2025-09-23",
+    "eventDate": "২৩–২৯ সেপ্টেম্বর ২০২৫",
+    "category_bn": "আন্তর্জাতিক বিষয়াবলি",
+    "category_en": "International Affairs",
+    "title_bn": "জাতিসংঘ সাধারণ পরিষদের ৮০তম অধিবেশনের উচ্চপর্যায়ের সপ্তাহ অনুষ্ঠিত — ২৩–২৯ সেপ্টেম্বর ২০২৫।",
+    "title_en": "The high-level week of the 80th UN General Assembly session took place from 23 to 29 September 2025.",
+    "place_bn": "নিউইয়র্ক, যুক্তরাষ্ট্র",
+    "details_bn": "জাতিসংঘের ৮০তম সাধারণ পরিষদ অধিবেশনের উচ্চপর্যায়ের সপ্তাহ ২৩–২৯ সেপ্টেম্বর ২০২৫ নিউইয়র্কে অনুষ্ঠিত হয়। এ সময়ে রাষ্ট্র ও সরকারপ্রধান, মন্ত্রী এবং প্রতিনিধিরা সাধারণ পরিষদে বক্তব্য দেন এবং বৈশ্বিক ইস্যুতে আলোচনা করেন। জাতিসংঘের ২০২৫ সালের নির্বাচিত কর্মসূচির ক্যালেন্ডারে সময়সীমাটি উল্লেখ করা হয়েছে।",
+    "details_en": "The high-level week of the 80th session of the United Nations General Assembly was scheduled for 23–29 September 2025 at UN Headquarters in New York. It is the period when heads of state and government, ministers and delegations address the General Assembly and discuss global issues.",
+    "why_bn": "জাতিসংঘ সাধারণ পরিষদের অধিবেশন নম্বর, উচ্চপর্যায়ের সপ্তাহের তারিখ ও স্থান আন্তর্জাতিক সংস্থাবিষয়ক পরীক্ষার জন্য গুরুত্বপূর্ণ।",
+    "source_name": "জাতিসংঘ",
+    "source_url": "https://www.un.org/en/academic-impact/2025-calendar-selected-united-nations-events",
+    "publicationDate": "2025-01-01",
+    "facts": [
+      {
+        "label_bn": "অধিবেশন",
+        "value_bn": "৮০তম UN General Assembly Session"
+      },
+      {
+        "label_bn": "উচ্চপর্যায়ের সপ্তাহ",
+        "value_bn": "২৩–২৯ সেপ্টেম্বর ২০২৫"
+      },
+      {
+        "label_bn": "স্থান",
+        "value_bn": "জাতিসংঘ সদর দপ্তর, নিউইয়র্ক"
+      }
+    ],
+    "mcqs": [
+      {
+        "q_en": "Which session of the UN General Assembly held its high-level week in September 2025?",
+        "q_bn": "২০২৫ সালের সেপ্টেম্বরে জাতিসংঘ সাধারণ পরিষদের কততম অধিবেশনের উচ্চপর্যায়ের সপ্তাহ অনুষ্ঠিত হয়?",
+        "opts_en": [
+          "80th",
+          "79th",
+          "78th",
+          "81st"
+        ],
+        "opts_bn": [
+          "৮০তম",
+          "৭৯তম",
+          "৭৮তম",
+          "৮১তম"
+        ],
+        "ans": 0,
+        "exp_en": "The UN calendar identifies the event as the 80th UNGA high-level week.",
+        "exp_bn": "জাতিসংঘের ক্যালেন্ডারে এটি ৮০তম সাধারণ পরিষদের উচ্চপর্যায়ের সপ্তাহ হিসেবে উল্লেখিত।",
+        "cat": "intl",
+        "src": "United Nations",
+        "date": "2025-09-23",
+        "url": "https://www.un.org/en/academic-impact/2025-calendar-selected-united-nations-events"
+      }
+    ]
+  },
+  {
+    "id": "2025-08-05-bd-student-people-uprising-day",
+    "date": "2025-08-05",
+    "eventDate": "৫ আগস্ট ২০২৫",
+    "category_bn": "বাংলাদেশ বিষয়াবলি",
+    "category_en": "Bangladesh Affairs",
+    "title_bn": "৫ আগস্ট ‘জুলাই গণ-অভ্যুত্থান দিবস’ বা Student–People Uprising Day হিসেবে সরকারি ছুটি পালিত — ২০২৫।",
+    "title_en": "Bangladesh observed 5 August as Student–People Uprising Day and a public holiday in 2025.",
+    "place_bn": "বাংলাদেশ",
+    "details_bn": "২০২৫ সালে ৫ আগস্টকে ‘Student–People Uprising Day’ বা ছাত্র-জনতার গণ-অভ্যুত্থান দিবস হিসেবে ঘোষণা করে সরকারি ছুটি পালন করা হয়। ২০২৪ সালের ৫ আগস্টের রাজনৈতিক পরিবর্তন ও গণ-অভ্যুত্থানের স্মরণে দিনটি পালিত হয়। ২০২৫ সালের ৫ আগস্ট প্রধান উপদেষ্টা জুলাই ঘোষণাপত্র পাঠ করেন বলে সমসাময়িক বার্ষিক পর্যালোচনায় উল্লেখ আছে।",
+    "details_en": "In 2025, 5 August was observed as Student–People Uprising Day and a public holiday, commemorating the political change and mass uprising of 5 August 2024. The 2025 year-in-review reports that the Chief Adviser read the July Declaration on the anniversary.",
+    "why_bn": "দিবসটির সরকারি নাম, তারিখ, ছুটি এবং জুলাই ঘোষণাপত্রের সঙ্গে সম্পর্ক চাকরির পরীক্ষায় প্রাসঙ্গিক।",
+    "source_name": "The Business Standard",
+    "source_url": "https://www.tbsnews.net/bangladesh/2025-review-events-shaped-bangladesh-1321981",
+    "publicationDate": "2025-12-29",
+    "facts": [
+      {
+        "label_bn": "দিবসের নাম",
+        "value_bn": "Student–People Uprising Day / ছাত্র-জনতার গণ-অভ্যুত্থান দিবস"
+      },
+      {
+        "label_bn": "তারিখ",
+        "value_bn": "৫ আগস্ট"
+      },
+      {
+        "label_bn": "প্রথম স্মরণ",
+        "value_bn": "২০২৪ সালের ৫ আগস্টের গণ-অভ্যুত্থান"
+      }
+    ],
+    "mcqs": [
+      {
+        "q_en": "What name was used for 5 August as a public holiday in Bangladesh in 2025?",
+        "q_bn": "২০২৫ সালে বাংলাদেশে ৫ আগস্টের সরকারি ছুটির নাম কী ছিল?",
+        "opts_en": [
+          "Student–People Uprising Day",
+          "July Martyrs’ Day",
+          "Constitution Day",
+          "National Youth Day"
+        ],
+        "opts_bn": [
+          "ছাত্র-জনতার গণ-অভ্যুত্থান দিবস",
+          "জুলাই শহীদ দিবস",
+          "সংবিধান দিবস",
+          "জাতীয় যুব দিবস"
+        ],
+        "ans": 0,
+        "exp_en": "The government observed 5 August as Student–People Uprising Day in 2025.",
+        "exp_bn": "২০২৫ সালে ৫ আগস্ট Student–People Uprising Day হিসেবে পালিত হয়।",
+        "cat": "bd",
+        "src": "The Business Standard",
+        "date": "2025-08-05",
+        "url": "https://www.tbsnews.net/bangladesh/2025-review-events-shaped-bangladesh-1321981"
+      }
+    ]
+  },
+  {
+    "id": "2025-07-16-bd-july-martyrs-day",
+    "date": "2025-07-16",
+    "eventDate": "১৬ জুলাই ২০২৫",
+    "category_bn": "বাংলাদেশ বিষয়াবলি",
+    "category_en": "Bangladesh Affairs",
+    "title_bn": "বাংলাদেশে প্রথমবারের মতো ‘জুলাই শহীদ দিবস’ পালিত — ১৬ জুলাই ২০২৫।",
+    "title_en": "Bangladesh observed July Martyrs’ Day for the first time on 16 July 2025.",
+    "place_bn": "বাংলাদেশ",
+    "details_bn": "২০২৪ সালের জুলাই গণ-অভ্যুত্থানের স্মৃতিকে ধারণ করে ২০২৫ সালের ১৬ জুলাই বাংলাদেশে ‘জুলাই শহীদ দিবস’ পালন করা হয়। দিনটি ২০২৪ সালের জুলাই আন্দোলনে নিহতদের স্মরণে নির্ধারিত হয়। ২০২৫ সালের বর্ষপঞ্জিতে এটি একটি গুরুত্বপূর্ণ জাতীয় স্মরণদিবস হিসেবে স্থান পায়।",
+    "details_en": "Bangladesh observed July Martyrs’ Day on 16 July 2025 in remembrance of those killed during the July 2024 uprising. The day became a significant national commemorative observance in the country's post-uprising calendar.",
+    "why_bn": "দিবসটির নাম, তারিখ এবং কোন ঐতিহাসিক ঘটনার স্মরণে পালিত হয়—বাংলাদেশ বিষয়াবলির গুরুত্বপূর্ণ তথ্য।",
+    "source_name": "The Business Standard",
+    "source_url": "https://www.tbsnews.net/bangladesh/2025-review-events-shaped-bangladesh-1321981",
+    "publicationDate": "2025-12-29",
+    "facts": [
+      {
+        "label_bn": "দিবস",
+        "value_bn": "জুলাই শহীদ দিবস (July Martyrs’ Day)"
+      },
+      {
+        "label_bn": "তারিখ",
+        "value_bn": "১৬ জুলাই"
+      },
+      {
+        "label_bn": "স্মরণ",
+        "value_bn": "২০২৪ সালের জুলাই গণ-অভ্যুত্থানে নিহতদের"
+      }
+    ],
+    "mcqs": [
+      {
+        "q_en": "On which date did Bangladesh observe July Martyrs’ Day in 2025?",
+        "q_bn": "২০২৫ সালে বাংলাদেশে জুলাই শহীদ দিবস কবে পালিত হয়?",
+        "opts_en": [
+          "16 July",
+          "5 August",
+          "8 August",
+          "17 October"
+        ],
+        "opts_bn": [
+          "১৬ জুলাই",
+          "৫ আগস্ট",
+          "৮ আগস্ট",
+          "১৭ অক্টোবর"
+        ],
+        "ans": 0,
+        "exp_en": "July Martyrs’ Day was observed on 16 July 2025.",
+        "exp_bn": "২০২৫ সালে ১৬ জুলাই জুলাই শহীদ দিবস পালিত হয়।",
+        "cat": "bd",
+        "src": "The Business Standard",
+        "date": "2025-07-16",
+        "url": "https://www.tbsnews.net/bangladesh/2025-review-events-shaped-bangladesh-1321981"
+      }
+    ]
+  },
+  {
+    "id": "2025-06-09-un-ocean-conference-nice",
+    "date": "2025-06-09",
+    "eventDate": "৯–১৩ জুন ২০২৫",
+    "category_bn": "আন্তর্জাতিক বিষয়াবলি",
+    "category_en": "International Affairs",
+    "title_bn": "তৃতীয় জাতিসংঘ মহাসাগর সম্মেলন ফ্রান্সের নিস শহরে অনুষ্ঠিত — ৯–১৩ জুন ২০২৫।",
+    "title_en": "The third UN Ocean Conference was held in Nice, France, from 9 to 13 June 2025.",
+    "place_bn": "নিস, ফ্রান্স",
+    "details_bn": "টেকসই উন্নয়ন লক্ষ্যমাত্রা ১৪ (SDG 14)—মহাসাগর, সমুদ্র ও সামুদ্রিক সম্পদের সংরক্ষণ এবং টেকসই ব্যবহারের বিষয়ে অগ্রগতি ত্বরান্বিত করতে তৃতীয় জাতিসংঘ মহাসাগর সম্মেলন ৯–১৩ জুন ২০২৫ ফ্রান্সের নিসে অনুষ্ঠিত হয়। ফ্রান্স ও কোস্টারিকা সম্মেলনটির সহ-আয়োজক ছিল। সম্মেলনের প্রতিপাদ্য ছিল ‘Accelerating action and mobilizing all actors to conserve and sustainably use the ocean’। ১৩ জুন ১৭০টির বেশি দেশ ‘Our ocean, our future: united for urgent action’ শীর্ষক রাজনৈতিক ঘোষণা গ্রহণ করে।",
+    "details_en": "The third UN Ocean Conference took place in Nice, France, from 9–13 June 2025 to advance Sustainable Development Goal 14 on conserving and sustainably using oceans, seas and marine resources. France and Costa Rica co-hosted the conference. Its theme was “Accelerating action and mobilizing all actors to conserve and sustainably use the ocean”. On 13 June, more than 170 countries adopted the political declaration “Our ocean, our future: united for urgent action”.",
+    "why_bn": "সম্মেলনের আয়োজক দেশ, স্থান, তারিখ, SDG 14 এবং গৃহীত ঘোষণার নাম আন্তর্জাতিক সংস্থা ও পরিবেশবিষয়ক পরীক্ষার উপযোগী তথ্য।",
+    "source_name": "জাতিসংঘ",
+    "source_url": "https://www.un.org/sustainabledevelopment/blog/2025/06/closing-press-release-2025-unoc/",
+    "publicationDate": "2025-06-13",
+    "facts": [
+      {
+        "label_bn": "সম্মেলন",
+        "value_bn": "তৃতীয় UN Ocean Conference (UNOC3)"
+      },
+      {
+        "label_bn": "স্থান",
+        "value_bn": "নিস, ফ্রান্স"
+      },
+      {
+        "label_bn": "তারিখ",
+        "value_bn": "৯–১৩ জুন ২০২৫"
+      },
+      {
+        "label_bn": "সহ-আয়োজক",
+        "value_bn": "ফ্রান্স ও কোস্টারিকা"
+      },
+      {
+        "label_bn": "SDG",
+        "value_bn": "SDG 14 — Life Below Water"
+      },
+      {
+        "label_bn": "ঘোষণা",
+        "value_bn": "Our ocean, our future: united for urgent action"
+      }
+    ],
+    "mcqs": [
+      {
+        "q_en": "Where was the 2025 UN Ocean Conference held?",
+        "q_bn": "২০২৫ সালের জাতিসংঘ মহাসাগর সম্মেলন কোথায় অনুষ্ঠিত হয়?",
+        "opts_en": [
+          "Nice, France",
+          "Lisbon, Portugal",
+          "New York, USA",
+          "San José, Costa Rica"
+        ],
+        "opts_bn": [
+          "নিস, ফ্রান্স",
+          "লিসবন, পর্তুগাল",
+          "নিউইয়র্ক, যুক্তরাষ্ট্র",
+          "সান হোসে, কোস্টারিকা"
+        ],
+        "ans": 0,
+        "exp_en": "The third UN Ocean Conference was held in Nice, France, from 9–13 June 2025.",
+        "exp_bn": "তৃতীয় UN Ocean Conference ৯–১৩ জুন ২০২৫ ফ্রান্সের নিসে অনুষ্ঠিত হয়।",
+        "cat": "intl",
+        "src": "United Nations",
+        "date": "2025-06-09",
+        "url": "https://www.un.org/en/node/222894"
+      }
+    ]
+  },
+  {
+    "id": "2025-05-21-bd-cyber-security-ordinance",
+    "date": "2025-05-21",
+    "eventDate": "২১ মে ২০২৫",
+    "category_bn": "বাংলাদেশ বিষয়াবলি",
+    "category_en": "Bangladesh Affairs",
+    "title_bn": "সাইবার সুরক্ষা অধ্যাদেশ, ২০২৫ জারি — ২১ মে ২০২৫।",
+    "title_en": "Bangladesh promulgated the Cyber Security Ordinance, 2025, on 21 May 2025.",
+    "place_bn": "বাংলাদেশ",
+    "details_bn": "বাংলাদেশ সরকার ২১ মে ২০২৫ তারিখে সাইবার সুরক্ষা অধ্যাদেশ, ২০২৫ জারি করে। অধ্যাদেশটি সাইবার নিরাপত্তা আইন, ২০২৩ রহিত করে নতুন কাঠামো প্রবর্তন করে। সরকারি গেজেটে এটি ২০২৫ সালের ২৫ নং অধ্যাদেশ হিসেবে প্রকাশিত হয়। পরবর্তী সময়ে ২০২৬ সালে নতুন আইন দ্বারা অধ্যাদেশটি রহিত ও পুনঃপ্রণীত হয়; তাই ২০২৫ সালের অধ্যাদেশের বিধানকে বর্তমান আইন ধরে নেওয়া যাবে না।",
+    "details_en": "Bangladesh promulgated the Cyber Security Ordinance, 2025, on 21 May 2025. The ordinance repealed the Cyber Security Act, 2023 and introduced a new framework. It was published as Ordinance No. 25 of 2025 in the official gazette. A 2026 law later repealed and re-enacted the subject, so the 2025 ordinance is a historical legal fact rather than the current law.",
+    "why_bn": "অধ্যাদেশের নাম, নম্বর, তারিখ এবং কোন ২০২৩ সালের আইনকে প্রতিস্থাপন করেছিল—আইন ও তথ্যপ্রযুক্তি বিষয়ে গুরুত্বপূর্ণ।",
+    "source_name": "বাংলাদেশ সরকারি মুদ্রণ ও প্রকাশনা অধিদপ্তর",
+    "source_url": "https://www.dpp.gov.bd/bgpress/index.php/document/get_extraordinary/57587",
+    "publicationDate": "2025-05-21",
+    "facts": [
+      {
+        "label_bn": "অধ্যাদেশ",
+        "value_bn": "সাইবার সুরক্ষা অধ্যাদেশ, ২০২৫"
+      },
+      {
+        "label_bn": "অধ্যাদেশ নম্বর",
+        "value_bn": "২৫ নং অধ্যাদেশ, ২০২৫"
+      },
+      {
+        "label_bn": "জারির তারিখ",
+        "value_bn": "২১ মে ২০২৫"
+      },
+      {
+        "label_bn": "যে আইন রহিত করে",
+        "value_bn": "সাইবার নিরাপত্তা আইন, ২০২৩"
+      }
+    ],
+    "mcqs": [
+      {
+        "q_en": "What was the number of the Cyber Security Ordinance, 2025?",
+        "q_bn": "সাইবার সুরক্ষা অধ্যাদেশ, ২০২৫ কত নম্বর অধ্যাদেশ?",
+        "opts_en": [
+          "Ordinance No. 25 of 2025",
+          "Ordinance No. 3 of 2025",
+          "Ordinance No. 81 of 2026",
+          "Ordinance No. 14 of 2024"
+        ],
+        "opts_bn": [
+          "২০২৫ সালের ২৫ নং অধ্যাদেশ",
+          "২০২৫ সালের ৩ নং অধ্যাদেশ",
+          "২০২৬ সালের ৮১ নং আইন",
+          "২০২৪ সালের ১৪ নং অধ্যাদেশ"
+        ],
+        "ans": 0,
+        "exp_en": "The Bangladesh Gazette lists it as Ordinance No. 25 of 2025.",
+        "exp_bn": "বাংলাদেশ গেজেটে এটি ২০২৫ সালের ২৫ নং অধ্যাদেশ হিসেবে প্রকাশিত হয়েছে।",
+        "cat": "bd",
+        "src": "Bangladesh Gazette",
+        "date": "2025-05-21",
+        "url": "https://www.dpp.gov.bd/bgpress/index.php/document/get_extraordinary/57587"
+      }
+    ]
+  },
+  {
+    "id": "2025-05-12-bd-awami-league-activities-ban",
+    "date": "2025-05-12",
+    "eventDate": "১২ মে ২০২৫",
+    "category_bn": "বাংলাদেশ বিষয়াবলি",
+    "category_en": "Bangladesh Affairs",
+    "title_bn": "আওয়ামী লীগ ও সংশ্লিষ্ট সংগঠনগুলোর কার্যক্রম নিষিদ্ধ; নির্বাচন কমিশন দলটির নিবন্ধন স্থগিত করে — ১২ মে ২০২৫।",
+    "title_en": "The government banned Awami League activities and the Election Commission suspended its registration on 12 May 2025.",
+    "place_bn": "বাংলাদেশ",
+    "details_bn": "বাংলাদেশের ২০২৫ সালের গুরুত্বপূর্ণ রাজনৈতিক ঘটনাগুলোর একটি ছিল ১২ মে আওয়ামী লীগ এবং এর সহযোগী ও অঙ্গসংগঠনগুলোর কার্যক্রম নিষিদ্ধ করার সরকারি আদেশ। একই দিনে নির্বাচন কমিশন দলটির নিবন্ধন স্থগিত করে, ফলে দলটি পরবর্তী নির্বাচনে অংশগ্রহণের যোগ্যতা হারায়—যতদিন স্থগিতাদেশ কার্যকর থাকে। বিষয়টি ২০২৫ সালের রাজনৈতিক ও নির্বাচনী প্রেক্ষাপটে গুরুত্বপূর্ণ; পরবর্তী আইনি বা প্রশাসনিক পরিবর্তন আলাদাভাবে যাচাই করতে হবে।",
+    "details_en": "On 12 May 2025, the government issued an order banning the activities of the Awami League and its associated and affiliated organisations. The Election Commission also suspended the party's registration that day, affecting its eligibility to contest elections while the suspension remained in force. This entry records the 2025 development and should not be read as a statement of any later legal change.",
+    "why_bn": "সরকারি আদেশের তারিখ, নির্বাচন কমিশনের ভূমিকা এবং রাজনৈতিক দলের নিবন্ধন-সংক্রান্ত বিষয় পরীক্ষায় আসতে পারে।",
+    "source_name": "বাংলাদেশ সংবাদ সংস্থা (BSS)",
+    "source_url": "https://www.bssnews.net/at-a-glance/346715",
+    "publicationDate": "2025-12-31",
+    "facts": [
+      {
+        "label_bn": "সরকারি আদেশের তারিখ",
+        "value_bn": "১২ মে ২০২৫"
+      },
+      {
+        "label_bn": "নির্বাচন কমিশনের পদক্ষেপ",
+        "value_bn": "আওয়ামী লীগের নিবন্ধন স্থগিত"
+      },
+      {
+        "label_bn": "বিষয়",
+        "value_bn": "দলীয় কার্যক্রম নিষিদ্ধ ও নিবন্ধন স্থগিত"
+      }
+    ],
+    "mcqs": [
+      {
+        "q_en": "On which date did the government ban Awami League activities in 2025?",
+        "q_bn": "২০২৫ সালে কোন তারিখে সরকার আওয়ামী লীগের কার্যক্রম নিষিদ্ধ করে?",
+        "opts_en": [
+          "12 May",
+          "21 May",
+          "16 July",
+          "17 October"
+        ],
+        "opts_bn": [
+          "১২ মে",
+          "২১ মে",
+          "১৬ জুলাই",
+          "১৭ অক্টোবর"
+        ],
+        "ans": 0,
+        "exp_en": "The BSS year-in-review records the government order and EC action on 12 May 2025.",
+        "exp_bn": "BSS-এর ২০২৫ সালের পর্যালোচনায় ১২ মে ২০২৫ তারিখে সরকারি আদেশ ও নির্বাচন কমিশনের পদক্ষেপের কথা বলা হয়েছে।",
+        "cat": "bd",
+        "src": "BSS",
+        "date": "2025-05-12",
+        "url": "https://www.bssnews.net/at-a-glance/346715"
+      }
+    ]
+  },
+  {
+    "id": "2025-01-21-bd-supreme-court-judges-ordinance",
+    "date": "2025-01-21",
+    "eventDate": "২১ জানুয়ারি ২০২৫",
+    "category_bn": "বাংলাদেশ বিষয়াবলি",
+    "category_en": "Bangladesh Affairs",
+    "title_bn": "সুপ্রিম কোর্টের বিচারক নিয়োগ অধ্যাদেশ, ২০২৫ জারি হয় — ২১ জানুয়ারি ২০২৫।",
+    "title_en": "Bangladesh promulgated the Supreme Court Judges Appointment Ordinance, 2025, on 21 January 2025.",
+    "place_bn": "বাংলাদেশ",
+    "details_bn": "২০২৫ সালের ২১ জানুয়ারি ‘সুপ্রিম কোর্টের বিচারক নিয়োগ অধ্যাদেশ, ২০২৫’ জারি করা হয়। অধ্যাদেশটির উদ্দেশ্য ছিল উপযুক্ত ব্যক্তিদের বাছাই করে প্রধান বিচারপতির মাধ্যমে রাষ্ট্রপতিকে বিচারক নিয়োগের বিষয়ে পরামর্শ দেওয়ার একটি প্রক্রিয়া নির্ধারণ করা। এটি বাংলাদেশের বিচার বিভাগে নিয়োগ-প্রক্রিয়া নিয়ে একটি গুরুত্বপূর্ণ আইনগত পরিবর্তন ছিল। পরবর্তী সময়ে ২০২৬ সালের আইনে অধ্যাদেশটি রহিত হয়; তাই এটিকে বর্তমান আইন হিসেবে নয়, ২০২৫ সালের ঐতিহাসিক ঘটনা হিসেবে পড়তে হবে।",
+    "details_en": "The Supreme Court Judges Appointment Ordinance, 2025 was promulgated on 21 January 2025. It established a selection process intended to identify suitable candidates and enable the Chief Justice to advise the President on appointments. The ordinance was later repealed by a 2026 law, so this is a historical legal development, not the current legal position.",
+    "why_bn": "আইনটির নাম, জারির তারিখ, উদ্দেশ্য এবং পরবর্তী রহিত হওয়ার তথ্য—বাংলাদেশের বিচার বিভাগ ও আইনবিষয়ক পরীক্ষার জন্য গুরুত্বপূর্ণ।",
+    "source_name": "বাংলাদেশের আইনভান্ডার",
+    "source_url": "https://bdlaws.minlaw.gov.bd/act-print-1516.html",
+    "publicationDate": "2025-01-21",
+    "facts": [
+      {
+        "label_bn": "অধ্যাদেশের নাম",
+        "value_bn": "সুপ্রিম কোর্টের বিচারক নিয়োগ অধ্যাদেশ, ২০২৫"
+      },
+      {
+        "label_bn": "জারির তারিখ",
+        "value_bn": "২১ জানুয়ারি ২০২৫"
+      },
+      {
+        "label_bn": "অধ্যাদেশ নম্বর",
+        "value_bn": "২০২৫ সালের ০৩ নং অধ্যাদেশ"
+      },
+      {
+        "label_bn": "পরবর্তী অবস্থা",
+        "value_bn": "২০২৬ সালের আইনে রহিত"
+      }
+    ],
+    "mcqs": [
+      {
+        "q_en": "On what date was Bangladesh's Supreme Court Judges Appointment Ordinance, 2025 promulgated?",
+        "q_bn": "বাংলাদেশে সুপ্রিম কোর্টের বিচারক নিয়োগ অধ্যাদেশ, ২০২৫ কবে জারি হয়?",
+        "opts_en": [
+          "21 January 2025",
+          "21 May 2025",
+          "8 August 2025",
+          "17 October 2025"
+        ],
+        "opts_bn": [
+          "২১ জানুয়ারি ২০২৫",
+          "২১ মে ২০২৫",
+          "৮ আগস্ট ২০২৫",
+          "১৭ অক্টোবর ২০২৫"
+        ],
+        "ans": 0,
+        "exp_en": "The official legal text records 21 January 2025 as the promulgation date.",
+        "exp_bn": "সরকারি আইনভান্ডারে অধ্যাদেশটির তারিখ ২১ জানুয়ারি ২০২৫ উল্লেখ আছে।",
+        "cat": "bd",
+        "src": "Bangladesh Laws",
+        "date": "2025-01-21",
+        "url": "https://bdlaws.minlaw.gov.bd/act-print-1516.html"
       }
     ]
   }
