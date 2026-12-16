@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T08:22:46Z",
+  "updatedAt": "2026-12-16T20:47:22Z",
   "language": "bn",
   "description": "২০২৪ থেকে ১৪ ডিসেম্বর ২০২৬ পর্যন্ত বাছাই করা, উৎস-সংযুক্ত গুরুত্বপূর্ণ পরিবর্তন। এটি প্রাথমিক সংস্করণ; আরও যাচাই করা ঘটনা ধাপে ধাপে যোগ হবে।",
   "categories": [
@@ -26,6 +26,26 @@
           "text": "মেয়াদোত্তীর্ণ মুক্তিযোদ্ধা সংসদের কমিটিতে প্রশাসক ডিসি ও ইউএনও",
           "source": "Jago News 24",
           "url": "https://www.jagonews24.com/national/news/1190868",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-16",
+          "category": "বাংলাদেশ",
+          "text": "টার্মিনাল নির্মাণ করলেই হবে না, পরিচালনা ও ব্যবস্থাপনাও আন্তর্জাতিক মানের হতে হবে: রাষ্ট্রপতি",
+          "source": "Prothom Alo",
+          "url": "https://www.prothomalo.com/bangladesh/u33u6xmg37",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-16",
+          "category": "কূটনীতি ও আন্তর্জাতিক সম্পর্ক",
+          "text": "ভারতের পররাষ্ট্রমন্ত্রীকে বাংলাদেশের প্রতিমন্ত্রীর শোক",
+          "source": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1191028",
           "verified": false,
           "recordType": "publisher-headline",
           "language": "bn"
@@ -235,6 +255,36 @@
           "text": "G20 exposes rifts between Trump and allies on Russia",
           "source": "BBC World",
           "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-16",
+          "category": "আন্তর্জাতিক",
+          "text": "EU and India sign free trade agreement",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/world/eu-and-india-sign-free-trade-agreement-1635456",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-16",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "President vows greater government support for Bir Sreshtha families",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/president-vows-greater-government-support-bir-sreshtha-families-1635376",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-16",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&at_campaign=rss",
           "verified": false,
           "recordType": "publisher-headline",
           "language": "en"
@@ -465,10 +515,10 @@
     }
   ],
   "lastAutomaticCheck": {
-    "checkedAt": "2026-12-16T08:22:46Z",
+    "checkedAt": "2026-12-16T20:47:22Z",
     "feedsOk": 7,
     "feedsTotal": 8,
-    "newHeadlines": 11,
+    "newHeadlines": 5,
     "feeds": [
       {
         "source": "The Daily Star",
@@ -483,7 +533,7 @@
       {
         "source": "The Business Standard",
         "status": "ok",
-        "newItems": 3
+        "newItems": 2
       },
       {
         "source": "Prothom Alo",
@@ -503,12 +553,12 @@
       {
         "source": "BBC World",
         "status": "ok",
-        "newItems": 2
+        "newItems": 1
       },
       {
         "source": "UN News",
         "status": "ok",
-        "newItems": 4
+        "newItems": 0
       }
     ]
   },
