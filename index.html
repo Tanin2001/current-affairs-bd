@@ -208,7 +208,7 @@ function rHome(a){
   hero.appendChild(h('h2','',L==='en'?'Current Affairs':'কারেন্ট অ্যাফেয়ার্স'));
   hero.appendChild(h('p','',(L==='en'?'Verified job-exam facts: ':'চাকরির পরীক্ষার জন্য যাচাইকৃত তথ্য: ')+N((A||[]).length)));
   
-  if(e){hero.appendChild(h('div','',N(count(e))+' '+(L==='en'?'points':'টি পয়েন্ট')+' • '+N((e.mcqs||[]).length)+' MCQ'));var r=h('div','row');r.style.marginTop='10px';
+  if(e){hero.appendChild(h('div','',N((A||[]).length)+' '+(L==='en'?'verified affairs':'টি যাচাইকৃত তথ্য')+' • '+N(pool('affairs').length)+' MCQ'));var r=h('div','row');r.style.marginTop='10px';
     var b1=h('button','btn w',L==='en'?'📚 Current Affairs':'📚 কারেন্ট অ্যাফেয়ার্স');b1.onclick=function(){goTab('affairs')};var b2=h('button','btn w',L==='en'?'🎯 Current Affairs MCQs':'🎯 কারেন্ট অ্যাফেয়ার্স MCQ');b2.onclick=function(){startQuiz('affairs')};r.appendChild(b1);r.appendChild(b2);hero.appendChild(r)}
   a.appendChild(tickerCard(e,id));
   if(e&&(e.top||[]).length){
@@ -230,8 +230,7 @@ function rHome(a){
     });
     a.appendChild(c);
   }
-  if(e){var hd=h('h3','sh','🗂 '+(L==='en'?'Categories':'বিভাগ'));a.appendChild(hd);var g=h('div','grid');(e.sections||[]).forEach(function(s){var k=CAT[s.cat]||['📌','',''];var x=h('div','cat');x.style.background='linear-gradient(135deg,'+cc(s)+','+cc(s)+'cc)';x.appendChild(h('i','',k[0]));x.appendChild(document.createTextNode(L==='en'?s.title_en:s.title_bn));x.appendChild(h('small','',N((s.items||[]).length)+(L==='en'?' points':' পয়েন্ট')));x.onclick=function(){goTab('daily',s.cat)};g.appendChild(x)});if(!(e.sections||[]).some(function(s){return s.cat==='intl'})){var wx=h('div','cat');wx.style.background='linear-gradient(135deg,#1e6fd9,#1e6fd9cc)';wx.appendChild(h('i','','🌍'));wx.appendChild(document.createTextNode(L==='en'?'International':'আন্তর্জাতিক'));wx.onclick=function(){goTab('daily','intl')};g.appendChild(wx)}a.appendChild(g)}
-  var mm=h('div','mini');[['live','⚡'],['monthly','🗓'],['yearly','📅'],['quiz','🎯']].forEach(function(p){var c=h('div','card');c.appendChild(h('b','',p[1]));c.appendChild(h('div','',p[0]==='quiz'?(L==='en'?'Quiz Center':'কুইজ সেন্টার'):p[0]==='live'?(L==='en'?'Live News':'লাইভ খবর'):(L==='en'?NM[p[0]][0]:NM[p[0]][1])));c.onclick=function(){goTab(p[0])};mm.appendChild(c)});mm.style.marginTop='12px';a.appendChild(mm);
+    var mm=h('div','mini');[['live','⚡'],['monthly','🗓'],['yearly','📅'],['quiz','🎯']].forEach(function(p){var c=h('div','card');c.appendChild(h('b','',p[1]));c.appendChild(h('div','',p[0]==='quiz'?(L==='en'?'Quiz Center':'কুইজ সেন্টার'):p[0]==='live'?(L==='en'?'Live News':'লাইভ খবর'):(L==='en'?NM[p[0]][0]:NM[p[0]][1])));c.onclick=function(){goTab(p[0])};mm.appendChild(c)});mm.style.marginTop='12px';a.appendChild(mm);
   jobsPreview(a);var sv=h('a','',(L==='en'?'⭐ Saved ':'⭐ সংরক্ষিত ')+N(Object.keys(BM).length));sv.onclick=function(){goTab('saved')};a.appendChild(sv);}
 function isExamRelevantDaily(it,sc){
   var text=((it&&it.en)||'')+' '+((it&&it.bn)||'')+' '+((it&&it.d_en)||'')+' '+((it&&it.d_bn)||'');
