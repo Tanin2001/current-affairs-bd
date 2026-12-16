@@ -18,14 +18,14 @@ https://tanin2001.github.io/current-affairs-bd/
 1. GitHub Actions runs the collector on the primary workflow's 15-minute UTC schedule. GitHub may delay or skip scheduled jobs, so this is an approximate interval, not a guaranteed exact start time.
 2. The collector reads eight public RSS feeds and the official Teletalk live-jobs page. It preserves publisher-language headlines, deduplicates article URLs, checks job circulars and writes a collector heartbeat/status to `data/store.json`.
 3. The website loads the shared JSON at startup, when the Refresh button is pressed, every five minutes while open, and when the tab becomes visible again. The service worker requests fresh content and keeps an offline copy.
-4. The Refresh button reloads the latest data already published to GitHub Pages. It does not start a new GitHub Actions collection run. A static GitHub Pages page cannot safely dispatch a private GitHub workflow without an authenticated server-side component. No GitHub token or API secret is exposed in the browser.
+4. The ↻ Refresh button reloads the latest data already published to GitHub Pages; it does not start a new collection run. The ⚡ button sends an authenticated request to the Cloudflare Worker `current-affairs-one-click`, which keeps the private `GITHUB_TOKEN` as a Worker secret and dispatches the GitHub Actions collector. The token is never exposed in `index.html` or the browser. The collector updates RSS headlines, the Parliament Library clipping archive, and official Teletalk jobs; it does **not** write or generate curated affairs/MCQs in `data/current_affairs.json`. Those must be researched, source-checked and committed separately.
 
 ## Reliability and limits
 - The collector retries transient feed failures and keeps previously published job records if the Teletalk page cannot be parsed.
 - Collector status reports feed success counts and the last check time. Some publisher feeds may be unavailable, delayed, incomplete or change format.
 - RSS headlines are kept in their original language. The collector does not provide verified automatic translation or AI-written analysis.
 - GitHub Actions scheduling and GitHub Pages deployment are controlled by GitHub and cannot be guaranteed to run at an exact minute.
-- The site is static and free to host. True one-tap collection requires a secure authenticated backend; do not place a personal access token in `index.html`.
+- The site is static and free to host. One-tap collection is handled by the separate Cloudflare Worker; keep its GitHub credential in Worker Secrets and never place a personal access token in `index.html`.
 
 ## Shared updates with ChatGPT and Claude
 Both assistants should update the same `data/store.json` file, preserving its schema and existing records. Read `AI_UPDATE_GUIDE_BN.md` before preparing a researched edition. Claude's standard GitHub connector may read repository files; direct commits require Claude Code with GitHub write access. ChatGPT's GitHub permission does not grant Claude access.
