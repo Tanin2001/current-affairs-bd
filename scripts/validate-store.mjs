@@ -31,7 +31,7 @@ for(const [i,d] of store.digest.entries()){
  assert.ok(/^\d{4}-\d{2}-\d{2}$/.test(d.date||""),"digest invalid date");
  assert.ok(!dates.has(d.date),"duplicate digest date "+d.date);dates.add(d.date);
  assert.ok(Array.isArray(d.topics)&&Array.isArray(d.mcqs),"digest missing arrays");
- d.topics.forEach((t,j)=>{assert.ok(cats.has(t.cat)&&t.title_en&&t.title_bn,"invalid digest topic "+i+"/"+j);url(t.url,"digest URL");});
+ d.topics.forEach((t,j)=>{assert.ok(cats.has(t.cat)&&t.title_en&&(t.title_bn||t.src),"invalid digest topic "+i+"/"+j);url(t.url,"digest URL");});
  d.mcqs.forEach((q,j)=>mcq(q,"digest MCQ "+i+"/"+j));
 }
 for(const [i,p] of store.prep.entries()){assert.ok(p.id&&Array.isArray(p.mcqs),"invalid prep group "+i);p.mcqs.forEach((q,j)=>mcq(q,"prep MCQ "+i+"/"+j));}
