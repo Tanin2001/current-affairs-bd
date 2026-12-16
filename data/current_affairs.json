@@ -1,1 +1,258 @@
-[]
+[
+  {
+    "id": "2026-12-15-g20-miami",
+    "date": "2026-12-15",
+    "eventDate": "১৪–১৫ ডিসেম্বর ২০২৬",
+    "category_bn": "আন্তর্জাতিক বিষয়াবলি",
+    "category_en": "International Affairs",
+    "title_bn": "২০২৬ সালের G20 শীর্ষ সম্মেলন অনুষ্ঠিত হয় যুক্তরাষ্ট্রের মায়ামিতে — ১৪–১৫ ডিসেম্বর ২০২৬।",
+    "title_en": "The 2026 G20 Leaders’ Summit was held in Miami, United States, on 14–15 December 2026.",
+    "place_bn": "মায়ামি, যুক্তরাষ্ট্র",
+    "details_bn": "G20-এর ২০২৬ সালের শীর্ষ সম্মেলন যুক্তরাষ্ট্রের আয়োজনে ১৪ ও ১৫ ডিসেম্বর মায়ামিতে অনুষ্ঠিত হয়। সম্মেলনে বৈশ্বিক অর্থনৈতিক প্রবৃদ্ধি, উদ্ভাবন, জ্বালানি এবং কর্মসংস্থানসহ গুরুত্বপূর্ণ অর্থনৈতিক বিষয় আলোচনা করা হয়। সম্মেলন শেষে ‘ডোরাল ঘোষণা’ (Doral Declaration) গৃহীত হয়। ইউরোপীয় কাউন্সিলের তথ্য অনুযায়ী, ২০২৫ সালের আগের সম্মেলনটি দক্ষিণ আফ্রিকার জোহানেসবার্গে অনুষ্ঠিত হয়েছিল।",
+    "details_en": "The US-hosted 2026 G20 Leaders’ Summit took place in Miami on 14–15 December. Leaders discussed growth, innovation and energy, among other priorities. The summit concluded with the adoption of the Doral Declaration. The previous summit was hosted by South Africa in Johannesburg in 2025.",
+    "why_bn": "G20-এর আয়োজক দেশ, সম্মেলনের স্থান-তারিখ, ঘোষণাপত্র এবং পূর্ববর্তী/পরবর্তী সভাপতিত্ব আন্তর্জাতিক বিষয়াবলির গুরুত্বপূর্ণ পরীক্ষার তথ্য।",
+    "source_url": "https://www.consilium.europa.eu/en/meetings/international-summit/2026/12/14-15/",
+    "facts": [
+      {
+        "label_bn": "আয়োজক দেশ",
+        "value_bn": "যুক্তরাষ্ট্র"
+      },
+      {
+        "label_bn": "সম্মেলনের স্থান",
+        "value_bn": "মায়ামি"
+      },
+      {
+        "label_bn": "তারিখ",
+        "value_bn": "১৪–১৫ ডিসেম্বর ২০২৬"
+      },
+      {
+        "label_bn": "গৃহীত ঘোষণা",
+        "value_bn": "ডোরাল ঘোষণা (Doral Declaration)"
+      },
+      {
+        "label_bn": "২০২৫ সালের আয়োজক",
+        "value_bn": "দক্ষিণ আফ্রিকা; স্থান—জোহানেসবার্গ"
+      }
+    ],
+    "mcqs": [
+      {
+        "q_en": "Where was the 2026 G20 Leaders’ Summit held?",
+        "q_bn": "২০২৬ সালের G20 শীর্ষ সম্মেলন কোথায় অনুষ্ঠিত হয়?",
+        "opts_en": [
+          "Miami, United States",
+          "Johannesburg, South Africa",
+          "London, United Kingdom",
+          "Riyadh, Saudi Arabia"
+        ],
+        "opts_bn": [
+          "মায়ামি, যুক্তরাষ্ট্র",
+          "জোহানেসবার্গ, দক্ষিণ আফ্রিকা",
+          "লন্ডন, যুক্তরাজ্য",
+          "রিয়াদ, সৌদি আরব"
+        ],
+        "ans": 0,
+        "exp_en": "The United States hosted the 2026 summit in Miami on 14–15 December.",
+        "exp_bn": "যুক্তরাষ্ট্র ১৪–১৫ ডিসেম্বর ২০২৬ মায়ামিতে সম্মেলনটির আয়োজন করে।",
+        "cat": "intl",
+        "src": "European Council",
+        "date": "2026-12-15",
+        "url": "https://www.consilium.europa.eu/en/meetings/international-summit/2026/12/14-15/"
+      },
+      {
+        "q_en": "What declaration was adopted at the 2026 G20 Summit?",
+        "q_bn": "২০২৬ সালের G20 সম্মেলনে কোন ঘোষণাপত্র গৃহীত হয়?",
+        "opts_en": [
+          "Doral Declaration",
+          "Johannesburg Declaration",
+          "Miami Climate Charter",
+          "Washington Consensus"
+        ],
+        "opts_bn": [
+          "ডোরাল ঘোষণা",
+          "জোহানেসবার্গ ঘোষণা",
+          "মায়ামি জলবায়ু সনদ",
+          "ওয়াশিংটন ঐকমত্য"
+        ],
+        "ans": 0,
+        "exp_en": "The summit concluded with the adoption of the Doral Declaration.",
+        "exp_bn": "সম্মেলন শেষে ডোরাল ঘোষণা গৃহীত হয়।",
+        "cat": "intl",
+        "src": "European Council",
+        "date": "2026-12-15",
+        "url": "https://www.consilium.europa.eu/en/meetings/international-summit/2026/12/14-15/"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-15-bangladesh-eu-fta-exploratory",
+    "date": "2026-12-16",
+    "eventDate": "১৫–১৭ ডিসেম্বর ২০২৬",
+    "category_bn": "বাংলাদেশ বিষয়াবলি",
+    "category_en": "Bangladesh Affairs",
+    "title_bn": "বাংলাদেশ ও ইউরোপীয় ইউনিয়নের মধ্যে মুক্ত বাণিজ্য চুক্তি (FTA) নিয়ে প্রথম অনুসন্ধানী আলোচনা শুরু — ব্রাসেলস, ১৫ ডিসেম্বর ২০২৬।",
+    "title_en": "Bangladesh and the European Union began exploratory talks on a proposed Free Trade Agreement in Brussels on 15 December 2026.",
+    "place_bn": "ব্রাসেলস, বেলজিয়াম",
+    "details_bn": "বাংলাদেশ ও ইউরোপীয় ইউনিয়ন (EU) ১৫–১৭ ডিসেম্বর ২০২৬ বেলজিয়ামের ব্রাসেলসে প্রস্তাবিত মুক্ত বাণিজ্য চুক্তি (Free Trade Agreement—FTA) নিয়ে তিন দিনের অনুসন্ধানী আলোচনা শুরু করে। এটি আনুষ্ঠানিক FTA দর-কষাকষি নয়; বরং ভবিষ্যৎ আলোচনার পরিধি, সম্ভাব্য বিষয় ও উভয় পক্ষের স্বার্থ বোঝার প্রাথমিক ধাপ। আলোচ্য বিষয়ের মধ্যে পণ্য বাণিজ্য, বিনিয়োগ এবং Rules of Origin রয়েছে। বাংলাদেশের প্রধান আলোচক বাণিজ্য মন্ত্রণালয়ের অতিরিক্ত সচিব ড. আহমেদ উল্লাহ। LDC মর্যাদা থেকে উত্তরণের পর ইউরোপীয় বাজারে বাণিজ্য সুবিধা ধরে রাখার প্রস্তুতির অংশ হিসেবে উদ্যোগটি গুরুত্বপূর্ণ।",
+    "details_en": "Bangladesh and the EU began three days of exploratory discussions in Brussels on 15 December 2026 about a possible FTA. These are preliminary exploratory talks, not formal FTA negotiations. Topics include trade in goods, investment and rules of origin. Dr Ahmed Ullah, Additional Secretary at the Ministry of Commerce, is Bangladesh’s chief negotiator. The discussions are part of Bangladesh’s preparation to protect market access after LDC graduation.",
+    "why_bn": "LDC উত্তরণ, EU-তে বাংলাদেশের রপ্তানি, FTA, Rules of Origin এবং প্রধান আলোচকের নাম—এসব অর্থনীতি ও আন্তর্জাতিক বাণিজ্যবিষয়ক পরীক্ষার গুরুত্বপূর্ণ তথ্য।",
+    "source_url": "https://www.bssnews.net/news/456754",
+    "facts": [
+      {
+        "label_bn": "আলোচনার সময়",
+        "value_bn": "১৫–১৭ ডিসেম্বর ২০২৬"
+      },
+      {
+        "label_bn": "স্থান",
+        "value_bn": "ব্রাসেলস, বেলজিয়াম"
+      },
+      {
+        "label_bn": "চুক্তির পূর্ণরূপ",
+        "value_bn": "Free Trade Agreement (FTA)"
+      },
+      {
+        "label_bn": "বাংলাদেশের প্রধান আলোচক",
+        "value_bn": "ড. আহমেদ উল্লাহ, অতিরিক্ত সচিব, বাণিজ্য মন্ত্রণালয়"
+      },
+      {
+        "label_bn": "আলোচনার ধরন",
+        "value_bn": "অনুসন্ধানী/প্রাথমিক আলোচনা; আনুষ্ঠানিক দর-কষাকষি নয়"
+      },
+      {
+        "label_bn": "আলোচ্য বিষয়",
+        "value_bn": "পণ্য বাণিজ্য, বিনিয়োগ ও Rules of Origin"
+      }
+    ],
+    "mcqs": [
+      {
+        "q_en": "Where did Bangladesh and the EU begin exploratory FTA discussions in December 2026?",
+        "q_bn": "২০২৬ সালের ডিসেম্বরে বাংলাদেশ ও EU-এর FTA-সংক্রান্ত অনুসন্ধানী আলোচনা কোথায় শুরু হয়?",
+        "opts_en": [
+          "Brussels, Belgium",
+          "Geneva, Switzerland",
+          "Paris, France",
+          "Dhaka, Bangladesh"
+        ],
+        "opts_bn": [
+          "ব্রাসেলস, বেলজিয়াম",
+          "জেনেভা, সুইজারল্যান্ড",
+          "প্যারিস, ফ্রান্স",
+          "ঢাকা, বাংলাদেশ"
+        ],
+        "ans": 0,
+        "exp_en": "The exploratory discussions began in Brussels, Belgium, on 15 December 2026.",
+        "exp_bn": "১৫ ডিসেম্বর ২০২৬ বেলজিয়ামের ব্রাসেলসে আলোচনা শুরু হয়।",
+        "cat": "bd",
+        "src": "BSS",
+        "date": "2026-12-14",
+        "url": "https://www.bssnews.net/news/456754"
+      },
+      {
+        "q_en": "What is the nature of the December 2026 Bangladesh-EU FTA meeting?",
+        "q_bn": "২০২৬ সালের ডিসেম্বরের বাংলাদেশ-EU FTA বৈঠকটির ধরন কী?",
+        "opts_en": [
+          "Exploratory discussions",
+          "Final signing ceremony",
+          "Formal tariff implementation",
+          "WTO ministerial conference"
+        ],
+        "opts_bn": [
+          "অনুসন্ধানী আলোচনা",
+          "চূড়ান্ত স্বাক্ষর অনুষ্ঠান",
+          "শুল্ক বাস্তবায়ন",
+          "WTO মন্ত্রী পর্যায়ের সম্মেলন"
+        ],
+        "ans": 0,
+        "exp_en": "The three-day meeting is exploratory and intended to identify the scope for possible formal negotiations.",
+        "exp_bn": "এটি সম্ভাব্য আনুষ্ঠানিক আলোচনার ক্ষেত্র নির্ধারণের প্রাথমিক অনুসন্ধানী আলোচনা।",
+        "cat": "bd",
+        "src": "BSS",
+        "date": "2026-12-14",
+        "url": "https://www.bssnews.net/news/456754"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-14-bangladesh-maldives-trade",
+    "date": "2026-12-14",
+    "eventDate": "১৪ ডিসেম্বর ২০২৬",
+    "category_bn": "বাংলাদেশ বিষয়াবলি",
+    "category_en": "Bangladesh Affairs",
+    "title_bn": "বাংলাদেশ ও মালদ্বীপের দ্বিপক্ষীয় বাণিজ্য পাঁচ বছরে ৫ কোটি মার্কিন ডলারে উন্নীত করার লক্ষ্য নির্ধারণ।",
+    "title_en": "Bangladesh and the Maldives set a target to raise bilateral trade to US$50 million within five years.",
+    "place_bn": "ঢাকা, বাংলাদেশ",
+    "details_bn": "১৪ ডিসেম্বর ২০২৬ ঢাকায় প্রধানমন্ত্রী তারেক রহমান ও মালদ্বীপের রাষ্ট্রপতি ড. মোহাম্মদ মুইজ্জুর দ্বিপক্ষীয় বৈঠকে দুই দেশের বাণিজ্য বাড়ানোর লক্ষ্য নিয়ে আলোচনা হয়। বাংলাদেশের প্রস্তাব অনুযায়ী, বর্তমান প্রায় ১ কোটি ১০ লাখ মার্কিন ডলারের বার্ষিক বাণিজ্য পাঁচ বছরের মধ্যে ৫ কোটি ডলারে উন্নীত করার লক্ষ্য নির্ধারণ করা হয়। বৈঠকে বাণিজ্য, বিনিয়োগ, কর্মসংস্থান, পর্যটন, শিক্ষা, স্বাস্থ্যসেবা এবং মালদ্বীপে কর্মরত বাংলাদেশি শ্রমিকদের কল্যাণ নিয়েও আলোচনা হয়।",
+    "details_en": "During talks in Dhaka on 14 December 2026, Bangladesh and the Maldives discussed expanding bilateral trade. Bangladesh proposed increasing annual trade from about US$11 million to US$50 million within five years. The leaders also discussed investment, tourism, employment, education, healthcare and the welfare of Bangladeshi workers in the Maldives.",
+    "why_bn": "বাংলাদেশের দ্বিপক্ষীয় সম্পর্ক, রাষ্ট্রীয় সফর, বাণিজ্য লক্ষ্যমাত্রা ও প্রবাসী কর্মীদের বিষয় চাকরির পরীক্ষার জন্য প্রাসঙ্গিক।",
+    "source_url": "https://presidency.gov.mv/Press/Article/37909",
+    "facts": [
+      {
+        "label_bn": "মালদ্বীপের রাষ্ট্রপতি",
+        "value_bn": "ড. মোহাম্মদ মুইজ্জু"
+      },
+      {
+        "label_bn": "বৈঠকের তারিখ",
+        "value_bn": "১৪ ডিসেম্বর ২০২৬"
+      },
+      {
+        "label_bn": "বর্তমান বার্ষিক বাণিজ্য",
+        "value_bn": "প্রায় ১ কোটি ১০ লাখ মার্কিন ডলার"
+      },
+      {
+        "label_bn": "লক্ষ্যমাত্রা",
+        "value_bn": "পাঁচ বছরে ৫ কোটি মার্কিন ডলার"
+      },
+      {
+        "label_bn": "আলোচনার স্থান",
+        "value_bn": "ঢাকা"
+      }
+    ],
+    "mcqs": [
+      {
+        "q_en": "What bilateral trade target did Bangladesh and the Maldives set for the next five years?",
+        "q_bn": "বাংলাদেশ ও মালদ্বীপ আগামী পাঁচ বছরে দ্বিপক্ষীয় বাণিজ্যের কী লক্ষ্যমাত্রা নির্ধারণ করেছে?",
+        "opts_en": [
+          "US$50 million",
+          "US$5 million",
+          "US$100 million",
+          "US$500 million"
+        ],
+        "opts_bn": [
+          "৫ কোটি মার্কিন ডলার",
+          "৫০ লাখ মার্কিন ডলার",
+          "১০ কোটি মার্কিন ডলার",
+          "৫০ কোটি মার্কিন ডলার"
+        ],
+        "ans": 0,
+        "exp_en": "The target is to raise annual bilateral trade to US$50 million within five years.",
+        "exp_bn": "পাঁচ বছরের মধ্যে বার্ষিক দ্বিপক্ষীয় বাণিজ্য ৫ কোটি মার্কিন ডলারে উন্নীত করার লক্ষ্য নির্ধারণ করা হয়েছে।",
+        "cat": "bd",
+        "src": "Maldives President’s Office",
+        "date": "2026-12-14",
+        "url": "https://presidency.gov.mv/Press/Article/37909"
+      },
+      {
+        "q_en": "Who was the President of the Maldives during the Bangladesh visit in December 2026?",
+        "q_bn": "২০২৬ সালের ডিসেম্বরে বাংলাদেশ সফরের সময় মালদ্বীপের রাষ্ট্রপতি কে ছিলেন?",
+        "opts_en": [
+          "Dr Mohamed Muizzu",
+          "Ibrahim Mohamed Solih",
+          "Abdulla Yameen",
+          "Mohamed Nasheed"
+        ],
+        "opts_bn": [
+          "ড. মোহাম্মদ মুইজ্জু",
+          "ইব্রাহিম মোহাম্মদ সোলিহ",
+          "আব্দুল্লাহ ইয়ামিন",
+          "মোহাম্মদ নাশিদ"
+        ],
+        "ans": 0,
+        "exp_en": "The official Maldives President’s Office release identifies Dr Mohamed Muizzu as the visiting President.",
+        "exp_bn": "মালদ্বীপের রাষ্ট্রপতির দপ্তরের সরকারি বিজ্ঞপ্তিতে সফররত রাষ্ট্রপতি হিসেবে ড. মোহাম্মদ মুইজ্জুর নাম উল্লেখ করা হয়েছে।",
+        "cat": "bd",
+        "src": "Maldives President’s Office",
+        "date": "2026-12-14",
+        "url": "https://presidency.gov.mv/Press/Article/37909"
+      }
+    ]
+  }
+]
