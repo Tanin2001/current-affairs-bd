@@ -85,7 +85,8 @@
         "date": "2026-12-14",
         "url": "https://www.bssnews.net/news/456754"
       }
-    ]
+    ],
+    "source_name": "BSS"
   },
   {
     "id": "2026-12-15-g20-miami",
@@ -169,7 +170,8 @@
         "date": "2026-12-15",
         "url": "https://www.consilium.europa.eu/en/meetings/international-summit/2026/12/14-15/"
       }
-    ]
+    ],
+    "source_name": "European Council"
   },
   {
     "id": "2026-12-15-ecnec-21-projects",
@@ -214,7 +216,8 @@
         "date": "2026-12-15",
         "url": "https://www.bssnews.net/news-flash/457077"
       }
-    ]
+    ],
+    "source_name": "BSS"
   },
   {
     "id": "2026-12-15-bd-maldives-trade-target",
@@ -254,7 +257,9 @@
         "date": "2026-12-15",
         "url": "https://www.bssnews.net/news-flash/456639"
       }
-    ]
+    ],
+    "source_name": "BSS",
+    "publishedDate": "2026-12-15"
   },
   {
     "id": "2026-12-14-bangladesh-maldives-trade",
@@ -338,7 +343,8 @@
         "date": "2026-12-14",
         "url": "https://presidency.gov.mv/Press/Article/37909"
       }
-    ]
+    ],
+    "source_name": "Maldives President’s Office"
   },
   {
     "id": "2026-12-15-bd-maldives-presidential-visit",
@@ -378,7 +384,9 @@
         "date": "2026-12-14",
         "url": "https://www.bssnews.net/news-flash/456989"
       }
-    ]
+    ],
+    "source_name": "BSS",
+    "publishedDate": "2026-12-15"
   },
   {
     "id": "2026-12-12-ganges-treaty-expiry",
@@ -431,7 +439,9 @@
         "date": "2026-12-12",
         "url": "https://www.reuters.com/world/india/india-bangladesh-face-fresh-diplomatic-challenge-water-treaty-set-expire-2026-12-08/"
       }
-    ]
+    ],
+    "source_name": "Reuters",
+    "publishedDate": "2026-12-08"
   },
   {
     "id": "2026-un-water-conference-uae",
@@ -471,7 +481,8 @@
         "date": "2026-12-02",
         "url": "https://www.un.org/en/conferences/water/2026"
       }
-    ]
+    ],
+    "source_name": "United Nations"
   },
   {
     "id": "2025-bd-remittance-record",
@@ -511,7 +522,8 @@
         "date": "2025-12-31",
         "url": "https://bangladesh.un.org/sites/default/files/2026-06/UN%20Country%20Results%20Report%20Bangladesh%202025.pdf"
       }
-    ]
+    ],
+    "source_name": "United Nations"
   },
   {
     "id": "2025-bangladesh-ilo-conventions",
@@ -551,7 +563,8 @@
         "date": "2025-12-31",
         "url": "https://bangladesh.un.org/sites/default/files/2026-06/UN%20Country%20Results%20Report%20Bangladesh%202025.pdf"
       }
-    ]
+    ],
+    "source_name": "United Nations"
   },
   {
     "id": "2025-g20-johannesburg",
@@ -591,7 +604,8 @@
         "date": "2025-11-22",
         "url": "https://www.g20.org/"
       }
-    ]
+    ],
+    "source_name": "G20 South Africa Presidency"
   },
   {
     "id": "2025-11-21-bangladesh-earthquake",
@@ -636,7 +650,9 @@
         "date": "2025-11-21",
         "url": "https://www.bssnews.net/news/346715"
       }
-    ]
+    ],
+    "source_name": "BSS",
+    "publishedDate": "2025-12-31"
   },
   {
     "id": "2025-11-10-cop30-belem",
@@ -740,7 +756,8 @@
         "date": "2025-11-10",
         "url": "https://unfccc.int/cop30/about-cop30"
       }
-    ]
+    ],
+    "source_name": "UNFCCC"
   },
   {
     "id": "2025-10-17-bd-july-national-charter",
@@ -839,7 +856,9 @@
         "date": "2025-10-17",
         "url": "https://www.bssnews.net/at-a-glance/346715"
       }
-    ]
+    ],
+    "source_name": "BSS",
+    "publishedDate": "2025-12-31"
   },
   {
     "id": "2025-nobel-prizes",
@@ -959,7 +978,8 @@
         "date": "2025-10-10",
         "url": "https://www.nobelprize.org/uploads/2026/04/annual-report-2025.pdf"
       }
-    ]
+    ],
+    "source_name": "Nobel Foundation"
   },
   {
     "id": "2025-09-23-un-unga-80th-session-high-level-week",
@@ -1054,7 +1074,8 @@
         "date": "2025-09-23",
         "url": "https://www.un.org/en/academic-impact/2025-calendar-selected-united-nations-events"
       }
-    ]
+    ],
+    "source_name": "United Nations"
   },
   {
     "id": "2025-09-09-ducsu-election",
@@ -1094,7 +1115,9 @@
         "date": "2025-09-09",
         "url": "https://www.bssnews.net/at-a-glance/346715"
       }
-    ]
+    ],
+    "source_name": "BSS",
+    "publishedDate": "2025-12-31"
   },
   {
     "id": "2025-08-05-bd-student-people-uprising-day",
@@ -1189,7 +1212,9 @@
         "date": "2025-08-05",
         "url": "https://www.tbsnews.net/bangladesh/2025-review-events-shaped-bangladesh-1321981"
       }
-    ]
+    ],
+    "source_name": "The Business Standard",
+    "publishedDate": "2025-12-29"
   },
   {
     "id": "2025-07-16-bd-july-martyrs-day",
@@ -1284,7 +1309,9 @@
         "date": "2025-07-16",
         "url": "https://www.tbsnews.net/bangladesh/2025-review-events-shaped-bangladesh-1321981"
       }
-    ]
+    ],
+    "source_name": "The Business Standard",
+    "publishedDate": "2025-12-29"
   },
   {
     "id": "2025-07-02-bangladesh-womens-asian-cup",
@@ -1324,7 +1351,9 @@
         "date": "2025-07-02",
         "url": "https://www.bssnews.net/at-a-glance/346715"
       }
-    ]
+    ],
+    "source_name": "BSS",
+    "publishedDate": "2025-12-31"
   },
   {
     "id": "2025-06-23-un-water-convention",
@@ -1377,7 +1406,9 @@
         "date": "2025-06-23",
         "url": "https://bangladesh.un.org/en/296948-bangladesh-first-south-asian-country-join-un-water-convention-aiming-improve-cross-border"
       }
-    ]
+    ],
+    "source_name": "UNECE / UN Bangladesh",
+    "publishedDate": "2025-06-26"
   },
   {
     "id": "2025-06-09-un-ocean-conference-nice",
@@ -1493,7 +1524,8 @@
         "date": "2025-06-09",
         "url": "https://sdgs.un.org/conferences/ocean2025/about-unoc-2025"
       }
-    ]
+    ],
+    "source_name": "United Nations"
   },
   {
     "id": "2025-05-21-bd-cyber-security-ordinance",
@@ -1592,7 +1624,8 @@
         "date": "2025-05-21",
         "url": "https://www.dpp.gov.bd/bgpress/index.php/document/get_extraordinary/57587"
       }
-    ]
+    ],
+    "source_name": "বাংলাদেশ গেজেট"
   },
   {
     "id": "2025-05-12-bd-awami-league-activities-ban",
@@ -1696,7 +1729,8 @@
         "date": "2025-03-14",
         "url": "https://bangladesh.un.org/sites/default/files/2026-06/UN%20Country%20Results%20Report%20Bangladesh%202025.pdf"
       }
-    ]
+    ],
+    "source_name": "United Nations"
   },
   {
     "id": "2025-02-28-ncp-formation",
@@ -1745,7 +1779,9 @@
         "date": "2025-02-28",
         "url": "https://www.bssnews.net/at-a-glance/346715"
       }
-    ]
+    ],
+    "source_name": "BSS",
+    "publishedDate": "2025-12-31"
   },
   {
     "id": "2025-01-21-bd-supreme-court-judges-ordinance",
