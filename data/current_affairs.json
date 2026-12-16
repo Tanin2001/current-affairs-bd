@@ -193,9 +193,19 @@
     "mcqs": [
       {
         "q_bn": "১৫ ডিসেম্বর ২০২৬ একনেক কতটি প্রকল্প অনুমোদন করে?",
-        "q_en": "১৫ ডিসেম্বর ২০২৬ একনেক কতটি প্রকল্প অনুমোদন করে?",
-        "opts_bn": "২১টি|৮টি|১৫টি|২৫টি",
-        "opts_en": "21|8|15|25",
+        "q_en": "How many projects did ECNEC approve on 15 December 2026?",
+        "opts_bn": [
+          "২১টি",
+          "৮টি",
+          "১৫টি",
+          "২৫টি"
+        ],
+        "opts_en": [
+          "21",
+          "8",
+          "15",
+          "25"
+        ],
         "ans": 0,
         "exp_bn": "একনেক ২১টি প্রকল্প অনুমোদন করে।",
         "exp_en": "ECNEC approved 21 projects.",
@@ -223,9 +233,19 @@
     "mcqs": [
       {
         "q_bn": "বাংলাদেশ-মালদ্বীপ দ্বিপক্ষীয় বাণিজ্য পাঁচ বছরে কত ডলারে উন্নীত করার লক্ষ্য নেওয়া হয়?",
-        "q_en": "বাংলাদেশ-মালদ্বীপ দ্বিপক্ষীয় বাণিজ্য পাঁচ বছরে কত ডলারে উন্নীত করার লক্ষ্য নেওয়া হয়?",
-        "opts_bn": "৫ কোটি মার্কিন ডলার|১০ কোটি মার্কিন ডলার|২ কোটি মার্কিন ডলার|৫০ কোটি মার্কিন ডলার",
-        "opts_en": "USD 50 million|USD 100 million|USD 20 million|USD 500 million",
+        "q_en": "What bilateral trade target did Bangladesh and Maldives set for five years?",
+        "opts_bn": [
+          "৫ কোটি মার্কিন ডলার",
+          "১০ কোটি মার্কিন ডলার",
+          "২ কোটি মার্কিন ডলার",
+          "৫০ কোটি মার্কিন ডলার"
+        ],
+        "opts_en": [
+          "USD 50 million",
+          "USD 100 million",
+          "USD 20 million",
+          "USD 500 million"
+        ],
         "ans": 0,
         "exp_bn": "লক্ষ্য নির্ধারণ করা হয় ৫ কোটি মার্কিন ডলার।",
         "exp_en": "The target is USD 50 million within five years.",
@@ -337,9 +357,19 @@
     "mcqs": [
       {
         "q_bn": "ডিসেম্বর ২০২৬-এ বাংলাদেশ সফর করেন কোন দেশের প্রেসিডেন্ট মোহাম্মদ মুইজ্জু?",
-        "q_en": "ডিসেম্বর ২০২৬-এ বাংলাদেশ সফর করেন কোন দেশের প্রেসিডেন্ট মোহাম্মদ মুইজ্জু?",
-        "opts_bn": "মালদ্বীপ|মরিশাস|সেশেলস|শ্রীলঙ্কা",
-        "opts_en": "Maldives|Mauritius|Seychelles|Sri Lanka",
+        "q_en": "Which country's president, Mohamed Muizzu, visited Bangladesh in December 2026?",
+        "opts_bn": [
+          "মালদ্বীপ",
+          "মরিশাস",
+          "সেশেলস",
+          "শ্রীলঙ্কা"
+        ],
+        "opts_en": [
+          "Maldives",
+          "Mauritius",
+          "Seychelles",
+          "Sri Lanka"
+        ],
         "ans": 0,
         "exp_bn": "মোহাম্মদ মুইজ্জু মালদ্বীপের প্রেসিডেন্ট।",
         "exp_en": "Mohamed Muizzu is the President of the Maldives.",
@@ -380,9 +410,19 @@
     "mcqs": [
       {
         "q_bn": "১৯৯৬ সালের গঙ্গার পানি বণ্টন চুক্তির ৩০ বছর মেয়াদ কবে পূর্ণ হয়?",
-        "q_en": "১৯৯৬ সালের গঙ্গার পানি বণ্টন চুক্তির ৩০ বছর মেয়াদ কবে পূর্ণ হয়?",
-        "opts_bn": "১২ ডিসেম্বর ২০২৬|১২ ডিসেম্বর ২০২৫|১ জানুয়ারি ২০২৭|১৬ ডিসেম্বর ২০২৬",
-        "opts_en": "12 December 2026|12 December 2025|1 January 2027|16 December 2026",
+        "q_en": "When did the 30-year term of the 1996 Ganges Water Sharing Treaty reach its expiry date?",
+        "opts_bn": [
+          "১২ ডিসেম্বর ২০২৬",
+          "১২ ডিসেম্বর ২০২৫",
+          "১ জানুয়ারি ২০২৭",
+          "১৬ ডিসেম্বর ২০২৬"
+        ],
+        "opts_en": [
+          "12 December 2026",
+          "12 December 2025",
+          "1 January 2027",
+          "16 December 2026"
+        ],
         "ans": 0,
         "exp_bn": "চুক্তিটির ৩০ বছর মেয়াদ ১২ ডিসেম্বর ২০২৬ পূর্ণ হয়।",
         "exp_en": "The 30-year term reached expiry on 12 December 2026.",
@@ -410,9 +450,19 @@
     "mcqs": [
       {
         "q_bn": "২০২৬ সালের জাতিসংঘ পানি সম্মেলন কোথায় অনুষ্ঠিত হয়?",
-        "q_en": "২০২৬ সালের জাতিসংঘ পানি সম্মেলন কোথায় অনুষ্ঠিত হয়?",
-        "opts_bn": "সংযুক্ত আরব আমিরাত|কাতার|সৌদি আরব|মিশর",
-        "opts_en": "United Arab Emirates|Qatar|Saudi Arabia|Egypt",
+        "q_en": "Where was the 2026 UN Water Conference held?",
+        "opts_bn": [
+          "সংযুক্ত আরব আমিরাত",
+          "কাতার",
+          "সৌদি আরব",
+          "মিশর"
+        ],
+        "opts_en": [
+          "United Arab Emirates",
+          "Qatar",
+          "Saudi Arabia",
+          "Egypt"
+        ],
         "ans": 0,
         "exp_bn": "২০২৬ সালের জাতিসংঘ পানি সম্মেলন সংযুক্ত আরব আমিরাতে অনুষ্ঠিত হয়।",
         "exp_en": "The 2026 UN Water Conference was held in the United Arab Emirates.",
@@ -440,9 +490,19 @@
     "mcqs": [
       {
         "q_bn": "UN Country Results Report 2025 অনুযায়ী বাংলাদেশের ২০২৫ সালের প্রবাসী আয় কত?",
-        "q_en": "UN Country Results Report 2025 অনুযায়ী বাংলাদেশের ২০২৫ সালের প্রবাসী আয় কত?",
-        "opts_bn": "৩২.৮ বিলিয়ন মার্কিন ডলার|২২.৯ বিলিয়ন মার্কিন ডলার|২৫.০ বিলিয়ন মার্কিন ডলার|৩৫.২ বিলিয়ন মার্কিন ডলার",
-        "opts_en": "USD 32.8 billion|USD 22.9 billion|USD 25.0 billion|USD 35.2 billion",
+        "q_en": "What was Bangladesh's remittance inflow in 2025 according to the UN Country Results Report?",
+        "opts_bn": [
+          "৩২.৮ বিলিয়ন মার্কিন ডলার",
+          "২২.৯ বিলিয়ন মার্কিন ডলার",
+          "২৫.০ বিলিয়ন মার্কিন ডলার",
+          "৩৫.২ বিলিয়ন মার্কিন ডলার"
+        ],
+        "opts_en": [
+          "USD 32.8 billion",
+          "USD 22.9 billion",
+          "USD 25.0 billion",
+          "USD 35.2 billion"
+        ],
         "ans": 0,
         "exp_bn": "প্রতিবেদন অনুযায়ী ২০২৫ সালে প্রবাসী আয় ছিল ৩২.৮ বিলিয়ন মার্কিন ডলার।",
         "exp_en": "The report gives Bangladesh’s 2025 remittances as USD 32.8 billion.",
@@ -470,9 +530,19 @@
     "mcqs": [
       {
         "q_bn": "২০২৫ সালে ILO-এর ১০টি মৌলিক কনভেনশনই অনুসমর্থনকারী এশিয়ার প্রথম দেশ কোনটি?",
-        "q_en": "২০২৫ সালে ILO-এর ১০টি মৌলিক কনভেনশনই অনুসমর্থনকারী এশিয়ার প্রথম দেশ কোনটি?",
-        "opts_bn": "বাংলাদেশ|ভারত|জাপান|নেপাল",
-        "opts_en": "Bangladesh|India|Japan|Nepal",
+        "q_en": "Which country became the first in Asia to ratify all ten fundamental ILO conventions?",
+        "opts_bn": [
+          "বাংলাদেশ",
+          "ভারত",
+          "জাপান",
+          "নেপাল"
+        ],
+        "opts_en": [
+          "Bangladesh",
+          "India",
+          "Japan",
+          "Nepal"
+        ],
         "ans": 0,
         "exp_bn": "বাংলাদেশ এশিয়ার প্রথম দেশ হিসেবে ILO-এর ১০টি মৌলিক কনভেনশন অনুসমর্থন করে।",
         "exp_en": "Bangladesh was the first Asian country to ratify all ten fundamental ILO conventions.",
@@ -500,9 +570,19 @@
     "mcqs": [
       {
         "q_bn": "২০২৫ সালের G20 শীর্ষ সম্মেলনের আয়োজক দেশ কোনটি?",
-        "q_en": "২০২৫ সালের G20 শীর্ষ সম্মেলনের আয়োজক দেশ কোনটি?",
-        "opts_bn": "দক্ষিণ আফ্রিকা|ব্রাজিল|ভারত|ইন্দোনেশিয়া",
-        "opts_en": "South Africa|Brazil|India|Indonesia",
+        "q_en": "Which country hosted the 2025 G20 Leaders' Summit?",
+        "opts_bn": [
+          "দক্ষিণ আফ্রিকা",
+          "ব্রাজিল",
+          "ভারত",
+          "ইন্দোনেশিয়া"
+        ],
+        "opts_en": [
+          "South Africa",
+          "Brazil",
+          "India",
+          "Indonesia"
+        ],
         "ans": 0,
         "exp_bn": "২০২৫ সালের G20 শীর্ষ সম্মেলন দক্ষিণ আফ্রিকা আয়োজন করে।",
         "exp_en": "South Africa hosted the 2025 G20 Leaders’ Summit.",
@@ -535,9 +615,19 @@
     "mcqs": [
       {
         "q_bn": "২১ নভেম্বর ২০২৫ বাংলাদেশে অনুভূত ভূমিকম্পটির মাত্রা কত ছিল?",
-        "q_en": "২১ নভেম্বর ২০২৫ বাংলাদেশে অনুভূত ভূমিকম্পটির মাত্রা কত ছিল?",
-        "opts_bn": "৫.৭|৪.৮|৬.২|৭.১",
-        "opts_en": "5.7|4.8|6.2|7.1",
+        "q_en": "What was the magnitude of the earthquake felt in Bangladesh on 21 November 2025?",
+        "opts_bn": [
+          "৫.৭",
+          "৪.৮",
+          "৬.২",
+          "৭.১"
+        ],
+        "opts_en": [
+          "5.7",
+          "4.8",
+          "6.2",
+          "7.1"
+        ],
         "ans": 0,
         "exp_bn": "ভূমিকম্পটির মাত্রা ছিল ৫.৭।",
         "exp_en": "The earthquake had a magnitude of 5.7.",
@@ -629,9 +719,19 @@
     "mcqs": [
       {
         "q_bn": "COP30 ২০২৫ কোন শহরে অনুষ্ঠিত হয়?",
-        "q_en": "COP30 ২০২৫ কোন শহরে অনুষ্ঠিত হয়?",
-        "opts_bn": "বেলেম, ব্রাজিল|নিস, ফ্রান্স|দুবাই, UAE|গ্লাসগো, যুক্তরাজ্য",
-        "opts_en": "Belém, Brazil|Nice, France|Dubai, UAE|Glasgow, UK",
+        "q_en": "Which city hosted COP30 in 2025?",
+        "opts_bn": [
+          "বেলেম, ব্রাজিল",
+          "নিস, ফ্রান্স",
+          "দুবাই, UAE",
+          "গ্লাসগো, যুক্তরাজ্য"
+        ],
+        "opts_en": [
+          "Belém, Brazil",
+          "Nice, France",
+          "Dubai, UAE",
+          "Glasgow, UK"
+        ],
         "ans": 0,
         "exp_bn": "COP30 ব্রাজিলের বেলেমে অনুষ্ঠিত হয়।",
         "exp_en": "COP30 was held in Belém, Brazil.",
@@ -718,9 +818,19 @@
     "mcqs": [
       {
         "q_bn": "জুলাই জাতীয় সনদ ২০২৫-এ কতটি রাজনৈতিক দল স্বাক্ষর করে?",
-        "q_en": "জুলাই জাতীয় সনদ ২০২৫-এ কতটি রাজনৈতিক দল স্বাক্ষর করে?",
-        "opts_bn": "২২টি|১৭টি|২৫টি|৩০টি",
-        "opts_en": "22|17|25|30",
+        "q_en": "How many political parties signed the July National Charter 2025?",
+        "opts_bn": [
+          "২২টি",
+          "১৭টি",
+          "২৫টি",
+          "৩০টি"
+        ],
+        "opts_en": [
+          "22",
+          "17",
+          "25",
+          "30"
+        ],
         "ans": 0,
         "exp_bn": "জুলাই জাতীয় সনদে ২২টি রাজনৈতিক দল স্বাক্ষর করে।",
         "exp_en": "Twenty-two political parties signed the July National Charter.",
@@ -828,9 +938,19 @@
     "mcqs": [
       {
         "q_bn": "২০২৫ সালের নোবেল শান্তি পুরস্কার কে পান?",
-        "q_en": "২০২৫ সালের নোবেল শান্তি পুরস্কার কে পান?",
-        "opts_bn": "মারিয়া কোরিনা মাচাদো|লাসলো ক্রাসনাহোরকাই|জোয়েল মোকির|ওমর এম. ইয়াগি",
-        "opts_en": "María Corina Machado|László Krasznahorkai|Joel Mokyr|Omar M. Yaghi",
+        "q_en": "Who received the 2025 Nobel Peace Prize?",
+        "opts_bn": [
+          "মারিয়া কোরিনা মাচাদো",
+          "লাসলো ক্রাসনাহোরকাই",
+          "জোয়েল মোকির",
+          "ওমর এম. ইয়াগি"
+        ],
+        "opts_en": [
+          "María Corina Machado",
+          "László Krasznahorkai",
+          "Joel Mokyr",
+          "Omar M. Yaghi"
+        ],
         "ans": 0,
         "exp_bn": "২০২৫ সালের নোবেল শান্তি পুরস্কার পান মারিয়া কোরিনা মাচাদো।",
         "exp_en": "María Corina Machado received the 2025 Nobel Peace Prize.",
@@ -913,9 +1033,19 @@
     "mcqs": [
       {
         "q_bn": "২০২৫ সালে জাতিসংঘ সাধারণ পরিষদের কততম অধিবেশনের উচ্চপর্যায়ের সপ্তাহ অনুষ্ঠিত হয়?",
-        "q_en": "২০২৫ সালে জাতিসংঘ সাধারণ পরিষদের কততম অধিবেশনের উচ্চপর্যায়ের সপ্তাহ অনুষ্ঠিত হয়?",
-        "opts_bn": "৮০তম|৭৯তম|৮১তম|৭৮তম",
-        "opts_en": "80th|79th|81st|78th",
+        "q_en": "Which session of the UN General Assembly held its high-level week in September 2025?",
+        "opts_bn": [
+          "৮০তম",
+          "৭৯তম",
+          "৮১তম",
+          "৭৮তম"
+        ],
+        "opts_en": [
+          "80th",
+          "79th",
+          "81st",
+          "78th"
+        ],
         "ans": 0,
         "exp_bn": "২০২৫ সালে জাতিসংঘ সাধারণ পরিষদের ৮০তম অধিবেশনের উচ্চপর্যায়ের সপ্তাহ অনুষ্ঠিত হয়।",
         "exp_en": "It was the high-level week of the 80th UN General Assembly session.",
@@ -943,9 +1073,19 @@
     "mcqs": [
       {
         "q_bn": "ডাকসু নির্বাচন ২০২৫ অনুষ্ঠিত হয় কবে?",
-        "q_en": "ডাকসু নির্বাচন ২০২৫ অনুষ্ঠিত হয় কবে?",
-        "opts_bn": "৯ সেপ্টেম্বর|১১ সেপ্টেম্বর|১৫ অক্টোবর|১৭ অক্টোবর",
-        "opts_en": "9 September|11 September|15 October|17 October",
+        "q_en": "When was the 2025 DUCSU election held?",
+        "opts_bn": [
+          "৯ সেপ্টেম্বর",
+          "১১ সেপ্টেম্বর",
+          "১৫ অক্টোবর",
+          "১৭ অক্টোবর"
+        ],
+        "opts_en": [
+          "9 September",
+          "11 September",
+          "15 October",
+          "17 October"
+        ],
         "ans": 0,
         "exp_bn": "ডাকসু নির্বাচন ৯ সেপ্টেম্বর ২০২৫ অনুষ্ঠিত হয়।",
         "exp_en": "The DUCSU election took place on 9 September 2025.",
@@ -1028,9 +1168,19 @@
     "mcqs": [
       {
         "q_bn": "Student–People Uprising Day কোন তারিখে পালিত হয়?",
-        "q_en": "Student–People Uprising Day কোন তারিখে পালিত হয়?",
-        "opts_bn": "৫ আগস্ট|১৬ জুলাই|১৭ অক্টোবর|২১ নভেম্বর",
-        "opts_en": "5 August|16 July|17 October|21 November",
+        "q_en": "On what date is Student–People Uprising Day observed?",
+        "opts_bn": [
+          "৫ আগস্ট",
+          "১৬ জুলাই",
+          "১৭ অক্টোবর",
+          "২১ নভেম্বর"
+        ],
+        "opts_en": [
+          "5 August",
+          "16 July",
+          "17 October",
+          "21 November"
+        ],
         "ans": 0,
         "exp_bn": "৫ আগস্ট Student–People Uprising Day পালিত হয়।",
         "exp_en": "Student–People Uprising Day is observed on 5 August.",
@@ -1113,9 +1263,19 @@
     "mcqs": [
       {
         "q_bn": "বাংলাদেশে প্রথমবার জুলাই শহীদ দিবস পালিত হয় কবে?",
-        "q_en": "বাংলাদেশে প্রথমবার জুলাই শহীদ দিবস পালিত হয় কবে?",
-        "opts_bn": "১৬ জুলাই ২০২৫|৫ আগস্ট ২০২৫|২৮ ফেব্রুয়ারি ২০২৫|১৭ অক্টোবর ২০২৫",
-        "opts_en": "16 July 2025|5 August 2025|28 February 2025|17 October 2025",
+        "q_en": "When was July Martyrs' Day first observed in Bangladesh?",
+        "opts_bn": [
+          "১৬ জুলাই ২০২৫",
+          "৫ আগস্ট ২০২৫",
+          "২৮ ফেব্রুয়ারি ২০২৫",
+          "১৭ অক্টোবর ২০২৫"
+        ],
+        "opts_en": [
+          "16 July 2025",
+          "5 August 2025",
+          "28 February 2025",
+          "17 October 2025"
+        ],
         "ans": 0,
         "exp_bn": "প্রথমবার দিবসটি ১৬ জুলাই ২০২৫ পালিত হয়।",
         "exp_en": "The day was first observed on 16 July 2025.",
@@ -1143,9 +1303,19 @@
     "mcqs": [
       {
         "q_bn": "বাংলাদেশ নারী ফুটবল দল প্রথমবার কোন টুর্নামেন্টে খেলার যোগ্যতা অর্জন করে?",
-        "q_en": "বাংলাদেশ নারী ফুটবল দল প্রথমবার কোন টুর্নামেন্টে খেলার যোগ্যতা অর্জন করে?",
-        "opts_bn": "AFC Women’s Asian Cup 2026|FIFA Women’s World Cup 2025|SAFF Women’s Championship 2025|Olympic Football 2028",
-        "opts_en": "AFC Women’s Asian Cup 2026|FIFA Women’s World Cup 2025|SAFF Women’s Championship 2025|Olympic Football 2028",
+        "q_en": "For which tournament did Bangladesh's women's football team qualify for the first time?",
+        "opts_bn": [
+          "AFC Women’s Asian Cup 2026",
+          "FIFA Women’s World Cup 2025",
+          "SAFF Women’s Championship 2025",
+          "Olympic Football 2028"
+        ],
+        "opts_en": [
+          "AFC Women’s Asian Cup 2026",
+          "FIFA Women’s World Cup 2025",
+          "SAFF Women’s Championship 2025",
+          "Olympic Football 2028"
+        ],
         "ans": 0,
         "exp_bn": "বাংলাদেশ প্রথমবার AFC Women’s Asian Cup 2026-এ খেলার যোগ্যতা অর্জন করে।",
         "exp_en": "Bangladesh qualified for the AFC Women’s Asian Cup 2026 for the first time.",
@@ -1186,9 +1356,19 @@
     "mcqs": [
       {
         "q_bn": "UN Water Convention-এ যোগদানকারী দক্ষিণ এশিয়ার প্রথম দেশ কোনটি?",
-        "q_en": "UN Water Convention-এ যোগদানকারী দক্ষিণ এশিয়ার প্রথম দেশ কোনটি?",
-        "opts_bn": "বাংলাদেশ|ভারত|নেপাল|ভুটান",
-        "opts_en": "Bangladesh|India|Nepal|Bhutan",
+        "q_en": "Which country became the first in South Asia to accede to the UN Water Convention?",
+        "opts_bn": [
+          "বাংলাদেশ",
+          "ভারত",
+          "নেপাল",
+          "ভুটান"
+        ],
+        "opts_en": [
+          "Bangladesh",
+          "India",
+          "Nepal",
+          "Bhutan"
+        ],
         "ans": 0,
         "exp_bn": "বাংলাদেশ দক্ষিণ এশিয়ার প্রথম দেশ হিসেবে ২৩ জুন ২০২৫ কনভেনশনে যোগ দেয়।",
         "exp_en": "Bangladesh became the first South Asian country to accede on 23 June 2025.",
@@ -1292,9 +1472,19 @@
     "mcqs": [
       {
         "q_bn": "UNOC3 ২০২৫ কোথায় অনুষ্ঠিত হয়?",
-        "q_en": "UNOC3 ২০২৫ কোথায় অনুষ্ঠিত হয়?",
-        "opts_bn": "নিস, ফ্রান্স|বেলেম, ব্রাজিল|জেনেভা, সুইজারল্যান্ড|নিউইয়র্ক, যুক্তরাষ্ট্র",
-        "opts_en": "Nice, France|Belém, Brazil|Geneva, Switzerland|New York, USA",
+        "q_en": "Where was the third UN Ocean Conference (UNOC3) held in 2025?",
+        "opts_bn": [
+          "নিস, ফ্রান্স",
+          "বেলেম, ব্রাজিল",
+          "জেনেভা, সুইজারল্যান্ড",
+          "নিউইয়র্ক, যুক্তরাষ্ট্র"
+        ],
+        "opts_en": [
+          "Nice, France",
+          "Belém, Brazil",
+          "Geneva, Switzerland",
+          "New York, USA"
+        ],
         "ans": 0,
         "exp_bn": "UNOC3 ফ্রান্সের নিসে অনুষ্ঠিত হয়।",
         "exp_en": "UNOC3 was held in Nice, France.",
@@ -1381,9 +1571,19 @@
     "mcqs": [
       {
         "q_bn": "সাইবার সুরক্ষা অধ্যাদেশ, ২০২৫ কবে জারি হয়?",
-        "q_en": "সাইবার সুরক্ষা অধ্যাদেশ, ২০২৫ কবে জারি হয়?",
-        "opts_bn": "২১ মে ২০২৫|১২ মে ২০২৫|১৬ জুলাই ২০২৫|১৭ অক্টোবর ২০২৫",
-        "opts_en": "21 May 2025|12 May 2025|16 July 2025|17 October 2025",
+        "q_en": "When was the Cyber Security Ordinance 2025 promulgated?",
+        "opts_bn": [
+          "২১ মে ২০২৫",
+          "১২ মে ২০২৫",
+          "১৬ জুলাই ২০২৫",
+          "১৭ অক্টোবর ২০২৫"
+        ],
+        "opts_en": [
+          "21 May 2025",
+          "12 May 2025",
+          "16 July 2025",
+          "17 October 2025"
+        ],
         "ans": 0,
         "exp_bn": "অধ্যাদেশটি ২১ মে ২০২৫ জারি হয়।",
         "exp_en": "The ordinance was promulgated on 21 May 2025.",
@@ -1475,9 +1675,19 @@
     "mcqs": [
       {
         "q_bn": "২০২৫ সালের মার্চে বাংলাদেশ সফর করেন কে?",
-        "q_en": "২০২৫ সালের মার্চে বাংলাদেশ সফর করেন কে?",
-        "opts_bn": "আন্তোনিও গুতেরেস|আন্তোনিও কস্তা|বান কি মুন|ফিলিপ্পো গ্রান্ডি",
-        "opts_en": "António Guterres|António Costa|Ban Ki-moon|Filippo Grandi",
+        "q_en": "Who visited Bangladesh as UN Secretary-General in March 2025?",
+        "opts_bn": [
+          "আন্তোনিও গুতেরেস",
+          "আন্তোনিও কস্তা",
+          "বান কি মুন",
+          "ফিলিপ্পো গ্রান্ডি"
+        ],
+        "opts_en": [
+          "António Guterres",
+          "António Costa",
+          "Ban Ki-moon",
+          "Filippo Grandi"
+        ],
         "ans": 0,
         "exp_bn": "জাতিসংঘ মহাসচিব আন্তোনিও গুতেরেস মার্চ ২০২৫-এ বাংলাদেশ সফর করেন।",
         "exp_en": "UN Secretary-General António Guterres visited Bangladesh in March 2025.",
@@ -1514,9 +1724,19 @@
     "mcqs": [
       {
         "q_bn": "জাতীয় নাগরিক পার্টি (NCP) কবে আত্মপ্রকাশ করে?",
-        "q_en": "জাতীয় নাগরিক পার্টি (NCP) কবে আত্মপ্রকাশ করে?",
-        "opts_bn": "২৮ ফেব্রুয়ারি ২০২৫|২৮ মার্চ ২০২৫|৫ আগস্ট ২০২৫|১৭ অক্টোবর ২০২৫",
-        "opts_en": "28 February 2025|28 March 2025|5 August 2025|17 October 2025",
+        "q_en": "When was the National Citizen Party (NCP) launched?",
+        "opts_bn": [
+          "২৮ ফেব্রুয়ারি ২০২৫",
+          "২৮ মার্চ ২০২৫",
+          "৫ আগস্ট ২০২৫",
+          "১৭ অক্টোবর ২০২৫"
+        ],
+        "opts_en": [
+          "28 February 2025",
+          "28 March 2025",
+          "5 August 2025",
+          "17 October 2025"
+        ],
         "ans": 0,
         "exp_bn": "NCP ২৮ ফেব্রুয়ারি ২০২৫ আত্মপ্রকাশ করে।",
         "exp_en": "The NCP was launched on 28 February 2025.",
