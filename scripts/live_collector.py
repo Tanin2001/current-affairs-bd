@@ -368,155 +368,175 @@ def archive_category(concern: str, headline: str) -> str:
 
 
 def collect_parliament_clippings(store):
-    """One-time archive backfill: up to 30 linked headlines per month from the
-    Bangladesh Parliament Library's public 2026 e-clipping index."""
-    meta=store.setdefault("archiveMeta",{})
-    done=set(meta.setdefault("parliamentClippings2026",[]))
-    added_total=0
-    for month in range(1,13):
-        month_id=f"2026-{month:02d}"
-        if month_id in done:
-            continue
-        page_url=f"https://library.parliament.gov.bd/e-clipping-single-archive-month.show/{month}/2026"
-        try:
-            raw=fetch(page_url,timeout=25).decode("utf-8","replace")
-            parser=Rows(); parser.feed(raw)
-            if "e-clipping" not in raw.lower() and "archive" not in raw.lower():
-                raise ValueError("Response did not look like the Parliament Library archive")
-            candidates=[]
-            for serial,row in enumerate(parser.rows):
-                cells=row.get("cells",[])
-                if len(cells)<7:
-                    continue
-                headline=(cells[1] or "").strip()
-                concern=(cells[2] or "").strip()
-                source=(cells[3] or "").strip() or "Bangladesh Parliament Library e-Clipping"
-                date_id=parse_date(cells[-1] or "")
-                if not headline or not date_id or not date_id.startswith(month_id):
-                    continue
-                lower=(headline+" "+concern).lower()
-                if any(x in lower for x in ["editorial", "op-ed", "opinion column", "সম্পাদকীয়", "মতামত কলাম"]):
-                    continue
-                direct=""
-                for href in row.get("hrefs",[]):
-                    absolute=urljoin(page_url,href)
-                    parsed=urlparse(absolute)
-                    host=(parsed.hostname or "").lower()
-                    if parsed.scheme in ("http","https") and host and host!="library.parliament.gov.bd":
-                        direct=absolute
-                        break
-                if not direct:
-                    continue
-                candidates.append({"serial":serial,"headline":headline,"concern":concern,"source":source,"date":date_id,"url":direct})
-            # Keep a broad but phone-friendly selection for each month.
-            candidates.sort(key=lambda x:(x["date"],-x["serial"]),reverse=True)
-            chosen=candidates[:30]
-            if not chosen:
-                print(f"Parliament archive {month_id}: no linked rows parsed; will retry later.",file=sys.stderr)
+    """Backfill phone-friendly monthly/yearly archives from the Parliament Library
+    for 2025 and 2026. Each year is tracked independently so failed months retry."""
+    meta = store.setdefault("archiveMeta", {})
+    added_total = 0
+
+    for archive_year in (2025, 2026):
+        archive_key = f"parliamentClippings{archive_year}"
+        done = set(meta.setdefault(archive_key, []))
+        for month in range(1, 13):
+            month_id = f"{archive_year}-{month:02d}"
+            if month_id in done:
                 continue
+            page_url = f"https://library.parliament.gov.bd/e-clipping-single-archive-month.show/{month}/{archive_year}"
+            try:
+                raw = fetch(page_url, timeout=25).decode("utf-8", "replace")
+                parser = Rows()
+                parser.feed(raw)
+                if "e-clipping" not in raw.lower() and "archive" not in raw.lower():
+                    raise ValueError("Response did not look like the Parliament Library archive")
 
-            month_record=next((x for x in store["months"] if x.get("date")==month_id),None)
-            if not month_record:
-                month_record={"date":month_id,"source":"parliament-library-archive","updatedAt":NOW.astimezone(dt.timezone.utc).isoformat(timespec="seconds").replace("+00:00","Z"),
-                    "title_en":f"Monthly Current Affairs — {month_id}","title_bn":f"মাসিক কারেন্ট অ্যাফেয়ার্স — {month_id}","sections":[],"mcqs":[]}
-                store["months"].append(month_record)
-            year_record=next((x for x in store["years"] if x.get("date")==YEAR_ID),None)
-            if not year_record:
-                year_record={"date":YEAR_ID,"source":"parliament-library-archive","updatedAt":NOW.astimezone(dt.timezone.utc).isoformat(timespec="seconds").replace("+00:00","Z"),
-                    "title_en":f"Yearly Current Affairs — {YEAR_ID}","title_bn":f"বার্ষিক কারেন্ট অ্যাফেয়ার্স — {YEAR_ID}","sections":[],"mcqs":[]}
-                store["years"].append(year_record)
+                candidates = []
+                for serial, row in enumerate(parser.rows):
+                    cells = row.get("cells", [])
+                    if len(cells) < 7:
+                        continue
+                    headline = (cells[1] or "").strip()
+                    concern = (cells[2] or "").strip()
+                    source = (cells[3] or "").strip() or "Bangladesh Parliament Library e-Clipping"
+                    date_id = parse_date(cells[-1] or "")
+                    if not headline or not date_id or not date_id.startswith(month_id):
+                        continue
+                    lower = (headline + " " + concern).lower()
+                    if any(x in lower for x in ["editorial", "op-ed", "opinion column", "সম্পাদকীয়", "মতামত কলাম"]):
+                        continue
+                    direct = ""
+                    for href in row.get("hrefs", []):
+                        absolute = urljoin(page_url, href)
+                        parsed = urlparse(absolute)
+                        host = (parsed.hostname or "").lower()
+                        if parsed.scheme in ("http", "https") and host and host != "library.parliament.gov.bd":
+                            direct = absolute
+                            break
+                    if direct:
+                        candidates.append({"serial": serial, "headline": headline, "concern": concern,
+                                           "source": source, "date": date_id, "url": direct})
 
-            digest=next((x for x in store["digest"] if (x.get("date","").startswith(month_id))),None)
-            if not digest:
-                last_day=dt.date(TODAY.year,month,1)
-                if month==12:
-                    end_day=31
-                else:
-                    end_day=(dt.date(TODAY.year,month+1,1)-dt.timedelta(days=1)).day
-                digest={"date":f"{month_id}-{end_day:02d}","updatedAt":NOW.astimezone(dt.timezone.utc).isoformat(timespec="seconds").replace("+00:00","Z"),"topics":[],"mcqs":[]}
-                store["digest"].append(digest)
+                candidates.sort(key=lambda x: (x["date"], -x["serial"]), reverse=True)
+                chosen = candidates[:30]
+                if not chosen:
+                    print(f"Parliament archive {month_id}: no linked rows parsed; will retry later.", file=sys.stderr)
+                    continue
 
-            def ensure_archive_section(record,cat):
-                sc=next((z for z in record.get("sections",[]) if z.get("cat")==cat),None)
-                if not sc:
-                    names={"bd":("Bangladesh","বাংলাদেশ"),"intl":("International Affairs","আন্তর্জাতিক বিষয়াবলি"),"eco":("Economy","অর্থনীতি"),"pol":("Politics & Governance","রাজনীতি ও প্রশাসন"),"sport":("Sports","খেলাধুলা"),"sci":("Science & Technology","বিজ্ঞান ও প্রযুক্তি"),"env":("Environment","পরিবেশ"),"hlt":("Health","স্বাস্থ্য"),"edu":("Education","শিক্ষা"),"law":("Law & Justice","আইন ও বিচার"),"def":("Defence & Security","প্রতিরক্ষা ও নিরাপত্তা"),"awd":("Awards & Achievements","পুরস্কার ও অর্জন")}
-                    en,bn=names.get(cat,("News","খবর"))
-                    sc={"cat":cat,"title_en":en,"title_bn":bn,"items":[]}
-                    record.setdefault("sections",[]).append(sc)
-                return sc
+                ts = NOW.astimezone(dt.timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z")
+                month_record = next((x for x in store["months"] if x.get("date") == month_id), None)
+                if not month_record:
+                    month_record = {"date": month_id, "source": "parliament-library-archive", "updatedAt": ts,
+                                    "title_en": f"Monthly Current Affairs — {month_id}",
+                                    "title_bn": f"মাসিক কারেন্ট অ্যাফেয়ার্স — {month_id}", "sections": [], "mcqs": []}
+                    store["months"].append(month_record)
+                year_record = next((x for x in store["years"] if x.get("date") == str(archive_year)), None)
+                if not year_record:
+                    year_record = {"date": str(archive_year), "source": "parliament-library-archive", "updatedAt": ts,
+                                   "title_en": f"Yearly Current Affairs — {archive_year}",
+                                   "title_bn": f"বার্ষিক কারেন্ট অ্যাফেয়ার্স — {archive_year}", "sections": [], "mcqs": []}
+                    store["years"].append(year_record)
 
-            bydate={}
-            month_add=0
-            for x in chosen:
-                cat=archive_category(x["concern"],x["headline"])
-                is_bn=any("\u0980" <= ch <= "\u09ff" for ch in x["headline"])
-                if is_bn:
-                    en="Original Bangla headline: "+x["headline"]
-                    bn=x["headline"]
-                    den="Headline archived by the Bangladesh Parliament Library e-Clipping service. Open the linked newspaper report for the full story."
-                    dbn="বাংলাদেশ জাতীয় সংসদ লাইব্রেরির e-Clipping আর্কাইভে সংরক্ষিত শিরোনাম। বিস্তারিত প্রতিবেদনের জন্য মূল সংবাদ-লিংক খুলুন।"
-                    lang="bn"
-                else:
-                    en=x["headline"]
-                    bn="মূল ইংরেজি শিরোনাম: "+x["headline"]
-                    den="Headline archived by the Bangladesh Parliament Library e-Clipping service. Open the linked newspaper report for the full story."
-                    dbn="বাংলাদেশ জাতীয় সংসদ লাইব্রেরির e-Clipping আর্কাইভে সংরক্ষিত ইংরেজি শিরোনাম। বিস্তারিত প্রতিবেদনের জন্য মূল সংবাদ-লিংক খুলুন।"
-                    lang="en"
-                item={"src":x["source"],"url":x["url"],"en":en,"bn":bn,"d_en":den,"d_bn":dbn,
-                      "feed":"parliament-archive","language":lang,"archiveConcern":x["concern"],"date":x["date"]}
-                monthly_sec=ensure_archive_section(month_record,cat)
-                yearly_sec=ensure_archive_section(year_record,cat)
-                month_seen={z.get("url") for sc in month_record["sections"] for z in sc.get("items",[])}
-                year_seen={z.get("url") for sc in year_record["sections"] for z in sc.get("items",[])}
-                if item["url"] not in month_seen:
-                    monthly_sec["items"].append(item)
-                    month_add+=1
-                if item["url"] not in year_seen:
-                    yearly_sec["items"].append(item)
-                topics=digest.setdefault("topics",[])
-                if not any(t.get("url")==item["url"] for t in topics):
-                    topics.append({"cat":cat,"title_en":en,"title_bn":bn,"sum_bn":dbn,"src":x["source"],"url":x["url"],"date":x["date"],"feed":"parliament-archive"})
-                bydate.setdefault(x["date"],[]).append(item)
+                digest = next((x for x in store["digest"] if x.get("date", "").startswith(month_id)), None)
+                if not digest:
+                    if month == 12:
+                        end_day = 31
+                    else:
+                        end_day = (dt.date(archive_year, month + 1, 1) - dt.timedelta(days=1)).day
+                    digest = {"date": f"{month_id}-{end_day:02d}", "updatedAt": ts, "topics": [], "mcqs": []}
+                    store["digest"].append(digest)
 
-            # Restore browsable daily editions for the archived dates as well as monthly/yearly summaries.
-            for date_id,items in bydate.items():
-                ed=next((x for x in store["editions"] if x.get("date")==date_id),None)
-                if not ed:
-                    ed={"date":date_id,"source":"parliament-library-archive","updatedAt":NOW.astimezone(dt.timezone.utc).isoformat(timespec="seconds").replace("+00:00","Z"),
-                        "title_en":f"Daily Current Affairs — {date_id}","title_bn":f"দৈনিক কারেন্ট অ্যাফেয়ার্স — {date_id}","top":[],"sections":[],"mcqs":[]}
-                    store["editions"].append(ed)
-                added_for_day=[]
-                for item in items:
-                    cat=archive_category(item.get("archiveConcern",""),item.get("en",""))
-                    day_sec=ensure_archive_section(ed,cat)
-                    if not any(z.get("url")==item["url"] for sec in ed["sections"] for z in sec.get("items",[])):
-                        day_sec["items"].append(item)
-                        added_for_day.append(item)
-                if added_for_day:
-                    existing_top=ed.get("top",[])
-                    for item in added_for_day:
-                        if len(existing_top)<4:
-                            existing_top.append({"en":item["en"],"bn":item["bn"]})
-                    ed["top"]=existing_top
-                    ed["updatedAt"]=NOW.astimezone(dt.timezone.utc).isoformat(timespec="seconds").replace("+00:00","Z")
-            if month_add:
-                ts=NOW.astimezone(dt.timezone.utc).isoformat(timespec="seconds").replace("+00:00","Z")
-                month_record["updatedAt"]=ts
-                year_record["updatedAt"]=ts
-                digest["updatedAt"]=ts
-                month_record.setdefault("archiveSource","Bangladesh Parliament Library e-Clipping 2026")
-                year_record.setdefault("archiveSource","Bangladesh Parliament Library e-Clipping 2026")
-                digest.setdefault("archiveSource","Bangladesh Parliament Library e-Clipping 2026")
-                added_total+=month_add
-            done.add(month_id)
-            print(f"Parliament archive {month_id}: {month_add} new linked headlines from {len(chosen)} selected.")
-        except Exception as e:
-            print(f"Parliament archive {month_id} skipped: {e}",file=sys.stderr)
-    meta["parliamentClippings2026"]=sorted(done)
-    store["months"].sort(key=lambda x:x.get("date",""),reverse=True)
-    store["years"].sort(key=lambda x:x.get("date",""),reverse=True)
-    store["digest"].sort(key=lambda x:x.get("date",""),reverse=True)
-    store["editions"].sort(key=lambda x:x.get("date",""),reverse=True)
+                def ensure_archive_section(record, cat):
+                    sc = next((z for z in record.get("sections", []) if z.get("cat") == cat), None)
+                    if not sc:
+                        names = {
+                            "bd": ("Bangladesh", "বাংলাদেশ"), "intl": ("International Affairs", "আন্তর্জাতিক বিষয়াবলি"),
+                            "eco": ("Economy", "অর্থনীতি"), "pol": ("Politics & Governance", "রাজনীতি ও প্রশাসন"),
+                            "sport": ("Sports", "খেলাধুলা"), "sci": ("Science & Technology", "বিজ্ঞান ও প্রযুক্তি"),
+                            "env": ("Environment", "পরিবেশ"), "hlt": ("Health", "স্বাস্থ্য"),
+                            "edu": ("Education", "শিক্ষা"), "law": ("Law & Justice", "আইন ও বিচার"),
+                            "def": ("Defence & Security", "প্রতিরক্ষা ও নিরাপত্তা"),
+                            "awd": ("Awards & Achievements", "পুরস্কার ও অর্জন")
+                        }
+                        en, bn = names.get(cat, ("News", "খবর"))
+                        sc = {"cat": cat, "title_en": en, "title_bn": bn, "items": []}
+                        record.setdefault("sections", []).append(sc)
+                    return sc
+
+                bydate = {}
+                month_add = 0
+                month_seen = {z.get("url") for sc in month_record["sections"] for z in sc.get("items", [])}
+                year_seen = {z.get("url") for sc in year_record["sections"] for z in sc.get("items", [])}
+                topic_seen = {z.get("url") for z in digest.get("topics", [])}
+                for x in chosen:
+                    cat = archive_category(x["concern"], x["headline"])
+                    is_bn = any("\\u0980" <= ch <= "\\u09ff" for ch in x["headline"])
+                    if is_bn:
+                        en = "Original Bangla headline: " + x["headline"]
+                        bn = x["headline"]
+                        den = "Headline archived by the Bangladesh Parliament Library e-Clipping service. Open the linked newspaper report for the full story."
+                        dbn = "বাংলাদেশ জাতীয় সংসদ লাইব্রেরির e-Clipping আর্কাইভে সংরক্ষিত শিরোনাম। বিস্তারিত প্রতিবেদনের জন্য মূল সংবাদ-লিংক খুলুন।"
+                        lang = "bn"
+                    else:
+                        en = x["headline"]
+                        bn = "মূল ইংরেজি শিরোনাম: " + x["headline"]
+                        den = "Headline archived by the Bangladesh Parliament Library e-Clipping service. Open the linked newspaper report for the full story."
+                        dbn = "বাংলাদেশ জাতীয় সংসদ লাইব্রেরির e-Clipping আর্কাইভে সংরক্ষিত ইংরেজি শিরোনাম। বিস্তারিত প্রতিবেদনের জন্য মূল সংবাদ-লিংক খুলুন।"
+                        lang = "en"
+                    item = {"src": x["source"], "url": x["url"], "en": en, "bn": bn, "d_en": den, "d_bn": dbn,
+                            "feed": "parliament-archive", "language": lang, "archiveConcern": x["concern"], "date": x["date"]}
+                    if item["url"] not in month_seen:
+                        ensure_archive_section(month_record, cat)["items"].append(item)
+                        month_seen.add(item["url"])
+                        month_add += 1
+                    if item["url"] not in year_seen:
+                        ensure_archive_section(year_record, cat)["items"].append(item)
+                        year_seen.add(item["url"])
+                    if item["url"] not in topic_seen:
+                        digest.setdefault("topics", []).append({"cat": cat, "title_en": en, "title_bn": bn, "sum_bn": dbn,
+                                                               "src": x["source"], "url": x["url"], "date": x["date"],
+                                                               "feed": "parliament-archive"})
+                        topic_seen.add(item["url"])
+                    bydate.setdefault(x["date"], []).append(item)
+
+                for date_id, items in bydate.items():
+                    ed = next((x for x in store["editions"] if x.get("date") == date_id), None)
+                    if not ed:
+                        ed = {"date": date_id, "source": "parliament-library-archive", "updatedAt": ts,
+                              "title_en": f"Daily Current Affairs — {date_id}",
+                              "title_bn": f"দৈনিক কারেন্ট অ্যাফেয়ার্স — {date_id}", "top": [], "sections": [], "mcqs": []}
+                        store["editions"].append(ed)
+                    added_for_day = []
+                    for item in items:
+                        cat = archive_category(item.get("archiveConcern", ""), item.get("en", ""))
+                        day_sec = ensure_archive_section(ed, cat)
+                        if not any(z.get("url") == item["url"] for sec in ed["sections"] for z in sec.get("items", [])):
+                            day_sec["items"].append(item)
+                            added_for_day.append(item)
+                    if added_for_day:
+                        existing_top = ed.get("top", [])
+                        for item in added_for_day:
+                            if len(existing_top) < 4:
+                                existing_top.append({"en": item["en"], "bn": item["bn"]})
+                        ed["top"] = existing_top
+                        ed["updatedAt"] = ts
+
+                if month_add:
+                    month_record["updatedAt"] = ts
+                    year_record["updatedAt"] = ts
+                    digest["updatedAt"] = ts
+                    month_record.setdefault("archiveSource", f"Bangladesh Parliament Library e-Clipping {archive_year}")
+                    year_record.setdefault("archiveSource", f"Bangladesh Parliament Library e-Clipping {archive_year}")
+                    digest.setdefault("archiveSource", f"Bangladesh Parliament Library e-Clipping {archive_year}")
+                    added_total += month_add
+                done.add(month_id)
+                print(f"Parliament archive {month_id}: {month_add} new linked headlines from {len(chosen)} selected.")
+            except Exception as exc:
+                print(f"Parliament archive {month_id} skipped: {exc}", file=sys.stderr)
+
+        meta[archive_key] = sorted(done)
+
+    store["months"].sort(key=lambda x: x.get("date", ""), reverse=True)
+    store["years"].sort(key=lambda x: x.get("date", ""), reverse=True)
+    store["digest"].sort(key=lambda x: x.get("date", ""), reverse=True)
+    store["editions"].sort(key=lambda x: x.get("date", ""), reverse=True)
     return added_total
 
 
