@@ -698,6 +698,7 @@ def main():
         print(f"Current day {date_id}; updatedAt={store['updatedAt']}")
     else:
         print(f"No new content on {date_id}; collector heartbeat will still be published.")
+    store["note"] = "Historical archives use up to 30 linked newspaper clippings per month from the Bangladesh Parliament Library e-Clipping service for 2025 and 2026; these are selected linked headlines, not full-text newspaper reproductions. Curated exam-focused Current Affairs are maintained separately in data/current_affairs.json, with Bangladesh and International categories and related MCQs in Quiz Center. The live RSS/Teletalk collector runs on an approximate 15-minute GitHub Actions schedule."
     # Always publish a heartbeat so a quiet news cycle is distinguishable from a stopped collector.
     STORE.write_text(json.dumps(store,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     print(f"Collector check completed at {checked_at}; RSS feeds OK: {successful_feeds}/{len(FEEDS)}; Teletalk: {job_status['status']}.")
