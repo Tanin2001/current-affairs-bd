@@ -1,15 +1,23 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T13:57:49Z",
+  "updatedAt": "2026-12-16T14:03:40Z",
   "note": "The 2026 public archive is reconstructed from Bangladesh Parliament Library e-Clipping: 356 linked headlines across 12 months and daily entries for 22 clipping dates, plus 6 researched key-date snapshots. Monthly archives use a phone-friendly selection of up to 30 linked clippings per month; this is not a full-text export of every original Claude Artifact record or every newspaper clipping. The live collector imports publisher RSS headlines and checks the official Teletalk jobs page on staggered approximately 15-minute cycles.",
   "editions": [
     {
       "date": "2026-12-16",
       "source": "live-feed",
-      "updatedAt": "2026-12-16T13:55:40Z",
+      "updatedAt": "2026-12-16T14:01:33Z",
       "title_en": "Daily Current Affairs — 2026-12-16",
       "title_bn": "দৈনিক কারেন্ট অ্যাফেয়ার্স — 2026-12-16",
       "top": [
+        {
+          "en": "Original Bangla headline: ফের সেঞ্চুরিতে রোহিতের ‘দানবীয়’ ১৭৯, ভারতের চারশ ছুঁইছুঁই পুঁজি",
+          "bn": "ফের সেঞ্চুরিতে রোহিতের ‘দানবীয়’ ১৭৯, ভারতের চারশ ছুঁইছুঁই পুঁজি"
+        },
+        {
+          "en": "Original Bangla headline: ছোট্ট সেই আবিরার নামেই হচ্ছে বগা সেতু",
+          "bn": "ছোট্ট সেই আবিরার নামেই হচ্ছে বগা সেতু"
+        },
         {
           "en": "Original Bangla headline: সীমান্তে হঠাৎ বালুর বস্তার বাঙ্কার, চলছে বিশেষ নজরদারি",
           "bn": "সীমান্তে হঠাৎ বালুর বস্তার বাঙ্কার, চলছে বিশেষ নজরদারি"
@@ -17,14 +25,6 @@
         {
           "en": "Original Bangla headline: ঢাকা বিশ্ববিদ্যালয়ে নানান আয়োজনে বিজয় দিবস উদযাপন",
           "bn": "ঢাকা বিশ্ববিদ্যালয়ে নানান আয়োজনে বিজয় দিবস উদযাপন"
-        },
-        {
-          "en": "Original Bangla headline: মুক্তিযুদ্ধ শেষে রেসকোর্সে আত্মসমর্পণ ও চূড়ান্ত বিজয়",
-          "bn": "মুক্তিযুদ্ধ শেষে রেসকোর্সে আত্মসমর্পণ ও চূড়ান্ত বিজয়"
-        },
-        {
-          "en": "Original Bangla headline: আমরা মানবিক বাংলাদেশ গড়তে চাই, যেখানে বৈষম্য থাকবে না",
-          "bn": "আমরা মানবিক বাংলাদেশ গড়তে চাই, যেখানে বৈষম্য থাকবে না"
         }
       ],
       "sections": [
@@ -3320,6 +3320,30 @@
               "language": "bn",
               "publishedAt": "2026-12-16T13:38:29Z",
               "date": "2026-12-16"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/sports/cricket/1190990",
+              "en": "Original Bangla headline: ফের সেঞ্চুরিতে রোহিতের ‘দানবীয়’ ১৭৯, ভারতের চারশ ছুঁইছুঁই পুঁজি",
+              "bn": "ফের সেঞ্চুরিতে রোহিতের ‘দানবীয়’ ১৭৯, ভারতের চারশ ছুঁইছুঁই পুঁজি",
+              "d_en": "Original Bengali-source description: সিরিজে ১-০ ব্যবধানে পিছিয়ে আছে ভারত। প্রথম ওয়ানডেতে ৩৪০ রানের বড় সংগ্রহ গড়েও লঙ্কানদের বিপক্ষে জিততে পারেনি। এবার আরও বড় সংগ্রহ দাঁড় করিয়েছে স্বাগতিকরা...",
+              "d_bn": "সিরিজে ১-০ ব্যবধানে পিছিয়ে আছে ভারত। প্রথম ওয়ানডেতে ৩৪০ রানের বড় সংগ্রহ গড়েও লঙ্কানদের বিপক্ষে জিততে পারেনি। এবার আরও বড় সংগ্রহ দাঁড় করিয়েছে স্বাগতিকরা...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-16T14:00:53Z",
+              "date": "2026-12-16"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1190989",
+              "en": "Original Bangla headline: ছোট্ট সেই আবিরার নামেই হচ্ছে বগা সেতু",
+              "bn": "ছোট্ট সেই আবিরার নামেই হচ্ছে বগা সেতু",
+              "d_en": "Original Bengali-source description: একটি চিঠি বদলে দিল দীর্ঘদিনের অপেক্ষার গল্প। লোহালিয়া নদীর ওপর বগা সেতু নির্মাণের দাবি জানিয়ে প্রধানমন্ত্রী তারেক রহমানের কাছে চিঠি লিখেছিল দুই ভাই-বোন...",
+              "d_bn": "একটি চিঠি বদলে দিল দীর্ঘদিনের অপেক্ষার গল্প। লোহালিয়া নদীর ওপর বগা সেতু নির্মাণের দাবি জানিয়ে প্রধানমন্ত্রী তারেক রহমানের কাছে চিঠি লিখেছিল দুই ভাই-বোন...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-16T13:54:47Z",
+              "date": "2026-12-16"
             }
           ]
         },
@@ -3435,7 +3459,7 @@
               "url": "https://www.tbsnews.net/supplement/operation-jackpot-naval-commandos-who-struck-water-1634566",
               "en": "Operation Jackpot: The naval commandos who struck from the water",
               "bn": "অপারেশন জ্যাকপট: নৌ কমান্ডোরা যারা জল থেকে আঘাত করেছিল",
-              "d_en": "Around midnight on 15 August 1971, young men with fins on their feet and limpet mines strapped to their bodies slipped into dark water at Chattogram, Mongla, Chandpur and Narayanganj. By dawn, ships were burning or sinking in all four ports. Operation Jackpot was among the most audacious actions of the Liberation War – and it announced that Bangladesh's rivers and harbours had become a front. In 1971, the country's ports and vast river network carried much of the troops, ammunition, fuel and food that sustained the occupation, as well as the jute exports through which the regime projected an image of normality to the world. A force that could strike those waterways at the occupation's lifeline. At the core of the naval commando force were Bengali sailors and submariners of the Pakistan Navy. Eight of them had been in France, training, when the crackdown began. They escaped, crossed Europe and reached India to join the struggle. Alongside them were young freedom fighters picked from training camps for their swimming ability and nerve – many of them students who had never seen a ship's hull from below. Under the command of Colonel M A G Osmani, a secret training camp was set up at Palashi, on the Bhagirathi river – close to the field where Bengal had lost its independence in 1757. Recruits trained for weeks in long-distance swimming, moving underwater with minimal disturbance, night navigation and fixing limpet mines to steel hulls. Secrecy was everything. The teams infiltrated in small groups through occupied territory with their equipment hidden, and waited for a signal that came over the radio: particular Bengali songs broadcast at pre-arranged times. The first told the teams to stand by, the second that the attack would go in within 24 hours. To any Pakistani listener, it was ordinary music; to the commandos, it was the order to move. At Chattogram, the largest team swam out into the Karnaphuli and fixed mines to ships at the port's jetties and moorings. At Mongla, commandos targeted merchant vessels at anchor in the Pashur. At Chandpur and Narayanganj, at the heart of the inland transport system, teams struck vessels moored along the banks. The explosions came in the early hours. Ships were holed or sunk to the bottom, and port operations were thrown into chaos. Authorities who had insisted the province was under control faced coordinated attacks in four ports on the same night. The naval commandos forced the Pakistan Army to divert troops, guards and patrol craft to protect its entire transport system. Foreign shipping lines and insurers grew wary of East Pakistani ports, and the attacks drew international attention just as the regime was trying to persuade the world that things had returned to normal. For the freedom fighters, Jackpot brought a surge of morale, and further raids kept the waterways insecure until the end of the war. Jackpot was not a naval battle between fleets. It was a commando operation carried out by men who swam into guarded harbours at night, with explosives on their bodies and no protection if spotted. Their success helped lay the foundations of the Bangladesh Navy, and left an image that endures in the national memory of 1971: a lone swimmer in dark water, carrying the war to the occupier's ships, proving that the rivers of Bangladesh could fight back. Sources: Banglapedia, MP-IDSA's 1971 India–Pakistan War, The Daily Star (including Commodore A. W. Chowdhury's firsthand account), and The Business Standard. The Battles to Victory / Operation jackpot / Liberation War 1971 While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments.",
+              "d_en": "Around midnight on 15 August 1971, young men with fins on their feet and limpet mines strapped to their bodies slipped into dark water at Chattogram, Mongla, Chandpur and Narayanganj. By dawn, ships were burning or sinking in all four ports. Operation Jackpot was among the most audacious actions of the Liberation War – and it announced that Bangladesh's rivers and harbours had become a front. In 1971, the country's ports and vast river network carried much of the troops, ammunition, fuel and food that sustained the occupation, as well as the jute exports through which the regime projected an image of normality to the world. A force that could strike those waterways at the occupation's lifeline. A nation was born on the road to victory. The journey from the brutal crackdown of 25 March 1971 to the surrender at Race Course Maidan remains one of the defining chapters in Bangladesh's history. Explore The Road to Race Course Maidan: Story of Bangladesh's Victory and revisit the sacrifices behind independence. At the core of the naval commando force were Bengali sailors and submariners of the Pakistan Navy. Eight of them had been in France, training, when the crackdown began. They escaped, crossed Europe and reached India to join the struggle. Alongside them were young freedom fighters picked from training camps for their swimming ability and nerve – many of them students who had never seen a ship's hull from below. Under the command of Colonel M A G Osmani, a secret training camp was set up at Palashi, on the Bhagirathi river – close to the field where Bengal had lost its independence in 1757. Recruits trained for weeks in long-distance swimming, moving underwater with minimal disturbance, night navigation and fixing limpet mines to steel hulls. Secrecy was everything. The teams infiltrated in small groups through occupied territory with their equipment hidden, and waited for a signal that came over the radio: particular Bengali songs broadcast at pre-arranged times. The first told the teams to stand by, the second that the attack would go in within 24 hours. To any Pakistani listener, it was ordinary music; to the commandos, it was the order to move. At Chattogram, the largest team swam out into the Karnaphuli and fixed mines to ships at the port's jetties and moorings. At Mongla, commandos targeted merchant vessels at anchor in the Pashur. At Chandpur and Narayanganj, at the heart of the inland transport system, teams struck vessels moored along the banks. The explosions came in the early hours. Ships were holed or sunk to the bottom, and port operations were thrown into chaos. Authorities who had insisted the province was under control faced coordinated attacks in four ports on the same night. The naval commandos forced the Pakistan Army to divert troops, guards and patrol craft to protect its entire transport system. Foreign shipping lines and insurers grew wary of East Pakistani ports, and the attacks drew international attention just as the regime was trying to persuade the world that things had returned to normal. For the freedom fighters, Jackpot brought a surge of morale, and further raids kept the waterways insecure until the end of the war. Jackpot was not a naval battle between fleets. It was a commando operation carried out by men who swam into guarded harbours at night, with explosives on their bodies and no protection if spotted. Their success helped lay the foundations of the Bangladesh Navy, and left an image that endures in the national memory of 1971: a lone swimmer in dark water, carrying the war to the occupier's ships, proving that the rivers of Bangladesh could fight back. Sources: Banglapedia, MP-IDSA's 1971 India–Pakistan War, The Daily Star (including Commodore A. W. Chowdhury's firsthand account), and The Business Standard. The Battles to Victory / Operation jackpot / Liberation War 1971",
               "d_bn": "1971 সালের 15 আগস্ট মধ্যরাতে, পায়ে পাখনা এবং শরীরে লিম্পেট মাইন বাঁধা যুবকরা চট্টগ্রাম, মংলা, চাঁদপুর এবং নারায়ণগঞ্জে অন্ধকার জলে পড়ে যায়। ভোর নাগাদ, চারটি বন্দরে জাহাজ জ্বলছিল বা ডুবছিল। অপারেশন জ্যাকপট ছিল মুক্তিযুদ্ধের সবচেয়ে দুঃসাহসী কর্মকাণ্ডের মধ্যে একটি - এবং এটি ঘোষণা করেছিল যে বাংলাদেশের নদী ও বন্দরগুলি একটি সম্মুখভাগে পরিণত হয়েছে। 1971 সালে, দেশের বন্দর এবং বিস্তীর্ণ নদী নেটওয়ার্কগুলি বেশিরভাগ সৈন্য, গোলাবারুদ, জ্বালানী এবং খাদ্য বহন করেছিল যা এই দখলকে টিকিয়ে রেখেছিল, সেইসাথে পাট রপ্তানি যার মাধ্যমে শাসন বিশ্বের কাছে স্বাভাবিকতার একটি চিত্র তুলে ধরেছিল। এমন একটি শক্তি যা দখলদারদের লাইফলাইনে সেই জলপথগুলিকে আঘাত করতে পারে। নৌ-কমান্ডো বাহিনীর মূল অংশে ছিল পাকিস্তান নৌবাহিনীর বাঙালি নাবিক ও সাবমেরিনার্স। তাদের মধ্যে আটজন ফ্রান্সে প্রশিক্ষণ নিয়েছিলেন, যখন ক্র্যাকডাউন শুরু হয়েছিল। তারা পালিয়ে যায়, ইউরোপ অতিক্রম করে ভারতে এসে সংগ্রামে যোগ দেয়। তাদের পাশাপাশি তরুণ মুক্তিযোদ্ধারা তাদের সাঁতারের দক্ষতা এবং স্নায়ুর জন্য প্রশিক্ষণ শিবির থেকে বাছাই করা হয়েছিল – তাদের মধ্যে অনেক ছাত্র যারা কখনও নীচে থেকে জাহাজের হুল দেখেনি। কর্নেল এম এ জি ওসমানীর নেতৃত্বে, ভাগীরথী নদীর তীরে পলাশীতে একটি গোপন প্রশিক্ষণ শিবির স্থাপন করা হয়েছিল - 1757 সালে যেখানে বাংলা তার স্বাধীনতা হারিয়েছিল সেই মাঠের কাছাকাছি। রিক্রুটরা কয়েক সপ্তাহ ধরে দীর্ঘ দূরত্বের সাঁতারে, ন্যূনতম ঝামেলার সাথে পানির নিচে চলাফেরা, রাত্রিকালীন নেভিগেশন এবং হুলমাইন স্টাইল ফিক্সের প্রশিক্ষণ নিয়েছিল। গোপনীয়তা ছিল সবকিছু। দলগুলি তাদের সরঞ্জাম লুকিয়ে দখলকৃত অঞ্চলের মধ্য দিয়ে ছোট দলে অনুপ্রবেশ করেছিল এবং রেডিওতে আসা একটি সংকেতের জন্য অপেক্ষা করেছিল: পূর্ব-বিন্যস্ত সময়ে প্রচারিত বিশেষ বাংলা গান। প্রথমটি দলগুলিকে পাশে থাকতে বলেছিল, দ্বিতীয়টি বলেছিল যে আক্রমণটি 24 ঘন্টার মধ্যে চলে যাবে। যে কোনো পাকিস্তানি শ্রোতার কাছে এটা ছিল সাধারণ সঙ্গীত; কমান্ডোদের কাছে, এটি সরানোর আদেশ ছিল। চট্টগ্রামে, সবচেয়ে বড় দলটি কর্ণফুলীতে সাঁতরে বেরিয়ে আসে এবং বন্দরের জেটি ও মুরিংগুলিতে জাহাজে মাইন স্থাপন করে। মংলায়, পশুর নোঙ্গরস্থলে কমান্ডোরা বণিক জাহাজগুলিকে লক্ষ্য করে। চাঁদপুর ও নারায়ণগঞ্জে, অভ্যন্তরীণ পরিবহন ব্যবস্থার প্রাণকেন্দ্রে, দলগুলো তীর বরাবর নৌযানগুলোকে আঘাত করে। ভোররাতে বিস্ফোরণগুলো ঘটে। জাহাজগুলি ছিদ্র করা হয়েছিল বা নীচে ডুবে গিয়েছিল এবং বন্দর অপারেশনগুলি বিশৃঙ্খলার মধ্যে ফেলেছিল। কর্তৃপক্ষ যারা জোর দিয়েছিল যে প্রদেশটি নিয়ন্ত্রণে ছিল তারা একই রাতে চারটি বন্দরে সমন্বিত আক্রমণের মুখোমুখি হয়েছিল। নৌ-কমান্ডোরা পাকিস্তান সেনাবাহিনীকে তার সমগ্র পরিবহন ব্যবস্থা রক্ষার জন্য সৈন্য, রক্ষীবাহিনী এবং টহল নৈপুণ্যকে সরিয়ে দিতে বাধ্য করেছিল। বিদেশী শিপিং লাইন এবং বীমাকারীরা পূর্ব পাকিস্তানের বন্দরগুলির বিষয়ে সতর্ক হয়ে ওঠে এবং আক্রমণগুলি আন্তর্জাতিক দৃষ্টি আকর্ষণ করেছিল ঠিক যখন সরকার বিশ্বকে বোঝানোর চেষ্টা করছিল যে পরিস্থিতি স্বাভাবিক হয়েছে। মুক্তিযোদ্ধাদের জন্য, জ্যাকপট মনোবলের ঊর্ধ্বগতি এনেছিল, এবং আরও অভিযান যুদ্ধের শেষ না হওয়া পর্যন্ত জলপথগুলিকে অনিরাপদ রেখেছিল। জ্যাকপট বহরের মধ্যে নৌ যুদ্ধ ছিল না। এটি ছিল একটি কমান্ডো অপারেশন যা পুরুষদের দ্বারা পরিচালিত হয়েছিল যারা রাতে সুরক্ষিত পোতাশ্রয়ে সাঁতরে যায়, তাদের শরীরে বিস্ফোরক ছিল এবং দেখা গেলে কোন সুরক্ষা ছিল না। তাদের সাফল্য বাংলাদেশ নৌবাহিনীর ভিত্তি স্থাপনে সহায়তা করেছিল এবং 1971 সালের জাতীয় স্মৃতিতে স্থায়ী একটি চিত্র রেখে গিয়েছিল: অন্ধকার জলে একাকী সাঁতারু, দখলদারের জাহাজে যুদ্ধ নিয়ে যাওয়া, প্রমাণ করে যে বাংলাদেশের নদীগুলি লড়াই করতে পারে। বিজয়ের যুদ্ধ / অপারেশন জ্যাকপট / মুক্তিযুদ্ধ 1971 যদিও বেশিরভাগ মন্তব্য পোস্ট করা হবে যদি সেগুলি বিষয়ভিত্তিক হয় এবং আপত্তিজনক না হয়, তবে সংযম সিদ্ধান্তগুলি বিষয়ভিত্তিক। প্রকাশিত মন্তব্য পাঠকদের নিজস্ব মতামত এবং বিজনেস স্ট্যান্ডার্ড পাঠকদের কোনো মন্তব্যকে সমর্থন করে না। প্রধান কার্যালয়-৪/এ, ইস্কাটন গার্ডেন, ঢাকা- ১০০০",
               "feed": "rss",
               "language": "en",
@@ -4438,6 +4462,24 @@
               "language": "bn",
               "publishedAt": "2026-12-16T11:01:11Z",
               "date": "2026-12-16"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/thoughts/china-shock-20-global-industrial-transformation-and-its-implications-bangladesh-1635326",
+              "en": "China Shock 2.0: Global industrial transformation and its implications for Bangladesh",
+              "bn": "",
+              "d_en": "In August this year, an enormous cargo ship arrived at Khorfakkan Port in the United Arab Emirates, carrying more than 6,000 electric and hybrid vehicles from China. The 220-metre-long vessel, BYD Changsha, has 16 decks and can accommodate 9,200 cars. It belongs to a dedicated shipping fleet operated by the very company that manufactures the cars. Less than three years ago, BYD had no such fleet. Today, it operates eight automobile carriers capable of transporting nearly 65,000 vehicles at a time. In October, the company revealed that it had acquired another ten ships to expand its international shipping capacity. As recently as 2020, China exported around one million automobiles a year. It overtook Germany in 2022 and Japan in 2023 to become the world's largest automobile exporter in terms of volume. By June 2026, China was exporting in a single month roughly as many vehicles as it had exported in the whole of 2020. The automobile industry is perhaps the most striking manifestation of a much wider transformation. From textiles, footwear and household goods to electric vehicles, sophisticated machinery, industrial robots and renewable energy technologies, China has acquired formidable competitive strengths across an exceptionally broad spectrum of manufacturing. Its ability to combine technological sophistication with competitive production costs and manufacturing on a truly grand scale is unsettling established industrial powers and creating formidable challenges for countries still aspiring to industrialise. Twenty-two years ago, Nobel laureate Paul Samuelson posed an uncomfortable question about precisely this kind of development. What would happen if China acquired technological advantages in industries in which the United States had traditionally excelled? Drawing on David Ricardo's two-century-old theory of comparative advantage, Samuelson demonstrated that technological progress in China could, under certain circumstances, permanently reduce real income of the United States. What was largely a theoretical proposition in 2004 has now gained practical significance. It is particularly relevant to what international trade economists and commentators increasingly describe as China Shock 2.0. From the first China shock to China Shock 2.0 The term 'China shock' gained prominence in the international economics literature through the work of David Autor, David Dorn and Gordon Hanson, who extensively studied the consequences of rising Chinese import competition for American labour markets. China's accession to the World Trade Organization (WTO) in 2001 accelerated its integration into the global economy. Within a remarkably short period, Chinese manufactured goods reached almost every shopping centre and retail outlet across the developed world. There were enormous benefits. Consumers gained access to inexpensive manufactured goods, businesses benefited from cheaper intermediate inputs, and multinational companies found new opportunities to organise production internationally. For China itself, being the factory of the world, the expansion of manufacturing and international trade was instrumental in one of the most remarkable episodes of economic development and poverty reduction in recorded history. The adjustment elsewhere was, nevertheless, uneven. Autor and his colleagues found that in American regions particularly exposed to Chinese import competition, employment and wage losses persisted for considerably longer than conventional economic analysis would have suggested. Workers displaced from manufacturing often struggled to find alternative employment offering comparable earnings. The developments now being discussed under China Shock 2.0 are somewhat different. In a study published in May 2026, economists associated with the US Federal Reserve distinguish the first episode, covering 2000–2007, from the more recent phase beginning in 2018. China's share of global merchandise exports, which was less than 4 per cent in 2000, rose to around 9 per cent in 2007. From an already substantial 13.1 per cent in 2018, it increased further to 16.3 per cent in 2024. In 2025, China's merchandise trade surplus reached approximately $1.2 trillion. During the first episode, China's export expansion was particularly pronounced in relatively labour-intensive manufacturing, although electronics and other industries were also important. The current expansion increasingly involves industries that have traditionally supported high incomes, skilled employment and technological leadership in advanced economies. European automobile manufacturers, Japanese machinery producers and U.S. technology companies are encountering a very different competitive environment.",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-16T13:45:00Z",
+              "date": "2026-12-16",
+              "det": {
+                "upd": "2026-12-16T13:45:00Z",
+                "what": "In August this year, an enormous cargo ship arrived at Khorfakkan Port in the United Arab Emirates, carrying more than 6,000 electric and hybrid vehicles from China. The 220-metre-long vessel, BYD Changsha, has 16 decks and can accommodate 9,200 cars. It belongs to a dedicated shipping fleet operated by the very company that manufactures the cars. Less than three years ago, BYD had no such fleet. Today, it operates eight automobile carriers capable of transporting nearly 65,000 vehicles at a time. In October, the company revealed that it had acquired another ten ships to expand its international shipping capacity. As recently as 2020, China exported around one million automobiles a year. It overtook Germany in 2022 and Japan in 2023 to become the world's largest automobile exporter in terms of volume. By June 2026, China was exporting in a single month roughly as many vehicles as it had exported in the whole of 2020. The automobile industry is perhaps the most striking manifestation of a much wider transformation. From textiles, footwear and household goods to electric vehicles, sophisticated machinery, industrial robots and renewable energy technologies, China has acquired formidable competitive strengths across an exceptionally broad spectrum of manufacturing. Its ability to combine technological sophistication with competitive production costs and manufacturing on a truly grand scale is unsettling established industrial powers and creating formidable challenges for countries still aspiring to industrialise. Twenty-two years ago, Nobel laureate Paul Samuelson posed an uncomfortable question about precisely this kind of development. What would happen if China acquired technological advantages in industries in which the United States had traditionally excelled? Drawing "
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             }
           ]
         },
@@ -27793,7 +27835,7 @@
     {
       "date": "2026-12",
       "source": "researched-archive",
-      "updatedAt": "2026-12-16T13:55:40Z",
+      "updatedAt": "2026-12-16T14:01:33Z",
       "title_en": "December 2026 — Monthly Affairs",
       "title_bn": "মাসিক কারেন্ট অ্যাফেয়ার্স — ডিসেম্বর ২০২৬",
       "top": [
@@ -38603,6 +38645,30 @@
               "language": "bn",
               "publishedAt": "2026-12-16T13:38:29Z",
               "date": "2026-12-16"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/sports/cricket/1190990",
+              "en": "Original Bangla headline: ফের সেঞ্চুরিতে রোহিতের ‘দানবীয়’ ১৭৯, ভারতের চারশ ছুঁইছুঁই পুঁজি",
+              "bn": "ফের সেঞ্চুরিতে রোহিতের ‘দানবীয়’ ১৭৯, ভারতের চারশ ছুঁইছুঁই পুঁজি",
+              "d_en": "Original Bengali-source description: সিরিজে ১-০ ব্যবধানে পিছিয়ে আছে ভারত। প্রথম ওয়ানডেতে ৩৪০ রানের বড় সংগ্রহ গড়েও লঙ্কানদের বিপক্ষে জিততে পারেনি। এবার আরও বড় সংগ্রহ দাঁড় করিয়েছে স্বাগতিকরা...",
+              "d_bn": "সিরিজে ১-০ ব্যবধানে পিছিয়ে আছে ভারত। প্রথম ওয়ানডেতে ৩৪০ রানের বড় সংগ্রহ গড়েও লঙ্কানদের বিপক্ষে জিততে পারেনি। এবার আরও বড় সংগ্রহ দাঁড় করিয়েছে স্বাগতিকরা...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-16T14:00:53Z",
+              "date": "2026-12-16"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1190989",
+              "en": "Original Bangla headline: ছোট্ট সেই আবিরার নামেই হচ্ছে বগা সেতু",
+              "bn": "ছোট্ট সেই আবিরার নামেই হচ্ছে বগা সেতু",
+              "d_en": "Original Bengali-source description: একটি চিঠি বদলে দিল দীর্ঘদিনের অপেক্ষার গল্প। লোহালিয়া নদীর ওপর বগা সেতু নির্মাণের দাবি জানিয়ে প্রধানমন্ত্রী তারেক রহমানের কাছে চিঠি লিখেছিল দুই ভাই-বোন...",
+              "d_bn": "একটি চিঠি বদলে দিল দীর্ঘদিনের অপেক্ষার গল্প। লোহালিয়া নদীর ওপর বগা সেতু নির্মাণের দাবি জানিয়ে প্রধানমন্ত্রী তারেক রহমানের কাছে চিঠি লিখেছিল দুই ভাই-বোন...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-16T13:54:47Z",
+              "date": "2026-12-16"
             }
           ]
         },
@@ -44076,6 +44142,24 @@
               "language": "bn",
               "publishedAt": "2026-12-16T11:01:11Z",
               "date": "2026-12-16"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/thoughts/china-shock-20-global-industrial-transformation-and-its-implications-bangladesh-1635326",
+              "en": "China Shock 2.0: Global industrial transformation and its implications for Bangladesh",
+              "bn": "",
+              "d_en": "In August this year, an enormous cargo ship arrived at Khorfakkan Port in the United Arab Emirates, carrying more than 6,000 electric and hybrid vehicles from China. The 220-metre-long vessel, BYD Changsha, has 16 decks and can accommodate 9,200 cars. It belongs to a dedicated shipping fleet operated by the very company that manufactures the cars. Less than three years ago, BYD had no such fleet. Today, it operates eight automobile carriers capable of transporting nearly 65,000 vehicles at a time. In October, the company revealed that it had acquired another ten ships to expand its international shipping capacity. As recently as 2020, China exported around one million automobiles a year. It overtook Germany in 2022 and Japan in 2023 to become the world's largest automobile exporter in terms of volume. By June 2026, China was exporting in a single month roughly as many vehicles as it had exported in the whole of 2020. The automobile industry is perhaps the most striking manifestation of a much wider transformation. From textiles, footwear and household goods to electric vehicles, sophisticated machinery, industrial robots and renewable energy technologies, China has acquired formidable competitive strengths across an exceptionally broad spectrum of manufacturing. Its ability to combine technological sophistication with competitive production costs and manufacturing on a truly grand scale is unsettling established industrial powers and creating formidable challenges for countries still aspiring to industrialise. Twenty-two years ago, Nobel laureate Paul Samuelson posed an uncomfortable question about precisely this kind of development. What would happen if China acquired technological advantages in industries in which the United States had traditionally excelled? Drawing on David Ricardo's two-century-old theory of comparative advantage, Samuelson demonstrated that technological progress in China could, under certain circumstances, permanently reduce real income of the United States. What was largely a theoretical proposition in 2004 has now gained practical significance. It is particularly relevant to what international trade economists and commentators increasingly describe as China Shock 2.0. From the first China shock to China Shock 2.0 The term 'China shock' gained prominence in the international economics literature through the work of David Autor, David Dorn and Gordon Hanson, who extensively studied the consequences of rising Chinese import competition for American labour markets. China's accession to the World Trade Organization (WTO) in 2001 accelerated its integration into the global economy. Within a remarkably short period, Chinese manufactured goods reached almost every shopping centre and retail outlet across the developed world. There were enormous benefits. Consumers gained access to inexpensive manufactured goods, businesses benefited from cheaper intermediate inputs, and multinational companies found new opportunities to organise production internationally. For China itself, being the factory of the world, the expansion of manufacturing and international trade was instrumental in one of the most remarkable episodes of economic development and poverty reduction in recorded history. The adjustment elsewhere was, nevertheless, uneven. Autor and his colleagues found that in American regions particularly exposed to Chinese import competition, employment and wage losses persisted for considerably longer than conventional economic analysis would have suggested. Workers displaced from manufacturing often struggled to find alternative employment offering comparable earnings. The developments now being discussed under China Shock 2.0 are somewhat different. In a study published in May 2026, economists associated with the US Federal Reserve distinguish the first episode, covering 2000–2007, from the more recent phase beginning in 2018. China's share of global merchandise exports, which was less than 4 per cent in 2000, rose to around 9 per cent in 2007. From an already substantial 13.1 per cent in 2018, it increased further to 16.3 per cent in 2024. In 2025, China's merchandise trade surplus reached approximately $1.2 trillion. During the first episode, China's export expansion was particularly pronounced in relatively labour-intensive manufacturing, although electronics and other industries were also important. The current expansion increasingly involves industries that have traditionally supported high incomes, skilled employment and technological leadership in advanced economies. European automobile manufacturers, Japanese machinery producers and U.S. technology companies are encountering a very different competitive environment.",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-16T13:45:00Z",
+              "date": "2026-12-16",
+              "det": {
+                "upd": "2026-12-16T13:45:00Z",
+                "what": "In August this year, an enormous cargo ship arrived at Khorfakkan Port in the United Arab Emirates, carrying more than 6,000 electric and hybrid vehicles from China. The 220-metre-long vessel, BYD Changsha, has 16 decks and can accommodate 9,200 cars. It belongs to a dedicated shipping fleet operated by the very company that manufactures the cars. Less than three years ago, BYD had no such fleet. Today, it operates eight automobile carriers capable of transporting nearly 65,000 vehicles at a time. In October, the company revealed that it had acquired another ten ships to expand its international shipping capacity. As recently as 2020, China exported around one million automobiles a year. It overtook Germany in 2022 and Japan in 2023 to become the world's largest automobile exporter in terms of volume. By June 2026, China was exporting in a single month roughly as many vehicles as it had exported in the whole of 2020. The automobile industry is perhaps the most striking manifestation of a much wider transformation. From textiles, footwear and household goods to electric vehicles, sophisticated machinery, industrial robots and renewable energy technologies, China has acquired formidable competitive strengths across an exceptionally broad spectrum of manufacturing. Its ability to combine technological sophistication with competitive production costs and manufacturing on a truly grand scale is unsettling established industrial powers and creating formidable challenges for countries still aspiring to industrialise. Twenty-two years ago, Nobel laureate Paul Samuelson posed an uncomfortable question about precisely this kind of development. What would happen if China acquired technological advantages in industries in which the United States had traditionally excelled? Drawing "
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             }
           ]
         },
@@ -50738,7 +50822,7 @@
     {
       "date": "2026",
       "source": "researched-archive",
-      "updatedAt": "2026-12-16T13:55:40Z",
+      "updatedAt": "2026-12-16T14:01:33Z",
       "title_en": "Yearly Current Affairs — 2026",
       "title_bn": "বার্ষিক কারেন্ট অ্যাফেয়ার্স — ২০২৬",
       "top": [
@@ -61996,6 +62080,30 @@
               "language": "bn",
               "publishedAt": "2026-12-16T13:38:29Z",
               "date": "2026-12-16"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/sports/cricket/1190990",
+              "en": "Original Bangla headline: ফের সেঞ্চুরিতে রোহিতের ‘দানবীয়’ ১৭৯, ভারতের চারশ ছুঁইছুঁই পুঁজি",
+              "bn": "ফের সেঞ্চুরিতে রোহিতের ‘দানবীয়’ ১৭৯, ভারতের চারশ ছুঁইছুঁই পুঁজি",
+              "d_en": "Original Bengali-source description: সিরিজে ১-০ ব্যবধানে পিছিয়ে আছে ভারত। প্রথম ওয়ানডেতে ৩৪০ রানের বড় সংগ্রহ গড়েও লঙ্কানদের বিপক্ষে জিততে পারেনি। এবার আরও বড় সংগ্রহ দাঁড় করিয়েছে স্বাগতিকরা...",
+              "d_bn": "সিরিজে ১-০ ব্যবধানে পিছিয়ে আছে ভারত। প্রথম ওয়ানডেতে ৩৪০ রানের বড় সংগ্রহ গড়েও লঙ্কানদের বিপক্ষে জিততে পারেনি। এবার আরও বড় সংগ্রহ দাঁড় করিয়েছে স্বাগতিকরা...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-16T14:00:53Z",
+              "date": "2026-12-16"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1190989",
+              "en": "Original Bangla headline: ছোট্ট সেই আবিরার নামেই হচ্ছে বগা সেতু",
+              "bn": "ছোট্ট সেই আবিরার নামেই হচ্ছে বগা সেতু",
+              "d_en": "Original Bengali-source description: একটি চিঠি বদলে দিল দীর্ঘদিনের অপেক্ষার গল্প। লোহালিয়া নদীর ওপর বগা সেতু নির্মাণের দাবি জানিয়ে প্রধানমন্ত্রী তারেক রহমানের কাছে চিঠি লিখেছিল দুই ভাই-বোন...",
+              "d_bn": "একটি চিঠি বদলে দিল দীর্ঘদিনের অপেক্ষার গল্প। লোহালিয়া নদীর ওপর বগা সেতু নির্মাণের দাবি জানিয়ে প্রধানমন্ত্রী তারেক রহমানের কাছে চিঠি লিখেছিল দুই ভাই-বোন...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-16T13:54:47Z",
+              "date": "2026-12-16"
             }
           ]
         },
@@ -68045,6 +68153,24 @@
               "language": "bn",
               "publishedAt": "2026-12-16T11:01:11Z",
               "date": "2026-12-16"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/thoughts/china-shock-20-global-industrial-transformation-and-its-implications-bangladesh-1635326",
+              "en": "China Shock 2.0: Global industrial transformation and its implications for Bangladesh",
+              "bn": "",
+              "d_en": "In August this year, an enormous cargo ship arrived at Khorfakkan Port in the United Arab Emirates, carrying more than 6,000 electric and hybrid vehicles from China. The 220-metre-long vessel, BYD Changsha, has 16 decks and can accommodate 9,200 cars. It belongs to a dedicated shipping fleet operated by the very company that manufactures the cars. Less than three years ago, BYD had no such fleet. Today, it operates eight automobile carriers capable of transporting nearly 65,000 vehicles at a time. In October, the company revealed that it had acquired another ten ships to expand its international shipping capacity. As recently as 2020, China exported around one million automobiles a year. It overtook Germany in 2022 and Japan in 2023 to become the world's largest automobile exporter in terms of volume. By June 2026, China was exporting in a single month roughly as many vehicles as it had exported in the whole of 2020. The automobile industry is perhaps the most striking manifestation of a much wider transformation. From textiles, footwear and household goods to electric vehicles, sophisticated machinery, industrial robots and renewable energy technologies, China has acquired formidable competitive strengths across an exceptionally broad spectrum of manufacturing. Its ability to combine technological sophistication with competitive production costs and manufacturing on a truly grand scale is unsettling established industrial powers and creating formidable challenges for countries still aspiring to industrialise. Twenty-two years ago, Nobel laureate Paul Samuelson posed an uncomfortable question about precisely this kind of development. What would happen if China acquired technological advantages in industries in which the United States had traditionally excelled? Drawing on David Ricardo's two-century-old theory of comparative advantage, Samuelson demonstrated that technological progress in China could, under certain circumstances, permanently reduce real income of the United States. What was largely a theoretical proposition in 2004 has now gained practical significance. It is particularly relevant to what international trade economists and commentators increasingly describe as China Shock 2.0. From the first China shock to China Shock 2.0 The term 'China shock' gained prominence in the international economics literature through the work of David Autor, David Dorn and Gordon Hanson, who extensively studied the consequences of rising Chinese import competition for American labour markets. China's accession to the World Trade Organization (WTO) in 2001 accelerated its integration into the global economy. Within a remarkably short period, Chinese manufactured goods reached almost every shopping centre and retail outlet across the developed world. There were enormous benefits. Consumers gained access to inexpensive manufactured goods, businesses benefited from cheaper intermediate inputs, and multinational companies found new opportunities to organise production internationally. For China itself, being the factory of the world, the expansion of manufacturing and international trade was instrumental in one of the most remarkable episodes of economic development and poverty reduction in recorded history. The adjustment elsewhere was, nevertheless, uneven. Autor and his colleagues found that in American regions particularly exposed to Chinese import competition, employment and wage losses persisted for considerably longer than conventional economic analysis would have suggested. Workers displaced from manufacturing often struggled to find alternative employment offering comparable earnings. The developments now being discussed under China Shock 2.0 are somewhat different. In a study published in May 2026, economists associated with the US Federal Reserve distinguish the first episode, covering 2000–2007, from the more recent phase beginning in 2018. China's share of global merchandise exports, which was less than 4 per cent in 2000, rose to around 9 per cent in 2007. From an already substantial 13.1 per cent in 2018, it increased further to 16.3 per cent in 2024. In 2025, China's merchandise trade surplus reached approximately $1.2 trillion. During the first episode, China's export expansion was particularly pronounced in relatively labour-intensive manufacturing, although electronics and other industries were also important. The current expansion increasingly involves industries that have traditionally supported high incomes, skilled employment and technological leadership in advanced economies. European automobile manufacturers, Japanese machinery producers and U.S. technology companies are encountering a very different competitive environment.",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-16T13:45:00Z",
+              "date": "2026-12-16",
+              "det": {
+                "upd": "2026-12-16T13:45:00Z",
+                "what": "In August this year, an enormous cargo ship arrived at Khorfakkan Port in the United Arab Emirates, carrying more than 6,000 electric and hybrid vehicles from China. The 220-metre-long vessel, BYD Changsha, has 16 decks and can accommodate 9,200 cars. It belongs to a dedicated shipping fleet operated by the very company that manufactures the cars. Less than three years ago, BYD had no such fleet. Today, it operates eight automobile carriers capable of transporting nearly 65,000 vehicles at a time. In October, the company revealed that it had acquired another ten ships to expand its international shipping capacity. As recently as 2020, China exported around one million automobiles a year. It overtook Germany in 2022 and Japan in 2023 to become the world's largest automobile exporter in terms of volume. By June 2026, China was exporting in a single month roughly as many vehicles as it had exported in the whole of 2020. The automobile industry is perhaps the most striking manifestation of a much wider transformation. From textiles, footwear and household goods to electric vehicles, sophisticated machinery, industrial robots and renewable energy technologies, China has acquired formidable competitive strengths across an exceptionally broad spectrum of manufacturing. Its ability to combine technological sophistication with competitive production costs and manufacturing on a truly grand scale is unsettling established industrial powers and creating formidable challenges for countries still aspiring to industrialise. Twenty-two years ago, Nobel laureate Paul Samuelson posed an uncomfortable question about precisely this kind of development. What would happen if China acquired technological advantages in industries in which the United States had traditionally excelled? Drawing "
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             }
           ]
         },
@@ -75248,7 +75374,7 @@
   "digest": [
     {
       "date": "2026-12-16",
-      "updatedAt": "2026-12-16T13:55:40Z",
+      "updatedAt": "2026-12-16T14:01:33Z",
       "topics": [
         {
           "cat": "bd",
@@ -79549,6 +79675,39 @@
           "url": "https://www.bondhushava.com/activities/1mcv2je3dj",
           "date": "2026-12-16",
           "publishedAt": "2026-12-16T13:38:29Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: ফের সেঞ্চুরিতে রোহিতের ‘দানবীয়’ ১৭৯, ভারতের চারশ ছুঁইছুঁই পুঁজি",
+          "title_bn": "ফের সেঞ্চুরিতে রোহিতের ‘দানবীয়’ ১৭৯, ভারতের চারশ ছুঁইছুঁই পুঁজি",
+          "sum_bn": "সিরিজে ১-০ ব্যবধানে পিছিয়ে আছে ভারত। প্রথম ওয়ানডেতে ৩৪০ রানের বড় সংগ্রহ গড়েও লঙ্কানদের বিপক্ষে জিততে পারেনি। এবার আরও বড় সংগ্রহ দাঁড় করিয়েছে স্বাগতিকরা...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/sports/cricket/1190990",
+          "date": "2026-12-16",
+          "publishedAt": "2026-12-16T14:00:53Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: ছোট্ট সেই আবিরার নামেই হচ্ছে বগা সেতু",
+          "title_bn": "ছোট্ট সেই আবিরার নামেই হচ্ছে বগা সেতু",
+          "sum_bn": "একটি চিঠি বদলে দিল দীর্ঘদিনের অপেক্ষার গল্প। লোহালিয়া নদীর ওপর বগা সেতু নির্মাণের দাবি জানিয়ে প্রধানমন্ত্রী তারেক রহমানের কাছে চিঠি লিখেছিল দুই ভাই-বোন...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1190989",
+          "date": "2026-12-16",
+          "publishedAt": "2026-12-16T13:54:47Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "intl",
+          "title_en": "China Shock 2.0: Global industrial transformation and its implications for Bangladesh",
+          "title_bn": "",
+          "sum_bn": "",
+          "src": "The Business Standard",
+          "url": "https://www.tbsnews.net/thoughts/china-shock-20-global-industrial-transformation-and-its-implications-bangladesh-1635326",
+          "date": "2026-12-16",
+          "publishedAt": "2026-12-16T13:45:00Z",
           "feed": "rss"
         }
       ],
@@ -98664,7 +98823,7 @@
     ]
   },
   "collectorStatus": {
-    "checkedAt": "2026-12-16T13:57:49Z",
+    "checkedAt": "2026-12-16T14:03:40Z",
     "intervalMinutes": 15,
     "status": "warning",
     "feeds": [
@@ -98672,20 +98831,20 @@
         "source": "The Daily Star",
         "status": "warning",
         "items": 0,
-        "seconds": 0.1,
+        "seconds": 0.8,
         "message": "Feed responded, but no recent items could be parsed."
       },
       {
         "source": "bdnews24",
         "status": "ok",
         "items": 20,
-        "seconds": 0.1
+        "seconds": 0.2
       },
       {
         "source": "The Business Standard",
         "status": "ok",
         "items": 20,
-        "seconds": 0.0
+        "seconds": 0.1
       },
       {
         "source": "Prothom Alo",
@@ -98716,7 +98875,7 @@
         "source": "UN News",
         "status": "ok",
         "items": 14,
-        "seconds": 0.0
+        "seconds": 0.1
       }
     ],
     "feedSuccess": 6,
@@ -98725,10 +98884,10 @@
       "source": "Teletalk official live jobs list",
       "status": "ok",
       "activeJobs": 43,
-      "checkedAt": "2026-12-16T13:57:49Z"
+      "checkedAt": "2026-12-16T14:03:40Z"
     },
     "newRssStories": 3,
-    "existingStoriesEnriched": 0,
+    "existingStoriesEnriched": 1,
     "archiveHeadlinesAdded": 0,
     "jobsChanged": false,
     "result": "published"
