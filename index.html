@@ -367,20 +367,39 @@ function rLive(a){
   a.appendChild(h0);
 }
 function rCurrentAffairs(a){
-  var list=(A||[]).slice().sort(function(x,y){return String(y.date||y.eventDate||'').localeCompare(String(x.date||x.eventDate||''))});
-  var head=h('div','card hero');head.appendChild(h('h2','',L==='en'?'📚 Current Affairs':'📚 কারেন্ট অ্যাফেয়ার্স'));head.appendChild(h('p','',L==='en'?'Daily, verified Bangladesh and world facts selected for BCS and other job MCQs — not a general news feed.':'প্রতিদিনের বাংলাদেশ ও বিশ্বের যাচাইকৃত গুরুত্বপূর্ণ তথ্য—BCS ও অন্যান্য চাকরির MCQ প্রস্তুতির জন্য; সাধারণ খবরের তালিকা নয়।'));head.appendChild(h('div','src',N(list.length)+(L==='en'?' verified affairs':'টি সংরক্ষিত গুরুত্বপূর্ণ ঘটনা')+' • '+N(list.reduce(function(n,x){return n+(x.mcqs||[]).length},0))+' MCQ'));var qb=h('button','btn w','🎯 '+(L==='en'?'Practice Current Affairs MCQs':'কারেন্ট অ্যাফেয়ার্স MCQ অনুশীলন'));qb.style.marginTop='10px';qb.disabled=!pool('affairs').length;qb.onclick=function(){startQuiz('affairs')};head.appendChild(qb);a.appendChild(head);
-  if(!list.length){var empty=h('div','card empty');empty.appendChild(h('div','big','📖'));empty.appendChild(h('h3','',L==='en'?'No verified affairs published yet':'এখনো যাচাইকৃত কারেন্ট অ্যাফেয়ার্স প্রকাশিত হয়নি'));empty.appendChild(h('p','',L==='en'?'This section accepts curated, sourced facts with Bangla explanations and linked MCQs. It will not turn every RSS headline into an exam fact.':'এখানে সূত্রসহ যাচাইকৃত তথ্য, বাংলায় বিস্তারিত এবং সংশ্লিষ্ট MCQ প্রকাশ করা হবে। প্রতিটি RSS খবরকে জোর করে পরীক্ষার তথ্য বানানো হবে না।'));a.appendChild(empty);return}
-  var current='';list.forEach(function(item,idx){
-    var catName=L==='en'?(item.category_en||item.category_bn||'Important'):(item.category_bn||item.category_en||'গুরুত্বপূর্ণ');if(catName!==current){current=catName;a.appendChild(h('h3','sh',catName))}
-    var card=h('div','card sec'),title=h('div','pt');title.appendChild(h('div','n',N(idx+1)));var tw=h('div','tx');if(L==='en'){tw.appendChild(h('div','e',item.title_en||item.title_bn||''));}else{tw.appendChild(h('div','b',item.title_bn||item.title_en||''));if(L==='both'&&item.title_en)tw.appendChild(h('div','e',item.title_en));}title.appendChild(tw);card.appendChild(title);
+  var all=(A||[]).slice().sort(function(x,y){return String(y.date||y.eventDate||'').localeCompare(String(x.date||x.eventDate||''))});
+  function regionOf(item){var c=String(item.category_en||'').toLowerCase(),b=String(item.category_bn||'');return c.indexOf('bangladesh')>=0||b.indexOf('বাংলাদেশ')>=0?'bd':'intl'}
+  window.CA_AFFAIR_REGION=window.CA_AFFAIR_REGION||'bd';
+  window.CA_AFFAIR_YEAR=window.CA_AFFAIR_YEAR||'all';
+  var region=window.CA_AFFAIR_REGION,year=window.CA_AFFAIR_YEAR;
+  var years=[...new Set(all.map(function(x){return String(x.date||'').slice(0,4)}).filter(Boolean))].sort().reverse();
+  var list=all.filter(function(x){return regionOf(x)===region&&(year==='all'||String(x.date||'').slice(0,4)===year)});
+  var head=h('div','card hero');
+  head.appendChild(h('h2','',L==='en'?'📚 Current Affairs':'📚 কারেন্ট অ্যাফেয়ার্স'));
+  head.appendChild(h('p','',L==='en'?'Exam-focused Bangladesh and international affairs, with expandable Bangla explanations.':'চাকরির পরীক্ষার উপযোগী বাংলাদেশ ও আন্তর্জাতিক সাম্প্রতিক বিষয়াবলি—বিস্তারিত জানতে প্রতিটি তথ্য খুলুন।'));
+  head.appendChild(h('div','src',N(all.length)+(L==='en'?' curated affairs across both categories':'টি বাছাইকৃত ঘটনা • বাংলাদেশ ও আন্তর্জাতিক')));
+  a.appendChild(head);
+  var regions=h('div','chips');
+  [['bd','🇧🇩 '+(L==='en'?'Bangladesh':'বাংলাদেশ')],['intl','🌍 '+(L==='en'?'International':'আন্তর্জাতিক')]].forEach(function(x){
+    var b=h('button','chip'+(region===x[0]?' on':''),x[1]);b.onclick=function(){window.CA_AFFAIR_REGION=x[0];render()};regions.appendChild(b)
+  });
+  a.appendChild(regions);
+  if(years.length){var yr=h('div','chips');var opts=[['all',L==='en'?'All years':'সব বছর']].concat(years.map(function(y){return [y,y]}));opts.forEach(function(x){var b=h('button','chip'+(year===x[0]?' on':''),x[1]);b.onclick=function(){window.CA_AFFAIR_YEAR=x[0];render()};yr.appendChild(b)});a.appendChild(yr)}
+  if(!list.length){var empty=h('div','card empty');empty.appendChild(h('div','big','📖'));empty.appendChild(h('h3','',L==='en'?'No affairs in this filter yet':'এই বিভাগে এখনো কোনো তথ্য নেই'));empty.appendChild(h('p','',L==='en'?'The historical archive is being expanded. Only source-supported exam-relevant facts should be added.':'পুরোনো বছরের আর্কাইভ সম্প্রসারণ করা হচ্ছে। কেবল নির্ভরযোগ্য সূত্রে যাচাইকৃত ও পরীক্ষার উপযোগী তথ্যই যোগ করা হবে।'));a.appendChild(empty);return}
+  list.forEach(function(item,idx){
+    var card=h('div','card sec'),title=h('div','pt');title.appendChild(h('div','n',N(idx+1)));var tw=h('div','tx');
+    if(L==='en')tw.appendChild(h('div','e',item.title_en||item.title_bn||''));else{tw.appendChild(h('div','b',item.title_bn||item.title_en||''));if(L==='both'&&item.title_en)tw.appendChild(h('div','e',item.title_en))}
+    title.appendChild(tw);card.appendChild(title);
     card.appendChild(h('div','src','📅 '+(L==='en'?'Event date: ':'ঘটনার তারিখ: ')+(item.eventDate||item.date||'')+(item.place_bn?' • '+item.place_bn:'')));
-    var detail=h('div','det');detail.style.display='none';if(L==='en'){if(item.details_en)detail.appendChild(h('div','e',item.details_en));else if(item.details_bn)detail.appendChild(h('div','b',item.details_bn));}else{if(item.details_bn)detail.appendChild(h('div','b',item.details_bn));if(L==='both'&&item.details_en)detail.appendChild(h('div','e',item.details_en));}
+    if(item.category_bn)card.appendChild(h('span','src','• '+item.category_bn));
+    var detail=h('div','det');detail.style.display='none';
+    if(L==='en'){if(item.details_en)detail.appendChild(h('div','e',item.details_en));else if(item.details_bn)detail.appendChild(h('div','b',item.details_bn))}
+    else{if(item.details_bn)detail.appendChild(h('div','b',item.details_bn));if(L==='both'&&item.details_en)detail.appendChild(h('div','e',item.details_en))}
     (item.facts||[]).forEach(function(f){var line=h('div','dl2');line.appendChild(h('b','',f.label_bn||'গুরুত্বপূর্ণ তথ্য'));line.appendChild(document.createTextNode(' '+(f.value_bn||'')));detail.appendChild(line)});
     if(item.why_bn){var line=h('div','dl2');line.appendChild(h('b','','চাকরির পরীক্ষায় গুরুত্ব: '));line.appendChild(document.createTextNode(item.why_bn));detail.appendChild(line)}
     if(item.source_url)detail.appendChild(link('src','🔗 '+(L==='en'?'Original source':'মূল সূত্র'),item.source_url));
-    var toggle=h('button','more','▾ '+(L==='en'?'See details':'বিস্তারিত'));toggle.onclick=function(){var show=detail.style.display==='none';detail.style.display=show?'block':'none';toggle.textContent=(show?'▴ ':'▾ ')+(show?(L==='en'?'Hide':'বন্ধ করুন'):(L==='en'?'See details':'বিস্তারিত'))};card.appendChild(toggle);card.appendChild(detail);
-    if((item.mcqs||[]).length){card.appendChild(h('div','src','🎯 '+N(item.mcqs.length)+' MCQ'));var test=h('button','btn o',L==='en'?'Practice this affair':'এই বিষয়ের MCQ দিন');test.onclick=function(){Q={list:item.mcqs.map(function(q){return {q:q,tag:'Current Affairs'}}),i:0,pick:[],scope:'affairs'};tab='quiz';render()};card.appendChild(test)}
-    a.appendChild(card);
+    var toggle=h('button','more','▾ '+(L==='en'?'See details':'বিস্তারিত'));toggle.onclick=function(){var show=detail.style.display==='none';detail.style.display=show?'block':'none';toggle.textContent=(show?'▴ ':'▾ ')+(show?(L==='en'?'Hide':'বন্ধ করুন'):(L==='en'?'See details':'বিস্তারিত'))};
+    card.appendChild(toggle);card.appendChild(detail);a.appendChild(card);
   });
 }
 function rMore(a){a.appendChild(h('h3','sh','☰ '+(L==='en'?'More':'আরও')));var g=h('div','grid');[['affairs','📚','কারেন্ট অ্যাফেয়ার্স','Current Affairs'],['live','⚡','লাইভ খবর','Live News'],['intl','🌍','বিশ্ব খবর','World news'],['monthly','🗓','মাসিক','Monthly'],['yearly','📅','বার্ষিক','Yearly'],['news','📰','সংবাদপত্র','Newspapers'],['search','🔍','সার্চ','Search'],['saved','⭐','সংরক্ষিত','Saved'],['quiz','🎯','কুইজ','Quiz'],['admin','⚙️','অ্যাডমিন','Admin']].forEach(function(t){var x=h('div','tile');x.appendChild(h('i','',t[1]));x.appendChild(document.createTextNode(L==='en'?t[3]:t[2]));x.onclick=function(){if(t[0]==='archive'){location.href='./archive.html';return}t[0]==='intl'?goTab('daily','intl'):goTab(t[0])};g.appendChild(x)});a.appendChild(g)}
