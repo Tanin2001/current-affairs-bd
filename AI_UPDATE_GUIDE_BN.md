@@ -68,6 +68,14 @@ Valid category keys: `bd`, `pol`, `eco`, `intl`, `sci`, `sport`, `env`, `days`, 
 - `prep`: job-preparation objects, each with a stable `id` and `mcqs`.
 - `jobs`: array of job groups, each with a stable `id`, `checked` date, and `items`. A job item uses `id`, `org_bn`, `org_en`, `cat`, `start`, `end`, `vac`, `note`, `link`, and `added`.
 
+
+## Curated Current Affairs section
+- The top-level **Current Affairs** tab reads `data/current_affairs.json`; it is separate from the RSS-based daily news editions in `data/store.json`.
+- Keep exactly two sections in the interface: Bangladesh Affairs (`বাংলাদেশ বিষয়াবলি`) and International Affairs (`আন্তর্জাতিক বিষয়াবলি`). The year filter is derived from each record's `date` field.
+- Each entry must have a reliable original source, event date, concise Bangla explanation, exam relevance, key facts and at least one bilingual MCQ. MCQs are intentionally not displayed inside the Current Affairs list; the site collects them in Quiz Center under Current Affairs MCQs.
+- The 15-minute RSS/Teletalk collector does **not** create or verify curated Current Affairs entries or generate their MCQs. Those records must be researched, source-checked and committed to `data/current_affairs.json`. Do not label RSS headlines as verified affairs.
+- The historical 2025 and 2026 monthly/yearly clipping archives are separate reference collections, not complete full-text newspaper archives. The collector selects up to 30 linked headlines per month from the public Bangladesh Parliament Library e-Clipping service.
+
 ## Source quality
 Prefer primary/official sources, BSS, UNB, Dhaka Tribune, The Daily Star, bdnews24, Reuters, AP, and official institutions. Do not invent URLs, quotes, statistics, dates, or officeholder names. Clearly label forecasts, proposals and allegations. Include both event date and publication date in the explanation when they differ.
 
