@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-17T13:10:50+06:00",
+  "checkedAt": "2026-12-17T13:44:13+06:00",
   "status": "warning",
   "feedSuccess": 6,
   "feedTotal": 8,
-  "newItems": 2,
-  "translatedTitles": 0,
+  "newItems": 5,
+  "translatedTitles": 8,
   "feeds": [
     {
       "source": "Bangla News 24",
@@ -21,12 +21,12 @@
     {
       "source": "The Business Standard",
       "status": "ok",
-      "items": 6
+      "items": 5
     },
     {
       "source": "Prothom Alo",
       "status": "ok",
-      "items": 5
+      "items": 4
     },
     {
       "source": "Jago News 24",
@@ -47,16 +47,29 @@
     {
       "source": "UN News",
       "status": "ok",
-      "items": 0
+      "items": 10
     }
   ],
   "items": [
+    {
+      "id": "watch-c33251e991c41626",
+      "category": "bd",
+      "date": "2026-12-17",
+      "title": "Bangladesh Mission in New York observes Victory Day",
+      "title_bn": "নিউইয়র্কে বাংলাদেশ মিশন বিজয় দিবস পালন করেছে",
+      "summary": "She recalled the declaration of independence by Shaheed President Ziaur Rahman Bir Uttam and his leadership during the Liberation War.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/bangladesh/bangladesh-mission-new-york-observes-victory-day-1635716",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
     {
       "id": "watch-91727fd5e8e51c6c",
       "category": "bd",
       "date": "2026-12-17",
       "title": "Bangladesh, Morocco discuss boosting bilateral trade and connectivity",
-      "title_bn": "",
+      "title_bn": "বাংলাদেশ ও মরক্কো দ্বিপাক্ষিক বাণিজ্য ও যোগাযোগ বাড়াতে আলোচনা করেছে",
       "summary": "The meeting reaffirmed the longstanding friendly relations between the two countries, according to a press release.",
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/bangladesh/bangladesh-morocco-discuss-boosting-bilateral-trade-and-connectivity-1635701",
@@ -69,7 +82,7 @@
       "category": "intl",
       "date": "2026-12-17",
       "title": "Trump explains why he vetoed Epstein files act in final minutes",
-      "title_bn": "",
+      "title_bn": "ট্রাম্প ব্যাখ্যা করেছেন কেন তিনি শেষ মিনিটে এপস্টাইন ফাইল অ্যাক্টে ভেটো দিয়েছেন",
       "summary": "US President Donald Trump vetoed the Epstein Files Transparency Act II just before midnight on 16 December, citing victim privacy, witness protection and constitutional concerns.",
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/worldbiz/usa/trump-explains-why-he-vetoed-epstein-files-act-final-minutes-1635691",
@@ -82,7 +95,7 @@
       "category": "intl",
       "date": "2026-12-17",
       "title": "Security Council continues to be deadlocked over next UN chief",
-      "title_bn": "",
+      "title_bn": "জাতিসংঘের পরবর্তী প্রধানকে নিয়ে নিরাপত্তা পরিষদে অচলাবস্থা রয়েছে",
       "summary": "The UN Security Council has failed to agree on a candidate to lead the United Nations for an 11th time. The clock is ticking for Council members to prevent a leadership vacuum as Secretary-General Antonio Guterres leaves office in two weeks.",
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/world/security-council-continues-be-deadlocked-over-next-un-chief-1635681",
@@ -95,7 +108,7 @@
       "category": "intl",
       "date": "2026-12-17",
       "title": "South Korean President seek progress on nuclear submarines, wartime control as Trump eyes investment",
-      "title_bn": "",
+      "title_bn": "দক্ষিণ কোরিয়ার প্রেসিডেন্ট পারমাণবিক সাবমেরিন, যুদ্ধকালীন নিয়ন্ত্রণে অগ্রগতি চান কারণ ট্রাম্প বিনিয়োগের দিকে নজর দিয়েছেন",
       "summary": "The two leaders are scheduled to meet at Trump&#039;s Mar-a-Lago Club in Florida on Friday.",
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/world/south-korean-president-seek-progress-nuclear-submarines-wartime-control-trump-eyes-investment",
@@ -260,14 +273,53 @@
       "recordType": "publisher-headline"
     },
     {
-      "id": "watch-3a97bef219949d03",
+      "id": "watch-dade18c0679bc816",
       "category": "bd",
       "date": "2026-12-17",
-      "title": "স্থানীয় সরকারে সমন্বিত আইন প্রণয়নের দাবি সুজনের",
+      "title": "ইসরায়েলি হামলায় চার শান্তিরক্ষী নিহত, পূর্ণাঙ্গ তদন্তের দাবি নেপালের",
       "title_bn": "",
-      "summary": "জেলা পরিষদে পরোক্ষ নির্বাচন এবং উপজেলা ও ইউনিয়ন পরিষদে প্রত্যক্ষ নির্বাচনের ভিন্ন ব্যবস্থা স্থানীয় সরকার কাঠামোয় সমন্বয়ের প্রয়োজনীয়তা তৈরি...",
+      "summary": "সিরিয়ার দক্ষিণাঞ্চলে ইসরায়েলি কামানের গোলার আঘাতে চার শান্তিরক্ষী নিহত হওয়ার ঘটনায় পূর্ণাঙ্গ তদন্তের দাবি জানিয়েছে নেপাল। গোলান মালভূমি এলাকায় জাতিসংঘের...",
       "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/national/news/1191113",
+      "url": "https://www.jagonews24.com/international/news/1191128",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-4c728ebc3b8b2542",
+      "category": "bd",
+      "date": "2026-12-17",
+      "title": "স্থানীয় নির্বাচনে প্রতীক না থাকলেও দলগুলোর সমর্থনে আইন লঙ্ঘন হচ্ছে",
+      "title_bn": "",
+      "summary": "স্থানীয় সরকার নির্বাচনে দলীয় প্রতীক ব্যবহারের সুযোগ না থাকলেও রাজনৈতিক দলগুলো প্রার্থীকে মনোনয়ন ও সমর্থন দিচ্ছে। এভাবে আইন লঙ্ঘনকারীদের প্রার্থিতা বাতিল করা উচিত বলে মনে করেন সুশাসনের জন্য নাগরিকের (সুজন) সাধারণ সম্পাদক...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/national/news/1191126",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-7accf7b19c9ea5d4",
+      "category": "bd",
+      "date": "2026-12-17",
+      "title": "যেভাবেই দেশে ফিরুক, শেখ হাসিনার মৃত্যুদণ্ড কার্যকরে বাধা নেই",
+      "title_bn": "",
+      "summary": "সাবেক প্রধানমন্ত্রী শেখ হাসিনা যেভাবেই দেশে ফিরুক না কেন, তার মৃত্যুদণ্ডের রায় কার্যকর করতে আইনগত কোনো বাধা নেই বলে জানিয়েছেন...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/law-courts/news/1191121",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-50cfc73c2136a8c7",
+      "category": "bd",
+      "date": "2026-12-17",
+      "title": "স্থানীয় উন্নয়নে এমপিদের অযাচিত নিয়ন্ত্রণ বন্ধের দাবি সুজনের",
+      "title_bn": "",
+      "summary": "স্থানীয় উন্নয়ন ও স্থানীয় সরকার প্রতিষ্ঠানে সংসদ সদস্যদের অযাচিত নিয়ন্ত্রণ বন্ধের দাবি জানিয়েছে সুজন। প্রতিষ্ঠানগুলোকে প্রশাসনিক ও আর্থিক স্বায়ত্তশাসন দেওয়ারও প্রস্তাব দিয়েছে সংগঠনটি...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/national/news/1191119",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
@@ -278,7 +330,7 @@
       "date": "2026-12-17",
       "title": "সর্বোচ্চ রেমিট্যান্স প্রেরণ, দুই প্রবাসীকে পুরস্কার দেবেন রাষ্ট্রপতি",
       "title_bn": "",
-      "summary": "নির্বাচিত সিআইপিরা আগামী ১৮ ডিসেম্বর প্রবাসী কল্যাণ ও বৈদেশিক কর্মসংস্থান মন্ত্রণালয়ের আয়োজনে ‘আন্তর্জাতিক অভিবাসী দিবস ও জাতীয় প্রবাসী দিবস-২০২৬’ উদ্‌যাপন অনুষ্ঠানে রাষ্ট্রপতির হাত থেকে ক্রেস্ট গ্রহণ করবেন...",
+      "summary": "সর্বোচ্চ রেমিট্যান্স প্রেরণ, দুই প্রবাসীকে পুরস্কার দেবেন রাষ্ট্রপতি",
       "source": "Jago News 24",
       "url": "https://www.jagonews24.com/economy/news/1191112",
       "language": "bn",
@@ -291,9 +343,22 @@
       "date": "2026-12-17",
       "title": "আজকের মুদ্রা বিনিময় হার",
       "title_bn": "",
-      "summary": "বাংলাদেশের এক কোটিরও বেশি মানুষ পাড়ি জমিয়েছেন বিশ্বের বিভিন্ন দেশে। প্রবাসীদের পাঠানো কষ্টার্জিত অর্থে সচল রয়েছে দেশের অর্থনীতির চাকা...",
+      "summary": "আজকের মুদ্রা বিনিময় হার",
       "source": "Jago News 24",
       "url": "https://www.jagonews24.com/economy/news/1191111",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-3a97bef219949d03",
+      "category": "bd",
+      "date": "2026-12-17",
+      "title": "স্থানীয় সরকারে সমন্বিত আইন প্রণয়নের দাবি সুজনের",
+      "title_bn": "",
+      "summary": "জেলা পরিষদে পরোক্ষ নির্বাচন এবং উপজেলা ও ইউনিয়ন পরিষদে প্রত্যক্ষ নির্বাচনের ভিন্ন ব্যবস্থা স্থানীয় সরকার কাঠামোয় সমন্বয়ের প্রয়োজনীয়তা তৈরি...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/national/news/1191113",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
@@ -420,7 +485,7 @@
       "category": "intl",
       "date": "2026-12-16",
       "title": "Security Council LIVE: How do we make peace last?",
-      "title_bn": "",
+      "title_bn": "নিরাপত্তা পরিষদ লাইভ: কিভাবে আমরা শান্তি স্থায়ী করতে পারি?",
       "summary": "Wars appear to be escalating in every region of the world, affecting millions as efforts continue to establish lasting peace agreements. The UN Security Council under the gavel of Liberia – which knows all too well the horror of unchecked war – is holding an open debate Tuesday to discuss how best to make peace last.&nbsp;",
       "source": "UN News",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169013",
@@ -433,7 +498,7 @@
       "category": "intl",
       "date": "2026-12-16",
       "title": "Bhutan certified malaria-free by WHO",
-      "title_bn": "",
+      "title_bn": "ভুটান WHO দ্বারা ম্যালেরিয়া-মুক্ত প্রত্যয়িত",
       "summary": "Bhutan has been certified malaria-free by the World Health Organization (WHO), which on Wednesday hailed the country&#039;s decades-long commitment to tackling the potentially deadly disease.",
       "source": "UN News",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169011",
@@ -485,7 +550,7 @@
       "category": "intl",
       "date": "2026-12-15",
       "title": "Be ‘clear-eyed’ about AI risks, embrace opportunities: General Assembly President",
-      "title_bn": "",
+      "title_bn": "এআই ঝুঁকি সম্পর্কে 'পরিষ্কার দৃষ্টিতে' থাকুন, সুযোগ গ্রহণ করুন: সাধারণ পরিষদের সভাপতি",
       "summary": "Artificial intelligence (AI) has immense potential to accelerate development, but growing inequalities in access and mounting safety concerns threaten to undermine its benefits, the UN General Assembly heard on Tuesday.",
       "source": "UN News",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169009",
