@@ -5,7 +5,6 @@ on:
     branches: [main]
     paths:
       - "scripts/current_affairs_watch.py"
-      - "data/current_affairs_watch.json"
       - "scripts/live_collector.py"
       - "scripts/current_affairs_collector.py"
       - "data/current_affairs_candidates.json"
