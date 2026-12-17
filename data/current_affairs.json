@@ -1,5 +1,67 @@
 [
   {
+    "id": "2026-12-16-hsia-third-terminal-commercial-opening",
+    "date": "2026-12-16",
+    "eventDate": "১৬ ডিসেম্বর ২০২৬",
+    "category_bn": "বাংলাদেশ বিষয়াবলি",
+    "category_en": "Bangladesh Affairs",
+    "title_bn": "হযরত শাহজালাল আন্তর্জাতিক বিমানবন্দরের তৃতীয় টার্মিনাল উদ্বোধন; একই দিন বাণিজ্যিক ফ্লাইট চলাচল শুরু।",
+    "title_en": "Hazrat Shahjalal International Airport’s third terminal was inaugurated and began commercial operations on 16 December 2026.",
+    "place_bn": "ঢাকা, বাংলাদেশ",
+    "details_bn": "১৬ ডিসেম্বর ২০২৬ সন্ধ্যায় রাষ্ট্রপতি মির্জা ফখরুল ইসলাম আলমগীর হযরত শাহজালাল আন্তর্জাতিক বিমানবন্দরের তৃতীয় টার্মিনাল উদ্বোধন করেন। কুয়ালালামপুরগামী বিমান বাংলাদেশ এয়ারলাইন্সের BG 386 ফ্লাইটটি নতুন টার্মিনাল ব্যবহার করে প্রথম বাণিজ্যিক ফ্লাইট হিসেবে ছেড়ে যায়। BSS জানায়, উদ্বোধনের দিন মোট চারটি ফ্লাইট—দুটি আগমন ও দুটি বহির্গমন—টার্মিনালটি ব্যবহারের কথা ছিল। টার্মিনালটির আয়তন প্রায় ২,৩০,০০০ বর্গমিটার এবং নকশাগত বার্ষিক যাত্রী ধারণক্ষমতা ১ কোটি ২০ লাখ। পূর্ণ কার্যক্রম ধাপে ধাপে চালুর লক্ষ্য ২০২৮ সাল।",
+    "details_en": "President Mirza Fakhrul Islam Alamgir inaugurated the third terminal of Hazrat Shahjalal International Airport on 16 December 2026. Biman Bangladesh Airlines flight BG 386, bound for Kuala Lumpur, became its first commercial departure. Four flights—two arrivals and two departures—were scheduled to use it on opening day. The terminal covers about 230,000 square metres, is designed for 12 million passengers annually, and is targeted for full operations in 2028.",
+    "why_bn": "বিমানবন্দরের নাম, প্রথম বাণিজ্যিক ফ্লাইট, টার্মিনালের আয়তন, নকশাগত যাত্রী ধারণক্ষমতা ও পূর্ণ কার্যক্রমের লক্ষ্য-সাল—যোগাযোগ অবকাঠামো ও সাধারণ জ্ঞানভিত্তিক পরীক্ষার উপযোগী তথ্য।",
+    "source_url": "https://www.bssnews.net/news-flash/457517",
+    "source_name": "Bangladesh Sangbad Sangstha (BSS)",
+    "facts": [
+      {
+        "label_bn": "উদ্বোধন",
+        "value_bn": "১৬ ডিসেম্বর ২০২৬"
+      },
+      {
+        "label_bn": "প্রথম বাণিজ্যিক ফ্লাইট",
+        "value_bn": "বিমান বাংলাদেশ এয়ারলাইন্স BG 386; কুয়ালালামপুরগামী"
+      },
+      {
+        "label_bn": "আয়তন",
+        "value_bn": "প্রায় ২,৩০,০০০ বর্গমিটার"
+      },
+      {
+        "label_bn": "নকশাগত বার্ষিক যাত্রী ধারণক্ষমতা",
+        "value_bn": "১ কোটি ২০ লাখ"
+      },
+      {
+        "label_bn": "পূর্ণ কার্যক্রমের লক্ষ্য",
+        "value_bn": "২০২৮ সাল"
+      }
+    ],
+    "mcqs": [
+      {
+        "q_bn": "হযরত শাহজালাল আন্তর্জাতিক বিমানবন্দরের তৃতীয় টার্মিনাল থেকে প্রথম বাণিজ্যিক ফ্লাইট হিসেবে কোনটি ছেড়ে যায়?",
+        "q_en": "Which flight became the first commercial departure from HSIA’s third terminal?",
+        "opts_bn": [
+          "বিমান বাংলাদেশ এয়ারলাইন্সের BG 386",
+          "বিমান বাংলাদেশ এয়ারলাইন্সের BG 305",
+          "ইউএস-বাংলার BS 341",
+          "নভোএয়ারের VQ 901"
+        ],
+        "opts_en": [
+          "Biman Bangladesh Airlines BG 386",
+          "Biman Bangladesh Airlines BG 305",
+          "US-Bangla Airlines BS 341",
+          "Novoair VQ 901"
+        ],
+        "ans": 0,
+        "exp_bn": "কুয়ালালামপুরগামী বিমান বাংলাদেশ এয়ারলাইন্সের BG 386 ফ্লাইটটি নতুন টার্মিনাল থেকে প্রথম বাণিজ্যিক ফ্লাইট হিসেবে ছেড়ে যায়।",
+        "exp_en": "Biman Bangladesh Airlines flight BG 386, bound for Kuala Lumpur, was the first commercial departure.",
+        "cat": "bd",
+        "src": "BSS",
+        "date": "2026-12-16",
+        "url": "https://www.bssnews.net/news-flash/457517"
+      }
+    ]
+  },
+  {
     "id": "2026-12-15-bangladesh-eu-fta-exploratory",
     "date": "2026-12-16",
     "eventDate": "১৫–১৭ ডিসেম্বর ২০২৬",
