@@ -2475,27 +2475,35 @@
     "title_bn": "জাতিসংঘ জলবায়ু সম্মেলন COP31 তুরস্কের আনতালিয়ায় অনুষ্ঠিত",
     "title_en": "The UN Climate Change Conference COP31 took place in Antalya, Türkiye.",
     "place_bn": "আনতালিয়া, তুরস্ক",
-    "details_bn": "জাতিসংঘ জলবায়ু পরিবর্তন কাঠামো সনদ (UNFCCC)-এর ৩১তম Conference of the Parties বা COP31 ৯ থেকে ২০ নভেম্বর ২০২৬ তুরস্কের আনতালিয়ায় অনুষ্ঠিত হয়। UNFCCC-এর তথ্য অনুযায়ী, তুরস্ক সম্মেলনের আয়োজক দেশ; COP31-এর প্রেসিডেন্ট হিসেবে মনোনীত হন মুরাত কুরুম এবং আলোচনার প্রেসিডেন্ট ছিলেন অস্ট্রেলিয়ার ক্রিস বোয়েন। COP হলো জলবায়ু পরিবর্তন মোকাবিলায় UNFCCC-এর সদস্য রাষ্ট্রগুলোর বহুপক্ষীয় সিদ্ধান্ত গ্রহণের প্রধান বার্ষিক ফোরাম।",
-    "details_en": "The 31st Conference of the Parties (COP31) to the UN Framework Convention on Climate Change (UNFCCC) took place in Antalya, Türkiye, from 9 to 20 November 2026. UNFCCC identifies Türkiye as the host country, Murat Kurum as COP31 President and Australia's Chris Bowen as President of Negotiations.",
+    "details_bn": "জাতিসংঘ জলবায়ু পরিবর্তন সম্মেলনের ৩১তম অধিবেশন (COP31) ৯–২০ নভেম্বর ২০২৬ তুরস্কের আনতালিয়ায় অনুষ্ঠিত হয়। UNFCCC-এর তথ্য অনুযায়ী, তুরস্ক সম্মেলনের আয়োজক দেশ; মুরাত কুরুম COP31-এর সভাপতি এবং অস্ট্রেলিয়ার ক্রিস বোয়েন আলোচনার সভাপতি হিসেবে মনোনীত হন। COP31-এর আলোচ্য বিষয় UNFCCC ও প্যারিস চুক্তির আওতায় বৈশ্বিক জলবায়ু পদক্ষেপ, অভিযোজন, অর্থায়ন ও নির্গমন হ্রাস।",
+    "details_en": "The 31st UN Climate Change Conference (COP31) took place in Antalya, Türkiye, from 9 to 20 November 2026. UNFCCC identified Türkiye as the host, Murat Kurum as the nominated COP31 President and Australia's Chris Bowen as President of Negotiations. Discussions take place under the UNFCCC and the Paris Agreement.",
     "why_bn": "COP31-এর ক্রমসংখ্যা, UNFCCC-এর পূর্ণরূপ, আয়োজক দেশ-শহর এবং সম্মেলনের ভূমিকা—আন্তর্জাতিক ও পরিবেশবিষয়ক পরীক্ষার জন্য গুরুত্বপূর্ণ।",
     "source_url": "https://unfccc.int/cop31",
     "source_name": "UNFCCC",
     "facts": [
       {
         "label_bn": "সম্মেলন",
-        "value_bn": "COP31; UNFCCC-এর ৩১তম COP"
+        "value_bn": "COP31 / UNFCCC-এর ৩১তম COP"
       },
       {
         "label_bn": "তারিখ",
         "value_bn": "৯–২০ নভেম্বর ২০২৬"
       },
       {
-        "label_bn": "আয়োজক দেশ ও শহর",
-        "value_bn": "তুরস্ক; আনতালিয়া"
+        "label_bn": "স্থান",
+        "value_bn": "আনতালিয়া, তুরস্ক"
       },
       {
-        "label_bn": "COP31 প্রেসিডেন্ট",
+        "label_bn": "আয়োজক দেশ",
+        "value_bn": "তুরস্ক"
+      },
+      {
+        "label_bn": "COP31-এর সভাপতি",
         "value_bn": "মুরাত কুরুম"
+      },
+      {
+        "label_bn": "আলোচনার সভাপতি",
+        "value_bn": "ক্রিস বোয়েন, অস্ট্রেলিয়া"
       }
     ],
     "mcqs": [
@@ -3207,6 +3215,199 @@
         "src": "bdnews24.com",
         "date": "2026-06-30",
         "url": "https://bdnews24.com/economy/af480897762f"
+      }
+    ]
+  },
+  {
+    "id": "2025-04-21-pope-francis-death",
+    "date": "2025-04-21",
+    "eventDate": "২১ এপ্রিল ২০২৫",
+    "publishedDate": "2025-04-21",
+    "category_bn": "আন্তর্জাতিক বিষয়াবলি",
+    "category_en": "International Affairs",
+    "title_bn": "পোপ ফ্রান্সিস ৮৮ বছর বয়সে মৃত্যুবরণ করেন; ভ্যাটিকান তাঁর মৃত্যুর আনুষ্ঠানিক ঘোষণা দেয়।",
+    "title_en": "Pope Francis died at age 88; the Holy See officially announced his death on 21 April 2025.",
+    "place_bn": "ভ্যাটিকান সিটি",
+    "details_bn": "২১ এপ্রিল ২০২৫ ইস্টার সোমবার সকালে পোপ ফ্রান্সিস (জর্জ মারিও বেরগোলিও) ভ্যাটিকান সিটির কাসা সান্তা মার্তায় মৃত্যুবরণ করেন। তাঁর বয়স হয়েছিল ৮৮ বছর। Holy See Press Office একই দিন তাঁর মৃত্যুর আনুষ্ঠানিক ঘোষণা প্রকাশ করে। ২০১৩ সালে নির্বাচিত হয়ে তিনি রোমান ক্যাথলিক চার্চের ২৬৬তম পোপ হিসেবে দায়িত্ব পালন করেন; তাঁর উত্তরসূরি হিসেবে ৮ মে ২০২৫ কার্ডিনাল রবার্ট প্রেভোস্ট পোপ লিও চতুর্দশ নির্বাচিত হন।",
+    "details_en": "Pope Francis (Jorge Mario Bergoglio) died on Easter Monday, 21 April 2025, at the age of 88 at his residence in Vatican City. The Holy See Press Office announced his death that day. Elected in 2013, he was the 266th pope; Cardinal Robert Prevost succeeded him as Pope Leo XIV on 8 May 2025.",
+    "why_bn": "পোপের নাম, জন্মনাম, মৃত্যুর তারিখ ও বয়স এবং উত্তরসূরি পোপ লিও চতুর্দশের সঙ্গে ধারাবাহিকতা—আন্তর্জাতিক সাধারণ জ্ঞান পরীক্ষার উপযোগী তথ্য।",
+    "source_url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2025/04/21/250421a.html",
+    "source_name": "Holy See Press Office",
+    "facts": [
+      {
+        "label_bn": "পোপের নাম",
+        "value_bn": "ফ্রান্সিস (জর্জ মারিও বেরগোলিও)"
+      },
+      {
+        "label_bn": "মৃত্যুর তারিখ",
+        "value_bn": "২১ এপ্রিল ২০২৫"
+      },
+      {
+        "label_bn": "মৃত্যুকালে বয়স",
+        "value_bn": "৮৮ বছর"
+      },
+      {
+        "label_bn": "নির্বাচিত হয়েছিলেন",
+        "value_bn": "২০১৩ সালে; ২৬৬তম পোপ"
+      },
+      {
+        "label_bn": "উত্তরসূরি",
+        "value_bn": "পোপ লিও চতুর্দশ; নির্বাচিত ৮ মে ২০২৫"
+      }
+    ],
+    "mcqs": [
+      {
+        "q_bn": "পোপ ফ্রান্সিস কবে মৃত্যুবরণ করেন?",
+        "q_en": "When did Pope Francis die?",
+        "opts_bn": [
+          "২১ এপ্রিল ২০২৫",
+          "৮ মে ২০২৫",
+          "১৩ মার্চ ২০১৩",
+          "২১ এপ্রিল ২০২৪"
+        ],
+        "opts_en": [
+          "21 April 2025",
+          "8 May 2025",
+          "13 March 2013",
+          "21 April 2024"
+        ],
+        "ans": 0,
+        "exp_bn": "ভ্যাটিকানের আনুষ্ঠানিক ঘোষণা অনুযায়ী পোপ ফ্রান্সিস ২১ এপ্রিল ২০২৫ মৃত্যুবরণ করেন।",
+        "exp_en": "The Holy See officially announced that Pope Francis died on 21 April 2025.",
+        "cat": "intl",
+        "src": "Holy See Press Office",
+        "date": "2025-04-21",
+        "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2025/04/21/250421a.html"
+      }
+    ]
+  },
+  {
+    "id": "2025-06-02-annalena-baerbock-unga-president",
+    "date": "2025-06-02",
+    "eventDate": "২ জুন ২০২৫",
+    "publishedDate": "2025-06-12",
+    "category_bn": "আন্তর্জাতিক বিষয়াবলি",
+    "category_en": "International Affairs",
+    "title_bn": "জার্মানির আনালেনা বেয়ারবক জাতিসংঘ সাধারণ পরিষদের ৮০তম অধিবেশনের সভাপতি নির্বাচিত হন।",
+    "title_en": "Germany's Annalena Baerbock was elected President of the 80th UN General Assembly.",
+    "place_bn": "জাতিসংঘ সদর দপ্তর, নিউইয়র্ক",
+    "details_bn": "২ জুন ২০২৫ জাতিসংঘ সাধারণ পরিষদের ৮০তম অধিবেশনের সভাপতি নির্বাচিত হন জার্মানির সাবেক পররাষ্ট্রমন্ত্রী আনালেনা বেয়ারবক (Annalena Baerbock)। গোপন ব্যালটে তিনি ১৬৭ ভোট পান; অপর প্রার্থী হেলগা শ্মিড পান ৭ ভোট এবং ১৪টি প্রতিনিধি দল ভোটদানে বিরত থাকে। জাতিসংঘের তথ্য অনুযায়ী, তিনি পশ্চিম ইউরোপীয় ও অন্যান্য রাষ্ট্রগোষ্ঠী (WEOG) থেকে এই পদে নির্বাচিত প্রথম নারী এবং সামগ্রিকভাবে পঞ্চম নারী সভাপতি।",
+    "details_en": "On 2 June 2025, former German Foreign Minister Annalena Baerbock was elected President of the 80th session of the UN General Assembly. She received 167 votes in a secret ballot, while Helga Schmid received seven; 14 delegations abstained. The UN described her as the first woman from the Western European and Other States Group to hold the post and the fifth woman overall.",
+    "why_bn": "৮০তম অধিবেশনের সভাপতি, তাঁর দেশ, নির্বাচনের তারিখ ও ভোটসংখ্যা—জাতিসংঘ ও আন্তর্জাতিক সংস্থাবিষয়ক পরীক্ষার গুরুত্বপূর্ণ তথ্য।",
+    "source_url": "https://www.un.org/en/ga/president/80/",
+    "source_name": "United Nations",
+    "facts": [
+      {
+        "label_bn": "নির্বাচিত সভাপতি",
+        "value_bn": "আনালেনা বেয়ারবক"
+      },
+      {
+        "label_bn": "দেশ",
+        "value_bn": "জার্মানি"
+      },
+      {
+        "label_bn": "অধিবেশন",
+        "value_bn": "জাতিসংঘ সাধারণ পরিষদের ৮০তম অধিবেশন"
+      },
+      {
+        "label_bn": "নির্বাচনের তারিখ",
+        "value_bn": "২ জুন ২০২৫"
+      },
+      {
+        "label_bn": "প্রাপ্ত ভোট",
+        "value_bn": "১৬৭"
+      }
+    ],
+    "mcqs": [
+      {
+        "q_bn": "জাতিসংঘ সাধারণ পরিষদের ৮০তম অধিবেশনের সভাপতি কে নির্বাচিত হন?",
+        "q_en": "Who was elected President of the 80th session of the UN General Assembly?",
+        "opts_bn": [
+          "আনালেনা বেয়ারবক",
+          "হেলগা শ্মিড",
+          "উরসুলা ফন ডার লায়েন",
+          "কাজা কালাস"
+        ],
+        "opts_en": [
+          "Annalena Baerbock",
+          "Helga Schmid",
+          "Ursula von der Leyen",
+          "Kaja Kallas"
+        ],
+        "ans": 0,
+        "exp_bn": "জার্মানির আনালেনা বেয়ারবক ২ জুন ২০২৫ জাতিসংঘ সাধারণ পরিষদের ৮০তম অধিবেশনের সভাপতি নির্বাচিত হন।",
+        "exp_en": "Germany's Annalena Baerbock was elected on 2 June 2025.",
+        "cat": "intl",
+        "src": "United Nations",
+        "date": "2025-06-02",
+        "url": "https://www.un.org/en/ga/president/80/"
+      }
+    ]
+  },
+  {
+    "id": "2026-06-02-khalilur-rahman-unga-president",
+    "date": "2026-06-02",
+    "eventDate": "২ জুন ২০২৬",
+    "publishedDate": "2026-06-02",
+    "category_bn": "বাংলাদেশ বিষয়াবলি",
+    "category_en": "Bangladesh Affairs",
+    "title_bn": "বাংলাদেশের পররাষ্ট্রমন্ত্রী ড. খলিলুর রহমান জাতিসংঘ সাধারণ পরিষদের ৮১তম অধিবেশনের সভাপতি নির্বাচিত হন।",
+    "title_en": "Bangladesh's Foreign Minister Khalilur Rahman was elected President of the 81st UN General Assembly.",
+    "place_bn": "জাতিসংঘ সদর দপ্তর, নিউইয়র্ক",
+    "details_bn": "২ জুন ২০২৬ জাতিসংঘ সাধারণ পরিষদের ৮১তম অধিবেশনের সভাপতি নির্বাচিত হন বাংলাদেশের পররাষ্ট্রমন্ত্রী ড. খলিলুর রহমান। জাতিসংঘের তথ্য অনুযায়ী, এশিয়া-প্যাসিফিক গ্রুপের পালাক্রমিক মনোনয়ন অনুযায়ী অনুষ্ঠিত গোপন ব্যালটে তিনি সাইপ্রাসের আন্দ্রেয়াস কাকুরিসকে পরাজিত করেন। খলিলুর রহমান ৯৯ ভোট এবং কাকুরিস ৯১ ভোট পান; মোট ১৯০টি ভোট দেওয়া হয়। ৮১তম অধিবেশন ৮ সেপ্টেম্বর ২০২৬ শুরু হয়।",
+    "details_en": "On 2 June 2026, Bangladesh's Foreign Minister Dr Khalilur Rahman was elected President of the 81st session of the UN General Assembly. In a secret ballot, he defeated Cyprus's Andreas Kakouris by 99 votes to 91, with 190 ballots cast. The 81st session opened on 8 September 2026.",
+    "why_bn": "জাতিসংঘ সাধারণ পরিষদের সভাপতি হিসেবে বাংলাদেশের প্রতিনিধির নির্বাচন, অধিবেশন নম্বর, নির্বাচনের তারিখ ও ভোটসংখ্যা—বাংলাদেশের কূটনীতি ও আন্তর্জাতিক বিষয়াবলির অত্যন্ত গুরুত্বপূর্ণ তথ্য।",
+    "source_url": "https://www.un.org/pga/81/office-of-the-president/president/",
+    "source_name": "United Nations",
+    "facts": [
+      {
+        "label_bn": "নির্বাচিত সভাপতি",
+        "value_bn": "ড. খলিলুর রহমান"
+      },
+      {
+        "label_bn": "দেশ",
+        "value_bn": "বাংলাদেশ"
+      },
+      {
+        "label_bn": "পদ",
+        "value_bn": "জাতিসংঘ সাধারণ পরিষদের ৮১তম অধিবেশনের সভাপতি"
+      },
+      {
+        "label_bn": "নির্বাচনের তারিখ",
+        "value_bn": "২ জুন ২০২৬"
+      },
+      {
+        "label_bn": "ভোট",
+        "value_bn": "খলিলুর রহমান ৯৯; আন্দ্রেয়াস কাকুরিস ৯১"
+      },
+      {
+        "label_bn": "অধিবেশন শুরু",
+        "value_bn": "৮ সেপ্টেম্বর ২০২৬"
+      }
+    ],
+    "mcqs": [
+      {
+        "q_bn": "বাংলাদেশের ড. খলিলুর রহমান জাতিসংঘ সাধারণ পরিষদের কততম অধিবেশনের সভাপতি নির্বাচিত হন?",
+        "q_en": "Which session of the UN General Assembly did Bangladesh's Khalilur Rahman become President of?",
+        "opts_bn": [
+          "৮১তম",
+          "৮০তম",
+          "৭৯তম",
+          "৮২তম"
+        ],
+        "opts_en": [
+          "81st",
+          "80th",
+          "79th",
+          "82nd"
+        ],
+        "ans": 0,
+        "exp_bn": "ড. খলিলুর রহমান ২০২৬ সালে জাতিসংঘ সাধারণ পরিষদের ৮১তম অধিবেশনের সভাপতি নির্বাচিত হন।",
+        "exp_en": "Dr Khalilur Rahman was elected President of the 81st session in 2026.",
+        "cat": "intl",
+        "src": "United Nations",
+        "date": "2026-06-02",
+        "url": "https://www.un.org/pga/81/office-of-the-president/president/"
       }
     ]
   }
