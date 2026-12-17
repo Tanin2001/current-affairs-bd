@@ -544,7 +544,32 @@ def main():
     store=json.loads(STORE.read_text(encoding="utf-8"))
     for k in ("editions","months","years","digest","prep","jobs"):
         store.setdefault(k,[])
-    archive_added=collect_parliament_clippings(store)
+    archive_added=0
+    date_id=TODAY.isoformat()
+    # Refresh government circulars from the official Teletalk live list.
+    jobs=collect_jobs()
+    job_status=dict(TELETALK_STATUS)
+    job_changed=False
+    if jobs is not None:
+        group=next((g for g in store["jobs"] if g.get("id")=="teletalk-live-circulars"),None)
+        before=json.dumps(group,ensure_ascii=False,sort_keys=True) if group else None
+        if not group:
+            group={"id":"teletalk-live-circulars","checked":date_id,"items":[]}
+            store["jobs"].append(group)
+        previous={j.get("id"):j for j in group.get("items",[])}
+        for j in jobs:
+            old=previous.get(j["id"],{})
+            j["added"]=old.get("added",j["added"])
+            previous[j["id"]]=j
+        current_ids={j["id"] for j in jobs}
+        for ident,old in previous.items():
+            if ident not in current_ids and old.get("status")=="open":
+                old["status"]="not-listed"
+        group["items"]=list(previous.values())
+        group["checked"]=date_id
+        after=json.dumps(group,ensure_ascii=False,sort_keys=True)
+        job_changed=(before!=after)
+
     found=[]
     feed_status=[]
     for source,url,lang in FEEDS:
@@ -647,31 +672,7 @@ def main():
                 existing_urls.add(topic.get("url"))
         dig["updatedAt"]=ed["updatedAt"]
 
-    # Refresh government circulars from the official Teletalk live list.
-    jobs=collect_jobs()
-    job_status=dict(TELETALK_STATUS)
-    job_changed=False
-    if jobs is not None:
-        group=next((g for g in store["jobs"] if g.get("id")=="teletalk-live-circulars"),None)
-        before=json.dumps(group,ensure_ascii=False,sort_keys=True) if group else None
-        if not group:
-            group={"id":"teletalk-live-circulars","checked":date_id,"items":[]}
-            store["jobs"].append(group)
-        previous={j.get("id"):j for j in group.get("items",[])}
-        for j in jobs:
-            old=previous.get(j["id"],{})
-            j["added"]=old.get("added",j["added"])
-            previous[j["id"]]=j
-        current_ids={j["id"] for j in jobs}
-        for ident,old in previous.items():
-            if ident not in current_ids and old.get("status")=="open":
-                old["status"]="not-listed"
-        group["items"]=list(previous.values())
-        group["checked"]=date_id
-        after=json.dumps(group,ensure_ascii=False,sort_keys=True)
-        job_changed=(before!=after)
-
-    # Don't create an empty day or a no-op commit when there is nothing new.
+    # Lower-priority historical clipping backfill runs after current affairs checks and both job collectors.\n    archive_added=collect_parliament_clippings(store)\n\n    # Don't create an empty day or a no-op commit when there is nothing new.
     if not had_edition and not added:
         store["editions"]=[x for x in store["editions"] if x.get("date")!=date_id]
     changed=bool(added) or job_changed or bool(archive_added)
