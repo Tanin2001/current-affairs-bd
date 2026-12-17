@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-17T23:38:59+06:00",
+  "checkedAt": "2026-12-18T03:30:48+06:00",
   "status": "warning",
   "feedSuccess": 6,
   "feedTotal": 8,
-  "newItems": 21,
+  "newItems": 25,
   "translatedTitles": 8,
   "feeds": [
     {
       "source": "Bangla News 24",
       "status": "error",
       "items": 0,
-      "message": "Request failed after 2 attempts: HTTP Error 403: Forbidden"
+      "message": "Request failed after 2 attempts: HTTP Error 404: Not Found"
     },
     {
       "source": "bdnews24",
@@ -21,12 +21,12 @@
     {
       "source": "The Business Standard",
       "status": "ok",
-      "items": 3
+      "items": 5
     },
     {
       "source": "Prothom Alo",
       "status": "ok",
-      "items": 1
+      "items": 3
     },
     {
       "source": "Jago News 24",
@@ -42,15 +42,67 @@
     {
       "source": "BBC World",
       "status": "ok",
-      "items": 10
+      "items": 11
     },
     {
       "source": "UN News",
       "status": "ok",
-      "items": 7
+      "items": 8
     }
   ],
   "items": [
+    {
+      "id": "watch-0e5d80d0ac1f6469",
+      "category": "intl",
+      "date": "2026-12-17",
+      "title": "South Sudan: UN peacekeeping chief presses for aid access as $1.9 billion appeal launches",
+      "title_bn": "",
+      "summary": "The UN’s top peacekeeping official has urged South Sudan’s leaders to let humanitarian aid reach people safely and unimpeded, as the UN and partners launched a $1.9 billion appeal for 2027 and new figures showed a sharp rise in violence against civilians.",
+      "source": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169023",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-c6bde600beb21492",
+      "category": "intl",
+      "date": "2026-12-17",
+      "title": "Gopalganj election office attacked; election materials including nomination forms taken",
+      "title_bn": "গোপালগঞ্জ নির্বাচন অফিসে হামলা; মনোনয়ন ফরমসহ নির্বাচনী সামগ্রী নেওয়া হয়েছে",
+      "summary": "According to the upazila election office, Union Parishad elections are scheduled to be held in 14 unions of Kashiani upazila in the first phase.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/bangladesh/gopalganj-election-office-attacked-election-materials-including-nomination-forms-taken",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-fc670641947e0baf",
+      "category": "intl",
+      "date": "2026-12-17",
+      "title": "In extraordinary act of defiance, Republican Congress moves quickly to override Trump Epstein veto",
+      "title_bn": "অস্বাভাবিক আচরণে, রিপাবলিকান কংগ্রেস ট্রাম্প এপস্টাইন ভেটোকে অগ্রাহ্য করার জন্য দ্রুত পদক্ষেপ নেয়",
+      "summary": "It is rare for Congress to override a veto, which requires a two-thirds margin in each chamber. Congress last successfully overrode a veto in January 2021, ​during the last month of Trump&#039;s first presidential ​term.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/worldbiz/usa/extraordinary-act-defiance-republican-congress-moves-quickly-override-trump-epstein",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-76bd56ceaee927e4",
+      "category": "intl",
+      "date": "2026-12-17",
+      "title": "EC should cancel candidacies of party-backed UP candidates, says Badiul",
+      "title_bn": "বদিউল বলেন, ইসির উচিত দলীয় সমর্থিত ইউপি প্রার্থীদের প্রার্থিতা বাতিল করা",
+      "summary": "Badiul Alam Majumdar says the Election Commission has the authority to act against candidates receiving party backing, as the first phase of voting is scheduled for 21 January.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/bangladesh/ec-should-cancel-candidacies-party-backed-candidates-says-badiul-1636296",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
     {
       "id": "watch-d52c66df4a9462f4",
       "category": "intl",
@@ -282,6 +334,45 @@
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/analysis/historys-warning-how-not-save-democracy-1635551",
       "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-2ded85334e349e91",
+      "category": "bd",
+      "date": "2026-12-17",
+      "title": "বই নিয়ে তারুণ্যের উৎসব",
+      "title_bn": "",
+      "summary": "রাজধানীর বিভিন্ন বেসরকারি বিশ্ববিদ্যালয় ও কলেজের শিক্ষার্থীদের নিয়ে আনন্দঘন পরিবেশে অনুষ্ঠিত হয়েছে বইমেলার উদ্বোধনী পর্ব।",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/bangladesh/capital/liyoqbx5eq",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-83c844f41a7f6580",
+      "category": "bd",
+      "date": "2026-12-17",
+      "title": "ইসরায়েলি স্বার্থেই কি সৌদির সঙ্গে পরমাণু চুক্তি চান ট্রাম্প",
+      "title_bn": "",
+      "summary": "সৌদি আরবের অবস্থান সম্পর্কে অবগত একটি সূত্র জানিয়েছে, এই মুহূর্তে সৌদি-ইসরায়েল সম্পর্ক স্বাভাবিক হওয়ার সম্ভাবনা কম।",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/world/middle-east/n6o8ofz80y",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-c56f054099c2af60",
+      "category": "bd",
+      "date": "2026-12-17",
+      "title": "‘ডুনসডে’ নিয়ে বিশ্বজুড়ে তোলপাড়, ‘বার্বেনহেইমার’কে ছুঁতে পারবে কি",
+      "title_bn": "",
+      "summary": "মুখোমুখি হচ্ছে আবারও বিগ বাজেটের দুই সিনেমা। এক দিনে মার্ভেলের ‘অ্যাভেঞ্জার্স: ডুমসডে’, অন্যদিকে ওয়ার্নার ব্রাদার্সের ‘ডুন: পার্ট থ্রি’।",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/entertainment/hollywood/w1v1a9k50v",
+      "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
     },
@@ -736,97 +827,6 @@
       "summary": "সিরিয়ার দক্ষিণাঞ্চলে ইসরায়েলি কামানের গোলার আঘাতে চার শান্তিরক্ষী নিহত হওয়ার ঘটনায় পূর্ণাঙ্গ তদন্তের দাবি জানিয়েছে নেপাল। গোলান মালভূমি এলাকায় জাতিসংঘের...",
       "source": "Jago News 24",
       "url": "https://www.jagonews24.com/international/news/1191128",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-7accf7b19c9ea5d4",
-      "category": "bd",
-      "date": "2026-12-17",
-      "title": "যেভাবেই দেশে ফিরুক, শেখ হাসিনার মৃত্যুদণ্ড কার্যকরে বাধা নেই",
-      "title_bn": "",
-      "summary": "সাবেক প্রধানমন্ত্রী শেখ হাসিনা যেভাবেই দেশে ফিরুক না কেন, তার মৃত্যুদণ্ডের রায় কার্যকর করতে আইনগত কোনো বাধা নেই বলে জানিয়েছেন...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/law-courts/news/1191121",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-50cfc73c2136a8c7",
-      "category": "bd",
-      "date": "2026-12-17",
-      "title": "স্থানীয় উন্নয়নে এমপিদের অযাচিত নিয়ন্ত্রণ বন্ধের দাবি সুজনের",
-      "title_bn": "",
-      "summary": "স্থানীয় উন্নয়ন ও স্থানীয় সরকার প্রতিষ্ঠানে সংসদ সদস্যদের অযাচিত নিয়ন্ত্রণ বন্ধের দাবি জানিয়েছে সুজন। প্রতিষ্ঠানগুলোকে প্রশাসনিক ও আর্থিক স্বায়ত্তশাসন দেওয়ারও প্রস্তাব দিয়েছে সংগঠনটি...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/national/news/1191119",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-3a97bef219949d03",
-      "category": "bd",
-      "date": "2026-12-17",
-      "title": "স্থানীয় সরকারে সমন্বিত আইন প্রণয়নের দাবি সুজনের",
-      "title_bn": "",
-      "summary": "জেলা পরিষদে পরোক্ষ নির্বাচন এবং উপজেলা ও ইউনিয়ন পরিষদে প্রত্যক্ষ নির্বাচনের ভিন্ন ব্যবস্থা স্থানীয় সরকার কাঠামোয় সমন্বয়ের প্রয়োজনীয়তা তৈরি...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/national/news/1191113",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-3f94151696f938d8",
-      "category": "bd",
-      "date": "2026-12-17",
-      "title": "মিশরে নানা আয়োজনে মহান বিজয় দিবস উদযাপন",
-      "title_bn": "",
-      "summary": "প্রাচীন সভ্যতার দেশ মিশরে যথাযোগ্য মর্যাদা ও উৎসবমুখর পরিবেশে মহান বিজয় দিবসের ৫৫তম বার্ষিকী উদযাপন করেছেন প্রবাসী বাংলাদেশিরা। এ উপলক্ষে বাংলাদেশ দূতাবাস...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/probash/news/1191107",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-608f46a59af9f2b3",
-      "category": "bd",
-      "date": "2026-12-17",
-      "title": "বিটকয়েনের ধারাবাহিক দরপতন, বর্তমান মূল্য কত?",
-      "title_bn": "",
-      "summary": "স্পট বিটকয়েন এক্সচেঞ্জ-ট্রেডেড ফান্ডে (ইটিএফ) ধারাবাহিকভাবে বিনিয়োগ প্রত্যাহার এবং কঠোর মুদ্রানীতির চাপে ক্রিপ্টোকারেন্সির বাজারে এ দরপতন...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/economy/news/1191103",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-0547f9d42ae6464d",
-      "category": "bd",
-      "date": "2026-12-17",
-      "title": "কার্যালয় নিয়ন্ত্রণ নেওয়ার অভিযোগ হল সংসদ নেতাদের, ছাত্রদল বলছে ‘আড্ডা’",
-      "title_bn": "",
-      "summary": "কার্যালয় নিয়ন্ত্রণ নেওয়ার অভিযোগ হল সংসদ নেতাদের, ছাত্রদল বলছে ‘আড্ডা’",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/campus/news/1191087",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-0aa2da4d41129e6c",
-      "category": "bd",
-      "date": "2026-12-17",
-      "title": "বিজয়ের আবহে মালয়েশিয়ায় বাংলাদেশ হাইকমিশন",
-      "title_bn": "",
-      "summary": "যথাযোগ্য মর্যাদা, গভীর শ্রদ্ধা ও উৎসবমুখর পরিবেশে মালয়েশিয়ায় বাংলাদেশ হাইকমিশনে মহান বিজয় দিবস উদযাপিত হয়েছে। জাতীয় পতাকা উত্তোলন, রাষ্ট্রীয় বাণী পাঠ, মুক্তিযুদ্ধভিত্তিক...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/probash/news/1191098",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
