@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-17T14:43:05+06:00",
+  "checkedAt": "2026-12-17T17:12:09+06:00",
   "status": "warning",
   "feedSuccess": 6,
   "feedTotal": 8,
-  "newItems": 7,
-  "translatedTitles": 4,
+  "newItems": 15,
+  "translatedTitles": 0,
   "feeds": [
     {
       "source": "Bangla News 24",
@@ -21,7 +21,7 @@
     {
       "source": "The Business Standard",
       "status": "ok",
-      "items": 7
+      "items": 5
     },
     {
       "source": "Prothom Alo",
@@ -31,7 +31,7 @@
     {
       "source": "Jago News 24",
       "status": "ok",
-      "items": 6
+      "items": 5
     },
     {
       "source": "New Age",
@@ -42,15 +42,80 @@
     {
       "source": "BBC World",
       "status": "ok",
-      "items": 7
+      "items": 8
     },
     {
       "source": "UN News",
       "status": "ok",
-      "items": 10
+      "items": 0
     }
   ],
   "items": [
+    {
+      "id": "watch-ebfc7a7751bdfb53",
+      "category": "bd",
+      "date": "2026-12-17",
+      "title": "Per capita bank credit at Tk1.04 lakh nationally: BB governor",
+      "title_bn": "",
+      "summary": "Dhaka records the highest per capita bank credit at Tk7.35 lakh, against just Tk14,000 in Rajshahi, highlighting sharp regional disparities in access to financing.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/economy/capita-bank-credit-tk104-lakh-nationally-bb-governor-1635976",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-8d8eb13f634a22b0",
+      "category": "intl",
+      "date": "2026-12-17",
+      "title": "Philippines&#039; Sara Duterte convicted by Senate, barred from holding public office for life",
+      "title_bn": "",
+      "summary": "The vice-president was found guilty of amassing unexplained wealth after a months-long impeachment trial, dealing a major blow to her political ambitions ahead of the 2028 presidential election.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/world/philippines-sara-duterte-convicted-senate-barred-holding-public-office-life-1635911",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-3abe85ce64bbf067",
+      "category": "intl",
+      "date": "2026-12-17",
+      "title": "Saudi Arabia intercepts two Houthi ballistic missiles; tanker hit in Strait of Hormuz",
+      "title_bn": "",
+      "summary": "The incident marks the latest security concern in the strategically important waterway between Iran and Oman.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/worldbiz/middle-east/saudi-arabia-intercepts-two-houthi-ballistic-missiles-tanker-hit-strait-hormuz",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-0107a324f7488899",
+      "category": "bd",
+      "date": "2026-12-17",
+      "title": "ADB, Bangladesh sign $795m loan deal to improve education, agriculture, water, rail services",
+      "title_bn": "",
+      "summary": "Md Shahriar Kader Siddiky, secretary of the Economic Relations Division (ERD), and Qingfeng Zhang, ADB country director for Bangladesh, signed the agreements on behalf of the government and ADB, respectively, at the ERD office in Dhaka.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/economy/adb-bangladesh-sign-795m-loans-improve-education-agriculture-water-and-rail-services-1635836",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-e9dabd513b83a431",
+      "category": "bd",
+      "date": "2026-12-17",
+      "title": "Dhaka, Delhi discussing PM&#039;s India visit, Ganges water-sharing treaty: State minister",
+      "title_bn": "",
+      "summary": "Dhaka has urged New Delhi to prevent Awami League activists from using Indian territory for provocative activities, while dismissing former minister Obaidul Quader&#039;s remarks about the Indian Army.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/foreign-policy/pms-india-visit-ganges-water-sharing-deal-dhaka-delhi-agenda-foreign-state-minister",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
     {
       "id": "watch-797ea2f5d8d3a08f",
       "category": "bd",
@@ -182,6 +247,58 @@
       "recordType": "publisher-headline"
     },
     {
+      "id": "watch-cb39b787fef7939a",
+      "category": "bd",
+      "date": "2026-12-17",
+      "title": "প্রধানমন্ত্রীর ভারত সফর ও গঙ্গার পানিবণ্টন নিয়ে আলোচনা চলছে: পররাষ্ট্র প্রতিমন্ত্রী",
+      "title_bn": "",
+      "summary": "পররাষ্ট্র প্রতিমন্ত্রী বলেন, ভারতের কেন্দ্রীয় সরকারের সঙ্গে বাংলাদেশের ভালো সম্পর্ক রয়েছে। সুবিধাজনক সময়ে ভারত সফরে যাবেন প্রধানমন্ত্রী। এ সফর এবং গঙ্গার পানিবণ্টন চুক্তিসহ বিভিন্ন বিষয়ে দুই দেশের মধ্যে আলোচনা চলছে।",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/bangladesh/cfquzz29hc",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-be40315b30e9a92a",
+      "category": "bd",
+      "date": "2026-12-17",
+      "title": "মুক্তিযুদ্ধের দলিল সংগ্রহের প্রকল্প মাঝপথেই ‘সমাপ্ত’",
+      "title_bn": "",
+      "summary": "অন্তর্বর্তী সরকার প্রকল্পটি শেষ হওয়ার আগে সমাপ্ত ঘোষণা করে। বর্তমান সরকার যোগ করছে মুক্তিযুদ্ধের দলিল সংগ্রহের কাজ।",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/bangladesh/t1z2ip6dtn",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-fe22748199aeb4d4",
+      "category": "bd",
+      "date": "2026-12-17",
+      "title": "দলনিরপেক্ষ না হলে স্থানীয় সরকার নির্বাচনে দেশে ভয়াবহ সহিংসতার আশঙ্কা সুজনের",
+      "title_bn": "",
+      "summary": "",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/politics/d45muttvt5",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-d081be215b3ac8e7",
+      "category": "bd",
+      "date": "2026-12-17",
+      "title": "মুক্তিযুদ্ধে আত্মত্যাগকারী শহীদদের প্রতি শ্রদ্ধা নিবেদন",
+      "title_bn": "",
+      "summary": "মহান মুক্তিযুদ্ধে আত্মত্যাগকারী বীর শহীদদের প্রতি গভীর শ্রদ্ধা নিবেদনের মধ্য দিয়ে দিবসটি পালন করেন বন্ধুসভার বন্ধুরা।",
+      "source": "Prothom Alo",
+      "url": "https://www.bondhushava.com/activities/jfkdyqztq2",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
       "id": "watch-1150fb84572df873",
       "category": "bd",
       "date": "2026-12-17",
@@ -307,6 +424,71 @@
       "summary": "",
       "source": "Prothom Alo",
       "url": "https://www.prothomalo.com/education/higher-education/pnjtts1sf3",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-bbee7bf98d6408de",
+      "category": "bd",
+      "date": "2026-12-17",
+      "title": "বিতর্ক পেছনে ফেলে গানে ফিরলেন নোবেল, ছয় বছর পর সাউন্ডটেকে",
+      "title_bn": "",
+      "summary": "বিতর্ক পেছনে ফেলে গানে ফিরলেন নোবেল, ছয় বছর পর সাউন্ডটেকে",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/entertainment/news/1191211",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-eb6dc5a8cf105717",
+      "category": "bd",
+      "date": "2026-12-17",
+      "title": "ইউপি নির্বাচনে বিদ্রোহী প্রার্থী হওয়ায় জামায়াত নেতা বহিষ্কার",
+      "title_bn": "",
+      "summary": "দলীয় সিদ্ধান্ত অমান্য করে ইউনিয়ন পরিষদ নির্বাচনে বিদ্রোহী চেয়ারম্যান প্রার্থী হওয়ায় মোংলা উপজেলা শ্রমিক কল্যাণ ফেডারেশনের...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/country/news/1191205",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-da2b47049310e99b",
+      "category": "bd",
+      "date": "2026-12-17",
+      "title": "বিজয় দিবসের শুভেচ্ছা জানানোয় জয়শঙ্করকে ধন্যবাদ দিলো বাংলাদেশ",
+      "title_bn": "",
+      "summary": "সার্বভৌম সমতা, পারস্পরিক শ্রদ্ধা ও দুই দেশের জনগণের আকাঙ্ক্ষার ভিত্তিতে ভারতের সঙ্গে সম্পর্ক এগিয়ে নেওয়ার প্রত্যাশা জানিয়েছেন পররাষ্ট্রমন্ত্রী ড. খলিলুর রহমান...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/international/news/1191195",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-00f645475b889b0c",
+      "category": "bd",
+      "date": "2026-12-17",
+      "title": "ইউরোপে ১০ মাসে পোশাক রপ্তানি ৯.২৫ শতাংশ কমেছে",
+      "title_bn": "",
+      "summary": "ইউরোপে ১০ মাসে পোশাক রপ্তানি ৯.২৫ শতাংশ কমেছে",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/economy/news/1191187",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-d326d00cd5e19eff",
+      "category": "bd",
+      "date": "2026-12-17",
+      "title": "ডব্লিউএইচওর নির্বাচনে প্রার্থীদের ফোরামে সভাপতিত্ব স্বাস্থ্যমন্ত্রীর",
+      "title_bn": "",
+      "summary": "ডব্লিউএইচওর নির্বাচনে প্রার্থীদের ফোরামে সভাপতিত্ব স্বাস্থ্যমন্ত্রীর",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/health/news/1191182",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
@@ -546,6 +728,19 @@
       "recordType": "publisher-headline"
     },
     {
+      "id": "watch-c10984618c59d16e",
+      "category": "intl",
+      "date": "2026-12-17",
+      "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+      "title_bn": "জেলেনস্কি বলেছেন, ট্রাম্প মন্তব্য করেছেন যে ইউক্রেন শান্তি চুক্তি 'বাজে' চায় না",
+      "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
       "id": "watch-a13608dfee87b7db",
       "category": "intl",
       "date": "2026-12-17",
@@ -585,14 +780,14 @@
       "recordType": "publisher-headline"
     },
     {
-      "id": "watch-c10984618c59d16e",
+      "id": "watch-a601ed24888b03dd",
       "category": "intl",
       "date": "2026-12-17",
-      "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
-      "title_bn": "জেলেনস্কি বলেছেন, ট্রাম্প মন্তব্য করেছেন যে ইউক্রেন শান্তি চুক্তি 'বাজে' চায় না",
-      "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
+      "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+      "title_bn": "",
+      "summary": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
       "language": "en",
       "verified": false,
       "recordType": "publisher-headline"
@@ -632,149 +827,6 @@
       "summary": "Bhutan has been certified malaria-free by the World Health Organization (WHO), which on Wednesday hailed the country&#039;s decades-long commitment to tackling the potentially deadly disease.",
       "source": "UN News",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169011",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-f1f82a8a2f796cfa",
-      "category": "intl",
-      "date": "2026-12-16",
-      "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
-      "title_bn": "মার্কিন সুপ্রিম কোর্ট ট্রাম্পের বিরুদ্ধে ই জিন ক্যারলের রায় পর্যালোচনা করবে",
-      "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-286a0c28ab56e6eb",
-      "category": "intl",
-      "date": "2026-12-16",
-      "title": "Unrest challenges Lebanese government's pledge to disarm Hezbollah",
-      "title_bn": "অস্থিরতা হিজবুল্লাহকে নিরস্ত্র করার লেবাননের সরকারের অঙ্গীকারকে চ্যালেঞ্জ করে",
-      "summary": "At the heart of the standoff is an issue that has long divided the country: Hezbollah's arsenal, and the question of who has the right to keep weapons.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo?at_medium=RSS&at_campaign=rss",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-18242001953d5662",
-      "category": "intl",
-      "date": "2026-12-16",
-      "title": "G20 exposes rifts between Trump and allies on Russia",
-      "title_bn": "G20 রাশিয়া নিয়ে ট্রাম্প এবং মিত্রদের মধ্যে ফাটল প্রকাশ করেছে",
-      "summary": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-fb7a80f0f79d54a3",
-      "category": "intl",
-      "date": "2026-12-15",
-      "title": "Be ‘clear-eyed’ about AI risks, embrace opportunities: General Assembly President",
-      "title_bn": "এআই ঝুঁকি সম্পর্কে 'পরিষ্কার দৃষ্টিতে' থাকুন, সুযোগ গ্রহণ করুন: সাধারণ পরিষদের সভাপতি",
-      "summary": "Artificial intelligence (AI) has immense potential to accelerate development, but growing inequalities in access and mounting safety concerns threaten to undermine its benefits, the UN General Assembly heard on Tuesday.",
-      "source": "UN News",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169009",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-78e4c841f965c6b6",
-      "category": "intl",
-      "date": "2026-12-15",
-      "title": "Cuba facing its ‘most difficult year’ in decades",
-      "title_bn": "কয়েক দশকের মধ্যে কিউবা তার 'সবচেয়ে কঠিন বছরের' মুখোমুখি",
-      "summary": "Health, water and food needs across Cuba have grown dramatically since US sanctions were tightened in January, in what may be the most difficult year in the country’s recent history, the UN’s top official there told journalists on Tuesday.",
-      "source": "UN News",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169010",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-b7578e2583969d7e",
-      "category": "intl",
-      "date": "2026-12-15",
-      "title": "Security Council LIVE: Young peacebuilders need a seat at the table, funding and protection",
-      "title_bn": "নিরাপত্তা পরিষদ লাইভ: তরুণ শান্তি নির্মাতাদের টেবিলে একটি আসন, তহবিল এবং সুরক্ষা প্রয়োজন",
-      "summary": "Eleven years after the Security Council first recognised that young people have a vital part to play in building lasting peace, ambassadors are meeting in New York Tuesday to take stock. There has been real progress, but young peacebuilders still too often lack influence, funding and protection – and the space to speak out is shrinking.",
-      "source": "UN News",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169008",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-0707ddef85d89692",
-      "category": "intl",
-      "date": "2026-12-15",
-      "title": "Security Council LIVE: ‘Libya must not become an arena for external conflict’",
-      "title_bn": "নিরাপত্তা পরিষদ লাইভ: 'লিবিয়াকে বাহ্যিক সংঘাতের ক্ষেত্র হয়ে উঠতে হবে না'",
-      "summary": "Libya’s long-stalled path to elections opened up in August, when rival blocs signed a UN-brokered deal for presidential and parliamentary polls under a unified government within two years. The country’s de facto upper house of parliament – The High Council of State – initially rejected it, but ambassadors heard Tuesday in New York that more than half its members have now signed on. Meanwhile insecurity, smuggling and soaring prices are fuelling public anger.",
-      "source": "UN News",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169006",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-17e16517abd10283",
-      "category": "intl",
-      "date": "2026-12-15",
-      "title": "AI is outpacing the rules, UN chief warns as global internet forum opens in Nairobi",
-      "title_bn": "AI নিয়মের বাইরে চলে যাচ্ছে, নাইরোবিতে গ্লোবাল ইন্টারনেট ফোরাম খোলার সাথে সাথে জাতিসংঘের প্রধান সতর্ক করেছেন",
-      "summary": "The people who build or govern the internet and those whose lives continue to be shaped by it have gathered in the Kenyan capital this week to help forge a resilient global digital future amid the promise and threat of artificial intelligence (AI).",
-      "source": "UN News",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169005",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-4def2f91291350fe",
-      "category": "intl",
-      "date": "2026-12-14",
-      "title": "Syria finds two more suspected chemical bombs, watchdog tells Security Council",
-      "title_bn": "সিরিয়া আরও দুটি সন্দেহভাজন রাসায়নিক বোমার সন্ধান পেয়েছে, নিরাপত্তা পরিষদকে পর্যবেক্ষণকারী সংস্থা জানিয়েছে",
-      "summary": "Syrian authorities have found two more large chemical bombs of the type used in the deadly 2017 sarin attack on Khan Shaykhun, the head of the global chemical weapons watchdog told the UN Security Council on Monday, hailing the work as “successful multilateralism in action”.",
-      "source": "UN News",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169002",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-5b5545fe096fa420",
-      "category": "intl",
-      "date": "2026-12-14",
-      "title": "‘Imperfect, yes. But indispensable’: Guterres reflects on a decade leading the UN",
-      "title_bn": "'অসম্পূর্ণ, হ্যাঁ। কিন্তু অপরিহার্য': গুতেরেস জাতিসংঘের নেতৃত্বাধীন এক দশকের প্রতিফলন করেছেন",
-      "summary": "As he prepares to step down after a decade at the helm of the United Nations, Secretary-General António Guterres addressed the General Assembly on Monday, reflecting on his work, the state of the world and the future of the Organization.",
-      "source": "UN News",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169000",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-07dbce725ba1b5b3",
-      "category": "intl",
-      "date": "2026-12-14",
-      "title": "Serbia: UN official calls for investigation after deadly blast",
-      "title_bn": "সার্বিয়া: মারাত্মক বিস্ফোরণের পর তদন্তের আহ্বান জানিয়েছে জাতিসংঘের কর্মকর্তা",
-      "summary": "Senior United Nations officials have expressed solidarity with Serbia in the wake of the deadly blast at a military explosives factory near the capital, Belgrade, this past weekend, offering emergency assistance and calling for a prompt investigation.",
-      "source": "UN News",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168995",
       "language": "en",
       "verified": false,
       "recordType": "publisher-headline"
