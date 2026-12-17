@@ -1,5 +1,5 @@
 const CACHE_NAME = "current-affairs-bd-v11";
-const CORE = ["./", "./index.html", "./archive.html", "./data/archive.json", "./data/current_affairs.json", "./data/current_affairs_watch.json", "./manifest.webmanifest", "./icon.svg"];
+const CORE = ["./", "./index.html", "./archive.html", "./data/archive.json", "./data/current_affairs.json", "./manifest.webmanifest", "./icon.svg"];
 const STORE_URL = new URL("./data/store.json", self.registration.scope).href;
 const AFFAIRS_URL = new URL("./data/current_affairs.json", self.registration.scope).href;
 const AFFAIRS_WATCH_URL = new URL("./data/current_affairs_watch.json", self.registration.scope).href;
