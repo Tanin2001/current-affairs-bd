@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-17T14:12:49+06:00",
+  "checkedAt": "2026-12-17T14:43:05+06:00",
   "status": "warning",
   "feedSuccess": 6,
   "feedTotal": 8,
-  "newItems": 0,
-  "translatedTitles": 1,
+  "newItems": 7,
+  "translatedTitles": 4,
   "feeds": [
     {
       "source": "Bangla News 24",
@@ -21,12 +21,12 @@
     {
       "source": "The Business Standard",
       "status": "ok",
-      "items": 5
+      "items": 7
     },
     {
       "source": "Prothom Alo",
       "status": "ok",
-      "items": 3
+      "items": 4
     },
     {
       "source": "Jago News 24",
@@ -42,7 +42,7 @@
     {
       "source": "BBC World",
       "status": "ok",
-      "items": 6
+      "items": 7
     },
     {
       "source": "UN News",
@@ -51,6 +51,19 @@
     }
   ],
   "items": [
+    {
+      "id": "watch-797ea2f5d8d3a08f",
+      "category": "bd",
+      "date": "2026-12-17",
+      "title": "Snapshot of Bangladesh&#039;s Q1 FY27 budgetary spending and earnings",
+      "title_bn": "বাংলাদেশের অর্থবছর 27-এর প্রথম প্রান্তিকের বাজেটের ব্যয় এবং উপার্জনের স্ন্যাপশট",
+      "summary": "",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/infograph/numbers/snapshot-bangladeshs-q1-fy27-budgetary-spending-and-earnings-1635751",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
     {
       "id": "watch-c33251e991c41626",
       "category": "bd",
@@ -117,6 +130,19 @@
       "recordType": "publisher-headline"
     },
     {
+      "id": "watch-13c241de969a6d5e",
+      "category": "intl",
+      "date": "2026-12-17",
+      "title": "Soft-shell crab farming offers new hope for coastal livelihoods in Maheshkhali",
+      "title_bn": "কোমল কাঁকড়া চাষ মহেশখালীতে উপকূলীয় জীবিকার জন্য নতুন আশার সঞ্চার করেছে",
+      "summary": "Soft-shell crab farming is creating new income opportunities for coastal families in Maheshkhali Island, diversifying livelihoods and boosting export potential. But its long-term growth will depend on better training and technical support",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/features/panorama/soft-shell-crab-farming-offers-new-hope-coastal-livelihoods-maheshkhali-1635641",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
       "id": "watch-844b7b7ac1616776",
       "category": "bd",
       "date": "2026-12-17",
@@ -152,6 +178,19 @@
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/analysis/historys-warning-how-not-save-democracy-1635551",
       "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-1150fb84572df873",
+      "category": "bd",
+      "date": "2026-12-17",
+      "title": "তোমায় ডাকে দূরের পানে—ফিলিপাইন ভ্রমণ: শেষ পর্ব",
+      "title_bn": "",
+      "summary": "ফিলিপাইনের এল নিডোতে সমুদ্রসফর শেষে সেবু শহরে ভ্রমণকারীদের আকর্ষণীয় অভিজ্ঞতা ও খাবারের বিশেষত্ব নিয়ে বর্ণনা করা হয়েছে ব্লার্ব: নাগরিক সংবাদে জীবনের গল্প, নানা আয়োজনের খবর, ভিডিও, ছবি ও লেখা পাঠাতে পারবেন পাঠকেরা। ই-মেইল: ns@prothomalo.com",
+      "source": "Prothom Alo",
+      "url": "https://nagorik.prothomalo.com/travel/b6atnenbcm",
+      "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
     },
@@ -273,27 +312,40 @@
       "recordType": "publisher-headline"
     },
     {
-      "id": "watch-254008f64e9ac1e8",
+      "id": "watch-e7789a012203909b",
       "category": "bd",
       "date": "2026-12-17",
-      "title": "ইউপি নির্বাচনে দলীয় সমর্থন দেওয়া ব্যক্তিদের প্রার্থিতা বাতিলের দাবি",
+      "title": "স্বরাষ্ট্রমন্ত্রীর সঙ্গে জাতিসংঘের বিদায়ী আবাসিক সমন্বয়কের সাক্ষাৎ",
       "title_bn": "",
-      "summary": "নির্দলীয় স্থানীয় সরকার নির্বাচনে রাজনৈতিক দলগুলোর পক্ষ থেকে প্রার্থী ঘোষণা বা কাউকে আনুষ্ঠানিক সমর্থন দেওয়ার বিরুদ্ধে নির্বাচন কমিশনকে...",
+      "summary": "স্বরাষ্ট্রমন্ত্রী সালাহউদ্দিন আহমদের সঙ্গে সৌজন্য সাক্ষাৎ করেছেন বাংলাদেশে জাতিসংঘের বিদায়ী আবাসিক সমন্বয়ক ক্যারল ফ্লোর-স্মেরেজনিয়াক...",
       "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/national/news/1191130",
+      "url": "https://www.jagonews24.com/national/news/1191145",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
     },
     {
-      "id": "watch-dade18c0679bc816",
+      "id": "watch-1b1dba2bb339a9da",
       "category": "bd",
       "date": "2026-12-17",
-      "title": "ইসরায়েলি হামলায় চার শান্তিরক্ষী নিহত, পূর্ণাঙ্গ তদন্তের দাবি নেপালের",
+      "title": "সূত্রাপুরের বাসায় ঝুলছিল বিশ্ববিদ্যালয় ছাত্রীর মরদেহ",
       "title_bn": "",
-      "summary": "সিরিয়ার দক্ষিণাঞ্চলে ইসরায়েলি কামানের গোলার আঘাতে চার শান্তিরক্ষী নিহত হওয়ার ঘটনায় পূর্ণাঙ্গ তদন্তের দাবি জানিয়েছে নেপাল। গোলান মালভূমি এলাকায় জাতিসংঘের...",
+      "summary": "রাজধানীর সূত্রাপুরের ডালপট্টি এলাকার একটি বাসা থেকে চন্দ্রা রানী দাস (২২) নামের এক তরুণীর ঝুলন্ত মরদেহ উদ্ধার করা হয়েছে। তিনি রাজধানীর ড্যাফোডিল ইন্টারন্যাশনাল ইউনিভার্সিটির শিক্ষার্থী বলে জানা গেছে...",
       "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/international/news/1191128",
+      "url": "https://www.jagonews24.com/national/news/1191136",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-254008f64e9ac1e8",
+      "category": "bd",
+      "date": "2026-12-17",
+      "title": "ইউপি নির্বাচনে দলীয় সমর্থন দেওয়া ব্যক্তিদের প্রার্থিতা বাতিলের দাবি",
+      "title_bn": "",
+      "summary": "ইউপি নির্বাচনে দলীয় সমর্থন দেওয়া ব্যক্তিদের প্রার্থিতা বাতিলের দাবি",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/national/news/1191130",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
@@ -304,22 +356,9 @@
       "date": "2026-12-17",
       "title": "স্থানীয় নির্বাচনে প্রতীক না থাকলেও দলগুলোর সমর্থনে আইন লঙ্ঘন হচ্ছে",
       "title_bn": "",
-      "summary": "স্থানীয় সরকার নির্বাচনে দলীয় প্রতীক ব্যবহারের সুযোগ না থাকলেও রাজনৈতিক দলগুলো প্রার্থীকে মনোনয়ন ও সমর্থন দিচ্ছে। এভাবে আইন লঙ্ঘনকারীদের প্রার্থিতা বাতিল করা উচিত বলে মনে করেন সুশাসনের জন্য নাগরিকের (সুজন) সাধারণ সম্পাদক...",
+      "summary": "স্থানীয় নির্বাচনে প্রতীক না থাকলেও দলগুলোর সমর্থনে আইন লঙ্ঘন হচ্ছে",
       "source": "Jago News 24",
       "url": "https://www.jagonews24.com/national/news/1191126",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-7accf7b19c9ea5d4",
-      "category": "bd",
-      "date": "2026-12-17",
-      "title": "যেভাবেই দেশে ফিরুক, শেখ হাসিনার মৃত্যুদণ্ড কার্যকরে বাধা নেই",
-      "title_bn": "",
-      "summary": "সাবেক প্রধানমন্ত্রী শেখ হাসিনা যেভাবেই দেশে ফিরুক না কেন, তার মৃত্যুদণ্ডের রায় কার্যকর করতে আইনগত কোনো বাধা নেই বলে জানিয়েছেন...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/law-courts/news/1191121",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
@@ -346,6 +385,32 @@
       "summary": "আজকের মুদ্রা বিনিময় হার",
       "source": "Jago News 24",
       "url": "https://www.jagonews24.com/economy/news/1191111",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-dade18c0679bc816",
+      "category": "bd",
+      "date": "2026-12-17",
+      "title": "ইসরায়েলি হামলায় চার শান্তিরক্ষী নিহত, পূর্ণাঙ্গ তদন্তের দাবি নেপালের",
+      "title_bn": "",
+      "summary": "সিরিয়ার দক্ষিণাঞ্চলে ইসরায়েলি কামানের গোলার আঘাতে চার শান্তিরক্ষী নিহত হওয়ার ঘটনায় পূর্ণাঙ্গ তদন্তের দাবি জানিয়েছে নেপাল। গোলান মালভূমি এলাকায় জাতিসংঘের...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/international/news/1191128",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-7accf7b19c9ea5d4",
+      "category": "bd",
+      "date": "2026-12-17",
+      "title": "যেভাবেই দেশে ফিরুক, শেখ হাসিনার মৃত্যুদণ্ড কার্যকরে বাধা নেই",
+      "title_bn": "",
+      "summary": "সাবেক প্রধানমন্ত্রী শেখ হাসিনা যেভাবেই দেশে ফিরুক না কেন, তার মৃত্যুদণ্ডের রায় কার্যকর করতে আইনগত কোনো বাধা নেই বলে জানিয়েছেন...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/law-courts/news/1191121",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
@@ -477,6 +542,32 @@
       "source": "Jago News 24",
       "url": "https://www.jagonews24.com/international/news/1191044",
       "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-a13608dfee87b7db",
+      "category": "intl",
+      "date": "2026-12-17",
+      "title": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
+      "title_bn": "G20 বাদ দিয়ে নীরবতার জন্য দক্ষিণ আফ্রিকা নাইজেরিয়া এবং কেনিয়ার সমালোচনা করেছে",
+      "summary": "Donald Trump did not invite South Africa to the recent G20 summit after criticising the government over a number of issues.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o?at_medium=RSS&at_campaign=rss",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-956570181df3dd87",
+      "category": "intl",
+      "date": "2026-12-17",
+      "title": "New Zealand mayor to undergo conflict resolution training after threat to kill journalist",
+      "title_bn": "সাংবাদিককে হত্যার হুমকির পর নিউজিল্যান্ডের মেয়রকে সংঘাত সমাধানের প্রশিক্ষণ নিতে হবে",
+      "summary": "Wayne Brown launched expletives and a death threat against a journalist who questioned him about his views on China.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o?at_medium=RSS&at_campaign=rss",
+      "language": "en",
       "verified": false,
       "recordType": "publisher-headline"
     },

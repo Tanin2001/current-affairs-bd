@@ -1,30 +1,30 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T08:13:21Z",
+  "updatedAt": "2026-12-17T08:43:46Z",
   "note": "Historical archives use up to 30 linked newspaper clippings per month from the Bangladesh Parliament Library e-Clipping service for 2025 and 2026; these are selected linked headlines, not full-text newspaper reproductions. Curated exam-focused Current Affairs are maintained separately in data/current_affairs.json, with Bangladesh and International categories and related MCQs in Quiz Center. The live RSS/Teletalk collector runs on an approximate 15-minute GitHub Actions schedule.",
   "editions": [
     {
       "date": "2026-12-17",
       "source": "live-feed",
-      "updatedAt": "2026-12-17T08:12:54Z",
+      "updatedAt": "2026-12-17T08:43:10Z",
       "title_en": "Daily Current Affairs — 2026-12-17",
       "title_bn": "দৈনিক কারেন্ট অ্যাফেয়ার্স — 2026-12-17",
       "top": [
         {
-          "en": "Original Bangla headline: ১৯ বছরে হয়নি, চসিকের ২ ওয়ার্ডে দুই বছরে শতকোটি টাকার উন্নয়ন: মীর হেলাল",
-          "bn": "১৯ বছরে হয়নি, চসিকের ২ ওয়ার্ডে দুই বছরে শতকোটি টাকার উন্নয়ন: মীর হেলাল"
+          "en": "Original Bangla headline: ঢাবির শামসুন নাহার হলের নতুন প্রাধ্যক্ষ অধ্যাপক নুসরাত ফাতেমা",
+          "bn": "ঢাবির শামসুন নাহার হলের নতুন প্রাধ্যক্ষ অধ্যাপক নুসরাত ফাতেমা"
         },
         {
-          "en": "Original Bangla headline: বিজয় দিবসের খাবার বঞ্চিত নজরুল বিশ্ববিদ্যালয়ের ৭১ শতাংশ শিক্ষার্থী",
-          "bn": "বিজয় দিবসের খাবার বঞ্চিত নজরুল বিশ্ববিদ্যালয়ের ৭১ শতাংশ শিক্ষার্থী"
+          "en": "Original Bangla headline: স্বরাষ্ট্রমন্ত্রীর সঙ্গে জাতিসংঘের বিদায়ী আবাসিক সমন্বয়কের সাক্ষাৎ",
+          "bn": "স্বরাষ্ট্রমন্ত্রীর সঙ্গে জাতিসংঘের বিদায়ী আবাসিক সমন্বয়কের সাক্ষাৎ"
         },
         {
-          "en": "Original Bangla headline: ‘চল ভাই মাঠে যাই বেলা বয়ে যায়’",
-          "bn": "‘চল ভাই মাঠে যাই বেলা বয়ে যায়’"
+          "en": "Original Bangla headline: দ্বিতীয়বার মা হওয়ার পর ধামাকা নিয়ে ফিরছেন বুবলী",
+          "bn": "দ্বিতীয়বার মা হওয়ার পর ধামাকা নিয়ে ফিরছেন বুবলী"
         },
         {
-          "en": "Original Bangla headline: জাবির সাবেক ছাত্রদল নেতা পিয়াসকে হত্যার পর মেঝেতে লাশ রেখে তিন দিন একই ফ্ল্যাটে ছিলেন রুমমেট সাজ্জাদ",
-          "bn": "জাবির সাবেক ছাত্রদল নেতা পিয়াসকে হত্যার পর মেঝেতে লাশ রেখে তিন দিন একই ফ্ল্যাটে ছিলেন রুমমেট সাজ্জাদ"
+          "en": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
+          "bn": "G20 বাদ দিয়ে নীরবতার জন্য দক্ষিণ আফ্রিকা নাইজেরিয়া এবং কেনিয়ার সমালোচনা করেছে"
         }
       ],
       "sections": [
@@ -980,6 +980,90 @@
               "language": "bn",
               "publishedAt": "2026-12-17T07:58:47Z",
               "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/campus/news/1191146",
+              "en": "Original Bangla headline: ঢাবির শামসুন নাহার হলের নতুন প্রাধ্যক্ষ অধ্যাপক নুসরাত ফাতেমা",
+              "bn": "ঢাবির শামসুন নাহার হলের নতুন প্রাধ্যক্ষ অধ্যাপক নুসরাত ফাতেমা",
+              "d_en": "Original Bengali-source description: ঢাকা বিশ্ববিদ্যালয়ের (ঢাবি) শামসুন নাহার হলের নতুন প্রাধ্যক্ষ হিসেবে নিয়োগ পেয়েছেন ইসলামের ইতিহাস ও সংস্কৃতি বিভাগের অধ্যাপক ড. নুসরাত ফাতেমা...",
+              "d_bn": "ঢাকা বিশ্ববিদ্যালয়ের (ঢাবি) শামসুন নাহার হলের নতুন প্রাধ্যক্ষ হিসেবে নিয়োগ পেয়েছেন ইসলামের ইতিহাস ও সংস্কৃতি বিভাগের অধ্যাপক ড. নুসরাত ফাতেমা...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T08:41:02Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1191145",
+              "en": "Original Bangla headline: স্বরাষ্ট্রমন্ত্রীর সঙ্গে জাতিসংঘের বিদায়ী আবাসিক সমন্বয়কের সাক্ষাৎ",
+              "bn": "স্বরাষ্ট্রমন্ত্রীর সঙ্গে জাতিসংঘের বিদায়ী আবাসিক সমন্বয়কের সাক্ষাৎ",
+              "d_en": "Original Bengali-source description: স্বরাষ্ট্রমন্ত্রী সালাহউদ্দিন আহমদের সঙ্গে সৌজন্য সাক্ষাৎ করেছেন বাংলাদেশে জাতিসংঘের বিদায়ী আবাসিক সমন্বয়ক ক্যারল ফ্লোর-স্মেরেজনিয়াক...",
+              "d_bn": "স্বরাষ্ট্রমন্ত্রী সালাহউদ্দিন আহমদের সঙ্গে সৌজন্য সাক্ষাৎ করেছেন বাংলাদেশে জাতিসংঘের বিদায়ী আবাসিক সমন্বয়ক ক্যারল ফ্লোর-স্মেরেজনিয়াক...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T08:40:47Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1191139",
+              "en": "Original Bangla headline: বন্ধুকে হত্যার পর মরদেহের সঙ্গে একই ফ্ল্যাটে তিনদিন অবস্থান",
+              "bn": "বন্ধুকে হত্যার পর মরদেহের সঙ্গে একই ফ্ল্যাটে তিনদিন অবস্থান",
+              "d_en": "Original Bengali-source description: রাজধানীর মোহাম্মদপুরের ভাড়া বাসায় জাহাঙ্গীরনগর বিশ্ববিদ্যালয়ের শিক্ষার্থী আব্দুল্লাহ আল এহতাশিম হক পিয়াসকে (২৮) হত্যার ঘটনায় তার বন্ধু রুমমেট সাজ্জাদ হোসেনকে...",
+              "d_bn": "রাজধানীর মোহাম্মদপুরের ভাড়া বাসায় জাহাঙ্গীরনগর বিশ্ববিদ্যালয়ের শিক্ষার্থী আব্দুল্লাহ আল এহতাশিম হক পিয়াসকে (২৮) হত্যার ঘটনায় তার বন্ধু রুমমেট সাজ্জাদ হোসেনকে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T08:26:55Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1191136",
+              "en": "Original Bangla headline: সূত্রাপুরের বাসায় ঝুলছিল বিশ্ববিদ্যালয় ছাত্রীর মরদেহ",
+              "bn": "সূত্রাপুরের বাসায় ঝুলছিল বিশ্ববিদ্যালয় ছাত্রীর মরদেহ",
+              "d_en": "Original Bengali-source description: রাজধানীর সূত্রাপুরের ডালপট্টি এলাকার একটি বাসা থেকে চন্দ্রা রানী দাস (২২) নামের এক তরুণীর ঝুলন্ত মরদেহ উদ্ধার করা হয়েছে। তিনি রাজধানীর ড্যাফোডিল ইন্টারন্যাশনাল ইউনিভার্সিটির শিক্ষার্থী বলে জানা গেছে...",
+              "d_bn": "রাজধানীর সূত্রাপুরের ডালপট্টি এলাকার একটি বাসা থেকে চন্দ্রা রানী দাস (২২) নামের এক তরুণীর ঝুলন্ত মরদেহ উদ্ধার করা হয়েছে। তিনি রাজধানীর ড্যাফোডিল ইন্টারন্যাশনাল ইউনিভার্সিটির শিক্ষার্থী বলে জানা গেছে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T08:13:36Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
+              "en": "Nigeria hit by nationwide blackout after power grid collapse",
+              "bn": "নাইজেরিয়ায় পাওয়ার গ্রিড ভেঙে যাওয়ার পর দেশব্যাপী ব্ল্যাকআউট হয়েছে",
+              "d_en": "Nigeria has long struggled with an unreliable electricity supply Nigeria has been hit by a nationwide blackout after the country's national electricity grid collapsed, the Nigerian Independent System Operator (Niso) says. The outage began at 13:05 local time on Wednesday after four transmission lines tripped simultaneously, cutting more than 838MW of electricity generation from the grid and affecting the nation's entire population of over 240m people. NISO said it was working to restore power and stabilise the system. Nigeria has long struggled with an unreliable electricity supply, with the national grid suffering two major collapses within four days in January 2026. Preliminary reports indicated that two national transmission lines had tripped, removing 408.9MW of generation from the Delta power complex. The simultaneous failure also affected two of the country major transmission line; the the Okpai-Onitsha transmission lines , cutting power from the Okpai power plant, Niso said in a post on X. The latest disruption adds to the difficulties facing households and businesses, many of which depend on petrol and diesel generators to meet their electricity needs. Chinazo Okafor, who runs a yoghurt and parfait business in Enugu, south-eastern Nigeria, says frequent power cuts have taken a heavy toll on her business. Her products require constant refrigeration, making a reliable electricity supply essential. \"Things have not been easy. Fuel is very expensive. Sometimes, you feel like passing the extra cost on to your customers, but you cannot because you risk losing them,\" she said. With the festive season approaching, she says the pressure is mounting as demand for refrigerated food products increases.",
+              "d_bn": "নাইজেরিয়া দীর্ঘদিন ধরে একটি অবিশ্বস্ত বিদ্যুৎ সরবরাহের সাথে লড়াই করেছে নাইজেরিয়া দেশটির জাতীয় বিদ্যুত গ্রিড ভেঙে পড়ার পর দেশব্যাপী ব্ল্যাকআউটের শিকার হয়েছে, নাইজেরিয়ান ইন্ডিপেন্ডেন্ট সিস্টেম অপারেটর (নিসো) বলেছেন। বুধবার স্থানীয় সময় 13:05 এ বিভ্রাট শুরু হয় যখন চারটি ট্রান্সমিশন লাইন একযোগে ছিটকে যায়, যার ফলে গ্রিড থেকে 838 মেগাওয়াটেরও বেশি বিদ্যুৎ উৎপাদন বন্ধ হয়ে যায় এবং 240 মিলিয়নেরও বেশি লোকের দেশটির সমগ্র জনসংখ্যাকে প্রভাবিত করে। NISO বলেছে যে এটি শক্তি পুনরুদ্ধার এবং সিস্টেমকে স্থিতিশীল করার জন্য কাজ করছে। নাইজেরিয়া দীর্ঘকাল ধরে একটি অবিশ্বস্ত বিদ্যুৎ সরবরাহের সাথে লড়াই করেছে, 2026 সালের জানুয়ারিতে চার দিনের মধ্যে জাতীয় গ্রিড দুটি বড় ধসে পড়েছে। প্রাথমিক প্রতিবেদনে ইঙ্গিত দেওয়া হয়েছে যে দুটি জাতীয় ট্রান্সমিশন লাইন ট্রিপ হয়েছে, ডেল্টা পাওয়ার কমপ্লেক্স থেকে 408.9 মেগাওয়াট উৎপাদন অপসারণ করেছে। একইসঙ্গে ব্যর্থতা দেশের দুটি প্রধান সঞ্চালন লাইনকেও প্রভাবিত করেছে; Okpai-Onitsha ট্রান্সমিশন লাইন, Okpai পাওয়ার প্ল্যান্ট থেকে বিদ্যুত কাটছে, Niso X-এর একটি পোস্টে বলেছে। সাম্প্রতিক বিপর্যয় গৃহস্থালি ও ব্যবসায়িক সমস্যার সম্মুখীন হয়েছে, যার মধ্যে অনেকেই তাদের বিদ্যুতের চাহিদা মেটাতে পেট্রোল এবং ডিজেল জেনারেটরের উপর নির্ভর করে। চিনাজো ওকাফোর, যিনি দক্ষিণ-পূর্ব নাইজেরিয়ার এনুগুতে একটি দই এবং পারফেটের ব্যবসা পরিচালনা করেন, বলেছেন যে ঘন ঘন বিদ্যুৎ বিভ্রাট তার ব্যবসার উপর ব্যাপক ক্ষতি করেছে। তার পণ্যগুলিকে অবিচ্ছিন্ন হিমায়নের প্রয়োজন, একটি নির্ভরযোগ্য বিদ্যুৎ সরবরাহ অপরিহার্য করে তোলে। \"জিনিসগুলি সহজ ছিল না। জ্বালানী খুব ব্যয়বহুল। কখনও কখনও, আপনি আপনার গ্রাহকদের কাছে অতিরিক্ত খরচ দেওয়ার মত অনুভব করেন, কিন্তু আপনি তা করতে পারেন না কারণ আপনি তাদের হারানোর ঝুঁকি নেন,\" তিনি বলেছিলেন। উৎসবের মরসুম ঘনিয়ে আসার সঙ্গে সঙ্গে, তিনি বলেন, ফ্রিজে খাদ্যপণ্যের চাহিদা বেড়ে যাওয়ায় চাপ বাড়ছে।",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T08:13:32Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T08:13:32Z",
+                "what": "Nigeria has long struggled with an unreliable electricity supply Nigeria has been hit by a nationwide blackout after the country's national electricity grid collapsed, the Nigerian Independent System Operator (Niso) says. The outage began at 13:05 local time on Wednesday after four transmission lines tripped simultaneously, cutting more than 838MW of electricity generation from the grid and affecting the nation's entire population of over 240m people. NISO said it was working to restore power and stabilise the system. Nigeria has long struggled with an unreliable electricity supply, with the national grid suffering two major collapses within four days in January 2026. Preliminary reports indicated that two national transmission lines had tripped, removing 408.9MW of generation from the Delta power complex. The simultaneous failure also affected two of the country major transmission line; the the Okpai-Onitsha transmission lines , cutting power from the Okpai power plant, Niso said in a post on X. The latest disruption adds to the difficulties facing households and businesses, many of which depend on petrol and diesel generators to meet their electricity needs. Chinazo Okafor, who runs a yoghurt and parfait business in Enugu, south-eastern Nigeria, says frequent power cuts have taken a heavy toll on her business. Her products require constant refrigeration, making a reliable electricity supply essential. \"Things have not been easy. Fuel is very expensive. Sometimes, you feel like passing the extra cost on to your customers, but you cannot because you risk losing them,\" she said. With the festive season approaching, she says the pressure is mounting as demand for refrigerated food products increases."
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "translated"
+            },
+            {
+              "src": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o?at_medium=RSS&at_campaign=rss",
+              "en": "New Zealand mayor to undergo conflict resolution training after threat to kill journalist",
+              "bn": "সাংবাদিককে হত্যার হুমকির পর নিউজিল্যান্ডের মেয়রকে সংঘাত সমাধানের প্রশিক্ষণ নিতে হবে",
+              "d_en": "Wayne Brown has been the mayor of Auckland since 2022 The mayor of New Zealand's largest city says he will undergo conflict resolution training after threatening to kill a journalist who questioned him about a trip he had made to China. The expletive-laden outburst by Auckland Mayor Wayne Brown was documented by the journalist, Anna Fifield, who wrote on her Substack that she had gone up to him at an event and asked about his recent visit to the city of Guangzhou. After last month's visit, Brown sparked controversy by declaring that \"democracy's had its day\" and lauded China's one-party system. Brown issued an apology to local media on Thursday but told AFP news agency he had been \"doorstopped at a private event\" - a point disputed by Fifield. According to Fifield, she was an invited guest to the event and \"didn't even have a notebook or pen\" when she went up to him. In what she described as a \"provocative introduction\", she said she introduced herself to the mayor as \"the journalist who called you a useful idiot\" - using a Cold War-era label for Westerners who parrot communist narratives. In response, he unleashed a string of expletives at her. \"You call me an idiot? You're an idiot women,\" he said, she wrote. She said when she told him she wanted to talk to him about his trip to China, he invited her to come into his office and threatened to kill her. \"By this stage, I was wearing a significant amount of mayoral spittle,\" she wrote. She wrote on her Substack on Wednesday that Brown had sent her an apology, which she accepted. But Auckland Council has scheduled an extraordinary meeting to \"consider the recent conduct\" of Brown, it said in a statement on Thursday.",
+              "d_bn": "ওয়েইন ব্রাউন 2022 সাল থেকে অকল্যান্ডের মেয়র ছিলেন নিউজিল্যান্ডের বৃহত্তম শহরের মেয়র বলেছেন যে তিনি একজন সাংবাদিককে হত্যার হুমকি দেওয়ার পরে দ্বন্দ্ব সমাধানের প্রশিক্ষণ নেবেন যিনি তাকে চীন ভ্রমণের বিষয়ে প্রশ্ন করেছিলেন। অকল্যান্ডের মেয়র ওয়েন ব্রাউনের বিস্ফোরণ-বোঝাই বিস্ফোরণটি সাংবাদিক, আনা ফিফিল্ড দ্বারা নথিভুক্ত করা হয়েছিল, যিনি তার সাবস্ট্যাকে লিখেছেন যে তিনি একটি অনুষ্ঠানে তাঁর কাছে গিয়েছিলেন এবং গুয়াংজু শহরে তাঁর সাম্প্রতিক সফর সম্পর্কে জিজ্ঞাসা করেছিলেন৷ গত মাসের সফরের পর, ব্রাউন \"গণতন্ত্রের দিন\" ঘোষণা করে বিতর্কের জন্ম দেন এবং চীনের একদলীয় ব্যবস্থার প্রশংসা করেন। ব্রাউন বৃহস্পতিবার স্থানীয় মিডিয়ার কাছে একটি ক্ষমাপ্রার্থনা জারি করেছেন কিন্তু বার্তা সংস্থা এএফপিকে বলেছেন যে তাকে \"একটি ব্যক্তিগত অনুষ্ঠানে ডোরস্টপ করা হয়েছে\" - একটি বিন্দু ফিফিল্ডের দ্বারা বিতর্কিত। ফিফিল্ডের মতে, তিনি ইভেন্টে একজন আমন্ত্রিত অতিথি ছিলেন এবং যখন তিনি তার কাছে গিয়েছিলেন তখন \"এমনকি একটি নোটবুক বা কলমও ছিল না\"। তিনি যাকে \"উস্কানিমূলক ভূমিকা\" হিসাবে বর্ণনা করেছেন তাতে তিনি বলেছিলেন যে তিনি মেয়রের কাছে নিজেকে \"সাংবাদিক যিনি আপনাকে একজন দরকারী বোকা বলেছেন\" হিসাবে পরিচয় করিয়ে দিয়েছেন - পশ্চিমাদের জন্য একটি শীতল যুদ্ধ-যুগের লেবেল ব্যবহার করে যারা কমিউনিস্ট আখ্যানকে তোতাপাখি করে। জবাবে, তিনি তার দিকে একের পর এক শ্লীলতাহানি করেন। \"আপনি আমাকে বোকা বলছেন? আপনি একজন বোকা মহিলা,\" তিনি লিখেছেন, তিনি লিখেছেন। তিনি বলেছিলেন যে যখন তিনি তাকে বলেছিলেন যে তিনি তার সাথে তার চীন ভ্রমণ সম্পর্কে কথা বলতে চান, তখন তিনি তাকে তার অফিসে আসার আমন্ত্রণ জানান এবং তাকে হত্যার হুমকি দেন। \"এই পর্যায়ে, আমি উল্লেখযোগ্য পরিমাণে মেয়রের থুতু পরেছিলাম,\" তিনি লিখেছেন। তিনি বুধবার তার সাবস্ট্যাকে লিখেছিলেন যে ব্রাউন তাকে ক্ষমা চেয়ে পাঠিয়েছিলেন, যা তিনি গ্রহণ করেছিলেন। তবে অকল্যান্ড কাউন্সিল ব্রাউনের \"সাম্প্রতিক আচরণ বিবেচনা করার জন্য\" একটি অসাধারণ সভা নির্ধারণ করেছে, এটি বৃহস্পতিবার এক বিবৃতিতে বলেছে।",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T07:58:48Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T07:58:48Z",
+                "what": "Wayne Brown has been the mayor of Auckland since 2022 The mayor of New Zealand's largest city says he will undergo conflict resolution training after threatening to kill a journalist who questioned him about a trip he had made to China. The expletive-laden outburst by Auckland Mayor Wayne Brown was documented by the journalist, Anna Fifield, who wrote on her Substack that she had gone up to him at an event and asked about his recent visit to the city of Guangzhou. After last month's visit, Brown sparked controversy by declaring that \"democracy's had its day\" and lauded China's one-party system. Brown issued an apology to local media on Thursday but told AFP news agency he had been \"doorstopped at a private event\" - a point disputed by Fifield. According to Fifield, she was an invited guest to the event and \"didn't even have a notebook or pen\" when she went up to him. In what she described as a \"provocative introduction\", she said she introduced herself to the mayor as \"the journalist who called you a useful idiot\" - using a Cold War-era label for Westerners who parrot communist narratives. In response, he unleashed a string of expletives at her. \"You call me an idiot? You're an idiot women,\" he said, she wrote. She said when she told him she wanted to talk to him about his trip to China, he invited her to come into his office and threatened to kill her. \"By this stage, I was wearing a significant amount of mayoral spittle,\" she wrote. She wrote on her Substack on Wednesday that Brown had sent her an apology, which she accepted. But Auckland Council has scheduled an extraordinary meeting to \"consider the recent conduct\" of Brown, it said in a statement on Thursday."
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "translated"
             }
           ]
         },
@@ -1398,6 +1482,42 @@
               "det": {
                 "upd": "2026-12-17T07:52:54Z",
                 "what": "US President Donald Trump has vetoed a bill that would have forced his administration to release more files connected to the late convicted sex offender Jeffrey Epstein. The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter by the president that was read out to the House of Representatives for ten minutes. Trump said the legislation was \"unconstitutional, anti-victim and anti-witness disaster\" and called the Epstein files \"old yesterday's news\". The Epstein Files Transparency Act II would have allowed victims, members of Congress and state prosecutors to sue the justice department over documents they believe were unlawfully withheld or redacted. Watch: Moment Trump's Epstein files veto comes minutes before deadline. Video, 00:01:37 Watch: Moment Trump's Epstein files veto comes minutes before deadline Up Next. BBC explains the Trump-related Epstein files the DOJ is accused of withholding. Video, 00:02:54 BBC explains the Trump-related Epstein files the DOJ is accused of withholding Watch: Why is no-one being prosecuted over the Epstein files? Video, 00:01:14 Watch: Why is no-one being prosecuted over the Epstein files? BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack. Video, 00:01:52 BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack 'We had a great chat': New Harry Potter on meeting Daniel Radcliffe. Video, 00:00:49 'We had a great chat': New Harry Potter on meeting Daniel Radcliffe How does the public feel about a universal fee for the BBC? Video, 00:01:15 How does the public feel about a universal fee for the BBC? What's behind Marvel's Avengers: Doomsday's bad reviews? Video, 00:00:56 What's behind Marvel's Avengers: Doomsday's bad reviews? What d"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "translated"
+            },
+            {
+              "src": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o?at_medium=RSS&at_campaign=rss",
+              "en": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
+              "bn": "G20 বাদ দিয়ে নীরবতার জন্য দক্ষিণ আফ্রিকা নাইজেরিয়া এবং কেনিয়ার সমালোচনা করেছে",
+              "d_en": "President Bola Tinubu was invited to the G20 summit even though Nigeria is not a member South Africa's Foreign Minister Ronald Lamola has criticised Nigeria and Kenya for failing to speak out against his country's exclusion from the G20 summit hosted by the United States earlier this week. US President Donald Trump did not invite South Africa, which is a member of the G20, after accusing the country of failing to protect its white minority, among other issues. Nigeria and Kenya were invited as guest countries, with Presidents Bola Tinubu and William Ruto attending. The BBC has asked both the Nigerian and Kenyan governments for comment. Lamola said Pretoria welcomed their participation but regretted that neither country had raised the issue of South Africa's exclusion during the summit in Miami. \"It would have been very important that the guest countries also raise the issue of the exclusion of South Africa on that platform, particularly from the African continent.\" He said South Africa had consistently championed African representation at international forums, pointing to its G20 presidency, during which it invited Algeria, Ethiopia, Nigeria, Egypt and Kenya to ensure the continent's interests were represented. Relations between the US and South Africa have been strained since Trump returned to office. In 2025, the US president alleged that white farmers in South Africa were victims of genocide, a claim which has been widely discredited. His administration also granted asylum to some white South Africans. Last month, Trump notified Congress of his intention to remove South Africa and Rwanda from the African Growth and Opportunity Act (Agoa) trade programme from 1 January 2027. The programme allows eligible African countries to export thousands of products to the US duty-free.",
+              "d_bn": "প্রেসিডেন্ট বোলা টিনুবুকে G20 সম্মেলনে আমন্ত্রণ জানানো হয়েছিল যদিও নাইজেরিয়া সদস্য নয় দক্ষিণ আফ্রিকার পররাষ্ট্রমন্ত্রী রোনাল্ড লামোলা এই সপ্তাহের শুরুতে মার্কিন যুক্তরাষ্ট্রে আয়োজিত G20 শীর্ষ সম্মেলনে তার দেশের বাদ দেওয়ার বিরুদ্ধে কথা বলতে ব্যর্থ হওয়ার জন্য নাইজেরিয়া এবং কেনিয়ার সমালোচনা করেছেন। মার্কিন প্রেসিডেন্ট ডোনাল্ড ট্রাম্প দক্ষিণ আফ্রিকাকে আমন্ত্রণ জানাননি, যা G20-এর সদস্য, দেশটিকে অন্যান্য ইস্যুগুলির মধ্যে শ্বেতাঙ্গ সংখ্যালঘুদের রক্ষা করতে ব্যর্থ হওয়ার অভিযোগ করার পরে। নাইজেরিয়া এবং কেনিয়াকে অতিথি দেশ হিসাবে আমন্ত্রণ জানানো হয়েছিল, রাষ্ট্রপতি বোলা টিনুবু এবং উইলিয়াম রুটো উপস্থিত ছিলেন। বিবিসি নাইজেরিয়ান এবং কেনিয়ার উভয় সরকারের কাছে মন্তব্য চেয়েছে। লামোলা বলেছিলেন যে প্রিটোরিয়া তাদের অংশগ্রহণকে স্বাগত জানিয়েছে তবে দুঃখ প্রকাশ করেছে যে মিয়ামিতে শীর্ষ সম্মেলনের সময় কোনও দেশই দক্ষিণ আফ্রিকার বাদ দেওয়ার বিষয়টি উত্থাপন করেনি। \"এটি অত্যন্ত গুরুত্বপূর্ণ ছিল যে অতিথি দেশগুলি সেই প্ল্যাটফর্মে দক্ষিণ আফ্রিকাকে বাদ দেওয়ার বিষয়টিও উত্থাপন করত, বিশেষত আফ্রিকা মহাদেশ থেকে।\" তিনি বলেছিলেন যে দক্ষিণ আফ্রিকা আন্তর্জাতিক ফোরামে আফ্রিকান প্রতিনিধিত্বকে ধারাবাহিকভাবে চ্যাম্পিয়ন করেছে, তার G20 সভাপতিত্বের দিকে ইঙ্গিত করে, এই সময় এটি মহাদেশের স্বার্থের প্রতিনিধিত্ব নিশ্চিত করার জন্য আলজেরিয়া, ইথিওপিয়া, নাইজেরিয়া, মিশর এবং কেনিয়াকে আমন্ত্রণ জানিয়েছে। ট্রাম্প ক্ষমতায় ফিরে আসার পর থেকে মার্কিন যুক্তরাষ্ট্র ও দক্ষিণ আফ্রিকার মধ্যে সম্পর্ক উত্তেজনাপূর্ণ। 2025 সালে, মার্কিন রাষ্ট্রপতি অভিযোগ করেছিলেন যে দক্ষিণ আফ্রিকার শ্বেতাঙ্গ কৃষকরা গণহত্যার শিকার হয়েছিল, একটি দাবি যা ব্যাপকভাবে অসম্মানিত হয়েছে। তার প্রশাসন কিছু শ্বেতাঙ্গ দক্ষিণ আফ্রিকানকে আশ্রয় দিয়েছে। গত মাসে, ট্রাম্প 1 জানুয়ারী 2027 থেকে দক্ষিণ আফ্রিকা এবং রুয়ান্ডাকে আফ্রিকান গ্রোথ অ্যান্ড অপরচুনিটি অ্যাক্ট (Agoa) বাণিজ্য প্রোগ্রাম থেকে সরিয়ে দেওয়ার তার অভিপ্রায় সম্পর্কে কংগ্রেসকে অবহিত করেছেন৷ এই প্রোগ্রামটি যোগ্য আফ্রিকান দেশগুলিকে মার্কিন যুক্তরাষ্ট্রে হাজার হাজার পণ্য শুল্কমুক্ত রপ্তানি করতে দেয়৷",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T08:37:35Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T08:37:35Z",
+                "what": "President Bola Tinubu was invited to the G20 summit even though Nigeria is not a member South Africa's Foreign Minister Ronald Lamola has criticised Nigeria and Kenya for failing to speak out against his country's exclusion from the G20 summit hosted by the United States earlier this week. US President Donald Trump did not invite South Africa, which is a member of the G20, after accusing the country of failing to protect its white minority, among other issues. Nigeria and Kenya were invited as guest countries, with Presidents Bola Tinubu and William Ruto attending. The BBC has asked both the Nigerian and Kenyan governments for comment. Lamola said Pretoria welcomed their participation but regretted that neither country had raised the issue of South Africa's exclusion during the summit in Miami. \"It would have been very important that the guest countries also raise the issue of the exclusion of South Africa on that platform, particularly from the African continent.\" He said South Africa had consistently championed African representation at international forums, pointing to its G20 presidency, during which it invited Algeria, Ethiopia, Nigeria, Egypt and Kenya to ensure the continent's interests were represented. Relations between the US and South Africa have been strained since Trump returned to office. In 2025, the US president alleged that white farmers in South Africa were victims of genocide, a claim which has been widely discredited. His administration also granted asylum to some white South Africans. Last month, Trump notified Congress of his intention to remove South Africa and Rwanda from the African Growth and Opportunity Act (Agoa) trade programme from 1 January 2027. The programme allows eligible African countries to export thousands of products to the US duty"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "translated"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/5-police-personnel-injured-attack-awami-league-activists-shariatpur-1635756",
+              "en": "5 police personnel injured in attack by Awami League activists in Shariatpur",
+              "bn": "শরীয়তপুরে আওয়ামী লীগ নেতাকর্মীদের হামলায় ৫ পুলিশ সদস্য আহত হয়েছেন",
+              "d_en": "Five police personnel, including an additional superintendent of police, were injured in an attack allegedly carried out by activists of the banned Awami League at Ganganagar Bazar in Shariatpur Sadar upazila on yesterday evening (16 December). Cocktails were also detonated targeting a parked police vehicle during the incident. The injured police personnel received primary treatment, while the police are preparing to file a case. The injured include Additional Superintendent of Police (Gosairhat Circle) Shamsul Arefin, Sub-Inspector Mahmudul Hasan and Constable Mizanur Rahman. The identities of the other two injured personnel could not be confirmed immediately, Palong Model Police Station Officer-in-Charge Shah Alam said. According to police and local sources, Awami League leaders and activists were preparing to bring out a procession at Ganganagar Bazar on Wednesday evening. Police went to the area after receiving information about the gathering. At one point, cocktails were detonated targeting a parked police vehicle. As police personnel approached the spot after hearing the explosions, several youths attacked them with sticks and other locally available weapons, leaving five police personnel injured. Other members of the police team later left the scene with their injured colleagues. Additional Superintendent of Police Shamsul Arefin said they went to Ganganagar Bazar after receiving information about a gathering of Awami League leaders and activists. \"After cocktails were detonated targeting our parked vehicle, we approached the scene, when several youths attacked us. At least six police personnel, including me, were injured,\" he said. He added that the injured received primary treatment. Additional Superintendent of Police Zakaria Rahman said Awami League leaders and activists were holding a procession with locally made weapons. After receiving information, police went to the scene and asked them to put down their weapons and leave the area. However, they ignored the request, engaged in an argument and eventually attacked the police personnel, he said. \"Legal action is being taken in connection with the incident,\" he added.",
+              "d_bn": "গতকাল (১৬ ডিসেম্বর) সন্ধ্যায় শরীয়তপুর সদর উপজেলার গঙ্গানগর বাজারে নিষিদ্ধ ঘোষিত আওয়ামী লীগের কর্মীদের হামলায় অতিরিক্ত পুলিশ সুপারসহ পাঁচ পুলিশ সদস্য আহত হয়েছেন। ঘটনার সময় পার্ক করা পুলিশের গাড়ি লক্ষ্য করে ককটেল বিস্ফোরণও করা হয়। আহত পুলিশ সদস্যরা প্রাথমিক চিকিৎসা নিচ্ছেন, পুলিশ মামলা দায়েরের প্রস্তুতি নিচ্ছে। আহতদের মধ্যে অতিরিক্ত পুলিশ সুপার (গোসাইরহাট সার্কেল) শামসুল আরেফিন, উপ-পরিদর্শক মাহমুদুল হাসান ও কনস্টেবল মিজানুর রহমান রয়েছেন। পালং মডেল থানার ভারপ্রাপ্ত কর্মকর্তা শাহ আলম জানান, আহত অপর দুই সদস্যের পরিচয় তাৎক্ষণিকভাবে নিশ্চিত হওয়া যায়নি। পুলিশ ও স্থানীয় সূত্রে জানা গেছে, বুধবার সন্ধ্যায় গঙ্গানগর বাজারে আওয়ামী লীগের নেতাকর্মীরা মিছিল বের করার প্রস্তুতি নিচ্ছিলেন। সমাবেশের খবর পেয়ে পুলিশ ঘটনাস্থলে যায়। এক পর্যায়ে পার্ক করা পুলিশের গাড়ি লক্ষ্য করে ককটেল বিস্ফোরণ ঘটানো হয়। বিস্ফোরণের শব্দ শুনে পুলিশ সদস্যরা ঘটনাস্থলে পৌঁছালে বেশ কয়েকজন যুবক লাঠি ও অন্যান্য স্থানীয় অস্ত্র নিয়ে তাদের ওপর হামলা চালায়, এতে পাঁচ পুলিশ সদস্য আহত হয়। পরে পুলিশের অন্য সদস্যরা আহত সহকর্মীদের নিয়ে ঘটনাস্থল ত্যাগ করেন। অতিরিক্ত পুলিশ সুপার শামসুল আরেফিন জানান, আওয়ামী লীগ নেতাকর্মীদের জমায়েতের খবর পেয়ে তারা গঙ্গানগর বাজারে যান। তিনি বলেন, \"আমাদের পার্ক করা গাড়িকে লক্ষ্য করে ককটেল বিস্ফোরণের পর, আমরা ঘটনাস্থলে পৌঁছাই, যখন বেশ কয়েকজন যুবক আমাদের ওপর হামলা চালায়। আমিসহ অন্তত ছয়জন পুলিশ সদস্য আহত হন,\" তিনি বলেন। তিনি আরও জানান, আহতদের প্রাথমিক চিকিৎসা দেওয়া হয়েছে। অতিরিক্ত পুলিশ সুপার জাকারিয়া রহমান বলেন, আওয়ামী লীগের নেতাকর্মীরা দেশীয় অস্ত্র নিয়ে মিছিল করছিলেন। খবর পেয়ে পুলিশ ঘটনাস্থলে গিয়ে অস্ত্র নামিয়ে এলাকা ছেড়ে চলে যেতে বলে। যাইহোক, তারা অনুরোধ উপেক্ষা করে, তর্কে জড়িয়ে পড়ে এবং অবশেষে পুলিশ কর্মীদের উপর হামলা করে, তিনি বলেছিলেন। এ ঘটনায় আইনগত ব্যবস্থা নেওয়া হচ্ছে বলেও জানান তিনি।",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T08:30:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T08:30:00Z",
+                "what": "Five police personnel, including an additional superintendent of police, were injured in an attack allegedly carried out by activists of the banned Awami League at Ganganagar Bazar in Shariatpur Sadar upazila on yesterday evening (16 December). Cocktails were also detonated targeting a parked police vehicle during the incident. The injured police personnel received primary treatment, while the police are preparing to file a case. The injured include Additional Superintendent of Police (Gosairhat Circle) Shamsul Arefin, Sub-Inspector Mahmudul Hasan and Constable Mizanur Rahman. The identities of the other two injured personnel could not be confirmed immediately, Palong Model Police Station Officer-in-Charge Shah Alam said. According to police and local sources, Awami League leaders and activists were preparing to bring out a procession at Ganganagar Bazar on Wednesday evening. Police went to the area after receiving information about the gathering. At one point, cocktails were detonated targeting a parked police vehicle. As police personnel approached the spot after hearing the explosions, several youths attacked them with sticks and other locally available weapons, leaving five police personnel injured. Other members of the police team later left the scene with their injured colleagues. Additional Superintendent of Police Shamsul Arefin said they went to Ganganagar Bazar after receiving information about a gathering of Awami League leaders and activists. \"After cocktails were detonated targeting our parked vehicle, we approached the scene, when several youths attacked us. At least six police personnel, including me, were injured,\" he said. He added that the injured received primary treatment. Additional Superintendent of Police Zakaria Rahman said Awami League leaders a"
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "translated"
@@ -4025,6 +4145,78 @@
               "language": "bn",
               "publishedAt": "2026-12-17T08:12:25Z",
               "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/entertainment/news/1191144",
+              "en": "Original Bangla headline: দ্বিতীয়বার মা হওয়ার পর ধামাকা নিয়ে ফিরছেন বুবলী",
+              "bn": "দ্বিতীয়বার মা হওয়ার পর ধামাকা নিয়ে ফিরছেন বুবলী",
+              "d_en": "Original Bengali-source description: দ্বিতীয়বার মা হওয়ার পর অভিনয় থেকে বিরতি নিয়েছিলেন ঢালিউডের চিত্রনায়িকা শবনম বুবলী। কয়েক মাস ধরে নতুন কোনো শুটিংয়ে দেখা যায়নি তাকে। এ সময়....",
+              "d_bn": "দ্বিতীয়বার মা হওয়ার পর অভিনয় থেকে বিরতি নিয়েছিলেন ঢালিউডের চিত্রনায়িকা শবনম বুবলী। কয়েক মাস ধরে নতুন কোনো শুটিংয়ে দেখা যায়নি তাকে। এ সময়....",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T08:38:16Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/international/news/1191141",
+              "en": "Original Bangla headline: রাশিয়ার পক্ষ নিচ্ছেন ট্রাম্প, অভিযোগ জেলেনস্কির",
+              "bn": "রাশিয়ার পক্ষ নিচ্ছেন ট্রাম্প, অভিযোগ জেলেনস্কির",
+              "d_en": "Original Bengali-source description: যুক্তরাষ্ট্রের প্রেসিডেন্ট ডোনাল্ড ট্রাম্পের বিরুদ্ধে রাশিয়ার পক্ষ নেওয়ার অভিযোগ তুলেছেন ইউক্রেনের প্রেসিডেন্ট ভলোদিমির জেলেনস্কি...",
+              "d_bn": "যুক্তরাষ্ট্রের প্রেসিডেন্ট ডোনাল্ড ট্রাম্পের বিরুদ্ধে রাশিয়ার পক্ষ নেওয়ার অভিযোগ তুলেছেন ইউক্রেনের প্রেসিডেন্ট ভলোদিমির জেলেনস্কি...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T08:30:55Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191137",
+              "en": "Original Bangla headline: অটোরিকশা ছিনতাই করতে চালককে হত্যা",
+              "bn": "অটোরিকশা ছিনতাই করতে চালককে হত্যা",
+              "d_en": "Original Bengali-source description: গাজীপুরে ভাড়া বাসায় থেকে অটোরিকশা চালাতেন বাঁধন শেখ (২৬)। বৃহস্পতিবার (১৭ ডিসেম্বর) সকালে কালীগঞ্জ উপজেলার নাগরী ইউনিয়নের নলছাটা...",
+              "d_bn": "গাজীপুরে ভাড়া বাসায় থেকে অটোরিকশা চালাতেন বাঁধন শেখ (২৬)। বৃহস্পতিবার (১৭ ডিসেম্বর) সকালে কালীগঞ্জ উপজেলার নাগরী ইউনিয়নের নলছাটা...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T08:18:28Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://nagorik.prothomalo.com/travel/b6atnenbcm",
+              "en": "Original Bangla headline: তোমায় ডাকে দূরের পানে—ফিলিপাইন ভ্রমণ: শেষ পর্ব",
+              "bn": "তোমায় ডাকে দূরের পানে—ফিলিপাইন ভ্রমণ: শেষ পর্ব",
+              "d_en": "Original Bengali-source description: ফিলিপাইনের এল নিডোতে সমুদ্রসফর শেষে সেবু শহরে ভ্রমণকারীদের আকর্ষণীয় অভিজ্ঞতা ও খাবারের বিশেষত্ব নিয়ে বর্ণনা করা হয়েছে ব্লার্ব: নাগরিক সংবাদে জীবনের গল্প, নানা আয়োজনের খবর, ভিডিও, ছবি ও লেখা পাঠাতে পারবেন পাঠকেরা। ই-মেইল: ns@prothomalo.com",
+              "d_bn": "ফিলিপাইনের এল নিডোতে সমুদ্রসফর শেষে সেবু শহরে ভ্রমণকারীদের আকর্ষণীয় অভিজ্ঞতা ও খাবারের বিশেষত্ব নিয়ে বর্ণনা করা হয়েছে ব্লার্ব: নাগরিক সংবাদে জীবনের গল্প, নানা আয়োজনের খবর, ভিডিও, ছবি ও লেখা পাঠাতে পারবেন পাঠকেরা। ই-মেইল: ns@prothomalo.com",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T08:12:19Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/entertainment/bollywood/h0c7t3ekkt",
+              "en": "Original Bangla headline: বিদেশে বসে থাকা হ্যান্ডলারের কাছে সরাসরি সম্প্রচার করা হয়েছিল গুলির ঘটনা",
+              "bn": "বিদেশে বসে থাকা হ্যান্ডলারের কাছে সরাসরি সম্প্রচার করা হয়েছিল গুলির ঘটনা",
+              "d_en": "Original Bengali-source description: মুম্বাইয়ে একতা কাপুরের প্রযোজনা সংস্থা বালাজি টেলিফিল্মসের অফিসের বাইরে গুলি চালানোর ঘটনায় নতুন তথ্য সামনে এসেছে।",
+              "d_bn": "মুম্বাইয়ে একতা কাপুরের প্রযোজনা সংস্থা বালাজি টেলিফিল্মসের অফিসের বাইরে গুলি চালানোর ঘটনায় নতুন তথ্য সামনে এসেছে।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T08:06:00Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/district/775yozvvzu",
+              "en": "Original Bangla headline: সেন্ট মার্টিনে নেই ফায়ার স্টেশন, আগুন লাগলে হোটেল-রিসোর্টের কী হবে",
+              "bn": "সেন্ট মার্টিনে নেই ফায়ার স্টেশন, আগুন লাগলে হোটেল-রিসোর্টের কী হবে",
+              "d_en": "Original Bengali-source description: সেন্ট মার্টিনে নেই ফায়ার স্টেশন, আগুন লাগলে হোটেল-রিসোর্টের কী হবে",
+              "d_bn": "সেন্ট মার্টিনে নেই ফায়ার স্টেশন, আগুন লাগলে হোটেল-রিসোর্টের কী হবে",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T08:03:09Z",
+              "date": "2026-12-17"
             }
           ]
         },
@@ -4242,6 +4434,36 @@
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "translated"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191142",
+              "en": "Original Bangla headline: ব্যাংকের ভেতর থেকে নিরাপত্তাকর্মীর মরদেহ উদ্ধার",
+              "bn": "ব্যাংকের ভেতর থেকে নিরাপত্তাকর্মীর মরদেহ উদ্ধার",
+              "d_en": "Original Bengali-source description: ময়মনসিংহের ভালুকা উপজেলায় ডাচ্‌-বাংলা ব্যাংকের মাস্টারবাড়ি শাখার ভেতর থেকে নূরুল ইসলাম (৫০) নামে এক নিরাপত্তাকর্মীর মরদেহ উদ্ধার করেছে পুলিশ...",
+              "d_bn": "ময়মনসিংহের ভালুকা উপজেলায় ডাচ্‌-বাংলা ব্যাংকের মাস্টারবাড়ি শাখার ভেতর থেকে নূরুল ইসলাম (৫০) নামে এক নিরাপত্তাকর্মীর মরদেহ উদ্ধার করেছে পুলিশ...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T08:31:21Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/infograph/numbers/snapshot-bangladeshs-q1-fy27-budgetary-spending-and-earnings-1635751",
+              "en": "Snapshot of Bangladesh&#039;s Q1 FY27 budgetary spending and earnings",
+              "bn": "বাংলাদেশের অর্থবছর 27-এর প্রথম প্রান্তিকের বাজেটের ব্যয় এবং উপার্জনের স্ন্যাপশট",
+              "d_en": "During July–September FY27, revenue collection reached 17.0% of the annual target of Tk695,002 crore , growing by 0.4% year-on-year, while actual spending accounted for 14.5% of the budgetary target of Tk938,001 crore , up 30.1% over the same period. Budget FY27 / Budget / Ministry of Finance / Finance Division / TBS / The Business Standard While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000",
+              "d_bn": "জুলাই-সেপ্টেম্বর FY27-এর মধ্যে, রাজস্ব সংগ্রহ 695,002 কোটি টাকার বার্ষিক লক্ষ্যমাত্রার 17.0% এ পৌঁছেছে, যা বছরে 0.4% বৃদ্ধি পেয়েছে, যেখানে প্রকৃত ব্যয় একই সময়ের তুলনায় 30.1% বেশি, 938,001 কোটি টাকার বাজেটের লক্ষ্যমাত্রার 14.5% ছিল। বাজেট FY27 / বাজেট / অর্থ মন্ত্রণালয় / অর্থ বিভাগ / TBS / বিজনেস স্ট্যান্ডার্ড যদিও বেশিরভাগ মন্তব্য পোস্ট করা হবে যদি সেগুলি বিষয়ভিত্তিক হয় এবং আপত্তিজনক না হয়, তবে সংযম সিদ্ধান্তগুলি বিষয়ভিত্তিক। প্রকাশিত মন্তব্য পাঠকদের নিজস্ব মতামত এবং বিজনেস স্ট্যান্ডার্ড পাঠকদের কোনো মন্তব্যকে সমর্থন করে না। প্রধান কার্যালয়-৪/এ, ইস্কাটন গার্ডেন, ঢাকা- ১০০০",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T08:25:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T08:25:00Z",
+                "what": "During July–September FY27, revenue collection reached 17.0% of the annual target of Tk695,002 crore , growing by 0.4% year-on-year, while actual spending accounted for 14.5% of the budgetary target of Tk938,001 crore , up 30.1% over the same period. Budget FY27 / Budget / Ministry of Finance / Finance Division / TBS / The Business Standard While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "translated"
             }
           ]
         },
@@ -4345,6 +4567,18 @@
               "language": "bn",
               "publishedAt": "2026-12-17T07:50:25Z",
               "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/sports/football/1191143",
+              "en": "Original Bangla headline: ২০৩০ বিশ্বকাপে ৬৪ দলের নয়, ৪৮ দলেই থাকছে ফিফা",
+              "bn": "২০৩০ বিশ্বকাপে ৬৪ দলের নয়, ৪৮ দলেই থাকছে ফিফা",
+              "d_en": "Original Bengali-source description: ২০৩০ সালের ফুটবল বিশ্বকাপ ৬৪ দলের করার প্রস্তাব নাকচ করে দিয়েছে ফিফা। আগামী আসরেও ৪৮ দল নিয়েই বিশ্বকাপ আয়োজনের সিদ্ধান্ত চূড়ান্ত করেছে বিশ্ব ফুটবলের নিয়ন্ত্রক সংস্থা। বৃহস্পতিবার কাতারের...",
+              "d_bn": "২০৩০ সালের ফুটবল বিশ্বকাপ ৬৪ দলের করার প্রস্তাব নাকচ করে দিয়েছে ফিফা। আগামী আসরেও ৪৮ দল নিয়েই বিশ্বকাপ আয়োজনের সিদ্ধান্ত চূড়ান্ত করেছে বিশ্ব ফুটবলের নিয়ন্ত্রক সংস্থা। বৃহস্পতিবার কাতারের...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T08:37:34Z",
+              "date": "2026-12-17"
             }
           ]
         },
@@ -4416,6 +4650,24 @@
               "det": {
                 "upd": "2026-12-17T04:40:00Z",
                 "what": "Eureka! The guardrails for Bangladesh's democracy have finally been discovered — at least according to a \"significant\" recent announcement by Home Minister Salahuddin Ahmed, who also chairs the special parliamentary body tasked with drafting proposals for constitutional amendments. On 8 December, on the occasion of International Human Rights Day, the home minister stated that \"legal measures and constitutional amendments will be introduced so that fascism, misrule, and autocracy can never again be established in the country, and the dream of a one-party state system can never become a reality.\" The parliamentary body started drafting proposals for changes in the constitution amid a row between the ruling and opposition parties over the modality of the amendments. A bill seeking to amend the constitution is likely to be placed in parliament in the new year session to begin on 4 January. But the big question is: Can the proposed guardrails protect Bangladesh's nascent democracy? In the past, many countries had made such efforts to safeguard democracy by banking on constitutional provisions, but those ended up as futile exercises. The experience of postcolonial Latin America offers glaring examples, as described in the authoritative book \"How Democracies Die: What History Reveals About Our Future\" — by Steven Levitsky and Daniel Ziblatt. \"Many of the region's newly independent republics modeled themselves directly on the United States, adopting US style presidentialism, bicameral legislatures, supreme courts and in some cases, electoral colleges and federal systems. Some wrote constitutions that were near-replicas of the US Constitution. Yet, almost all the region's embryonic republics plunged into civil war and dictatorship,\" they write. For example, they write, \"Argentin"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "translated"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/sports/cricket/tamim-confident-india-will-play-dhaka-asia-cup-june-1635746",
+              "en": "Tamim confident India will play in Dhaka Asia Cup in June",
+              "bn": "জুনে ঢাকা এশিয়া কাপে ভারত খেলবে আত্মবিশ্বাসী তামিমের",
+              "d_en": "Bangladesh Cricket Board (BCB) President Tamim Iqbal has expressed confidence that India will participate in the Asia Cup scheduled to be held in Dhaka in June, dismissing concerns over the team's participation amid recent political tensions between Dhaka and New Delhi. His remarks came after Pakistan Cricket Board (PCB) Chairman Mohsin Naqvi expressed uncertainty over India's participation in the tournament and questioned the future of the Asian Cricket Council (ACC). Speaking to the media in Lahore on Sunday (13 December), Naqvi suggested that the Indian government might refuse to send its team to Bangladesh. Responding to Naqvi's comments, Tamim said he was surprised by the uncertainty, adding that the PCB chief's lack of information did not necessarily mean India would not participate. \"I was surprised by one thing about what his confusion is about. I don't know. He doesn't know if India will participate in the Asia Cup or not. Well, that doesn't mean India won't participate… he doesn't have any news on that [India's participation],\" Tamim told reporters, as quoted by Cricbuzz. Tamim said Bangladesh was prepared to host the tournament and saw no reason to question the country's ability to provide a safe environment for participating teams. \"The Asia Cup is scheduled to happen in Bangladesh. As BCB president, we are ready to host them and I don't see if there is anything to be worried about in this country. Bangladesh has always been a safe country when it comes to cricket,\" he added. Tamim also addressed Naqvi's remarks about reported internal challenges within the ACC and uncertainty surrounding the organisation's future. He said he was relatively new to the council, having attended only two ACC meetings, and expected to gain a better understanding of its operations through further participation. \"See, I am very new and have attended two ACC meetings. So the more I attend, the more I will know about how ACC as an organisation works. Personally, I feel ACC should be there. It is a point of strength for Asian teams,\" he said. While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000",
+              "d_bn": "বাংলাদেশ ক্রিকেট বোর্ড (বিসিবি) সভাপতি তামিম ইকবাল ঢাকা ও নয়াদিল্লির মধ্যে সাম্প্রতিক রাজনৈতিক উত্তেজনার মধ্যে দলের অংশগ্রহণ নিয়ে উদ্বেগ উড়িয়ে দিয়ে জুনে ঢাকায় অনুষ্ঠেয় এশিয়া কাপে ভারত অংশগ্রহণ করবে বলে আস্থা প্রকাশ করেছেন। পাকিস্তান ক্রিকেট বোর্ডের (পিসিবি) চেয়ারম্যান মহসিন নকভি টুর্নামেন্টে ভারতের অংশগ্রহণ নিয়ে অনিশ্চয়তা প্রকাশ করার এবং এশিয়ান ক্রিকেট কাউন্সিলের (এসিসি) ভবিষ্যত নিয়ে প্রশ্ন তোলার পরে তার মন্তব্য এসেছে। রবিবার (১৩ ডিসেম্বর) লাহোরে মিডিয়ার সাথে কথা বলার সময়, নকভি পরামর্শ দিয়েছিলেন যে ভারত সরকার বাংলাদেশে তার দল পাঠাতে অস্বীকার করতে পারে। নাকভির মন্তব্যের জবাবে, তামিম বলেছিলেন যে তিনি অনিশ্চয়তা দেখে অবাক হয়েছিলেন, যোগ করেছেন যে পিসিবি প্রধানের তথ্যের অভাবের অর্থ এই নয় যে ভারত অংশগ্রহণ করবে না। \"তার বিভ্রান্তি কী তা নিয়ে আমি একটা জিনিস দেখে অবাক হয়েছিলাম। আমি জানি না। সে জানে না ভারত এশিয়া কাপে অংশ নেবে কি না। ঠিক আছে, এর মানে এই নয় যে ভারত অংশগ্রহণ করবে না... তার [ভারতের অংশগ্রহণ] বিষয়ে কোনো খবর নেই,\" তামিম সাংবাদিকদের বলেন, ক্রিকবাজের উদ্ধৃতি দিয়ে। তামিম বলেন, বাংলাদেশ টুর্নামেন্ট আয়োজনের জন্য প্রস্তুত ছিল এবং অংশগ্রহণকারী দলগুলোর জন্য নিরাপদ পরিবেশ প্রদানে দেশের সক্ষমতা নিয়ে প্রশ্ন তোলার কোনো কারণ নেই। \"এশিয়া কাপ বাংলাদেশে হওয়ার কথা। বিসিবি সভাপতি হিসেবে আমরা তাদের আয়োজন করতে প্রস্তুত এবং এই দেশে উদ্বিগ্ন হওয়ার কিছু আছে কিনা তা আমি দেখছি না। ক্রিকেটের ক্ষেত্রে বাংলাদেশ সবসময়ই একটি নিরাপদ দেশ।\" তামিম এসিসির মধ্যে রিপোর্ট করা অভ্যন্তরীণ চ্যালেঞ্জ এবং সংস্থার ভবিষ্যতকে ঘিরে অনিশ্চয়তা সম্পর্কে নকভির মন্তব্যকেও সম্বোধন করেছিলেন। তিনি বলেছিলেন যে তিনি কাউন্সিলে তুলনামূলকভাবে নতুন ছিলেন, মাত্র দুটি দুদকের মিটিংয়ে অংশ নিয়েছিলেন এবং আরও অংশগ্রহণের মাধ্যমে এর কার্যক্রম সম্পর্কে আরও ভাল বোঝার আশা করেছিলেন। \"দেখুন, আমি খুবই নতুন এবং দু'টি এসিসি মিটিংয়ে অংশ নিয়েছি। তাই আমি যত বেশি উপস্থিত হব, সংস্থা হিসাবে এসিসি কীভাবে কাজ করে সে সম্পর্কে আমি তত বেশি জানতে পারব। ব্যক্তিগতভাবে, আমি মনে করি এসিসি সেখানে থাকা উচিত। এটি এশিয়ান দলগুলির জন্য একটি শক্তির বিষয়।\" যদিও বেশিরভাগ মন্তব্য পোস্ট করা হবে যদি সেগুলি বিষয়ভিত্তিক হয় এবং আপত্তিজনক না হয়, তবে সংযম সিদ্ধান্তগুলি বিষয়ভিত্তিক হয়৷ প্রকাশিত মন্তব্য পাঠকদের নিজস্ব মতামত এবং বিজনেস স্ট্যান্ডার্ড পাঠকদের কোনো মন্তব্যকে সমর্থন করে না। প্রধান কার্যালয়-৪/এ, ইস্কাটন গার্ডেন, ঢাকা- ১০০০",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T08:05:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T08:05:00Z",
+                "what": "Bangladesh Cricket Board (BCB) President Tamim Iqbal has expressed confidence that India will participate in the Asia Cup scheduled to be held in Dhaka in June, dismissing concerns over the team's participation amid recent political tensions between Dhaka and New Delhi. His remarks came after Pakistan Cricket Board (PCB) Chairman Mohsin Naqvi expressed uncertainty over India's participation in the tournament and questioned the future of the Asian Cricket Council (ACC). Speaking to the media in Lahore on Sunday (13 December), Naqvi suggested that the Indian government might refuse to send its team to Bangladesh. Responding to Naqvi's comments, Tamim said he was surprised by the uncertainty, adding that the PCB chief's lack of information did not necessarily mean India would not participate. \"I was surprised by one thing about what his confusion is about. I don't know. He doesn't know if India will participate in the Asia Cup or not. Well, that doesn't mean India won't participate… he doesn't have any news on that [India's participation],\" Tamim told reporters, as quoted by Cricbuzz. Tamim said Bangladesh was prepared to host the tournament and saw no reason to question the country's ability to provide a safe environment for participating teams. \"The Asia Cup is scheduled to happen in Bangladesh. As BCB president, we are ready to host them and I don't see if there is anything to be worried about in this country. Bangladesh has always been a safe country when it comes to cricket,\" he added. Tamim also addressed Naqvi's remarks about reported internal challenges within the ACC and uncertainty surrounding the organisation's future. He said he was relatively new to the council, having attended only two ACC meetings, and expected to gain a better understanding of its operation"
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "translated"
@@ -39130,7 +39382,7 @@
     {
       "date": "2026-12",
       "source": "researched-archive",
-      "updatedAt": "2026-12-17T08:12:54Z",
+      "updatedAt": "2026-12-17T08:43:10Z",
       "title_en": "December 2026 — Monthly Affairs",
       "title_bn": "মাসিক কারেন্ট অ্যাফেয়ার্স — ডিসেম্বর ২০২৬",
       "top": [
@@ -52724,6 +52976,78 @@
               "language": "bn",
               "publishedAt": "2026-12-17T08:12:25Z",
               "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/entertainment/news/1191144",
+              "en": "Original Bangla headline: দ্বিতীয়বার মা হওয়ার পর ধামাকা নিয়ে ফিরছেন বুবলী",
+              "bn": "দ্বিতীয়বার মা হওয়ার পর ধামাকা নিয়ে ফিরছেন বুবলী",
+              "d_en": "Original Bengali-source description: দ্বিতীয়বার মা হওয়ার পর অভিনয় থেকে বিরতি নিয়েছিলেন ঢালিউডের চিত্রনায়িকা শবনম বুবলী। কয়েক মাস ধরে নতুন কোনো শুটিংয়ে দেখা যায়নি তাকে। এ সময়....",
+              "d_bn": "দ্বিতীয়বার মা হওয়ার পর অভিনয় থেকে বিরতি নিয়েছিলেন ঢালিউডের চিত্রনায়িকা শবনম বুবলী। কয়েক মাস ধরে নতুন কোনো শুটিংয়ে দেখা যায়নি তাকে। এ সময়....",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T08:38:16Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/international/news/1191141",
+              "en": "Original Bangla headline: রাশিয়ার পক্ষ নিচ্ছেন ট্রাম্প, অভিযোগ জেলেনস্কির",
+              "bn": "রাশিয়ার পক্ষ নিচ্ছেন ট্রাম্প, অভিযোগ জেলেনস্কির",
+              "d_en": "Original Bengali-source description: যুক্তরাষ্ট্রের প্রেসিডেন্ট ডোনাল্ড ট্রাম্পের বিরুদ্ধে রাশিয়ার পক্ষ নেওয়ার অভিযোগ তুলেছেন ইউক্রেনের প্রেসিডেন্ট ভলোদিমির জেলেনস্কি...",
+              "d_bn": "যুক্তরাষ্ট্রের প্রেসিডেন্ট ডোনাল্ড ট্রাম্পের বিরুদ্ধে রাশিয়ার পক্ষ নেওয়ার অভিযোগ তুলেছেন ইউক্রেনের প্রেসিডেন্ট ভলোদিমির জেলেনস্কি...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T08:30:55Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191137",
+              "en": "Original Bangla headline: অটোরিকশা ছিনতাই করতে চালককে হত্যা",
+              "bn": "অটোরিকশা ছিনতাই করতে চালককে হত্যা",
+              "d_en": "Original Bengali-source description: গাজীপুরে ভাড়া বাসায় থেকে অটোরিকশা চালাতেন বাঁধন শেখ (২৬)। বৃহস্পতিবার (১৭ ডিসেম্বর) সকালে কালীগঞ্জ উপজেলার নাগরী ইউনিয়নের নলছাটা...",
+              "d_bn": "গাজীপুরে ভাড়া বাসায় থেকে অটোরিকশা চালাতেন বাঁধন শেখ (২৬)। বৃহস্পতিবার (১৭ ডিসেম্বর) সকালে কালীগঞ্জ উপজেলার নাগরী ইউনিয়নের নলছাটা...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T08:18:28Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://nagorik.prothomalo.com/travel/b6atnenbcm",
+              "en": "Original Bangla headline: তোমায় ডাকে দূরের পানে—ফিলিপাইন ভ্রমণ: শেষ পর্ব",
+              "bn": "তোমায় ডাকে দূরের পানে—ফিলিপাইন ভ্রমণ: শেষ পর্ব",
+              "d_en": "Original Bengali-source description: ফিলিপাইনের এল নিডোতে সমুদ্রসফর শেষে সেবু শহরে ভ্রমণকারীদের আকর্ষণীয় অভিজ্ঞতা ও খাবারের বিশেষত্ব নিয়ে বর্ণনা করা হয়েছে ব্লার্ব: নাগরিক সংবাদে জীবনের গল্প, নানা আয়োজনের খবর, ভিডিও, ছবি ও লেখা পাঠাতে পারবেন পাঠকেরা। ই-মেইল: ns@prothomalo.com",
+              "d_bn": "ফিলিপাইনের এল নিডোতে সমুদ্রসফর শেষে সেবু শহরে ভ্রমণকারীদের আকর্ষণীয় অভিজ্ঞতা ও খাবারের বিশেষত্ব নিয়ে বর্ণনা করা হয়েছে ব্লার্ব: নাগরিক সংবাদে জীবনের গল্প, নানা আয়োজনের খবর, ভিডিও, ছবি ও লেখা পাঠাতে পারবেন পাঠকেরা। ই-মেইল: ns@prothomalo.com",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T08:12:19Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/entertainment/bollywood/h0c7t3ekkt",
+              "en": "Original Bangla headline: বিদেশে বসে থাকা হ্যান্ডলারের কাছে সরাসরি সম্প্রচার করা হয়েছিল গুলির ঘটনা",
+              "bn": "বিদেশে বসে থাকা হ্যান্ডলারের কাছে সরাসরি সম্প্রচার করা হয়েছিল গুলির ঘটনা",
+              "d_en": "Original Bengali-source description: মুম্বাইয়ে একতা কাপুরের প্রযোজনা সংস্থা বালাজি টেলিফিল্মসের অফিসের বাইরে গুলি চালানোর ঘটনায় নতুন তথ্য সামনে এসেছে।",
+              "d_bn": "মুম্বাইয়ে একতা কাপুরের প্রযোজনা সংস্থা বালাজি টেলিফিল্মসের অফিসের বাইরে গুলি চালানোর ঘটনায় নতুন তথ্য সামনে এসেছে।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T08:06:00Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/district/775yozvvzu",
+              "en": "Original Bangla headline: সেন্ট মার্টিনে নেই ফায়ার স্টেশন, আগুন লাগলে হোটেল-রিসোর্টের কী হবে",
+              "bn": "সেন্ট মার্টিনে নেই ফায়ার স্টেশন, আগুন লাগলে হোটেল-রিসোর্টের কী হবে",
+              "d_en": "Original Bengali-source description: সেন্ট মার্টিনে নেই ফায়ার স্টেশন, আগুন লাগলে হোটেল-রিসোর্টের কী হবে",
+              "d_bn": "সেন্ট মার্টিনে নেই ফায়ার স্টেশন, আগুন লাগলে হোটেল-রিসোর্টের কী হবে",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T08:03:09Z",
+              "date": "2026-12-17"
             }
           ]
         },
@@ -53470,6 +53794,24 @@
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "translated"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/sports/cricket/tamim-confident-india-will-play-dhaka-asia-cup-june-1635746",
+              "en": "Tamim confident India will play in Dhaka Asia Cup in June",
+              "bn": "জুনে ঢাকা এশিয়া কাপে ভারত খেলবে আত্মবিশ্বাসী তামিমের",
+              "d_en": "Bangladesh Cricket Board (BCB) President Tamim Iqbal has expressed confidence that India will participate in the Asia Cup scheduled to be held in Dhaka in June, dismissing concerns over the team's participation amid recent political tensions between Dhaka and New Delhi. His remarks came after Pakistan Cricket Board (PCB) Chairman Mohsin Naqvi expressed uncertainty over India's participation in the tournament and questioned the future of the Asian Cricket Council (ACC). Speaking to the media in Lahore on Sunday (13 December), Naqvi suggested that the Indian government might refuse to send its team to Bangladesh. Responding to Naqvi's comments, Tamim said he was surprised by the uncertainty, adding that the PCB chief's lack of information did not necessarily mean India would not participate. \"I was surprised by one thing about what his confusion is about. I don't know. He doesn't know if India will participate in the Asia Cup or not. Well, that doesn't mean India won't participate… he doesn't have any news on that [India's participation],\" Tamim told reporters, as quoted by Cricbuzz. Tamim said Bangladesh was prepared to host the tournament and saw no reason to question the country's ability to provide a safe environment for participating teams. \"The Asia Cup is scheduled to happen in Bangladesh. As BCB president, we are ready to host them and I don't see if there is anything to be worried about in this country. Bangladesh has always been a safe country when it comes to cricket,\" he added. Tamim also addressed Naqvi's remarks about reported internal challenges within the ACC and uncertainty surrounding the organisation's future. He said he was relatively new to the council, having attended only two ACC meetings, and expected to gain a better understanding of its operations through further participation. \"See, I am very new and have attended two ACC meetings. So the more I attend, the more I will know about how ACC as an organisation works. Personally, I feel ACC should be there. It is a point of strength for Asian teams,\" he said. While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000",
+              "d_bn": "বাংলাদেশ ক্রিকেট বোর্ড (বিসিবি) সভাপতি তামিম ইকবাল ঢাকা ও নয়াদিল্লির মধ্যে সাম্প্রতিক রাজনৈতিক উত্তেজনার মধ্যে দলের অংশগ্রহণ নিয়ে উদ্বেগ উড়িয়ে দিয়ে জুনে ঢাকায় অনুষ্ঠেয় এশিয়া কাপে ভারত অংশগ্রহণ করবে বলে আস্থা প্রকাশ করেছেন। পাকিস্তান ক্রিকেট বোর্ডের (পিসিবি) চেয়ারম্যান মহসিন নকভি টুর্নামেন্টে ভারতের অংশগ্রহণ নিয়ে অনিশ্চয়তা প্রকাশ করার এবং এশিয়ান ক্রিকেট কাউন্সিলের (এসিসি) ভবিষ্যত নিয়ে প্রশ্ন তোলার পরে তার মন্তব্য এসেছে। রবিবার (১৩ ডিসেম্বর) লাহোরে মিডিয়ার সাথে কথা বলার সময়, নকভি পরামর্শ দিয়েছিলেন যে ভারত সরকার বাংলাদেশে তার দল পাঠাতে অস্বীকার করতে পারে। নাকভির মন্তব্যের জবাবে, তামিম বলেছিলেন যে তিনি অনিশ্চয়তা দেখে অবাক হয়েছিলেন, যোগ করেছেন যে পিসিবি প্রধানের তথ্যের অভাবের অর্থ এই নয় যে ভারত অংশগ্রহণ করবে না। \"তার বিভ্রান্তি কী তা নিয়ে আমি একটা জিনিস দেখে অবাক হয়েছিলাম। আমি জানি না। সে জানে না ভারত এশিয়া কাপে অংশ নেবে কি না। ঠিক আছে, এর মানে এই নয় যে ভারত অংশগ্রহণ করবে না... তার [ভারতের অংশগ্রহণ] বিষয়ে কোনো খবর নেই,\" তামিম সাংবাদিকদের বলেন, ক্রিকবাজের উদ্ধৃতি দিয়ে। তামিম বলেন, বাংলাদেশ টুর্নামেন্ট আয়োজনের জন্য প্রস্তুত ছিল এবং অংশগ্রহণকারী দলগুলোর জন্য নিরাপদ পরিবেশ প্রদানে দেশের সক্ষমতা নিয়ে প্রশ্ন তোলার কোনো কারণ নেই। \"এশিয়া কাপ বাংলাদেশে হওয়ার কথা। বিসিবি সভাপতি হিসেবে আমরা তাদের আয়োজন করতে প্রস্তুত এবং এই দেশে উদ্বিগ্ন হওয়ার কিছু আছে কিনা তা আমি দেখছি না। ক্রিকেটের ক্ষেত্রে বাংলাদেশ সবসময়ই একটি নিরাপদ দেশ।\" তামিম এসিসির মধ্যে রিপোর্ট করা অভ্যন্তরীণ চ্যালেঞ্জ এবং সংস্থার ভবিষ্যতকে ঘিরে অনিশ্চয়তা সম্পর্কে নকভির মন্তব্যকেও সম্বোধন করেছিলেন। তিনি বলেছিলেন যে তিনি কাউন্সিলে তুলনামূলকভাবে নতুন ছিলেন, মাত্র দুটি দুদকের মিটিংয়ে অংশ নিয়েছিলেন এবং আরও অংশগ্রহণের মাধ্যমে এর কার্যক্রম সম্পর্কে আরও ভাল বোঝার আশা করেছিলেন। \"দেখুন, আমি খুবই নতুন এবং দু'টি এসিসি মিটিংয়ে অংশ নিয়েছি। তাই আমি যত বেশি উপস্থিত হব, সংস্থা হিসাবে এসিসি কীভাবে কাজ করে সে সম্পর্কে আমি তত বেশি জানতে পারব। ব্যক্তিগতভাবে, আমি মনে করি এসিসি সেখানে থাকা উচিত। এটি এশিয়ান দলগুলির জন্য একটি শক্তির বিষয়।\" যদিও বেশিরভাগ মন্তব্য পোস্ট করা হবে যদি সেগুলি বিষয়ভিত্তিক হয় এবং আপত্তিজনক না হয়, তবে সংযম সিদ্ধান্তগুলি বিষয়ভিত্তিক হয়৷ প্রকাশিত মন্তব্য পাঠকদের নিজস্ব মতামত এবং বিজনেস স্ট্যান্ডার্ড পাঠকদের কোনো মন্তব্যকে সমর্থন করে না। প্রধান কার্যালয়-৪/এ, ইস্কাটন গার্ডেন, ঢাকা- ১০০০",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T08:05:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T08:05:00Z",
+                "what": "Bangladesh Cricket Board (BCB) President Tamim Iqbal has expressed confidence that India will participate in the Asia Cup scheduled to be held in Dhaka in June, dismissing concerns over the team's participation amid recent political tensions between Dhaka and New Delhi. His remarks came after Pakistan Cricket Board (PCB) Chairman Mohsin Naqvi expressed uncertainty over India's participation in the tournament and questioned the future of the Asian Cricket Council (ACC). Speaking to the media in Lahore on Sunday (13 December), Naqvi suggested that the Indian government might refuse to send its team to Bangladesh. Responding to Naqvi's comments, Tamim said he was surprised by the uncertainty, adding that the PCB chief's lack of information did not necessarily mean India would not participate. \"I was surprised by one thing about what his confusion is about. I don't know. He doesn't know if India will participate in the Asia Cup or not. Well, that doesn't mean India won't participate… he doesn't have any news on that [India's participation],\" Tamim told reporters, as quoted by Cricbuzz. Tamim said Bangladesh was prepared to host the tournament and saw no reason to question the country's ability to provide a safe environment for participating teams. \"The Asia Cup is scheduled to happen in Bangladesh. As BCB president, we are ready to host them and I don't see if there is anything to be worried about in this country. Bangladesh has always been a safe country when it comes to cricket,\" he added. Tamim also addressed Naqvi's remarks about reported internal challenges within the ACC and uncertainty surrounding the organisation's future. He said he was relatively new to the council, having attended only two ACC meetings, and expected to gain a better understanding of its operation"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "translated"
             }
           ]
         },
@@ -54064,6 +54406,18 @@
               "feed": "rss",
               "language": "bn",
               "publishedAt": "2026-12-17T07:50:25Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/sports/football/1191143",
+              "en": "Original Bangla headline: ২০৩০ বিশ্বকাপে ৬৪ দলের নয়, ৪৮ দলেই থাকছে ফিফা",
+              "bn": "২০৩০ বিশ্বকাপে ৬৪ দলের নয়, ৪৮ দলেই থাকছে ফিফা",
+              "d_en": "Original Bengali-source description: ২০৩০ সালের ফুটবল বিশ্বকাপ ৬৪ দলের করার প্রস্তাব নাকচ করে দিয়েছে ফিফা। আগামী আসরেও ৪৮ দল নিয়েই বিশ্বকাপ আয়োজনের সিদ্ধান্ত চূড়ান্ত করেছে বিশ্ব ফুটবলের নিয়ন্ত্রক সংস্থা। বৃহস্পতিবার কাতারের...",
+              "d_bn": "২০৩০ সালের ফুটবল বিশ্বকাপ ৬৪ দলের করার প্রস্তাব নাকচ করে দিয়েছে ফিফা। আগামী আসরেও ৪৮ দল নিয়েই বিশ্বকাপ আয়োজনের সিদ্ধান্ত চূড়ান্ত করেছে বিশ্ব ফুটবলের নিয়ন্ত্রক সংস্থা। বৃহস্পতিবার কাতারের...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T08:37:34Z",
               "date": "2026-12-17"
             }
           ]
@@ -55268,6 +55622,36 @@
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191142",
+              "en": "Original Bangla headline: ব্যাংকের ভেতর থেকে নিরাপত্তাকর্মীর মরদেহ উদ্ধার",
+              "bn": "ব্যাংকের ভেতর থেকে নিরাপত্তাকর্মীর মরদেহ উদ্ধার",
+              "d_en": "Original Bengali-source description: ময়মনসিংহের ভালুকা উপজেলায় ডাচ্‌-বাংলা ব্যাংকের মাস্টারবাড়ি শাখার ভেতর থেকে নূরুল ইসলাম (৫০) নামে এক নিরাপত্তাকর্মীর মরদেহ উদ্ধার করেছে পুলিশ...",
+              "d_bn": "ময়মনসিংহের ভালুকা উপজেলায় ডাচ্‌-বাংলা ব্যাংকের মাস্টারবাড়ি শাখার ভেতর থেকে নূরুল ইসলাম (৫০) নামে এক নিরাপত্তাকর্মীর মরদেহ উদ্ধার করেছে পুলিশ...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T08:31:21Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/infograph/numbers/snapshot-bangladeshs-q1-fy27-budgetary-spending-and-earnings-1635751",
+              "en": "Snapshot of Bangladesh&#039;s Q1 FY27 budgetary spending and earnings",
+              "bn": "বাংলাদেশের অর্থবছর 27-এর প্রথম প্রান্তিকের বাজেটের ব্যয় এবং উপার্জনের স্ন্যাপশট",
+              "d_en": "During July–September FY27, revenue collection reached 17.0% of the annual target of Tk695,002 crore , growing by 0.4% year-on-year, while actual spending accounted for 14.5% of the budgetary target of Tk938,001 crore , up 30.1% over the same period. Budget FY27 / Budget / Ministry of Finance / Finance Division / TBS / The Business Standard While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000",
+              "d_bn": "জুলাই-সেপ্টেম্বর FY27-এর মধ্যে, রাজস্ব সংগ্রহ 695,002 কোটি টাকার বার্ষিক লক্ষ্যমাত্রার 17.0% এ পৌঁছেছে, যা বছরে 0.4% বৃদ্ধি পেয়েছে, যেখানে প্রকৃত ব্যয় একই সময়ের তুলনায় 30.1% বেশি, 938,001 কোটি টাকার বাজেটের লক্ষ্যমাত্রার 14.5% ছিল। বাজেট FY27 / বাজেট / অর্থ মন্ত্রণালয় / অর্থ বিভাগ / TBS / বিজনেস স্ট্যান্ডার্ড যদিও বেশিরভাগ মন্তব্য পোস্ট করা হবে যদি সেগুলি বিষয়ভিত্তিক হয় এবং আপত্তিজনক না হয়, তবে সংযম সিদ্ধান্তগুলি বিষয়ভিত্তিক। প্রকাশিত মন্তব্য পাঠকদের নিজস্ব মতামত এবং বিজনেস স্ট্যান্ডার্ড পাঠকদের কোনো মন্তব্যকে সমর্থন করে না। প্রধান কার্যালয়-৪/এ, ইস্কাটন গার্ডেন, ঢাকা- ১০০০",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T08:25:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T08:25:00Z",
+                "what": "During July–September FY27, revenue collection reached 17.0% of the annual target of Tk695,002 crore , growing by 0.4% year-on-year, while actual spending accounted for 14.5% of the budgetary target of Tk938,001 crore , up 30.1% over the same period. Budget FY27 / Budget / Ministry of Finance / Finance Division / TBS / The Business Standard While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "translated"
             }
           ]
         },
@@ -59487,6 +59871,90 @@
               "language": "bn",
               "publishedAt": "2026-12-17T07:58:47Z",
               "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/campus/news/1191146",
+              "en": "Original Bangla headline: ঢাবির শামসুন নাহার হলের নতুন প্রাধ্যক্ষ অধ্যাপক নুসরাত ফাতেমা",
+              "bn": "ঢাবির শামসুন নাহার হলের নতুন প্রাধ্যক্ষ অধ্যাপক নুসরাত ফাতেমা",
+              "d_en": "Original Bengali-source description: ঢাকা বিশ্ববিদ্যালয়ের (ঢাবি) শামসুন নাহার হলের নতুন প্রাধ্যক্ষ হিসেবে নিয়োগ পেয়েছেন ইসলামের ইতিহাস ও সংস্কৃতি বিভাগের অধ্যাপক ড. নুসরাত ফাতেমা...",
+              "d_bn": "ঢাকা বিশ্ববিদ্যালয়ের (ঢাবি) শামসুন নাহার হলের নতুন প্রাধ্যক্ষ হিসেবে নিয়োগ পেয়েছেন ইসলামের ইতিহাস ও সংস্কৃতি বিভাগের অধ্যাপক ড. নুসরাত ফাতেমা...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T08:41:02Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1191145",
+              "en": "Original Bangla headline: স্বরাষ্ট্রমন্ত্রীর সঙ্গে জাতিসংঘের বিদায়ী আবাসিক সমন্বয়কের সাক্ষাৎ",
+              "bn": "স্বরাষ্ট্রমন্ত্রীর সঙ্গে জাতিসংঘের বিদায়ী আবাসিক সমন্বয়কের সাক্ষাৎ",
+              "d_en": "Original Bengali-source description: স্বরাষ্ট্রমন্ত্রী সালাহউদ্দিন আহমদের সঙ্গে সৌজন্য সাক্ষাৎ করেছেন বাংলাদেশে জাতিসংঘের বিদায়ী আবাসিক সমন্বয়ক ক্যারল ফ্লোর-স্মেরেজনিয়াক...",
+              "d_bn": "স্বরাষ্ট্রমন্ত্রী সালাহউদ্দিন আহমদের সঙ্গে সৌজন্য সাক্ষাৎ করেছেন বাংলাদেশে জাতিসংঘের বিদায়ী আবাসিক সমন্বয়ক ক্যারল ফ্লোর-স্মেরেজনিয়াক...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T08:40:47Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1191139",
+              "en": "Original Bangla headline: বন্ধুকে হত্যার পর মরদেহের সঙ্গে একই ফ্ল্যাটে তিনদিন অবস্থান",
+              "bn": "বন্ধুকে হত্যার পর মরদেহের সঙ্গে একই ফ্ল্যাটে তিনদিন অবস্থান",
+              "d_en": "Original Bengali-source description: রাজধানীর মোহাম্মদপুরের ভাড়া বাসায় জাহাঙ্গীরনগর বিশ্ববিদ্যালয়ের শিক্ষার্থী আব্দুল্লাহ আল এহতাশিম হক পিয়াসকে (২৮) হত্যার ঘটনায় তার বন্ধু রুমমেট সাজ্জাদ হোসেনকে...",
+              "d_bn": "রাজধানীর মোহাম্মদপুরের ভাড়া বাসায় জাহাঙ্গীরনগর বিশ্ববিদ্যালয়ের শিক্ষার্থী আব্দুল্লাহ আল এহতাশিম হক পিয়াসকে (২৮) হত্যার ঘটনায় তার বন্ধু রুমমেট সাজ্জাদ হোসেনকে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T08:26:55Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1191136",
+              "en": "Original Bangla headline: সূত্রাপুরের বাসায় ঝুলছিল বিশ্ববিদ্যালয় ছাত্রীর মরদেহ",
+              "bn": "সূত্রাপুরের বাসায় ঝুলছিল বিশ্ববিদ্যালয় ছাত্রীর মরদেহ",
+              "d_en": "Original Bengali-source description: রাজধানীর সূত্রাপুরের ডালপট্টি এলাকার একটি বাসা থেকে চন্দ্রা রানী দাস (২২) নামের এক তরুণীর ঝুলন্ত মরদেহ উদ্ধার করা হয়েছে। তিনি রাজধানীর ড্যাফোডিল ইন্টারন্যাশনাল ইউনিভার্সিটির শিক্ষার্থী বলে জানা গেছে...",
+              "d_bn": "রাজধানীর সূত্রাপুরের ডালপট্টি এলাকার একটি বাসা থেকে চন্দ্রা রানী দাস (২২) নামের এক তরুণীর ঝুলন্ত মরদেহ উদ্ধার করা হয়েছে। তিনি রাজধানীর ড্যাফোডিল ইন্টারন্যাশনাল ইউনিভার্সিটির শিক্ষার্থী বলে জানা গেছে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T08:13:36Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
+              "en": "Nigeria hit by nationwide blackout after power grid collapse",
+              "bn": "নাইজেরিয়ায় পাওয়ার গ্রিড ভেঙে যাওয়ার পর দেশব্যাপী ব্ল্যাকআউট হয়েছে",
+              "d_en": "Nigeria has long struggled with an unreliable electricity supply Nigeria has been hit by a nationwide blackout after the country's national electricity grid collapsed, the Nigerian Independent System Operator (Niso) says. The outage began at 13:05 local time on Wednesday after four transmission lines tripped simultaneously, cutting more than 838MW of electricity generation from the grid and affecting the nation's entire population of over 240m people. NISO said it was working to restore power and stabilise the system. Nigeria has long struggled with an unreliable electricity supply, with the national grid suffering two major collapses within four days in January 2026. Preliminary reports indicated that two national transmission lines had tripped, removing 408.9MW of generation from the Delta power complex. The simultaneous failure also affected two of the country major transmission line; the the Okpai-Onitsha transmission lines , cutting power from the Okpai power plant, Niso said in a post on X. The latest disruption adds to the difficulties facing households and businesses, many of which depend on petrol and diesel generators to meet their electricity needs. Chinazo Okafor, who runs a yoghurt and parfait business in Enugu, south-eastern Nigeria, says frequent power cuts have taken a heavy toll on her business. Her products require constant refrigeration, making a reliable electricity supply essential. \"Things have not been easy. Fuel is very expensive. Sometimes, you feel like passing the extra cost on to your customers, but you cannot because you risk losing them,\" she said. With the festive season approaching, she says the pressure is mounting as demand for refrigerated food products increases.",
+              "d_bn": "নাইজেরিয়া দীর্ঘদিন ধরে একটি অবিশ্বস্ত বিদ্যুৎ সরবরাহের সাথে লড়াই করেছে নাইজেরিয়া দেশটির জাতীয় বিদ্যুত গ্রিড ভেঙে পড়ার পর দেশব্যাপী ব্ল্যাকআউটের শিকার হয়েছে, নাইজেরিয়ান ইন্ডিপেন্ডেন্ট সিস্টেম অপারেটর (নিসো) বলেছেন। বুধবার স্থানীয় সময় 13:05 এ বিভ্রাট শুরু হয় যখন চারটি ট্রান্সমিশন লাইন একযোগে ছিটকে যায়, যার ফলে গ্রিড থেকে 838 মেগাওয়াটেরও বেশি বিদ্যুৎ উৎপাদন বন্ধ হয়ে যায় এবং 240 মিলিয়নেরও বেশি লোকের দেশটির সমগ্র জনসংখ্যাকে প্রভাবিত করে। NISO বলেছে যে এটি শক্তি পুনরুদ্ধার এবং সিস্টেমকে স্থিতিশীল করার জন্য কাজ করছে। নাইজেরিয়া দীর্ঘকাল ধরে একটি অবিশ্বস্ত বিদ্যুৎ সরবরাহের সাথে লড়াই করেছে, 2026 সালের জানুয়ারিতে চার দিনের মধ্যে জাতীয় গ্রিড দুটি বড় ধসে পড়েছে। প্রাথমিক প্রতিবেদনে ইঙ্গিত দেওয়া হয়েছে যে দুটি জাতীয় ট্রান্সমিশন লাইন ট্রিপ হয়েছে, ডেল্টা পাওয়ার কমপ্লেক্স থেকে 408.9 মেগাওয়াট উৎপাদন অপসারণ করেছে। একইসঙ্গে ব্যর্থতা দেশের দুটি প্রধান সঞ্চালন লাইনকেও প্রভাবিত করেছে; Okpai-Onitsha ট্রান্সমিশন লাইন, Okpai পাওয়ার প্ল্যান্ট থেকে বিদ্যুত কাটছে, Niso X-এর একটি পোস্টে বলেছে। সাম্প্রতিক বিপর্যয় গৃহস্থালি ও ব্যবসায়িক সমস্যার সম্মুখীন হয়েছে, যার মধ্যে অনেকেই তাদের বিদ্যুতের চাহিদা মেটাতে পেট্রোল এবং ডিজেল জেনারেটরের উপর নির্ভর করে। চিনাজো ওকাফোর, যিনি দক্ষিণ-পূর্ব নাইজেরিয়ার এনুগুতে একটি দই এবং পারফেটের ব্যবসা পরিচালনা করেন, বলেছেন যে ঘন ঘন বিদ্যুৎ বিভ্রাট তার ব্যবসার উপর ব্যাপক ক্ষতি করেছে। তার পণ্যগুলিকে অবিচ্ছিন্ন হিমায়নের প্রয়োজন, একটি নির্ভরযোগ্য বিদ্যুৎ সরবরাহ অপরিহার্য করে তোলে। \"জিনিসগুলি সহজ ছিল না। জ্বালানী খুব ব্যয়বহুল। কখনও কখনও, আপনি আপনার গ্রাহকদের কাছে অতিরিক্ত খরচ দেওয়ার মত অনুভব করেন, কিন্তু আপনি তা করতে পারেন না কারণ আপনি তাদের হারানোর ঝুঁকি নেন,\" তিনি বলেছিলেন। উৎসবের মরসুম ঘনিয়ে আসার সঙ্গে সঙ্গে, তিনি বলেন, ফ্রিজে খাদ্যপণ্যের চাহিদা বেড়ে যাওয়ায় চাপ বাড়ছে।",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T08:13:32Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T08:13:32Z",
+                "what": "Nigeria has long struggled with an unreliable electricity supply Nigeria has been hit by a nationwide blackout after the country's national electricity grid collapsed, the Nigerian Independent System Operator (Niso) says. The outage began at 13:05 local time on Wednesday after four transmission lines tripped simultaneously, cutting more than 838MW of electricity generation from the grid and affecting the nation's entire population of over 240m people. NISO said it was working to restore power and stabilise the system. Nigeria has long struggled with an unreliable electricity supply, with the national grid suffering two major collapses within four days in January 2026. Preliminary reports indicated that two national transmission lines had tripped, removing 408.9MW of generation from the Delta power complex. The simultaneous failure also affected two of the country major transmission line; the the Okpai-Onitsha transmission lines , cutting power from the Okpai power plant, Niso said in a post on X. The latest disruption adds to the difficulties facing households and businesses, many of which depend on petrol and diesel generators to meet their electricity needs. Chinazo Okafor, who runs a yoghurt and parfait business in Enugu, south-eastern Nigeria, says frequent power cuts have taken a heavy toll on her business. Her products require constant refrigeration, making a reliable electricity supply essential. \"Things have not been easy. Fuel is very expensive. Sometimes, you feel like passing the extra cost on to your customers, but you cannot because you risk losing them,\" she said. With the festive season approaching, she says the pressure is mounting as demand for refrigerated food products increases."
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "translated"
+            },
+            {
+              "src": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o?at_medium=RSS&at_campaign=rss",
+              "en": "New Zealand mayor to undergo conflict resolution training after threat to kill journalist",
+              "bn": "সাংবাদিককে হত্যার হুমকির পর নিউজিল্যান্ডের মেয়রকে সংঘাত সমাধানের প্রশিক্ষণ নিতে হবে",
+              "d_en": "Wayne Brown has been the mayor of Auckland since 2022 The mayor of New Zealand's largest city says he will undergo conflict resolution training after threatening to kill a journalist who questioned him about a trip he had made to China. The expletive-laden outburst by Auckland Mayor Wayne Brown was documented by the journalist, Anna Fifield, who wrote on her Substack that she had gone up to him at an event and asked about his recent visit to the city of Guangzhou. After last month's visit, Brown sparked controversy by declaring that \"democracy's had its day\" and lauded China's one-party system. Brown issued an apology to local media on Thursday but told AFP news agency he had been \"doorstopped at a private event\" - a point disputed by Fifield. According to Fifield, she was an invited guest to the event and \"didn't even have a notebook or pen\" when she went up to him. In what she described as a \"provocative introduction\", she said she introduced herself to the mayor as \"the journalist who called you a useful idiot\" - using a Cold War-era label for Westerners who parrot communist narratives. In response, he unleashed a string of expletives at her. \"You call me an idiot? You're an idiot women,\" he said, she wrote. She said when she told him she wanted to talk to him about his trip to China, he invited her to come into his office and threatened to kill her. \"By this stage, I was wearing a significant amount of mayoral spittle,\" she wrote. She wrote on her Substack on Wednesday that Brown had sent her an apology, which she accepted. But Auckland Council has scheduled an extraordinary meeting to \"consider the recent conduct\" of Brown, it said in a statement on Thursday.",
+              "d_bn": "ওয়েইন ব্রাউন 2022 সাল থেকে অকল্যান্ডের মেয়র ছিলেন নিউজিল্যান্ডের বৃহত্তম শহরের মেয়র বলেছেন যে তিনি একজন সাংবাদিককে হত্যার হুমকি দেওয়ার পরে দ্বন্দ্ব সমাধানের প্রশিক্ষণ নেবেন যিনি তাকে চীন ভ্রমণের বিষয়ে প্রশ্ন করেছিলেন। অকল্যান্ডের মেয়র ওয়েন ব্রাউনের বিস্ফোরণ-বোঝাই বিস্ফোরণটি সাংবাদিক, আনা ফিফিল্ড দ্বারা নথিভুক্ত করা হয়েছিল, যিনি তার সাবস্ট্যাকে লিখেছেন যে তিনি একটি অনুষ্ঠানে তাঁর কাছে গিয়েছিলেন এবং গুয়াংজু শহরে তাঁর সাম্প্রতিক সফর সম্পর্কে জিজ্ঞাসা করেছিলেন৷ গত মাসের সফরের পর, ব্রাউন \"গণতন্ত্রের দিন\" ঘোষণা করে বিতর্কের জন্ম দেন এবং চীনের একদলীয় ব্যবস্থার প্রশংসা করেন। ব্রাউন বৃহস্পতিবার স্থানীয় মিডিয়ার কাছে একটি ক্ষমাপ্রার্থনা জারি করেছেন কিন্তু বার্তা সংস্থা এএফপিকে বলেছেন যে তাকে \"একটি ব্যক্তিগত অনুষ্ঠানে ডোরস্টপ করা হয়েছে\" - একটি বিন্দু ফিফিল্ডের দ্বারা বিতর্কিত। ফিফিল্ডের মতে, তিনি ইভেন্টে একজন আমন্ত্রিত অতিথি ছিলেন এবং যখন তিনি তার কাছে গিয়েছিলেন তখন \"এমনকি একটি নোটবুক বা কলমও ছিল না\"। তিনি যাকে \"উস্কানিমূলক ভূমিকা\" হিসাবে বর্ণনা করেছেন তাতে তিনি বলেছিলেন যে তিনি মেয়রের কাছে নিজেকে \"সাংবাদিক যিনি আপনাকে একজন দরকারী বোকা বলেছেন\" হিসাবে পরিচয় করিয়ে দিয়েছেন - পশ্চিমাদের জন্য একটি শীতল যুদ্ধ-যুগের লেবেল ব্যবহার করে যারা কমিউনিস্ট আখ্যানকে তোতাপাখি করে। জবাবে, তিনি তার দিকে একের পর এক শ্লীলতাহানি করেন। \"আপনি আমাকে বোকা বলছেন? আপনি একজন বোকা মহিলা,\" তিনি লিখেছেন, তিনি লিখেছেন। তিনি বলেছিলেন যে যখন তিনি তাকে বলেছিলেন যে তিনি তার সাথে তার চীন ভ্রমণ সম্পর্কে কথা বলতে চান, তখন তিনি তাকে তার অফিসে আসার আমন্ত্রণ জানান এবং তাকে হত্যার হুমকি দেন। \"এই পর্যায়ে, আমি উল্লেখযোগ্য পরিমাণে মেয়রের থুতু পরেছিলাম,\" তিনি লিখেছেন। তিনি বুধবার তার সাবস্ট্যাকে লিখেছিলেন যে ব্রাউন তাকে ক্ষমা চেয়ে পাঠিয়েছিলেন, যা তিনি গ্রহণ করেছিলেন। তবে অকল্যান্ড কাউন্সিল ব্রাউনের \"সাম্প্রতিক আচরণ বিবেচনা করার জন্য\" একটি অসাধারণ সভা নির্ধারণ করেছে, এটি বৃহস্পতিবার এক বিবৃতিতে বলেছে।",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T07:58:48Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T07:58:48Z",
+                "what": "Wayne Brown has been the mayor of Auckland since 2022 The mayor of New Zealand's largest city says he will undergo conflict resolution training after threatening to kill a journalist who questioned him about a trip he had made to China. The expletive-laden outburst by Auckland Mayor Wayne Brown was documented by the journalist, Anna Fifield, who wrote on her Substack that she had gone up to him at an event and asked about his recent visit to the city of Guangzhou. After last month's visit, Brown sparked controversy by declaring that \"democracy's had its day\" and lauded China's one-party system. Brown issued an apology to local media on Thursday but told AFP news agency he had been \"doorstopped at a private event\" - a point disputed by Fifield. According to Fifield, she was an invited guest to the event and \"didn't even have a notebook or pen\" when she went up to him. In what she described as a \"provocative introduction\", she said she introduced herself to the mayor as \"the journalist who called you a useful idiot\" - using a Cold War-era label for Westerners who parrot communist narratives. In response, he unleashed a string of expletives at her. \"You call me an idiot? You're an idiot women,\" he said, she wrote. She said when she told him she wanted to talk to him about his trip to China, he invited her to come into his office and threatened to kill her. \"By this stage, I was wearing a significant amount of mayoral spittle,\" she wrote. She wrote on her Substack on Wednesday that Brown had sent her an apology, which she accepted. But Auckland Council has scheduled an extraordinary meeting to \"consider the recent conduct\" of Brown, it said in a statement on Thursday."
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "translated"
             }
           ]
         },
@@ -61874,6 +62342,42 @@
               "det": {
                 "upd": "2026-12-17T07:52:54Z",
                 "what": "US President Donald Trump has vetoed a bill that would have forced his administration to release more files connected to the late convicted sex offender Jeffrey Epstein. The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter by the president that was read out to the House of Representatives for ten minutes. Trump said the legislation was \"unconstitutional, anti-victim and anti-witness disaster\" and called the Epstein files \"old yesterday's news\". The Epstein Files Transparency Act II would have allowed victims, members of Congress and state prosecutors to sue the justice department over documents they believe were unlawfully withheld or redacted. Watch: Moment Trump's Epstein files veto comes minutes before deadline. Video, 00:01:37 Watch: Moment Trump's Epstein files veto comes minutes before deadline Up Next. BBC explains the Trump-related Epstein files the DOJ is accused of withholding. Video, 00:02:54 BBC explains the Trump-related Epstein files the DOJ is accused of withholding Watch: Why is no-one being prosecuted over the Epstein files? Video, 00:01:14 Watch: Why is no-one being prosecuted over the Epstein files? BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack. Video, 00:01:52 BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack 'We had a great chat': New Harry Potter on meeting Daniel Radcliffe. Video, 00:00:49 'We had a great chat': New Harry Potter on meeting Daniel Radcliffe How does the public feel about a universal fee for the BBC? Video, 00:01:15 How does the public feel about a universal fee for the BBC? What's behind Marvel's Avengers: Doomsday's bad reviews? Video, 00:00:56 What's behind Marvel's Avengers: Doomsday's bad reviews? What d"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "translated"
+            },
+            {
+              "src": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o?at_medium=RSS&at_campaign=rss",
+              "en": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
+              "bn": "G20 বাদ দিয়ে নীরবতার জন্য দক্ষিণ আফ্রিকা নাইজেরিয়া এবং কেনিয়ার সমালোচনা করেছে",
+              "d_en": "President Bola Tinubu was invited to the G20 summit even though Nigeria is not a member South Africa's Foreign Minister Ronald Lamola has criticised Nigeria and Kenya for failing to speak out against his country's exclusion from the G20 summit hosted by the United States earlier this week. US President Donald Trump did not invite South Africa, which is a member of the G20, after accusing the country of failing to protect its white minority, among other issues. Nigeria and Kenya were invited as guest countries, with Presidents Bola Tinubu and William Ruto attending. The BBC has asked both the Nigerian and Kenyan governments for comment. Lamola said Pretoria welcomed their participation but regretted that neither country had raised the issue of South Africa's exclusion during the summit in Miami. \"It would have been very important that the guest countries also raise the issue of the exclusion of South Africa on that platform, particularly from the African continent.\" He said South Africa had consistently championed African representation at international forums, pointing to its G20 presidency, during which it invited Algeria, Ethiopia, Nigeria, Egypt and Kenya to ensure the continent's interests were represented. Relations between the US and South Africa have been strained since Trump returned to office. In 2025, the US president alleged that white farmers in South Africa were victims of genocide, a claim which has been widely discredited. His administration also granted asylum to some white South Africans. Last month, Trump notified Congress of his intention to remove South Africa and Rwanda from the African Growth and Opportunity Act (Agoa) trade programme from 1 January 2027. The programme allows eligible African countries to export thousands of products to the US duty-free.",
+              "d_bn": "প্রেসিডেন্ট বোলা টিনুবুকে G20 সম্মেলনে আমন্ত্রণ জানানো হয়েছিল যদিও নাইজেরিয়া সদস্য নয় দক্ষিণ আফ্রিকার পররাষ্ট্রমন্ত্রী রোনাল্ড লামোলা এই সপ্তাহের শুরুতে মার্কিন যুক্তরাষ্ট্রে আয়োজিত G20 শীর্ষ সম্মেলনে তার দেশের বাদ দেওয়ার বিরুদ্ধে কথা বলতে ব্যর্থ হওয়ার জন্য নাইজেরিয়া এবং কেনিয়ার সমালোচনা করেছেন। মার্কিন প্রেসিডেন্ট ডোনাল্ড ট্রাম্প দক্ষিণ আফ্রিকাকে আমন্ত্রণ জানাননি, যা G20-এর সদস্য, দেশটিকে অন্যান্য ইস্যুগুলির মধ্যে শ্বেতাঙ্গ সংখ্যালঘুদের রক্ষা করতে ব্যর্থ হওয়ার অভিযোগ করার পরে। নাইজেরিয়া এবং কেনিয়াকে অতিথি দেশ হিসাবে আমন্ত্রণ জানানো হয়েছিল, রাষ্ট্রপতি বোলা টিনুবু এবং উইলিয়াম রুটো উপস্থিত ছিলেন। বিবিসি নাইজেরিয়ান এবং কেনিয়ার উভয় সরকারের কাছে মন্তব্য চেয়েছে। লামোলা বলেছিলেন যে প্রিটোরিয়া তাদের অংশগ্রহণকে স্বাগত জানিয়েছে তবে দুঃখ প্রকাশ করেছে যে মিয়ামিতে শীর্ষ সম্মেলনের সময় কোনও দেশই দক্ষিণ আফ্রিকার বাদ দেওয়ার বিষয়টি উত্থাপন করেনি। \"এটি অত্যন্ত গুরুত্বপূর্ণ ছিল যে অতিথি দেশগুলি সেই প্ল্যাটফর্মে দক্ষিণ আফ্রিকাকে বাদ দেওয়ার বিষয়টিও উত্থাপন করত, বিশেষত আফ্রিকা মহাদেশ থেকে।\" তিনি বলেছিলেন যে দক্ষিণ আফ্রিকা আন্তর্জাতিক ফোরামে আফ্রিকান প্রতিনিধিত্বকে ধারাবাহিকভাবে চ্যাম্পিয়ন করেছে, তার G20 সভাপতিত্বের দিকে ইঙ্গিত করে, এই সময় এটি মহাদেশের স্বার্থের প্রতিনিধিত্ব নিশ্চিত করার জন্য আলজেরিয়া, ইথিওপিয়া, নাইজেরিয়া, মিশর এবং কেনিয়াকে আমন্ত্রণ জানিয়েছে। ট্রাম্প ক্ষমতায় ফিরে আসার পর থেকে মার্কিন যুক্তরাষ্ট্র ও দক্ষিণ আফ্রিকার মধ্যে সম্পর্ক উত্তেজনাপূর্ণ। 2025 সালে, মার্কিন রাষ্ট্রপতি অভিযোগ করেছিলেন যে দক্ষিণ আফ্রিকার শ্বেতাঙ্গ কৃষকরা গণহত্যার শিকার হয়েছিল, একটি দাবি যা ব্যাপকভাবে অসম্মানিত হয়েছে। তার প্রশাসন কিছু শ্বেতাঙ্গ দক্ষিণ আফ্রিকানকে আশ্রয় দিয়েছে। গত মাসে, ট্রাম্প 1 জানুয়ারী 2027 থেকে দক্ষিণ আফ্রিকা এবং রুয়ান্ডাকে আফ্রিকান গ্রোথ অ্যান্ড অপরচুনিটি অ্যাক্ট (Agoa) বাণিজ্য প্রোগ্রাম থেকে সরিয়ে দেওয়ার তার অভিপ্রায় সম্পর্কে কংগ্রেসকে অবহিত করেছেন৷ এই প্রোগ্রামটি যোগ্য আফ্রিকান দেশগুলিকে মার্কিন যুক্তরাষ্ট্রে হাজার হাজার পণ্য শুল্কমুক্ত রপ্তানি করতে দেয়৷",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T08:37:35Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T08:37:35Z",
+                "what": "President Bola Tinubu was invited to the G20 summit even though Nigeria is not a member South Africa's Foreign Minister Ronald Lamola has criticised Nigeria and Kenya for failing to speak out against his country's exclusion from the G20 summit hosted by the United States earlier this week. US President Donald Trump did not invite South Africa, which is a member of the G20, after accusing the country of failing to protect its white minority, among other issues. Nigeria and Kenya were invited as guest countries, with Presidents Bola Tinubu and William Ruto attending. The BBC has asked both the Nigerian and Kenyan governments for comment. Lamola said Pretoria welcomed their participation but regretted that neither country had raised the issue of South Africa's exclusion during the summit in Miami. \"It would have been very important that the guest countries also raise the issue of the exclusion of South Africa on that platform, particularly from the African continent.\" He said South Africa had consistently championed African representation at international forums, pointing to its G20 presidency, during which it invited Algeria, Ethiopia, Nigeria, Egypt and Kenya to ensure the continent's interests were represented. Relations between the US and South Africa have been strained since Trump returned to office. In 2025, the US president alleged that white farmers in South Africa were victims of genocide, a claim which has been widely discredited. His administration also granted asylum to some white South Africans. Last month, Trump notified Congress of his intention to remove South Africa and Rwanda from the African Growth and Opportunity Act (Agoa) trade programme from 1 January 2027. The programme allows eligible African countries to export thousands of products to the US duty"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "translated"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/5-police-personnel-injured-attack-awami-league-activists-shariatpur-1635756",
+              "en": "5 police personnel injured in attack by Awami League activists in Shariatpur",
+              "bn": "শরীয়তপুরে আওয়ামী লীগ নেতাকর্মীদের হামলায় ৫ পুলিশ সদস্য আহত হয়েছেন",
+              "d_en": "Five police personnel, including an additional superintendent of police, were injured in an attack allegedly carried out by activists of the banned Awami League at Ganganagar Bazar in Shariatpur Sadar upazila on yesterday evening (16 December). Cocktails were also detonated targeting a parked police vehicle during the incident. The injured police personnel received primary treatment, while the police are preparing to file a case. The injured include Additional Superintendent of Police (Gosairhat Circle) Shamsul Arefin, Sub-Inspector Mahmudul Hasan and Constable Mizanur Rahman. The identities of the other two injured personnel could not be confirmed immediately, Palong Model Police Station Officer-in-Charge Shah Alam said. According to police and local sources, Awami League leaders and activists were preparing to bring out a procession at Ganganagar Bazar on Wednesday evening. Police went to the area after receiving information about the gathering. At one point, cocktails were detonated targeting a parked police vehicle. As police personnel approached the spot after hearing the explosions, several youths attacked them with sticks and other locally available weapons, leaving five police personnel injured. Other members of the police team later left the scene with their injured colleagues. Additional Superintendent of Police Shamsul Arefin said they went to Ganganagar Bazar after receiving information about a gathering of Awami League leaders and activists. \"After cocktails were detonated targeting our parked vehicle, we approached the scene, when several youths attacked us. At least six police personnel, including me, were injured,\" he said. He added that the injured received primary treatment. Additional Superintendent of Police Zakaria Rahman said Awami League leaders and activists were holding a procession with locally made weapons. After receiving information, police went to the scene and asked them to put down their weapons and leave the area. However, they ignored the request, engaged in an argument and eventually attacked the police personnel, he said. \"Legal action is being taken in connection with the incident,\" he added.",
+              "d_bn": "গতকাল (১৬ ডিসেম্বর) সন্ধ্যায় শরীয়তপুর সদর উপজেলার গঙ্গানগর বাজারে নিষিদ্ধ ঘোষিত আওয়ামী লীগের কর্মীদের হামলায় অতিরিক্ত পুলিশ সুপারসহ পাঁচ পুলিশ সদস্য আহত হয়েছেন। ঘটনার সময় পার্ক করা পুলিশের গাড়ি লক্ষ্য করে ককটেল বিস্ফোরণও করা হয়। আহত পুলিশ সদস্যরা প্রাথমিক চিকিৎসা নিচ্ছেন, পুলিশ মামলা দায়েরের প্রস্তুতি নিচ্ছে। আহতদের মধ্যে অতিরিক্ত পুলিশ সুপার (গোসাইরহাট সার্কেল) শামসুল আরেফিন, উপ-পরিদর্শক মাহমুদুল হাসান ও কনস্টেবল মিজানুর রহমান রয়েছেন। পালং মডেল থানার ভারপ্রাপ্ত কর্মকর্তা শাহ আলম জানান, আহত অপর দুই সদস্যের পরিচয় তাৎক্ষণিকভাবে নিশ্চিত হওয়া যায়নি। পুলিশ ও স্থানীয় সূত্রে জানা গেছে, বুধবার সন্ধ্যায় গঙ্গানগর বাজারে আওয়ামী লীগের নেতাকর্মীরা মিছিল বের করার প্রস্তুতি নিচ্ছিলেন। সমাবেশের খবর পেয়ে পুলিশ ঘটনাস্থলে যায়। এক পর্যায়ে পার্ক করা পুলিশের গাড়ি লক্ষ্য করে ককটেল বিস্ফোরণ ঘটানো হয়। বিস্ফোরণের শব্দ শুনে পুলিশ সদস্যরা ঘটনাস্থলে পৌঁছালে বেশ কয়েকজন যুবক লাঠি ও অন্যান্য স্থানীয় অস্ত্র নিয়ে তাদের ওপর হামলা চালায়, এতে পাঁচ পুলিশ সদস্য আহত হয়। পরে পুলিশের অন্য সদস্যরা আহত সহকর্মীদের নিয়ে ঘটনাস্থল ত্যাগ করেন। অতিরিক্ত পুলিশ সুপার শামসুল আরেফিন জানান, আওয়ামী লীগ নেতাকর্মীদের জমায়েতের খবর পেয়ে তারা গঙ্গানগর বাজারে যান। তিনি বলেন, \"আমাদের পার্ক করা গাড়িকে লক্ষ্য করে ককটেল বিস্ফোরণের পর, আমরা ঘটনাস্থলে পৌঁছাই, যখন বেশ কয়েকজন যুবক আমাদের ওপর হামলা চালায়। আমিসহ অন্তত ছয়জন পুলিশ সদস্য আহত হন,\" তিনি বলেন। তিনি আরও জানান, আহতদের প্রাথমিক চিকিৎসা দেওয়া হয়েছে। অতিরিক্ত পুলিশ সুপার জাকারিয়া রহমান বলেন, আওয়ামী লীগের নেতাকর্মীরা দেশীয় অস্ত্র নিয়ে মিছিল করছিলেন। খবর পেয়ে পুলিশ ঘটনাস্থলে গিয়ে অস্ত্র নামিয়ে এলাকা ছেড়ে চলে যেতে বলে। যাইহোক, তারা অনুরোধ উপেক্ষা করে, তর্কে জড়িয়ে পড়ে এবং অবশেষে পুলিশ কর্মীদের উপর হামলা করে, তিনি বলেছিলেন। এ ঘটনায় আইনগত ব্যবস্থা নেওয়া হচ্ছে বলেও জানান তিনি।",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T08:30:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T08:30:00Z",
+                "what": "Five police personnel, including an additional superintendent of police, were injured in an attack allegedly carried out by activists of the banned Awami League at Ganganagar Bazar in Shariatpur Sadar upazila on yesterday evening (16 December). Cocktails were also detonated targeting a parked police vehicle during the incident. The injured police personnel received primary treatment, while the police are preparing to file a case. The injured include Additional Superintendent of Police (Gosairhat Circle) Shamsul Arefin, Sub-Inspector Mahmudul Hasan and Constable Mizanur Rahman. The identities of the other two injured personnel could not be confirmed immediately, Palong Model Police Station Officer-in-Charge Shah Alam said. According to police and local sources, Awami League leaders and activists were preparing to bring out a procession at Ganganagar Bazar on Wednesday evening. Police went to the area after receiving information about the gathering. At one point, cocktails were detonated targeting a parked police vehicle. As police personnel approached the spot after hearing the explosions, several youths attacked them with sticks and other locally available weapons, leaving five police personnel injured. Other members of the police team later left the scene with their injured colleagues. Additional Superintendent of Police Shamsul Arefin said they went to Ganganagar Bazar after receiving information about a gathering of Awami League leaders and activists. \"After cocktails were detonated targeting our parked vehicle, we approached the scene, when several youths attacked us. At least six police personnel, including me, were injured,\" he said. He added that the injured received primary treatment. Additional Superintendent of Police Zakaria Rahman said Awami League leaders a"
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "translated"
@@ -71392,7 +71896,7 @@
     {
       "date": "2026",
       "source": "researched-archive",
-      "updatedAt": "2026-12-17T08:12:54Z",
+      "updatedAt": "2026-12-17T08:43:10Z",
       "title_en": "Yearly Current Affairs — 2026",
       "title_bn": "বার্ষিক কারেন্ট অ্যাফেয়ার্স — ২০২৬",
       "top": [
@@ -85434,6 +85938,78 @@
               "language": "bn",
               "publishedAt": "2026-12-17T08:12:25Z",
               "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/entertainment/news/1191144",
+              "en": "Original Bangla headline: দ্বিতীয়বার মা হওয়ার পর ধামাকা নিয়ে ফিরছেন বুবলী",
+              "bn": "দ্বিতীয়বার মা হওয়ার পর ধামাকা নিয়ে ফিরছেন বুবলী",
+              "d_en": "Original Bengali-source description: দ্বিতীয়বার মা হওয়ার পর অভিনয় থেকে বিরতি নিয়েছিলেন ঢালিউডের চিত্রনায়িকা শবনম বুবলী। কয়েক মাস ধরে নতুন কোনো শুটিংয়ে দেখা যায়নি তাকে। এ সময়....",
+              "d_bn": "দ্বিতীয়বার মা হওয়ার পর অভিনয় থেকে বিরতি নিয়েছিলেন ঢালিউডের চিত্রনায়িকা শবনম বুবলী। কয়েক মাস ধরে নতুন কোনো শুটিংয়ে দেখা যায়নি তাকে। এ সময়....",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T08:38:16Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/international/news/1191141",
+              "en": "Original Bangla headline: রাশিয়ার পক্ষ নিচ্ছেন ট্রাম্প, অভিযোগ জেলেনস্কির",
+              "bn": "রাশিয়ার পক্ষ নিচ্ছেন ট্রাম্প, অভিযোগ জেলেনস্কির",
+              "d_en": "Original Bengali-source description: যুক্তরাষ্ট্রের প্রেসিডেন্ট ডোনাল্ড ট্রাম্পের বিরুদ্ধে রাশিয়ার পক্ষ নেওয়ার অভিযোগ তুলেছেন ইউক্রেনের প্রেসিডেন্ট ভলোদিমির জেলেনস্কি...",
+              "d_bn": "যুক্তরাষ্ট্রের প্রেসিডেন্ট ডোনাল্ড ট্রাম্পের বিরুদ্ধে রাশিয়ার পক্ষ নেওয়ার অভিযোগ তুলেছেন ইউক্রেনের প্রেসিডেন্ট ভলোদিমির জেলেনস্কি...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T08:30:55Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191137",
+              "en": "Original Bangla headline: অটোরিকশা ছিনতাই করতে চালককে হত্যা",
+              "bn": "অটোরিকশা ছিনতাই করতে চালককে হত্যা",
+              "d_en": "Original Bengali-source description: গাজীপুরে ভাড়া বাসায় থেকে অটোরিকশা চালাতেন বাঁধন শেখ (২৬)। বৃহস্পতিবার (১৭ ডিসেম্বর) সকালে কালীগঞ্জ উপজেলার নাগরী ইউনিয়নের নলছাটা...",
+              "d_bn": "গাজীপুরে ভাড়া বাসায় থেকে অটোরিকশা চালাতেন বাঁধন শেখ (২৬)। বৃহস্পতিবার (১৭ ডিসেম্বর) সকালে কালীগঞ্জ উপজেলার নাগরী ইউনিয়নের নলছাটা...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T08:18:28Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://nagorik.prothomalo.com/travel/b6atnenbcm",
+              "en": "Original Bangla headline: তোমায় ডাকে দূরের পানে—ফিলিপাইন ভ্রমণ: শেষ পর্ব",
+              "bn": "তোমায় ডাকে দূরের পানে—ফিলিপাইন ভ্রমণ: শেষ পর্ব",
+              "d_en": "Original Bengali-source description: ফিলিপাইনের এল নিডোতে সমুদ্রসফর শেষে সেবু শহরে ভ্রমণকারীদের আকর্ষণীয় অভিজ্ঞতা ও খাবারের বিশেষত্ব নিয়ে বর্ণনা করা হয়েছে ব্লার্ব: নাগরিক সংবাদে জীবনের গল্প, নানা আয়োজনের খবর, ভিডিও, ছবি ও লেখা পাঠাতে পারবেন পাঠকেরা। ই-মেইল: ns@prothomalo.com",
+              "d_bn": "ফিলিপাইনের এল নিডোতে সমুদ্রসফর শেষে সেবু শহরে ভ্রমণকারীদের আকর্ষণীয় অভিজ্ঞতা ও খাবারের বিশেষত্ব নিয়ে বর্ণনা করা হয়েছে ব্লার্ব: নাগরিক সংবাদে জীবনের গল্প, নানা আয়োজনের খবর, ভিডিও, ছবি ও লেখা পাঠাতে পারবেন পাঠকেরা। ই-মেইল: ns@prothomalo.com",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T08:12:19Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/entertainment/bollywood/h0c7t3ekkt",
+              "en": "Original Bangla headline: বিদেশে বসে থাকা হ্যান্ডলারের কাছে সরাসরি সম্প্রচার করা হয়েছিল গুলির ঘটনা",
+              "bn": "বিদেশে বসে থাকা হ্যান্ডলারের কাছে সরাসরি সম্প্রচার করা হয়েছিল গুলির ঘটনা",
+              "d_en": "Original Bengali-source description: মুম্বাইয়ে একতা কাপুরের প্রযোজনা সংস্থা বালাজি টেলিফিল্মসের অফিসের বাইরে গুলি চালানোর ঘটনায় নতুন তথ্য সামনে এসেছে।",
+              "d_bn": "মুম্বাইয়ে একতা কাপুরের প্রযোজনা সংস্থা বালাজি টেলিফিল্মসের অফিসের বাইরে গুলি চালানোর ঘটনায় নতুন তথ্য সামনে এসেছে।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T08:06:00Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/district/775yozvvzu",
+              "en": "Original Bangla headline: সেন্ট মার্টিনে নেই ফায়ার স্টেশন, আগুন লাগলে হোটেল-রিসোর্টের কী হবে",
+              "bn": "সেন্ট মার্টিনে নেই ফায়ার স্টেশন, আগুন লাগলে হোটেল-রিসোর্টের কী হবে",
+              "d_en": "Original Bengali-source description: সেন্ট মার্টিনে নেই ফায়ার স্টেশন, আগুন লাগলে হোটেল-রিসোর্টের কী হবে",
+              "d_bn": "সেন্ট মার্টিনে নেই ফায়ার স্টেশন, আগুন লাগলে হোটেল-রিসোর্টের কী হবে",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T08:03:09Z",
+              "date": "2026-12-17"
             }
           ]
         },
@@ -86204,6 +86780,24 @@
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "translated"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/sports/cricket/tamim-confident-india-will-play-dhaka-asia-cup-june-1635746",
+              "en": "Tamim confident India will play in Dhaka Asia Cup in June",
+              "bn": "জুনে ঢাকা এশিয়া কাপে ভারত খেলবে আত্মবিশ্বাসী তামিমের",
+              "d_en": "Bangladesh Cricket Board (BCB) President Tamim Iqbal has expressed confidence that India will participate in the Asia Cup scheduled to be held in Dhaka in June, dismissing concerns over the team's participation amid recent political tensions between Dhaka and New Delhi. His remarks came after Pakistan Cricket Board (PCB) Chairman Mohsin Naqvi expressed uncertainty over India's participation in the tournament and questioned the future of the Asian Cricket Council (ACC). Speaking to the media in Lahore on Sunday (13 December), Naqvi suggested that the Indian government might refuse to send its team to Bangladesh. Responding to Naqvi's comments, Tamim said he was surprised by the uncertainty, adding that the PCB chief's lack of information did not necessarily mean India would not participate. \"I was surprised by one thing about what his confusion is about. I don't know. He doesn't know if India will participate in the Asia Cup or not. Well, that doesn't mean India won't participate… he doesn't have any news on that [India's participation],\" Tamim told reporters, as quoted by Cricbuzz. Tamim said Bangladesh was prepared to host the tournament and saw no reason to question the country's ability to provide a safe environment for participating teams. \"The Asia Cup is scheduled to happen in Bangladesh. As BCB president, we are ready to host them and I don't see if there is anything to be worried about in this country. Bangladesh has always been a safe country when it comes to cricket,\" he added. Tamim also addressed Naqvi's remarks about reported internal challenges within the ACC and uncertainty surrounding the organisation's future. He said he was relatively new to the council, having attended only two ACC meetings, and expected to gain a better understanding of its operations through further participation. \"See, I am very new and have attended two ACC meetings. So the more I attend, the more I will know about how ACC as an organisation works. Personally, I feel ACC should be there. It is a point of strength for Asian teams,\" he said. While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000",
+              "d_bn": "বাংলাদেশ ক্রিকেট বোর্ড (বিসিবি) সভাপতি তামিম ইকবাল ঢাকা ও নয়াদিল্লির মধ্যে সাম্প্রতিক রাজনৈতিক উত্তেজনার মধ্যে দলের অংশগ্রহণ নিয়ে উদ্বেগ উড়িয়ে দিয়ে জুনে ঢাকায় অনুষ্ঠেয় এশিয়া কাপে ভারত অংশগ্রহণ করবে বলে আস্থা প্রকাশ করেছেন। পাকিস্তান ক্রিকেট বোর্ডের (পিসিবি) চেয়ারম্যান মহসিন নকভি টুর্নামেন্টে ভারতের অংশগ্রহণ নিয়ে অনিশ্চয়তা প্রকাশ করার এবং এশিয়ান ক্রিকেট কাউন্সিলের (এসিসি) ভবিষ্যত নিয়ে প্রশ্ন তোলার পরে তার মন্তব্য এসেছে। রবিবার (১৩ ডিসেম্বর) লাহোরে মিডিয়ার সাথে কথা বলার সময়, নকভি পরামর্শ দিয়েছিলেন যে ভারত সরকার বাংলাদেশে তার দল পাঠাতে অস্বীকার করতে পারে। নাকভির মন্তব্যের জবাবে, তামিম বলেছিলেন যে তিনি অনিশ্চয়তা দেখে অবাক হয়েছিলেন, যোগ করেছেন যে পিসিবি প্রধানের তথ্যের অভাবের অর্থ এই নয় যে ভারত অংশগ্রহণ করবে না। \"তার বিভ্রান্তি কী তা নিয়ে আমি একটা জিনিস দেখে অবাক হয়েছিলাম। আমি জানি না। সে জানে না ভারত এশিয়া কাপে অংশ নেবে কি না। ঠিক আছে, এর মানে এই নয় যে ভারত অংশগ্রহণ করবে না... তার [ভারতের অংশগ্রহণ] বিষয়ে কোনো খবর নেই,\" তামিম সাংবাদিকদের বলেন, ক্রিকবাজের উদ্ধৃতি দিয়ে। তামিম বলেন, বাংলাদেশ টুর্নামেন্ট আয়োজনের জন্য প্রস্তুত ছিল এবং অংশগ্রহণকারী দলগুলোর জন্য নিরাপদ পরিবেশ প্রদানে দেশের সক্ষমতা নিয়ে প্রশ্ন তোলার কোনো কারণ নেই। \"এশিয়া কাপ বাংলাদেশে হওয়ার কথা। বিসিবি সভাপতি হিসেবে আমরা তাদের আয়োজন করতে প্রস্তুত এবং এই দেশে উদ্বিগ্ন হওয়ার কিছু আছে কিনা তা আমি দেখছি না। ক্রিকেটের ক্ষেত্রে বাংলাদেশ সবসময়ই একটি নিরাপদ দেশ।\" তামিম এসিসির মধ্যে রিপোর্ট করা অভ্যন্তরীণ চ্যালেঞ্জ এবং সংস্থার ভবিষ্যতকে ঘিরে অনিশ্চয়তা সম্পর্কে নকভির মন্তব্যকেও সম্বোধন করেছিলেন। তিনি বলেছিলেন যে তিনি কাউন্সিলে তুলনামূলকভাবে নতুন ছিলেন, মাত্র দুটি দুদকের মিটিংয়ে অংশ নিয়েছিলেন এবং আরও অংশগ্রহণের মাধ্যমে এর কার্যক্রম সম্পর্কে আরও ভাল বোঝার আশা করেছিলেন। \"দেখুন, আমি খুবই নতুন এবং দু'টি এসিসি মিটিংয়ে অংশ নিয়েছি। তাই আমি যত বেশি উপস্থিত হব, সংস্থা হিসাবে এসিসি কীভাবে কাজ করে সে সম্পর্কে আমি তত বেশি জানতে পারব। ব্যক্তিগতভাবে, আমি মনে করি এসিসি সেখানে থাকা উচিত। এটি এশিয়ান দলগুলির জন্য একটি শক্তির বিষয়।\" যদিও বেশিরভাগ মন্তব্য পোস্ট করা হবে যদি সেগুলি বিষয়ভিত্তিক হয় এবং আপত্তিজনক না হয়, তবে সংযম সিদ্ধান্তগুলি বিষয়ভিত্তিক হয়৷ প্রকাশিত মন্তব্য পাঠকদের নিজস্ব মতামত এবং বিজনেস স্ট্যান্ডার্ড পাঠকদের কোনো মন্তব্যকে সমর্থন করে না। প্রধান কার্যালয়-৪/এ, ইস্কাটন গার্ডেন, ঢাকা- ১০০০",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T08:05:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T08:05:00Z",
+                "what": "Bangladesh Cricket Board (BCB) President Tamim Iqbal has expressed confidence that India will participate in the Asia Cup scheduled to be held in Dhaka in June, dismissing concerns over the team's participation amid recent political tensions between Dhaka and New Delhi. His remarks came after Pakistan Cricket Board (PCB) Chairman Mohsin Naqvi expressed uncertainty over India's participation in the tournament and questioned the future of the Asian Cricket Council (ACC). Speaking to the media in Lahore on Sunday (13 December), Naqvi suggested that the Indian government might refuse to send its team to Bangladesh. Responding to Naqvi's comments, Tamim said he was surprised by the uncertainty, adding that the PCB chief's lack of information did not necessarily mean India would not participate. \"I was surprised by one thing about what his confusion is about. I don't know. He doesn't know if India will participate in the Asia Cup or not. Well, that doesn't mean India won't participate… he doesn't have any news on that [India's participation],\" Tamim told reporters, as quoted by Cricbuzz. Tamim said Bangladesh was prepared to host the tournament and saw no reason to question the country's ability to provide a safe environment for participating teams. \"The Asia Cup is scheduled to happen in Bangladesh. As BCB president, we are ready to host them and I don't see if there is anything to be worried about in this country. Bangladesh has always been a safe country when it comes to cricket,\" he added. Tamim also addressed Naqvi's remarks about reported internal challenges within the ACC and uncertainty surrounding the organisation's future. He said he was relatively new to the council, having attended only two ACC meetings, and expected to gain a better understanding of its operation"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "translated"
             }
           ]
         },
@@ -86798,6 +87392,18 @@
               "feed": "rss",
               "language": "bn",
               "publishedAt": "2026-12-17T07:50:25Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/sports/football/1191143",
+              "en": "Original Bangla headline: ২০৩০ বিশ্বকাপে ৬৪ দলের নয়, ৪৮ দলেই থাকছে ফিফা",
+              "bn": "২০৩০ বিশ্বকাপে ৬৪ দলের নয়, ৪৮ দলেই থাকছে ফিফা",
+              "d_en": "Original Bengali-source description: ২০৩০ সালের ফুটবল বিশ্বকাপ ৬৪ দলের করার প্রস্তাব নাকচ করে দিয়েছে ফিফা। আগামী আসরেও ৪৮ দল নিয়েই বিশ্বকাপ আয়োজনের সিদ্ধান্ত চূড়ান্ত করেছে বিশ্ব ফুটবলের নিয়ন্ত্রক সংস্থা। বৃহস্পতিবার কাতারের...",
+              "d_bn": "২০৩০ সালের ফুটবল বিশ্বকাপ ৬৪ দলের করার প্রস্তাব নাকচ করে দিয়েছে ফিফা। আগামী আসরেও ৪৮ দল নিয়েই বিশ্বকাপ আয়োজনের সিদ্ধান্ত চূড়ান্ত করেছে বিশ্ব ফুটবলের নিয়ন্ত্রক সংস্থা। বৃহস্পতিবার কাতারের...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T08:37:34Z",
               "date": "2026-12-17"
             }
           ]
@@ -88014,6 +88620,36 @@
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191142",
+              "en": "Original Bangla headline: ব্যাংকের ভেতর থেকে নিরাপত্তাকর্মীর মরদেহ উদ্ধার",
+              "bn": "ব্যাংকের ভেতর থেকে নিরাপত্তাকর্মীর মরদেহ উদ্ধার",
+              "d_en": "Original Bengali-source description: ময়মনসিংহের ভালুকা উপজেলায় ডাচ্‌-বাংলা ব্যাংকের মাস্টারবাড়ি শাখার ভেতর থেকে নূরুল ইসলাম (৫০) নামে এক নিরাপত্তাকর্মীর মরদেহ উদ্ধার করেছে পুলিশ...",
+              "d_bn": "ময়মনসিংহের ভালুকা উপজেলায় ডাচ্‌-বাংলা ব্যাংকের মাস্টারবাড়ি শাখার ভেতর থেকে নূরুল ইসলাম (৫০) নামে এক নিরাপত্তাকর্মীর মরদেহ উদ্ধার করেছে পুলিশ...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T08:31:21Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/infograph/numbers/snapshot-bangladeshs-q1-fy27-budgetary-spending-and-earnings-1635751",
+              "en": "Snapshot of Bangladesh&#039;s Q1 FY27 budgetary spending and earnings",
+              "bn": "বাংলাদেশের অর্থবছর 27-এর প্রথম প্রান্তিকের বাজেটের ব্যয় এবং উপার্জনের স্ন্যাপশট",
+              "d_en": "During July–September FY27, revenue collection reached 17.0% of the annual target of Tk695,002 crore , growing by 0.4% year-on-year, while actual spending accounted for 14.5% of the budgetary target of Tk938,001 crore , up 30.1% over the same period. Budget FY27 / Budget / Ministry of Finance / Finance Division / TBS / The Business Standard While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000",
+              "d_bn": "জুলাই-সেপ্টেম্বর FY27-এর মধ্যে, রাজস্ব সংগ্রহ 695,002 কোটি টাকার বার্ষিক লক্ষ্যমাত্রার 17.0% এ পৌঁছেছে, যা বছরে 0.4% বৃদ্ধি পেয়েছে, যেখানে প্রকৃত ব্যয় একই সময়ের তুলনায় 30.1% বেশি, 938,001 কোটি টাকার বাজেটের লক্ষ্যমাত্রার 14.5% ছিল। বাজেট FY27 / বাজেট / অর্থ মন্ত্রণালয় / অর্থ বিভাগ / TBS / বিজনেস স্ট্যান্ডার্ড যদিও বেশিরভাগ মন্তব্য পোস্ট করা হবে যদি সেগুলি বিষয়ভিত্তিক হয় এবং আপত্তিজনক না হয়, তবে সংযম সিদ্ধান্তগুলি বিষয়ভিত্তিক। প্রকাশিত মন্তব্য পাঠকদের নিজস্ব মতামত এবং বিজনেস স্ট্যান্ডার্ড পাঠকদের কোনো মন্তব্যকে সমর্থন করে না। প্রধান কার্যালয়-৪/এ, ইস্কাটন গার্ডেন, ঢাকা- ১০০০",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T08:25:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T08:25:00Z",
+                "what": "During July–September FY27, revenue collection reached 17.0% of the annual target of Tk695,002 crore , growing by 0.4% year-on-year, while actual spending accounted for 14.5% of the budgetary target of Tk938,001 crore , up 30.1% over the same period. Budget FY27 / Budget / Ministry of Finance / Finance Division / TBS / The Business Standard While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "translated"
             }
           ]
         },
@@ -92773,6 +93409,90 @@
               "language": "bn",
               "publishedAt": "2026-12-17T07:58:47Z",
               "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/campus/news/1191146",
+              "en": "Original Bangla headline: ঢাবির শামসুন নাহার হলের নতুন প্রাধ্যক্ষ অধ্যাপক নুসরাত ফাতেমা",
+              "bn": "ঢাবির শামসুন নাহার হলের নতুন প্রাধ্যক্ষ অধ্যাপক নুসরাত ফাতেমা",
+              "d_en": "Original Bengali-source description: ঢাকা বিশ্ববিদ্যালয়ের (ঢাবি) শামসুন নাহার হলের নতুন প্রাধ্যক্ষ হিসেবে নিয়োগ পেয়েছেন ইসলামের ইতিহাস ও সংস্কৃতি বিভাগের অধ্যাপক ড. নুসরাত ফাতেমা...",
+              "d_bn": "ঢাকা বিশ্ববিদ্যালয়ের (ঢাবি) শামসুন নাহার হলের নতুন প্রাধ্যক্ষ হিসেবে নিয়োগ পেয়েছেন ইসলামের ইতিহাস ও সংস্কৃতি বিভাগের অধ্যাপক ড. নুসরাত ফাতেমা...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T08:41:02Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1191145",
+              "en": "Original Bangla headline: স্বরাষ্ট্রমন্ত্রীর সঙ্গে জাতিসংঘের বিদায়ী আবাসিক সমন্বয়কের সাক্ষাৎ",
+              "bn": "স্বরাষ্ট্রমন্ত্রীর সঙ্গে জাতিসংঘের বিদায়ী আবাসিক সমন্বয়কের সাক্ষাৎ",
+              "d_en": "Original Bengali-source description: স্বরাষ্ট্রমন্ত্রী সালাহউদ্দিন আহমদের সঙ্গে সৌজন্য সাক্ষাৎ করেছেন বাংলাদেশে জাতিসংঘের বিদায়ী আবাসিক সমন্বয়ক ক্যারল ফ্লোর-স্মেরেজনিয়াক...",
+              "d_bn": "স্বরাষ্ট্রমন্ত্রী সালাহউদ্দিন আহমদের সঙ্গে সৌজন্য সাক্ষাৎ করেছেন বাংলাদেশে জাতিসংঘের বিদায়ী আবাসিক সমন্বয়ক ক্যারল ফ্লোর-স্মেরেজনিয়াক...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T08:40:47Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1191139",
+              "en": "Original Bangla headline: বন্ধুকে হত্যার পর মরদেহের সঙ্গে একই ফ্ল্যাটে তিনদিন অবস্থান",
+              "bn": "বন্ধুকে হত্যার পর মরদেহের সঙ্গে একই ফ্ল্যাটে তিনদিন অবস্থান",
+              "d_en": "Original Bengali-source description: রাজধানীর মোহাম্মদপুরের ভাড়া বাসায় জাহাঙ্গীরনগর বিশ্ববিদ্যালয়ের শিক্ষার্থী আব্দুল্লাহ আল এহতাশিম হক পিয়াসকে (২৮) হত্যার ঘটনায় তার বন্ধু রুমমেট সাজ্জাদ হোসেনকে...",
+              "d_bn": "রাজধানীর মোহাম্মদপুরের ভাড়া বাসায় জাহাঙ্গীরনগর বিশ্ববিদ্যালয়ের শিক্ষার্থী আব্দুল্লাহ আল এহতাশিম হক পিয়াসকে (২৮) হত্যার ঘটনায় তার বন্ধু রুমমেট সাজ্জাদ হোসেনকে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T08:26:55Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1191136",
+              "en": "Original Bangla headline: সূত্রাপুরের বাসায় ঝুলছিল বিশ্ববিদ্যালয় ছাত্রীর মরদেহ",
+              "bn": "সূত্রাপুরের বাসায় ঝুলছিল বিশ্ববিদ্যালয় ছাত্রীর মরদেহ",
+              "d_en": "Original Bengali-source description: রাজধানীর সূত্রাপুরের ডালপট্টি এলাকার একটি বাসা থেকে চন্দ্রা রানী দাস (২২) নামের এক তরুণীর ঝুলন্ত মরদেহ উদ্ধার করা হয়েছে। তিনি রাজধানীর ড্যাফোডিল ইন্টারন্যাশনাল ইউনিভার্সিটির শিক্ষার্থী বলে জানা গেছে...",
+              "d_bn": "রাজধানীর সূত্রাপুরের ডালপট্টি এলাকার একটি বাসা থেকে চন্দ্রা রানী দাস (২২) নামের এক তরুণীর ঝুলন্ত মরদেহ উদ্ধার করা হয়েছে। তিনি রাজধানীর ড্যাফোডিল ইন্টারন্যাশনাল ইউনিভার্সিটির শিক্ষার্থী বলে জানা গেছে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T08:13:36Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
+              "en": "Nigeria hit by nationwide blackout after power grid collapse",
+              "bn": "নাইজেরিয়ায় পাওয়ার গ্রিড ভেঙে যাওয়ার পর দেশব্যাপী ব্ল্যাকআউট হয়েছে",
+              "d_en": "Nigeria has long struggled with an unreliable electricity supply Nigeria has been hit by a nationwide blackout after the country's national electricity grid collapsed, the Nigerian Independent System Operator (Niso) says. The outage began at 13:05 local time on Wednesday after four transmission lines tripped simultaneously, cutting more than 838MW of electricity generation from the grid and affecting the nation's entire population of over 240m people. NISO said it was working to restore power and stabilise the system. Nigeria has long struggled with an unreliable electricity supply, with the national grid suffering two major collapses within four days in January 2026. Preliminary reports indicated that two national transmission lines had tripped, removing 408.9MW of generation from the Delta power complex. The simultaneous failure also affected two of the country major transmission line; the the Okpai-Onitsha transmission lines , cutting power from the Okpai power plant, Niso said in a post on X. The latest disruption adds to the difficulties facing households and businesses, many of which depend on petrol and diesel generators to meet their electricity needs. Chinazo Okafor, who runs a yoghurt and parfait business in Enugu, south-eastern Nigeria, says frequent power cuts have taken a heavy toll on her business. Her products require constant refrigeration, making a reliable electricity supply essential. \"Things have not been easy. Fuel is very expensive. Sometimes, you feel like passing the extra cost on to your customers, but you cannot because you risk losing them,\" she said. With the festive season approaching, she says the pressure is mounting as demand for refrigerated food products increases.",
+              "d_bn": "নাইজেরিয়া দীর্ঘদিন ধরে একটি অবিশ্বস্ত বিদ্যুৎ সরবরাহের সাথে লড়াই করেছে নাইজেরিয়া দেশটির জাতীয় বিদ্যুত গ্রিড ভেঙে পড়ার পর দেশব্যাপী ব্ল্যাকআউটের শিকার হয়েছে, নাইজেরিয়ান ইন্ডিপেন্ডেন্ট সিস্টেম অপারেটর (নিসো) বলেছেন। বুধবার স্থানীয় সময় 13:05 এ বিভ্রাট শুরু হয় যখন চারটি ট্রান্সমিশন লাইন একযোগে ছিটকে যায়, যার ফলে গ্রিড থেকে 838 মেগাওয়াটেরও বেশি বিদ্যুৎ উৎপাদন বন্ধ হয়ে যায় এবং 240 মিলিয়নেরও বেশি লোকের দেশটির সমগ্র জনসংখ্যাকে প্রভাবিত করে। NISO বলেছে যে এটি শক্তি পুনরুদ্ধার এবং সিস্টেমকে স্থিতিশীল করার জন্য কাজ করছে। নাইজেরিয়া দীর্ঘকাল ধরে একটি অবিশ্বস্ত বিদ্যুৎ সরবরাহের সাথে লড়াই করেছে, 2026 সালের জানুয়ারিতে চার দিনের মধ্যে জাতীয় গ্রিড দুটি বড় ধসে পড়েছে। প্রাথমিক প্রতিবেদনে ইঙ্গিত দেওয়া হয়েছে যে দুটি জাতীয় ট্রান্সমিশন লাইন ট্রিপ হয়েছে, ডেল্টা পাওয়ার কমপ্লেক্স থেকে 408.9 মেগাওয়াট উৎপাদন অপসারণ করেছে। একইসঙ্গে ব্যর্থতা দেশের দুটি প্রধান সঞ্চালন লাইনকেও প্রভাবিত করেছে; Okpai-Onitsha ট্রান্সমিশন লাইন, Okpai পাওয়ার প্ল্যান্ট থেকে বিদ্যুত কাটছে, Niso X-এর একটি পোস্টে বলেছে। সাম্প্রতিক বিপর্যয় গৃহস্থালি ও ব্যবসায়িক সমস্যার সম্মুখীন হয়েছে, যার মধ্যে অনেকেই তাদের বিদ্যুতের চাহিদা মেটাতে পেট্রোল এবং ডিজেল জেনারেটরের উপর নির্ভর করে। চিনাজো ওকাফোর, যিনি দক্ষিণ-পূর্ব নাইজেরিয়ার এনুগুতে একটি দই এবং পারফেটের ব্যবসা পরিচালনা করেন, বলেছেন যে ঘন ঘন বিদ্যুৎ বিভ্রাট তার ব্যবসার উপর ব্যাপক ক্ষতি করেছে। তার পণ্যগুলিকে অবিচ্ছিন্ন হিমায়নের প্রয়োজন, একটি নির্ভরযোগ্য বিদ্যুৎ সরবরাহ অপরিহার্য করে তোলে। \"জিনিসগুলি সহজ ছিল না। জ্বালানী খুব ব্যয়বহুল। কখনও কখনও, আপনি আপনার গ্রাহকদের কাছে অতিরিক্ত খরচ দেওয়ার মত অনুভব করেন, কিন্তু আপনি তা করতে পারেন না কারণ আপনি তাদের হারানোর ঝুঁকি নেন,\" তিনি বলেছিলেন। উৎসবের মরসুম ঘনিয়ে আসার সঙ্গে সঙ্গে, তিনি বলেন, ফ্রিজে খাদ্যপণ্যের চাহিদা বেড়ে যাওয়ায় চাপ বাড়ছে।",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T08:13:32Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T08:13:32Z",
+                "what": "Nigeria has long struggled with an unreliable electricity supply Nigeria has been hit by a nationwide blackout after the country's national electricity grid collapsed, the Nigerian Independent System Operator (Niso) says. The outage began at 13:05 local time on Wednesday after four transmission lines tripped simultaneously, cutting more than 838MW of electricity generation from the grid and affecting the nation's entire population of over 240m people. NISO said it was working to restore power and stabilise the system. Nigeria has long struggled with an unreliable electricity supply, with the national grid suffering two major collapses within four days in January 2026. Preliminary reports indicated that two national transmission lines had tripped, removing 408.9MW of generation from the Delta power complex. The simultaneous failure also affected two of the country major transmission line; the the Okpai-Onitsha transmission lines , cutting power from the Okpai power plant, Niso said in a post on X. The latest disruption adds to the difficulties facing households and businesses, many of which depend on petrol and diesel generators to meet their electricity needs. Chinazo Okafor, who runs a yoghurt and parfait business in Enugu, south-eastern Nigeria, says frequent power cuts have taken a heavy toll on her business. Her products require constant refrigeration, making a reliable electricity supply essential. \"Things have not been easy. Fuel is very expensive. Sometimes, you feel like passing the extra cost on to your customers, but you cannot because you risk losing them,\" she said. With the festive season approaching, she says the pressure is mounting as demand for refrigerated food products increases."
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "translated"
+            },
+            {
+              "src": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o?at_medium=RSS&at_campaign=rss",
+              "en": "New Zealand mayor to undergo conflict resolution training after threat to kill journalist",
+              "bn": "সাংবাদিককে হত্যার হুমকির পর নিউজিল্যান্ডের মেয়রকে সংঘাত সমাধানের প্রশিক্ষণ নিতে হবে",
+              "d_en": "Wayne Brown has been the mayor of Auckland since 2022 The mayor of New Zealand's largest city says he will undergo conflict resolution training after threatening to kill a journalist who questioned him about a trip he had made to China. The expletive-laden outburst by Auckland Mayor Wayne Brown was documented by the journalist, Anna Fifield, who wrote on her Substack that she had gone up to him at an event and asked about his recent visit to the city of Guangzhou. After last month's visit, Brown sparked controversy by declaring that \"democracy's had its day\" and lauded China's one-party system. Brown issued an apology to local media on Thursday but told AFP news agency he had been \"doorstopped at a private event\" - a point disputed by Fifield. According to Fifield, she was an invited guest to the event and \"didn't even have a notebook or pen\" when she went up to him. In what she described as a \"provocative introduction\", she said she introduced herself to the mayor as \"the journalist who called you a useful idiot\" - using a Cold War-era label for Westerners who parrot communist narratives. In response, he unleashed a string of expletives at her. \"You call me an idiot? You're an idiot women,\" he said, she wrote. She said when she told him she wanted to talk to him about his trip to China, he invited her to come into his office and threatened to kill her. \"By this stage, I was wearing a significant amount of mayoral spittle,\" she wrote. She wrote on her Substack on Wednesday that Brown had sent her an apology, which she accepted. But Auckland Council has scheduled an extraordinary meeting to \"consider the recent conduct\" of Brown, it said in a statement on Thursday.",
+              "d_bn": "ওয়েইন ব্রাউন 2022 সাল থেকে অকল্যান্ডের মেয়র ছিলেন নিউজিল্যান্ডের বৃহত্তম শহরের মেয়র বলেছেন যে তিনি একজন সাংবাদিককে হত্যার হুমকি দেওয়ার পরে দ্বন্দ্ব সমাধানের প্রশিক্ষণ নেবেন যিনি তাকে চীন ভ্রমণের বিষয়ে প্রশ্ন করেছিলেন। অকল্যান্ডের মেয়র ওয়েন ব্রাউনের বিস্ফোরণ-বোঝাই বিস্ফোরণটি সাংবাদিক, আনা ফিফিল্ড দ্বারা নথিভুক্ত করা হয়েছিল, যিনি তার সাবস্ট্যাকে লিখেছেন যে তিনি একটি অনুষ্ঠানে তাঁর কাছে গিয়েছিলেন এবং গুয়াংজু শহরে তাঁর সাম্প্রতিক সফর সম্পর্কে জিজ্ঞাসা করেছিলেন৷ গত মাসের সফরের পর, ব্রাউন \"গণতন্ত্রের দিন\" ঘোষণা করে বিতর্কের জন্ম দেন এবং চীনের একদলীয় ব্যবস্থার প্রশংসা করেন। ব্রাউন বৃহস্পতিবার স্থানীয় মিডিয়ার কাছে একটি ক্ষমাপ্রার্থনা জারি করেছেন কিন্তু বার্তা সংস্থা এএফপিকে বলেছেন যে তাকে \"একটি ব্যক্তিগত অনুষ্ঠানে ডোরস্টপ করা হয়েছে\" - একটি বিন্দু ফিফিল্ডের দ্বারা বিতর্কিত। ফিফিল্ডের মতে, তিনি ইভেন্টে একজন আমন্ত্রিত অতিথি ছিলেন এবং যখন তিনি তার কাছে গিয়েছিলেন তখন \"এমনকি একটি নোটবুক বা কলমও ছিল না\"। তিনি যাকে \"উস্কানিমূলক ভূমিকা\" হিসাবে বর্ণনা করেছেন তাতে তিনি বলেছিলেন যে তিনি মেয়রের কাছে নিজেকে \"সাংবাদিক যিনি আপনাকে একজন দরকারী বোকা বলেছেন\" হিসাবে পরিচয় করিয়ে দিয়েছেন - পশ্চিমাদের জন্য একটি শীতল যুদ্ধ-যুগের লেবেল ব্যবহার করে যারা কমিউনিস্ট আখ্যানকে তোতাপাখি করে। জবাবে, তিনি তার দিকে একের পর এক শ্লীলতাহানি করেন। \"আপনি আমাকে বোকা বলছেন? আপনি একজন বোকা মহিলা,\" তিনি লিখেছেন, তিনি লিখেছেন। তিনি বলেছিলেন যে যখন তিনি তাকে বলেছিলেন যে তিনি তার সাথে তার চীন ভ্রমণ সম্পর্কে কথা বলতে চান, তখন তিনি তাকে তার অফিসে আসার আমন্ত্রণ জানান এবং তাকে হত্যার হুমকি দেন। \"এই পর্যায়ে, আমি উল্লেখযোগ্য পরিমাণে মেয়রের থুতু পরেছিলাম,\" তিনি লিখেছেন। তিনি বুধবার তার সাবস্ট্যাকে লিখেছিলেন যে ব্রাউন তাকে ক্ষমা চেয়ে পাঠিয়েছিলেন, যা তিনি গ্রহণ করেছিলেন। তবে অকল্যান্ড কাউন্সিল ব্রাউনের \"সাম্প্রতিক আচরণ বিবেচনা করার জন্য\" একটি অসাধারণ সভা নির্ধারণ করেছে, এটি বৃহস্পতিবার এক বিবৃতিতে বলেছে।",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T07:58:48Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T07:58:48Z",
+                "what": "Wayne Brown has been the mayor of Auckland since 2022 The mayor of New Zealand's largest city says he will undergo conflict resolution training after threatening to kill a journalist who questioned him about a trip he had made to China. The expletive-laden outburst by Auckland Mayor Wayne Brown was documented by the journalist, Anna Fifield, who wrote on her Substack that she had gone up to him at an event and asked about his recent visit to the city of Guangzhou. After last month's visit, Brown sparked controversy by declaring that \"democracy's had its day\" and lauded China's one-party system. Brown issued an apology to local media on Thursday but told AFP news agency he had been \"doorstopped at a private event\" - a point disputed by Fifield. According to Fifield, she was an invited guest to the event and \"didn't even have a notebook or pen\" when she went up to him. In what she described as a \"provocative introduction\", she said she introduced herself to the mayor as \"the journalist who called you a useful idiot\" - using a Cold War-era label for Westerners who parrot communist narratives. In response, he unleashed a string of expletives at her. \"You call me an idiot? You're an idiot women,\" he said, she wrote. She said when she told him she wanted to talk to him about his trip to China, he invited her to come into his office and threatened to kill her. \"By this stage, I was wearing a significant amount of mayoral spittle,\" she wrote. She wrote on her Substack on Wednesday that Brown had sent her an apology, which she accepted. But Auckland Council has scheduled an extraordinary meeting to \"consider the recent conduct\" of Brown, it said in a statement on Thursday."
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "translated"
             }
           ]
         },
@@ -98280,6 +99000,42 @@
               "det": {
                 "upd": "2026-12-17T07:52:54Z",
                 "what": "US President Donald Trump has vetoed a bill that would have forced his administration to release more files connected to the late convicted sex offender Jeffrey Epstein. The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter by the president that was read out to the House of Representatives for ten minutes. Trump said the legislation was \"unconstitutional, anti-victim and anti-witness disaster\" and called the Epstein files \"old yesterday's news\". The Epstein Files Transparency Act II would have allowed victims, members of Congress and state prosecutors to sue the justice department over documents they believe were unlawfully withheld or redacted. Watch: Moment Trump's Epstein files veto comes minutes before deadline. Video, 00:01:37 Watch: Moment Trump's Epstein files veto comes minutes before deadline Up Next. BBC explains the Trump-related Epstein files the DOJ is accused of withholding. Video, 00:02:54 BBC explains the Trump-related Epstein files the DOJ is accused of withholding Watch: Why is no-one being prosecuted over the Epstein files? Video, 00:01:14 Watch: Why is no-one being prosecuted over the Epstein files? BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack. Video, 00:01:52 BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack 'We had a great chat': New Harry Potter on meeting Daniel Radcliffe. Video, 00:00:49 'We had a great chat': New Harry Potter on meeting Daniel Radcliffe How does the public feel about a universal fee for the BBC? Video, 00:01:15 How does the public feel about a universal fee for the BBC? What's behind Marvel's Avengers: Doomsday's bad reviews? Video, 00:00:56 What's behind Marvel's Avengers: Doomsday's bad reviews? What d"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "translated"
+            },
+            {
+              "src": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o?at_medium=RSS&at_campaign=rss",
+              "en": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
+              "bn": "G20 বাদ দিয়ে নীরবতার জন্য দক্ষিণ আফ্রিকা নাইজেরিয়া এবং কেনিয়ার সমালোচনা করেছে",
+              "d_en": "President Bola Tinubu was invited to the G20 summit even though Nigeria is not a member South Africa's Foreign Minister Ronald Lamola has criticised Nigeria and Kenya for failing to speak out against his country's exclusion from the G20 summit hosted by the United States earlier this week. US President Donald Trump did not invite South Africa, which is a member of the G20, after accusing the country of failing to protect its white minority, among other issues. Nigeria and Kenya were invited as guest countries, with Presidents Bola Tinubu and William Ruto attending. The BBC has asked both the Nigerian and Kenyan governments for comment. Lamola said Pretoria welcomed their participation but regretted that neither country had raised the issue of South Africa's exclusion during the summit in Miami. \"It would have been very important that the guest countries also raise the issue of the exclusion of South Africa on that platform, particularly from the African continent.\" He said South Africa had consistently championed African representation at international forums, pointing to its G20 presidency, during which it invited Algeria, Ethiopia, Nigeria, Egypt and Kenya to ensure the continent's interests were represented. Relations between the US and South Africa have been strained since Trump returned to office. In 2025, the US president alleged that white farmers in South Africa were victims of genocide, a claim which has been widely discredited. His administration also granted asylum to some white South Africans. Last month, Trump notified Congress of his intention to remove South Africa and Rwanda from the African Growth and Opportunity Act (Agoa) trade programme from 1 January 2027. The programme allows eligible African countries to export thousands of products to the US duty-free.",
+              "d_bn": "প্রেসিডেন্ট বোলা টিনুবুকে G20 সম্মেলনে আমন্ত্রণ জানানো হয়েছিল যদিও নাইজেরিয়া সদস্য নয় দক্ষিণ আফ্রিকার পররাষ্ট্রমন্ত্রী রোনাল্ড লামোলা এই সপ্তাহের শুরুতে মার্কিন যুক্তরাষ্ট্রে আয়োজিত G20 শীর্ষ সম্মেলনে তার দেশের বাদ দেওয়ার বিরুদ্ধে কথা বলতে ব্যর্থ হওয়ার জন্য নাইজেরিয়া এবং কেনিয়ার সমালোচনা করেছেন। মার্কিন প্রেসিডেন্ট ডোনাল্ড ট্রাম্প দক্ষিণ আফ্রিকাকে আমন্ত্রণ জানাননি, যা G20-এর সদস্য, দেশটিকে অন্যান্য ইস্যুগুলির মধ্যে শ্বেতাঙ্গ সংখ্যালঘুদের রক্ষা করতে ব্যর্থ হওয়ার অভিযোগ করার পরে। নাইজেরিয়া এবং কেনিয়াকে অতিথি দেশ হিসাবে আমন্ত্রণ জানানো হয়েছিল, রাষ্ট্রপতি বোলা টিনুবু এবং উইলিয়াম রুটো উপস্থিত ছিলেন। বিবিসি নাইজেরিয়ান এবং কেনিয়ার উভয় সরকারের কাছে মন্তব্য চেয়েছে। লামোলা বলেছিলেন যে প্রিটোরিয়া তাদের অংশগ্রহণকে স্বাগত জানিয়েছে তবে দুঃখ প্রকাশ করেছে যে মিয়ামিতে শীর্ষ সম্মেলনের সময় কোনও দেশই দক্ষিণ আফ্রিকার বাদ দেওয়ার বিষয়টি উত্থাপন করেনি। \"এটি অত্যন্ত গুরুত্বপূর্ণ ছিল যে অতিথি দেশগুলি সেই প্ল্যাটফর্মে দক্ষিণ আফ্রিকাকে বাদ দেওয়ার বিষয়টিও উত্থাপন করত, বিশেষত আফ্রিকা মহাদেশ থেকে।\" তিনি বলেছিলেন যে দক্ষিণ আফ্রিকা আন্তর্জাতিক ফোরামে আফ্রিকান প্রতিনিধিত্বকে ধারাবাহিকভাবে চ্যাম্পিয়ন করেছে, তার G20 সভাপতিত্বের দিকে ইঙ্গিত করে, এই সময় এটি মহাদেশের স্বার্থের প্রতিনিধিত্ব নিশ্চিত করার জন্য আলজেরিয়া, ইথিওপিয়া, নাইজেরিয়া, মিশর এবং কেনিয়াকে আমন্ত্রণ জানিয়েছে। ট্রাম্প ক্ষমতায় ফিরে আসার পর থেকে মার্কিন যুক্তরাষ্ট্র ও দক্ষিণ আফ্রিকার মধ্যে সম্পর্ক উত্তেজনাপূর্ণ। 2025 সালে, মার্কিন রাষ্ট্রপতি অভিযোগ করেছিলেন যে দক্ষিণ আফ্রিকার শ্বেতাঙ্গ কৃষকরা গণহত্যার শিকার হয়েছিল, একটি দাবি যা ব্যাপকভাবে অসম্মানিত হয়েছে। তার প্রশাসন কিছু শ্বেতাঙ্গ দক্ষিণ আফ্রিকানকে আশ্রয় দিয়েছে। গত মাসে, ট্রাম্প 1 জানুয়ারী 2027 থেকে দক্ষিণ আফ্রিকা এবং রুয়ান্ডাকে আফ্রিকান গ্রোথ অ্যান্ড অপরচুনিটি অ্যাক্ট (Agoa) বাণিজ্য প্রোগ্রাম থেকে সরিয়ে দেওয়ার তার অভিপ্রায় সম্পর্কে কংগ্রেসকে অবহিত করেছেন৷ এই প্রোগ্রামটি যোগ্য আফ্রিকান দেশগুলিকে মার্কিন যুক্তরাষ্ট্রে হাজার হাজার পণ্য শুল্কমুক্ত রপ্তানি করতে দেয়৷",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T08:37:35Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T08:37:35Z",
+                "what": "President Bola Tinubu was invited to the G20 summit even though Nigeria is not a member South Africa's Foreign Minister Ronald Lamola has criticised Nigeria and Kenya for failing to speak out against his country's exclusion from the G20 summit hosted by the United States earlier this week. US President Donald Trump did not invite South Africa, which is a member of the G20, after accusing the country of failing to protect its white minority, among other issues. Nigeria and Kenya were invited as guest countries, with Presidents Bola Tinubu and William Ruto attending. The BBC has asked both the Nigerian and Kenyan governments for comment. Lamola said Pretoria welcomed their participation but regretted that neither country had raised the issue of South Africa's exclusion during the summit in Miami. \"It would have been very important that the guest countries also raise the issue of the exclusion of South Africa on that platform, particularly from the African continent.\" He said South Africa had consistently championed African representation at international forums, pointing to its G20 presidency, during which it invited Algeria, Ethiopia, Nigeria, Egypt and Kenya to ensure the continent's interests were represented. Relations between the US and South Africa have been strained since Trump returned to office. In 2025, the US president alleged that white farmers in South Africa were victims of genocide, a claim which has been widely discredited. His administration also granted asylum to some white South Africans. Last month, Trump notified Congress of his intention to remove South Africa and Rwanda from the African Growth and Opportunity Act (Agoa) trade programme from 1 January 2027. The programme allows eligible African countries to export thousands of products to the US duty"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "translated"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/5-police-personnel-injured-attack-awami-league-activists-shariatpur-1635756",
+              "en": "5 police personnel injured in attack by Awami League activists in Shariatpur",
+              "bn": "শরীয়তপুরে আওয়ামী লীগ নেতাকর্মীদের হামলায় ৫ পুলিশ সদস্য আহত হয়েছেন",
+              "d_en": "Five police personnel, including an additional superintendent of police, were injured in an attack allegedly carried out by activists of the banned Awami League at Ganganagar Bazar in Shariatpur Sadar upazila on yesterday evening (16 December). Cocktails were also detonated targeting a parked police vehicle during the incident. The injured police personnel received primary treatment, while the police are preparing to file a case. The injured include Additional Superintendent of Police (Gosairhat Circle) Shamsul Arefin, Sub-Inspector Mahmudul Hasan and Constable Mizanur Rahman. The identities of the other two injured personnel could not be confirmed immediately, Palong Model Police Station Officer-in-Charge Shah Alam said. According to police and local sources, Awami League leaders and activists were preparing to bring out a procession at Ganganagar Bazar on Wednesday evening. Police went to the area after receiving information about the gathering. At one point, cocktails were detonated targeting a parked police vehicle. As police personnel approached the spot after hearing the explosions, several youths attacked them with sticks and other locally available weapons, leaving five police personnel injured. Other members of the police team later left the scene with their injured colleagues. Additional Superintendent of Police Shamsul Arefin said they went to Ganganagar Bazar after receiving information about a gathering of Awami League leaders and activists. \"After cocktails were detonated targeting our parked vehicle, we approached the scene, when several youths attacked us. At least six police personnel, including me, were injured,\" he said. He added that the injured received primary treatment. Additional Superintendent of Police Zakaria Rahman said Awami League leaders and activists were holding a procession with locally made weapons. After receiving information, police went to the scene and asked them to put down their weapons and leave the area. However, they ignored the request, engaged in an argument and eventually attacked the police personnel, he said. \"Legal action is being taken in connection with the incident,\" he added.",
+              "d_bn": "গতকাল (১৬ ডিসেম্বর) সন্ধ্যায় শরীয়তপুর সদর উপজেলার গঙ্গানগর বাজারে নিষিদ্ধ ঘোষিত আওয়ামী লীগের কর্মীদের হামলায় অতিরিক্ত পুলিশ সুপারসহ পাঁচ পুলিশ সদস্য আহত হয়েছেন। ঘটনার সময় পার্ক করা পুলিশের গাড়ি লক্ষ্য করে ককটেল বিস্ফোরণও করা হয়। আহত পুলিশ সদস্যরা প্রাথমিক চিকিৎসা নিচ্ছেন, পুলিশ মামলা দায়েরের প্রস্তুতি নিচ্ছে। আহতদের মধ্যে অতিরিক্ত পুলিশ সুপার (গোসাইরহাট সার্কেল) শামসুল আরেফিন, উপ-পরিদর্শক মাহমুদুল হাসান ও কনস্টেবল মিজানুর রহমান রয়েছেন। পালং মডেল থানার ভারপ্রাপ্ত কর্মকর্তা শাহ আলম জানান, আহত অপর দুই সদস্যের পরিচয় তাৎক্ষণিকভাবে নিশ্চিত হওয়া যায়নি। পুলিশ ও স্থানীয় সূত্রে জানা গেছে, বুধবার সন্ধ্যায় গঙ্গানগর বাজারে আওয়ামী লীগের নেতাকর্মীরা মিছিল বের করার প্রস্তুতি নিচ্ছিলেন। সমাবেশের খবর পেয়ে পুলিশ ঘটনাস্থলে যায়। এক পর্যায়ে পার্ক করা পুলিশের গাড়ি লক্ষ্য করে ককটেল বিস্ফোরণ ঘটানো হয়। বিস্ফোরণের শব্দ শুনে পুলিশ সদস্যরা ঘটনাস্থলে পৌঁছালে বেশ কয়েকজন যুবক লাঠি ও অন্যান্য স্থানীয় অস্ত্র নিয়ে তাদের ওপর হামলা চালায়, এতে পাঁচ পুলিশ সদস্য আহত হয়। পরে পুলিশের অন্য সদস্যরা আহত সহকর্মীদের নিয়ে ঘটনাস্থল ত্যাগ করেন। অতিরিক্ত পুলিশ সুপার শামসুল আরেফিন জানান, আওয়ামী লীগ নেতাকর্মীদের জমায়েতের খবর পেয়ে তারা গঙ্গানগর বাজারে যান। তিনি বলেন, \"আমাদের পার্ক করা গাড়িকে লক্ষ্য করে ককটেল বিস্ফোরণের পর, আমরা ঘটনাস্থলে পৌঁছাই, যখন বেশ কয়েকজন যুবক আমাদের ওপর হামলা চালায়। আমিসহ অন্তত ছয়জন পুলিশ সদস্য আহত হন,\" তিনি বলেন। তিনি আরও জানান, আহতদের প্রাথমিক চিকিৎসা দেওয়া হয়েছে। অতিরিক্ত পুলিশ সুপার জাকারিয়া রহমান বলেন, আওয়ামী লীগের নেতাকর্মীরা দেশীয় অস্ত্র নিয়ে মিছিল করছিলেন। খবর পেয়ে পুলিশ ঘটনাস্থলে গিয়ে অস্ত্র নামিয়ে এলাকা ছেড়ে চলে যেতে বলে। যাইহোক, তারা অনুরোধ উপেক্ষা করে, তর্কে জড়িয়ে পড়ে এবং অবশেষে পুলিশ কর্মীদের উপর হামলা করে, তিনি বলেছিলেন। এ ঘটনায় আইনগত ব্যবস্থা নেওয়া হচ্ছে বলেও জানান তিনি।",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T08:30:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T08:30:00Z",
+                "what": "Five police personnel, including an additional superintendent of police, were injured in an attack allegedly carried out by activists of the banned Awami League at Ganganagar Bazar in Shariatpur Sadar upazila on yesterday evening (16 December). Cocktails were also detonated targeting a parked police vehicle during the incident. The injured police personnel received primary treatment, while the police are preparing to file a case. The injured include Additional Superintendent of Police (Gosairhat Circle) Shamsul Arefin, Sub-Inspector Mahmudul Hasan and Constable Mizanur Rahman. The identities of the other two injured personnel could not be confirmed immediately, Palong Model Police Station Officer-in-Charge Shah Alam said. According to police and local sources, Awami League leaders and activists were preparing to bring out a procession at Ganganagar Bazar on Wednesday evening. Police went to the area after receiving information about the gathering. At one point, cocktails were detonated targeting a parked police vehicle. As police personnel approached the spot after hearing the explosions, several youths attacked them with sticks and other locally available weapons, leaving five police personnel injured. Other members of the police team later left the scene with their injured colleagues. Additional Superintendent of Police Shamsul Arefin said they went to Ganganagar Bazar after receiving information about a gathering of Awami League leaders and activists. \"After cocktails were detonated targeting our parked vehicle, we approached the scene, when several youths attacked us. At least six police personnel, including me, were injured,\" he said. He added that the injured received primary treatment. Additional Superintendent of Police Zakaria Rahman said Awami League leaders a"
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "translated"
@@ -104853,7 +105609,7 @@
   "digest": [
     {
       "date": "2026-12-17",
-      "updatedAt": "2026-12-17T08:12:54Z",
+      "updatedAt": "2026-12-17T08:43:10Z",
       "topics": [
         {
           "cat": "intl",
@@ -108373,6 +109129,204 @@
           "url": "https://www.jagonews24.com/national/news/1191134",
           "date": "2026-12-17",
           "publishedAt": "2026-12-17T08:12:25Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "intl",
+          "title_en": "Original Bangla headline: ঢাবির শামসুন নাহার হলের নতুন প্রাধ্যক্ষ অধ্যাপক নুসরাত ফাতেমা",
+          "title_bn": "ঢাবির শামসুন নাহার হলের নতুন প্রাধ্যক্ষ অধ্যাপক নুসরাত ফাতেমা",
+          "sum_bn": "ঢাকা বিশ্ববিদ্যালয়ের (ঢাবি) শামসুন নাহার হলের নতুন প্রাধ্যক্ষ হিসেবে নিয়োগ পেয়েছেন ইসলামের ইতিহাস ও সংস্কৃতি বিভাগের অধ্যাপক ড. নুসরাত ফাতেমা...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/campus/news/1191146",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T08:41:02Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "intl",
+          "title_en": "Original Bangla headline: স্বরাষ্ট্রমন্ত্রীর সঙ্গে জাতিসংঘের বিদায়ী আবাসিক সমন্বয়কের সাক্ষাৎ",
+          "title_bn": "স্বরাষ্ট্রমন্ত্রীর সঙ্গে জাতিসংঘের বিদায়ী আবাসিক সমন্বয়কের সাক্ষাৎ",
+          "sum_bn": "স্বরাষ্ট্রমন্ত্রী সালাহউদ্দিন আহমদের সঙ্গে সৌজন্য সাক্ষাৎ করেছেন বাংলাদেশে জাতিসংঘের বিদায়ী আবাসিক সমন্বয়ক ক্যারল ফ্লোর-স্মেরেজনিয়াক...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1191145",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T08:40:47Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: দ্বিতীয়বার মা হওয়ার পর ধামাকা নিয়ে ফিরছেন বুবলী",
+          "title_bn": "দ্বিতীয়বার মা হওয়ার পর ধামাকা নিয়ে ফিরছেন বুবলী",
+          "sum_bn": "দ্বিতীয়বার মা হওয়ার পর অভিনয় থেকে বিরতি নিয়েছিলেন ঢালিউডের চিত্রনায়িকা শবনম বুবলী। কয়েক মাস ধরে নতুন কোনো শুটিংয়ে দেখা যায়নি তাকে। এ সময়....",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/entertainment/news/1191144",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T08:38:16Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "pol",
+          "title_en": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
+          "title_bn": "",
+          "sum_bn": "",
+          "src": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T08:37:35Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "sport",
+          "title_en": "Original Bangla headline: ২০৩০ বিশ্বকাপে ৬৪ দলের নয়, ৪৮ দলেই থাকছে ফিফা",
+          "title_bn": "২০৩০ বিশ্বকাপে ৬৪ দলের নয়, ৪৮ দলেই থাকছে ফিফা",
+          "sum_bn": "২০৩০ সালের ফুটবল বিশ্বকাপ ৬৪ দলের করার প্রস্তাব নাকচ করে দিয়েছে ফিফা। আগামী আসরেও ৪৮ দল নিয়েই বিশ্বকাপ আয়োজনের সিদ্ধান্ত চূড়ান্ত করেছে বিশ্ব ফুটবলের নিয়ন্ত্রক সংস্থা। বৃহস্পতিবার কাতারের...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/sports/football/1191143",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T08:37:34Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "eco",
+          "title_en": "Original Bangla headline: ব্যাংকের ভেতর থেকে নিরাপত্তাকর্মীর মরদেহ উদ্ধার",
+          "title_bn": "ব্যাংকের ভেতর থেকে নিরাপত্তাকর্মীর মরদেহ উদ্ধার",
+          "sum_bn": "ময়মনসিংহের ভালুকা উপজেলায় ডাচ্‌-বাংলা ব্যাংকের মাস্টারবাড়ি শাখার ভেতর থেকে নূরুল ইসলাম (৫০) নামে এক নিরাপত্তাকর্মীর মরদেহ উদ্ধার করেছে পুলিশ...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1191142",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T08:31:21Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: রাশিয়ার পক্ষ নিচ্ছেন ট্রাম্প, অভিযোগ জেলেনস্কির",
+          "title_bn": "রাশিয়ার পক্ষ নিচ্ছেন ট্রাম্প, অভিযোগ জেলেনস্কির",
+          "sum_bn": "যুক্তরাষ্ট্রের প্রেসিডেন্ট ডোনাল্ড ট্রাম্পের বিরুদ্ধে রাশিয়ার পক্ষ নেওয়ার অভিযোগ তুলেছেন ইউক্রেনের প্রেসিডেন্ট ভলোদিমির জেলেনস্কি...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/international/news/1191141",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T08:30:55Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "pol",
+          "title_en": "5 police personnel injured in attack by Awami League activists in Shariatpur",
+          "title_bn": "",
+          "sum_bn": "",
+          "src": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/5-police-personnel-injured-attack-awami-league-activists-shariatpur-1635756",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T08:30:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "intl",
+          "title_en": "Original Bangla headline: বন্ধুকে হত্যার পর মরদেহের সঙ্গে একই ফ্ল্যাটে তিনদিন অবস্থান",
+          "title_bn": "বন্ধুকে হত্যার পর মরদেহের সঙ্গে একই ফ্ল্যাটে তিনদিন অবস্থান",
+          "sum_bn": "রাজধানীর মোহাম্মদপুরের ভাড়া বাসায় জাহাঙ্গীরনগর বিশ্ববিদ্যালয়ের শিক্ষার্থী আব্দুল্লাহ আল এহতাশিম হক পিয়াসকে (২৮) হত্যার ঘটনায় তার বন্ধু রুমমেট সাজ্জাদ হোসেনকে...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1191139",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T08:26:55Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "eco",
+          "title_en": "Snapshot of Bangladesh&#039;s Q1 FY27 budgetary spending and earnings",
+          "title_bn": "",
+          "sum_bn": "",
+          "src": "The Business Standard",
+          "url": "https://www.tbsnews.net/infograph/numbers/snapshot-bangladeshs-q1-fy27-budgetary-spending-and-earnings-1635751",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T08:25:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: অটোরিকশা ছিনতাই করতে চালককে হত্যা",
+          "title_bn": "অটোরিকশা ছিনতাই করতে চালককে হত্যা",
+          "sum_bn": "গাজীপুরে ভাড়া বাসায় থেকে অটোরিকশা চালাতেন বাঁধন শেখ (২৬)। বৃহস্পতিবার (১৭ ডিসেম্বর) সকালে কালীগঞ্জ উপজেলার নাগরী ইউনিয়নের নলছাটা...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1191137",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T08:18:28Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "intl",
+          "title_en": "Original Bangla headline: সূত্রাপুরের বাসায় ঝুলছিল বিশ্ববিদ্যালয় ছাত্রীর মরদেহ",
+          "title_bn": "সূত্রাপুরের বাসায় ঝুলছিল বিশ্ববিদ্যালয় ছাত্রীর মরদেহ",
+          "sum_bn": "রাজধানীর সূত্রাপুরের ডালপট্টি এলাকার একটি বাসা থেকে চন্দ্রা রানী দাস (২২) নামের এক তরুণীর ঝুলন্ত মরদেহ উদ্ধার করা হয়েছে। তিনি রাজধানীর ড্যাফোডিল ইন্টারন্যাশনাল ইউনিভার্সিটির শিক্ষার্থী বলে জানা গেছে...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1191136",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T08:13:36Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "intl",
+          "title_en": "Nigeria hit by nationwide blackout after power grid collapse",
+          "title_bn": "",
+          "sum_bn": "",
+          "src": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T08:13:32Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: তোমায় ডাকে দূরের পানে—ফিলিপাইন ভ্রমণ: শেষ পর্ব",
+          "title_bn": "তোমায় ডাকে দূরের পানে—ফিলিপাইন ভ্রমণ: শেষ পর্ব",
+          "sum_bn": "ফিলিপাইনের এল নিডোতে সমুদ্রসফর শেষে সেবু শহরে ভ্রমণকারীদের আকর্ষণীয় অভিজ্ঞতা ও খাবারের বিশেষত্ব নিয়ে বর্ণনা করা হয়েছে ব্লার্ব: নাগরিক সংবাদে জীবনের গল্প, নানা আয়োজনের খবর, ভিডিও, ছবি ও লেখা পাঠাতে পারবেন পাঠকেরা। ই-মেইল: ns@prothomalo.com",
+          "src": "Prothom Alo",
+          "url": "https://nagorik.prothomalo.com/travel/b6atnenbcm",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T08:12:19Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: বিদেশে বসে থাকা হ্যান্ডলারের কাছে সরাসরি সম্প্রচার করা হয়েছিল গুলির ঘটনা",
+          "title_bn": "বিদেশে বসে থাকা হ্যান্ডলারের কাছে সরাসরি সম্প্রচার করা হয়েছিল গুলির ঘটনা",
+          "sum_bn": "মুম্বাইয়ে একতা কাপুরের প্রযোজনা সংস্থা বালাজি টেলিফিল্মসের অফিসের বাইরে গুলি চালানোর ঘটনায় নতুন তথ্য সামনে এসেছে।",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/entertainment/bollywood/h0c7t3ekkt",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T08:06:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "env",
+          "title_en": "Tamim confident India will play in Dhaka Asia Cup in June",
+          "title_bn": "",
+          "sum_bn": "",
+          "src": "The Business Standard",
+          "url": "https://www.tbsnews.net/sports/cricket/tamim-confident-india-will-play-dhaka-asia-cup-june-1635746",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T08:05:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: সেন্ট মার্টিনে নেই ফায়ার স্টেশন, আগুন লাগলে হোটেল-রিসোর্টের কী হবে",
+          "title_bn": "সেন্ট মার্টিনে নেই ফায়ার স্টেশন, আগুন লাগলে হোটেল-রিসোর্টের কী হবে",
+          "sum_bn": "সেন্ট মার্টিনে নেই ফায়ার স্টেশন, আগুন লাগলে হোটেল-রিসোর্টের কী হবে",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/bangladesh/district/775yozvvzu",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T08:03:09Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "intl",
+          "title_en": "New Zealand mayor to undergo conflict resolution training after threat to kill journalist",
+          "title_bn": "",
+          "sum_bn": "",
+          "src": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T07:58:48Z",
           "feed": "rss"
         }
       ],
@@ -136389,7 +137343,7 @@
     ]
   },
   "collectorStatus": {
-    "checkedAt": "2026-12-17T08:13:21Z",
+    "checkedAt": "2026-12-17T08:43:46Z",
     "intervalMinutes": 15,
     "status": "warning",
     "feeds": [
@@ -136410,19 +137364,19 @@
         "source": "The Business Standard",
         "status": "ok",
         "items": 20,
-        "seconds": 0.0
+        "seconds": 0.1
       },
       {
         "source": "Prothom Alo",
         "status": "ok",
-        "items": 60,
+        "items": 55,
         "seconds": 0.1
       },
       {
         "source": "Jago News 24",
         "status": "ok",
         "items": 80,
-        "seconds": 1.8
+        "seconds": 0.6
       },
       {
         "source": "New Age",
@@ -136434,14 +137388,14 @@
       {
         "source": "BBC World",
         "status": "ok",
-        "items": 30,
-        "seconds": 0.3
+        "items": 33,
+        "seconds": 0.1
       },
       {
         "source": "UN News",
         "status": "ok",
         "items": 21,
-        "seconds": 0.2
+        "seconds": 0.1
       }
     ],
     "feedSuccess": 6,
@@ -136450,7 +137404,7 @@
       "source": "Teletalk official live jobs list",
       "status": "ok",
       "activeJobs": 43,
-      "checkedAt": "2026-12-17T08:13:21Z"
+      "checkedAt": "2026-12-17T08:43:46Z"
     },
     "privateJobs": {
       "status": "error",
@@ -136460,7 +137414,7 @@
       "checkedAt": "2026-12-17"
     },
     "privateJobsChanged": false,
-    "newRssStories": 1,
+    "newRssStories": 18,
     "existingStoriesEnriched": 0,
     "archiveHeadlinesAdded": 0,
     "jobsChanged": false,
