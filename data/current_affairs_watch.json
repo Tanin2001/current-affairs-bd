@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-17T11:33:42+06:00",
+  "checkedAt": "2026-12-17T12:29:54+06:00",
   "status": "warning",
   "feedSuccess": 7,
   "feedTotal": 8,
-  "newItems": 15,
-  "translatedTitles": 7,
+  "newItems": 14,
+  "translatedTitles": 0,
   "feeds": [
     {
       "source": "The Daily Star",
@@ -46,7 +46,7 @@
     {
       "source": "UN News",
       "status": "ok",
-      "items": 0
+      "items": 10
     }
   ],
   "items": [
@@ -86,6 +86,19 @@
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/analysis/historys-warning-how-not-save-democracy-1635551",
       "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-23016f0d006095f9",
+      "category": "bd",
+      "date": "2026-12-17",
+      "title": "পুরোনো ঋণ কর্মসূচি বাদ, নতুন ঋণের আলোচনা করতে জানুয়ারিতে আসছে আইএমএফ মিশন",
+      "title_bn": "",
+      "summary": "",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/business/economics/uqj7dypchn",
+      "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
     },
@@ -155,6 +168,45 @@
       "recordType": "publisher-headline"
     },
     {
+      "id": "watch-0aa2da4d41129e6c",
+      "category": "bd",
+      "date": "2026-12-17",
+      "title": "বিজয়ের আবহে মালয়েশিয়ায় বাংলাদেশ হাইকমিশন",
+      "title_bn": "",
+      "summary": "যথাযোগ্য মর্যাদা, গভীর শ্রদ্ধা ও উৎসবমুখর পরিবেশে মালয়েশিয়ায় বাংলাদেশ হাইকমিশনে মহান বিজয় দিবস উদযাপিত হয়েছে। জাতীয় পতাকা উত্তোলন, রাষ্ট্রীয় বাণী পাঠ, মুক্তিযুদ্ধভিত্তিক...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/probash/news/1191098",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-a3923df9dc7aa3f5",
+      "category": "bd",
+      "date": "2026-12-17",
+      "title": "কয়েকজনের দুর্নীতিতে বিচার বিভাগ আস্থার সংকটে পড়ুক, তা চাই না",
+      "title_bn": "",
+      "summary": "হাতেগোনা কয়েকজন দুর্নীতিবাজ কর্মকর্তার কারণে পুরো বিচার বিভাগ জনআস্থার সংকটে পড়ুক, তা কাম্য নয় বলে মন্তব্য করেছেন আইন, বিচার ও সংসদ বিষয়কমন্ত্রী মো. আসাদুজ্জামান...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/national/news/1191092",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-0547f9d42ae6464d",
+      "category": "bd",
+      "date": "2026-12-17",
+      "title": "কার্যালয় নিয়ন্ত্রণ নেওয়ার অভিযোগ হল সংসদ নেতাদের, ছাত্রদল বলছে ‘আড্ডা’",
+      "title_bn": "",
+      "summary": "ঢাকা বিশ্ববিদ্যালয় (ঢাবি) কেন্দ্রীয় ছাত্র সংসদ (ডাকসু) ও হল সংসদের মেয়াদ শেষ হওয়ার পর সলিমুল্লাহ মুসলিম (এসএম) হল সংসদ কার্যালয়ের ব্যবহার ও নিয়ন্ত্রণ নিয়ে পাল্টাপাল্টি বক্তব্য দিয়েছেন হল শাখা ছাত্রদলের নেতাকর্মী ও সদ্য সাবেক হল সংসদের নেতারা...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/campus/news/1191087",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
       "id": "watch-02e18041bb2e561f",
       "category": "bd",
       "date": "2026-12-17",
@@ -207,6 +259,32 @@
       "recordType": "publisher-headline"
     },
     {
+      "id": "watch-e6a43f039dc092de",
+      "category": "intl",
+      "date": "2026-12-16",
+      "title": "Security Council LIVE: How do we make peace last?",
+      "title_bn": "",
+      "summary": "Wars appear to be escalating in every region of the world, affecting millions as efforts continue to establish lasting peace agreements. The UN Security Council under the gavel of Liberia – which knows all too well the horror of unchecked war – is holding an open debate Tuesday to discuss how best to make peace last.&nbsp;",
+      "source": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169013",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-044a6c8decaae3ec",
+      "category": "intl",
+      "date": "2026-12-16",
+      "title": "Bhutan certified malaria-free by WHO",
+      "title_bn": "",
+      "summary": "Bhutan has been certified malaria-free by the World Health Organization (WHO), which on Wednesday hailed the country&#039;s decades-long commitment to tackling the potentially deadly disease.",
+      "source": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169011",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
       "id": "watch-f1f82a8a2f796cfa",
       "category": "intl",
       "date": "2026-12-16",
@@ -241,6 +319,110 @@
       "summary": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-fb7a80f0f79d54a3",
+      "category": "intl",
+      "date": "2026-12-15",
+      "title": "Be ‘clear-eyed’ about AI risks, embrace opportunities: General Assembly President",
+      "title_bn": "",
+      "summary": "Artificial intelligence (AI) has immense potential to accelerate development, but growing inequalities in access and mounting safety concerns threaten to undermine its benefits, the UN General Assembly heard on Tuesday.",
+      "source": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169009",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-78e4c841f965c6b6",
+      "category": "intl",
+      "date": "2026-12-15",
+      "title": "Cuba facing its ‘most difficult year’ in decades",
+      "title_bn": "",
+      "summary": "Health, water and food needs across Cuba have grown dramatically since US sanctions were tightened in January, in what may be the most difficult year in the country’s recent history, the UN’s top official there told journalists on Tuesday.",
+      "source": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169010",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-b7578e2583969d7e",
+      "category": "intl",
+      "date": "2026-12-15",
+      "title": "Security Council LIVE: Young peacebuilders need a seat at the table, funding and protection",
+      "title_bn": "",
+      "summary": "Eleven years after the Security Council first recognised that young people have a vital part to play in building lasting peace, ambassadors are meeting in New York Tuesday to take stock. There has been real progress, but young peacebuilders still too often lack influence, funding and protection – and the space to speak out is shrinking.",
+      "source": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169008",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-0707ddef85d89692",
+      "category": "intl",
+      "date": "2026-12-15",
+      "title": "Security Council LIVE: ‘Libya must not become an arena for external conflict’",
+      "title_bn": "",
+      "summary": "Libya’s long-stalled path to elections opened up in August, when rival blocs signed a UN-brokered deal for presidential and parliamentary polls under a unified government within two years. The country’s de facto upper house of parliament – The High Council of State – initially rejected it, but ambassadors heard Tuesday in New York that more than half its members have now signed on. Meanwhile insecurity, smuggling and soaring prices are fuelling public anger.",
+      "source": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169006",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-17e16517abd10283",
+      "category": "intl",
+      "date": "2026-12-15",
+      "title": "AI is outpacing the rules, UN chief warns as global internet forum opens in Nairobi",
+      "title_bn": "",
+      "summary": "The people who build or govern the internet and those whose lives continue to be shaped by it have gathered in the Kenyan capital this week to help forge a resilient global digital future amid the promise and threat of artificial intelligence (AI).",
+      "source": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169005",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-4def2f91291350fe",
+      "category": "intl",
+      "date": "2026-12-14",
+      "title": "Syria finds two more suspected chemical bombs, watchdog tells Security Council",
+      "title_bn": "",
+      "summary": "Syrian authorities have found two more large chemical bombs of the type used in the deadly 2017 sarin attack on Khan Shaykhun, the head of the global chemical weapons watchdog told the UN Security Council on Monday, hailing the work as “successful multilateralism in action”.",
+      "source": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169002",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-5b5545fe096fa420",
+      "category": "intl",
+      "date": "2026-12-14",
+      "title": "‘Imperfect, yes. But indispensable’: Guterres reflects on a decade leading the UN",
+      "title_bn": "",
+      "summary": "As he prepares to step down after a decade at the helm of the United Nations, Secretary-General António Guterres addressed the General Assembly on Monday, reflecting on his work, the state of the world and the future of the Organization.",
+      "source": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169000",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-07dbce725ba1b5b3",
+      "category": "intl",
+      "date": "2026-12-14",
+      "title": "Serbia: UN official calls for investigation after deadly blast",
+      "title_bn": "",
+      "summary": "Senior United Nations officials have expressed solidarity with Serbia in the wake of the deadly blast at a military explosives factory near the capital, Belgrade, this past weekend, offering emergency assistance and calling for a prompt investigation.",
+      "source": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168995",
       "language": "en",
       "verified": false,
       "recordType": "publisher-headline"

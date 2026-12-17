@@ -1,30 +1,30 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T05:34:45Z",
+  "updatedAt": "2026-12-17T06:32:01Z",
   "note": "Historical archives use up to 30 linked newspaper clippings per month from the Bangladesh Parliament Library e-Clipping service for 2025 and 2026; these are selected linked headlines, not full-text newspaper reproductions. Curated exam-focused Current Affairs are maintained separately in data/current_affairs.json, with Bangladesh and International categories and related MCQs in Quiz Center. The live RSS/Teletalk collector runs on an approximate 15-minute GitHub Actions schedule.",
   "editions": [
     {
       "date": "2026-12-17",
       "source": "live-feed",
-      "updatedAt": "2026-12-17T05:33:46Z",
+      "updatedAt": "2026-12-17T06:29:59Z",
       "title_en": "Daily Current Affairs — 2026-12-17",
       "title_bn": "দৈনিক কারেন্ট অ্যাফেয়ার্স — 2026-12-17",
       "top": [
         {
-          "en": "Original Bangla headline: ২২৬ কোটি টাকা ঋণ, নিলামে উঠতে পারে অনন্ত জলিলের কোম্পানি",
-          "bn": "২২৬ কোটি টাকা ঋণ, নিলামে উঠতে পারে অনন্ত জলিলের কোম্পানি"
+          "en": "Original Bangla headline: চাঁদপুর সরকারি কলেজের শিক্ষা সফরের বাস দুর্ঘটনায় চালক নিহত, আহত ২০",
+          "bn": "চাঁদপুর সরকারি কলেজের শিক্ষা সফরের বাস দুর্ঘটনায় চালক নিহত, আহত ২০"
         },
         {
-          "en": "Original Bangla headline: শতবর্ষী বিরল এক রেকর্ডে ভাগ বসালেন রোনালদো",
-          "bn": "শতবর্ষী বিরল এক রেকর্ডে ভাগ বসালেন রোনালদো"
+          "en": "Original Bangla headline: নিয়ন্ত্রণ হারিয়ে বিদ্যুতের খুঁটিতে বাসের ধাক্কা, সুপারভাইজার নিহত",
+          "bn": "নিয়ন্ত্রণ হারিয়ে বিদ্যুতের খুঁটিতে বাসের ধাক্কা, সুপারভাইজার নিহত"
         },
         {
-          "en": "Original Bangla headline: বিএসএফের নিপীড়নের অভিযোগ, সীমান্ত পেরিয়ে দেশে ফিরলেন সাতজন",
-          "bn": "বিএসএফের নিপীড়নের অভিযোগ, সীমান্ত পেরিয়ে দেশে ফিরলেন সাতজন"
+          "en": "Original Bangla headline: বিজয়ের আবহে মালয়েশিয়ায় বাংলাদেশ হাইকমিশন",
+          "bn": "বিজয়ের আবহে মালয়েশিয়ায় বাংলাদেশ হাইকমিশন"
         },
         {
-          "en": "Original Bangla headline: বিশ্ববাজারে শক্তিশালী অবস্থানে ডলার, চাপে ইউরো-পাউন্ড",
-          "bn": "বিশ্ববাজারে শক্তিশালী অবস্থানে ডলার, চাপে ইউরো-পাউন্ড"
+          "en": "Original Bangla headline: ব্র্যাকনেটে নিয়োগ, ২২ বছর হলেই আবেদন",
+          "bn": "ব্র্যাকনেটে নিয়োগ, ২২ বছর হলেই আবেদন"
         }
       ],
       "sections": [
@@ -686,6 +686,96 @@
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "translated"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/worldbiz/usa/200m-nvidia-chips-found-stolen-trucks-california-1635646",
+              "en": "$200m of Nvidia chips found in stolen trucks in California",
+              "bn": "",
+              "d_en": "Police in California said on Tuesday that they had recovered more than $200 million (€187 million) worth of stolen Nvidia computer chips after stopping two trucks in Ontario, east of Los Angeles, earlier this month. The valuable haul was recovered following a freeway chase on 9 December, during which one truck driver tried to escape before being arrested. After teaming up with specialist colleagues from the Inland Empire Cargo Theft Task Force, officers said they found a second stolen trailer and arrested a second suspect. Officials also said officers had prevented the theft of a third load of Nvidia chips, but provided no further details. \"The recovered cargo consisted of Nvidia chips with an estimated total retail value exceeding $200 million,\" police said on Tuesday on social media. Authorities have not said what type of chips were stolen. Prices vary widely and can reach hundreds of thousands of dollars for a single chip. \"The investigation remains ongoing as detectives work to identify additional individuals who may have been involved,\" the police statement added. Nathan Weiske of the Fontana Police Department said investigators believed \"a sophisticated criminal syndicate\" was behind the heist. The two suspects, aged 25 and 36, both pleaded not guilty to charges of felony grand theft, as well as taking, damaging and destroying property worth more than $3 million. Both men are being held on bail. This is not the first time authorities have investigated the theft of Nvidia cargo in California. In August, a shipment of Nvidia computer hardware worth $11.4 million disappeared after leaving Oakland, near San Francisco. The cargo was reportedly on its way to Fort Worth, Texas, but authorities lost track of it in San Bernardino County, near Los Angeles — the same area where this month's latest heist was uncovered. \"We are working closely with our law enforcement partners to determine whether the cases may be connected,\" Oakland police said in a statement to the Associated Press.",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T06:15:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T06:15:00Z",
+                "what": "Police in California said on Tuesday that they had recovered more than $200 million (€187 million) worth of stolen Nvidia computer chips after stopping two trucks in Ontario, east of Los Angeles, earlier this month. The valuable haul was recovered following a freeway chase on 9 December, during which one truck driver tried to escape before being arrested. After teaming up with specialist colleagues from the Inland Empire Cargo Theft Task Force, officers said they found a second stolen trailer and arrested a second suspect. Officials also said officers had prevented the theft of a third load of Nvidia chips, but provided no further details. \"The recovered cargo consisted of Nvidia chips with an estimated total retail value exceeding $200 million,\" police said on Tuesday on social media. Authorities have not said what type of chips were stolen. Prices vary widely and can reach hundreds of thousands of dollars for a single chip. \"The investigation remains ongoing as detectives work to identify additional individuals who may have been involved,\" the police statement added. Nathan Weiske of the Fontana Police Department said investigators believed \"a sophisticated criminal syndicate\" was behind the heist. The two suspects, aged 25 and 36, both pleaded not guilty to charges of felony grand theft, as well as taking, damaging and destroying property worth more than $3 million. Both men are being held on bail. This is not the first time authorities have investigated the theft of Nvidia cargo in California. In August, a shipment of Nvidia computer hardware worth $11.4 million disappeared after leaving Oakland, near San Francisco. The cargo was reportedly on its way to Fort Worth, Texas, but authorities lost track of it in San Bernardino County, near Los Angeles — the same area wh"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/world/new-antibiotic-found-canadian-soil-targets-bacteria-cause-tuberculosis-1635626",
+              "en": "New antibiotic found in Canadian soil targets bacteria that cause tuberculosis",
+              "bn": "",
+              "d_en": "Soil from a farmer's field in the Canadian province of Saskatchewan has yielded a new type of antibiotic that targets the bacteria responsible for tuberculosis and other serious infectious diseases, researchers say. In test-tube experiments, the drug, dubbed saskemycin, was exceptionally potent against Mycobacterium tuberculosis and related bacteria, offering a promising starting point in the development of more effective tuberculosis treatments, according to a report published on Wednesday in Nature. The researchers next plan to assess its efficacy in animal testing. Saskemycin, a natural product made by bacteria from the Streptomyces genus, eliminates M. tuberculosis with surgical precision, the researchers said. Study leader Gerard Wright of McMaster University in Hamilton, Ontario, called it \"the most potent antibiotic that we've ever isolated in my lab\". Like other antibiotics, saskemycin interferes with the bacteria's ability to manufacture proteins essential for growth and survival. But it does so at a site on the bacteria's protein-building machinery not targeted by any currently available medicines. Saskemycin's shape is similar to that of a cobra or tadpole, with a 'head' comprising four sugars and a long 'tail' made of an unusual mix of lipids and other chemical compounds, according to a commentary in Nature. \"We've never seen anything that looks like this before,\" Wright said. When they tweaked the chemical structure of the oddly shaped molecule, the antibiotic became effective in test-tube experiments against several other bacterial species that are resistant to many current medicines, such as Staphylococcus aureus , the researchers also found. Tuberculosis primarily attacks the lungs but can spread to other organs. A World Health Organization report published in November estimates that 10.6 million people developed TB and 1.13 million died from it in 2025, keeping it the world's leading cause of death from a single infectious agent. Because work on the new antibiotic focuses primarily on the bacteria that cause tuberculosis, pharmaceutical companies have been largely uninterested in funding it, Wright said. \"The people who get TB are the poorest on the planet, so tackling the problem is left mostly to non-governmental organisations like the TB Alliance,\" he said. \"We plan to seek support from some of these once we show efficacy in an animal model of infection.\"",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T05:45:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T05:45:00Z",
+                "what": "Soil from a farmer's field in the Canadian province of Saskatchewan has yielded a new type of antibiotic that targets the bacteria responsible for tuberculosis and other serious infectious diseases, researchers say. In test-tube experiments, the drug, dubbed saskemycin, was exceptionally potent against Mycobacterium tuberculosis and related bacteria, offering a promising starting point in the development of more effective tuberculosis treatments, according to a report published on Wednesday in Nature. The researchers next plan to assess its efficacy in animal testing. Saskemycin, a natural product made by bacteria from the Streptomyces genus, eliminates M. tuberculosis with surgical precision, the researchers said. Study leader Gerard Wright of McMaster University in Hamilton, Ontario, called it \"the most potent antibiotic that we've ever isolated in my lab\". Like other antibiotics, saskemycin interferes with the bacteria's ability to manufacture proteins essential for growth and survival. But it does so at a site on the bacteria's protein-building machinery not targeted by any currently available medicines. Saskemycin's shape is similar to that of a cobra or tadpole, with a 'head' comprising four sugars and a long 'tail' made of an unusual mix of lipids and other chemical compounds, according to a commentary in Nature. \"We've never seen anything that looks like this before,\" Wright said. When they tweaked the chemical structure of the oddly shaped molecule, the antibiotic became effective in test-tube experiments against several other bacterial species that are resistant to many current medicines, such as Staphylococcus aureus , the researchers also found. Tuberculosis primarily attacks the lungs but can spread to other organs. A World Health Organization report publis"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/rangamati-celebrates-liberation-day-today-1635616",
+              "en": "Rangamati celebrates Liberation Day today",
+              "bn": "",
+              "d_en": "Rangamati is observing its Liberation Day today (17 December), commemorating the district's final liberation from enemy occupation on 17 December 1971, a day after the country's historic Victory Day. Although Pakistani occupation forces left Rangamati on 16 December 1971, their collaborators, the Mizo tribal militia, remained in the area, delaying its complete liberation by another day. On this day, the national flag of independent Bangladesh was hoisted in Rangamati, marking the final victory over the remaining enemy forces in the Chittagong Hill Tracts. The flag was raised in front of the then-old court building, which now houses the headquarters of the Chittagong Hill Tracts Development Board. Freedom fighter Colonel (Retd.) Manish Dewan, commander of the Bangladesh Liberation Force (BLF), hoisted the national flag. Following the outbreak of the Liberation War in March 1971, Pakistani occupation forces captured Rangamati, Ramgarh and Bandarban, which were then part of the undivided Chittagong Hill Tracts, in May that year. In the final phase of the nine-month-long Liberation War, the Bangladesh Air Force launched an aerial attack on Pakistani military positions in Barkal of Rangamati on 14 December, using two combat aircraft. Speaking to BSS, Iqbal Hossain Chowdhury, district commander of the freedom fighters in Rangamati, said the Allied forces and the Mukti Bahini launched an offensive against Pakistani troops in Barkal on 15 December. Unable to withstand the joint forces' offensive, Pakistani troops retreated, paving the way for the Allied forces and freedom fighters to advance and secure the area. Although Pakistani forces surrendered at the Racecourse Ground in Dhaka on 16 December, the presence of the Mizo tribal militia, which had collaborated with the occupation forces, prevented Rangamati from being completely liberated on the same day. Freedom fighter Mahabub Alam told BSS that the Mizo militia eventually fled Rangamati after failing to withstand the resistance of the Mukti Bahini. Thus, on 17 December 1971, Rangamati was finally freed from all enemy forces, and the national flag was hoisted, ushering in a new chapter in the district's history. Following the hoisting of the flag, thousands of jubilant people took to the streets to celebrate their long-awaited freedom.",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T05:40:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T05:40:00Z",
+                "what": "Rangamati is observing its Liberation Day today (17 December), commemorating the district's final liberation from enemy occupation on 17 December 1971, a day after the country's historic Victory Day. Although Pakistani occupation forces left Rangamati on 16 December 1971, their collaborators, the Mizo tribal militia, remained in the area, delaying its complete liberation by another day. On this day, the national flag of independent Bangladesh was hoisted in Rangamati, marking the final victory over the remaining enemy forces in the Chittagong Hill Tracts. The flag was raised in front of the then-old court building, which now houses the headquarters of the Chittagong Hill Tracts Development Board. Freedom fighter Colonel (Retd.) Manish Dewan, commander of the Bangladesh Liberation Force (BLF), hoisted the national flag. Following the outbreak of the Liberation War in March 1971, Pakistani occupation forces captured Rangamati, Ramgarh and Bandarban, which were then part of the undivided Chittagong Hill Tracts, in May that year. In the final phase of the nine-month-long Liberation War, the Bangladesh Air Force launched an aerial attack on Pakistani military positions in Barkal of Rangamati on 14 December, using two combat aircraft. Speaking to BSS, Iqbal Hossain Chowdhury, district commander of the freedom fighters in Rangamati, said the Allied forces and the Mukti Bahini launched an offensive against Pakistani troops in Barkal on 15 December. Unable to withstand the joint forces' offensive, Pakistani troops retreated, paving the way for the Allied forces and freedom fighters to advance and secure the area. Although Pakistani forces surrendered at the Racecourse Ground in Dhaka on 16 December, the presence of the Mizo tribal militia, which had collaborated with the occupat"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/world/south-asia/global-confectionery-cola-giants-rally-against-indias-near-school-food-curbs",
+              "en": "Global confectionery, cola giants rally against India&#039;s near-school food curbs",
+              "bn": "",
+              "d_en": "A lobby group representing global confectionery brands such as Cadbury and Mentos has told India that banning the sale of sugary and fatty foods to children within 50 metres of schools would be unconstitutional, according to a letter reviewed by Reuters. It is the first major industry protest against the proposal. A separate confidential letter from a group representing PepsiCo and Coca-Cola, both of which consider India a key growth market, has also opposed the proposal, saying it would be ineffective and hurt sales. India has been considering a ban on the sale of high-fat, sugar and salt (HFSS) foods near all its 1.5 million schools as it seeks to control rising rates of childhood obesity. The move coincides with an intensifying food safety drive this year, which has included raids on restaurants such as Domino's over hygiene violations and action against companies such as Diageo over product labelling. While the proposed federal law aims to prevent shops near schools from selling and advertising HFSS products to schoolchildren, the western state of Maharashtra, home to Mumbai, has adopted a stricter approach. It has already banned shops within 50 metres (55 yards) of schools from selling such products, and officials have ordered dozens of outlets to close, Reuters has reported. A trade group representing Cadbury-maker Mondelez, Mentos and Alpenliebe-maker Perfetti Van Melle, and Snickers-maker Mars Wrigley launched a strong private protest against the proposed ban in October, arguing that it could breach the constitution, which guarantees the right to trade. \"The Constitution of India guarantees the right to ... carry on any occupation, trade, or business. A sweeping, spatial ban on selling legally approved, safe, packaged food items is an 'unreasonable restriction' that fails the test of proportionality,\" the Indian Confectionery Manufacturers Association wrote in a confidential letter reviewed by Reuters. The proposal \"discriminates\" against formal, tax-paying retailers while encouraging informal street hawkers, who can easily evade perimeter rules by moving around, it added. US-based Mondelez and Mars, and European confectionery giant Perfetti Van Melle, did not respond to Reuters' queries. The Indian confectionery lobby group also did not respond. There is no fixed timeline for implementing the proposal, as India is still considering the thresholds that would define what qualifies as sugary or fatty food. The plan was open for public consultation until October. The Food Safety and Standards Authority of India did not respond to queries. The schools proposal is also seen as posing a challenge for companies such as PepsiCo, Coca-Cola, Unilever and Mondelez, whose trade groups have already failed to prevent the introduction of stricter food warning labels on packaged food and drinks. India's confectionery market was worth $4.8 billion last year, according to Ken Research, with demand rising steadily in the country of 1.4 billion people.",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T05:40:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T05:40:00Z",
+                "what": "A lobby group representing global confectionery brands such as Cadbury and Mentos has told India that banning the sale of sugary and fatty foods to children within 50 metres of schools would be unconstitutional, according to a letter reviewed by Reuters. It is the first major industry protest against the proposal. A separate confidential letter from a group representing PepsiCo and Coca-Cola, both of which consider India a key growth market, has also opposed the proposal, saying it would be ineffective and hurt sales. India has been considering a ban on the sale of high-fat, sugar and salt (HFSS) foods near all its 1.5 million schools as it seeks to control rising rates of childhood obesity. The move coincides with an intensifying food safety drive this year, which has included raids on restaurants such as Domino's over hygiene violations and action against companies such as Diageo over product labelling. While the proposed federal law aims to prevent shops near schools from selling and advertising HFSS products to schoolchildren, the western state of Maharashtra, home to Mumbai, has adopted a stricter approach. It has already banned shops within 50 metres (55 yards) of schools from selling such products, and officials have ordered dozens of outlets to close, Reuters has reported. A trade group representing Cadbury-maker Mondelez, Mentos and Alpenliebe-maker Perfetti Van Melle, and Snickers-maker Mars Wrigley launched a strong private protest against the proposed ban in October, arguing that it could breach the constitution, which guarantees the right to trade. \"The Constitution of India guarantees the right to ... carry on any occupation, trade, or business. A sweeping, spatial ban on selling legally approved, safe, packaged food items is an 'unreasonable restriction' "
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/105-artworks-legendary-artists-display-shilpakala-academy-1635596",
+              "en": "105 artworks by legendary artists on display at Shilpakala Academy",
+              "bn": "",
+              "d_en": "A month-long fine arts exhibition featuring 105 paintings and sculptures by renowned Bangladeshi artists, including Shilpacharya Zainul Abedin, SM Sultan, Kamrul Hassan, Shafiuuddin Ahmed, Mohammad Kibria and Aminul Islam, began today (17 December). The exhibition, showcasing artworks collected by Bangladesh Shilpakala Academy over the past 52 years, was inaugurated by Cultural Affairs Secretary Yasmin Begum at Gallery-2 of the National Art Gallery this afternoon, marking the Great Victory Day. Organised by the academy's Department of Fine Arts, the exhibition features paintings and sculptures by internationally acclaimed artists who made significant contributions to the history of modern and contemporary art in Bangladesh. Works by Kaiyum Chowdhury, Rashid Choudhury and Murtaja Baseer, among many other distinguished artists, are also on display. Poet, lyricist and novelist Md Latiful Islam Shibli, Director General of Bangladesh Shilpakala Academy, attended the inaugural ceremony. In his inaugural remarks, Director General Md Latiful Islam Shibli said the academy had organised the rare and distinctive fine arts exhibition on the occasion of the Great Victory Day. He said that although such exhibitions attracted widespread public interest and large crowds in other countries, Bangladesh had yet to reach a similar level in the practice of art and culture. He said the exhibition would highlight the historical continuity, aesthetic diversity and creative evolution of Bangladesh's art, making it a significant addition to efforts to understand the country's artistic heritage and contemporary art practices. Among the distinguished guests were Ekushey Padak-winning artist Monirul Islam, SM Sultan Award-winning artist and Prof Abdus Shakur Shah, Director of the academy's Department of Fine Arts Abdul Halim Chanchal, and Director of the Cultural Branding, Festival and Production Department Daniel Afzalur Rahman. Speakers at the event said the exhibition would showcase the richness, heritage, evolution and multidimensional diversity of fine arts in Bangladesh. It would also offer young audiences and art enthusiasts an opportunity to view the works of the country's renowned artists up close. The exhibition will remain open to visitors until January 16, 2027. It can be visited from 11 am to 8 pm from Sunday to Thursday and from 3 pm to 8 pm on Friday and Saturday. The exhibition at Gallery-2 of the National Art Gallery is open to all. Shilpakala Academy / Shilpacharya Zainul Abedin / SM Sultan / GM Kamrul Hassan / Shafiuuddin Ahmed / Mohammad Kibria",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T05:25:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T05:25:00Z",
+                "what": "A month-long fine arts exhibition featuring 105 paintings and sculptures by renowned Bangladeshi artists, including Shilpacharya Zainul Abedin, SM Sultan, Kamrul Hassan, Shafiuuddin Ahmed, Mohammad Kibria and Aminul Islam, began today (17 December). The exhibition, showcasing artworks collected by Bangladesh Shilpakala Academy over the past 52 years, was inaugurated by Cultural Affairs Secretary Yasmin Begum at Gallery-2 of the National Art Gallery this afternoon, marking the Great Victory Day. Organised by the academy's Department of Fine Arts, the exhibition features paintings and sculptures by internationally acclaimed artists who made significant contributions to the history of modern and contemporary art in Bangladesh. Works by Kaiyum Chowdhury, Rashid Choudhury and Murtaja Baseer, among many other distinguished artists, are also on display. Poet, lyricist and novelist Md Latiful Islam Shibli, Director General of Bangladesh Shilpakala Academy, attended the inaugural ceremony. In his inaugural remarks, Director General Md Latiful Islam Shibli said the academy had organised the rare and distinctive fine arts exhibition on the occasion of the Great Victory Day. He said that although such exhibitions attracted widespread public interest and large crowds in other countries, Bangladesh had yet to reach a similar level in the practice of art and culture. He said the exhibition would highlight the historical continuity, aesthetic diversity and creative evolution of Bangladesh's art, making it a significant addition to efforts to understand the country's artistic heritage and contemporary art practices. Among the distinguished guests were Ekushey Padak-winning artist Monirul Islam, SM Sultan Award-winning artist and Prof Abdus Shakur Shah, Director of the academy's Departme"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             }
           ]
         },
@@ -999,6 +1089,24 @@
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "translated"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/all-must-work-together-build-prosperous-developed-bangladesh-labour-minister-1635651",
+              "en": "All must work together to build prosperous, developed Bangladesh: Labour Minister",
+              "bn": "",
+              "d_en": "Labour and Employment Minister Ariful Haque Choudhury today (17 December) called upon all to work together, drawing inspiration from the spirit of the Great Liberation War to build a prosperous, developed and beautiful Bangladesh. He said Bangladesh still had immense untapped potential even 55 years after independence, adding that the government had taken various initiatives to realise that potential through collective efforts. The minister made the remarks while addressing a cultural programme and prize-giving ceremony organised at the Sylhet District Shilpakala Academy today to mark the Great Victory Day. Speaking as the chief guest, Ariful said the government had identified the country's development prospects and existing challenges after assuming office and had taken initiatives to address them. He emphasised the importance of coordinated efforts involving government and private sector institutions, as well as people from all walks of life, to achieve the country's development goals. On the occasion, the minister paid deep tribute to Shaheed President Ziaur Rahman and all the martyrs who made the supreme sacrifice during the Liberation War. He also wished good health and longevity for the surviving freedom fighters. Sylhet Deputy Commissioner Abdullah Al Mamun presided over the programme. Divisional Commissioner Md. Mashiur Rahman, Sylhet Range Deputy Inspector General Md. Jahangir Hossain and Superintendent of Police Dr Chowdhury Md. Jaber Sadek, among others, addressed the programme. Labour and Employment Minister Ariful Haque Choudhury / Sylhet District Shilpakala Academy While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T05:40:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T05:40:00Z",
+                "what": "Labour and Employment Minister Ariful Haque Choudhury today (17 December) called upon all to work together, drawing inspiration from the spirit of the Great Liberation War to build a prosperous, developed and beautiful Bangladesh. He said Bangladesh still had immense untapped potential even 55 years after independence, adding that the government had taken various initiatives to realise that potential through collective efforts. The minister made the remarks while addressing a cultural programme and prize-giving ceremony organised at the Sylhet District Shilpakala Academy today to mark the Great Victory Day. Speaking as the chief guest, Ariful said the government had identified the country's development prospects and existing challenges after assuming office and had taken initiatives to address them. He emphasised the importance of coordinated efforts involving government and private sector institutions, as well as people from all walks of life, to achieve the country's development goals. On the occasion, the minister paid deep tribute to Shaheed President Ziaur Rahman and all the martyrs who made the supreme sacrifice during the Liberation War. He also wished good health and longevity for the surviving freedom fighters. Sylhet Deputy Commissioner Abdullah Al Mamun presided over the programme. Divisional Commissioner Md. Mashiur Rahman, Sylhet Range Deputy Inspector General Md. Jahangir Hossain and Superintendent of Police Dr Chowdhury Md. Jaber Sadek, among others, addressed the programme. Labour and Employment Minister Ariful Haque Choudhury / Sylhet District Shilpakala Academy While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             }
           ]
         },
@@ -1120,6 +1228,18 @@
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "translated"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/jago-jobs/news/1191097",
+              "en": "Original Bangla headline: ব্র্যাকনেটে নিয়োগ, ২২ বছর হলেই আবেদন",
+              "bn": "ব্র্যাকনেটে নিয়োগ, ২২ বছর হলেই আবেদন",
+              "d_en": "Original Bengali-source description: তথ্যপ্রযুক্তি ভিত্তিক প্রতিষ্ঠান ব্র্যাকনেট লিমিটেড ‘এক্সিকিউটিভ’ পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ করেছে। এরই মধ্যে আবেদন শুরু হয়েছে, চলবে ১৩ জানুয়ারি পর্যন্ত...",
+              "d_bn": "তথ্যপ্রযুক্তি ভিত্তিক প্রতিষ্ঠান ব্র্যাকনেট লিমিটেড ‘এক্সিকিউটিভ’ পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ করেছে। এরই মধ্যে আবেদন শুরু হয়েছে, চলবে ১৩ জানুয়ারি পর্যন্ত...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:18:40Z",
+              "date": "2026-12-17"
             }
           ]
         },
@@ -2759,6 +2879,258 @@
               "language": "bn",
               "publishedAt": "2026-12-17T05:17:09Z",
               "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191101",
+              "en": "Original Bangla headline: চাঁদপুর সরকারি কলেজের শিক্ষা সফরের বাস দুর্ঘটনায় চালক নিহত, আহত ২০",
+              "bn": "চাঁদপুর সরকারি কলেজের শিক্ষা সফরের বাস দুর্ঘটনায় চালক নিহত, আহত ২০",
+              "d_en": "Original Bengali-source description: ফেনীর চাঁদপুর সরকারি কলেজের শিক্ষা সফরের বাস দুর্ঘটনার কবলে পড়ে চালক ফিরোজ ঘটনাস্থলেই নিহত হয়েছেন। এ ঘটনায় কলেজের শিক্ষক ও শিক্ষার্থীসহ অন্তত ২০ জন গুরুতর আহত হয়েছেন...",
+              "d_bn": "ফেনীর চাঁদপুর সরকারি কলেজের শিক্ষা সফরের বাস দুর্ঘটনার কবলে পড়ে চালক ফিরোজ ঘটনাস্থলেই নিহত হয়েছেন। এ ঘটনায় কলেজের শিক্ষক ও শিক্ষার্থীসহ অন্তত ২০ জন গুরুতর আহত হয়েছেন...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:28:13Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191099",
+              "en": "Original Bangla headline: নিয়ন্ত্রণ হারিয়ে বিদ্যুতের খুঁটিতে বাসের ধাক্কা, সুপারভাইজার নিহত",
+              "bn": "নিয়ন্ত্রণ হারিয়ে বিদ্যুতের খুঁটিতে বাসের ধাক্কা, সুপারভাইজার নিহত",
+              "d_en": "Original Bengali-source description: ফেনীতে যাত্রীবাহী বাস নিয়ন্ত্রণ হারিয়ে রাস্তার পাশে বিদ্যুতের খুঁটিতে ধাক্কা খেয়েছে। এতে বাসের সুপারভাইজার নিহত ও কয়েকজন যাত্রী আহত হয়েছেন...",
+              "d_bn": "ফেনীতে যাত্রীবাহী বাস নিয়ন্ত্রণ হারিয়ে রাস্তার পাশে বিদ্যুতের খুঁটিতে ধাক্কা খেয়েছে। এতে বাসের সুপারভাইজার নিহত ও কয়েকজন যাত্রী আহত হয়েছেন...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:24:21Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/probash/news/1191098",
+              "en": "Original Bangla headline: বিজয়ের আবহে মালয়েশিয়ায় বাংলাদেশ হাইকমিশন",
+              "bn": "বিজয়ের আবহে মালয়েশিয়ায় বাংলাদেশ হাইকমিশন",
+              "d_en": "Original Bengali-source description: যথাযোগ্য মর্যাদা, গভীর শ্রদ্ধা ও উৎসবমুখর পরিবেশে মালয়েশিয়ায় বাংলাদেশ হাইকমিশনে মহান বিজয় দিবস উদযাপিত হয়েছে। জাতীয় পতাকা উত্তোলন, রাষ্ট্রীয় বাণী পাঠ, মুক্তিযুদ্ধভিত্তিক...",
+              "d_bn": "যথাযোগ্য মর্যাদা, গভীর শ্রদ্ধা ও উৎসবমুখর পরিবেশে মালয়েশিয়ায় বাংলাদেশ হাইকমিশনে মহান বিজয় দিবস উদযাপিত হয়েছে। জাতীয় পতাকা উত্তোলন, রাষ্ট্রীয় বাণী পাঠ, মুক্তিযুদ্ধভিত্তিক...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:22:38Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/economy/news/1191094",
+              "en": "Original Bangla headline: ট্রেড ইউনিয়ন নেতা ও শ্রমিকদের মুক্তি চায় আন্তর্জাতিক পোশাক সংগঠন",
+              "bn": "ট্রেড ইউনিয়ন নেতা ও শ্রমিকদের মুক্তি চায় আন্তর্জাতিক পোশাক সংগঠন",
+              "d_en": "Original Bengali-source description: বাংলাদেশে গ্রেফতার দুই ট্রেড ইউনিয়ন নেতাসহ কয়েকশ শ্রমিকের অবিলম্বে মুক্তি ও তাদের বিরুদ্ধে আনা অভিযোগ প্রত্যাহারের আহ্বান জানিয়েছে যুক্তরাষ্ট্রভিত্তিক...",
+              "d_bn": "বাংলাদেশে গ্রেফতার দুই ট্রেড ইউনিয়ন নেতাসহ কয়েকশ শ্রমিকের অবিলম্বে মুক্তি ও তাদের বিরুদ্ধে আনা অভিযোগ প্রত্যাহারের আহ্বান জানিয়েছে যুক্তরাষ্ট্রভিত্তিক...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:12:03Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/capital/z1967mixyx",
+              "en": "Original Bangla headline: মোহাম্মদপুরে আটকে রেখে চাঁদা আদায়ের অভিযোগে ছাত্রদল নেতাসহ গ্রেপ্তার ৪",
+              "bn": "মোহাম্মদপুরে আটকে রেখে চাঁদা আদায়ের অভিযোগে ছাত্রদল নেতাসহ গ্রেপ্তার ৪",
+              "d_en": "Original Bengali-source description: ২১৯ নম্বর কক্ষে আটকে রেখে তাঁদের মারধর করা হয়। তাঁদের কাছ থেকে অন্তত ১২ লাখ টাকা আদায় করা হয়। এ ছাড়া প্রাইভেট কার, মোটরসাইকেল ও ল্যাপটপ নিয়ে নেওয়া হয়।",
+              "d_bn": "২১৯ নম্বর কক্ষে আটকে রেখে তাঁদের মারধর করা হয়। তাঁদের কাছ থেকে অন্তত ১২ লাখ টাকা আদায় করা হয়। এ ছাড়া প্রাইভেট কার, মোটরসাইকেল ও ল্যাপটপ নিয়ে নেওয়া হয়।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:11:45Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/lifestyle/7ocq4758s9",
+              "en": "Original Bangla headline: কাউকে অহংকারী বা অলস ভাবার আগে যে বিষয়গুলো ভেবে দেখবেন",
+              "bn": "কাউকে অহংকারী বা অলস ভাবার আগে যে বিষয়গুলো ভেবে দেখবেন",
+              "d_en": "Original Bengali-source description: কাউকে অহংকারী বা অলস ভাবার আগে যে বিষয়গুলো ভেবে দেখবেন",
+              "d_bn": "কাউকে অহংকারী বা অলস ভাবার আগে যে বিষয়গুলো ভেবে দেখবেন",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:09:14Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191093",
+              "en": "Original Bangla headline: মিরসরাইয়ে জেঁকে বসেছে শীত, তাপমাত্রা ১০ ডিগ্রি",
+              "bn": "মিরসরাইয়ে জেঁকে বসেছে শীত, তাপমাত্রা ১০ ডিগ্রি",
+              "d_en": "Original Bengali-source description: চট্টগ্রামের মিরসরাইয়ে জেঁকে বসেছে শীত। বৃহস্পতিবার (১৭ ডিসেম্বর) ভোরে মৌসুমের সর্বনিম্ন তাপমাত্রা ১০ ডিগ্রি সেলসিয়াস রেকর্ড করা হয়েছে...",
+              "d_bn": "চট্টগ্রামের মিরসরাইয়ে জেঁকে বসেছে শীত। বৃহস্পতিবার (১৭ ডিসেম্বর) ভোরে মৌসুমের সর্বনিম্ন তাপমাত্রা ১০ ডিগ্রি সেলসিয়াস রেকর্ড করা হয়েছে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:07:49Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/sports/cricket/15-kotti-rupite-raajsthaane-baanlaadeshi-pesaar-naahid",
+              "en": "Original Bangla headline: ১৫ কোটি রুপিতে রাজস্থানে বাংলাদেশি পেসার নাহিদ",
+              "bn": "১৫ কোটি রুপিতে রাজস্থানে বাংলাদেশি পেসার নাহিদ",
+              "d_en": "Original Bengali-source description: ১৫ কোটি রুপিতে রাজস্থানে বাংলাদেশি পেসার নাহিদ",
+              "d_bn": "১৫ কোটি রুপিতে রাজস্থানে বাংলাদেশি পেসার নাহিদ",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:07:25Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1191092",
+              "en": "Original Bangla headline: কয়েকজনের দুর্নীতিতে বিচার বিভাগ আস্থার সংকটে পড়ুক, তা চাই না",
+              "bn": "কয়েকজনের দুর্নীতিতে বিচার বিভাগ আস্থার সংকটে পড়ুক, তা চাই না",
+              "d_en": "Original Bengali-source description: হাতেগোনা কয়েকজন দুর্নীতিবাজ কর্মকর্তার কারণে পুরো বিচার বিভাগ জনআস্থার সংকটে পড়ুক, তা কাম্য নয় বলে মন্তব্য করেছেন আইন, বিচার ও সংসদ বিষয়কমন্ত্রী মো. আসাদুজ্জামান...",
+              "d_bn": "হাতেগোনা কয়েকজন দুর্নীতিবাজ কর্মকর্তার কারণে পুরো বিচার বিভাগ জনআস্থার সংকটে পড়ুক, তা কাম্য নয় বলে মন্তব্য করেছেন আইন, বিচার ও সংসদ বিষয়কমন্ত্রী মো. আসাদুজ্জামান...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:06:57Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/entertainment/news/1191090",
+              "en": "Original Bangla headline: আনন্দে কাঁদলেন বীর মুক্তিযোদ্ধা রাজিয়া খাতুন",
+              "bn": "আনন্দে কাঁদলেন বীর মুক্তিযোদ্ধা রাজিয়া খাতুন",
+              "d_en": "Original Bengali-source description: রাজিয়া খাতুন। বীর মুক্তিযোদ্ধা। জন্ম তার ময়মনসিংহে। একাত্তরে পাকিস্তানি বাহিনীর হাত থেকে পালিয়ে সম্মুখসমরে অংশ নেন তিনি। এ ছাড়া মুক্তিযোদ্ধাদের.....",
+              "d_bn": "রাজিয়া খাতুন। বীর মুক্তিযোদ্ধা। জন্ম তার ময়মনসিংহে। একাত্তরে পাকিস্তানি বাহিনীর হাত থেকে পালিয়ে সম্মুখসমরে অংশ নেন তিনি। এ ছাড়া মুক্তিযোদ্ধাদের.....",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:06:20Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/international/news/1191088",
+              "en": "Original Bangla headline: এপস্টেইন সংক্রান্ত নথি প্রকাশের বিলে ট্রাম্পের ভেটো",
+              "bn": "এপস্টেইন সংক্রান্ত নথি প্রকাশের বিলে ট্রাম্পের ভেটো",
+              "d_en": "Original Bengali-source description: যৌন অপরাধে দণ্ডিত জেফরি এপস্টেইন সংক্রান্ত আরও নথি প্রকাশে বিচার বিভাগকে বাধ্য করার একটি বিলে ভেটো দিয়েছেন যুক্তরাষ্ট্রের প্রেসিডেন্ট ডোনাল্ড ট্রাম্প...",
+              "d_bn": "যৌন অপরাধে দণ্ডিত জেফরি এপস্টেইন সংক্রান্ত আরও নথি প্রকাশে বিচার বিভাগকে বাধ্য করার একটি বিলে ভেটো দিয়েছেন যুক্তরাষ্ট্রের প্রেসিডেন্ট ডোনাল্ড ট্রাম্প...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:05:14Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/campus/news/1191087",
+              "en": "Original Bangla headline: কার্যালয় নিয়ন্ত্রণ নেওয়ার অভিযোগ হল সংসদ নেতাদের, ছাত্রদল বলছে ‘আড্ডা’",
+              "bn": "কার্যালয় নিয়ন্ত্রণ নেওয়ার অভিযোগ হল সংসদ নেতাদের, ছাত্রদল বলছে ‘আড্ডা’",
+              "d_en": "Original Bengali-source description: ঢাকা বিশ্ববিদ্যালয় (ঢাবি) কেন্দ্রীয় ছাত্র সংসদ (ডাকসু) ও হল সংসদের মেয়াদ শেষ হওয়ার পর সলিমুল্লাহ মুসলিম (এসএম) হল সংসদ কার্যালয়ের ব্যবহার ও নিয়ন্ত্রণ নিয়ে পাল্টাপাল্টি বক্তব্য দিয়েছেন হল শাখা ছাত্রদলের নেতাকর্মী ও সদ্য সাবেক হল সংসদের নেতারা...",
+              "d_bn": "ঢাকা বিশ্ববিদ্যালয় (ঢাবি) কেন্দ্রীয় ছাত্র সংসদ (ডাকসু) ও হল সংসদের মেয়াদ শেষ হওয়ার পর সলিমুল্লাহ মুসলিম (এসএম) হল সংসদ কার্যালয়ের ব্যবহার ও নিয়ন্ত্রণ নিয়ে পাল্টাপাল্টি বক্তব্য দিয়েছেন হল শাখা ছাত্রদলের নেতাকর্মী ও সদ্য সাবেক হল সংসদের নেতারা...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:04:15Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/entertainment/song/qsvqlagh7q",
+              "en": "Original Bangla headline: মঞ্চে জেমস, সামনে জনসমুদ্র",
+              "bn": "মঞ্চে জেমস, সামনে জনসমুদ্র",
+              "d_en": "Original Bengali-source description: মঞ্চে জেমস, সামনে জনসমুদ্র",
+              "d_bn": "মঞ্চে জেমস, সামনে জনসমুদ্র",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:00:00Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/sports/football/1191086",
+              "en": "Original Bangla headline: ইন্টারকন্টিনেন্টাল কাপে আবারও চ্যাম্পিয়ন পিএসজি",
+              "bn": "ইন্টারকন্টিনেন্টাল কাপে আবারও চ্যাম্পিয়ন পিএসজি",
+              "d_en": "Original Bengali-source description: ইন্টারকন্টিনেন্টাল কাপে আবারও চ্যাম্পিয়ন পিএসজি",
+              "d_bn": "ইন্টারকন্টিনেন্টাল কাপে আবারও চ্যাম্পিয়ন পিএসজি",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T05:59:39Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191085",
+              "en": "Original Bangla headline: সংবর্ধনা অনুষ্ঠানে মুক্তিযোদ্ধাদের ইউএনও’র পায়ের কাছে বসানোর অভিযোগ",
+              "bn": "সংবর্ধনা অনুষ্ঠানে মুক্তিযোদ্ধাদের ইউএনও’র পায়ের কাছে বসানোর অভিযোগ",
+              "d_en": "Original Bengali-source description: সংবর্ধনা অনুষ্ঠানে মুক্তিযোদ্ধাদের ইউএনও’র পায়ের কাছে বসানোর অভিযোগ",
+              "d_bn": "সংবর্ধনা অনুষ্ঠানে মুক্তিযোদ্ধাদের ইউএনও’র পায়ের কাছে বসানোর অভিযোগ",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T05:52:35Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/district/llk38eqln2",
+              "en": "Original Bangla headline: বন্ধুর মৃত্যুতে শোক জানিয়ে ফেসবুকে পোস্ট, সাত ঘণ্টা পর মারা গেলেন তিনিও",
+              "bn": "বন্ধুর মৃত্যুতে শোক জানিয়ে ফেসবুকে পোস্ট, সাত ঘণ্টা পর মারা গেলেন তিনিও",
+              "d_en": "Original Bengali-source description: বন্ধুর মৃত্যুর খবর নিজের ফেসবুক আইডিতে পোস্ট করে শোক প্রকাশ করেছিলেন সাদ্দাম বিন আজিজ। সাত ঘণ্টা পর মোটরসাইকেল দুর্ঘটনায় তাঁরও মৃত্যু হয়েছে।",
+              "d_bn": "বন্ধুর মৃত্যুর খবর নিজের ফেসবুক আইডিতে পোস্ট করে শোক প্রকাশ করেছিলেন সাদ্দাম বিন আজিজ। সাত ঘণ্টা পর মোটরসাইকেল দুর্ঘটনায় তাঁরও মৃত্যু হয়েছে।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T05:51:38Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/business/economics/uqj7dypchn",
+              "en": "Original Bangla headline: পুরোনো ঋণ কর্মসূচি বাদ, নতুন ঋণের আলোচনা করতে জানুয়ারিতে আসছে আইএমএফ মিশন",
+              "bn": "পুরোনো ঋণ কর্মসূচি বাদ, নতুন ঋণের আলোচনা করতে জানুয়ারিতে আসছে আইএমএফ মিশন",
+              "d_en": "Original Bengali-source description: পুরোনো ঋণ কর্মসূচি বাদ, নতুন ঋণের আলোচনা করতে জানুয়ারিতে আসছে আইএমএফ মিশন",
+              "d_bn": "পুরোনো ঋণ কর্মসূচি বাদ, নতুন ঋণের আলোচনা করতে জানুয়ারিতে আসছে আইএমএফ মিশন",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T05:46:03Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1191083",
+              "en": "Original Bangla headline: ৯ জেলার ওপর দিয়ে বয়ে যাচ্ছে মৃদু শৈত্যপ্রবাহ",
+              "bn": "৯ জেলার ওপর দিয়ে বয়ে যাচ্ছে মৃদু শৈত্যপ্রবাহ",
+              "d_en": "Original Bengali-source description: ৯ জেলার ওপর দিয়ে বয়ে যাচ্ছে মৃদু শৈত্যপ্রবাহ",
+              "d_bn": "৯ জেলার ওপর দিয়ে বয়ে যাচ্ছে মৃদু শৈত্যপ্রবাহ",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T05:37:32Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/environment/89vxdnk98j",
+              "en": "Original Bangla headline: আজ ৯ জেলায় শৈত্যপ্রবাহ, এমন থাকবে কয় দিন",
+              "bn": "আজ ৯ জেলায় শৈত্যপ্রবাহ, এমন থাকবে কয় দিন",
+              "d_en": "Original Bengali-source description: আজ দেশের সর্বনিম্ন তাপমাত্রা রেকর্ড করা হয়েছে পঞ্চগড়ের তেঁতুলিয়ায়, ৮ ডিগ্রি সেলসিয়াস। গতকাল এখানেই দেশের সর্বনিম্ন তাপমাত্রা রেকর্ড করা হয়েছিল ৭ দশমিক ২ ডিগ্রি সেলসিয়াস।",
+              "d_bn": "আজ দেশের সর্বনিম্ন তাপমাত্রা রেকর্ড করা হয়েছে পঞ্চগড়ের তেঁতুলিয়ায়, ৮ ডিগ্রি সেলসিয়াস। গতকাল এখানেই দেশের সর্বনিম্ন তাপমাত্রা রেকর্ড করা হয়েছিল ৭ দশমিক ২ ডিগ্রি সেলসিয়াস।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T05:34:34Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/world/asia/oqxi6vw0zu",
+              "en": "Original Bangla headline: ফিলিপাইনের প্রেসিডেন্টকে হত্যার হুমকির পর দুতার্তের মেয়ে ভাইস প্রেসিডেন্ট সারা অভিশংসনের মুখে",
+              "bn": "ফিলিপাইনের প্রেসিডেন্টকে হত্যার হুমকির পর দুতার্তের মেয়ে ভাইস প্রেসিডেন্ট সারা অভিশংসনের মুখে",
+              "d_en": "Original Bengali-source description: সারা দুতার্তে দেশটির সাবেক প্রেসিডেন্ট রদ্রিগো দুতার্তের মেয়ে। নিজের পদ ধরে রাখতে হলে সারাকে অন্তত সাতজন সিনেটরের সমর্থন পেতে হবে।",
+              "d_bn": "সারা দুতার্তে দেশটির সাবেক প্রেসিডেন্ট রদ্রিগো দুতার্তের মেয়ে। নিজের পদ ধরে রাখতে হলে সারাকে অন্তত সাতজন সিনেটরের সমর্থন পেতে হবে।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T05:31:02Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/photo/bangladesh/mqb4j3v6i3",
+              "en": "Original Bangla headline: পাহাড়ের নির্মল শৈশব",
+              "bn": "পাহাড়ের নির্মল শৈশব",
+              "d_en": "Original Bengali-source description: পাহাড়ের নির্মল শৈশব",
+              "d_bn": "পাহাড়ের নির্মল শৈশব",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T04:53:24Z",
+              "date": "2026-12-17"
             }
           ]
         },
@@ -2916,6 +3288,24 @@
               "language": "bn",
               "publishedAt": "2026-12-17T05:28:09Z",
               "date": "2026-12-17"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/world/israel-approves-advancement-new-settlement-plans-occupied-west-bank-1635591",
+              "en": "Israel approves the advancement of new settlement plans in occupied West Bank",
+              "bn": "",
+              "d_en": "Israel's Higher Planning Council approved the advancement of plans for 3,104 housing units in the occupied West Bank on Wednesday, ‌according to settlements watchdog Peace Now, in a move likely to spark global ire at Israel's new government. U.N. bodies, Palestinians and most countries view the settlements as illegal under international conventions - a stance ⁠disputed by Israel - and a primary obstacle to peace. Some 500,000 settlers live in the West Bank, home to 3 million Palestinians. Former Israeli Prime Minister Benjamin Netanyahu's government oversaw historic settlement construction that his former far-right Finance Minister Bezalel Smotrich said was aimed at burying the idea of Palestinian statehood in the West ‌Bank. It ⁠remains unclear if Israel's new government, sworn in last week and led by Israeli Prime Minister Gadi Eisenkot, would continue the policy of rapid expansion. Israel's new foreign minister ⁠Yair Lapid on Sunday pledged to engage with states whose ties with Israel deteriorated under Netanyahu. \"This is not the policy of ⁠the previous government, but that of the new one,\" said Peace Now in a statement. \"Prime Minister ⁠Eisenkot and Defense Minister Lieberman were well aware of the planned meeting and chose not to stop it.\" While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T05:30:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T05:30:00Z",
+                "what": "Israel's Higher Planning Council approved the advancement of plans for 3,104 housing units in the occupied West Bank on Wednesday, ‌according to settlements watchdog Peace Now, in a move likely to spark global ire at Israel's new government. U.N. bodies, Palestinians and most countries view the settlements as illegal under international conventions - a stance ⁠disputed by Israel - and a primary obstacle to peace. Some 500,000 settlers live in the West Bank, home to 3 million Palestinians. Former Israeli Prime Minister Benjamin Netanyahu's government oversaw historic settlement construction that his former far-right Finance Minister Bezalel Smotrich said was aimed at burying the idea of Palestinian statehood in the West ‌Bank. It ⁠remains unclear if Israel's new government, sworn in last week and led by Israeli Prime Minister Gadi Eisenkot, would continue the policy of rapid expansion. Israel's new foreign minister ⁠Yair Lapid on Sunday pledged to engage with states whose ties with Israel deteriorated under Netanyahu. \"This is not the policy of ⁠the previous government, but that of the new one,\" said Peace Now in a statement. \"Prime Minister ⁠Eisenkot and Defense Minister Lieberman were well aware of the planned meeting and chose not to stop it.\" While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             }
           ]
         },
@@ -2977,6 +3367,36 @@
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "translated"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/sports/cricket/m455ut1365",
+              "en": "Original Bangla headline: ক্যানসারজয়ী সেই হলার এখন জাপানে ফুটবলার, টিকটকার ও ইনফ্লুয়েন্সার",
+              "bn": "ক্যানসারজয়ী সেই হলার এখন জাপানে ফুটবলার, টিকটকার ও ইনফ্লুয়েন্সার",
+              "d_en": "Original Bengali-source description: ২০২২ সালের জুলাইয়ে আয়াক্স থেকে বরুসিয়া ডর্টমুন্ডে যোগ দেওয়ার কিছুদিন পরই তাঁর অণ্ডকোষে ক্যানসার ধরা পড়ে।",
+              "d_bn": "২০২২ সালের জুলাইয়ে আয়াক্স থেকে বরুসিয়া ডর্টমুন্ডে যোগ দেওয়ার কিছুদিন পরই তাঁর অণ্ডকোষে ক্যানসার ধরা পড়ে।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:13:13Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/shariatpur-chandpur-ferry-services-resume-after-35-hour-disruption-caused-dense-fog",
+              "en": "Shariatpur-Chandpur ferry services resume after 3.5-hour disruption caused by dense fog",
+              "bn": "",
+              "d_en": "Ferry services on the Shariatpur-Chandpur river route resumed today (17 December) after a three-and-a-half-hour suspension due to dense fog. Two ferries, Kunjalata and Gouri, carrying vehicles, left Shariatpur's Narsinghpur ferry terminal for Chandpur's Harina terminal around 10:30am. The authorities had earlier suspended ferry operations to avoid accidents. More than 100 vehicles were stranded on both sides of the river during the suspension, causing suffering for passengers, drivers and transport workers. According to Bangladesh Inland Water Transport Corporation (BIWTC) sources, dense fog began covering the river route in the early hours of the day, reducing visibility. Ferry operations were suspended at 7am as a precautionary measure and resumed after visibility began to improve. Five ferries are currently operating on the route. At least 50 vehicles were waiting on the road at Narsinghpur ferry terminal during the suspension, while several others were stranded at Harina terminal. Iqbal Hossain, BIWTC manager at Narsinghpur ferry terminal, said Kunjalata and Gouri had departed for Harina as visibility improved. However, the ferries were moving slowly as some fog persisted in the middle of the river, he said. He added that once ferries from Chandpur reached Narsinghpur and unloaded their vehicles, waiting vehicles would be loaded for the return journey. Congestion at the terminals would gradually ease as the stranded vehicles were ferried across, he said. The authorities said ferry operations were continuing cautiously, considering the fog conditions. Dense fog / ferry suspension / Shariatpur-Chandpur",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T06:00:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T06:00:00Z",
+                "what": "Ferry services on the Shariatpur-Chandpur river route resumed today (17 December) after a three-and-a-half-hour suspension due to dense fog. Two ferries, Kunjalata and Gouri, carrying vehicles, left Shariatpur's Narsinghpur ferry terminal for Chandpur's Harina terminal around 10:30am. The authorities had earlier suspended ferry operations to avoid accidents. More than 100 vehicles were stranded on both sides of the river during the suspension, causing suffering for passengers, drivers and transport workers. According to Bangladesh Inland Water Transport Corporation (BIWTC) sources, dense fog began covering the river route in the early hours of the day, reducing visibility. Ferry operations were suspended at 7am as a precautionary measure and resumed after visibility began to improve. Five ferries are currently operating on the route. At least 50 vehicles were waiting on the road at Narsinghpur ferry terminal during the suspension, while several others were stranded at Harina terminal. Iqbal Hossain, BIWTC manager at Narsinghpur ferry terminal, said Kunjalata and Gouri had departed for Harina as visibility improved. However, the ferries were moving slowly as some fog persisted in the middle of the river, he said. He added that once ferries from Chandpur reached Narsinghpur and unloaded their vehicles, waiting vehicles would be loaded for the return journey. Congestion at the terminals would gradually ease as the stranded vehicles were ferried across, he said. The authorities said ferry operations were continuing cautiously, considering the fog conditions. Dense fog / ferry suspension / Shariatpur-Chandpur"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             }
           ]
         },
@@ -3002,6 +3422,18 @@
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "translated"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1191096",
+              "en": "Original Bangla headline: হজযাত্রীদের স্বাস্থ্য পরীক্ষা শুরু",
+              "bn": "হজযাত্রীদের স্বাস্থ্য পরীক্ষা শুরু",
+              "d_en": "Original Bengali-source description: ২০২৭ সালের হজে গমনেচ্ছু বাংলাদেশি হজযাত্রীদের স্বাস্থ্য পরীক্ষা কার্যক্রম শুরু হয়েছে। মঙ্গলবার (১৫ ডিসেম্বর) থেকে সারাদেশের নির্ধারিত সরকারি হাসপাতাল, স্বাস্থ্যকেন্দ্র ও ডায়াগনস্টিক সেন্টারে এ কার্যক্রম শুরু হয়েছে...",
+              "d_bn": "২০২৭ সালের হজে গমনেচ্ছু বাংলাদেশি হজযাত্রীদের স্বাস্থ্য পরীক্ষা কার্যক্রম শুরু হয়েছে। মঙ্গলবার (১৫ ডিসেম্বর) থেকে সারাদেশের নির্ধারিত সরকারি হাসপাতাল, স্বাস্থ্যকেন্দ্র ও ডায়াগনস্টিক সেন্টারে এ কার্যক্রম শুরু হয়েছে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:13:40Z",
+              "date": "2026-12-17"
             }
           ]
         },
@@ -37738,7 +38170,7 @@
     {
       "date": "2026-12",
       "source": "researched-archive",
-      "updatedAt": "2026-12-17T05:33:46Z",
+      "updatedAt": "2026-12-17T06:29:59Z",
       "title_en": "December 2026 — Monthly Affairs",
       "title_bn": "মাসিক কারেন্ট অ্যাফেয়ার্স — ডিসেম্বর ২০২৬",
       "top": [
@@ -50492,6 +50924,258 @@
               "language": "bn",
               "publishedAt": "2026-12-17T05:17:09Z",
               "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191101",
+              "en": "Original Bangla headline: চাঁদপুর সরকারি কলেজের শিক্ষা সফরের বাস দুর্ঘটনায় চালক নিহত, আহত ২০",
+              "bn": "চাঁদপুর সরকারি কলেজের শিক্ষা সফরের বাস দুর্ঘটনায় চালক নিহত, আহত ২০",
+              "d_en": "Original Bengali-source description: ফেনীর চাঁদপুর সরকারি কলেজের শিক্ষা সফরের বাস দুর্ঘটনার কবলে পড়ে চালক ফিরোজ ঘটনাস্থলেই নিহত হয়েছেন। এ ঘটনায় কলেজের শিক্ষক ও শিক্ষার্থীসহ অন্তত ২০ জন গুরুতর আহত হয়েছেন...",
+              "d_bn": "ফেনীর চাঁদপুর সরকারি কলেজের শিক্ষা সফরের বাস দুর্ঘটনার কবলে পড়ে চালক ফিরোজ ঘটনাস্থলেই নিহত হয়েছেন। এ ঘটনায় কলেজের শিক্ষক ও শিক্ষার্থীসহ অন্তত ২০ জন গুরুতর আহত হয়েছেন...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:28:13Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191099",
+              "en": "Original Bangla headline: নিয়ন্ত্রণ হারিয়ে বিদ্যুতের খুঁটিতে বাসের ধাক্কা, সুপারভাইজার নিহত",
+              "bn": "নিয়ন্ত্রণ হারিয়ে বিদ্যুতের খুঁটিতে বাসের ধাক্কা, সুপারভাইজার নিহত",
+              "d_en": "Original Bengali-source description: ফেনীতে যাত্রীবাহী বাস নিয়ন্ত্রণ হারিয়ে রাস্তার পাশে বিদ্যুতের খুঁটিতে ধাক্কা খেয়েছে। এতে বাসের সুপারভাইজার নিহত ও কয়েকজন যাত্রী আহত হয়েছেন...",
+              "d_bn": "ফেনীতে যাত্রীবাহী বাস নিয়ন্ত্রণ হারিয়ে রাস্তার পাশে বিদ্যুতের খুঁটিতে ধাক্কা খেয়েছে। এতে বাসের সুপারভাইজার নিহত ও কয়েকজন যাত্রী আহত হয়েছেন...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:24:21Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/probash/news/1191098",
+              "en": "Original Bangla headline: বিজয়ের আবহে মালয়েশিয়ায় বাংলাদেশ হাইকমিশন",
+              "bn": "বিজয়ের আবহে মালয়েশিয়ায় বাংলাদেশ হাইকমিশন",
+              "d_en": "Original Bengali-source description: যথাযোগ্য মর্যাদা, গভীর শ্রদ্ধা ও উৎসবমুখর পরিবেশে মালয়েশিয়ায় বাংলাদেশ হাইকমিশনে মহান বিজয় দিবস উদযাপিত হয়েছে। জাতীয় পতাকা উত্তোলন, রাষ্ট্রীয় বাণী পাঠ, মুক্তিযুদ্ধভিত্তিক...",
+              "d_bn": "যথাযোগ্য মর্যাদা, গভীর শ্রদ্ধা ও উৎসবমুখর পরিবেশে মালয়েশিয়ায় বাংলাদেশ হাইকমিশনে মহান বিজয় দিবস উদযাপিত হয়েছে। জাতীয় পতাকা উত্তোলন, রাষ্ট্রীয় বাণী পাঠ, মুক্তিযুদ্ধভিত্তিক...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:22:38Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/economy/news/1191094",
+              "en": "Original Bangla headline: ট্রেড ইউনিয়ন নেতা ও শ্রমিকদের মুক্তি চায় আন্তর্জাতিক পোশাক সংগঠন",
+              "bn": "ট্রেড ইউনিয়ন নেতা ও শ্রমিকদের মুক্তি চায় আন্তর্জাতিক পোশাক সংগঠন",
+              "d_en": "Original Bengali-source description: বাংলাদেশে গ্রেফতার দুই ট্রেড ইউনিয়ন নেতাসহ কয়েকশ শ্রমিকের অবিলম্বে মুক্তি ও তাদের বিরুদ্ধে আনা অভিযোগ প্রত্যাহারের আহ্বান জানিয়েছে যুক্তরাষ্ট্রভিত্তিক...",
+              "d_bn": "বাংলাদেশে গ্রেফতার দুই ট্রেড ইউনিয়ন নেতাসহ কয়েকশ শ্রমিকের অবিলম্বে মুক্তি ও তাদের বিরুদ্ধে আনা অভিযোগ প্রত্যাহারের আহ্বান জানিয়েছে যুক্তরাষ্ট্রভিত্তিক...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:12:03Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/capital/z1967mixyx",
+              "en": "Original Bangla headline: মোহাম্মদপুরে আটকে রেখে চাঁদা আদায়ের অভিযোগে ছাত্রদল নেতাসহ গ্রেপ্তার ৪",
+              "bn": "মোহাম্মদপুরে আটকে রেখে চাঁদা আদায়ের অভিযোগে ছাত্রদল নেতাসহ গ্রেপ্তার ৪",
+              "d_en": "Original Bengali-source description: ২১৯ নম্বর কক্ষে আটকে রেখে তাঁদের মারধর করা হয়। তাঁদের কাছ থেকে অন্তত ১২ লাখ টাকা আদায় করা হয়। এ ছাড়া প্রাইভেট কার, মোটরসাইকেল ও ল্যাপটপ নিয়ে নেওয়া হয়।",
+              "d_bn": "২১৯ নম্বর কক্ষে আটকে রেখে তাঁদের মারধর করা হয়। তাঁদের কাছ থেকে অন্তত ১২ লাখ টাকা আদায় করা হয়। এ ছাড়া প্রাইভেট কার, মোটরসাইকেল ও ল্যাপটপ নিয়ে নেওয়া হয়।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:11:45Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/lifestyle/7ocq4758s9",
+              "en": "Original Bangla headline: কাউকে অহংকারী বা অলস ভাবার আগে যে বিষয়গুলো ভেবে দেখবেন",
+              "bn": "কাউকে অহংকারী বা অলস ভাবার আগে যে বিষয়গুলো ভেবে দেখবেন",
+              "d_en": "Original Bengali-source description: কাউকে অহংকারী বা অলস ভাবার আগে যে বিষয়গুলো ভেবে দেখবেন",
+              "d_bn": "কাউকে অহংকারী বা অলস ভাবার আগে যে বিষয়গুলো ভেবে দেখবেন",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:09:14Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191093",
+              "en": "Original Bangla headline: মিরসরাইয়ে জেঁকে বসেছে শীত, তাপমাত্রা ১০ ডিগ্রি",
+              "bn": "মিরসরাইয়ে জেঁকে বসেছে শীত, তাপমাত্রা ১০ ডিগ্রি",
+              "d_en": "Original Bengali-source description: চট্টগ্রামের মিরসরাইয়ে জেঁকে বসেছে শীত। বৃহস্পতিবার (১৭ ডিসেম্বর) ভোরে মৌসুমের সর্বনিম্ন তাপমাত্রা ১০ ডিগ্রি সেলসিয়াস রেকর্ড করা হয়েছে...",
+              "d_bn": "চট্টগ্রামের মিরসরাইয়ে জেঁকে বসেছে শীত। বৃহস্পতিবার (১৭ ডিসেম্বর) ভোরে মৌসুমের সর্বনিম্ন তাপমাত্রা ১০ ডিগ্রি সেলসিয়াস রেকর্ড করা হয়েছে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:07:49Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/sports/cricket/15-kotti-rupite-raajsthaane-baanlaadeshi-pesaar-naahid",
+              "en": "Original Bangla headline: ১৫ কোটি রুপিতে রাজস্থানে বাংলাদেশি পেসার নাহিদ",
+              "bn": "১৫ কোটি রুপিতে রাজস্থানে বাংলাদেশি পেসার নাহিদ",
+              "d_en": "Original Bengali-source description: ১৫ কোটি রুপিতে রাজস্থানে বাংলাদেশি পেসার নাহিদ",
+              "d_bn": "১৫ কোটি রুপিতে রাজস্থানে বাংলাদেশি পেসার নাহিদ",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:07:25Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1191092",
+              "en": "Original Bangla headline: কয়েকজনের দুর্নীতিতে বিচার বিভাগ আস্থার সংকটে পড়ুক, তা চাই না",
+              "bn": "কয়েকজনের দুর্নীতিতে বিচার বিভাগ আস্থার সংকটে পড়ুক, তা চাই না",
+              "d_en": "Original Bengali-source description: হাতেগোনা কয়েকজন দুর্নীতিবাজ কর্মকর্তার কারণে পুরো বিচার বিভাগ জনআস্থার সংকটে পড়ুক, তা কাম্য নয় বলে মন্তব্য করেছেন আইন, বিচার ও সংসদ বিষয়কমন্ত্রী মো. আসাদুজ্জামান...",
+              "d_bn": "হাতেগোনা কয়েকজন দুর্নীতিবাজ কর্মকর্তার কারণে পুরো বিচার বিভাগ জনআস্থার সংকটে পড়ুক, তা কাম্য নয় বলে মন্তব্য করেছেন আইন, বিচার ও সংসদ বিষয়কমন্ত্রী মো. আসাদুজ্জামান...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:06:57Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/entertainment/news/1191090",
+              "en": "Original Bangla headline: আনন্দে কাঁদলেন বীর মুক্তিযোদ্ধা রাজিয়া খাতুন",
+              "bn": "আনন্দে কাঁদলেন বীর মুক্তিযোদ্ধা রাজিয়া খাতুন",
+              "d_en": "Original Bengali-source description: রাজিয়া খাতুন। বীর মুক্তিযোদ্ধা। জন্ম তার ময়মনসিংহে। একাত্তরে পাকিস্তানি বাহিনীর হাত থেকে পালিয়ে সম্মুখসমরে অংশ নেন তিনি। এ ছাড়া মুক্তিযোদ্ধাদের.....",
+              "d_bn": "রাজিয়া খাতুন। বীর মুক্তিযোদ্ধা। জন্ম তার ময়মনসিংহে। একাত্তরে পাকিস্তানি বাহিনীর হাত থেকে পালিয়ে সম্মুখসমরে অংশ নেন তিনি। এ ছাড়া মুক্তিযোদ্ধাদের.....",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:06:20Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/international/news/1191088",
+              "en": "Original Bangla headline: এপস্টেইন সংক্রান্ত নথি প্রকাশের বিলে ট্রাম্পের ভেটো",
+              "bn": "এপস্টেইন সংক্রান্ত নথি প্রকাশের বিলে ট্রাম্পের ভেটো",
+              "d_en": "Original Bengali-source description: যৌন অপরাধে দণ্ডিত জেফরি এপস্টেইন সংক্রান্ত আরও নথি প্রকাশে বিচার বিভাগকে বাধ্য করার একটি বিলে ভেটো দিয়েছেন যুক্তরাষ্ট্রের প্রেসিডেন্ট ডোনাল্ড ট্রাম্প...",
+              "d_bn": "যৌন অপরাধে দণ্ডিত জেফরি এপস্টেইন সংক্রান্ত আরও নথি প্রকাশে বিচার বিভাগকে বাধ্য করার একটি বিলে ভেটো দিয়েছেন যুক্তরাষ্ট্রের প্রেসিডেন্ট ডোনাল্ড ট্রাম্প...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:05:14Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/campus/news/1191087",
+              "en": "Original Bangla headline: কার্যালয় নিয়ন্ত্রণ নেওয়ার অভিযোগ হল সংসদ নেতাদের, ছাত্রদল বলছে ‘আড্ডা’",
+              "bn": "কার্যালয় নিয়ন্ত্রণ নেওয়ার অভিযোগ হল সংসদ নেতাদের, ছাত্রদল বলছে ‘আড্ডা’",
+              "d_en": "Original Bengali-source description: ঢাকা বিশ্ববিদ্যালয় (ঢাবি) কেন্দ্রীয় ছাত্র সংসদ (ডাকসু) ও হল সংসদের মেয়াদ শেষ হওয়ার পর সলিমুল্লাহ মুসলিম (এসএম) হল সংসদ কার্যালয়ের ব্যবহার ও নিয়ন্ত্রণ নিয়ে পাল্টাপাল্টি বক্তব্য দিয়েছেন হল শাখা ছাত্রদলের নেতাকর্মী ও সদ্য সাবেক হল সংসদের নেতারা...",
+              "d_bn": "ঢাকা বিশ্ববিদ্যালয় (ঢাবি) কেন্দ্রীয় ছাত্র সংসদ (ডাকসু) ও হল সংসদের মেয়াদ শেষ হওয়ার পর সলিমুল্লাহ মুসলিম (এসএম) হল সংসদ কার্যালয়ের ব্যবহার ও নিয়ন্ত্রণ নিয়ে পাল্টাপাল্টি বক্তব্য দিয়েছেন হল শাখা ছাত্রদলের নেতাকর্মী ও সদ্য সাবেক হল সংসদের নেতারা...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:04:15Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/entertainment/song/qsvqlagh7q",
+              "en": "Original Bangla headline: মঞ্চে জেমস, সামনে জনসমুদ্র",
+              "bn": "মঞ্চে জেমস, সামনে জনসমুদ্র",
+              "d_en": "Original Bengali-source description: মঞ্চে জেমস, সামনে জনসমুদ্র",
+              "d_bn": "মঞ্চে জেমস, সামনে জনসমুদ্র",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:00:00Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/sports/football/1191086",
+              "en": "Original Bangla headline: ইন্টারকন্টিনেন্টাল কাপে আবারও চ্যাম্পিয়ন পিএসজি",
+              "bn": "ইন্টারকন্টিনেন্টাল কাপে আবারও চ্যাম্পিয়ন পিএসজি",
+              "d_en": "Original Bengali-source description: ইন্টারকন্টিনেন্টাল কাপে আবারও চ্যাম্পিয়ন পিএসজি",
+              "d_bn": "ইন্টারকন্টিনেন্টাল কাপে আবারও চ্যাম্পিয়ন পিএসজি",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T05:59:39Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191085",
+              "en": "Original Bangla headline: সংবর্ধনা অনুষ্ঠানে মুক্তিযোদ্ধাদের ইউএনও’র পায়ের কাছে বসানোর অভিযোগ",
+              "bn": "সংবর্ধনা অনুষ্ঠানে মুক্তিযোদ্ধাদের ইউএনও’র পায়ের কাছে বসানোর অভিযোগ",
+              "d_en": "Original Bengali-source description: সংবর্ধনা অনুষ্ঠানে মুক্তিযোদ্ধাদের ইউএনও’র পায়ের কাছে বসানোর অভিযোগ",
+              "d_bn": "সংবর্ধনা অনুষ্ঠানে মুক্তিযোদ্ধাদের ইউএনও’র পায়ের কাছে বসানোর অভিযোগ",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T05:52:35Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/district/llk38eqln2",
+              "en": "Original Bangla headline: বন্ধুর মৃত্যুতে শোক জানিয়ে ফেসবুকে পোস্ট, সাত ঘণ্টা পর মারা গেলেন তিনিও",
+              "bn": "বন্ধুর মৃত্যুতে শোক জানিয়ে ফেসবুকে পোস্ট, সাত ঘণ্টা পর মারা গেলেন তিনিও",
+              "d_en": "Original Bengali-source description: বন্ধুর মৃত্যুর খবর নিজের ফেসবুক আইডিতে পোস্ট করে শোক প্রকাশ করেছিলেন সাদ্দাম বিন আজিজ। সাত ঘণ্টা পর মোটরসাইকেল দুর্ঘটনায় তাঁরও মৃত্যু হয়েছে।",
+              "d_bn": "বন্ধুর মৃত্যুর খবর নিজের ফেসবুক আইডিতে পোস্ট করে শোক প্রকাশ করেছিলেন সাদ্দাম বিন আজিজ। সাত ঘণ্টা পর মোটরসাইকেল দুর্ঘটনায় তাঁরও মৃত্যু হয়েছে।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T05:51:38Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/business/economics/uqj7dypchn",
+              "en": "Original Bangla headline: পুরোনো ঋণ কর্মসূচি বাদ, নতুন ঋণের আলোচনা করতে জানুয়ারিতে আসছে আইএমএফ মিশন",
+              "bn": "পুরোনো ঋণ কর্মসূচি বাদ, নতুন ঋণের আলোচনা করতে জানুয়ারিতে আসছে আইএমএফ মিশন",
+              "d_en": "Original Bengali-source description: পুরোনো ঋণ কর্মসূচি বাদ, নতুন ঋণের আলোচনা করতে জানুয়ারিতে আসছে আইএমএফ মিশন",
+              "d_bn": "পুরোনো ঋণ কর্মসূচি বাদ, নতুন ঋণের আলোচনা করতে জানুয়ারিতে আসছে আইএমএফ মিশন",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T05:46:03Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1191083",
+              "en": "Original Bangla headline: ৯ জেলার ওপর দিয়ে বয়ে যাচ্ছে মৃদু শৈত্যপ্রবাহ",
+              "bn": "৯ জেলার ওপর দিয়ে বয়ে যাচ্ছে মৃদু শৈত্যপ্রবাহ",
+              "d_en": "Original Bengali-source description: ৯ জেলার ওপর দিয়ে বয়ে যাচ্ছে মৃদু শৈত্যপ্রবাহ",
+              "d_bn": "৯ জেলার ওপর দিয়ে বয়ে যাচ্ছে মৃদু শৈত্যপ্রবাহ",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T05:37:32Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/environment/89vxdnk98j",
+              "en": "Original Bangla headline: আজ ৯ জেলায় শৈত্যপ্রবাহ, এমন থাকবে কয় দিন",
+              "bn": "আজ ৯ জেলায় শৈত্যপ্রবাহ, এমন থাকবে কয় দিন",
+              "d_en": "Original Bengali-source description: আজ দেশের সর্বনিম্ন তাপমাত্রা রেকর্ড করা হয়েছে পঞ্চগড়ের তেঁতুলিয়ায়, ৮ ডিগ্রি সেলসিয়াস। গতকাল এখানেই দেশের সর্বনিম্ন তাপমাত্রা রেকর্ড করা হয়েছিল ৭ দশমিক ২ ডিগ্রি সেলসিয়াস।",
+              "d_bn": "আজ দেশের সর্বনিম্ন তাপমাত্রা রেকর্ড করা হয়েছে পঞ্চগড়ের তেঁতুলিয়ায়, ৮ ডিগ্রি সেলসিয়াস। গতকাল এখানেই দেশের সর্বনিম্ন তাপমাত্রা রেকর্ড করা হয়েছিল ৭ দশমিক ২ ডিগ্রি সেলসিয়াস।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T05:34:34Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/world/asia/oqxi6vw0zu",
+              "en": "Original Bangla headline: ফিলিপাইনের প্রেসিডেন্টকে হত্যার হুমকির পর দুতার্তের মেয়ে ভাইস প্রেসিডেন্ট সারা অভিশংসনের মুখে",
+              "bn": "ফিলিপাইনের প্রেসিডেন্টকে হত্যার হুমকির পর দুতার্তের মেয়ে ভাইস প্রেসিডেন্ট সারা অভিশংসনের মুখে",
+              "d_en": "Original Bengali-source description: সারা দুতার্তে দেশটির সাবেক প্রেসিডেন্ট রদ্রিগো দুতার্তের মেয়ে। নিজের পদ ধরে রাখতে হলে সারাকে অন্তত সাতজন সিনেটরের সমর্থন পেতে হবে।",
+              "d_bn": "সারা দুতার্তে দেশটির সাবেক প্রেসিডেন্ট রদ্রিগো দুতার্তের মেয়ে। নিজের পদ ধরে রাখতে হলে সারাকে অন্তত সাতজন সিনেটরের সমর্থন পেতে হবে।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T05:31:02Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/photo/bangladesh/mqb4j3v6i3",
+              "en": "Original Bangla headline: পাহাড়ের নির্মল শৈশব",
+              "bn": "পাহাড়ের নির্মল শৈশব",
+              "d_en": "Original Bengali-source description: পাহাড়ের নির্মল শৈশব",
+              "d_bn": "পাহাড়ের নির্মল শৈশব",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T04:53:24Z",
+              "date": "2026-12-17"
             }
           ]
         },
@@ -51021,6 +51705,18 @@
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1191096",
+              "en": "Original Bangla headline: হজযাত্রীদের স্বাস্থ্য পরীক্ষা শুরু",
+              "bn": "হজযাত্রীদের স্বাস্থ্য পরীক্ষা শুরু",
+              "d_en": "Original Bengali-source description: ২০২৭ সালের হজে গমনেচ্ছু বাংলাদেশি হজযাত্রীদের স্বাস্থ্য পরীক্ষা কার্যক্রম শুরু হয়েছে। মঙ্গলবার (১৫ ডিসেম্বর) থেকে সারাদেশের নির্ধারিত সরকারি হাসপাতাল, স্বাস্থ্যকেন্দ্র ও ডায়াগনস্টিক সেন্টারে এ কার্যক্রম শুরু হয়েছে...",
+              "d_bn": "২০২৭ সালের হজে গমনেচ্ছু বাংলাদেশি হজযাত্রীদের স্বাস্থ্য পরীক্ষা কার্যক্রম শুরু হয়েছে। মঙ্গলবার (১৫ ডিসেম্বর) থেকে সারাদেশের নির্ধারিত সরকারি হাসপাতাল, স্বাস্থ্যকেন্দ্র ও ডায়াগনস্টিক সেন্টারে এ কার্যক্রম শুরু হয়েছে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:13:40Z",
+              "date": "2026-12-17"
             }
           ]
         },
@@ -51767,6 +52463,36 @@
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "translated"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/sports/cricket/m455ut1365",
+              "en": "Original Bangla headline: ক্যানসারজয়ী সেই হলার এখন জাপানে ফুটবলার, টিকটকার ও ইনফ্লুয়েন্সার",
+              "bn": "ক্যানসারজয়ী সেই হলার এখন জাপানে ফুটবলার, টিকটকার ও ইনফ্লুয়েন্সার",
+              "d_en": "Original Bengali-source description: ২০২২ সালের জুলাইয়ে আয়াক্স থেকে বরুসিয়া ডর্টমুন্ডে যোগ দেওয়ার কিছুদিন পরই তাঁর অণ্ডকোষে ক্যানসার ধরা পড়ে।",
+              "d_bn": "২০২২ সালের জুলাইয়ে আয়াক্স থেকে বরুসিয়া ডর্টমুন্ডে যোগ দেওয়ার কিছুদিন পরই তাঁর অণ্ডকোষে ক্যানসার ধরা পড়ে।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:13:13Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/shariatpur-chandpur-ferry-services-resume-after-35-hour-disruption-caused-dense-fog",
+              "en": "Shariatpur-Chandpur ferry services resume after 3.5-hour disruption caused by dense fog",
+              "bn": "",
+              "d_en": "Ferry services on the Shariatpur-Chandpur river route resumed today (17 December) after a three-and-a-half-hour suspension due to dense fog. Two ferries, Kunjalata and Gouri, carrying vehicles, left Shariatpur's Narsinghpur ferry terminal for Chandpur's Harina terminal around 10:30am. The authorities had earlier suspended ferry operations to avoid accidents. More than 100 vehicles were stranded on both sides of the river during the suspension, causing suffering for passengers, drivers and transport workers. According to Bangladesh Inland Water Transport Corporation (BIWTC) sources, dense fog began covering the river route in the early hours of the day, reducing visibility. Ferry operations were suspended at 7am as a precautionary measure and resumed after visibility began to improve. Five ferries are currently operating on the route. At least 50 vehicles were waiting on the road at Narsinghpur ferry terminal during the suspension, while several others were stranded at Harina terminal. Iqbal Hossain, BIWTC manager at Narsinghpur ferry terminal, said Kunjalata and Gouri had departed for Harina as visibility improved. However, the ferries were moving slowly as some fog persisted in the middle of the river, he said. He added that once ferries from Chandpur reached Narsinghpur and unloaded their vehicles, waiting vehicles would be loaded for the return journey. Congestion at the terminals would gradually ease as the stranded vehicles were ferried across, he said. The authorities said ferry operations were continuing cautiously, considering the fog conditions. Dense fog / ferry suspension / Shariatpur-Chandpur",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T06:00:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T06:00:00Z",
+                "what": "Ferry services on the Shariatpur-Chandpur river route resumed today (17 December) after a three-and-a-half-hour suspension due to dense fog. Two ferries, Kunjalata and Gouri, carrying vehicles, left Shariatpur's Narsinghpur ferry terminal for Chandpur's Harina terminal around 10:30am. The authorities had earlier suspended ferry operations to avoid accidents. More than 100 vehicles were stranded on both sides of the river during the suspension, causing suffering for passengers, drivers and transport workers. According to Bangladesh Inland Water Transport Corporation (BIWTC) sources, dense fog began covering the river route in the early hours of the day, reducing visibility. Ferry operations were suspended at 7am as a precautionary measure and resumed after visibility began to improve. Five ferries are currently operating on the route. At least 50 vehicles were waiting on the road at Narsinghpur ferry terminal during the suspension, while several others were stranded at Harina terminal. Iqbal Hossain, BIWTC manager at Narsinghpur ferry terminal, said Kunjalata and Gouri had departed for Harina as visibility improved. However, the ferries were moving slowly as some fog persisted in the middle of the river, he said. He added that once ferries from Chandpur reached Narsinghpur and unloaded their vehicles, waiting vehicles would be loaded for the return journey. Congestion at the terminals would gradually ease as the stranded vehicles were ferried across, he said. The authorities said ferry operations were continuing cautiously, considering the fog conditions. Dense fog / ferry suspension / Shariatpur-Chandpur"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             }
           ]
         },
@@ -52910,6 +53636,24 @@
               "language": "bn",
               "publishedAt": "2026-12-17T05:28:09Z",
               "date": "2026-12-17"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/world/israel-approves-advancement-new-settlement-plans-occupied-west-bank-1635591",
+              "en": "Israel approves the advancement of new settlement plans in occupied West Bank",
+              "bn": "",
+              "d_en": "Israel's Higher Planning Council approved the advancement of plans for 3,104 housing units in the occupied West Bank on Wednesday, ‌according to settlements watchdog Peace Now, in a move likely to spark global ire at Israel's new government. U.N. bodies, Palestinians and most countries view the settlements as illegal under international conventions - a stance ⁠disputed by Israel - and a primary obstacle to peace. Some 500,000 settlers live in the West Bank, home to 3 million Palestinians. Former Israeli Prime Minister Benjamin Netanyahu's government oversaw historic settlement construction that his former far-right Finance Minister Bezalel Smotrich said was aimed at burying the idea of Palestinian statehood in the West ‌Bank. It ⁠remains unclear if Israel's new government, sworn in last week and led by Israeli Prime Minister Gadi Eisenkot, would continue the policy of rapid expansion. Israel's new foreign minister ⁠Yair Lapid on Sunday pledged to engage with states whose ties with Israel deteriorated under Netanyahu. \"This is not the policy of ⁠the previous government, but that of the new one,\" said Peace Now in a statement. \"Prime Minister ⁠Eisenkot and Defense Minister Lieberman were well aware of the planned meeting and chose not to stop it.\" While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T05:30:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T05:30:00Z",
+                "what": "Israel's Higher Planning Council approved the advancement of plans for 3,104 housing units in the occupied West Bank on Wednesday, ‌according to settlements watchdog Peace Now, in a move likely to spark global ire at Israel's new government. U.N. bodies, Palestinians and most countries view the settlements as illegal under international conventions - a stance ⁠disputed by Israel - and a primary obstacle to peace. Some 500,000 settlers live in the West Bank, home to 3 million Palestinians. Former Israeli Prime Minister Benjamin Netanyahu's government oversaw historic settlement construction that his former far-right Finance Minister Bezalel Smotrich said was aimed at burying the idea of Palestinian statehood in the West ‌Bank. It ⁠remains unclear if Israel's new government, sworn in last week and led by Israeli Prime Minister Gadi Eisenkot, would continue the policy of rapid expansion. Israel's new foreign minister ⁠Yair Lapid on Sunday pledged to engage with states whose ties with Israel deteriorated under Netanyahu. \"This is not the policy of ⁠the previous government, but that of the new one,\" said Peace Now in a statement. \"Prime Minister ⁠Eisenkot and Defense Minister Lieberman were well aware of the planned meeting and chose not to stop it.\" While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             }
           ]
         },
@@ -56835,6 +57579,96 @@
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "translated"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/worldbiz/usa/200m-nvidia-chips-found-stolen-trucks-california-1635646",
+              "en": "$200m of Nvidia chips found in stolen trucks in California",
+              "bn": "",
+              "d_en": "Police in California said on Tuesday that they had recovered more than $200 million (€187 million) worth of stolen Nvidia computer chips after stopping two trucks in Ontario, east of Los Angeles, earlier this month. The valuable haul was recovered following a freeway chase on 9 December, during which one truck driver tried to escape before being arrested. After teaming up with specialist colleagues from the Inland Empire Cargo Theft Task Force, officers said they found a second stolen trailer and arrested a second suspect. Officials also said officers had prevented the theft of a third load of Nvidia chips, but provided no further details. \"The recovered cargo consisted of Nvidia chips with an estimated total retail value exceeding $200 million,\" police said on Tuesday on social media. Authorities have not said what type of chips were stolen. Prices vary widely and can reach hundreds of thousands of dollars for a single chip. \"The investigation remains ongoing as detectives work to identify additional individuals who may have been involved,\" the police statement added. Nathan Weiske of the Fontana Police Department said investigators believed \"a sophisticated criminal syndicate\" was behind the heist. The two suspects, aged 25 and 36, both pleaded not guilty to charges of felony grand theft, as well as taking, damaging and destroying property worth more than $3 million. Both men are being held on bail. This is not the first time authorities have investigated the theft of Nvidia cargo in California. In August, a shipment of Nvidia computer hardware worth $11.4 million disappeared after leaving Oakland, near San Francisco. The cargo was reportedly on its way to Fort Worth, Texas, but authorities lost track of it in San Bernardino County, near Los Angeles — the same area where this month's latest heist was uncovered. \"We are working closely with our law enforcement partners to determine whether the cases may be connected,\" Oakland police said in a statement to the Associated Press.",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T06:15:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T06:15:00Z",
+                "what": "Police in California said on Tuesday that they had recovered more than $200 million (€187 million) worth of stolen Nvidia computer chips after stopping two trucks in Ontario, east of Los Angeles, earlier this month. The valuable haul was recovered following a freeway chase on 9 December, during which one truck driver tried to escape before being arrested. After teaming up with specialist colleagues from the Inland Empire Cargo Theft Task Force, officers said they found a second stolen trailer and arrested a second suspect. Officials also said officers had prevented the theft of a third load of Nvidia chips, but provided no further details. \"The recovered cargo consisted of Nvidia chips with an estimated total retail value exceeding $200 million,\" police said on Tuesday on social media. Authorities have not said what type of chips were stolen. Prices vary widely and can reach hundreds of thousands of dollars for a single chip. \"The investigation remains ongoing as detectives work to identify additional individuals who may have been involved,\" the police statement added. Nathan Weiske of the Fontana Police Department said investigators believed \"a sophisticated criminal syndicate\" was behind the heist. The two suspects, aged 25 and 36, both pleaded not guilty to charges of felony grand theft, as well as taking, damaging and destroying property worth more than $3 million. Both men are being held on bail. This is not the first time authorities have investigated the theft of Nvidia cargo in California. In August, a shipment of Nvidia computer hardware worth $11.4 million disappeared after leaving Oakland, near San Francisco. The cargo was reportedly on its way to Fort Worth, Texas, but authorities lost track of it in San Bernardino County, near Los Angeles — the same area wh"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/world/new-antibiotic-found-canadian-soil-targets-bacteria-cause-tuberculosis-1635626",
+              "en": "New antibiotic found in Canadian soil targets bacteria that cause tuberculosis",
+              "bn": "",
+              "d_en": "Soil from a farmer's field in the Canadian province of Saskatchewan has yielded a new type of antibiotic that targets the bacteria responsible for tuberculosis and other serious infectious diseases, researchers say. In test-tube experiments, the drug, dubbed saskemycin, was exceptionally potent against Mycobacterium tuberculosis and related bacteria, offering a promising starting point in the development of more effective tuberculosis treatments, according to a report published on Wednesday in Nature. The researchers next plan to assess its efficacy in animal testing. Saskemycin, a natural product made by bacteria from the Streptomyces genus, eliminates M. tuberculosis with surgical precision, the researchers said. Study leader Gerard Wright of McMaster University in Hamilton, Ontario, called it \"the most potent antibiotic that we've ever isolated in my lab\". Like other antibiotics, saskemycin interferes with the bacteria's ability to manufacture proteins essential for growth and survival. But it does so at a site on the bacteria's protein-building machinery not targeted by any currently available medicines. Saskemycin's shape is similar to that of a cobra or tadpole, with a 'head' comprising four sugars and a long 'tail' made of an unusual mix of lipids and other chemical compounds, according to a commentary in Nature. \"We've never seen anything that looks like this before,\" Wright said. When they tweaked the chemical structure of the oddly shaped molecule, the antibiotic became effective in test-tube experiments against several other bacterial species that are resistant to many current medicines, such as Staphylococcus aureus , the researchers also found. Tuberculosis primarily attacks the lungs but can spread to other organs. A World Health Organization report published in November estimates that 10.6 million people developed TB and 1.13 million died from it in 2025, keeping it the world's leading cause of death from a single infectious agent. Because work on the new antibiotic focuses primarily on the bacteria that cause tuberculosis, pharmaceutical companies have been largely uninterested in funding it, Wright said. \"The people who get TB are the poorest on the planet, so tackling the problem is left mostly to non-governmental organisations like the TB Alliance,\" he said. \"We plan to seek support from some of these once we show efficacy in an animal model of infection.\"",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T05:45:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T05:45:00Z",
+                "what": "Soil from a farmer's field in the Canadian province of Saskatchewan has yielded a new type of antibiotic that targets the bacteria responsible for tuberculosis and other serious infectious diseases, researchers say. In test-tube experiments, the drug, dubbed saskemycin, was exceptionally potent against Mycobacterium tuberculosis and related bacteria, offering a promising starting point in the development of more effective tuberculosis treatments, according to a report published on Wednesday in Nature. The researchers next plan to assess its efficacy in animal testing. Saskemycin, a natural product made by bacteria from the Streptomyces genus, eliminates M. tuberculosis with surgical precision, the researchers said. Study leader Gerard Wright of McMaster University in Hamilton, Ontario, called it \"the most potent antibiotic that we've ever isolated in my lab\". Like other antibiotics, saskemycin interferes with the bacteria's ability to manufacture proteins essential for growth and survival. But it does so at a site on the bacteria's protein-building machinery not targeted by any currently available medicines. Saskemycin's shape is similar to that of a cobra or tadpole, with a 'head' comprising four sugars and a long 'tail' made of an unusual mix of lipids and other chemical compounds, according to a commentary in Nature. \"We've never seen anything that looks like this before,\" Wright said. When they tweaked the chemical structure of the oddly shaped molecule, the antibiotic became effective in test-tube experiments against several other bacterial species that are resistant to many current medicines, such as Staphylococcus aureus , the researchers also found. Tuberculosis primarily attacks the lungs but can spread to other organs. A World Health Organization report publis"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/rangamati-celebrates-liberation-day-today-1635616",
+              "en": "Rangamati celebrates Liberation Day today",
+              "bn": "",
+              "d_en": "Rangamati is observing its Liberation Day today (17 December), commemorating the district's final liberation from enemy occupation on 17 December 1971, a day after the country's historic Victory Day. Although Pakistani occupation forces left Rangamati on 16 December 1971, their collaborators, the Mizo tribal militia, remained in the area, delaying its complete liberation by another day. On this day, the national flag of independent Bangladesh was hoisted in Rangamati, marking the final victory over the remaining enemy forces in the Chittagong Hill Tracts. The flag was raised in front of the then-old court building, which now houses the headquarters of the Chittagong Hill Tracts Development Board. Freedom fighter Colonel (Retd.) Manish Dewan, commander of the Bangladesh Liberation Force (BLF), hoisted the national flag. Following the outbreak of the Liberation War in March 1971, Pakistani occupation forces captured Rangamati, Ramgarh and Bandarban, which were then part of the undivided Chittagong Hill Tracts, in May that year. In the final phase of the nine-month-long Liberation War, the Bangladesh Air Force launched an aerial attack on Pakistani military positions in Barkal of Rangamati on 14 December, using two combat aircraft. Speaking to BSS, Iqbal Hossain Chowdhury, district commander of the freedom fighters in Rangamati, said the Allied forces and the Mukti Bahini launched an offensive against Pakistani troops in Barkal on 15 December. Unable to withstand the joint forces' offensive, Pakistani troops retreated, paving the way for the Allied forces and freedom fighters to advance and secure the area. Although Pakistani forces surrendered at the Racecourse Ground in Dhaka on 16 December, the presence of the Mizo tribal militia, which had collaborated with the occupation forces, prevented Rangamati from being completely liberated on the same day. Freedom fighter Mahabub Alam told BSS that the Mizo militia eventually fled Rangamati after failing to withstand the resistance of the Mukti Bahini. Thus, on 17 December 1971, Rangamati was finally freed from all enemy forces, and the national flag was hoisted, ushering in a new chapter in the district's history. Following the hoisting of the flag, thousands of jubilant people took to the streets to celebrate their long-awaited freedom.",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T05:40:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T05:40:00Z",
+                "what": "Rangamati is observing its Liberation Day today (17 December), commemorating the district's final liberation from enemy occupation on 17 December 1971, a day after the country's historic Victory Day. Although Pakistani occupation forces left Rangamati on 16 December 1971, their collaborators, the Mizo tribal militia, remained in the area, delaying its complete liberation by another day. On this day, the national flag of independent Bangladesh was hoisted in Rangamati, marking the final victory over the remaining enemy forces in the Chittagong Hill Tracts. The flag was raised in front of the then-old court building, which now houses the headquarters of the Chittagong Hill Tracts Development Board. Freedom fighter Colonel (Retd.) Manish Dewan, commander of the Bangladesh Liberation Force (BLF), hoisted the national flag. Following the outbreak of the Liberation War in March 1971, Pakistani occupation forces captured Rangamati, Ramgarh and Bandarban, which were then part of the undivided Chittagong Hill Tracts, in May that year. In the final phase of the nine-month-long Liberation War, the Bangladesh Air Force launched an aerial attack on Pakistani military positions in Barkal of Rangamati on 14 December, using two combat aircraft. Speaking to BSS, Iqbal Hossain Chowdhury, district commander of the freedom fighters in Rangamati, said the Allied forces and the Mukti Bahini launched an offensive against Pakistani troops in Barkal on 15 December. Unable to withstand the joint forces' offensive, Pakistani troops retreated, paving the way for the Allied forces and freedom fighters to advance and secure the area. Although Pakistani forces surrendered at the Racecourse Ground in Dhaka on 16 December, the presence of the Mizo tribal militia, which had collaborated with the occupat"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/world/south-asia/global-confectionery-cola-giants-rally-against-indias-near-school-food-curbs",
+              "en": "Global confectionery, cola giants rally against India&#039;s near-school food curbs",
+              "bn": "",
+              "d_en": "A lobby group representing global confectionery brands such as Cadbury and Mentos has told India that banning the sale of sugary and fatty foods to children within 50 metres of schools would be unconstitutional, according to a letter reviewed by Reuters. It is the first major industry protest against the proposal. A separate confidential letter from a group representing PepsiCo and Coca-Cola, both of which consider India a key growth market, has also opposed the proposal, saying it would be ineffective and hurt sales. India has been considering a ban on the sale of high-fat, sugar and salt (HFSS) foods near all its 1.5 million schools as it seeks to control rising rates of childhood obesity. The move coincides with an intensifying food safety drive this year, which has included raids on restaurants such as Domino's over hygiene violations and action against companies such as Diageo over product labelling. While the proposed federal law aims to prevent shops near schools from selling and advertising HFSS products to schoolchildren, the western state of Maharashtra, home to Mumbai, has adopted a stricter approach. It has already banned shops within 50 metres (55 yards) of schools from selling such products, and officials have ordered dozens of outlets to close, Reuters has reported. A trade group representing Cadbury-maker Mondelez, Mentos and Alpenliebe-maker Perfetti Van Melle, and Snickers-maker Mars Wrigley launched a strong private protest against the proposed ban in October, arguing that it could breach the constitution, which guarantees the right to trade. \"The Constitution of India guarantees the right to ... carry on any occupation, trade, or business. A sweeping, spatial ban on selling legally approved, safe, packaged food items is an 'unreasonable restriction' that fails the test of proportionality,\" the Indian Confectionery Manufacturers Association wrote in a confidential letter reviewed by Reuters. The proposal \"discriminates\" against formal, tax-paying retailers while encouraging informal street hawkers, who can easily evade perimeter rules by moving around, it added. US-based Mondelez and Mars, and European confectionery giant Perfetti Van Melle, did not respond to Reuters' queries. The Indian confectionery lobby group also did not respond. There is no fixed timeline for implementing the proposal, as India is still considering the thresholds that would define what qualifies as sugary or fatty food. The plan was open for public consultation until October. The Food Safety and Standards Authority of India did not respond to queries. The schools proposal is also seen as posing a challenge for companies such as PepsiCo, Coca-Cola, Unilever and Mondelez, whose trade groups have already failed to prevent the introduction of stricter food warning labels on packaged food and drinks. India's confectionery market was worth $4.8 billion last year, according to Ken Research, with demand rising steadily in the country of 1.4 billion people.",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T05:40:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T05:40:00Z",
+                "what": "A lobby group representing global confectionery brands such as Cadbury and Mentos has told India that banning the sale of sugary and fatty foods to children within 50 metres of schools would be unconstitutional, according to a letter reviewed by Reuters. It is the first major industry protest against the proposal. A separate confidential letter from a group representing PepsiCo and Coca-Cola, both of which consider India a key growth market, has also opposed the proposal, saying it would be ineffective and hurt sales. India has been considering a ban on the sale of high-fat, sugar and salt (HFSS) foods near all its 1.5 million schools as it seeks to control rising rates of childhood obesity. The move coincides with an intensifying food safety drive this year, which has included raids on restaurants such as Domino's over hygiene violations and action against companies such as Diageo over product labelling. While the proposed federal law aims to prevent shops near schools from selling and advertising HFSS products to schoolchildren, the western state of Maharashtra, home to Mumbai, has adopted a stricter approach. It has already banned shops within 50 metres (55 yards) of schools from selling such products, and officials have ordered dozens of outlets to close, Reuters has reported. A trade group representing Cadbury-maker Mondelez, Mentos and Alpenliebe-maker Perfetti Van Melle, and Snickers-maker Mars Wrigley launched a strong private protest against the proposed ban in October, arguing that it could breach the constitution, which guarantees the right to trade. \"The Constitution of India guarantees the right to ... carry on any occupation, trade, or business. A sweeping, spatial ban on selling legally approved, safe, packaged food items is an 'unreasonable restriction' "
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/105-artworks-legendary-artists-display-shilpakala-academy-1635596",
+              "en": "105 artworks by legendary artists on display at Shilpakala Academy",
+              "bn": "",
+              "d_en": "A month-long fine arts exhibition featuring 105 paintings and sculptures by renowned Bangladeshi artists, including Shilpacharya Zainul Abedin, SM Sultan, Kamrul Hassan, Shafiuuddin Ahmed, Mohammad Kibria and Aminul Islam, began today (17 December). The exhibition, showcasing artworks collected by Bangladesh Shilpakala Academy over the past 52 years, was inaugurated by Cultural Affairs Secretary Yasmin Begum at Gallery-2 of the National Art Gallery this afternoon, marking the Great Victory Day. Organised by the academy's Department of Fine Arts, the exhibition features paintings and sculptures by internationally acclaimed artists who made significant contributions to the history of modern and contemporary art in Bangladesh. Works by Kaiyum Chowdhury, Rashid Choudhury and Murtaja Baseer, among many other distinguished artists, are also on display. Poet, lyricist and novelist Md Latiful Islam Shibli, Director General of Bangladesh Shilpakala Academy, attended the inaugural ceremony. In his inaugural remarks, Director General Md Latiful Islam Shibli said the academy had organised the rare and distinctive fine arts exhibition on the occasion of the Great Victory Day. He said that although such exhibitions attracted widespread public interest and large crowds in other countries, Bangladesh had yet to reach a similar level in the practice of art and culture. He said the exhibition would highlight the historical continuity, aesthetic diversity and creative evolution of Bangladesh's art, making it a significant addition to efforts to understand the country's artistic heritage and contemporary art practices. Among the distinguished guests were Ekushey Padak-winning artist Monirul Islam, SM Sultan Award-winning artist and Prof Abdus Shakur Shah, Director of the academy's Department of Fine Arts Abdul Halim Chanchal, and Director of the Cultural Branding, Festival and Production Department Daniel Afzalur Rahman. Speakers at the event said the exhibition would showcase the richness, heritage, evolution and multidimensional diversity of fine arts in Bangladesh. It would also offer young audiences and art enthusiasts an opportunity to view the works of the country's renowned artists up close. The exhibition will remain open to visitors until January 16, 2027. It can be visited from 11 am to 8 pm from Sunday to Thursday and from 3 pm to 8 pm on Friday and Saturday. The exhibition at Gallery-2 of the National Art Gallery is open to all. Shilpakala Academy / Shilpacharya Zainul Abedin / SM Sultan / GM Kamrul Hassan / Shafiuuddin Ahmed / Mohammad Kibria",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T05:25:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T05:25:00Z",
+                "what": "A month-long fine arts exhibition featuring 105 paintings and sculptures by renowned Bangladeshi artists, including Shilpacharya Zainul Abedin, SM Sultan, Kamrul Hassan, Shafiuuddin Ahmed, Mohammad Kibria and Aminul Islam, began today (17 December). The exhibition, showcasing artworks collected by Bangladesh Shilpakala Academy over the past 52 years, was inaugurated by Cultural Affairs Secretary Yasmin Begum at Gallery-2 of the National Art Gallery this afternoon, marking the Great Victory Day. Organised by the academy's Department of Fine Arts, the exhibition features paintings and sculptures by internationally acclaimed artists who made significant contributions to the history of modern and contemporary art in Bangladesh. Works by Kaiyum Chowdhury, Rashid Choudhury and Murtaja Baseer, among many other distinguished artists, are also on display. Poet, lyricist and novelist Md Latiful Islam Shibli, Director General of Bangladesh Shilpakala Academy, attended the inaugural ceremony. In his inaugural remarks, Director General Md Latiful Islam Shibli said the academy had organised the rare and distinctive fine arts exhibition on the occasion of the Great Victory Day. He said that although such exhibitions attracted widespread public interest and large crowds in other countries, Bangladesh had yet to reach a similar level in the practice of art and culture. He said the exhibition would highlight the historical continuity, aesthetic diversity and creative evolution of Bangladesh's art, making it a significant addition to efforts to understand the country's artistic heritage and contemporary art practices. Among the distinguished guests were Ekushey Padak-winning artist Monirul Islam, SM Sultan Award-winning artist and Prof Abdus Shakur Shah, Director of the academy's Departme"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             }
           ]
         },
@@ -57352,6 +58186,18 @@
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "translated"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/jago-jobs/news/1191097",
+              "en": "Original Bangla headline: ব্র্যাকনেটে নিয়োগ, ২২ বছর হলেই আবেদন",
+              "bn": "ব্র্যাকনেটে নিয়োগ, ২২ বছর হলেই আবেদন",
+              "d_en": "Original Bengali-source description: তথ্যপ্রযুক্তি ভিত্তিক প্রতিষ্ঠান ব্র্যাকনেট লিমিটেড ‘এক্সিকিউটিভ’ পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ করেছে। এরই মধ্যে আবেদন শুরু হয়েছে, চলবে ১৩ জানুয়ারি পর্যন্ত...",
+              "d_bn": "তথ্যপ্রযুক্তি ভিত্তিক প্রতিষ্ঠান ব্র্যাকনেট লিমিটেড ‘এক্সিকিউটিভ’ পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ করেছে। এরই মধ্যে আবেদন শুরু হয়েছে, চলবে ১৩ জানুয়ারি পর্যন্ত...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:18:40Z",
+              "date": "2026-12-17"
             }
           ]
         },
@@ -59093,6 +59939,24 @@
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "translated"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/all-must-work-together-build-prosperous-developed-bangladesh-labour-minister-1635651",
+              "en": "All must work together to build prosperous, developed Bangladesh: Labour Minister",
+              "bn": "",
+              "d_en": "Labour and Employment Minister Ariful Haque Choudhury today (17 December) called upon all to work together, drawing inspiration from the spirit of the Great Liberation War to build a prosperous, developed and beautiful Bangladesh. He said Bangladesh still had immense untapped potential even 55 years after independence, adding that the government had taken various initiatives to realise that potential through collective efforts. The minister made the remarks while addressing a cultural programme and prize-giving ceremony organised at the Sylhet District Shilpakala Academy today to mark the Great Victory Day. Speaking as the chief guest, Ariful said the government had identified the country's development prospects and existing challenges after assuming office and had taken initiatives to address them. He emphasised the importance of coordinated efforts involving government and private sector institutions, as well as people from all walks of life, to achieve the country's development goals. On the occasion, the minister paid deep tribute to Shaheed President Ziaur Rahman and all the martyrs who made the supreme sacrifice during the Liberation War. He also wished good health and longevity for the surviving freedom fighters. Sylhet Deputy Commissioner Abdullah Al Mamun presided over the programme. Divisional Commissioner Md. Mashiur Rahman, Sylhet Range Deputy Inspector General Md. Jahangir Hossain and Superintendent of Police Dr Chowdhury Md. Jaber Sadek, among others, addressed the programme. Labour and Employment Minister Ariful Haque Choudhury / Sylhet District Shilpakala Academy While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T05:40:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T05:40:00Z",
+                "what": "Labour and Employment Minister Ariful Haque Choudhury today (17 December) called upon all to work together, drawing inspiration from the spirit of the Great Liberation War to build a prosperous, developed and beautiful Bangladesh. He said Bangladesh still had immense untapped potential even 55 years after independence, adding that the government had taken various initiatives to realise that potential through collective efforts. The minister made the remarks while addressing a cultural programme and prize-giving ceremony organised at the Sylhet District Shilpakala Academy today to mark the Great Victory Day. Speaking as the chief guest, Ariful said the government had identified the country's development prospects and existing challenges after assuming office and had taken initiatives to address them. He emphasised the importance of coordinated efforts involving government and private sector institutions, as well as people from all walks of life, to achieve the country's development goals. On the occasion, the minister paid deep tribute to Shaheed President Ziaur Rahman and all the martyrs who made the supreme sacrifice during the Liberation War. He also wished good health and longevity for the surviving freedom fighters. Sylhet Deputy Commissioner Abdullah Al Mamun presided over the programme. Divisional Commissioner Md. Mashiur Rahman, Sylhet Range Deputy Inspector General Md. Jahangir Hossain and Superintendent of Police Dr Chowdhury Md. Jaber Sadek, among others, addressed the programme. Labour and Employment Minister Ariful Haque Choudhury / Sylhet District Shilpakala Academy While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             }
           ]
         },
@@ -68608,7 +69472,7 @@
     {
       "date": "2026",
       "source": "researched-archive",
-      "updatedAt": "2026-12-17T05:33:46Z",
+      "updatedAt": "2026-12-17T06:29:59Z",
       "title_en": "Yearly Current Affairs — 2026",
       "title_bn": "বার্ষিক কারেন্ট অ্যাফেয়ার্স — ২০২৬",
       "top": [
@@ -81810,6 +82674,258 @@
               "language": "bn",
               "publishedAt": "2026-12-17T05:17:09Z",
               "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191101",
+              "en": "Original Bangla headline: চাঁদপুর সরকারি কলেজের শিক্ষা সফরের বাস দুর্ঘটনায় চালক নিহত, আহত ২০",
+              "bn": "চাঁদপুর সরকারি কলেজের শিক্ষা সফরের বাস দুর্ঘটনায় চালক নিহত, আহত ২০",
+              "d_en": "Original Bengali-source description: ফেনীর চাঁদপুর সরকারি কলেজের শিক্ষা সফরের বাস দুর্ঘটনার কবলে পড়ে চালক ফিরোজ ঘটনাস্থলেই নিহত হয়েছেন। এ ঘটনায় কলেজের শিক্ষক ও শিক্ষার্থীসহ অন্তত ২০ জন গুরুতর আহত হয়েছেন...",
+              "d_bn": "ফেনীর চাঁদপুর সরকারি কলেজের শিক্ষা সফরের বাস দুর্ঘটনার কবলে পড়ে চালক ফিরোজ ঘটনাস্থলেই নিহত হয়েছেন। এ ঘটনায় কলেজের শিক্ষক ও শিক্ষার্থীসহ অন্তত ২০ জন গুরুতর আহত হয়েছেন...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:28:13Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191099",
+              "en": "Original Bangla headline: নিয়ন্ত্রণ হারিয়ে বিদ্যুতের খুঁটিতে বাসের ধাক্কা, সুপারভাইজার নিহত",
+              "bn": "নিয়ন্ত্রণ হারিয়ে বিদ্যুতের খুঁটিতে বাসের ধাক্কা, সুপারভাইজার নিহত",
+              "d_en": "Original Bengali-source description: ফেনীতে যাত্রীবাহী বাস নিয়ন্ত্রণ হারিয়ে রাস্তার পাশে বিদ্যুতের খুঁটিতে ধাক্কা খেয়েছে। এতে বাসের সুপারভাইজার নিহত ও কয়েকজন যাত্রী আহত হয়েছেন...",
+              "d_bn": "ফেনীতে যাত্রীবাহী বাস নিয়ন্ত্রণ হারিয়ে রাস্তার পাশে বিদ্যুতের খুঁটিতে ধাক্কা খেয়েছে। এতে বাসের সুপারভাইজার নিহত ও কয়েকজন যাত্রী আহত হয়েছেন...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:24:21Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/probash/news/1191098",
+              "en": "Original Bangla headline: বিজয়ের আবহে মালয়েশিয়ায় বাংলাদেশ হাইকমিশন",
+              "bn": "বিজয়ের আবহে মালয়েশিয়ায় বাংলাদেশ হাইকমিশন",
+              "d_en": "Original Bengali-source description: যথাযোগ্য মর্যাদা, গভীর শ্রদ্ধা ও উৎসবমুখর পরিবেশে মালয়েশিয়ায় বাংলাদেশ হাইকমিশনে মহান বিজয় দিবস উদযাপিত হয়েছে। জাতীয় পতাকা উত্তোলন, রাষ্ট্রীয় বাণী পাঠ, মুক্তিযুদ্ধভিত্তিক...",
+              "d_bn": "যথাযোগ্য মর্যাদা, গভীর শ্রদ্ধা ও উৎসবমুখর পরিবেশে মালয়েশিয়ায় বাংলাদেশ হাইকমিশনে মহান বিজয় দিবস উদযাপিত হয়েছে। জাতীয় পতাকা উত্তোলন, রাষ্ট্রীয় বাণী পাঠ, মুক্তিযুদ্ধভিত্তিক...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:22:38Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/economy/news/1191094",
+              "en": "Original Bangla headline: ট্রেড ইউনিয়ন নেতা ও শ্রমিকদের মুক্তি চায় আন্তর্জাতিক পোশাক সংগঠন",
+              "bn": "ট্রেড ইউনিয়ন নেতা ও শ্রমিকদের মুক্তি চায় আন্তর্জাতিক পোশাক সংগঠন",
+              "d_en": "Original Bengali-source description: বাংলাদেশে গ্রেফতার দুই ট্রেড ইউনিয়ন নেতাসহ কয়েকশ শ্রমিকের অবিলম্বে মুক্তি ও তাদের বিরুদ্ধে আনা অভিযোগ প্রত্যাহারের আহ্বান জানিয়েছে যুক্তরাষ্ট্রভিত্তিক...",
+              "d_bn": "বাংলাদেশে গ্রেফতার দুই ট্রেড ইউনিয়ন নেতাসহ কয়েকশ শ্রমিকের অবিলম্বে মুক্তি ও তাদের বিরুদ্ধে আনা অভিযোগ প্রত্যাহারের আহ্বান জানিয়েছে যুক্তরাষ্ট্রভিত্তিক...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:12:03Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/capital/z1967mixyx",
+              "en": "Original Bangla headline: মোহাম্মদপুরে আটকে রেখে চাঁদা আদায়ের অভিযোগে ছাত্রদল নেতাসহ গ্রেপ্তার ৪",
+              "bn": "মোহাম্মদপুরে আটকে রেখে চাঁদা আদায়ের অভিযোগে ছাত্রদল নেতাসহ গ্রেপ্তার ৪",
+              "d_en": "Original Bengali-source description: ২১৯ নম্বর কক্ষে আটকে রেখে তাঁদের মারধর করা হয়। তাঁদের কাছ থেকে অন্তত ১২ লাখ টাকা আদায় করা হয়। এ ছাড়া প্রাইভেট কার, মোটরসাইকেল ও ল্যাপটপ নিয়ে নেওয়া হয়।",
+              "d_bn": "২১৯ নম্বর কক্ষে আটকে রেখে তাঁদের মারধর করা হয়। তাঁদের কাছ থেকে অন্তত ১২ লাখ টাকা আদায় করা হয়। এ ছাড়া প্রাইভেট কার, মোটরসাইকেল ও ল্যাপটপ নিয়ে নেওয়া হয়।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:11:45Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/lifestyle/7ocq4758s9",
+              "en": "Original Bangla headline: কাউকে অহংকারী বা অলস ভাবার আগে যে বিষয়গুলো ভেবে দেখবেন",
+              "bn": "কাউকে অহংকারী বা অলস ভাবার আগে যে বিষয়গুলো ভেবে দেখবেন",
+              "d_en": "Original Bengali-source description: কাউকে অহংকারী বা অলস ভাবার আগে যে বিষয়গুলো ভেবে দেখবেন",
+              "d_bn": "কাউকে অহংকারী বা অলস ভাবার আগে যে বিষয়গুলো ভেবে দেখবেন",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:09:14Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191093",
+              "en": "Original Bangla headline: মিরসরাইয়ে জেঁকে বসেছে শীত, তাপমাত্রা ১০ ডিগ্রি",
+              "bn": "মিরসরাইয়ে জেঁকে বসেছে শীত, তাপমাত্রা ১০ ডিগ্রি",
+              "d_en": "Original Bengali-source description: চট্টগ্রামের মিরসরাইয়ে জেঁকে বসেছে শীত। বৃহস্পতিবার (১৭ ডিসেম্বর) ভোরে মৌসুমের সর্বনিম্ন তাপমাত্রা ১০ ডিগ্রি সেলসিয়াস রেকর্ড করা হয়েছে...",
+              "d_bn": "চট্টগ্রামের মিরসরাইয়ে জেঁকে বসেছে শীত। বৃহস্পতিবার (১৭ ডিসেম্বর) ভোরে মৌসুমের সর্বনিম্ন তাপমাত্রা ১০ ডিগ্রি সেলসিয়াস রেকর্ড করা হয়েছে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:07:49Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/sports/cricket/15-kotti-rupite-raajsthaane-baanlaadeshi-pesaar-naahid",
+              "en": "Original Bangla headline: ১৫ কোটি রুপিতে রাজস্থানে বাংলাদেশি পেসার নাহিদ",
+              "bn": "১৫ কোটি রুপিতে রাজস্থানে বাংলাদেশি পেসার নাহিদ",
+              "d_en": "Original Bengali-source description: ১৫ কোটি রুপিতে রাজস্থানে বাংলাদেশি পেসার নাহিদ",
+              "d_bn": "১৫ কোটি রুপিতে রাজস্থানে বাংলাদেশি পেসার নাহিদ",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:07:25Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1191092",
+              "en": "Original Bangla headline: কয়েকজনের দুর্নীতিতে বিচার বিভাগ আস্থার সংকটে পড়ুক, তা চাই না",
+              "bn": "কয়েকজনের দুর্নীতিতে বিচার বিভাগ আস্থার সংকটে পড়ুক, তা চাই না",
+              "d_en": "Original Bengali-source description: হাতেগোনা কয়েকজন দুর্নীতিবাজ কর্মকর্তার কারণে পুরো বিচার বিভাগ জনআস্থার সংকটে পড়ুক, তা কাম্য নয় বলে মন্তব্য করেছেন আইন, বিচার ও সংসদ বিষয়কমন্ত্রী মো. আসাদুজ্জামান...",
+              "d_bn": "হাতেগোনা কয়েকজন দুর্নীতিবাজ কর্মকর্তার কারণে পুরো বিচার বিভাগ জনআস্থার সংকটে পড়ুক, তা কাম্য নয় বলে মন্তব্য করেছেন আইন, বিচার ও সংসদ বিষয়কমন্ত্রী মো. আসাদুজ্জামান...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:06:57Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/entertainment/news/1191090",
+              "en": "Original Bangla headline: আনন্দে কাঁদলেন বীর মুক্তিযোদ্ধা রাজিয়া খাতুন",
+              "bn": "আনন্দে কাঁদলেন বীর মুক্তিযোদ্ধা রাজিয়া খাতুন",
+              "d_en": "Original Bengali-source description: রাজিয়া খাতুন। বীর মুক্তিযোদ্ধা। জন্ম তার ময়মনসিংহে। একাত্তরে পাকিস্তানি বাহিনীর হাত থেকে পালিয়ে সম্মুখসমরে অংশ নেন তিনি। এ ছাড়া মুক্তিযোদ্ধাদের.....",
+              "d_bn": "রাজিয়া খাতুন। বীর মুক্তিযোদ্ধা। জন্ম তার ময়মনসিংহে। একাত্তরে পাকিস্তানি বাহিনীর হাত থেকে পালিয়ে সম্মুখসমরে অংশ নেন তিনি। এ ছাড়া মুক্তিযোদ্ধাদের.....",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:06:20Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/international/news/1191088",
+              "en": "Original Bangla headline: এপস্টেইন সংক্রান্ত নথি প্রকাশের বিলে ট্রাম্পের ভেটো",
+              "bn": "এপস্টেইন সংক্রান্ত নথি প্রকাশের বিলে ট্রাম্পের ভেটো",
+              "d_en": "Original Bengali-source description: যৌন অপরাধে দণ্ডিত জেফরি এপস্টেইন সংক্রান্ত আরও নথি প্রকাশে বিচার বিভাগকে বাধ্য করার একটি বিলে ভেটো দিয়েছেন যুক্তরাষ্ট্রের প্রেসিডেন্ট ডোনাল্ড ট্রাম্প...",
+              "d_bn": "যৌন অপরাধে দণ্ডিত জেফরি এপস্টেইন সংক্রান্ত আরও নথি প্রকাশে বিচার বিভাগকে বাধ্য করার একটি বিলে ভেটো দিয়েছেন যুক্তরাষ্ট্রের প্রেসিডেন্ট ডোনাল্ড ট্রাম্প...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:05:14Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/campus/news/1191087",
+              "en": "Original Bangla headline: কার্যালয় নিয়ন্ত্রণ নেওয়ার অভিযোগ হল সংসদ নেতাদের, ছাত্রদল বলছে ‘আড্ডা’",
+              "bn": "কার্যালয় নিয়ন্ত্রণ নেওয়ার অভিযোগ হল সংসদ নেতাদের, ছাত্রদল বলছে ‘আড্ডা’",
+              "d_en": "Original Bengali-source description: ঢাকা বিশ্ববিদ্যালয় (ঢাবি) কেন্দ্রীয় ছাত্র সংসদ (ডাকসু) ও হল সংসদের মেয়াদ শেষ হওয়ার পর সলিমুল্লাহ মুসলিম (এসএম) হল সংসদ কার্যালয়ের ব্যবহার ও নিয়ন্ত্রণ নিয়ে পাল্টাপাল্টি বক্তব্য দিয়েছেন হল শাখা ছাত্রদলের নেতাকর্মী ও সদ্য সাবেক হল সংসদের নেতারা...",
+              "d_bn": "ঢাকা বিশ্ববিদ্যালয় (ঢাবি) কেন্দ্রীয় ছাত্র সংসদ (ডাকসু) ও হল সংসদের মেয়াদ শেষ হওয়ার পর সলিমুল্লাহ মুসলিম (এসএম) হল সংসদ কার্যালয়ের ব্যবহার ও নিয়ন্ত্রণ নিয়ে পাল্টাপাল্টি বক্তব্য দিয়েছেন হল শাখা ছাত্রদলের নেতাকর্মী ও সদ্য সাবেক হল সংসদের নেতারা...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:04:15Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/entertainment/song/qsvqlagh7q",
+              "en": "Original Bangla headline: মঞ্চে জেমস, সামনে জনসমুদ্র",
+              "bn": "মঞ্চে জেমস, সামনে জনসমুদ্র",
+              "d_en": "Original Bengali-source description: মঞ্চে জেমস, সামনে জনসমুদ্র",
+              "d_bn": "মঞ্চে জেমস, সামনে জনসমুদ্র",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:00:00Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/sports/football/1191086",
+              "en": "Original Bangla headline: ইন্টারকন্টিনেন্টাল কাপে আবারও চ্যাম্পিয়ন পিএসজি",
+              "bn": "ইন্টারকন্টিনেন্টাল কাপে আবারও চ্যাম্পিয়ন পিএসজি",
+              "d_en": "Original Bengali-source description: ইন্টারকন্টিনেন্টাল কাপে আবারও চ্যাম্পিয়ন পিএসজি",
+              "d_bn": "ইন্টারকন্টিনেন্টাল কাপে আবারও চ্যাম্পিয়ন পিএসজি",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T05:59:39Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191085",
+              "en": "Original Bangla headline: সংবর্ধনা অনুষ্ঠানে মুক্তিযোদ্ধাদের ইউএনও’র পায়ের কাছে বসানোর অভিযোগ",
+              "bn": "সংবর্ধনা অনুষ্ঠানে মুক্তিযোদ্ধাদের ইউএনও’র পায়ের কাছে বসানোর অভিযোগ",
+              "d_en": "Original Bengali-source description: সংবর্ধনা অনুষ্ঠানে মুক্তিযোদ্ধাদের ইউএনও’র পায়ের কাছে বসানোর অভিযোগ",
+              "d_bn": "সংবর্ধনা অনুষ্ঠানে মুক্তিযোদ্ধাদের ইউএনও’র পায়ের কাছে বসানোর অভিযোগ",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T05:52:35Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/district/llk38eqln2",
+              "en": "Original Bangla headline: বন্ধুর মৃত্যুতে শোক জানিয়ে ফেসবুকে পোস্ট, সাত ঘণ্টা পর মারা গেলেন তিনিও",
+              "bn": "বন্ধুর মৃত্যুতে শোক জানিয়ে ফেসবুকে পোস্ট, সাত ঘণ্টা পর মারা গেলেন তিনিও",
+              "d_en": "Original Bengali-source description: বন্ধুর মৃত্যুর খবর নিজের ফেসবুক আইডিতে পোস্ট করে শোক প্রকাশ করেছিলেন সাদ্দাম বিন আজিজ। সাত ঘণ্টা পর মোটরসাইকেল দুর্ঘটনায় তাঁরও মৃত্যু হয়েছে।",
+              "d_bn": "বন্ধুর মৃত্যুর খবর নিজের ফেসবুক আইডিতে পোস্ট করে শোক প্রকাশ করেছিলেন সাদ্দাম বিন আজিজ। সাত ঘণ্টা পর মোটরসাইকেল দুর্ঘটনায় তাঁরও মৃত্যু হয়েছে।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T05:51:38Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/business/economics/uqj7dypchn",
+              "en": "Original Bangla headline: পুরোনো ঋণ কর্মসূচি বাদ, নতুন ঋণের আলোচনা করতে জানুয়ারিতে আসছে আইএমএফ মিশন",
+              "bn": "পুরোনো ঋণ কর্মসূচি বাদ, নতুন ঋণের আলোচনা করতে জানুয়ারিতে আসছে আইএমএফ মিশন",
+              "d_en": "Original Bengali-source description: পুরোনো ঋণ কর্মসূচি বাদ, নতুন ঋণের আলোচনা করতে জানুয়ারিতে আসছে আইএমএফ মিশন",
+              "d_bn": "পুরোনো ঋণ কর্মসূচি বাদ, নতুন ঋণের আলোচনা করতে জানুয়ারিতে আসছে আইএমএফ মিশন",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T05:46:03Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1191083",
+              "en": "Original Bangla headline: ৯ জেলার ওপর দিয়ে বয়ে যাচ্ছে মৃদু শৈত্যপ্রবাহ",
+              "bn": "৯ জেলার ওপর দিয়ে বয়ে যাচ্ছে মৃদু শৈত্যপ্রবাহ",
+              "d_en": "Original Bengali-source description: ৯ জেলার ওপর দিয়ে বয়ে যাচ্ছে মৃদু শৈত্যপ্রবাহ",
+              "d_bn": "৯ জেলার ওপর দিয়ে বয়ে যাচ্ছে মৃদু শৈত্যপ্রবাহ",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T05:37:32Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/environment/89vxdnk98j",
+              "en": "Original Bangla headline: আজ ৯ জেলায় শৈত্যপ্রবাহ, এমন থাকবে কয় দিন",
+              "bn": "আজ ৯ জেলায় শৈত্যপ্রবাহ, এমন থাকবে কয় দিন",
+              "d_en": "Original Bengali-source description: আজ দেশের সর্বনিম্ন তাপমাত্রা রেকর্ড করা হয়েছে পঞ্চগড়ের তেঁতুলিয়ায়, ৮ ডিগ্রি সেলসিয়াস। গতকাল এখানেই দেশের সর্বনিম্ন তাপমাত্রা রেকর্ড করা হয়েছিল ৭ দশমিক ২ ডিগ্রি সেলসিয়াস।",
+              "d_bn": "আজ দেশের সর্বনিম্ন তাপমাত্রা রেকর্ড করা হয়েছে পঞ্চগড়ের তেঁতুলিয়ায়, ৮ ডিগ্রি সেলসিয়াস। গতকাল এখানেই দেশের সর্বনিম্ন তাপমাত্রা রেকর্ড করা হয়েছিল ৭ দশমিক ২ ডিগ্রি সেলসিয়াস।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T05:34:34Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/world/asia/oqxi6vw0zu",
+              "en": "Original Bangla headline: ফিলিপাইনের প্রেসিডেন্টকে হত্যার হুমকির পর দুতার্তের মেয়ে ভাইস প্রেসিডেন্ট সারা অভিশংসনের মুখে",
+              "bn": "ফিলিপাইনের প্রেসিডেন্টকে হত্যার হুমকির পর দুতার্তের মেয়ে ভাইস প্রেসিডেন্ট সারা অভিশংসনের মুখে",
+              "d_en": "Original Bengali-source description: সারা দুতার্তে দেশটির সাবেক প্রেসিডেন্ট রদ্রিগো দুতার্তের মেয়ে। নিজের পদ ধরে রাখতে হলে সারাকে অন্তত সাতজন সিনেটরের সমর্থন পেতে হবে।",
+              "d_bn": "সারা দুতার্তে দেশটির সাবেক প্রেসিডেন্ট রদ্রিগো দুতার্তের মেয়ে। নিজের পদ ধরে রাখতে হলে সারাকে অন্তত সাতজন সিনেটরের সমর্থন পেতে হবে।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T05:31:02Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/photo/bangladesh/mqb4j3v6i3",
+              "en": "Original Bangla headline: পাহাড়ের নির্মল শৈশব",
+              "bn": "পাহাড়ের নির্মল শৈশব",
+              "d_en": "Original Bengali-source description: পাহাড়ের নির্মল শৈশব",
+              "d_bn": "পাহাড়ের নির্মল শৈশব",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T04:53:24Z",
+              "date": "2026-12-17"
             }
           ]
         },
@@ -82351,6 +83467,18 @@
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1191096",
+              "en": "Original Bangla headline: হজযাত্রীদের স্বাস্থ্য পরীক্ষা শুরু",
+              "bn": "হজযাত্রীদের স্বাস্থ্য পরীক্ষা শুরু",
+              "d_en": "Original Bengali-source description: ২০২৭ সালের হজে গমনেচ্ছু বাংলাদেশি হজযাত্রীদের স্বাস্থ্য পরীক্ষা কার্যক্রম শুরু হয়েছে। মঙ্গলবার (১৫ ডিসেম্বর) থেকে সারাদেশের নির্ধারিত সরকারি হাসপাতাল, স্বাস্থ্যকেন্দ্র ও ডায়াগনস্টিক সেন্টারে এ কার্যক্রম শুরু হয়েছে...",
+              "d_bn": "২০২৭ সালের হজে গমনেচ্ছু বাংলাদেশি হজযাত্রীদের স্বাস্থ্য পরীক্ষা কার্যক্রম শুরু হয়েছে। মঙ্গলবার (১৫ ডিসেম্বর) থেকে সারাদেশের নির্ধারিত সরকারি হাসপাতাল, স্বাস্থ্যকেন্দ্র ও ডায়াগনস্টিক সেন্টারে এ কার্যক্রম শুরু হয়েছে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:13:40Z",
+              "date": "2026-12-17"
             }
           ]
         },
@@ -83109,6 +84237,36 @@
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "translated"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/sports/cricket/m455ut1365",
+              "en": "Original Bangla headline: ক্যানসারজয়ী সেই হলার এখন জাপানে ফুটবলার, টিকটকার ও ইনফ্লুয়েন্সার",
+              "bn": "ক্যানসারজয়ী সেই হলার এখন জাপানে ফুটবলার, টিকটকার ও ইনফ্লুয়েন্সার",
+              "d_en": "Original Bengali-source description: ২০২২ সালের জুলাইয়ে আয়াক্স থেকে বরুসিয়া ডর্টমুন্ডে যোগ দেওয়ার কিছুদিন পরই তাঁর অণ্ডকোষে ক্যানসার ধরা পড়ে।",
+              "d_bn": "২০২২ সালের জুলাইয়ে আয়াক্স থেকে বরুসিয়া ডর্টমুন্ডে যোগ দেওয়ার কিছুদিন পরই তাঁর অণ্ডকোষে ক্যানসার ধরা পড়ে।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:13:13Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/shariatpur-chandpur-ferry-services-resume-after-35-hour-disruption-caused-dense-fog",
+              "en": "Shariatpur-Chandpur ferry services resume after 3.5-hour disruption caused by dense fog",
+              "bn": "",
+              "d_en": "Ferry services on the Shariatpur-Chandpur river route resumed today (17 December) after a three-and-a-half-hour suspension due to dense fog. Two ferries, Kunjalata and Gouri, carrying vehicles, left Shariatpur's Narsinghpur ferry terminal for Chandpur's Harina terminal around 10:30am. The authorities had earlier suspended ferry operations to avoid accidents. More than 100 vehicles were stranded on both sides of the river during the suspension, causing suffering for passengers, drivers and transport workers. According to Bangladesh Inland Water Transport Corporation (BIWTC) sources, dense fog began covering the river route in the early hours of the day, reducing visibility. Ferry operations were suspended at 7am as a precautionary measure and resumed after visibility began to improve. Five ferries are currently operating on the route. At least 50 vehicles were waiting on the road at Narsinghpur ferry terminal during the suspension, while several others were stranded at Harina terminal. Iqbal Hossain, BIWTC manager at Narsinghpur ferry terminal, said Kunjalata and Gouri had departed for Harina as visibility improved. However, the ferries were moving slowly as some fog persisted in the middle of the river, he said. He added that once ferries from Chandpur reached Narsinghpur and unloaded their vehicles, waiting vehicles would be loaded for the return journey. Congestion at the terminals would gradually ease as the stranded vehicles were ferried across, he said. The authorities said ferry operations were continuing cautiously, considering the fog conditions. Dense fog / ferry suspension / Shariatpur-Chandpur",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T06:00:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T06:00:00Z",
+                "what": "Ferry services on the Shariatpur-Chandpur river route resumed today (17 December) after a three-and-a-half-hour suspension due to dense fog. Two ferries, Kunjalata and Gouri, carrying vehicles, left Shariatpur's Narsinghpur ferry terminal for Chandpur's Harina terminal around 10:30am. The authorities had earlier suspended ferry operations to avoid accidents. More than 100 vehicles were stranded on both sides of the river during the suspension, causing suffering for passengers, drivers and transport workers. According to Bangladesh Inland Water Transport Corporation (BIWTC) sources, dense fog began covering the river route in the early hours of the day, reducing visibility. Ferry operations were suspended at 7am as a precautionary measure and resumed after visibility began to improve. Five ferries are currently operating on the route. At least 50 vehicles were waiting on the road at Narsinghpur ferry terminal during the suspension, while several others were stranded at Harina terminal. Iqbal Hossain, BIWTC manager at Narsinghpur ferry terminal, said Kunjalata and Gouri had departed for Harina as visibility improved. However, the ferries were moving slowly as some fog persisted in the middle of the river, he said. He added that once ferries from Chandpur reached Narsinghpur and unloaded their vehicles, waiting vehicles would be loaded for the return journey. Congestion at the terminals would gradually ease as the stranded vehicles were ferried across, he said. The authorities said ferry operations were continuing cautiously, considering the fog conditions. Dense fog / ferry suspension / Shariatpur-Chandpur"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             }
           ]
         },
@@ -84264,6 +85422,24 @@
               "language": "bn",
               "publishedAt": "2026-12-17T05:28:09Z",
               "date": "2026-12-17"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/world/israel-approves-advancement-new-settlement-plans-occupied-west-bank-1635591",
+              "en": "Israel approves the advancement of new settlement plans in occupied West Bank",
+              "bn": "",
+              "d_en": "Israel's Higher Planning Council approved the advancement of plans for 3,104 housing units in the occupied West Bank on Wednesday, ‌according to settlements watchdog Peace Now, in a move likely to spark global ire at Israel's new government. U.N. bodies, Palestinians and most countries view the settlements as illegal under international conventions - a stance ⁠disputed by Israel - and a primary obstacle to peace. Some 500,000 settlers live in the West Bank, home to 3 million Palestinians. Former Israeli Prime Minister Benjamin Netanyahu's government oversaw historic settlement construction that his former far-right Finance Minister Bezalel Smotrich said was aimed at burying the idea of Palestinian statehood in the West ‌Bank. It ⁠remains unclear if Israel's new government, sworn in last week and led by Israeli Prime Minister Gadi Eisenkot, would continue the policy of rapid expansion. Israel's new foreign minister ⁠Yair Lapid on Sunday pledged to engage with states whose ties with Israel deteriorated under Netanyahu. \"This is not the policy of ⁠the previous government, but that of the new one,\" said Peace Now in a statement. \"Prime Minister ⁠Eisenkot and Defense Minister Lieberman were well aware of the planned meeting and chose not to stop it.\" While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T05:30:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T05:30:00Z",
+                "what": "Israel's Higher Planning Council approved the advancement of plans for 3,104 housing units in the occupied West Bank on Wednesday, ‌according to settlements watchdog Peace Now, in a move likely to spark global ire at Israel's new government. U.N. bodies, Palestinians and most countries view the settlements as illegal under international conventions - a stance ⁠disputed by Israel - and a primary obstacle to peace. Some 500,000 settlers live in the West Bank, home to 3 million Palestinians. Former Israeli Prime Minister Benjamin Netanyahu's government oversaw historic settlement construction that his former far-right Finance Minister Bezalel Smotrich said was aimed at burying the idea of Palestinian statehood in the West ‌Bank. It ⁠remains unclear if Israel's new government, sworn in last week and led by Israeli Prime Minister Gadi Eisenkot, would continue the policy of rapid expansion. Israel's new foreign minister ⁠Yair Lapid on Sunday pledged to engage with states whose ties with Israel deteriorated under Netanyahu. \"This is not the policy of ⁠the previous government, but that of the new one,\" said Peace Now in a statement. \"Prime Minister ⁠Eisenkot and Defense Minister Lieberman were well aware of the planned meeting and chose not to stop it.\" While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             }
           ]
         },
@@ -88729,6 +89905,96 @@
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "translated"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/worldbiz/usa/200m-nvidia-chips-found-stolen-trucks-california-1635646",
+              "en": "$200m of Nvidia chips found in stolen trucks in California",
+              "bn": "",
+              "d_en": "Police in California said on Tuesday that they had recovered more than $200 million (€187 million) worth of stolen Nvidia computer chips after stopping two trucks in Ontario, east of Los Angeles, earlier this month. The valuable haul was recovered following a freeway chase on 9 December, during which one truck driver tried to escape before being arrested. After teaming up with specialist colleagues from the Inland Empire Cargo Theft Task Force, officers said they found a second stolen trailer and arrested a second suspect. Officials also said officers had prevented the theft of a third load of Nvidia chips, but provided no further details. \"The recovered cargo consisted of Nvidia chips with an estimated total retail value exceeding $200 million,\" police said on Tuesday on social media. Authorities have not said what type of chips were stolen. Prices vary widely and can reach hundreds of thousands of dollars for a single chip. \"The investigation remains ongoing as detectives work to identify additional individuals who may have been involved,\" the police statement added. Nathan Weiske of the Fontana Police Department said investigators believed \"a sophisticated criminal syndicate\" was behind the heist. The two suspects, aged 25 and 36, both pleaded not guilty to charges of felony grand theft, as well as taking, damaging and destroying property worth more than $3 million. Both men are being held on bail. This is not the first time authorities have investigated the theft of Nvidia cargo in California. In August, a shipment of Nvidia computer hardware worth $11.4 million disappeared after leaving Oakland, near San Francisco. The cargo was reportedly on its way to Fort Worth, Texas, but authorities lost track of it in San Bernardino County, near Los Angeles — the same area where this month's latest heist was uncovered. \"We are working closely with our law enforcement partners to determine whether the cases may be connected,\" Oakland police said in a statement to the Associated Press.",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T06:15:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T06:15:00Z",
+                "what": "Police in California said on Tuesday that they had recovered more than $200 million (€187 million) worth of stolen Nvidia computer chips after stopping two trucks in Ontario, east of Los Angeles, earlier this month. The valuable haul was recovered following a freeway chase on 9 December, during which one truck driver tried to escape before being arrested. After teaming up with specialist colleagues from the Inland Empire Cargo Theft Task Force, officers said they found a second stolen trailer and arrested a second suspect. Officials also said officers had prevented the theft of a third load of Nvidia chips, but provided no further details. \"The recovered cargo consisted of Nvidia chips with an estimated total retail value exceeding $200 million,\" police said on Tuesday on social media. Authorities have not said what type of chips were stolen. Prices vary widely and can reach hundreds of thousands of dollars for a single chip. \"The investigation remains ongoing as detectives work to identify additional individuals who may have been involved,\" the police statement added. Nathan Weiske of the Fontana Police Department said investigators believed \"a sophisticated criminal syndicate\" was behind the heist. The two suspects, aged 25 and 36, both pleaded not guilty to charges of felony grand theft, as well as taking, damaging and destroying property worth more than $3 million. Both men are being held on bail. This is not the first time authorities have investigated the theft of Nvidia cargo in California. In August, a shipment of Nvidia computer hardware worth $11.4 million disappeared after leaving Oakland, near San Francisco. The cargo was reportedly on its way to Fort Worth, Texas, but authorities lost track of it in San Bernardino County, near Los Angeles — the same area wh"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/world/new-antibiotic-found-canadian-soil-targets-bacteria-cause-tuberculosis-1635626",
+              "en": "New antibiotic found in Canadian soil targets bacteria that cause tuberculosis",
+              "bn": "",
+              "d_en": "Soil from a farmer's field in the Canadian province of Saskatchewan has yielded a new type of antibiotic that targets the bacteria responsible for tuberculosis and other serious infectious diseases, researchers say. In test-tube experiments, the drug, dubbed saskemycin, was exceptionally potent against Mycobacterium tuberculosis and related bacteria, offering a promising starting point in the development of more effective tuberculosis treatments, according to a report published on Wednesday in Nature. The researchers next plan to assess its efficacy in animal testing. Saskemycin, a natural product made by bacteria from the Streptomyces genus, eliminates M. tuberculosis with surgical precision, the researchers said. Study leader Gerard Wright of McMaster University in Hamilton, Ontario, called it \"the most potent antibiotic that we've ever isolated in my lab\". Like other antibiotics, saskemycin interferes with the bacteria's ability to manufacture proteins essential for growth and survival. But it does so at a site on the bacteria's protein-building machinery not targeted by any currently available medicines. Saskemycin's shape is similar to that of a cobra or tadpole, with a 'head' comprising four sugars and a long 'tail' made of an unusual mix of lipids and other chemical compounds, according to a commentary in Nature. \"We've never seen anything that looks like this before,\" Wright said. When they tweaked the chemical structure of the oddly shaped molecule, the antibiotic became effective in test-tube experiments against several other bacterial species that are resistant to many current medicines, such as Staphylococcus aureus , the researchers also found. Tuberculosis primarily attacks the lungs but can spread to other organs. A World Health Organization report published in November estimates that 10.6 million people developed TB and 1.13 million died from it in 2025, keeping it the world's leading cause of death from a single infectious agent. Because work on the new antibiotic focuses primarily on the bacteria that cause tuberculosis, pharmaceutical companies have been largely uninterested in funding it, Wright said. \"The people who get TB are the poorest on the planet, so tackling the problem is left mostly to non-governmental organisations like the TB Alliance,\" he said. \"We plan to seek support from some of these once we show efficacy in an animal model of infection.\"",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T05:45:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T05:45:00Z",
+                "what": "Soil from a farmer's field in the Canadian province of Saskatchewan has yielded a new type of antibiotic that targets the bacteria responsible for tuberculosis and other serious infectious diseases, researchers say. In test-tube experiments, the drug, dubbed saskemycin, was exceptionally potent against Mycobacterium tuberculosis and related bacteria, offering a promising starting point in the development of more effective tuberculosis treatments, according to a report published on Wednesday in Nature. The researchers next plan to assess its efficacy in animal testing. Saskemycin, a natural product made by bacteria from the Streptomyces genus, eliminates M. tuberculosis with surgical precision, the researchers said. Study leader Gerard Wright of McMaster University in Hamilton, Ontario, called it \"the most potent antibiotic that we've ever isolated in my lab\". Like other antibiotics, saskemycin interferes with the bacteria's ability to manufacture proteins essential for growth and survival. But it does so at a site on the bacteria's protein-building machinery not targeted by any currently available medicines. Saskemycin's shape is similar to that of a cobra or tadpole, with a 'head' comprising four sugars and a long 'tail' made of an unusual mix of lipids and other chemical compounds, according to a commentary in Nature. \"We've never seen anything that looks like this before,\" Wright said. When they tweaked the chemical structure of the oddly shaped molecule, the antibiotic became effective in test-tube experiments against several other bacterial species that are resistant to many current medicines, such as Staphylococcus aureus , the researchers also found. Tuberculosis primarily attacks the lungs but can spread to other organs. A World Health Organization report publis"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/rangamati-celebrates-liberation-day-today-1635616",
+              "en": "Rangamati celebrates Liberation Day today",
+              "bn": "",
+              "d_en": "Rangamati is observing its Liberation Day today (17 December), commemorating the district's final liberation from enemy occupation on 17 December 1971, a day after the country's historic Victory Day. Although Pakistani occupation forces left Rangamati on 16 December 1971, their collaborators, the Mizo tribal militia, remained in the area, delaying its complete liberation by another day. On this day, the national flag of independent Bangladesh was hoisted in Rangamati, marking the final victory over the remaining enemy forces in the Chittagong Hill Tracts. The flag was raised in front of the then-old court building, which now houses the headquarters of the Chittagong Hill Tracts Development Board. Freedom fighter Colonel (Retd.) Manish Dewan, commander of the Bangladesh Liberation Force (BLF), hoisted the national flag. Following the outbreak of the Liberation War in March 1971, Pakistani occupation forces captured Rangamati, Ramgarh and Bandarban, which were then part of the undivided Chittagong Hill Tracts, in May that year. In the final phase of the nine-month-long Liberation War, the Bangladesh Air Force launched an aerial attack on Pakistani military positions in Barkal of Rangamati on 14 December, using two combat aircraft. Speaking to BSS, Iqbal Hossain Chowdhury, district commander of the freedom fighters in Rangamati, said the Allied forces and the Mukti Bahini launched an offensive against Pakistani troops in Barkal on 15 December. Unable to withstand the joint forces' offensive, Pakistani troops retreated, paving the way for the Allied forces and freedom fighters to advance and secure the area. Although Pakistani forces surrendered at the Racecourse Ground in Dhaka on 16 December, the presence of the Mizo tribal militia, which had collaborated with the occupation forces, prevented Rangamati from being completely liberated on the same day. Freedom fighter Mahabub Alam told BSS that the Mizo militia eventually fled Rangamati after failing to withstand the resistance of the Mukti Bahini. Thus, on 17 December 1971, Rangamati was finally freed from all enemy forces, and the national flag was hoisted, ushering in a new chapter in the district's history. Following the hoisting of the flag, thousands of jubilant people took to the streets to celebrate their long-awaited freedom.",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T05:40:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T05:40:00Z",
+                "what": "Rangamati is observing its Liberation Day today (17 December), commemorating the district's final liberation from enemy occupation on 17 December 1971, a day after the country's historic Victory Day. Although Pakistani occupation forces left Rangamati on 16 December 1971, their collaborators, the Mizo tribal militia, remained in the area, delaying its complete liberation by another day. On this day, the national flag of independent Bangladesh was hoisted in Rangamati, marking the final victory over the remaining enemy forces in the Chittagong Hill Tracts. The flag was raised in front of the then-old court building, which now houses the headquarters of the Chittagong Hill Tracts Development Board. Freedom fighter Colonel (Retd.) Manish Dewan, commander of the Bangladesh Liberation Force (BLF), hoisted the national flag. Following the outbreak of the Liberation War in March 1971, Pakistani occupation forces captured Rangamati, Ramgarh and Bandarban, which were then part of the undivided Chittagong Hill Tracts, in May that year. In the final phase of the nine-month-long Liberation War, the Bangladesh Air Force launched an aerial attack on Pakistani military positions in Barkal of Rangamati on 14 December, using two combat aircraft. Speaking to BSS, Iqbal Hossain Chowdhury, district commander of the freedom fighters in Rangamati, said the Allied forces and the Mukti Bahini launched an offensive against Pakistani troops in Barkal on 15 December. Unable to withstand the joint forces' offensive, Pakistani troops retreated, paving the way for the Allied forces and freedom fighters to advance and secure the area. Although Pakistani forces surrendered at the Racecourse Ground in Dhaka on 16 December, the presence of the Mizo tribal militia, which had collaborated with the occupat"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/world/south-asia/global-confectionery-cola-giants-rally-against-indias-near-school-food-curbs",
+              "en": "Global confectionery, cola giants rally against India&#039;s near-school food curbs",
+              "bn": "",
+              "d_en": "A lobby group representing global confectionery brands such as Cadbury and Mentos has told India that banning the sale of sugary and fatty foods to children within 50 metres of schools would be unconstitutional, according to a letter reviewed by Reuters. It is the first major industry protest against the proposal. A separate confidential letter from a group representing PepsiCo and Coca-Cola, both of which consider India a key growth market, has also opposed the proposal, saying it would be ineffective and hurt sales. India has been considering a ban on the sale of high-fat, sugar and salt (HFSS) foods near all its 1.5 million schools as it seeks to control rising rates of childhood obesity. The move coincides with an intensifying food safety drive this year, which has included raids on restaurants such as Domino's over hygiene violations and action against companies such as Diageo over product labelling. While the proposed federal law aims to prevent shops near schools from selling and advertising HFSS products to schoolchildren, the western state of Maharashtra, home to Mumbai, has adopted a stricter approach. It has already banned shops within 50 metres (55 yards) of schools from selling such products, and officials have ordered dozens of outlets to close, Reuters has reported. A trade group representing Cadbury-maker Mondelez, Mentos and Alpenliebe-maker Perfetti Van Melle, and Snickers-maker Mars Wrigley launched a strong private protest against the proposed ban in October, arguing that it could breach the constitution, which guarantees the right to trade. \"The Constitution of India guarantees the right to ... carry on any occupation, trade, or business. A sweeping, spatial ban on selling legally approved, safe, packaged food items is an 'unreasonable restriction' that fails the test of proportionality,\" the Indian Confectionery Manufacturers Association wrote in a confidential letter reviewed by Reuters. The proposal \"discriminates\" against formal, tax-paying retailers while encouraging informal street hawkers, who can easily evade perimeter rules by moving around, it added. US-based Mondelez and Mars, and European confectionery giant Perfetti Van Melle, did not respond to Reuters' queries. The Indian confectionery lobby group also did not respond. There is no fixed timeline for implementing the proposal, as India is still considering the thresholds that would define what qualifies as sugary or fatty food. The plan was open for public consultation until October. The Food Safety and Standards Authority of India did not respond to queries. The schools proposal is also seen as posing a challenge for companies such as PepsiCo, Coca-Cola, Unilever and Mondelez, whose trade groups have already failed to prevent the introduction of stricter food warning labels on packaged food and drinks. India's confectionery market was worth $4.8 billion last year, according to Ken Research, with demand rising steadily in the country of 1.4 billion people.",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T05:40:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T05:40:00Z",
+                "what": "A lobby group representing global confectionery brands such as Cadbury and Mentos has told India that banning the sale of sugary and fatty foods to children within 50 metres of schools would be unconstitutional, according to a letter reviewed by Reuters. It is the first major industry protest against the proposal. A separate confidential letter from a group representing PepsiCo and Coca-Cola, both of which consider India a key growth market, has also opposed the proposal, saying it would be ineffective and hurt sales. India has been considering a ban on the sale of high-fat, sugar and salt (HFSS) foods near all its 1.5 million schools as it seeks to control rising rates of childhood obesity. The move coincides with an intensifying food safety drive this year, which has included raids on restaurants such as Domino's over hygiene violations and action against companies such as Diageo over product labelling. While the proposed federal law aims to prevent shops near schools from selling and advertising HFSS products to schoolchildren, the western state of Maharashtra, home to Mumbai, has adopted a stricter approach. It has already banned shops within 50 metres (55 yards) of schools from selling such products, and officials have ordered dozens of outlets to close, Reuters has reported. A trade group representing Cadbury-maker Mondelez, Mentos and Alpenliebe-maker Perfetti Van Melle, and Snickers-maker Mars Wrigley launched a strong private protest against the proposed ban in October, arguing that it could breach the constitution, which guarantees the right to trade. \"The Constitution of India guarantees the right to ... carry on any occupation, trade, or business. A sweeping, spatial ban on selling legally approved, safe, packaged food items is an 'unreasonable restriction' "
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/105-artworks-legendary-artists-display-shilpakala-academy-1635596",
+              "en": "105 artworks by legendary artists on display at Shilpakala Academy",
+              "bn": "",
+              "d_en": "A month-long fine arts exhibition featuring 105 paintings and sculptures by renowned Bangladeshi artists, including Shilpacharya Zainul Abedin, SM Sultan, Kamrul Hassan, Shafiuuddin Ahmed, Mohammad Kibria and Aminul Islam, began today (17 December). The exhibition, showcasing artworks collected by Bangladesh Shilpakala Academy over the past 52 years, was inaugurated by Cultural Affairs Secretary Yasmin Begum at Gallery-2 of the National Art Gallery this afternoon, marking the Great Victory Day. Organised by the academy's Department of Fine Arts, the exhibition features paintings and sculptures by internationally acclaimed artists who made significant contributions to the history of modern and contemporary art in Bangladesh. Works by Kaiyum Chowdhury, Rashid Choudhury and Murtaja Baseer, among many other distinguished artists, are also on display. Poet, lyricist and novelist Md Latiful Islam Shibli, Director General of Bangladesh Shilpakala Academy, attended the inaugural ceremony. In his inaugural remarks, Director General Md Latiful Islam Shibli said the academy had organised the rare and distinctive fine arts exhibition on the occasion of the Great Victory Day. He said that although such exhibitions attracted widespread public interest and large crowds in other countries, Bangladesh had yet to reach a similar level in the practice of art and culture. He said the exhibition would highlight the historical continuity, aesthetic diversity and creative evolution of Bangladesh's art, making it a significant addition to efforts to understand the country's artistic heritage and contemporary art practices. Among the distinguished guests were Ekushey Padak-winning artist Monirul Islam, SM Sultan Award-winning artist and Prof Abdus Shakur Shah, Director of the academy's Department of Fine Arts Abdul Halim Chanchal, and Director of the Cultural Branding, Festival and Production Department Daniel Afzalur Rahman. Speakers at the event said the exhibition would showcase the richness, heritage, evolution and multidimensional diversity of fine arts in Bangladesh. It would also offer young audiences and art enthusiasts an opportunity to view the works of the country's renowned artists up close. The exhibition will remain open to visitors until January 16, 2027. It can be visited from 11 am to 8 pm from Sunday to Thursday and from 3 pm to 8 pm on Friday and Saturday. The exhibition at Gallery-2 of the National Art Gallery is open to all. Shilpakala Academy / Shilpacharya Zainul Abedin / SM Sultan / GM Kamrul Hassan / Shafiuuddin Ahmed / Mohammad Kibria",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T05:25:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T05:25:00Z",
+                "what": "A month-long fine arts exhibition featuring 105 paintings and sculptures by renowned Bangladeshi artists, including Shilpacharya Zainul Abedin, SM Sultan, Kamrul Hassan, Shafiuuddin Ahmed, Mohammad Kibria and Aminul Islam, began today (17 December). The exhibition, showcasing artworks collected by Bangladesh Shilpakala Academy over the past 52 years, was inaugurated by Cultural Affairs Secretary Yasmin Begum at Gallery-2 of the National Art Gallery this afternoon, marking the Great Victory Day. Organised by the academy's Department of Fine Arts, the exhibition features paintings and sculptures by internationally acclaimed artists who made significant contributions to the history of modern and contemporary art in Bangladesh. Works by Kaiyum Chowdhury, Rashid Choudhury and Murtaja Baseer, among many other distinguished artists, are also on display. Poet, lyricist and novelist Md Latiful Islam Shibli, Director General of Bangladesh Shilpakala Academy, attended the inaugural ceremony. In his inaugural remarks, Director General Md Latiful Islam Shibli said the academy had organised the rare and distinctive fine arts exhibition on the occasion of the Great Victory Day. He said that although such exhibitions attracted widespread public interest and large crowds in other countries, Bangladesh had yet to reach a similar level in the practice of art and culture. He said the exhibition would highlight the historical continuity, aesthetic diversity and creative evolution of Bangladesh's art, making it a significant addition to efforts to understand the country's artistic heritage and contemporary art practices. Among the distinguished guests were Ekushey Padak-winning artist Monirul Islam, SM Sultan Award-winning artist and Prof Abdus Shakur Shah, Director of the academy's Departme"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             }
           ]
         },
@@ -89246,6 +90512,18 @@
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "translated"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/jago-jobs/news/1191097",
+              "en": "Original Bangla headline: ব্র্যাকনেটে নিয়োগ, ২২ বছর হলেই আবেদন",
+              "bn": "ব্র্যাকনেটে নিয়োগ, ২২ বছর হলেই আবেদন",
+              "d_en": "Original Bengali-source description: তথ্যপ্রযুক্তি ভিত্তিক প্রতিষ্ঠান ব্র্যাকনেট লিমিটেড ‘এক্সিকিউটিভ’ পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ করেছে। এরই মধ্যে আবেদন শুরু হয়েছে, চলবে ১৩ জানুয়ারি পর্যন্ত...",
+              "d_bn": "তথ্যপ্রযুক্তি ভিত্তিক প্রতিষ্ঠান ব্র্যাকনেট লিমিটেড ‘এক্সিকিউটিভ’ পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ করেছে। এরই মধ্যে আবেদন শুরু হয়েছে, চলবে ১৩ জানুয়ারি পর্যন্ত...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:18:40Z",
+              "date": "2026-12-17"
             }
           ]
         },
@@ -94107,6 +95385,24 @@
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "translated"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/all-must-work-together-build-prosperous-developed-bangladesh-labour-minister-1635651",
+              "en": "All must work together to build prosperous, developed Bangladesh: Labour Minister",
+              "bn": "",
+              "d_en": "Labour and Employment Minister Ariful Haque Choudhury today (17 December) called upon all to work together, drawing inspiration from the spirit of the Great Liberation War to build a prosperous, developed and beautiful Bangladesh. He said Bangladesh still had immense untapped potential even 55 years after independence, adding that the government had taken various initiatives to realise that potential through collective efforts. The minister made the remarks while addressing a cultural programme and prize-giving ceremony organised at the Sylhet District Shilpakala Academy today to mark the Great Victory Day. Speaking as the chief guest, Ariful said the government had identified the country's development prospects and existing challenges after assuming office and had taken initiatives to address them. He emphasised the importance of coordinated efforts involving government and private sector institutions, as well as people from all walks of life, to achieve the country's development goals. On the occasion, the minister paid deep tribute to Shaheed President Ziaur Rahman and all the martyrs who made the supreme sacrifice during the Liberation War. He also wished good health and longevity for the surviving freedom fighters. Sylhet Deputy Commissioner Abdullah Al Mamun presided over the programme. Divisional Commissioner Md. Mashiur Rahman, Sylhet Range Deputy Inspector General Md. Jahangir Hossain and Superintendent of Police Dr Chowdhury Md. Jaber Sadek, among others, addressed the programme. Labour and Employment Minister Ariful Haque Choudhury / Sylhet District Shilpakala Academy While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T05:40:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T05:40:00Z",
+                "what": "Labour and Employment Minister Ariful Haque Choudhury today (17 December) called upon all to work together, drawing inspiration from the spirit of the Great Liberation War to build a prosperous, developed and beautiful Bangladesh. He said Bangladesh still had immense untapped potential even 55 years after independence, adding that the government had taken various initiatives to realise that potential through collective efforts. The minister made the remarks while addressing a cultural programme and prize-giving ceremony organised at the Sylhet District Shilpakala Academy today to mark the Great Victory Day. Speaking as the chief guest, Ariful said the government had identified the country's development prospects and existing challenges after assuming office and had taken initiatives to address them. He emphasised the importance of coordinated efforts involving government and private sector institutions, as well as people from all walks of life, to achieve the country's development goals. On the occasion, the minister paid deep tribute to Shaheed President Ziaur Rahman and all the martyrs who made the supreme sacrifice during the Liberation War. He also wished good health and longevity for the surviving freedom fighters. Sylhet Deputy Commissioner Abdullah Al Mamun presided over the programme. Divisional Commissioner Md. Mashiur Rahman, Sylhet Range Deputy Inspector General Md. Jahangir Hossain and Superintendent of Police Dr Chowdhury Md. Jaber Sadek, among others, addressed the programme. Labour and Employment Minister Ariful Haque Choudhury / Sylhet District Shilpakala Academy While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             }
           ]
         },
@@ -100677,7 +101973,7 @@
   "digest": [
     {
       "date": "2026-12-17",
-      "updatedAt": "2026-12-17T05:33:46Z",
+      "updatedAt": "2026-12-17T06:29:59Z",
       "topics": [
         {
           "cat": "intl",
@@ -103042,6 +104338,358 @@
           "url": "https://www.tbsnews.net/world/south-asia/india-coal-mine-rescue-hampered-toxic-gas-18-dead-dozens-still-missing-1635576",
           "date": "2026-12-17",
           "publishedAt": "2026-12-17T05:10:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: চাঁদপুর সরকারি কলেজের শিক্ষা সফরের বাস দুর্ঘটনায় চালক নিহত, আহত ২০",
+          "title_bn": "চাঁদপুর সরকারি কলেজের শিক্ষা সফরের বাস দুর্ঘটনায় চালক নিহত, আহত ২০",
+          "sum_bn": "ফেনীর চাঁদপুর সরকারি কলেজের শিক্ষা সফরের বাস দুর্ঘটনার কবলে পড়ে চালক ফিরোজ ঘটনাস্থলেই নিহত হয়েছেন। এ ঘটনায় কলেজের শিক্ষক ও শিক্ষার্থীসহ অন্তত ২০ জন গুরুতর আহত হয়েছেন...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1191101",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T06:28:13Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: নিয়ন্ত্রণ হারিয়ে বিদ্যুতের খুঁটিতে বাসের ধাক্কা, সুপারভাইজার নিহত",
+          "title_bn": "নিয়ন্ত্রণ হারিয়ে বিদ্যুতের খুঁটিতে বাসের ধাক্কা, সুপারভাইজার নিহত",
+          "sum_bn": "ফেনীতে যাত্রীবাহী বাস নিয়ন্ত্রণ হারিয়ে রাস্তার পাশে বিদ্যুতের খুঁটিতে ধাক্কা খেয়েছে। এতে বাসের সুপারভাইজার নিহত ও কয়েকজন যাত্রী আহত হয়েছেন...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1191099",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T06:24:21Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: বিজয়ের আবহে মালয়েশিয়ায় বাংলাদেশ হাইকমিশন",
+          "title_bn": "বিজয়ের আবহে মালয়েশিয়ায় বাংলাদেশ হাইকমিশন",
+          "sum_bn": "যথাযোগ্য মর্যাদা, গভীর শ্রদ্ধা ও উৎসবমুখর পরিবেশে মালয়েশিয়ায় বাংলাদেশ হাইকমিশনে মহান বিজয় দিবস উদযাপিত হয়েছে। জাতীয় পতাকা উত্তোলন, রাষ্ট্রীয় বাণী পাঠ, মুক্তিযুদ্ধভিত্তিক...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/probash/news/1191098",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T06:22:38Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "sci",
+          "title_en": "Original Bangla headline: ব্র্যাকনেটে নিয়োগ, ২২ বছর হলেই আবেদন",
+          "title_bn": "ব্র্যাকনেটে নিয়োগ, ২২ বছর হলেই আবেদন",
+          "sum_bn": "তথ্যপ্রযুক্তি ভিত্তিক প্রতিষ্ঠান ব্র্যাকনেট লিমিটেড ‘এক্সিকিউটিভ’ পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ করেছে। এরই মধ্যে আবেদন শুরু হয়েছে, চলবে ১৩ জানুয়ারি পর্যন্ত...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/jago-jobs/news/1191097",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T06:18:40Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "intl",
+          "title_en": "$200m of Nvidia chips found in stolen trucks in California",
+          "title_bn": "",
+          "sum_bn": "",
+          "src": "The Business Standard",
+          "url": "https://www.tbsnews.net/worldbiz/usa/200m-nvidia-chips-found-stolen-trucks-california-1635646",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T06:15:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "hlt",
+          "title_en": "Original Bangla headline: হজযাত্রীদের স্বাস্থ্য পরীক্ষা শুরু",
+          "title_bn": "হজযাত্রীদের স্বাস্থ্য পরীক্ষা শুরু",
+          "sum_bn": "২০২৭ সালের হজে গমনেচ্ছু বাংলাদেশি হজযাত্রীদের স্বাস্থ্য পরীক্ষা কার্যক্রম শুরু হয়েছে। মঙ্গলবার (১৫ ডিসেম্বর) থেকে সারাদেশের নির্ধারিত সরকারি হাসপাতাল, স্বাস্থ্যকেন্দ্র ও ডায়াগনস্টিক সেন্টারে এ কার্যক্রম শুরু হয়েছে...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1191096",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T06:13:40Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "sport",
+          "title_en": "Original Bangla headline: ক্যানসারজয়ী সেই হলার এখন জাপানে ফুটবলার, টিকটকার ও ইনফ্লুয়েন্সার",
+          "title_bn": "ক্যানসারজয়ী সেই হলার এখন জাপানে ফুটবলার, টিকটকার ও ইনফ্লুয়েন্সার",
+          "sum_bn": "২০২২ সালের জুলাইয়ে আয়াক্স থেকে বরুসিয়া ডর্টমুন্ডে যোগ দেওয়ার কিছুদিন পরই তাঁর অণ্ডকোষে ক্যানসার ধরা পড়ে।",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/sports/cricket/m455ut1365",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T06:13:13Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: ট্রেড ইউনিয়ন নেতা ও শ্রমিকদের মুক্তি চায় আন্তর্জাতিক পোশাক সংগঠন",
+          "title_bn": "ট্রেড ইউনিয়ন নেতা ও শ্রমিকদের মুক্তি চায় আন্তর্জাতিক পোশাক সংগঠন",
+          "sum_bn": "বাংলাদেশে গ্রেফতার দুই ট্রেড ইউনিয়ন নেতাসহ কয়েকশ শ্রমিকের অবিলম্বে মুক্তি ও তাদের বিরুদ্ধে আনা অভিযোগ প্রত্যাহারের আহ্বান জানিয়েছে যুক্তরাষ্ট্রভিত্তিক...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/economy/news/1191094",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T06:12:03Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: মোহাম্মদপুরে আটকে রেখে চাঁদা আদায়ের অভিযোগে ছাত্রদল নেতাসহ গ্রেপ্তার ৪",
+          "title_bn": "মোহাম্মদপুরে আটকে রেখে চাঁদা আদায়ের অভিযোগে ছাত্রদল নেতাসহ গ্রেপ্তার ৪",
+          "sum_bn": "২১৯ নম্বর কক্ষে আটকে রেখে তাঁদের মারধর করা হয়। তাঁদের কাছ থেকে অন্তত ১২ লাখ টাকা আদায় করা হয়। এ ছাড়া প্রাইভেট কার, মোটরসাইকেল ও ল্যাপটপ নিয়ে নেওয়া হয়।",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/bangladesh/capital/z1967mixyx",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T06:11:45Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: কাউকে অহংকারী বা অলস ভাবার আগে যে বিষয়গুলো ভেবে দেখবেন",
+          "title_bn": "কাউকে অহংকারী বা অলস ভাবার আগে যে বিষয়গুলো ভেবে দেখবেন",
+          "sum_bn": "কাউকে অহংকারী বা অলস ভাবার আগে যে বিষয়গুলো ভেবে দেখবেন",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/lifestyle/7ocq4758s9",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T06:09:14Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: মিরসরাইয়ে জেঁকে বসেছে শীত, তাপমাত্রা ১০ ডিগ্রি",
+          "title_bn": "মিরসরাইয়ে জেঁকে বসেছে শীত, তাপমাত্রা ১০ ডিগ্রি",
+          "sum_bn": "চট্টগ্রামের মিরসরাইয়ে জেঁকে বসেছে শীত। বৃহস্পতিবার (১৭ ডিসেম্বর) ভোরে মৌসুমের সর্বনিম্ন তাপমাত্রা ১০ ডিগ্রি সেলসিয়াস রেকর্ড করা হয়েছে...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1191093",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T06:07:49Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: ১৫ কোটি রুপিতে রাজস্থানে বাংলাদেশি পেসার নাহিদ",
+          "title_bn": "১৫ কোটি রুপিতে রাজস্থানে বাংলাদেশি পেসার নাহিদ",
+          "sum_bn": "১৫ কোটি রুপিতে রাজস্থানে বাংলাদেশি পেসার নাহিদ",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/sports/cricket/15-kotti-rupite-raajsthaane-baanlaadeshi-pesaar-naahid",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T06:07:25Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: কয়েকজনের দুর্নীতিতে বিচার বিভাগ আস্থার সংকটে পড়ুক, তা চাই না",
+          "title_bn": "কয়েকজনের দুর্নীতিতে বিচার বিভাগ আস্থার সংকটে পড়ুক, তা চাই না",
+          "sum_bn": "হাতেগোনা কয়েকজন দুর্নীতিবাজ কর্মকর্তার কারণে পুরো বিচার বিভাগ জনআস্থার সংকটে পড়ুক, তা কাম্য নয় বলে মন্তব্য করেছেন আইন, বিচার ও সংসদ বিষয়কমন্ত্রী মো. আসাদুজ্জামান...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1191092",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T06:06:57Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: আনন্দে কাঁদলেন বীর মুক্তিযোদ্ধা রাজিয়া খাতুন",
+          "title_bn": "আনন্দে কাঁদলেন বীর মুক্তিযোদ্ধা রাজিয়া খাতুন",
+          "sum_bn": "রাজিয়া খাতুন। বীর মুক্তিযোদ্ধা। জন্ম তার ময়মনসিংহে। একাত্তরে পাকিস্তানি বাহিনীর হাত থেকে পালিয়ে সম্মুখসমরে অংশ নেন তিনি। এ ছাড়া মুক্তিযোদ্ধাদের.....",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/entertainment/news/1191090",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T06:06:20Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: এপস্টেইন সংক্রান্ত নথি প্রকাশের বিলে ট্রাম্পের ভেটো",
+          "title_bn": "এপস্টেইন সংক্রান্ত নথি প্রকাশের বিলে ট্রাম্পের ভেটো",
+          "sum_bn": "যৌন অপরাধে দণ্ডিত জেফরি এপস্টেইন সংক্রান্ত আরও নথি প্রকাশে বিচার বিভাগকে বাধ্য করার একটি বিলে ভেটো দিয়েছেন যুক্তরাষ্ট্রের প্রেসিডেন্ট ডোনাল্ড ট্রাম্প...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/international/news/1191088",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T06:05:14Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: কার্যালয় নিয়ন্ত্রণ নেওয়ার অভিযোগ হল সংসদ নেতাদের, ছাত্রদল বলছে ‘আড্ডা’",
+          "title_bn": "কার্যালয় নিয়ন্ত্রণ নেওয়ার অভিযোগ হল সংসদ নেতাদের, ছাত্রদল বলছে ‘আড্ডা’",
+          "sum_bn": "ঢাকা বিশ্ববিদ্যালয় (ঢাবি) কেন্দ্রীয় ছাত্র সংসদ (ডাকসু) ও হল সংসদের মেয়াদ শেষ হওয়ার পর সলিমুল্লাহ মুসলিম (এসএম) হল সংসদ কার্যালয়ের ব্যবহার ও নিয়ন্ত্রণ নিয়ে পাল্টাপাল্টি বক্তব্য দিয়েছেন হল শাখা ছাত্রদলের নেতাকর্মী ও সদ্য সাবেক হল সংসদের নেতারা...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/campus/news/1191087",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T06:04:15Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "sport",
+          "title_en": "Shariatpur-Chandpur ferry services resume after 3.5-hour disruption caused by dense fog",
+          "title_bn": "",
+          "sum_bn": "",
+          "src": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/shariatpur-chandpur-ferry-services-resume-after-35-hour-disruption-caused-dense-fog",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T06:00:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: মঞ্চে জেমস, সামনে জনসমুদ্র",
+          "title_bn": "মঞ্চে জেমস, সামনে জনসমুদ্র",
+          "sum_bn": "মঞ্চে জেমস, সামনে জনসমুদ্র",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/entertainment/song/qsvqlagh7q",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T06:00:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: ইন্টারকন্টিনেন্টাল কাপে আবারও চ্যাম্পিয়ন পিএসজি",
+          "title_bn": "ইন্টারকন্টিনেন্টাল কাপে আবারও চ্যাম্পিয়ন পিএসজি",
+          "sum_bn": "ইন্টারকন্টিনেন্টাল কাপে আবারও চ্যাম্পিয়ন পিএসজি",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/sports/football/1191086",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T05:59:39Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: সংবর্ধনা অনুষ্ঠানে মুক্তিযোদ্ধাদের ইউএনও’র পায়ের কাছে বসানোর অভিযোগ",
+          "title_bn": "সংবর্ধনা অনুষ্ঠানে মুক্তিযোদ্ধাদের ইউএনও’র পায়ের কাছে বসানোর অভিযোগ",
+          "sum_bn": "সংবর্ধনা অনুষ্ঠানে মুক্তিযোদ্ধাদের ইউএনও’র পায়ের কাছে বসানোর অভিযোগ",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1191085",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T05:52:35Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: বন্ধুর মৃত্যুতে শোক জানিয়ে ফেসবুকে পোস্ট, সাত ঘণ্টা পর মারা গেলেন তিনিও",
+          "title_bn": "বন্ধুর মৃত্যুতে শোক জানিয়ে ফেসবুকে পোস্ট, সাত ঘণ্টা পর মারা গেলেন তিনিও",
+          "sum_bn": "বন্ধুর মৃত্যুর খবর নিজের ফেসবুক আইডিতে পোস্ট করে শোক প্রকাশ করেছিলেন সাদ্দাম বিন আজিজ। সাত ঘণ্টা পর মোটরসাইকেল দুর্ঘটনায় তাঁরও মৃত্যু হয়েছে।",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/bangladesh/district/llk38eqln2",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T05:51:38Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: পুরোনো ঋণ কর্মসূচি বাদ, নতুন ঋণের আলোচনা করতে জানুয়ারিতে আসছে আইএমএফ মিশন",
+          "title_bn": "পুরোনো ঋণ কর্মসূচি বাদ, নতুন ঋণের আলোচনা করতে জানুয়ারিতে আসছে আইএমএফ মিশন",
+          "sum_bn": "পুরোনো ঋণ কর্মসূচি বাদ, নতুন ঋণের আলোচনা করতে জানুয়ারিতে আসছে আইএমএফ মিশন",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/business/economics/uqj7dypchn",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T05:46:03Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "intl",
+          "title_en": "New antibiotic found in Canadian soil targets bacteria that cause tuberculosis",
+          "title_bn": "",
+          "sum_bn": "",
+          "src": "The Business Standard",
+          "url": "https://www.tbsnews.net/world/new-antibiotic-found-canadian-soil-targets-bacteria-cause-tuberculosis-1635626",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T05:45:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "intl",
+          "title_en": "Rangamati celebrates Liberation Day today",
+          "title_bn": "",
+          "sum_bn": "",
+          "src": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/rangamati-celebrates-liberation-day-today-1635616",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T05:40:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "intl",
+          "title_en": "Global confectionery, cola giants rally against India&#039;s near-school food curbs",
+          "title_bn": "",
+          "sum_bn": "",
+          "src": "The Business Standard",
+          "url": "https://www.tbsnews.net/world/south-asia/global-confectionery-cola-giants-rally-against-indias-near-school-food-curbs",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T05:40:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "pol",
+          "title_en": "All must work together to build prosperous, developed Bangladesh: Labour Minister",
+          "title_bn": "",
+          "sum_bn": "",
+          "src": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/all-must-work-together-build-prosperous-developed-bangladesh-labour-minister-1635651",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T05:40:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: ৯ জেলার ওপর দিয়ে বয়ে যাচ্ছে মৃদু শৈত্যপ্রবাহ",
+          "title_bn": "৯ জেলার ওপর দিয়ে বয়ে যাচ্ছে মৃদু শৈত্যপ্রবাহ",
+          "sum_bn": "৯ জেলার ওপর দিয়ে বয়ে যাচ্ছে মৃদু শৈত্যপ্রবাহ",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1191083",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T05:37:32Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: আজ ৯ জেলায় শৈত্যপ্রবাহ, এমন থাকবে কয় দিন",
+          "title_bn": "আজ ৯ জেলায় শৈত্যপ্রবাহ, এমন থাকবে কয় দিন",
+          "sum_bn": "আজ দেশের সর্বনিম্ন তাপমাত্রা রেকর্ড করা হয়েছে পঞ্চগড়ের তেঁতুলিয়ায়, ৮ ডিগ্রি সেলসিয়াস। গতকাল এখানেই দেশের সর্বনিম্ন তাপমাত্রা রেকর্ড করা হয়েছিল ৭ দশমিক ২ ডিগ্রি সেলসিয়াস।",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/bangladesh/environment/89vxdnk98j",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T05:34:34Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: ফিলিপাইনের প্রেসিডেন্টকে হত্যার হুমকির পর দুতার্তের মেয়ে ভাইস প্রেসিডেন্ট সারা অভিশংসনের মুখে",
+          "title_bn": "ফিলিপাইনের প্রেসিডেন্টকে হত্যার হুমকির পর দুতার্তের মেয়ে ভাইস প্রেসিডেন্ট সারা অভিশংসনের মুখে",
+          "sum_bn": "সারা দুতার্তে দেশটির সাবেক প্রেসিডেন্ট রদ্রিগো দুতার্তের মেয়ে। নিজের পদ ধরে রাখতে হলে সারাকে অন্তত সাতজন সিনেটরের সমর্থন পেতে হবে।",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/world/asia/oqxi6vw0zu",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T05:31:02Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "eco",
+          "title_en": "Israel approves the advancement of new settlement plans in occupied West Bank",
+          "title_bn": "",
+          "sum_bn": "",
+          "src": "The Business Standard",
+          "url": "https://www.tbsnews.net/world/israel-approves-advancement-new-settlement-plans-occupied-west-bank-1635591",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T05:30:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "intl",
+          "title_en": "105 artworks by legendary artists on display at Shilpakala Academy",
+          "title_bn": "",
+          "sum_bn": "",
+          "src": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/105-artworks-legendary-artists-display-shilpakala-academy-1635596",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T05:25:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: পাহাড়ের নির্মল শৈশব",
+          "title_bn": "পাহাড়ের নির্মল শৈশব",
+          "sum_bn": "পাহাড়ের নির্মল শৈশব",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/photo/bangladesh/mqb4j3v6i3",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T04:53:24Z",
           "feed": "rss"
         }
       ],
@@ -131177,7 +132825,7 @@
     ]
   },
   "collectorStatus": {
-    "checkedAt": "2026-12-17T05:34:45Z",
+    "checkedAt": "2026-12-17T06:32:01Z",
     "intervalMinutes": 15,
     "status": "warning",
     "feeds": [
@@ -131203,14 +132851,14 @@
       {
         "source": "Prothom Alo",
         "status": "ok",
-        "items": 44,
+        "items": 45,
         "seconds": 0.1
       },
       {
         "source": "Jago News 24",
         "status": "ok",
         "items": 80,
-        "seconds": 1.2
+        "seconds": 1.0
       },
       {
         "source": "Dhaka Tribune",
@@ -131223,33 +132871,32 @@
         "source": "BBC World",
         "status": "ok",
         "items": 28,
-        "seconds": 0.7
+        "seconds": 0.2
       },
       {
         "source": "UN News",
-        "status": "warning",
-        "items": 0,
-        "seconds": 0.1,
-        "message": "Feed responded, but no recent items could be parsed."
+        "status": "ok",
+        "items": 21,
+        "seconds": 0.1
       }
     ],
-    "feedSuccess": 5,
+    "feedSuccess": 6,
     "feedTotal": 8,
     "jobs": {
       "source": "Teletalk official live jobs list",
       "status": "ok",
       "activeJobs": 43,
-      "checkedAt": "2026-12-17T05:34:45Z"
+      "checkedAt": "2026-12-17T06:32:01Z"
     },
     "privateJobs": {
       "status": "ok",
       "source": "DhakaCareers",
       "activeJobs": 7,
-      "changed": true,
+      "changed": false,
       "checkedAt": "2026-12-17"
     },
-    "privateJobsChanged": true,
-    "newRssStories": 6,
+    "privateJobsChanged": false,
+    "newRssStories": 32,
     "existingStoriesEnriched": 0,
     "archiveHeadlinesAdded": 0,
     "jobsChanged": false,
@@ -131259,7 +132906,7 @@
     "status": "ok",
     "source": "DhakaCareers",
     "activeJobs": 7,
-    "changed": true,
+    "changed": false,
     "checkedAt": "2026-12-17"
   }
 }
