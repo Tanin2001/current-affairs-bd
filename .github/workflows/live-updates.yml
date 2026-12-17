@@ -1,4 +1,4 @@
-name: Live news and job updates
+name: Priority Current Affairs and Job Updates
 
 on:
   push:
@@ -6,15 +6,11 @@ on:
     paths:
       - "scripts/current_affairs_watch.py"
       - "scripts/live_collector.py"
-      - "scripts/current_affairs_collector.py"
-      - "data/current_affairs_candidates.json"
       - "scripts/private_job_collector.py"
       - "scripts/validate_current_affairs.py"
       - "data/current_affairs.json"
       - ".github/workflows/live-updates.yml"
   schedule:
-    # GitHub Actions uses UTC. A simple recurring expression is easier to audit.
-    # GitHub may still delay scheduled runs during periods of high load.
     - cron: "*/15 * * * *"
   workflow_dispatch:
 
@@ -38,13 +34,13 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Refresh Current Affairs source watch first (highest-priority section)
+      - name: Refresh exam-focused Current Affairs source watch first
         run: python scripts/current_affairs_watch.py
-      - name: Validate the curated Current Affairs archive
+      - name: Validate curated Current Affairs and linked MCQs
         run: python scripts/validate_current_affairs.py
-      - name: Collect private-sector job listings (second priority)
+      - name: Collect private-sector job listings second
         run: python scripts/private_job_collector.py
-      - name: Collect government jobs, RSS headlines and historical archives (retry transient failures)
+      - name: Collect official government jobs, RSS news and lower-priority clipping archive
         run: |
           for attempt in 1 2; do
             if python scripts/live_collector.py; then
@@ -54,93 +50,83 @@ jobs:
             sleep 8
           done
           exit 1
-      - name: Validate shared database and Current Affairs watch
+      - name: Validate all published JSON and curated affairs
         run: |
           python -m json.tool data/store.json > /dev/null
           python -m json.tool data/current_affairs_watch.json > /dev/null
-      - name: Validate curated Current Affairs and linked MCQs
-        run: python scripts/validate_current_affairs.py
+          python scripts/validate_current_affairs.py
       - name: Add source health to the run summary
         if: always()
         run: |
           python - <<'PY'
           import json, os
           from pathlib import Path
-          path = Path("data/store.json")
           summary = Path(os.environ["GITHUB_STEP_SUMMARY"])
-          if not path.exists():
-              summary.write_text("## Collector health
-No data/store.json was produced.
-", encoding="utf-8")
+          store_path = Path("data/store.json")
+          watch_path = Path("data/current_affairs_watch.json")
+          affairs_path = Path("data/current_affairs.json")
+          if not store_path.exists():
+              summary.write_text("## Collector health\nNo data/store.json was produced.\n", encoding="utf-8")
               raise SystemExit(0)
-          data = json.loads(path.read_text(encoding="utf-8"))
-          status = data.get("collectorStatus", {})
+          store = json.loads(store_path.read_text(encoding="utf-8"))
+          watch = json.loads(watch_path.read_text(encoding="utf-8")) if watch_path.exists() else {}
+          affairs = json.loads(affairs_path.read_text(encoding="utf-8"))
+          status = store.get("collectorStatus", {})
           feeds = status.get("feeds", [])
-          jobs = status.get("jobs", {})
-          affairs = json.loads(Path("data/current_affairs.json").read_text(encoding="utf-8"))
-          private = next((g for g in data.get("jobs", []) if g.get("id") == "private-dhakacareers"), {})
-          watch = json.loads(Path("data/current_affairs_watch.json").read_text(encoding="utf-8"))
+          govt = status.get("jobs", {})
+          private = next((g for g in store.get("jobs", []) if g.get("id") == "private-dhakacareers"), {})
           lines = [
-              "## Collector health",
-              f"- Last check: {status.get('checkedAt', 'not recorded')}",
-              f"- Overall: {status.get('status', 'unknown')}",
-              f"- RSS feeds healthy: {status.get('feedSuccess', 0)}/{status.get('feedTotal', len(feeds))}",
-              f"- Curated Current Affairs entries validated: {len(affairs)}",
-              f"- Current Affairs source leads: {len(watch.get('items', []))} ({watch.get('feedSuccess', 0)}/{watch.get('feedTotal', 0)} feeds healthy)",
+              "## Priority collector health",
+              f"- Curated Current Affairs validated: {len(affairs)}",
+              f"- Current Affairs source leads awaiting review: {len(watch.get('items', []))}",
+              f"- Current Affairs feeds healthy: {watch.get('feedSuccess', 0)}/{watch.get('feedTotal', 0)}",
               f"- Private job source: {private.get('status', 'unknown')} ({private.get('activeJobs', 0)} current listings)",
-              f"- Official Teletalk source: {jobs.get('status', 'unknown')}",
+              f"- Official Teletalk jobs source: {govt.get('status', 'unknown')} ({govt.get('activeJobs', 0)} active jobs)",
+              f"- RSS feeds healthy: {status.get('feedSuccess', 0)}/{status.get('feedTotal', len(feeds))}",
               f"- New RSS stories: {status.get('newRssStories', 0)}",
               "",
-              "| Source | Status | Items |",
+              "| News source | Status | Items |",
               "|---|---:|---:|",
           ]
           for feed in feeds:
               lines.append(f"| {feed.get('source', 'Unknown')} | {feed.get('status', 'unknown')} | {feed.get('items', 0)} |")
-          summary.write_text("
-".join(lines) + "
-", encoding="utf-8")
+          summary.write_text("\n".join(lines) + "\n", encoding="utf-8")
           PY
-      - name: Safely merge and publish collector data
+      - name: Safely merge and publish priority collector data
         shell: bash
         run: |
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          # Rebuild on top of the newest main instead of merging two JSON snapshots.
           git fetch origin main
           if [ "$(git rev-parse HEAD)" != "$(git rev-parse origin/main)" ]; then
-            echo "Main changed during collection; re-running against the latest shared data."
+            echo "Main changed during collection; re-running against the newest data."
             git reset --hard origin/main
             python scripts/current_affairs_watch.py
             python scripts/validate_current_affairs.py
-            python scripts/current_affairs_collector.py
-            python scripts/private_job_collector.py
-            python scripts/current_affairs_collector.py
             python scripts/private_job_collector.py
             python scripts/live_collector.py
             python -m json.tool data/store.json > /dev/null
-            python -m json.tool data/current_affairs_candidates.json > /dev/null
-            python -m json.tool data/current_affairs_candidates.json > /dev/null
             python -m json.tool data/current_affairs_watch.json > /dev/null
           fi
 
           for attempt in 1 2 3; do
-            git add data/store.json data/current_affairs_candidates.json data/current_affairs_watch.json
+            git add data/store.json data/current_affairs_watch.json
             if git diff --cached --quiet; then
               echo "No data changes to publish."
               exit 0
             fi
-            git commit -m "chore: publish live news and job updates"
+            git commit -m "chore: publish priority current affairs and job updates"
             if git push origin HEAD:main; then
-              echo "Collector data published successfully."
+              echo "Priority collector data published successfully."
               exit 0
             fi
-
-            echo "Push attempt $attempt was rejected; refreshing main and merging by recollection."
+            echo "Push attempt $attempt was rejected; recollecting on latest main."
             git fetch origin main
             git reset --hard origin/main
             python scripts/current_affairs_watch.py
+            python scripts/validate_current_affairs.py
             python scripts/private_job_collector.py
             python scripts/live_collector.py
             python -m json.tool data/store.json > /dev/null
