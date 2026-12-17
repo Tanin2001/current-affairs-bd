@@ -205,35 +205,50 @@ def translate_to_bangla(text: str) -> str:
     return " ".join(translated).strip()
 
 def enrich_rss_item(item: dict) -> bool:
-    """Translate English RSS content and add source-grounded detail fields."""
+    """Translate and enrich only when a field is missing; avoid re-fetching complete stories."""
     if item.get("language") == "bn":
         return False
-    changed = False
+
     title = item.get("en") or ""
     description = item.get("d_en") or title
-    if not item.get("bn") or item.get("bn", "").startswith("মূল ইংরেজি শিরোনাম:"):
+    needs_title_bn = not item.get("bn") or item.get("bn", "").startswith("মূল ইংরেজি শিরোনাম:")
+    needs_detail_bn = not item.get("d_bn") or item.get("d_bn", "").startswith("ইংরেজি সূত্রের মূল বিবরণ:")
+    needs_detail_en = not item.get("d_en") or len(item.get("d_en", "")) < 220
+    needs_source_extract = needs_detail_bn and len(description) < 700
+
+    if not (needs_title_bn or needs_detail_bn or needs_detail_en or not item.get("det", {}).get("what")):
+        return False
+
+    changed = False
+    if needs_title_bn:
         translated = translate_to_bangla(title)
         if translated:
             item["bn"] = translated
             changed = True
-    # Fetch the linked report for a fuller, source-grounded detail section.
+
+    # Only fetch the article page when the RSS description is too short to
+    # support a useful Bangla explanation. Existing complete stories are not
+    # fetched again on every 15-minute collector run.
     body = ""
-    try:
-        raw = fetch(item.get("url", ""), timeout=18, retries=2).decode("utf-8", "replace")
-        parser = ArticleParagraphs()
-        parser.feed(raw)
-        body = " ".join(parser.parts[:12])[:6500]
-    except Exception as exc:
-        print(f"Article detail fetch skipped ({item.get('url','')}): {exc}", file=sys.stderr)
+    if needs_source_extract:
+        try:
+            raw = fetch(item.get("url", ""), timeout=18, retries=2).decode("utf-8", "replace")
+            parser = ArticleParagraphs()
+            parser.feed(raw)
+            body = " ".join(parser.parts[:12])[:6500]
+        except Exception as exc:
+            print(f"Article detail fetch skipped ({item.get('url','')}): {exc}", file=sys.stderr)
+
     source_text = body or description or title
     if body and (not item.get("d_en") or len(item.get("d_en", "")) < len(body)):
         item["d_en"] = body
         changed = True
-    if not item.get("d_bn") or item.get("d_bn", "").startswith("ইংরেজি সূত্রের মূল বিবরণ:"):
+    if needs_detail_bn:
         translated_detail = translate_to_bangla(source_text)
         if translated_detail:
             item["d_bn"] = translated_detail
             changed = True
+
     published = item.get("publishedAt") or item.get("date") or ""
     det = item.setdefault("det", {})
     if published and not det.get("upd"):
