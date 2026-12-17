@@ -20,7 +20,7 @@ STORE = ROOT / "data" / "store.json"
 BASE = "https://dhakacareers.com"
 LIST_URL = BASE + "/jobs/"
 HEADERS = {"User-Agent": "CurrentAffairsBD/1.0 (+https://tanin2001.github.io/current-affairs-bd/)"}
-TODAY = dt.date.today()
+TODAY = dt.datetime.now(dt.timezone(dt.timedelta(hours=6))).date()
 
 def fetch(url: str, timeout: int = 15) -> str:
     req = urllib.request.Request(url, headers=HEADERS)
@@ -75,6 +75,15 @@ def parse_date(value):
         m=re.search(r"\d{4}-\d{2}-\d{2}",str(value))
         return m.group(0) if m else ""
 
+def human_date(value):
+    if not value: return ""
+    iso=parse_date(value)
+    if iso: return iso
+    for fmt in ("%d %B %Y","%d %b %Y","%B %d, %Y","%b %d, %Y"):
+        try: return dt.datetime.strptime(value.strip(),fmt).date().isoformat()
+        except ValueError: pass
+    return ""
+
 def collect():
     listing=fetch(LIST_URL)
     lp=Links(); lp.feed(listing)
@@ -95,7 +104,34 @@ def collect():
             if re.search(r">\s*expired\s*<",low): continue
             sp=Scripts(); sp.feed(html)
             postings=[p for doc in sp.docs for p in walk(doc)]
-            if not postings: 
+            if not postings:
+                # Fallback for public listings without schema.org JobPosting JSON-LD.
+                visible=plain(html)
+                hm=re.search(r"<h1\b[^>]*>(.*?)</h1>",html,re.I|re.S)
+                title=plain(hm.group(1)) if hm else ""
+                if title:
+                    cm=re.search(r"([A-Z0-9&.,'’() /-]{3,100}?)\s+(?:is seeking|is hiring|seeks|has an opening)",visible,re.I)
+                    company=cm.group(1).strip(" -:") if cm else "Private employer (see circular)"
+                    dm=re.search(r"(?:application\s+deadline|deadline|apply\s+by|last\s+date)\s*:?\s*(\d{1,2}\s+[A-Za-z]+\s+\d{4}|\d{1,2}\s+[A-Za-z]{3}\s+\d{4}|[A-Za-z]+\s+\d{1,2},?\s+\d{4}|\d{4}-\d{2}-\d{2})",visible,re.I)
+                    valid=human_date(dm.group(1)) if dm else ""
+                    if not valid or dt.date.fromisoformat(valid)>=TODAY:
+                        lp=Links();lp.feed(html);apply_url=""
+                        for href,label in lp.links:
+                            absolute=urljoin(detail_url,href)
+                            host=(urlparse(absolute).hostname or "").lower()
+                            if host and host not in ("dhakacareers.com","www.dhakacareers.com") and ("apply" in label.lower() or "linkedin.com/jobs" in absolute.lower()):
+                                apply_url=absolute;break
+                        ident="private-dhakacareers-"+hashlib.sha1(detail_url.encode()).hexdigest()[:14]
+                        vacancy=""
+                        vm=re.search(r"(?:vacancy|vacancies)\s*[:\-]?\s*(\d{1,4})",visible,re.I)
+                        if vm: vacancy=vm.group(1)
+                        records.append({
+                            "id":ident,"sector":"private","org_en":company,"org_bn":company,
+                            "title_en":title,"title_bn":title,"cat":"other","start":"","end":valid,
+                            "vac":vacancy,"note":"Private-sector listing • Source: DhakaCareers aggregator. Verify the employer original circular before applying.",
+                            "link":apply_url or detail_url,"source":"DhakaCareers public listing","sourceUrl":detail_url,
+                            "added":TODAY.isoformat(),"status":"open"
+                        })
                 time.sleep(0.35); continue
             post=postings[0]
             title=plain(post.get("title"))
@@ -155,19 +191,25 @@ def main():
         jobs.append(group)
     try:
         found=collect()
+        if not found:
+            raise RuntimeError("No job listings could be parsed from the public source page.")
         old={x.get("id"):x for x in group.get("items",[])}
         for item in found:
             previous=old.get(item["id"],{})
             item["added"]=previous.get("added",item["added"])
             old[item["id"]]=item
+        before=json.dumps(group.get("items",[]),ensure_ascii=False,sort_keys=True)
         group["items"]=list(old.values())
         group["checked"]=TODAY.isoformat()
         group["status"]="ok"
-        group["activeJobs"]=len(found)
+        group["activeJobs"]=sum(1 for x in found if x.get("status")=="open" and (not x.get("end") or x["end"]>=TODAY.isoformat()))
+        after=json.dumps(group["items"],ensure_ascii=False,sort_keys=True)
+        store["privateJobStatus"]={"status":"ok","source":"DhakaCareers","activeJobs":group["activeJobs"],"changed":before!=after,"checkedAt":TODAY.isoformat()}
         print(f"Private jobs collector: {len(found)} current listings; {len(group['items'])} retained.")
     except Exception as exc:
         group["status"]="error"
         group["message"]=str(exc)[:240]
+        store["privateJobStatus"]={"status":"error","source":"DhakaCareers","activeJobs":sum(1 for x in group.get("items",[]) if x.get("status")=="open"),"changed":False,"checkedAt":TODAY.isoformat()}
         print(f"Private jobs source unavailable; previous records retained: {exc}")
     STORE.write_text(json.dumps(store,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
 

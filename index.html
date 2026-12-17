@@ -148,7 +148,7 @@ window.StaticDB={
       if(!group)return;
       if(Array.isArray(group.items))group.items.forEach(function(j){if(j&&j.id)J[j.id]=j});
       else if(group.id)J[group.id]=group;
-      if(group.checked)JCHK=group.checked;
+      if(group.checked&&group.id!=="private-dhakacareers")JCHK=group.checked;
     });
     ['daily','monthly','yearly'].forEach(function(m){if(!C[m]||!S[m][C[m]])C[m]=keys(m)[0]||null});
     var digestKeys=Object.keys(D).sort().reverse();
@@ -309,10 +309,13 @@ function rSearch(a){searchBar(a);dateRow(a);
 function dleft(j){if(j.status&&j.status!=='open'&&j.status!=='live')return -1;if(!j.end)return 999;return Math.ceil((new Date(j.end+'T23:59:59')-new Date())/864e5)}
 function fd(d){if(!d)return '—';var p=d.split('-'),dt=new Date(+p[0],+p[1]-1,+p[2]);return dt.toLocaleDateString(L==='en'?'en-GB':'bn-BD',{day:'numeric',month:L==='en'?'short':'long',year:'numeric'})}
 function jobCard(par,j){var d=dleft(j),c=h('div','card job'),hd=h('div','jh'),t=h('div','');
+  var isPrivate=j.sector==='private';
   var orgBn=(j.org_bn&&j.org_bn!=='অফিসিয়াল বিজ্ঞপ্তিতে দেখুন'&&j.org_bn!=='অফিসিয়াল বিজ্ঞপ্তিতে দেখুন')?j.org_bn:(j.title_bn&&j.title_bn!=='অফিসিয়াল বিজ্ঞপ্তিতে দেখুন'?j.title_bn:'');
-  var orgEn=j.title_en||j.org_en||'Government recruitment';
-  t.appendChild(h('b','',L==='en'?orgEn:(orgBn||orgEn)));
-  if((L==='both'||L==='bn')&&orgBn&&orgEn&&orgBn!==orgEn){var s=h('div','',orgEn);s.style.cssText='color:var(--mute);font-size:14px';t.appendChild(s)}
+  var orgEn=j.org_en||j.title_en||'Government recruitment';
+  var roleEn=j.title_en||orgEn,roleBn=j.title_bn||roleEn;
+  t.appendChild(h('b','',L==='en'?roleEn:(roleBn||orgBn||roleEn)));
+  if(isPrivate&&orgEn){var company=h('div','',(L==='en'?'Company: ':'প্রতিষ্ঠান: ')+orgEn);company.style.cssText='color:var(--mute);font-size:14px';t.appendChild(company)}
+  else if((L==='both'||L==='bn')&&orgBn&&orgEn&&orgBn!==orgEn){var s=h('div','',orgEn);s.style.cssText='color:var(--mute);font-size:14px';t.appendChild(s)}
   hd.appendChild(t);
   hd.appendChild(h('span','dl '+(d<0?'r':d<=7?'o':'g'),d<0?(j.status==='not-listed'?(L==='en'?'Not currently listed':'বর্তমানে তালিকায় নেই'):(L==='en'?'Closed':'শেষ')):d===0?(L==='en'?'Last day!':'আজই শেষ!'):d>=900?(L==='en'?'Open':'চলমান'):N(d)+(L==='en'?' days left':' দিন বাকি')));c.appendChild(hd);
   var ds=h('div','ds');ds.appendChild(h('span','','📅 '+(L==='en'?'Start: ':'শুরু: ')+(j.start?fd(j.start):(L==='en'?'see circular':'বিজ্ঞপ্তিতে'))));ds.appendChild(h('span','','⏳ '+(L==='en'?'Last date: ':'শেষ তারিখ: ')+fd(j.end)));if(j.vac)ds.appendChild(h('span','','👥 '+N(j.vac)+(L==='en'?' posts':' পদ')));c.appendChild(ds);
@@ -558,8 +561,10 @@ async function runFullUpdate(btn){
     if(contentChanged){
       toast(L==='en'?'New website data published successfully.':'নতুন ওয়েবসাইট তথ্য সফলভাবে প্রকাশিত হয়েছে।');
     }else if(completed){
-      var bn='Collector পরীক্ষা সম্পন্ন। Current Affairs source watch: '+N(AW.length)+'টি; সরকারি চাকরি ও RSS পরীক্ষা সম্পন্ন।';
-      var en='Collector check completed. Current Affairs source watch: '+AW.length+' leads; government jobs and RSS checks finished. RSS feeds healthy: '+feedHealth+'.';
+      var privateCount=privateJobStatus&&privateJobStatus.activeJobs||0;
+      var privateState=privateJobStatus&&privateJobStatus.status||'unknown';
+      var bn='Collector পরীক্ষা সম্পন্ন। Current Affairs source watch: '+N(AW.length)+'টি; সরকারি চাকরি '+N(jobHealth.activeJobs||0)+'টি; বেসরকারি চাকরি '+N(privateCount)+'টি ('+privateState+')। RSS: '+feedHealth+'.';
+      var en='Collector check completed. Current Affairs source watch: '+AW.length+' leads; government jobs: '+(jobHealth.activeJobs||0)+'; private jobs: '+privateCount+' ('+privateState+'). RSS feeds healthy: '+feedHealth+'.';
       toast(L==='en'?en:bn);
     }else{
       toast(L==='en'?'The update request was accepted, but the collector check is not visible yet. Please check GitHub Actions.':'Update request গ্রহণ করা হয়েছে, কিন্তু Collector-এর ফলাফল এখনো পাওয়া যায়নি। GitHub Actions পরীক্ষা করুন।');

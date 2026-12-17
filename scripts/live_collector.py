@@ -672,21 +672,28 @@ def main():
                 existing_urls.add(topic.get("url"))
         dig["updatedAt"]=ed["updatedAt"]
 
-    # Lower-priority historical clipping backfill runs after current affairs checks and both job collectors.\n    archive_added=collect_parliament_clippings(store)\n\n    # Don't create an empty day or a no-op commit when there is nothing new.
+    # Lower-priority historical clipping backfill runs after current affairs checks and both job collectors.
+    archive_added=collect_parliament_clippings(store)
+
+    # Don't create an empty day or a no-op commit when there is nothing new.
     if not had_edition and not added:
         store["editions"]=[x for x in store["editions"] if x.get("date")!=date_id]
-    changed=bool(added) or job_changed or bool(archive_added)
+    private_job_status=store.get("privateJobStatus", {})
+    private_job_changed=bool(private_job_status.get("changed"))
+    changed=bool(added) or job_changed or bool(archive_added) or private_job_changed
     checked_at=dt.datetime.now(TZ).astimezone(dt.timezone.utc).isoformat(timespec="seconds").replace("+00:00","Z")
     job_status["checkedAt"]=checked_at
     successful_feeds=sum(1 for x in feed_status if x["status"]=="ok")
     store["collectorStatus"]={
         "checkedAt": checked_at,
         "intervalMinutes": 15,
-        "status": "ok" if successful_feeds==len(FEEDS) and job_status["status"]=="ok" else "warning",
+        "status": "ok" if successful_feeds==len(FEEDS) and job_status["status"]=="ok" and private_job_status.get("status")=="ok" else "warning",
         "feeds": feed_status,
         "feedSuccess": successful_feeds,
         "feedTotal": len(FEEDS),
         "jobs": job_status,
+        "privateJobs": private_job_status,
+        "privateJobsChanged": private_job_changed,
         "newRssStories": len(added),
         "existingStoriesEnriched": enriched_existing,
         "archiveHeadlinesAdded": archive_added,

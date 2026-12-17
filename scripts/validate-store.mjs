@@ -38,7 +38,7 @@ for(const [i,p] of store.prep.entries()){assert.ok(p.id&&Array.isArray(p.mcqs),"
 const jobIds=new Set();
 for(const [i,g] of store.jobs.entries()){
  assert.ok(g.id&&!jobIds.has(g.id)&&Array.isArray(g.items),"invalid job group "+i);jobIds.add(g.id);
- for(const [j,x] of g.items.entries()){assert.ok(x.id&&(x.org_bn||x.org_en)&&x.link,"invalid job "+i+"/"+j);url(x.link,"job link");}
+ for(const [j,x] of g.items.entries()){assert.ok(x.id&&(x.org_bn||x.org_en)&&x.link,"invalid job "+i+"/"+j);url(x.link,"job link");if(g.id==="private-dhakacareers")assert.equal(x.sector,"private","private job missing private sector tag");}
 }
 const html=readFileSync("index.html","utf8");
 const match=html.match(/<script>([\s\S]*?)<\/script>/);
