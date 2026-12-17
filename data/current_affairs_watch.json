@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-17T12:37:58+06:00",
+  "checkedAt": "2026-12-17T12:55:58+06:00",
   "status": "warning",
   "feedSuccess": 7,
   "feedTotal": 8,
-  "newItems": 2,
+  "newItems": 6,
   "translatedTitles": 0,
   "feeds": [
     {
@@ -20,12 +20,12 @@
     {
       "source": "The Business Standard",
       "status": "ok",
-      "items": 3
+      "items": 5
     },
     {
       "source": "Prothom Alo",
       "status": "ok",
-      "items": 4
+      "items": 5
     },
     {
       "source": "Jago News 24",
@@ -46,17 +46,56 @@
     {
       "source": "UN News",
       "status": "ok",
-      "items": 10
+      "items": 0
     }
   ],
   "items": [
     {
-      "id": "watch-844b7b7ac1616776",
+      "id": "watch-9498e0e394669c06",
       "category": "intl",
       "date": "2026-12-17",
-      "title": "EU and India sign free trade agreement",
+      "title": "Trump explains why he vetoed Epstein files act in final minutes",
+      "title_bn": "",
+      "summary": "US President Donald Trump vetoed the Epstein Files Transparency Act II just before midnight on 16 December, citing victim privacy, witness protection and constitutional concerns.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/worldbiz/usa/trump-explains-why-he-vetoed-epstein-files-act-final-minutes-1635691",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-aea491bf730750d7",
+      "category": "intl",
+      "date": "2026-12-17",
+      "title": "Security Council continues to be deadlocked over next UN chief",
+      "title_bn": "",
+      "summary": "The UN Security Council has failed to agree on a candidate to lead the United Nations for an 11th time. The clock is ticking for Council members to prevent a leadership vacuum as Secretary-General Antonio Guterres leaves office in two weeks.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/world/security-council-continues-be-deadlocked-over-next-un-chief-1635681",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-86778598f3e42123",
+      "category": "intl",
+      "date": "2026-12-17",
+      "title": "South Korean President seek progress on nuclear submarines, wartime control as Trump eyes investment",
+      "title_bn": "",
+      "summary": "The two leaders are scheduled to meet at Trump&#039;s Mar-a-Lago Club in Florida on Friday.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/world/south-korean-president-seek-progress-nuclear-submarines-wartime-control-trump-eyes-investment",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-844b7b7ac1616776",
+      "category": "bd",
+      "date": "2026-12-17",
+      "title": "What the India-EU trade deal means for Bangladesh",
       "title_bn": "ইইউ এবং ভারত মুক্ত বাণিজ্য চুক্তি স্বাক্ষর করেছে",
-      "summary": "The two sides held on-and-off negotiations for almost 20 years, concluding talks on what some called \"the mother of all deals\" in January, a year after US President Donald Trump&#039;s return to office and his subsequent imposition of tariffs on trading partners.",
+      "summary": "The pact brings together India and the European Union&#039;s 27 member states, representing nearly two billion people and approximately 25% of global gross domestic product, with a combined market worth more than $25 trillion.",
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/worldbiz/europe/eu-and-india-sign-free-trade-agreement-1635566",
       "language": "en",
@@ -86,6 +125,32 @@
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/analysis/historys-warning-how-not-save-democracy-1635551",
       "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-a939f975d9266db8",
+      "category": "bd",
+      "date": "2026-12-17",
+      "title": "বিজয়ের পরদিন বাংলাদেশ নিয়ে যা ভেবেছিল সিআইএ",
+      "title_bn": "",
+      "summary": "মুক্তিযুদ্ধে বিজয়ের ঠিক পরদিন ১৭ ডিসেম্বর ১৯৭১ বাংলাদেশ নিয়ে একটি গোপন গোয়েন্দা স্মারকলিপি তৈরি করে যুক্তরাষ্ট্রের কেন্দ্রীয় গোয়েন্দা সংস্থা সিআইএ।",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/opinion/column/hxav2yzc3r",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-6ca94ced775cb7cb",
+      "category": "bd",
+      "date": "2026-12-17",
+      "title": "ইসরায়েলের গোলার আঘাতে নিহত জাতিসংঘের ৪ শান্তিরক্ষী",
+      "title_bn": "",
+      "summary": "",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/video/international/8ub96d396g",
+      "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
     },
@@ -181,6 +246,19 @@
       "recordType": "publisher-headline"
     },
     {
+      "id": "watch-3f94151696f938d8",
+      "category": "bd",
+      "date": "2026-12-17",
+      "title": "মিশরে নানা আয়োজনে মহান বিজয় দিবস উদযাপন",
+      "title_bn": "",
+      "summary": "প্রাচীন সভ্যতার দেশ মিশরে যথাযোগ্য মর্যাদা ও উৎসবমুখর পরিবেশে মহান বিজয় দিবসের ৫৫তম বার্ষিকী উদযাপন করেছেন প্রবাসী বাংলাদেশিরা। এ উপলক্ষে বাংলাদেশ দূতাবাস...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/probash/news/1191107",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
       "id": "watch-608f46a59af9f2b3",
       "category": "bd",
       "date": "2026-12-17",
@@ -207,19 +285,6 @@
       "recordType": "publisher-headline"
     },
     {
-      "id": "watch-a3923df9dc7aa3f5",
-      "category": "bd",
-      "date": "2026-12-17",
-      "title": "কয়েকজনের দুর্নীতিতে বিচার বিভাগ আস্থার সংকটে পড়ুক, তা চাই না",
-      "title_bn": "",
-      "summary": "হাতেগোনা কয়েকজন দুর্নীতিবাজ কর্মকর্তার কারণে পুরো বিচার বিভাগ জনআস্থার সংকটে পড়ুক, তা কাম্য নয় বলে মন্তব্য করেছেন আইন, বিচার ও সংসদ বিষয়কমন্ত্রী মো. আসাদুজ্জামান...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/national/news/1191092",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
       "id": "watch-0547f9d42ae6464d",
       "category": "bd",
       "date": "2026-12-17",
@@ -228,6 +293,19 @@
       "summary": "কার্যালয় নিয়ন্ত্রণ নেওয়ার অভিযোগ হল সংসদ নেতাদের, ছাত্রদল বলছে ‘আড্ডা’",
       "source": "Jago News 24",
       "url": "https://www.jagonews24.com/campus/news/1191087",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-a3923df9dc7aa3f5",
+      "category": "bd",
+      "date": "2026-12-17",
+      "title": "কয়েকজনের দুর্নীতিতে বিচার বিভাগ আস্থার সংকটে পড়ুক, তা চাই না",
+      "title_bn": "",
+      "summary": "হাতেগোনা কয়েকজন দুর্নীতিবাজ কর্মকর্তার কারণে পুরো বিচার বিভাগ জনআস্থার সংকটে পড়ুক, তা কাম্য নয় বলে মন্তব্য করেছেন আইন, বিচার ও সংসদ বিষয়কমন্ত্রী মো. আসাদুজ্জামান...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/national/news/1191092",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"

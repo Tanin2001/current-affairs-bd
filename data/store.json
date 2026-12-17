@@ -1,30 +1,30 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T06:39:33Z",
+  "updatedAt": "2026-12-17T06:58:41Z",
   "note": "Historical archives use up to 30 linked newspaper clippings per month from the Bangladesh Parliament Library e-Clipping service for 2025 and 2026; these are selected linked headlines, not full-text newspaper reproductions. Curated exam-focused Current Affairs are maintained separately in data/current_affairs.json, with Bangladesh and International categories and related MCQs in Quiz Center. The live RSS/Teletalk collector runs on an approximate 15-minute GitHub Actions schedule.",
   "editions": [
     {
       "date": "2026-12-17",
       "source": "live-feed",
-      "updatedAt": "2026-12-17T06:38:29Z",
+      "updatedAt": "2026-12-17T06:56:29Z",
       "title_en": "Daily Current Affairs — 2026-12-17",
       "title_bn": "দৈনিক কারেন্ট অ্যাফেয়ার্স — 2026-12-17",
       "top": [
         {
-          "en": "Original Bangla headline: বিটকয়েনের ধারাবাহিক দরপতন, বর্তমান মূল্য কত?",
-          "bn": "বিটকয়েনের ধারাবাহিক দরপতন, বর্তমান মূল্য কত?"
+          "en": "Original Bangla headline: টাঙ্গাইলে জামায়াত নেতার বাড়িতে অগ্নিসংযোগ",
+          "bn": "টাঙ্গাইলে জামায়াত নেতার বাড়িতে অগ্নিসংযোগ"
         },
         {
-          "en": "Original Bangla headline: কম্পিউটার বাজারে স্থিতিশীল রয়েছে প্রযুক্তিপণ্যের দাম",
-          "bn": "কম্পিউটার বাজারে স্থিতিশীল রয়েছে প্রযুক্তিপণ্যের দাম"
+          "en": "Original Bangla headline: ব্রাহ্মণবাড়িয়ায় ৭৯৬ বোতল স্কাফ সিরাপসহ আটক ২",
+          "bn": "ব্রাহ্মণবাড়িয়ায় ৭৯৬ বোতল স্কাফ সিরাপসহ আটক ২"
         },
         {
-          "en": "Original Bangla headline: সন্তানের মানসিক স্বাবলম্বীতার কতটুকু জরুরি",
-          "bn": "সন্তানের মানসিক স্বাবলম্বীতার কতটুকু জরুরি"
+          "en": "Original Bangla headline: মিশরে নানা আয়োজনে মহান বিজয় দিবস উদযাপন",
+          "bn": "মিশরে নানা আয়োজনে মহান বিজয় দিবস উদযাপন"
         },
         {
-          "en": "Original Bangla headline: মালয়েশিয়ায় জাল পাসপোর্ট তৈরির কারিগর বাংলাদেশি গ্রেফতার",
-          "bn": "মালয়েশিয়ায় জাল পাসপোর্ট তৈরির কারিগর বাংলাদেশি গ্রেফতার"
+          "en": "Trump explains why he vetoed Epstein files act in final minutes",
+          "bn": ""
         }
       ],
       "sections": [
@@ -776,6 +776,108 @@
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "source-language-only"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/worldbiz/usa/trump-explains-why-he-vetoed-epstein-files-act-final-minutes-1635691",
+              "en": "Trump explains why he vetoed Epstein files act in final minutes",
+              "bn": "",
+              "d_en": "Trump explained his decision in a message issued on Wednesday, arguing that the legislation could expose victims' identities, compromise sensitive investigative records and violate the Constitution. In his veto statement, released in the final hours before the bill's deadline, Trump said the Justice Department had already made public more than 3.5 million pages of documents related to convicted sex offender Jeffrey Epstein and argued that the legislation would not lead to greater transparency. Trump cites risks to Epstein victims and witnesses Trump listed several reasons for rejecting the legislation, with victim privacy among his primary concerns. He argued that H.R. 185 could force the Justice Department to disclose sensitive information about Epstein's alleged victims, including their identities and locations, even without their consent. He also objected to provisions allowing state attorneys general, local district attorneys and other authorised state officials to sue the US attorney general over the withholding or redaction of Epstein-related records. According to Trump, the legislation could expose innocent witnesses who had co-operated with law enforcement and reverse the Justice Department's efforts to protect their identities. His strongest objection was constitutional. Trump argued that Congress could not compel the executive branch to disclose confidential investigative material, classified documents and other sensitive government records to state officials who might not have the necessary security clearances. He also described the proposed legal provisions as an attempt to allow state officials to supervise federal authorities. Congress could attempt to override Trump's veto The Epstein Files Transparency Act II had received overwhelming bipartisan support, passing the House of Representatives by 419 votes to four before clearing the Senate through unanimous consent. The legislation, introduced by Republican Representative Thomas Massie, sought to strengthen enforcement of the original Epstein Files Transparency Act, which Trump signed in November 2025. It would allow Epstein survivors, state attorneys general and other authorised officials to challenge the Justice Department's withholding, redaction or failure to release records in federal court.",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T06:45:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T06:45:00Z",
+                "what": "Trump explained his decision in a message issued on Wednesday, arguing that the legislation could expose victims' identities, compromise sensitive investigative records and violate the Constitution. In his veto statement, released in the final hours before the bill's deadline, Trump said the Justice Department had already made public more than 3.5 million pages of documents related to convicted sex offender Jeffrey Epstein and argued that the legislation would not lead to greater transparency. Trump cites risks to Epstein victims and witnesses Trump listed several reasons for rejecting the legislation, with victim privacy among his primary concerns. He argued that H.R. 185 could force the Justice Department to disclose sensitive information about Epstein's alleged victims, including their identities and locations, even without their consent. He also objected to provisions allowing state attorneys general, local district attorneys and other authorised state officials to sue the US attorney general over the withholding or redaction of Epstein-related records. According to Trump, the legislation could expose innocent witnesses who had co-operated with law enforcement and reverse the Justice Department's efforts to protect their identities. His strongest objection was constitutional. Trump argued that Congress could not compel the executive branch to disclose confidential investigative material, classified documents and other sensitive government records to state officials who might not have the necessary security clearances. He also described the proposed legal provisions as an attempt to allow state officials to supervise federal authorities. Congress could attempt to override Trump's veto The Epstein Files Transparency Act II had received overwhelming bipartisan support,"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/video/international/8ub96d396g",
+              "en": "Original Bangla headline: ইসরায়েলের গোলার আঘাতে নিহত জাতিসংঘের ৪ শান্তিরক্ষী",
+              "bn": "ইসরায়েলের গোলার আঘাতে নিহত জাতিসংঘের ৪ শান্তিরক্ষী",
+              "d_en": "Original Bengali-source description: ইসরায়েলের গোলার আঘাতে নিহত জাতিসংঘের ৪ শান্তিরক্ষী",
+              "d_bn": "ইসরায়েলের গোলার আঘাতে নিহত জাতিসংঘের ৪ শান্তিরক্ষী",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:43:06Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/36-activists-activity-banned-organisation-among-421-arrested-dhaka-1635686",
+              "en": "36 activists of activity-banned organisation among 421 arrested in Dhaka",
+              "bn": "",
+              "d_en": "Dhaka Metropolitan Police (DMP) arrested 421 people, including 36 members of an activity-banned organisation, in the last 24 hours, this morning (17 December), during separate drives across the capital. During the same period, 36 cases were filed, according to a press release issued by DMP. Of those arrested, 14 were from Ramna Division, 30 from Lalbagh, 81 from Wari, 38 from Motijheel, 66 from Tejgaon, 128 from Mirpur, 20 from Gulshan, 40 from Uttara and four from the Detective Branch (DB). During the drives, police recovered 1 kg and 5 grams of cannabis, 1,320 yaba pills, three litres of foreign liquor, a monitor, a CPU, a DVR, five mobile phones, Tk45,000 in cash and rescued a victim. The arrests and recoveries were made during raids in different police station areas of the capital on Wednesday. Legal action against the arrestees is underway. While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T06:40:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T06:40:00Z",
+                "what": "Dhaka Metropolitan Police (DMP) arrested 421 people, including 36 members of an activity-banned organisation, in the last 24 hours, this morning (17 December), during separate drives across the capital. During the same period, 36 cases were filed, according to a press release issued by DMP. Of those arrested, 14 were from Ramna Division, 30 from Lalbagh, 81 from Wari, 38 from Motijheel, 66 from Tejgaon, 128 from Mirpur, 20 from Gulshan, 40 from Uttara and four from the Detective Branch (DB). During the drives, police recovered 1 kg and 5 grams of cannabis, 1,320 yaba pills, three litres of foreign liquor, a monitor, a CPU, a DVR, five mobile phones, Tk45,000 in cash and rescued a victim. The arrests and recoveries were made during raids in different police station areas of the capital on Wednesday. Legal action against the arrestees is underway. While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/titas-gas-metered-billing-services-remain-suspended-28-hours-1635676",
+              "en": "Titas Gas metered billing services to remain suspended for 28 hours",
+              "bn": "",
+              "d_en": "All banking channels and mobile financial services (MFS) used for gas bill payments by metered customers of Titas Gas Transmission and Distribution Company Ltd will remain suspended for 28 hours from this morning (17 December) due to a software upgrade. According to a notice issued by Titas Gas, the upgrade of its metered billing software will begin at 8am today and continue until tomorrow midnight (18 December). During this period, customers will be unable to pay their gas bills through the banking channels and mobile financial services used for the purpose. The company has expressed regret for the temporary inconvenience caused by the suspension of the services. Titas Gas, a subsidiary of Petrobangla, has requested customers to take note of the temporary disruption. While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T06:30:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T06:30:00Z",
+                "what": "All banking channels and mobile financial services (MFS) used for gas bill payments by metered customers of Titas Gas Transmission and Distribution Company Ltd will remain suspended for 28 hours from this morning (17 December) due to a software upgrade. According to a notice issued by Titas Gas, the upgrade of its metered billing software will begin at 8am today and continue until tomorrow midnight (18 December). During this period, customers will be unable to pay their gas bills through the banking channels and mobile financial services used for the purpose. The company has expressed regret for the temporary inconvenience caused by the suspension of the services. Titas Gas, a subsidiary of Petrobangla, has requested customers to take note of the temporary disruption. While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/world/security-council-continues-be-deadlocked-over-next-un-chief-1635681",
+              "en": "Security Council continues to be deadlocked over next UN chief",
+              "bn": "",
+              "d_en": "The United Nations Security Council (UNSC) has once again failed to agree on a successor to Secretary-General Antonio Guterres, whose 10-year tenure is due to end in a fortnight. On Wednesday, an 11th round of informal voting showed that the major powers among the 15-member Council remained divided over who should become the next UN chief. The world body has until 31 December to make a decision and avoid a leadership vacuum. It could hold a 12th round of voting, but Friday marks the last working day before the Christmas and New Year holidays. What do we know about the latest Security Council poll? The \"straw poll\", used to make a quick assessment of the candidates' viability, is conducted in secret, making it impossible to determine how individual countries voted. None of the seven candidates in the running has secured the backing of Britain, China, France, Russia and the United States, the five permanent members of the Council with veto powers. Reuters cited four diplomatic sources as saying the results were similar to those of the November ballot, with United Arab Emirates diplomat Lana Nusseibeh again receiving one vote against her from a veto-wielding nation, while Costa Rica's Rebeca Grynspan received two. Nevertheless, Grynspan, the current UN trade chief, remained the leading candidate with 10 \"encourage\" votes, the Associated Press reported, citing Security Council diplomats. Nusseibeh came next with eight positive votes, according to reports. There is pressure on the UN to appoint a woman, as the organisation has never been led by one in its 81-year history. Argentina's Rafael Grossi, head of the UN nuclear watchdog, was reported to be third among the leading contenders, with eight \"encourage\" votes. Traditionally, the secretary-general's appointment follows a regional rotation system, under which it would be Latin America's turn.",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T06:25:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T06:25:00Z",
+                "what": "The United Nations Security Council (UNSC) has once again failed to agree on a successor to Secretary-General Antonio Guterres, whose 10-year tenure is due to end in a fortnight. On Wednesday, an 11th round of informal voting showed that the major powers among the 15-member Council remained divided over who should become the next UN chief. The world body has until 31 December to make a decision and avoid a leadership vacuum. It could hold a 12th round of voting, but Friday marks the last working day before the Christmas and New Year holidays. What do we know about the latest Security Council poll? The \"straw poll\", used to make a quick assessment of the candidates' viability, is conducted in secret, making it impossible to determine how individual countries voted. None of the seven candidates in the running has secured the backing of Britain, China, France, Russia and the United States, the five permanent members of the Council with veto powers. Reuters cited four diplomatic sources as saying the results were similar to those of the November ballot, with United Arab Emirates diplomat Lana Nusseibeh again receiving one vote against her from a veto-wielding nation, while Costa Rica's Rebeca Grynspan received two. Nevertheless, Grynspan, the current UN trade chief, remained the leading candidate with 10 \"encourage\" votes, the Associated Press reported, citing Security Council diplomats. Nusseibeh came next with eight positive votes, according to reports. There is pressure on the UN to appoint a woman, as the organisation has never been led by one in its 81-year history. Argentina's Rafael Grossi, head of the UN nuclear watchdog, was reported to be third among the leading contenders, with eight \"encourage\" votes. Traditionally, the secretary-general's appointment follows a "
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/world/south-korean-president-seek-progress-nuclear-submarines-wartime-control-trump-eyes-investment",
+              "en": "South Korean President seek progress on nuclear submarines, wartime control as Trump eyes investment",
+              "bn": "",
+              "d_en": "South Korean President Lee Jae Myung is expected to seek progress on cooperation over nuclear-powered submarines and the transfer of wartime operational control (OPCON) during his summit with US President Donald Trump this week, while Trump is likely to press Seoul for further investment commitments, US experts said Wednesday (16 December). The two leaders are scheduled to meet at Trump's Mar-a-Lago Club in Florida on Friday. The summit is expected to focus on ways to strengthen their alliance and make it a more mutually beneficial partnership, South Korean National Security Adviser Wi Sung-lac said earlier. Andrew Yeo, a senior fellow at the Brookings Institution, said the meeting could help restart discussions that had stalled over the past year, including cooperation on nuclear-powered submarines and the nuclear fuel cycle, both of which are among Lee's priorities. Under a joint fact sheet issued in November 2025 following a bilateral summit in October that year, the United States approved South Korea's plan to build nuclear-powered attack submarines and pledged to work with Seoul on the project's requirements, including possible sources of fuel. However, follow-up negotiations have made little progress amid apparent disagreements between the allies over intelligence cooperation and economic issues. Yeo said tensions within the US-South Korea alliance stemmed from differences in expectations and priorities regarding the implementation of parts of the joint fact sheet. ROK refers to the Republic of Korea, South Korea's official name. On the issue of OPCON transfer, Sydney Seiler, a former US national intelligence officer for North Korea, said Lee's push for South Korea to take greater responsibility for its own defence was consistent with Trump's policy direction, although it might be too early for a major announcement. Seiler said Lee's recent remarks expressing confidence in South Korea's ability to defend itself without external assistance appeared to be preparing the ground for progress on the OPCON transfer despite some remaining concerns and scepticism. His assessment came after the defence chiefs of the two countries expressed hopes of announcing a target year for the transfer at their annual Security Consultative Meeting (SCM), expected to take place early next year. On economic issues, Trump is expected to seek further assurances from Lee over Seoul's US$350 billion investment commitment, while controversy surrounding e-commerce giant Coupang and South Korea's digital regulations could add to tensions between the two countries. Yeo said Trump might raise the Alaska liquefied natural gas (LNG) pipeline project and US concerns over South Korea's digital regulations, potentially asking Lee to ensure fair treatment of American companies. Tom Ramage, a fellow and economic policy analyst at the Korea Economic Institute of America, said Washington could consider additional trade measures if progress on South Korean investment commitments fell short of its expectations.",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T06:20:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T06:20:00Z",
+                "what": "South Korean President Lee Jae Myung is expected to seek progress on cooperation over nuclear-powered submarines and the transfer of wartime operational control (OPCON) during his summit with US President Donald Trump this week, while Trump is likely to press Seoul for further investment commitments, US experts said Wednesday (16 December). The two leaders are scheduled to meet at Trump's Mar-a-Lago Club in Florida on Friday. The summit is expected to focus on ways to strengthen their alliance and make it a more mutually beneficial partnership, South Korean National Security Adviser Wi Sung-lac said earlier. Andrew Yeo, a senior fellow at the Brookings Institution, said the meeting could help restart discussions that had stalled over the past year, including cooperation on nuclear-powered submarines and the nuclear fuel cycle, both of which are among Lee's priorities. Under a joint fact sheet issued in November 2025 following a bilateral summit in October that year, the United States approved South Korea's plan to build nuclear-powered attack submarines and pledged to work with Seoul on the project's requirements, including possible sources of fuel. However, follow-up negotiations have made little progress amid apparent disagreements between the allies over intelligence cooperation and economic issues. Yeo said tensions within the US-South Korea alliance stemmed from differences in expectations and priorities regarding the implementation of parts of the joint fact sheet. ROK refers to the Republic of Korea, South Korea's official name. On the issue of OPCON transfer, Sydney Seiler, a former US national intelligence officer for North Korea, said Lee's push for South Korea to take greater responsibility for its own defence was consistent with Trump's policy direction, alt"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             }
           ]
         },
@@ -1104,6 +1206,24 @@
               "det": {
                 "upd": "2026-12-17T05:40:00Z",
                 "what": "Labour and Employment Minister Ariful Haque Choudhury today (17 December) called upon all to work together, drawing inspiration from the spirit of the Great Liberation War to build a prosperous, developed and beautiful Bangladesh. He said Bangladesh still had immense untapped potential even 55 years after independence, adding that the government had taken various initiatives to realise that potential through collective efforts. The minister made the remarks while addressing a cultural programme and prize-giving ceremony organised at the Sylhet District Shilpakala Academy today to mark the Great Victory Day. Speaking as the chief guest, Ariful said the government had identified the country's development prospects and existing challenges after assuming office and had taken initiatives to address them. He emphasised the importance of coordinated efforts involving government and private sector institutions, as well as people from all walks of life, to achieve the country's development goals. On the occasion, the minister paid deep tribute to Shaheed President Ziaur Rahman and all the martyrs who made the supreme sacrifice during the Liberation War. He also wished good health and longevity for the surviving freedom fighters. Sylhet Deputy Commissioner Abdullah Al Mamun presided over the programme. Divisional Commissioner Md. Mashiur Rahman, Sylhet Range Deputy Inspector General Md. Jahangir Hossain and Superintendent of Police Dr Chowdhury Md. Jaber Sadek, among others, addressed the programme. Labour and Employment Minister Ariful Haque Choudhury / Sylhet District Shilpakala Academy While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/2-killed-bus-crashes-another-dhaka-bhanga-expressway-amid-dense-fog-1635671",
+              "en": "2 killed as bus crashes into another on Dhaka-Bhanga Expressway amid dense fog",
+              "bn": "",
+              "d_en": "Two people were killed and five others were injured when a passenger bus crashed into the back of another bus on the Dhaka-Bhanga Expressway amid dense fog in Madaripur this morning (17 December). Enamul Hasan, officer-in-charge of Shibchar Highway Police Station, confirmed that two people had died and five others were injured in the accident. He said the victims' identities had yet to be confirmed. According to Shibchar Highway Police, a passenger bus operated by Purabasha Paribahan was travelling towards Dhaka when it struck the rear of another bus whose identity has not been established. The impact left the front of the Purabasha Paribahan bus badly mangled. Enamul added that dense fog had significantly reduced visibility and may have caused the driver to lose control of the vehicle. The injured were taken to Bhanga Upazila Health Complex for treatment, while the bodies of the two deceased were taken to the highway police station. While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T06:30:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T06:30:00Z",
+                "what": "Two people were killed and five others were injured when a passenger bus crashed into the back of another bus on the Dhaka-Bhanga Expressway amid dense fog in Madaripur this morning (17 December). Enamul Hasan, officer-in-charge of Shibchar Highway Police Station, confirmed that two people had died and five others were injured in the accident. He said the victims' identities had yet to be confirmed. According to Shibchar Highway Police, a passenger bus operated by Purabasha Paribahan was travelling towards Dhaka when it struck the rear of another bus whose identity has not been established. The impact left the front of the Purabasha Paribahan bus badly mangled. Enamul added that dense fog had significantly reduced visibility and may have caused the driver to lose control of the vehicle. The injured were taken to Bhanga Upazila Health Complex for treatment, while the bodies of the two deceased were taken to the highway police station. While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000"
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "source-language-only"
@@ -3250,6 +3370,126 @@
               "feed": "rss",
               "language": "bn",
               "publishedAt": "2026-12-17T06:22:23Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191109",
+              "en": "Original Bangla headline: টাঙ্গাইলে জামায়াত নেতার বাড়িতে অগ্নিসংযোগ",
+              "bn": "টাঙ্গাইলে জামায়াত নেতার বাড়িতে অগ্নিসংযোগ",
+              "d_en": "Original Bengali-source description: টাঙ্গাইলে জামায়াত নেতার বাড়িতে অগ্নিসংযোগ",
+              "d_bn": "টাঙ্গাইলে জামায়াত নেতার বাড়িতে অগ্নিসংযোগ",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:56:14Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191108",
+              "en": "Original Bangla headline: ব্রাহ্মণবাড়িয়ায় ৭৯৬ বোতল স্কাফ সিরাপসহ আটক ২",
+              "bn": "ব্রাহ্মণবাড়িয়ায় ৭৯৬ বোতল স্কাফ সিরাপসহ আটক ২",
+              "d_en": "Original Bengali-source description: ব্রাহ্মণবাড়িয়ায় মাইক্রোবাসযোগে সীমান্তবর্তী এলাকা থেকে পাচারকালে ৭৯৬ বোতল স্কাফ সিরাপ সহ দুজনকে আটক করেছে এসআরবি...",
+              "d_bn": "ব্রাহ্মণবাড়িয়ায় মাইক্রোবাসযোগে সীমান্তবর্তী এলাকা থেকে পাচারকালে ৭৯৬ বোতল স্কাফ সিরাপ সহ দুজনকে আটক করেছে এসআরবি...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:55:01Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/probash/news/1191107",
+              "en": "Original Bangla headline: মিশরে নানা আয়োজনে মহান বিজয় দিবস উদযাপন",
+              "bn": "মিশরে নানা আয়োজনে মহান বিজয় দিবস উদযাপন",
+              "d_en": "Original Bengali-source description: প্রাচীন সভ্যতার দেশ মিশরে যথাযোগ্য মর্যাদা ও উৎসবমুখর পরিবেশে মহান বিজয় দিবসের ৫৫তম বার্ষিকী উদযাপন করেছেন প্রবাসী বাংলাদেশিরা। এ উপলক্ষে বাংলাদেশ দূতাবাস...",
+              "d_bn": "প্রাচীন সভ্যতার দেশ মিশরে যথাযোগ্য মর্যাদা ও উৎসবমুখর পরিবেশে মহান বিজয় দিবসের ৫৫তম বার্ষিকী উদযাপন করেছেন প্রবাসী বাংলাদেশিরা। এ উপলক্ষে বাংলাদেশ দূতাবাস...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:53:14Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/entertainment/bollywood/ihmcum5i38",
+              "en": "Original Bangla headline: কয়েক সেকেন্ডের ভিডিও নিয়ে তুমুল বিতর্ক, এক বছর পর মুখ খুললেন তারা",
+              "bn": "কয়েক সেকেন্ডের ভিডিও নিয়ে তুমুল বিতর্ক, এক বছর পর মুখ খুললেন তারা",
+              "d_en": "Original Bengali-source description: গায়ক এ পি ধিলোনের সঙ্গে মঞ্চে তাঁর সেই মুহূর্ত নিয়ে এত দিন ধরে চলা আলোচনা ও নেতিবাচক প্রচারণাকে এবার ‘পরিকল্পিত অপপ্রচার’ বলে অভিহিত করেছেন তারা সুতারিয়া।",
+              "d_bn": "গায়ক এ পি ধিলোনের সঙ্গে মঞ্চে তাঁর সেই মুহূর্ত নিয়ে এত দিন ধরে চলা আলোচনা ও নেতিবাচক প্রচারণাকে এবার ‘পরিকল্পিত অপপ্রচার’ বলে অভিহিত করেছেন তারা সুতারিয়া।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:45:00Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/opinion/column/hxav2yzc3r",
+              "en": "Original Bangla headline: বিজয়ের পরদিন বাংলাদেশ নিয়ে যা ভেবেছিল সিআইএ",
+              "bn": "বিজয়ের পরদিন বাংলাদেশ নিয়ে যা ভেবেছিল সিআইএ",
+              "d_en": "Original Bengali-source description: মুক্তিযুদ্ধে বিজয়ের ঠিক পরদিন ১৭ ডিসেম্বর ১৯৭১ বাংলাদেশ নিয়ে একটি গোপন গোয়েন্দা স্মারকলিপি তৈরি করে যুক্তরাষ্ট্রের কেন্দ্রীয় গোয়েন্দা সংস্থা সিআইএ।",
+              "d_bn": "মুক্তিযুদ্ধে বিজয়ের ঠিক পরদিন ১৭ ডিসেম্বর ১৯৭১ বাংলাদেশ নিয়ে একটি গোপন গোয়েন্দা স্মারকলিপি তৈরি করে যুক্তরাষ্ট্রের কেন্দ্রীয় গোয়েন্দা সংস্থা সিআইএ।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:43:08Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.bondhushava.com/activities/0qq7z5ug6n",
+              "en": "Original Bangla headline: বিজয়ের প্রথম প্রহরে শহীদদের প্রতি কেরানীগঞ্জ বন্ধুসভার শ্রদ্ধা",
+              "bn": "বিজয়ের প্রথম প্রহরে শহীদদের প্রতি কেরানীগঞ্জ বন্ধুসভার শ্রদ্ধা",
+              "d_en": "Original Bengali-source description: বিজয় দিবসের প্রথম প্রহরে ঢাকার কেরানীগঞ্জ উপজেলা চত্বরে স্বাধীনতা স্তম্ভে ফুল দিয়ে শ্রদ্ধা নিবেদন করেছে কেরানীগঞ্জ বন্ধুসভা। ১৬ ডিসেম্বর বন্ধুসভার পক্ষ থেকে এ শ্রদ্ধা নিবেদন করা হয়।",
+              "d_bn": "বিজয় দিবসের প্রথম প্রহরে ঢাকার কেরানীগঞ্জ উপজেলা চত্বরে স্বাধীনতা স্তম্ভে ফুল দিয়ে শ্রদ্ধা নিবেদন করেছে কেরানীগঞ্জ বন্ধুসভা। ১৬ ডিসেম্বর বন্ধুসভার পক্ষ থেকে এ শ্রদ্ধা নিবেদন করা হয়।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:42:34Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/international/news/1191106",
+              "en": "Original Bangla headline: ‘ইরানের বিরুদ্ধে মার্কিন নিষেধাজ্ঞার প্রচেষ্টা ব্যর্থ হয়েছে’",
+              "bn": "‘ইরানের বিরুদ্ধে মার্কিন নিষেধাজ্ঞার প্রচেষ্টা ব্যর্থ হয়েছে’",
+              "d_en": "Original Bengali-source description: ইরানের সাবেক কূটনীতিক হাদি আফগাহি বলেছেন, ইরানের মনোবল ভাঙার জন্য যুক্তরাষ্ট্রের চালানো নিষেধাজ্ঞার প্রচেষ্টা ব্যর্থ হয়েছে। তিনি উল্লেখ করেছেন যে, ইরান এমন একটি রাষ্ট্রীয়...",
+              "d_bn": "ইরানের সাবেক কূটনীতিক হাদি আফগাহি বলেছেন, ইরানের মনোবল ভাঙার জন্য যুক্তরাষ্ট্রের চালানো নিষেধাজ্ঞার প্রচেষ্টা ব্যর্থ হয়েছে। তিনি উল্লেখ করেছেন যে, ইরান এমন একটি রাষ্ট্রীয়...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:40:02Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/entertainment/news/1191105",
+              "en": "Original Bangla headline: এবার নেই শাহরুখ, কলকাতার মঞ্চ মাতালেন রজনীকান্ত-সালমান-কঙ্গনারা",
+              "bn": "এবার নেই শাহরুখ, কলকাতার মঞ্চ মাতালেন রজনীকান্ত-সালমান-কঙ্গনারা",
+              "d_en": "Original Bengali-source description: দক্ষিণি সিনেমার মহাতারকা রজনীকান্ত, বলিউডের সালমান খান ও অক্ষয় কুমার, সঙ্গে বাংলা সিনেমার মিঠুন চক্রবর্তী, প্রসেনজিৎ, দেব ও জিৎ। ভারতীয়...",
+              "d_bn": "দক্ষিণি সিনেমার মহাতারকা রজনীকান্ত, বলিউডের সালমান খান ও অক্ষয় কুমার, সঙ্গে বাংলা সিনেমার মিঠুন চক্রবর্তী, প্রসেনজিৎ, দেব ও জিৎ। ভারতীয়...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:39:34Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1191104",
+              "en": "Original Bangla headline: আরও ৬ জেলায় ই-বেইলবন্ড চালু, সেবা পাচ্ছে ৩৪ জেলা",
+              "bn": "আরও ৬ জেলায় ই-বেইলবন্ড চালু, সেবা পাচ্ছে ৩৪ জেলা",
+              "d_en": "Original Bengali-source description: দেশের আরও ছয় জেলায় ই-বেইলবন্ড সেবা চালু হয়েছে। নতুন ছয় জেলাসহ মোট ৩৪ জেলায় এ সেবা চালু হলো। এ পর্যন্ত ২ লাখ ১৪ হাজার বেইলবন্ড দাখিল হয়েছে...",
+              "d_bn": "দেশের আরও ছয় জেলায় ই-বেইলবন্ড সেবা চালু হয়েছে। নতুন ছয় জেলাসহ মোট ৩৪ জেলায় এ সেবা চালু হলো। এ পর্যন্ত ২ লাখ ১৪ হাজার বেইলবন্ড দাখিল হয়েছে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:39:14Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/photo/glimpse/l11r21r9pm",
+              "en": "Original Bangla headline: একঝলক (১৭ ডিসেম্বর ২০২৬)",
+              "bn": "একঝলক (১৭ ডিসেম্বর ২০২৬)",
+              "d_en": "Original Bengali-source description: একঝলক (১৭ ডিসেম্বর ২০২৬)",
+              "d_bn": "একঝলক (১৭ ডিসেম্বর ২০২৬)",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:37:42Z",
               "date": "2026-12-17"
             }
           ]
@@ -38302,7 +38542,7 @@
     {
       "date": "2026-12",
       "source": "researched-archive",
-      "updatedAt": "2026-12-17T06:38:29Z",
+      "updatedAt": "2026-12-17T06:56:29Z",
       "title_en": "December 2026 — Monthly Affairs",
       "title_bn": "মাসিক কারেন্ট অ্যাফেয়ার্স — ডিসেম্বর ২০২৬",
       "top": [
@@ -51416,6 +51656,126 @@
               "language": "bn",
               "publishedAt": "2026-12-17T06:22:23Z",
               "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191109",
+              "en": "Original Bangla headline: টাঙ্গাইলে জামায়াত নেতার বাড়িতে অগ্নিসংযোগ",
+              "bn": "টাঙ্গাইলে জামায়াত নেতার বাড়িতে অগ্নিসংযোগ",
+              "d_en": "Original Bengali-source description: টাঙ্গাইলে জামায়াত নেতার বাড়িতে অগ্নিসংযোগ",
+              "d_bn": "টাঙ্গাইলে জামায়াত নেতার বাড়িতে অগ্নিসংযোগ",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:56:14Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191108",
+              "en": "Original Bangla headline: ব্রাহ্মণবাড়িয়ায় ৭৯৬ বোতল স্কাফ সিরাপসহ আটক ২",
+              "bn": "ব্রাহ্মণবাড়িয়ায় ৭৯৬ বোতল স্কাফ সিরাপসহ আটক ২",
+              "d_en": "Original Bengali-source description: ব্রাহ্মণবাড়িয়ায় মাইক্রোবাসযোগে সীমান্তবর্তী এলাকা থেকে পাচারকালে ৭৯৬ বোতল স্কাফ সিরাপ সহ দুজনকে আটক করেছে এসআরবি...",
+              "d_bn": "ব্রাহ্মণবাড়িয়ায় মাইক্রোবাসযোগে সীমান্তবর্তী এলাকা থেকে পাচারকালে ৭৯৬ বোতল স্কাফ সিরাপ সহ দুজনকে আটক করেছে এসআরবি...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:55:01Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/probash/news/1191107",
+              "en": "Original Bangla headline: মিশরে নানা আয়োজনে মহান বিজয় দিবস উদযাপন",
+              "bn": "মিশরে নানা আয়োজনে মহান বিজয় দিবস উদযাপন",
+              "d_en": "Original Bengali-source description: প্রাচীন সভ্যতার দেশ মিশরে যথাযোগ্য মর্যাদা ও উৎসবমুখর পরিবেশে মহান বিজয় দিবসের ৫৫তম বার্ষিকী উদযাপন করেছেন প্রবাসী বাংলাদেশিরা। এ উপলক্ষে বাংলাদেশ দূতাবাস...",
+              "d_bn": "প্রাচীন সভ্যতার দেশ মিশরে যথাযোগ্য মর্যাদা ও উৎসবমুখর পরিবেশে মহান বিজয় দিবসের ৫৫তম বার্ষিকী উদযাপন করেছেন প্রবাসী বাংলাদেশিরা। এ উপলক্ষে বাংলাদেশ দূতাবাস...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:53:14Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/entertainment/bollywood/ihmcum5i38",
+              "en": "Original Bangla headline: কয়েক সেকেন্ডের ভিডিও নিয়ে তুমুল বিতর্ক, এক বছর পর মুখ খুললেন তারা",
+              "bn": "কয়েক সেকেন্ডের ভিডিও নিয়ে তুমুল বিতর্ক, এক বছর পর মুখ খুললেন তারা",
+              "d_en": "Original Bengali-source description: গায়ক এ পি ধিলোনের সঙ্গে মঞ্চে তাঁর সেই মুহূর্ত নিয়ে এত দিন ধরে চলা আলোচনা ও নেতিবাচক প্রচারণাকে এবার ‘পরিকল্পিত অপপ্রচার’ বলে অভিহিত করেছেন তারা সুতারিয়া।",
+              "d_bn": "গায়ক এ পি ধিলোনের সঙ্গে মঞ্চে তাঁর সেই মুহূর্ত নিয়ে এত দিন ধরে চলা আলোচনা ও নেতিবাচক প্রচারণাকে এবার ‘পরিকল্পিত অপপ্রচার’ বলে অভিহিত করেছেন তারা সুতারিয়া।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:45:00Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/opinion/column/hxav2yzc3r",
+              "en": "Original Bangla headline: বিজয়ের পরদিন বাংলাদেশ নিয়ে যা ভেবেছিল সিআইএ",
+              "bn": "বিজয়ের পরদিন বাংলাদেশ নিয়ে যা ভেবেছিল সিআইএ",
+              "d_en": "Original Bengali-source description: মুক্তিযুদ্ধে বিজয়ের ঠিক পরদিন ১৭ ডিসেম্বর ১৯৭১ বাংলাদেশ নিয়ে একটি গোপন গোয়েন্দা স্মারকলিপি তৈরি করে যুক্তরাষ্ট্রের কেন্দ্রীয় গোয়েন্দা সংস্থা সিআইএ।",
+              "d_bn": "মুক্তিযুদ্ধে বিজয়ের ঠিক পরদিন ১৭ ডিসেম্বর ১৯৭১ বাংলাদেশ নিয়ে একটি গোপন গোয়েন্দা স্মারকলিপি তৈরি করে যুক্তরাষ্ট্রের কেন্দ্রীয় গোয়েন্দা সংস্থা সিআইএ।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:43:08Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.bondhushava.com/activities/0qq7z5ug6n",
+              "en": "Original Bangla headline: বিজয়ের প্রথম প্রহরে শহীদদের প্রতি কেরানীগঞ্জ বন্ধুসভার শ্রদ্ধা",
+              "bn": "বিজয়ের প্রথম প্রহরে শহীদদের প্রতি কেরানীগঞ্জ বন্ধুসভার শ্রদ্ধা",
+              "d_en": "Original Bengali-source description: বিজয় দিবসের প্রথম প্রহরে ঢাকার কেরানীগঞ্জ উপজেলা চত্বরে স্বাধীনতা স্তম্ভে ফুল দিয়ে শ্রদ্ধা নিবেদন করেছে কেরানীগঞ্জ বন্ধুসভা। ১৬ ডিসেম্বর বন্ধুসভার পক্ষ থেকে এ শ্রদ্ধা নিবেদন করা হয়।",
+              "d_bn": "বিজয় দিবসের প্রথম প্রহরে ঢাকার কেরানীগঞ্জ উপজেলা চত্বরে স্বাধীনতা স্তম্ভে ফুল দিয়ে শ্রদ্ধা নিবেদন করেছে কেরানীগঞ্জ বন্ধুসভা। ১৬ ডিসেম্বর বন্ধুসভার পক্ষ থেকে এ শ্রদ্ধা নিবেদন করা হয়।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:42:34Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/international/news/1191106",
+              "en": "Original Bangla headline: ‘ইরানের বিরুদ্ধে মার্কিন নিষেধাজ্ঞার প্রচেষ্টা ব্যর্থ হয়েছে’",
+              "bn": "‘ইরানের বিরুদ্ধে মার্কিন নিষেধাজ্ঞার প্রচেষ্টা ব্যর্থ হয়েছে’",
+              "d_en": "Original Bengali-source description: ইরানের সাবেক কূটনীতিক হাদি আফগাহি বলেছেন, ইরানের মনোবল ভাঙার জন্য যুক্তরাষ্ট্রের চালানো নিষেধাজ্ঞার প্রচেষ্টা ব্যর্থ হয়েছে। তিনি উল্লেখ করেছেন যে, ইরান এমন একটি রাষ্ট্রীয়...",
+              "d_bn": "ইরানের সাবেক কূটনীতিক হাদি আফগাহি বলেছেন, ইরানের মনোবল ভাঙার জন্য যুক্তরাষ্ট্রের চালানো নিষেধাজ্ঞার প্রচেষ্টা ব্যর্থ হয়েছে। তিনি উল্লেখ করেছেন যে, ইরান এমন একটি রাষ্ট্রীয়...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:40:02Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/entertainment/news/1191105",
+              "en": "Original Bangla headline: এবার নেই শাহরুখ, কলকাতার মঞ্চ মাতালেন রজনীকান্ত-সালমান-কঙ্গনারা",
+              "bn": "এবার নেই শাহরুখ, কলকাতার মঞ্চ মাতালেন রজনীকান্ত-সালমান-কঙ্গনারা",
+              "d_en": "Original Bengali-source description: দক্ষিণি সিনেমার মহাতারকা রজনীকান্ত, বলিউডের সালমান খান ও অক্ষয় কুমার, সঙ্গে বাংলা সিনেমার মিঠুন চক্রবর্তী, প্রসেনজিৎ, দেব ও জিৎ। ভারতীয়...",
+              "d_bn": "দক্ষিণি সিনেমার মহাতারকা রজনীকান্ত, বলিউডের সালমান খান ও অক্ষয় কুমার, সঙ্গে বাংলা সিনেমার মিঠুন চক্রবর্তী, প্রসেনজিৎ, দেব ও জিৎ। ভারতীয়...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:39:34Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1191104",
+              "en": "Original Bangla headline: আরও ৬ জেলায় ই-বেইলবন্ড চালু, সেবা পাচ্ছে ৩৪ জেলা",
+              "bn": "আরও ৬ জেলায় ই-বেইলবন্ড চালু, সেবা পাচ্ছে ৩৪ জেলা",
+              "d_en": "Original Bengali-source description: দেশের আরও ছয় জেলায় ই-বেইলবন্ড সেবা চালু হয়েছে। নতুন ছয় জেলাসহ মোট ৩৪ জেলায় এ সেবা চালু হলো। এ পর্যন্ত ২ লাখ ১৪ হাজার বেইলবন্ড দাখিল হয়েছে...",
+              "d_bn": "দেশের আরও ছয় জেলায় ই-বেইলবন্ড সেবা চালু হয়েছে। নতুন ছয় জেলাসহ মোট ৩৪ জেলায় এ সেবা চালু হলো। এ পর্যন্ত ২ লাখ ১৪ হাজার বেইলবন্ড দাখিল হয়েছে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:39:14Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/photo/glimpse/l11r21r9pm",
+              "en": "Original Bangla headline: একঝলক (১৭ ডিসেম্বর ২০২৬)",
+              "bn": "একঝলক (১৭ ডিসেম্বর ২০২৬)",
+              "d_en": "Original Bengali-source description: একঝলক (১৭ ডিসেম্বর ২০২৬)",
+              "d_bn": "একঝলক (১৭ ডিসেম্বর ২০২৬)",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:37:42Z",
+              "date": "2026-12-17"
             }
           ]
         },
@@ -57921,6 +58281,108 @@
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "source-language-only"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/worldbiz/usa/trump-explains-why-he-vetoed-epstein-files-act-final-minutes-1635691",
+              "en": "Trump explains why he vetoed Epstein files act in final minutes",
+              "bn": "",
+              "d_en": "Trump explained his decision in a message issued on Wednesday, arguing that the legislation could expose victims' identities, compromise sensitive investigative records and violate the Constitution. In his veto statement, released in the final hours before the bill's deadline, Trump said the Justice Department had already made public more than 3.5 million pages of documents related to convicted sex offender Jeffrey Epstein and argued that the legislation would not lead to greater transparency. Trump cites risks to Epstein victims and witnesses Trump listed several reasons for rejecting the legislation, with victim privacy among his primary concerns. He argued that H.R. 185 could force the Justice Department to disclose sensitive information about Epstein's alleged victims, including their identities and locations, even without their consent. He also objected to provisions allowing state attorneys general, local district attorneys and other authorised state officials to sue the US attorney general over the withholding or redaction of Epstein-related records. According to Trump, the legislation could expose innocent witnesses who had co-operated with law enforcement and reverse the Justice Department's efforts to protect their identities. His strongest objection was constitutional. Trump argued that Congress could not compel the executive branch to disclose confidential investigative material, classified documents and other sensitive government records to state officials who might not have the necessary security clearances. He also described the proposed legal provisions as an attempt to allow state officials to supervise federal authorities. Congress could attempt to override Trump's veto The Epstein Files Transparency Act II had received overwhelming bipartisan support, passing the House of Representatives by 419 votes to four before clearing the Senate through unanimous consent. The legislation, introduced by Republican Representative Thomas Massie, sought to strengthen enforcement of the original Epstein Files Transparency Act, which Trump signed in November 2025. It would allow Epstein survivors, state attorneys general and other authorised officials to challenge the Justice Department's withholding, redaction or failure to release records in federal court.",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T06:45:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T06:45:00Z",
+                "what": "Trump explained his decision in a message issued on Wednesday, arguing that the legislation could expose victims' identities, compromise sensitive investigative records and violate the Constitution. In his veto statement, released in the final hours before the bill's deadline, Trump said the Justice Department had already made public more than 3.5 million pages of documents related to convicted sex offender Jeffrey Epstein and argued that the legislation would not lead to greater transparency. Trump cites risks to Epstein victims and witnesses Trump listed several reasons for rejecting the legislation, with victim privacy among his primary concerns. He argued that H.R. 185 could force the Justice Department to disclose sensitive information about Epstein's alleged victims, including their identities and locations, even without their consent. He also objected to provisions allowing state attorneys general, local district attorneys and other authorised state officials to sue the US attorney general over the withholding or redaction of Epstein-related records. According to Trump, the legislation could expose innocent witnesses who had co-operated with law enforcement and reverse the Justice Department's efforts to protect their identities. His strongest objection was constitutional. Trump argued that Congress could not compel the executive branch to disclose confidential investigative material, classified documents and other sensitive government records to state officials who might not have the necessary security clearances. He also described the proposed legal provisions as an attempt to allow state officials to supervise federal authorities. Congress could attempt to override Trump's veto The Epstein Files Transparency Act II had received overwhelming bipartisan support,"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/video/international/8ub96d396g",
+              "en": "Original Bangla headline: ইসরায়েলের গোলার আঘাতে নিহত জাতিসংঘের ৪ শান্তিরক্ষী",
+              "bn": "ইসরায়েলের গোলার আঘাতে নিহত জাতিসংঘের ৪ শান্তিরক্ষী",
+              "d_en": "Original Bengali-source description: ইসরায়েলের গোলার আঘাতে নিহত জাতিসংঘের ৪ শান্তিরক্ষী",
+              "d_bn": "ইসরায়েলের গোলার আঘাতে নিহত জাতিসংঘের ৪ শান্তিরক্ষী",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:43:06Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/36-activists-activity-banned-organisation-among-421-arrested-dhaka-1635686",
+              "en": "36 activists of activity-banned organisation among 421 arrested in Dhaka",
+              "bn": "",
+              "d_en": "Dhaka Metropolitan Police (DMP) arrested 421 people, including 36 members of an activity-banned organisation, in the last 24 hours, this morning (17 December), during separate drives across the capital. During the same period, 36 cases were filed, according to a press release issued by DMP. Of those arrested, 14 were from Ramna Division, 30 from Lalbagh, 81 from Wari, 38 from Motijheel, 66 from Tejgaon, 128 from Mirpur, 20 from Gulshan, 40 from Uttara and four from the Detective Branch (DB). During the drives, police recovered 1 kg and 5 grams of cannabis, 1,320 yaba pills, three litres of foreign liquor, a monitor, a CPU, a DVR, five mobile phones, Tk45,000 in cash and rescued a victim. The arrests and recoveries were made during raids in different police station areas of the capital on Wednesday. Legal action against the arrestees is underway. While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T06:40:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T06:40:00Z",
+                "what": "Dhaka Metropolitan Police (DMP) arrested 421 people, including 36 members of an activity-banned organisation, in the last 24 hours, this morning (17 December), during separate drives across the capital. During the same period, 36 cases were filed, according to a press release issued by DMP. Of those arrested, 14 were from Ramna Division, 30 from Lalbagh, 81 from Wari, 38 from Motijheel, 66 from Tejgaon, 128 from Mirpur, 20 from Gulshan, 40 from Uttara and four from the Detective Branch (DB). During the drives, police recovered 1 kg and 5 grams of cannabis, 1,320 yaba pills, three litres of foreign liquor, a monitor, a CPU, a DVR, five mobile phones, Tk45,000 in cash and rescued a victim. The arrests and recoveries were made during raids in different police station areas of the capital on Wednesday. Legal action against the arrestees is underway. While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/titas-gas-metered-billing-services-remain-suspended-28-hours-1635676",
+              "en": "Titas Gas metered billing services to remain suspended for 28 hours",
+              "bn": "",
+              "d_en": "All banking channels and mobile financial services (MFS) used for gas bill payments by metered customers of Titas Gas Transmission and Distribution Company Ltd will remain suspended for 28 hours from this morning (17 December) due to a software upgrade. According to a notice issued by Titas Gas, the upgrade of its metered billing software will begin at 8am today and continue until tomorrow midnight (18 December). During this period, customers will be unable to pay their gas bills through the banking channels and mobile financial services used for the purpose. The company has expressed regret for the temporary inconvenience caused by the suspension of the services. Titas Gas, a subsidiary of Petrobangla, has requested customers to take note of the temporary disruption. While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T06:30:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T06:30:00Z",
+                "what": "All banking channels and mobile financial services (MFS) used for gas bill payments by metered customers of Titas Gas Transmission and Distribution Company Ltd will remain suspended for 28 hours from this morning (17 December) due to a software upgrade. According to a notice issued by Titas Gas, the upgrade of its metered billing software will begin at 8am today and continue until tomorrow midnight (18 December). During this period, customers will be unable to pay their gas bills through the banking channels and mobile financial services used for the purpose. The company has expressed regret for the temporary inconvenience caused by the suspension of the services. Titas Gas, a subsidiary of Petrobangla, has requested customers to take note of the temporary disruption. While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/world/security-council-continues-be-deadlocked-over-next-un-chief-1635681",
+              "en": "Security Council continues to be deadlocked over next UN chief",
+              "bn": "",
+              "d_en": "The United Nations Security Council (UNSC) has once again failed to agree on a successor to Secretary-General Antonio Guterres, whose 10-year tenure is due to end in a fortnight. On Wednesday, an 11th round of informal voting showed that the major powers among the 15-member Council remained divided over who should become the next UN chief. The world body has until 31 December to make a decision and avoid a leadership vacuum. It could hold a 12th round of voting, but Friday marks the last working day before the Christmas and New Year holidays. What do we know about the latest Security Council poll? The \"straw poll\", used to make a quick assessment of the candidates' viability, is conducted in secret, making it impossible to determine how individual countries voted. None of the seven candidates in the running has secured the backing of Britain, China, France, Russia and the United States, the five permanent members of the Council with veto powers. Reuters cited four diplomatic sources as saying the results were similar to those of the November ballot, with United Arab Emirates diplomat Lana Nusseibeh again receiving one vote against her from a veto-wielding nation, while Costa Rica's Rebeca Grynspan received two. Nevertheless, Grynspan, the current UN trade chief, remained the leading candidate with 10 \"encourage\" votes, the Associated Press reported, citing Security Council diplomats. Nusseibeh came next with eight positive votes, according to reports. There is pressure on the UN to appoint a woman, as the organisation has never been led by one in its 81-year history. Argentina's Rafael Grossi, head of the UN nuclear watchdog, was reported to be third among the leading contenders, with eight \"encourage\" votes. Traditionally, the secretary-general's appointment follows a regional rotation system, under which it would be Latin America's turn.",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T06:25:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T06:25:00Z",
+                "what": "The United Nations Security Council (UNSC) has once again failed to agree on a successor to Secretary-General Antonio Guterres, whose 10-year tenure is due to end in a fortnight. On Wednesday, an 11th round of informal voting showed that the major powers among the 15-member Council remained divided over who should become the next UN chief. The world body has until 31 December to make a decision and avoid a leadership vacuum. It could hold a 12th round of voting, but Friday marks the last working day before the Christmas and New Year holidays. What do we know about the latest Security Council poll? The \"straw poll\", used to make a quick assessment of the candidates' viability, is conducted in secret, making it impossible to determine how individual countries voted. None of the seven candidates in the running has secured the backing of Britain, China, France, Russia and the United States, the five permanent members of the Council with veto powers. Reuters cited four diplomatic sources as saying the results were similar to those of the November ballot, with United Arab Emirates diplomat Lana Nusseibeh again receiving one vote against her from a veto-wielding nation, while Costa Rica's Rebeca Grynspan received two. Nevertheless, Grynspan, the current UN trade chief, remained the leading candidate with 10 \"encourage\" votes, the Associated Press reported, citing Security Council diplomats. Nusseibeh came next with eight positive votes, according to reports. There is pressure on the UN to appoint a woman, as the organisation has never been led by one in its 81-year history. Argentina's Rafael Grossi, head of the UN nuclear watchdog, was reported to be third among the leading contenders, with eight \"encourage\" votes. Traditionally, the secretary-general's appointment follows a "
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/world/south-korean-president-seek-progress-nuclear-submarines-wartime-control-trump-eyes-investment",
+              "en": "South Korean President seek progress on nuclear submarines, wartime control as Trump eyes investment",
+              "bn": "",
+              "d_en": "South Korean President Lee Jae Myung is expected to seek progress on cooperation over nuclear-powered submarines and the transfer of wartime operational control (OPCON) during his summit with US President Donald Trump this week, while Trump is likely to press Seoul for further investment commitments, US experts said Wednesday (16 December). The two leaders are scheduled to meet at Trump's Mar-a-Lago Club in Florida on Friday. The summit is expected to focus on ways to strengthen their alliance and make it a more mutually beneficial partnership, South Korean National Security Adviser Wi Sung-lac said earlier. Andrew Yeo, a senior fellow at the Brookings Institution, said the meeting could help restart discussions that had stalled over the past year, including cooperation on nuclear-powered submarines and the nuclear fuel cycle, both of which are among Lee's priorities. Under a joint fact sheet issued in November 2025 following a bilateral summit in October that year, the United States approved South Korea's plan to build nuclear-powered attack submarines and pledged to work with Seoul on the project's requirements, including possible sources of fuel. However, follow-up negotiations have made little progress amid apparent disagreements between the allies over intelligence cooperation and economic issues. Yeo said tensions within the US-South Korea alliance stemmed from differences in expectations and priorities regarding the implementation of parts of the joint fact sheet. ROK refers to the Republic of Korea, South Korea's official name. On the issue of OPCON transfer, Sydney Seiler, a former US national intelligence officer for North Korea, said Lee's push for South Korea to take greater responsibility for its own defence was consistent with Trump's policy direction, although it might be too early for a major announcement. Seiler said Lee's recent remarks expressing confidence in South Korea's ability to defend itself without external assistance appeared to be preparing the ground for progress on the OPCON transfer despite some remaining concerns and scepticism. His assessment came after the defence chiefs of the two countries expressed hopes of announcing a target year for the transfer at their annual Security Consultative Meeting (SCM), expected to take place early next year. On economic issues, Trump is expected to seek further assurances from Lee over Seoul's US$350 billion investment commitment, while controversy surrounding e-commerce giant Coupang and South Korea's digital regulations could add to tensions between the two countries. Yeo said Trump might raise the Alaska liquefied natural gas (LNG) pipeline project and US concerns over South Korea's digital regulations, potentially asking Lee to ensure fair treatment of American companies. Tom Ramage, a fellow and economic policy analyst at the Korea Economic Institute of America, said Washington could consider additional trade measures if progress on South Korean investment commitments fell short of its expectations.",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T06:20:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T06:20:00Z",
+                "what": "South Korean President Lee Jae Myung is expected to seek progress on cooperation over nuclear-powered submarines and the transfer of wartime operational control (OPCON) during his summit with US President Donald Trump this week, while Trump is likely to press Seoul for further investment commitments, US experts said Wednesday (16 December). The two leaders are scheduled to meet at Trump's Mar-a-Lago Club in Florida on Friday. The summit is expected to focus on ways to strengthen their alliance and make it a more mutually beneficial partnership, South Korean National Security Adviser Wi Sung-lac said earlier. Andrew Yeo, a senior fellow at the Brookings Institution, said the meeting could help restart discussions that had stalled over the past year, including cooperation on nuclear-powered submarines and the nuclear fuel cycle, both of which are among Lee's priorities. Under a joint fact sheet issued in November 2025 following a bilateral summit in October that year, the United States approved South Korea's plan to build nuclear-powered attack submarines and pledged to work with Seoul on the project's requirements, including possible sources of fuel. However, follow-up negotiations have made little progress amid apparent disagreements between the allies over intelligence cooperation and economic issues. Yeo said tensions within the US-South Korea alliance stemmed from differences in expectations and priorities regarding the implementation of parts of the joint fact sheet. ROK refers to the Republic of Korea, South Korea's official name. On the issue of OPCON transfer, Sydney Seiler, a former US national intelligence officer for North Korea, said Lee's push for South Korea to take greater responsibility for its own defence was consistent with Trump's policy direction, alt"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             }
           ]
         },
@@ -60218,6 +60680,24 @@
               "det": {
                 "upd": "2026-12-17T05:40:00Z",
                 "what": "Labour and Employment Minister Ariful Haque Choudhury today (17 December) called upon all to work together, drawing inspiration from the spirit of the Great Liberation War to build a prosperous, developed and beautiful Bangladesh. He said Bangladesh still had immense untapped potential even 55 years after independence, adding that the government had taken various initiatives to realise that potential through collective efforts. The minister made the remarks while addressing a cultural programme and prize-giving ceremony organised at the Sylhet District Shilpakala Academy today to mark the Great Victory Day. Speaking as the chief guest, Ariful said the government had identified the country's development prospects and existing challenges after assuming office and had taken initiatives to address them. He emphasised the importance of coordinated efforts involving government and private sector institutions, as well as people from all walks of life, to achieve the country's development goals. On the occasion, the minister paid deep tribute to Shaheed President Ziaur Rahman and all the martyrs who made the supreme sacrifice during the Liberation War. He also wished good health and longevity for the surviving freedom fighters. Sylhet Deputy Commissioner Abdullah Al Mamun presided over the programme. Divisional Commissioner Md. Mashiur Rahman, Sylhet Range Deputy Inspector General Md. Jahangir Hossain and Superintendent of Police Dr Chowdhury Md. Jaber Sadek, among others, addressed the programme. Labour and Employment Minister Ariful Haque Choudhury / Sylhet District Shilpakala Academy While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/2-killed-bus-crashes-another-dhaka-bhanga-expressway-amid-dense-fog-1635671",
+              "en": "2 killed as bus crashes into another on Dhaka-Bhanga Expressway amid dense fog",
+              "bn": "",
+              "d_en": "Two people were killed and five others were injured when a passenger bus crashed into the back of another bus on the Dhaka-Bhanga Expressway amid dense fog in Madaripur this morning (17 December). Enamul Hasan, officer-in-charge of Shibchar Highway Police Station, confirmed that two people had died and five others were injured in the accident. He said the victims' identities had yet to be confirmed. According to Shibchar Highway Police, a passenger bus operated by Purabasha Paribahan was travelling towards Dhaka when it struck the rear of another bus whose identity has not been established. The impact left the front of the Purabasha Paribahan bus badly mangled. Enamul added that dense fog had significantly reduced visibility and may have caused the driver to lose control of the vehicle. The injured were taken to Bhanga Upazila Health Complex for treatment, while the bodies of the two deceased were taken to the highway police station. While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T06:30:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T06:30:00Z",
+                "what": "Two people were killed and five others were injured when a passenger bus crashed into the back of another bus on the Dhaka-Bhanga Expressway amid dense fog in Madaripur this morning (17 December). Enamul Hasan, officer-in-charge of Shibchar Highway Police Station, confirmed that two people had died and five others were injured in the accident. He said the victims' identities had yet to be confirmed. According to Shibchar Highway Police, a passenger bus operated by Purabasha Paribahan was travelling towards Dhaka when it struck the rear of another bus whose identity has not been established. The impact left the front of the Purabasha Paribahan bus badly mangled. Enamul added that dense fog had significantly reduced visibility and may have caused the driver to lose control of the vehicle. The injured were taken to Bhanga Upazila Health Complex for treatment, while the bodies of the two deceased were taken to the highway police station. While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000"
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "source-language-only"
@@ -69736,7 +70216,7 @@
     {
       "date": "2026",
       "source": "researched-archive",
-      "updatedAt": "2026-12-17T06:38:29Z",
+      "updatedAt": "2026-12-17T06:56:29Z",
       "title_en": "Yearly Current Affairs — 2026",
       "title_bn": "বার্ষিক কারেন্ট অ্যাফেয়ার্স — ২০২৬",
       "top": [
@@ -83298,6 +83778,126 @@
               "language": "bn",
               "publishedAt": "2026-12-17T06:22:23Z",
               "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191109",
+              "en": "Original Bangla headline: টাঙ্গাইলে জামায়াত নেতার বাড়িতে অগ্নিসংযোগ",
+              "bn": "টাঙ্গাইলে জামায়াত নেতার বাড়িতে অগ্নিসংযোগ",
+              "d_en": "Original Bengali-source description: টাঙ্গাইলে জামায়াত নেতার বাড়িতে অগ্নিসংযোগ",
+              "d_bn": "টাঙ্গাইলে জামায়াত নেতার বাড়িতে অগ্নিসংযোগ",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:56:14Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191108",
+              "en": "Original Bangla headline: ব্রাহ্মণবাড়িয়ায় ৭৯৬ বোতল স্কাফ সিরাপসহ আটক ২",
+              "bn": "ব্রাহ্মণবাড়িয়ায় ৭৯৬ বোতল স্কাফ সিরাপসহ আটক ২",
+              "d_en": "Original Bengali-source description: ব্রাহ্মণবাড়িয়ায় মাইক্রোবাসযোগে সীমান্তবর্তী এলাকা থেকে পাচারকালে ৭৯৬ বোতল স্কাফ সিরাপ সহ দুজনকে আটক করেছে এসআরবি...",
+              "d_bn": "ব্রাহ্মণবাড়িয়ায় মাইক্রোবাসযোগে সীমান্তবর্তী এলাকা থেকে পাচারকালে ৭৯৬ বোতল স্কাফ সিরাপ সহ দুজনকে আটক করেছে এসআরবি...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:55:01Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/probash/news/1191107",
+              "en": "Original Bangla headline: মিশরে নানা আয়োজনে মহান বিজয় দিবস উদযাপন",
+              "bn": "মিশরে নানা আয়োজনে মহান বিজয় দিবস উদযাপন",
+              "d_en": "Original Bengali-source description: প্রাচীন সভ্যতার দেশ মিশরে যথাযোগ্য মর্যাদা ও উৎসবমুখর পরিবেশে মহান বিজয় দিবসের ৫৫তম বার্ষিকী উদযাপন করেছেন প্রবাসী বাংলাদেশিরা। এ উপলক্ষে বাংলাদেশ দূতাবাস...",
+              "d_bn": "প্রাচীন সভ্যতার দেশ মিশরে যথাযোগ্য মর্যাদা ও উৎসবমুখর পরিবেশে মহান বিজয় দিবসের ৫৫তম বার্ষিকী উদযাপন করেছেন প্রবাসী বাংলাদেশিরা। এ উপলক্ষে বাংলাদেশ দূতাবাস...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:53:14Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/entertainment/bollywood/ihmcum5i38",
+              "en": "Original Bangla headline: কয়েক সেকেন্ডের ভিডিও নিয়ে তুমুল বিতর্ক, এক বছর পর মুখ খুললেন তারা",
+              "bn": "কয়েক সেকেন্ডের ভিডিও নিয়ে তুমুল বিতর্ক, এক বছর পর মুখ খুললেন তারা",
+              "d_en": "Original Bengali-source description: গায়ক এ পি ধিলোনের সঙ্গে মঞ্চে তাঁর সেই মুহূর্ত নিয়ে এত দিন ধরে চলা আলোচনা ও নেতিবাচক প্রচারণাকে এবার ‘পরিকল্পিত অপপ্রচার’ বলে অভিহিত করেছেন তারা সুতারিয়া।",
+              "d_bn": "গায়ক এ পি ধিলোনের সঙ্গে মঞ্চে তাঁর সেই মুহূর্ত নিয়ে এত দিন ধরে চলা আলোচনা ও নেতিবাচক প্রচারণাকে এবার ‘পরিকল্পিত অপপ্রচার’ বলে অভিহিত করেছেন তারা সুতারিয়া।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:45:00Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/opinion/column/hxav2yzc3r",
+              "en": "Original Bangla headline: বিজয়ের পরদিন বাংলাদেশ নিয়ে যা ভেবেছিল সিআইএ",
+              "bn": "বিজয়ের পরদিন বাংলাদেশ নিয়ে যা ভেবেছিল সিআইএ",
+              "d_en": "Original Bengali-source description: মুক্তিযুদ্ধে বিজয়ের ঠিক পরদিন ১৭ ডিসেম্বর ১৯৭১ বাংলাদেশ নিয়ে একটি গোপন গোয়েন্দা স্মারকলিপি তৈরি করে যুক্তরাষ্ট্রের কেন্দ্রীয় গোয়েন্দা সংস্থা সিআইএ।",
+              "d_bn": "মুক্তিযুদ্ধে বিজয়ের ঠিক পরদিন ১৭ ডিসেম্বর ১৯৭১ বাংলাদেশ নিয়ে একটি গোপন গোয়েন্দা স্মারকলিপি তৈরি করে যুক্তরাষ্ট্রের কেন্দ্রীয় গোয়েন্দা সংস্থা সিআইএ।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:43:08Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.bondhushava.com/activities/0qq7z5ug6n",
+              "en": "Original Bangla headline: বিজয়ের প্রথম প্রহরে শহীদদের প্রতি কেরানীগঞ্জ বন্ধুসভার শ্রদ্ধা",
+              "bn": "বিজয়ের প্রথম প্রহরে শহীদদের প্রতি কেরানীগঞ্জ বন্ধুসভার শ্রদ্ধা",
+              "d_en": "Original Bengali-source description: বিজয় দিবসের প্রথম প্রহরে ঢাকার কেরানীগঞ্জ উপজেলা চত্বরে স্বাধীনতা স্তম্ভে ফুল দিয়ে শ্রদ্ধা নিবেদন করেছে কেরানীগঞ্জ বন্ধুসভা। ১৬ ডিসেম্বর বন্ধুসভার পক্ষ থেকে এ শ্রদ্ধা নিবেদন করা হয়।",
+              "d_bn": "বিজয় দিবসের প্রথম প্রহরে ঢাকার কেরানীগঞ্জ উপজেলা চত্বরে স্বাধীনতা স্তম্ভে ফুল দিয়ে শ্রদ্ধা নিবেদন করেছে কেরানীগঞ্জ বন্ধুসভা। ১৬ ডিসেম্বর বন্ধুসভার পক্ষ থেকে এ শ্রদ্ধা নিবেদন করা হয়।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:42:34Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/international/news/1191106",
+              "en": "Original Bangla headline: ‘ইরানের বিরুদ্ধে মার্কিন নিষেধাজ্ঞার প্রচেষ্টা ব্যর্থ হয়েছে’",
+              "bn": "‘ইরানের বিরুদ্ধে মার্কিন নিষেধাজ্ঞার প্রচেষ্টা ব্যর্থ হয়েছে’",
+              "d_en": "Original Bengali-source description: ইরানের সাবেক কূটনীতিক হাদি আফগাহি বলেছেন, ইরানের মনোবল ভাঙার জন্য যুক্তরাষ্ট্রের চালানো নিষেধাজ্ঞার প্রচেষ্টা ব্যর্থ হয়েছে। তিনি উল্লেখ করেছেন যে, ইরান এমন একটি রাষ্ট্রীয়...",
+              "d_bn": "ইরানের সাবেক কূটনীতিক হাদি আফগাহি বলেছেন, ইরানের মনোবল ভাঙার জন্য যুক্তরাষ্ট্রের চালানো নিষেধাজ্ঞার প্রচেষ্টা ব্যর্থ হয়েছে। তিনি উল্লেখ করেছেন যে, ইরান এমন একটি রাষ্ট্রীয়...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:40:02Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/entertainment/news/1191105",
+              "en": "Original Bangla headline: এবার নেই শাহরুখ, কলকাতার মঞ্চ মাতালেন রজনীকান্ত-সালমান-কঙ্গনারা",
+              "bn": "এবার নেই শাহরুখ, কলকাতার মঞ্চ মাতালেন রজনীকান্ত-সালমান-কঙ্গনারা",
+              "d_en": "Original Bengali-source description: দক্ষিণি সিনেমার মহাতারকা রজনীকান্ত, বলিউডের সালমান খান ও অক্ষয় কুমার, সঙ্গে বাংলা সিনেমার মিঠুন চক্রবর্তী, প্রসেনজিৎ, দেব ও জিৎ। ভারতীয়...",
+              "d_bn": "দক্ষিণি সিনেমার মহাতারকা রজনীকান্ত, বলিউডের সালমান খান ও অক্ষয় কুমার, সঙ্গে বাংলা সিনেমার মিঠুন চক্রবর্তী, প্রসেনজিৎ, দেব ও জিৎ। ভারতীয়...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:39:34Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1191104",
+              "en": "Original Bangla headline: আরও ৬ জেলায় ই-বেইলবন্ড চালু, সেবা পাচ্ছে ৩৪ জেলা",
+              "bn": "আরও ৬ জেলায় ই-বেইলবন্ড চালু, সেবা পাচ্ছে ৩৪ জেলা",
+              "d_en": "Original Bengali-source description: দেশের আরও ছয় জেলায় ই-বেইলবন্ড সেবা চালু হয়েছে। নতুন ছয় জেলাসহ মোট ৩৪ জেলায় এ সেবা চালু হলো। এ পর্যন্ত ২ লাখ ১৪ হাজার বেইলবন্ড দাখিল হয়েছে...",
+              "d_bn": "দেশের আরও ছয় জেলায় ই-বেইলবন্ড সেবা চালু হয়েছে। নতুন ছয় জেলাসহ মোট ৩৪ জেলায় এ সেবা চালু হলো। এ পর্যন্ত ২ লাখ ১৪ হাজার বেইলবন্ড দাখিল হয়েছে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:39:14Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/photo/glimpse/l11r21r9pm",
+              "en": "Original Bangla headline: একঝলক (১৭ ডিসেম্বর ২০২৬)",
+              "bn": "একঝলক (১৭ ডিসেম্বর ২০২৬)",
+              "d_en": "Original Bengali-source description: একঝলক (১৭ ডিসেম্বর ২০২৬)",
+              "d_bn": "একঝলক (১৭ ডিসেম্বর ২০২৬)",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:37:42Z",
+              "date": "2026-12-17"
             }
           ]
         },
@@ -90379,6 +90979,108 @@
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "source-language-only"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/worldbiz/usa/trump-explains-why-he-vetoed-epstein-files-act-final-minutes-1635691",
+              "en": "Trump explains why he vetoed Epstein files act in final minutes",
+              "bn": "",
+              "d_en": "Trump explained his decision in a message issued on Wednesday, arguing that the legislation could expose victims' identities, compromise sensitive investigative records and violate the Constitution. In his veto statement, released in the final hours before the bill's deadline, Trump said the Justice Department had already made public more than 3.5 million pages of documents related to convicted sex offender Jeffrey Epstein and argued that the legislation would not lead to greater transparency. Trump cites risks to Epstein victims and witnesses Trump listed several reasons for rejecting the legislation, with victim privacy among his primary concerns. He argued that H.R. 185 could force the Justice Department to disclose sensitive information about Epstein's alleged victims, including their identities and locations, even without their consent. He also objected to provisions allowing state attorneys general, local district attorneys and other authorised state officials to sue the US attorney general over the withholding or redaction of Epstein-related records. According to Trump, the legislation could expose innocent witnesses who had co-operated with law enforcement and reverse the Justice Department's efforts to protect their identities. His strongest objection was constitutional. Trump argued that Congress could not compel the executive branch to disclose confidential investigative material, classified documents and other sensitive government records to state officials who might not have the necessary security clearances. He also described the proposed legal provisions as an attempt to allow state officials to supervise federal authorities. Congress could attempt to override Trump's veto The Epstein Files Transparency Act II had received overwhelming bipartisan support, passing the House of Representatives by 419 votes to four before clearing the Senate through unanimous consent. The legislation, introduced by Republican Representative Thomas Massie, sought to strengthen enforcement of the original Epstein Files Transparency Act, which Trump signed in November 2025. It would allow Epstein survivors, state attorneys general and other authorised officials to challenge the Justice Department's withholding, redaction or failure to release records in federal court.",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T06:45:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T06:45:00Z",
+                "what": "Trump explained his decision in a message issued on Wednesday, arguing that the legislation could expose victims' identities, compromise sensitive investigative records and violate the Constitution. In his veto statement, released in the final hours before the bill's deadline, Trump said the Justice Department had already made public more than 3.5 million pages of documents related to convicted sex offender Jeffrey Epstein and argued that the legislation would not lead to greater transparency. Trump cites risks to Epstein victims and witnesses Trump listed several reasons for rejecting the legislation, with victim privacy among his primary concerns. He argued that H.R. 185 could force the Justice Department to disclose sensitive information about Epstein's alleged victims, including their identities and locations, even without their consent. He also objected to provisions allowing state attorneys general, local district attorneys and other authorised state officials to sue the US attorney general over the withholding or redaction of Epstein-related records. According to Trump, the legislation could expose innocent witnesses who had co-operated with law enforcement and reverse the Justice Department's efforts to protect their identities. His strongest objection was constitutional. Trump argued that Congress could not compel the executive branch to disclose confidential investigative material, classified documents and other sensitive government records to state officials who might not have the necessary security clearances. He also described the proposed legal provisions as an attempt to allow state officials to supervise federal authorities. Congress could attempt to override Trump's veto The Epstein Files Transparency Act II had received overwhelming bipartisan support,"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/video/international/8ub96d396g",
+              "en": "Original Bangla headline: ইসরায়েলের গোলার আঘাতে নিহত জাতিসংঘের ৪ শান্তিরক্ষী",
+              "bn": "ইসরায়েলের গোলার আঘাতে নিহত জাতিসংঘের ৪ শান্তিরক্ষী",
+              "d_en": "Original Bengali-source description: ইসরায়েলের গোলার আঘাতে নিহত জাতিসংঘের ৪ শান্তিরক্ষী",
+              "d_bn": "ইসরায়েলের গোলার আঘাতে নিহত জাতিসংঘের ৪ শান্তিরক্ষী",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:43:06Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/36-activists-activity-banned-organisation-among-421-arrested-dhaka-1635686",
+              "en": "36 activists of activity-banned organisation among 421 arrested in Dhaka",
+              "bn": "",
+              "d_en": "Dhaka Metropolitan Police (DMP) arrested 421 people, including 36 members of an activity-banned organisation, in the last 24 hours, this morning (17 December), during separate drives across the capital. During the same period, 36 cases were filed, according to a press release issued by DMP. Of those arrested, 14 were from Ramna Division, 30 from Lalbagh, 81 from Wari, 38 from Motijheel, 66 from Tejgaon, 128 from Mirpur, 20 from Gulshan, 40 from Uttara and four from the Detective Branch (DB). During the drives, police recovered 1 kg and 5 grams of cannabis, 1,320 yaba pills, three litres of foreign liquor, a monitor, a CPU, a DVR, five mobile phones, Tk45,000 in cash and rescued a victim. The arrests and recoveries were made during raids in different police station areas of the capital on Wednesday. Legal action against the arrestees is underway. While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T06:40:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T06:40:00Z",
+                "what": "Dhaka Metropolitan Police (DMP) arrested 421 people, including 36 members of an activity-banned organisation, in the last 24 hours, this morning (17 December), during separate drives across the capital. During the same period, 36 cases were filed, according to a press release issued by DMP. Of those arrested, 14 were from Ramna Division, 30 from Lalbagh, 81 from Wari, 38 from Motijheel, 66 from Tejgaon, 128 from Mirpur, 20 from Gulshan, 40 from Uttara and four from the Detective Branch (DB). During the drives, police recovered 1 kg and 5 grams of cannabis, 1,320 yaba pills, three litres of foreign liquor, a monitor, a CPU, a DVR, five mobile phones, Tk45,000 in cash and rescued a victim. The arrests and recoveries were made during raids in different police station areas of the capital on Wednesday. Legal action against the arrestees is underway. While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/titas-gas-metered-billing-services-remain-suspended-28-hours-1635676",
+              "en": "Titas Gas metered billing services to remain suspended for 28 hours",
+              "bn": "",
+              "d_en": "All banking channels and mobile financial services (MFS) used for gas bill payments by metered customers of Titas Gas Transmission and Distribution Company Ltd will remain suspended for 28 hours from this morning (17 December) due to a software upgrade. According to a notice issued by Titas Gas, the upgrade of its metered billing software will begin at 8am today and continue until tomorrow midnight (18 December). During this period, customers will be unable to pay their gas bills through the banking channels and mobile financial services used for the purpose. The company has expressed regret for the temporary inconvenience caused by the suspension of the services. Titas Gas, a subsidiary of Petrobangla, has requested customers to take note of the temporary disruption. While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T06:30:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T06:30:00Z",
+                "what": "All banking channels and mobile financial services (MFS) used for gas bill payments by metered customers of Titas Gas Transmission and Distribution Company Ltd will remain suspended for 28 hours from this morning (17 December) due to a software upgrade. According to a notice issued by Titas Gas, the upgrade of its metered billing software will begin at 8am today and continue until tomorrow midnight (18 December). During this period, customers will be unable to pay their gas bills through the banking channels and mobile financial services used for the purpose. The company has expressed regret for the temporary inconvenience caused by the suspension of the services. Titas Gas, a subsidiary of Petrobangla, has requested customers to take note of the temporary disruption. While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/world/security-council-continues-be-deadlocked-over-next-un-chief-1635681",
+              "en": "Security Council continues to be deadlocked over next UN chief",
+              "bn": "",
+              "d_en": "The United Nations Security Council (UNSC) has once again failed to agree on a successor to Secretary-General Antonio Guterres, whose 10-year tenure is due to end in a fortnight. On Wednesday, an 11th round of informal voting showed that the major powers among the 15-member Council remained divided over who should become the next UN chief. The world body has until 31 December to make a decision and avoid a leadership vacuum. It could hold a 12th round of voting, but Friday marks the last working day before the Christmas and New Year holidays. What do we know about the latest Security Council poll? The \"straw poll\", used to make a quick assessment of the candidates' viability, is conducted in secret, making it impossible to determine how individual countries voted. None of the seven candidates in the running has secured the backing of Britain, China, France, Russia and the United States, the five permanent members of the Council with veto powers. Reuters cited four diplomatic sources as saying the results were similar to those of the November ballot, with United Arab Emirates diplomat Lana Nusseibeh again receiving one vote against her from a veto-wielding nation, while Costa Rica's Rebeca Grynspan received two. Nevertheless, Grynspan, the current UN trade chief, remained the leading candidate with 10 \"encourage\" votes, the Associated Press reported, citing Security Council diplomats. Nusseibeh came next with eight positive votes, according to reports. There is pressure on the UN to appoint a woman, as the organisation has never been led by one in its 81-year history. Argentina's Rafael Grossi, head of the UN nuclear watchdog, was reported to be third among the leading contenders, with eight \"encourage\" votes. Traditionally, the secretary-general's appointment follows a regional rotation system, under which it would be Latin America's turn.",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T06:25:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T06:25:00Z",
+                "what": "The United Nations Security Council (UNSC) has once again failed to agree on a successor to Secretary-General Antonio Guterres, whose 10-year tenure is due to end in a fortnight. On Wednesday, an 11th round of informal voting showed that the major powers among the 15-member Council remained divided over who should become the next UN chief. The world body has until 31 December to make a decision and avoid a leadership vacuum. It could hold a 12th round of voting, but Friday marks the last working day before the Christmas and New Year holidays. What do we know about the latest Security Council poll? The \"straw poll\", used to make a quick assessment of the candidates' viability, is conducted in secret, making it impossible to determine how individual countries voted. None of the seven candidates in the running has secured the backing of Britain, China, France, Russia and the United States, the five permanent members of the Council with veto powers. Reuters cited four diplomatic sources as saying the results were similar to those of the November ballot, with United Arab Emirates diplomat Lana Nusseibeh again receiving one vote against her from a veto-wielding nation, while Costa Rica's Rebeca Grynspan received two. Nevertheless, Grynspan, the current UN trade chief, remained the leading candidate with 10 \"encourage\" votes, the Associated Press reported, citing Security Council diplomats. Nusseibeh came next with eight positive votes, according to reports. There is pressure on the UN to appoint a woman, as the organisation has never been led by one in its 81-year history. Argentina's Rafael Grossi, head of the UN nuclear watchdog, was reported to be third among the leading contenders, with eight \"encourage\" votes. Traditionally, the secretary-general's appointment follows a "
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/world/south-korean-president-seek-progress-nuclear-submarines-wartime-control-trump-eyes-investment",
+              "en": "South Korean President seek progress on nuclear submarines, wartime control as Trump eyes investment",
+              "bn": "",
+              "d_en": "South Korean President Lee Jae Myung is expected to seek progress on cooperation over nuclear-powered submarines and the transfer of wartime operational control (OPCON) during his summit with US President Donald Trump this week, while Trump is likely to press Seoul for further investment commitments, US experts said Wednesday (16 December). The two leaders are scheduled to meet at Trump's Mar-a-Lago Club in Florida on Friday. The summit is expected to focus on ways to strengthen their alliance and make it a more mutually beneficial partnership, South Korean National Security Adviser Wi Sung-lac said earlier. Andrew Yeo, a senior fellow at the Brookings Institution, said the meeting could help restart discussions that had stalled over the past year, including cooperation on nuclear-powered submarines and the nuclear fuel cycle, both of which are among Lee's priorities. Under a joint fact sheet issued in November 2025 following a bilateral summit in October that year, the United States approved South Korea's plan to build nuclear-powered attack submarines and pledged to work with Seoul on the project's requirements, including possible sources of fuel. However, follow-up negotiations have made little progress amid apparent disagreements between the allies over intelligence cooperation and economic issues. Yeo said tensions within the US-South Korea alliance stemmed from differences in expectations and priorities regarding the implementation of parts of the joint fact sheet. ROK refers to the Republic of Korea, South Korea's official name. On the issue of OPCON transfer, Sydney Seiler, a former US national intelligence officer for North Korea, said Lee's push for South Korea to take greater responsibility for its own defence was consistent with Trump's policy direction, although it might be too early for a major announcement. Seiler said Lee's recent remarks expressing confidence in South Korea's ability to defend itself without external assistance appeared to be preparing the ground for progress on the OPCON transfer despite some remaining concerns and scepticism. His assessment came after the defence chiefs of the two countries expressed hopes of announcing a target year for the transfer at their annual Security Consultative Meeting (SCM), expected to take place early next year. On economic issues, Trump is expected to seek further assurances from Lee over Seoul's US$350 billion investment commitment, while controversy surrounding e-commerce giant Coupang and South Korea's digital regulations could add to tensions between the two countries. Yeo said Trump might raise the Alaska liquefied natural gas (LNG) pipeline project and US concerns over South Korea's digital regulations, potentially asking Lee to ensure fair treatment of American companies. Tom Ramage, a fellow and economic policy analyst at the Korea Economic Institute of America, said Washington could consider additional trade measures if progress on South Korean investment commitments fell short of its expectations.",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T06:20:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T06:20:00Z",
+                "what": "South Korean President Lee Jae Myung is expected to seek progress on cooperation over nuclear-powered submarines and the transfer of wartime operational control (OPCON) during his summit with US President Donald Trump this week, while Trump is likely to press Seoul for further investment commitments, US experts said Wednesday (16 December). The two leaders are scheduled to meet at Trump's Mar-a-Lago Club in Florida on Friday. The summit is expected to focus on ways to strengthen their alliance and make it a more mutually beneficial partnership, South Korean National Security Adviser Wi Sung-lac said earlier. Andrew Yeo, a senior fellow at the Brookings Institution, said the meeting could help restart discussions that had stalled over the past year, including cooperation on nuclear-powered submarines and the nuclear fuel cycle, both of which are among Lee's priorities. Under a joint fact sheet issued in November 2025 following a bilateral summit in October that year, the United States approved South Korea's plan to build nuclear-powered attack submarines and pledged to work with Seoul on the project's requirements, including possible sources of fuel. However, follow-up negotiations have made little progress amid apparent disagreements between the allies over intelligence cooperation and economic issues. Yeo said tensions within the US-South Korea alliance stemmed from differences in expectations and priorities regarding the implementation of parts of the joint fact sheet. ROK refers to the Republic of Korea, South Korea's official name. On the issue of OPCON transfer, Sydney Seiler, a former US national intelligence officer for North Korea, said Lee's push for South Korea to take greater responsibility for its own defence was consistent with Trump's policy direction, alt"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             }
           ]
         },
@@ -95796,6 +96498,24 @@
               "det": {
                 "upd": "2026-12-17T05:40:00Z",
                 "what": "Labour and Employment Minister Ariful Haque Choudhury today (17 December) called upon all to work together, drawing inspiration from the spirit of the Great Liberation War to build a prosperous, developed and beautiful Bangladesh. He said Bangladesh still had immense untapped potential even 55 years after independence, adding that the government had taken various initiatives to realise that potential through collective efforts. The minister made the remarks while addressing a cultural programme and prize-giving ceremony organised at the Sylhet District Shilpakala Academy today to mark the Great Victory Day. Speaking as the chief guest, Ariful said the government had identified the country's development prospects and existing challenges after assuming office and had taken initiatives to address them. He emphasised the importance of coordinated efforts involving government and private sector institutions, as well as people from all walks of life, to achieve the country's development goals. On the occasion, the minister paid deep tribute to Shaheed President Ziaur Rahman and all the martyrs who made the supreme sacrifice during the Liberation War. He also wished good health and longevity for the surviving freedom fighters. Sylhet Deputy Commissioner Abdullah Al Mamun presided over the programme. Divisional Commissioner Md. Mashiur Rahman, Sylhet Range Deputy Inspector General Md. Jahangir Hossain and Superintendent of Police Dr Chowdhury Md. Jaber Sadek, among others, addressed the programme. Labour and Employment Minister Ariful Haque Choudhury / Sylhet District Shilpakala Academy While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/2-killed-bus-crashes-another-dhaka-bhanga-expressway-amid-dense-fog-1635671",
+              "en": "2 killed as bus crashes into another on Dhaka-Bhanga Expressway amid dense fog",
+              "bn": "",
+              "d_en": "Two people were killed and five others were injured when a passenger bus crashed into the back of another bus on the Dhaka-Bhanga Expressway amid dense fog in Madaripur this morning (17 December). Enamul Hasan, officer-in-charge of Shibchar Highway Police Station, confirmed that two people had died and five others were injured in the accident. He said the victims' identities had yet to be confirmed. According to Shibchar Highway Police, a passenger bus operated by Purabasha Paribahan was travelling towards Dhaka when it struck the rear of another bus whose identity has not been established. The impact left the front of the Purabasha Paribahan bus badly mangled. Enamul added that dense fog had significantly reduced visibility and may have caused the driver to lose control of the vehicle. The injured were taken to Bhanga Upazila Health Complex for treatment, while the bodies of the two deceased were taken to the highway police station. While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T06:30:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T06:30:00Z",
+                "what": "Two people were killed and five others were injured when a passenger bus crashed into the back of another bus on the Dhaka-Bhanga Expressway amid dense fog in Madaripur this morning (17 December). Enamul Hasan, officer-in-charge of Shibchar Highway Police Station, confirmed that two people had died and five others were injured in the accident. He said the victims' identities had yet to be confirmed. According to Shibchar Highway Police, a passenger bus operated by Purabasha Paribahan was travelling towards Dhaka when it struck the rear of another bus whose identity has not been established. The impact left the front of the Purabasha Paribahan bus badly mangled. Enamul added that dense fog had significantly reduced visibility and may have caused the driver to lose control of the vehicle. The injured were taken to Bhanga Upazila Health Complex for treatment, while the bodies of the two deceased were taken to the highway police station. While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000"
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "source-language-only"
@@ -102369,7 +103089,7 @@
   "digest": [
     {
       "date": "2026-12-17",
-      "updatedAt": "2026-12-17T06:38:29Z",
+      "updatedAt": "2026-12-17T06:56:29Z",
       "topics": [
         {
           "cat": "intl",
@@ -105207,6 +105927,193 @@
           "url": "https://www.prothomalo.com/bangladesh/crime/mpzkkqdd3f",
           "date": "2026-12-17",
           "publishedAt": "2026-12-17T06:22:23Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: টাঙ্গাইলে জামায়াত নেতার বাড়িতে অগ্নিসংযোগ",
+          "title_bn": "টাঙ্গাইলে জামায়াত নেতার বাড়িতে অগ্নিসংযোগ",
+          "sum_bn": "টাঙ্গাইলে জামায়াত নেতার বাড়িতে অগ্নিসংযোগ",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1191109",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T06:56:14Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: ব্রাহ্মণবাড়িয়ায় ৭৯৬ বোতল স্কাফ সিরাপসহ আটক ২",
+          "title_bn": "ব্রাহ্মণবাড়িয়ায় ৭৯৬ বোতল স্কাফ সিরাপসহ আটক ২",
+          "sum_bn": "ব্রাহ্মণবাড়িয়ায় মাইক্রোবাসযোগে সীমান্তবর্তী এলাকা থেকে পাচারকালে ৭৯৬ বোতল স্কাফ সিরাপ সহ দুজনকে আটক করেছে এসআরবি...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1191108",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T06:55:01Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: মিশরে নানা আয়োজনে মহান বিজয় দিবস উদযাপন",
+          "title_bn": "মিশরে নানা আয়োজনে মহান বিজয় দিবস উদযাপন",
+          "sum_bn": "প্রাচীন সভ্যতার দেশ মিশরে যথাযোগ্য মর্যাদা ও উৎসবমুখর পরিবেশে মহান বিজয় দিবসের ৫৫তম বার্ষিকী উদযাপন করেছেন প্রবাসী বাংলাদেশিরা। এ উপলক্ষে বাংলাদেশ দূতাবাস...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/probash/news/1191107",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T06:53:14Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "intl",
+          "title_en": "Trump explains why he vetoed Epstein files act in final minutes",
+          "title_bn": "",
+          "sum_bn": "",
+          "src": "The Business Standard",
+          "url": "https://www.tbsnews.net/worldbiz/usa/trump-explains-why-he-vetoed-epstein-files-act-final-minutes-1635691",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T06:45:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: কয়েক সেকেন্ডের ভিডিও নিয়ে তুমুল বিতর্ক, এক বছর পর মুখ খুললেন তারা",
+          "title_bn": "কয়েক সেকেন্ডের ভিডিও নিয়ে তুমুল বিতর্ক, এক বছর পর মুখ খুললেন তারা",
+          "sum_bn": "গায়ক এ পি ধিলোনের সঙ্গে মঞ্চে তাঁর সেই মুহূর্ত নিয়ে এত দিন ধরে চলা আলোচনা ও নেতিবাচক প্রচারণাকে এবার ‘পরিকল্পিত অপপ্রচার’ বলে অভিহিত করেছেন তারা সুতারিয়া।",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/entertainment/bollywood/ihmcum5i38",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T06:45:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: বিজয়ের পরদিন বাংলাদেশ নিয়ে যা ভেবেছিল সিআইএ",
+          "title_bn": "বিজয়ের পরদিন বাংলাদেশ নিয়ে যা ভেবেছিল সিআইএ",
+          "sum_bn": "মুক্তিযুদ্ধে বিজয়ের ঠিক পরদিন ১৭ ডিসেম্বর ১৯৭১ বাংলাদেশ নিয়ে একটি গোপন গোয়েন্দা স্মারকলিপি তৈরি করে যুক্তরাষ্ট্রের কেন্দ্রীয় গোয়েন্দা সংস্থা সিআইএ।",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/opinion/column/hxav2yzc3r",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T06:43:08Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "intl",
+          "title_en": "Original Bangla headline: ইসরায়েলের গোলার আঘাতে নিহত জাতিসংঘের ৪ শান্তিরক্ষী",
+          "title_bn": "ইসরায়েলের গোলার আঘাতে নিহত জাতিসংঘের ৪ শান্তিরক্ষী",
+          "sum_bn": "ইসরায়েলের গোলার আঘাতে নিহত জাতিসংঘের ৪ শান্তিরক্ষী",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/video/international/8ub96d396g",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T06:43:06Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: বিজয়ের প্রথম প্রহরে শহীদদের প্রতি কেরানীগঞ্জ বন্ধুসভার শ্রদ্ধা",
+          "title_bn": "বিজয়ের প্রথম প্রহরে শহীদদের প্রতি কেরানীগঞ্জ বন্ধুসভার শ্রদ্ধা",
+          "sum_bn": "বিজয় দিবসের প্রথম প্রহরে ঢাকার কেরানীগঞ্জ উপজেলা চত্বরে স্বাধীনতা স্তম্ভে ফুল দিয়ে শ্রদ্ধা নিবেদন করেছে কেরানীগঞ্জ বন্ধুসভা। ১৬ ডিসেম্বর বন্ধুসভার পক্ষ থেকে এ শ্রদ্ধা নিবেদন করা হয়।",
+          "src": "Prothom Alo",
+          "url": "https://www.bondhushava.com/activities/0qq7z5ug6n",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T06:42:34Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: ‘ইরানের বিরুদ্ধে মার্কিন নিষেধাজ্ঞার প্রচেষ্টা ব্যর্থ হয়েছে’",
+          "title_bn": "‘ইরানের বিরুদ্ধে মার্কিন নিষেধাজ্ঞার প্রচেষ্টা ব্যর্থ হয়েছে’",
+          "sum_bn": "ইরানের সাবেক কূটনীতিক হাদি আফগাহি বলেছেন, ইরানের মনোবল ভাঙার জন্য যুক্তরাষ্ট্রের চালানো নিষেধাজ্ঞার প্রচেষ্টা ব্যর্থ হয়েছে। তিনি উল্লেখ করেছেন যে, ইরান এমন একটি রাষ্ট্রীয়...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/international/news/1191106",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T06:40:02Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "intl",
+          "title_en": "36 activists of activity-banned organisation among 421 arrested in Dhaka",
+          "title_bn": "",
+          "sum_bn": "",
+          "src": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/36-activists-activity-banned-organisation-among-421-arrested-dhaka-1635686",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T06:40:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: এবার নেই শাহরুখ, কলকাতার মঞ্চ মাতালেন রজনীকান্ত-সালমান-কঙ্গনারা",
+          "title_bn": "এবার নেই শাহরুখ, কলকাতার মঞ্চ মাতালেন রজনীকান্ত-সালমান-কঙ্গনারা",
+          "sum_bn": "দক্ষিণি সিনেমার মহাতারকা রজনীকান্ত, বলিউডের সালমান খান ও অক্ষয় কুমার, সঙ্গে বাংলা সিনেমার মিঠুন চক্রবর্তী, প্রসেনজিৎ, দেব ও জিৎ। ভারতীয়...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/entertainment/news/1191105",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T06:39:34Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: আরও ৬ জেলায় ই-বেইলবন্ড চালু, সেবা পাচ্ছে ৩৪ জেলা",
+          "title_bn": "আরও ৬ জেলায় ই-বেইলবন্ড চালু, সেবা পাচ্ছে ৩৪ জেলা",
+          "sum_bn": "দেশের আরও ছয় জেলায় ই-বেইলবন্ড সেবা চালু হয়েছে। নতুন ছয় জেলাসহ মোট ৩৪ জেলায় এ সেবা চালু হলো। এ পর্যন্ত ২ লাখ ১৪ হাজার বেইলবন্ড দাখিল হয়েছে...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1191104",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T06:39:14Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: একঝলক (১৭ ডিসেম্বর ২০২৬)",
+          "title_bn": "একঝলক (১৭ ডিসেম্বর ২০২৬)",
+          "sum_bn": "একঝলক (১৭ ডিসেম্বর ২০২৬)",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/photo/glimpse/l11r21r9pm",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T06:37:42Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "intl",
+          "title_en": "Titas Gas metered billing services to remain suspended for 28 hours",
+          "title_bn": "",
+          "sum_bn": "",
+          "src": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/titas-gas-metered-billing-services-remain-suspended-28-hours-1635676",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T06:30:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "pol",
+          "title_en": "2 killed as bus crashes into another on Dhaka-Bhanga Expressway amid dense fog",
+          "title_bn": "",
+          "sum_bn": "",
+          "src": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/2-killed-bus-crashes-another-dhaka-bhanga-expressway-amid-dense-fog-1635671",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T06:30:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "intl",
+          "title_en": "Security Council continues to be deadlocked over next UN chief",
+          "title_bn": "",
+          "sum_bn": "",
+          "src": "The Business Standard",
+          "url": "https://www.tbsnews.net/world/security-council-continues-be-deadlocked-over-next-un-chief-1635681",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T06:25:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "intl",
+          "title_en": "South Korean President seek progress on nuclear submarines, wartime control as Trump eyes investment",
+          "title_bn": "",
+          "sum_bn": "",
+          "src": "The Business Standard",
+          "url": "https://www.tbsnews.net/world/south-korean-president-seek-progress-nuclear-submarines-wartime-control-trump-eyes-investment",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T06:20:00Z",
           "feed": "rss"
         }
       ],
@@ -133186,129 +134093,9 @@
       "id": "private-dhakacareers",
       "source": "DhakaCareers public listing",
       "checked": "2026-12-17",
-      "items": [
-        {
-          "id": "private-dhakacareers-c436b414ca1e1e",
-          "sector": "private",
-          "org_en": "R-I I I Global Sourcing",
-          "title_en": "Marketing Specialist (Apparel Sourcing &amp; Multi-Sector) — R-I I I Global Sourcing",
-          "org_bn": "",
-          "title_bn": "",
-          "cat": "other",
-          "start": "2026-06-28",
-          "end": "",
-          "note": "Private-sector listing • Dhaka • FULL_TIME • R-I I I Global Sourcing Limited is seeking an entry-level Marketing Specialist to join its corporate headquarters in Dhaka, Bangladesh. This full-time, on-site role supports the development and execution of marketing strategies that promote the company's apparel sourcing solutions and multi-sector services across global markets. The ideal candidate will cond • Source: DhakaCareers aggregator; verify details with the employer before applying.",
-          "link": "https://www.linkedin.com/jobs/view/4432937545",
-          "source": "DhakaCareers public listing",
-          "sourceUrl": "https://dhakacareers.com/jobs/marketing-specialist-dhaka-r-i-i-i-global-sourcing/",
-          "added": "2026-12-17",
-          "status": "open"
-        },
-        {
-          "id": "private-dhakacareers-3caf0910590e21",
-          "sector": "private",
-          "org_en": "Algowork",
-          "title_en": "Cold Call Specialist (Night Shift, On-Premises) — Algowork",
-          "org_bn": "",
-          "title_bn": "",
-          "cat": "edu",
-          "start": "2026-06-28",
-          "end": "",
-          "note": "Private-sector listing • Dhanmondi • FULL_TIME • Salary: {'@type': 'MonetaryAmount', 'currency': 'BDT', 'value': {'@type': 'QuantitativeValue', 'unitText': 'MONTH', 'minValue': 25000, 'maxValue': 30000}} • Algowork is seeking a confident and English-fluent Cold Call Specialist to join its Dhanmondi, Dhaka office. This full-time, on-premises position operates on a night shift schedule from 10:00 PM to 7:00 AM Bangladesh time, aligning with US business hours. As a Business Development Representative, you will make outbound calls to homeowners in the United State • Source: DhakaCareers aggregator; verify details with the employer before applying.",
-          "link": "https://www.linkedin.com/jobs/view/4433216755",
-          "source": "DhakaCareers public listing",
-          "sourceUrl": "https://dhakacareers.com/jobs/cold-call-specialist-dhanmondi-algowork/",
-          "added": "2026-12-17",
-          "status": "open"
-        },
-        {
-          "id": "private-dhakacareers-bdb338e91bfe32",
-          "sector": "private",
-          "org_en": "Cisco",
-          "title_en": "Account Executive - Portfolio (Government Sector) — Cisco",
-          "org_bn": "",
-          "title_bn": "",
-          "cat": "bank",
-          "start": "2026-06-27",
-          "end": "",
-          "note": "Private-sector listing • Dhaka • FULL_TIME • As an Account Executive - Portfolio at Cisco in Dhaka, you will lead the company's strategic engagement with Central Government accounts across Bangladesh, driving digital transformation agendas and influencing policy-driven initiatives. This entry-level yet high-impact role involves positioning Cisco's end-to-end technology portfolio including Networking, S • Source: DhakaCareers aggregator; verify details with the employer before applying.",
-          "link": "https://www.linkedin.com/jobs/view/4432964621",
-          "source": "DhakaCareers public listing",
-          "sourceUrl": "https://dhakacareers.com/jobs/account-executive-portfolio-dhaka-cisco/",
-          "added": "2026-12-17",
-          "status": "open"
-        },
-        {
-          "id": "private-dhakacareers-ea8c81e00fca58",
-          "sector": "private",
-          "org_en": "EN Global Education Ltd.",
-          "title_en": "Senior Counselor / Manager (UK & Ireland) — EN Global Education Ltd.",
-          "org_bn": "",
-          "title_bn": "",
-          "cat": "edu",
-          "start": "2026-06-27",
-          "end": "",
-          "note": "Private-sector listing • Dhaka • FULL_TIME • EN Global Education Ltd. is seeking a Senior Counselor / Manager (UK &amp; Ireland) to lead student counseling operations from its Dhaka office. This full-time, on-site role focuses on advising prospective students on study options in the UK and Ireland, including programs, institutions, admission requirements, and visa processes. The successful candidate wi • Source: DhakaCareers aggregator; verify details with the employer before applying.",
-          "link": "https://www.linkedin.com/jobs/view/4432943167",
-          "source": "DhakaCareers public listing",
-          "sourceUrl": "https://dhakacareers.com/jobs/senior-counselor-manager-uk-ireland-dhaka-en-global-education-ltd/",
-          "added": "2026-12-17",
-          "status": "open"
-        },
-        {
-          "id": "private-dhakacareers-a3b12a735d2eb3",
-          "sector": "private",
-          "org_en": "Navon",
-          "title_en": "Telesales Executive (Full-Time, On-Site, Dhaka) — Navon",
-          "org_bn": "",
-          "title_bn": "",
-          "cat": "other",
-          "start": "2026-06-27",
-          "end": "",
-          "note": "Private-sector listing • Dhaka • FULL_TIME • Navon is looking for a dedicated Telesales Executive to join its team in Dhaka. This is a full-time, on-site opportunity where you will engage potential and existing customers over the phone, present Navon's services clearly, and generate qualified leads to support business growth. If you are searching for Telesales Executive jobs in Dhaka or exploring Navon • Source: DhakaCareers aggregator; verify details with the employer before applying.",
-          "link": "https://www.linkedin.com/jobs/view/4432990016",
-          "source": "DhakaCareers public listing",
-          "sourceUrl": "https://dhakacareers.com/jobs/telesales-executive-dhaka-navon/",
-          "added": "2026-12-17",
-          "status": "open"
-        },
-        {
-          "id": "private-dhakacareers-8022be184ab940",
-          "sector": "private",
-          "org_en": "Mastercard",
-          "title_en": "Director, Account Management — Mastercard",
-          "org_bn": "",
-          "title_bn": "",
-          "cat": "other",
-          "start": "2026-06-27",
-          "end": "",
-          "note": "Private-sector listing • Dhaka • FULL_TIME • Mastercard is seeking a Director, Account Management to join their team in Dhaka, Bangladesh. This leadership role focuses on providing superior strategic account management by building deep understanding of customer needs and delivering creative solutions. The ideal candidate will have strong experience in payments, financial institutions, or technology bus • Source: DhakaCareers aggregator; verify details with the employer before applying.",
-          "link": "https://www.linkedin.com/jobs/view/4430629371",
-          "source": "DhakaCareers public listing",
-          "sourceUrl": "https://dhakacareers.com/jobs/director-account-management-dhaka-mastercard/",
-          "added": "2026-12-17",
-          "status": "open"
-        },
-        {
-          "id": "private-dhakacareers-a7012577f927ef",
-          "sector": "private",
-          "org_en": "Singer Bangladesh Ltd",
-          "title_en": "Branch Manager (Singer/Beko) – Retail & Consumer Durables — Singer Bangladesh Ltd",
-          "org_bn": "",
-          "title_bn": "",
-          "cat": "other",
-          "start": "2026-06-27",
-          "end": "",
-          "note": "Private-sector listing • Gazipur • FULL_TIME • Singer Bangladesh Ltd, a century-old multinational leader in consumer durables and electronics, is seeking a Branch Manager (Singer/Beko) for its Gazipur location in Dhaka, Bangladesh. This full-time, mid-level role is ideal for experienced retail professionals who thrive on leading branch operations, driving sales, and ensuring excellent customer service. A • Source: DhakaCareers aggregator; verify details with the employer before applying.",
-          "link": "https://www.linkedin.com/jobs/view/4432969359",
-          "source": "DhakaCareers public listing",
-          "sourceUrl": "https://dhakacareers.com/jobs/branch-manager-singerbeco-gazipur-singer-bangladesh-ltd/",
-          "added": "2026-12-17",
-          "status": "open"
-        }
-      ],
+      "items": [],
       "status": "error",
-      "activeJobs": 7,
+      "activeJobs": 0,
       "message": "<urlopen error [Errno 101] Network is unreachable>"
     }
   ],
@@ -133343,7 +134130,7 @@
     ]
   },
   "collectorStatus": {
-    "checkedAt": "2026-12-17T06:39:33Z",
+    "checkedAt": "2026-12-17T06:58:41Z",
     "intervalMinutes": 15,
     "status": "warning",
     "feeds": [
@@ -133351,7 +134138,7 @@
         "source": "The Daily Star",
         "status": "warning",
         "items": 0,
-        "seconds": 0.1,
+        "seconds": 0.0,
         "message": "Feed responded, but no recent items could be parsed."
       },
       {
@@ -133369,14 +134156,14 @@
       {
         "source": "Prothom Alo",
         "status": "ok",
-        "items": 52,
+        "items": 55,
         "seconds": 0.1
       },
       {
         "source": "Jago News 24",
         "status": "ok",
         "items": 80,
-        "seconds": 0.3
+        "seconds": 0.9
       },
       {
         "source": "Dhaka Tribune",
@@ -133393,28 +134180,29 @@
       },
       {
         "source": "UN News",
-        "status": "ok",
-        "items": 21,
-        "seconds": 0.0
+        "status": "warning",
+        "items": 0,
+        "seconds": 0.0,
+        "message": "Feed responded, but no recent items could be parsed."
       }
     ],
-    "feedSuccess": 6,
+    "feedSuccess": 5,
     "feedTotal": 8,
     "jobs": {
       "source": "Teletalk official live jobs list",
       "status": "ok",
       "activeJobs": 43,
-      "checkedAt": "2026-12-17T06:39:33Z"
+      "checkedAt": "2026-12-17T06:58:41Z"
     },
     "privateJobs": {
       "status": "error",
       "source": "DhakaCareers",
-      "activeJobs": 7,
+      "activeJobs": 0,
       "changed": false,
       "checkedAt": "2026-12-17"
     },
     "privateJobsChanged": false,
-    "newRssStories": 9,
+    "newRssStories": 17,
     "existingStoriesEnriched": 0,
     "archiveHeadlinesAdded": 0,
     "jobsChanged": false,
@@ -133423,7 +134211,7 @@
   "privateJobStatus": {
     "status": "error",
     "source": "DhakaCareers",
-    "activeJobs": 7,
+    "activeJobs": 0,
     "changed": false,
     "checkedAt": "2026-12-17"
   }
