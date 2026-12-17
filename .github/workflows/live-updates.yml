@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - "scripts/live_collector.py"
+      - "scripts/private_job_collector.py"
       - "scripts/validate_current_affairs.py"
       - "data/current_affairs.json"
       - ".github/workflows/live-updates.yml"
@@ -34,6 +35,10 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Validate curated Current Affairs first (highest-priority content)
+        run: python scripts/validate_current_affairs.py
+      - name: Collect private-sector job listings
+        run: python scripts/private_job_collector.py
       - name: Collect RSS headlines and official Teletalk jobs (retry transient failures)
         run: |
           for attempt in 1 2; do
@@ -90,6 +95,7 @@ jobs:
           if [ "$(git rev-parse HEAD)" != "$(git rev-parse origin/main)" ]; then
             echo "Main changed during collection; re-running against the latest shared data."
             git reset --hard origin/main
+            python scripts/private_job_collector.py
             python scripts/live_collector.py
             python -m json.tool data/store.json > /dev/null
           fi
