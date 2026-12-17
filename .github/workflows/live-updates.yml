@@ -4,7 +4,9 @@ on:
   push:
     branches: [main]
     paths:
-      - "scripts/current_affairs_watch.py"\n      - "data/current_affairs_watch.json"\n      - "scripts/live_collector.py"
+      - "scripts/current_affairs_watch.py"
+      - "data/current_affairs_watch.json"
+      - "scripts/live_collector.py"
       - "scripts/private_job_collector.py"
       - "scripts/validate_current_affairs.py"
       - "data/current_affairs.json"
@@ -66,7 +68,9 @@ jobs:
           path = Path("data/store.json")
           summary = Path(os.environ["GITHUB_STEP_SUMMARY"])
           if not path.exists():
-              summary.write_text("## Collector health\nNo data/store.json was produced.\n", encoding="utf-8")
+              summary.write_text("## Collector health
+No data/store.json was produced.
+", encoding="utf-8")
               raise SystemExit(0)
           data = json.loads(path.read_text(encoding="utf-8"))
           status = data.get("collectorStatus", {})
@@ -74,7 +78,6 @@ jobs:
           jobs = status.get("jobs", {})
           affairs = json.loads(Path("data/current_affairs.json").read_text(encoding="utf-8"))
           private = next((g for g in data.get("jobs", []) if g.get("id") == "private-dhakacareers"), {})
-          watch = json.loads(Path("data/current_affairs_watch.json").read_text(encoding="utf-8"))
           watch = json.loads(Path("data/current_affairs_watch.json").read_text(encoding="utf-8"))
           lines = [
               "## Collector health",
@@ -92,7 +95,9 @@ jobs:
           ]
           for feed in feeds:
               lines.append(f"| {feed.get('source', 'Unknown')} | {feed.get('status', 'unknown')} | {feed.get('items', 0)} |")
-          summary.write_text("\n".join(lines) + "\n", encoding="utf-8")
+          summary.write_text("
+".join(lines) + "
+", encoding="utf-8")
           PY
       - name: Safely merge and publish collector data
         shell: bash
