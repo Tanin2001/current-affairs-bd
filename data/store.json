@@ -1,15 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T07:04:26Z",
+  "updatedAt": "2026-12-17T07:09:44Z",
   "note": "Historical archives use up to 30 linked newspaper clippings per month from the Bangladesh Parliament Library e-Clipping service for 2025 and 2026; these are selected linked headlines, not full-text newspaper reproductions. Curated exam-focused Current Affairs are maintained separately in data/current_affairs.json, with Bangladesh and International categories and related MCQs in Quiz Center. The live RSS/Teletalk collector runs on an approximate 15-minute GitHub Actions schedule.",
   "editions": [
     {
       "date": "2026-12-17",
       "source": "live-feed",
-      "updatedAt": "2026-12-17T07:02:41Z",
+      "updatedAt": "2026-12-17T07:07:47Z",
       "title_en": "Daily Current Affairs — 2026-12-17",
       "title_bn": "দৈনিক কারেন্ট অ্যাফেয়ার্স — 2026-12-17",
       "top": [
+        {
+          "en": "Original Bangla headline: স্থানীয় সরকারে সমন্বিত আইন প্রণয়নের দাবি সুজনের",
+          "bn": "স্থানীয় সরকারে সমন্বিত আইন প্রণয়নের দাবি সুজনের"
+        },
         {
           "en": "Original Bangla headline: সর্বোচ্চ রেমিট্যান্স প্রেরণ, দুই প্রবাসীকে পুরস্কার দেবেন রাষ্ট্রপতি",
           "bn": "সর্বোচ্চ রেমিট্যান্স প্রেরণ, দুই প্রবাসীকে পুরস্কার দেবেন রাষ্ট্রপতি"
@@ -21,10 +25,6 @@
         {
           "en": "Original Bangla headline: নাহিদ রানাকে নিয়ে রাজস্থান পূর্ণাঙ্গ স্কোয়াডে রয়েছেন আর কারা?",
           "bn": "নাহিদ রানাকে নিয়ে রাজস্থান পূর্ণাঙ্গ স্কোয়াডে রয়েছেন আর কারা?"
-        },
-        {
-          "en": "Original Bangla headline: টাঙ্গাইলে জামায়াত নেতার বাড়িতে অগ্নিসংযোগ",
-          "bn": "টাঙ্গাইলে জামায়াত নেতার বাড়িতে অগ্নিসংযোগ"
         }
       ],
       "sections": [
@@ -3503,6 +3503,42 @@
               "language": "bn",
               "publishedAt": "2026-12-17T06:58:43Z",
               "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1191113",
+              "en": "Original Bangla headline: স্থানীয় সরকারে সমন্বিত আইন প্রণয়নের দাবি সুজনের",
+              "bn": "স্থানীয় সরকারে সমন্বিত আইন প্রণয়নের দাবি সুজনের",
+              "d_en": "Original Bengali-source description: স্থানীয় সরকারে সমন্বিত আইন প্রণয়নের দাবি সুজনের",
+              "d_bn": "স্থানীয় সরকারে সমন্বিত আইন প্রণয়নের দাবি সুজনের",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T07:07:45Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/district/fajhzhaz9r",
+              "en": "Original Bangla headline: ভারত থেকে অবৈধভাবে বাংলাদেশে প্রবেশ, খাগড়াছড়িতে নারীশিশুসহ আটক ৭",
+              "bn": "ভারত থেকে অবৈধভাবে বাংলাদেশে প্রবেশ, খাগড়াছড়িতে নারীশিশুসহ আটক ৭",
+              "d_en": "Original Bengali-source description: ভারত থেকে অবৈধভাবে বাংলাদেশে প্রবেশ, খাগড়াছড়িতে নারীশিশুসহ আটক ৭",
+              "d_bn": "ভারত থেকে অবৈধভাবে বাংলাদেশে প্রবেশ, খাগড়াছড়িতে নারীশিশুসহ আটক ৭",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:56:32Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/video/bangladesh/0792kuvih3",
+              "en": "Original Bangla headline: এবার ২৫ হাজার বীর মুক্তিযোদ্ধার জন্য ঘর নির্মাণের উদ্যোগ",
+              "bn": "এবার ২৫ হাজার বীর মুক্তিযোদ্ধার জন্য ঘর নির্মাণের উদ্যোগ",
+              "d_en": "Original Bengali-source description: এবার ২৫ হাজার বীর মুক্তিযোদ্ধার জন্য ঘর নির্মাণের উদ্যোগ",
+              "d_bn": "এবার ২৫ হাজার বীর মুক্তিযোদ্ধার জন্য ঘর নির্মাণের উদ্যোগ",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:54:05Z",
+              "date": "2026-12-17"
             }
           ]
         },
@@ -3702,6 +3738,24 @@
               "language": "bn",
               "publishedAt": "2026-12-17T06:59:20Z",
               "date": "2026-12-17"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/bangladesh-morocco-discuss-boosting-bilateral-trade-and-connectivity-1635701",
+              "en": "Bangladesh, Morocco discuss boosting bilateral trade and connectivity",
+              "bn": "",
+              "d_en": "Bangladesh and Morocco have discussed expanding bilateral cooperation in trade, investment, agriculture, education, culture and several other sectors during a meeting between their representatives in Dhaka. Moroccan Ambassador to Bangladesh Lalla Bouthaina El Kerdoudi El Koulali paid a courtesy call on State Minister for Foreign Affairs Humaiun Kobir at the Ministry of Foreign Affairs today (17 December). The meeting reaffirmed the longstanding friendly relations between the two countries, according to a press release. Welcoming the ambassador, the state minister expressed his readiness to extend full cooperation to strengthen existing bilateral relations. During the meeting, both sides discussed a wide range of issues, including trade, investment, commerce, agriculture, sports, education, culture and manpower. Kobir proposed that Morocco import quality pharmaceuticals, ready-made garments (RMG), ceramics, leather and jute products from Bangladesh. He also acknowledged the strategic importance of cooperation in the fertiliser sector. The state minister emphasised the need for direct air connectivity between Bangladesh and Morocco and welcomed the proposed visit of a high-level Moroccan business delegation to Bangladesh. The Moroccan ambassador highlighted her country's strategic geographical position as a gateway to markets in Africa and Europe. She also proposed joint ventures between the two countries in the pharmaceutical, textile and maritime sectors. Kobir underscored the importance of strengthening people-to-people connections and stressed the need for regular exchanges of high-level visits to further deepen bilateral relations. Bangladesh - Morocco Relations / Trade / Morocco / Foreign Affairs Adviser Humaiun Kobir / Moroccan ambassador / Lalla Bouthaina El Kerdoudi El Koulali While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T06:50:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T06:50:00Z",
+                "what": "Bangladesh and Morocco have discussed expanding bilateral cooperation in trade, investment, agriculture, education, culture and several other sectors during a meeting between their representatives in Dhaka. Moroccan Ambassador to Bangladesh Lalla Bouthaina El Kerdoudi El Koulali paid a courtesy call on State Minister for Foreign Affairs Humaiun Kobir at the Ministry of Foreign Affairs today (17 December). The meeting reaffirmed the longstanding friendly relations between the two countries, according to a press release. Welcoming the ambassador, the state minister expressed his readiness to extend full cooperation to strengthen existing bilateral relations. During the meeting, both sides discussed a wide range of issues, including trade, investment, commerce, agriculture, sports, education, culture and manpower. Kobir proposed that Morocco import quality pharmaceuticals, ready-made garments (RMG), ceramics, leather and jute products from Bangladesh. He also acknowledged the strategic importance of cooperation in the fertiliser sector. The state minister emphasised the need for direct air connectivity between Bangladesh and Morocco and welcomed the proposed visit of a high-level Moroccan business delegation to Bangladesh. The Moroccan ambassador highlighted her country's strategic geographical position as a gateway to markets in Africa and Europe. She also proposed joint ventures between the two countries in the pharmaceutical, textile and maritime sectors. Kobir underscored the importance of strengthening people-to-people connections and stressed the need for regular exchanges of high-level visits to further deepen bilateral relations. Bangladesh - Morocco Relations / Trade / Morocco / Foreign Affairs Adviser Humaiun Kobir / Moroccan ambassador / Lalla Bouthaina El Kerdo"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             }
           ]
         },
@@ -38578,7 +38632,7 @@
     {
       "date": "2026-12",
       "source": "researched-archive",
-      "updatedAt": "2026-12-17T07:02:41Z",
+      "updatedAt": "2026-12-17T07:07:47Z",
       "title_en": "December 2026 — Monthly Affairs",
       "title_bn": "মাসিক কারেন্ট অ্যাফেয়ার্স — ডিসেম্বর ২০২৬",
       "top": [
@@ -51824,6 +51878,42 @@
               "language": "bn",
               "publishedAt": "2026-12-17T06:58:43Z",
               "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1191113",
+              "en": "Original Bangla headline: স্থানীয় সরকারে সমন্বিত আইন প্রণয়নের দাবি সুজনের",
+              "bn": "স্থানীয় সরকারে সমন্বিত আইন প্রণয়নের দাবি সুজনের",
+              "d_en": "Original Bengali-source description: স্থানীয় সরকারে সমন্বিত আইন প্রণয়নের দাবি সুজনের",
+              "d_bn": "স্থানীয় সরকারে সমন্বিত আইন প্রণয়নের দাবি সুজনের",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T07:07:45Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/district/fajhzhaz9r",
+              "en": "Original Bangla headline: ভারত থেকে অবৈধভাবে বাংলাদেশে প্রবেশ, খাগড়াছড়িতে নারীশিশুসহ আটক ৭",
+              "bn": "ভারত থেকে অবৈধভাবে বাংলাদেশে প্রবেশ, খাগড়াছড়িতে নারীশিশুসহ আটক ৭",
+              "d_en": "Original Bengali-source description: ভারত থেকে অবৈধভাবে বাংলাদেশে প্রবেশ, খাগড়াছড়িতে নারীশিশুসহ আটক ৭",
+              "d_bn": "ভারত থেকে অবৈধভাবে বাংলাদেশে প্রবেশ, খাগড়াছড়িতে নারীশিশুসহ আটক ৭",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:56:32Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/video/bangladesh/0792kuvih3",
+              "en": "Original Bangla headline: এবার ২৫ হাজার বীর মুক্তিযোদ্ধার জন্য ঘর নির্মাণের উদ্যোগ",
+              "bn": "এবার ২৫ হাজার বীর মুক্তিযোদ্ধার জন্য ঘর নির্মাণের উদ্যোগ",
+              "d_en": "Original Bengali-source description: এবার ২৫ হাজার বীর মুক্তিযোদ্ধার জন্য ঘর নির্মাণের উদ্যোগ",
+              "d_bn": "এবার ২৫ হাজার বীর মুক্তিযোদ্ধার জন্য ঘর নির্মাণের উদ্যোগ",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:54:05Z",
+              "date": "2026-12-17"
             }
           ]
         },
@@ -54338,6 +54428,24 @@
               "language": "bn",
               "publishedAt": "2026-12-17T06:59:20Z",
               "date": "2026-12-17"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/bangladesh-morocco-discuss-boosting-bilateral-trade-and-connectivity-1635701",
+              "en": "Bangladesh, Morocco discuss boosting bilateral trade and connectivity",
+              "bn": "",
+              "d_en": "Bangladesh and Morocco have discussed expanding bilateral cooperation in trade, investment, agriculture, education, culture and several other sectors during a meeting between their representatives in Dhaka. Moroccan Ambassador to Bangladesh Lalla Bouthaina El Kerdoudi El Koulali paid a courtesy call on State Minister for Foreign Affairs Humaiun Kobir at the Ministry of Foreign Affairs today (17 December). The meeting reaffirmed the longstanding friendly relations between the two countries, according to a press release. Welcoming the ambassador, the state minister expressed his readiness to extend full cooperation to strengthen existing bilateral relations. During the meeting, both sides discussed a wide range of issues, including trade, investment, commerce, agriculture, sports, education, culture and manpower. Kobir proposed that Morocco import quality pharmaceuticals, ready-made garments (RMG), ceramics, leather and jute products from Bangladesh. He also acknowledged the strategic importance of cooperation in the fertiliser sector. The state minister emphasised the need for direct air connectivity between Bangladesh and Morocco and welcomed the proposed visit of a high-level Moroccan business delegation to Bangladesh. The Moroccan ambassador highlighted her country's strategic geographical position as a gateway to markets in Africa and Europe. She also proposed joint ventures between the two countries in the pharmaceutical, textile and maritime sectors. Kobir underscored the importance of strengthening people-to-people connections and stressed the need for regular exchanges of high-level visits to further deepen bilateral relations. Bangladesh - Morocco Relations / Trade / Morocco / Foreign Affairs Adviser Humaiun Kobir / Moroccan ambassador / Lalla Bouthaina El Kerdoudi El Koulali While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T06:50:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T06:50:00Z",
+                "what": "Bangladesh and Morocco have discussed expanding bilateral cooperation in trade, investment, agriculture, education, culture and several other sectors during a meeting between their representatives in Dhaka. Moroccan Ambassador to Bangladesh Lalla Bouthaina El Kerdoudi El Koulali paid a courtesy call on State Minister for Foreign Affairs Humaiun Kobir at the Ministry of Foreign Affairs today (17 December). The meeting reaffirmed the longstanding friendly relations between the two countries, according to a press release. Welcoming the ambassador, the state minister expressed his readiness to extend full cooperation to strengthen existing bilateral relations. During the meeting, both sides discussed a wide range of issues, including trade, investment, commerce, agriculture, sports, education, culture and manpower. Kobir proposed that Morocco import quality pharmaceuticals, ready-made garments (RMG), ceramics, leather and jute products from Bangladesh. He also acknowledged the strategic importance of cooperation in the fertiliser sector. The state minister emphasised the need for direct air connectivity between Bangladesh and Morocco and welcomed the proposed visit of a high-level Moroccan business delegation to Bangladesh. The Moroccan ambassador highlighted her country's strategic geographical position as a gateway to markets in Africa and Europe. She also proposed joint ventures between the two countries in the pharmaceutical, textile and maritime sectors. Kobir underscored the importance of strengthening people-to-people connections and stressed the need for regular exchanges of high-level visits to further deepen bilateral relations. Bangladesh - Morocco Relations / Trade / Morocco / Foreign Affairs Adviser Humaiun Kobir / Moroccan ambassador / Lalla Bouthaina El Kerdo"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             }
           ]
         },
@@ -70288,7 +70396,7 @@
     {
       "date": "2026",
       "source": "researched-archive",
-      "updatedAt": "2026-12-17T07:02:41Z",
+      "updatedAt": "2026-12-17T07:07:47Z",
       "title_en": "Yearly Current Affairs — 2026",
       "title_bn": "বার্ষিক কারেন্ট অ্যাফেয়ার্স — ২০২৬",
       "top": [
@@ -83982,6 +84090,42 @@
               "language": "bn",
               "publishedAt": "2026-12-17T06:58:43Z",
               "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1191113",
+              "en": "Original Bangla headline: স্থানীয় সরকারে সমন্বিত আইন প্রণয়নের দাবি সুজনের",
+              "bn": "স্থানীয় সরকারে সমন্বিত আইন প্রণয়নের দাবি সুজনের",
+              "d_en": "Original Bengali-source description: স্থানীয় সরকারে সমন্বিত আইন প্রণয়নের দাবি সুজনের",
+              "d_bn": "স্থানীয় সরকারে সমন্বিত আইন প্রণয়নের দাবি সুজনের",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T07:07:45Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/district/fajhzhaz9r",
+              "en": "Original Bangla headline: ভারত থেকে অবৈধভাবে বাংলাদেশে প্রবেশ, খাগড়াছড়িতে নারীশিশুসহ আটক ৭",
+              "bn": "ভারত থেকে অবৈধভাবে বাংলাদেশে প্রবেশ, খাগড়াছড়িতে নারীশিশুসহ আটক ৭",
+              "d_en": "Original Bengali-source description: ভারত থেকে অবৈধভাবে বাংলাদেশে প্রবেশ, খাগড়াছড়িতে নারীশিশুসহ আটক ৭",
+              "d_bn": "ভারত থেকে অবৈধভাবে বাংলাদেশে প্রবেশ, খাগড়াছড়িতে নারীশিশুসহ আটক ৭",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:56:32Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/video/bangladesh/0792kuvih3",
+              "en": "Original Bangla headline: এবার ২৫ হাজার বীর মুক্তিযোদ্ধার জন্য ঘর নির্মাণের উদ্যোগ",
+              "bn": "এবার ২৫ হাজার বীর মুক্তিযোদ্ধার জন্য ঘর নির্মাণের উদ্যোগ",
+              "d_en": "Original Bengali-source description: এবার ২৫ হাজার বীর মুক্তিযোদ্ধার জন্য ঘর নির্মাণের উদ্যোগ",
+              "d_bn": "এবার ২৫ হাজার বীর মুক্তিযোদ্ধার জন্য ঘর নির্মাণের উদ্যোগ",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:54:05Z",
+              "date": "2026-12-17"
             }
           ]
         },
@@ -86532,6 +86676,24 @@
               "language": "bn",
               "publishedAt": "2026-12-17T06:59:20Z",
               "date": "2026-12-17"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/bangladesh-morocco-discuss-boosting-bilateral-trade-and-connectivity-1635701",
+              "en": "Bangladesh, Morocco discuss boosting bilateral trade and connectivity",
+              "bn": "",
+              "d_en": "Bangladesh and Morocco have discussed expanding bilateral cooperation in trade, investment, agriculture, education, culture and several other sectors during a meeting between their representatives in Dhaka. Moroccan Ambassador to Bangladesh Lalla Bouthaina El Kerdoudi El Koulali paid a courtesy call on State Minister for Foreign Affairs Humaiun Kobir at the Ministry of Foreign Affairs today (17 December). The meeting reaffirmed the longstanding friendly relations between the two countries, according to a press release. Welcoming the ambassador, the state minister expressed his readiness to extend full cooperation to strengthen existing bilateral relations. During the meeting, both sides discussed a wide range of issues, including trade, investment, commerce, agriculture, sports, education, culture and manpower. Kobir proposed that Morocco import quality pharmaceuticals, ready-made garments (RMG), ceramics, leather and jute products from Bangladesh. He also acknowledged the strategic importance of cooperation in the fertiliser sector. The state minister emphasised the need for direct air connectivity between Bangladesh and Morocco and welcomed the proposed visit of a high-level Moroccan business delegation to Bangladesh. The Moroccan ambassador highlighted her country's strategic geographical position as a gateway to markets in Africa and Europe. She also proposed joint ventures between the two countries in the pharmaceutical, textile and maritime sectors. Kobir underscored the importance of strengthening people-to-people connections and stressed the need for regular exchanges of high-level visits to further deepen bilateral relations. Bangladesh - Morocco Relations / Trade / Morocco / Foreign Affairs Adviser Humaiun Kobir / Moroccan ambassador / Lalla Bouthaina El Kerdoudi El Koulali While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T06:50:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T06:50:00Z",
+                "what": "Bangladesh and Morocco have discussed expanding bilateral cooperation in trade, investment, agriculture, education, culture and several other sectors during a meeting between their representatives in Dhaka. Moroccan Ambassador to Bangladesh Lalla Bouthaina El Kerdoudi El Koulali paid a courtesy call on State Minister for Foreign Affairs Humaiun Kobir at the Ministry of Foreign Affairs today (17 December). The meeting reaffirmed the longstanding friendly relations between the two countries, according to a press release. Welcoming the ambassador, the state minister expressed his readiness to extend full cooperation to strengthen existing bilateral relations. During the meeting, both sides discussed a wide range of issues, including trade, investment, commerce, agriculture, sports, education, culture and manpower. Kobir proposed that Morocco import quality pharmaceuticals, ready-made garments (RMG), ceramics, leather and jute products from Bangladesh. He also acknowledged the strategic importance of cooperation in the fertiliser sector. The state minister emphasised the need for direct air connectivity between Bangladesh and Morocco and welcomed the proposed visit of a high-level Moroccan business delegation to Bangladesh. The Moroccan ambassador highlighted her country's strategic geographical position as a gateway to markets in Africa and Europe. She also proposed joint ventures between the two countries in the pharmaceutical, textile and maritime sectors. Kobir underscored the importance of strengthening people-to-people connections and stressed the need for regular exchanges of high-level visits to further deepen bilateral relations. Bangladesh - Morocco Relations / Trade / Morocco / Foreign Affairs Adviser Humaiun Kobir / Moroccan ambassador / Lalla Bouthaina El Kerdo"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             }
           ]
         },
@@ -103197,7 +103359,7 @@
   "digest": [
     {
       "date": "2026-12-17",
-      "updatedAt": "2026-12-17T07:02:41Z",
+      "updatedAt": "2026-12-17T07:07:47Z",
       "topics": [
         {
           "cat": "intl",
@@ -106255,6 +106417,50 @@
           "url": "https://www.jagonews24.com/sports/cricket/1191110",
           "date": "2026-12-17",
           "publishedAt": "2026-12-17T06:58:43Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: স্থানীয় সরকারে সমন্বিত আইন প্রণয়নের দাবি সুজনের",
+          "title_bn": "স্থানীয় সরকারে সমন্বিত আইন প্রণয়নের দাবি সুজনের",
+          "sum_bn": "স্থানীয় সরকারে সমন্বিত আইন প্রণয়নের দাবি সুজনের",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1191113",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T07:07:45Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: ভারত থেকে অবৈধভাবে বাংলাদেশে প্রবেশ, খাগড়াছড়িতে নারীশিশুসহ আটক ৭",
+          "title_bn": "ভারত থেকে অবৈধভাবে বাংলাদেশে প্রবেশ, খাগড়াছড়িতে নারীশিশুসহ আটক ৭",
+          "sum_bn": "ভারত থেকে অবৈধভাবে বাংলাদেশে প্রবেশ, খাগড়াছড়িতে নারীশিশুসহ আটক ৭",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/bangladesh/district/fajhzhaz9r",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T06:56:32Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: এবার ২৫ হাজার বীর মুক্তিযোদ্ধার জন্য ঘর নির্মাণের উদ্যোগ",
+          "title_bn": "এবার ২৫ হাজার বীর মুক্তিযোদ্ধার জন্য ঘর নির্মাণের উদ্যোগ",
+          "sum_bn": "এবার ২৫ হাজার বীর মুক্তিযোদ্ধার জন্য ঘর নির্মাণের উদ্যোগ",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/video/bangladesh/0792kuvih3",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T06:54:05Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "eco",
+          "title_en": "Bangladesh, Morocco discuss boosting bilateral trade and connectivity",
+          "title_bn": "",
+          "sum_bn": "",
+          "src": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/bangladesh-morocco-discuss-boosting-bilateral-trade-and-connectivity-1635701",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T06:50:00Z",
           "feed": "rss"
         }
       ],
@@ -134271,7 +134477,7 @@
     ]
   },
   "collectorStatus": {
-    "checkedAt": "2026-12-17T07:04:26Z",
+    "checkedAt": "2026-12-17T07:09:44Z",
     "intervalMinutes": 15,
     "status": "warning",
     "feeds": [
@@ -134292,19 +134498,19 @@
         "source": "The Business Standard",
         "status": "ok",
         "items": 20,
-        "seconds": 0.1
+        "seconds": 0.0
       },
       {
         "source": "Prothom Alo",
         "status": "ok",
-        "items": 55,
+        "items": 57,
         "seconds": 0.1
       },
       {
         "source": "Jago News 24",
         "status": "ok",
         "items": 80,
-        "seconds": 0.9
+        "seconds": 3.7
       },
       {
         "source": "New Age",
@@ -134317,7 +134523,7 @@
         "source": "BBC World",
         "status": "ok",
         "items": 28,
-        "seconds": 0.1
+        "seconds": 0.0
       },
       {
         "source": "UN News",
@@ -134332,7 +134538,7 @@
       "source": "Teletalk official live jobs list",
       "status": "ok",
       "activeJobs": 43,
-      "checkedAt": "2026-12-17T07:04:26Z"
+      "checkedAt": "2026-12-17T07:09:44Z"
     },
     "privateJobs": {
       "status": "ok",
@@ -134342,7 +134548,7 @@
       "checkedAt": "2026-12-17"
     },
     "privateJobsChanged": false,
-    "newRssStories": 3,
+    "newRssStories": 4,
     "existingStoriesEnriched": 0,
     "archiveHeadlinesAdded": 0,
     "jobsChanged": false,
