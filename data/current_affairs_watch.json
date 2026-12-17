@@ -1,16 +1,17 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-17T12:55:58+06:00",
+  "checkedAt": "2026-12-17T13:02:37+06:00",
   "status": "warning",
-  "feedSuccess": 7,
+  "feedSuccess": 6,
   "feedTotal": 8,
-  "newItems": 6,
+  "newItems": 2,
   "translatedTitles": 0,
   "feeds": [
     {
-      "source": "The Daily Star",
-      "status": "ok",
-      "items": 0
+      "source": "Bangla News 24",
+      "status": "error",
+      "items": 0,
+      "message": "Request failed after 2 attempts: HTTP Error 403: Forbidden"
     },
     {
       "source": "bdnews24",
@@ -30,10 +31,10 @@
     {
       "source": "Jago News 24",
       "status": "ok",
-      "items": 4
+      "items": 6
     },
     {
-      "source": "Dhaka Tribune",
+      "source": "New Age",
       "status": "error",
       "items": 0,
       "message": "Request failed after 2 attempts: HTTP Error 403: Forbidden"
@@ -46,7 +47,7 @@
     {
       "source": "UN News",
       "status": "ok",
-      "items": 0
+      "items": 10
     }
   ],
   "items": [
@@ -241,6 +242,32 @@
       "summary": "",
       "source": "Prothom Alo",
       "url": "https://www.prothomalo.com/education/higher-education/pnjtts1sf3",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-e6829edf0b64bc53",
+      "category": "bd",
+      "date": "2026-12-17",
+      "title": "সর্বোচ্চ রেমিট্যান্স প্রেরণ, দুই প্রবাসীকে পুরস্কার দেবেন রাষ্ট্রপতি",
+      "title_bn": "",
+      "summary": "নির্বাচিত সিআইপিরা আগামী ১৮ ডিসেম্বর প্রবাসী কল্যাণ ও বৈদেশিক কর্মসংস্থান মন্ত্রণালয়ের আয়োজনে ‘আন্তর্জাতিক অভিবাসী দিবস ও জাতীয় প্রবাসী দিবস-২০২৬’ উদ্‌যাপন অনুষ্ঠানে রাষ্ট্রপতির হাত থেকে ক্রেস্ট গ্রহণ করবেন...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/economy/news/1191112",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-d17b002179c4bd53",
+      "category": "bd",
+      "date": "2026-12-17",
+      "title": "আজকের মুদ্রা বিনিময় হার",
+      "title_bn": "",
+      "summary": "বাংলাদেশের এক কোটিরও বেশি মানুষ পাড়ি জমিয়েছেন বিশ্বের বিভিন্ন দেশে। প্রবাসীদের পাঠানো কষ্টার্জিত অর্থে সচল রয়েছে দেশের অর্থনীতির চাকা...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/economy/news/1191111",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
