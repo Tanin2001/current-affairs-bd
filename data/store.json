@@ -1,15 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T07:09:44Z",
+  "updatedAt": "2026-12-17T07:12:47Z",
   "note": "Historical archives use up to 30 linked newspaper clippings per month from the Bangladesh Parliament Library e-Clipping service for 2025 and 2026; these are selected linked headlines, not full-text newspaper reproductions. Curated exam-focused Current Affairs are maintained separately in data/current_affairs.json, with Bangladesh and International categories and related MCQs in Quiz Center. The live RSS/Teletalk collector runs on an approximate 15-minute GitHub Actions schedule.",
   "editions": [
     {
       "date": "2026-12-17",
       "source": "live-feed",
-      "updatedAt": "2026-12-17T07:07:47Z",
+      "updatedAt": "2026-12-17T07:10:53Z",
       "title_en": "Daily Current Affairs — 2026-12-17",
       "title_bn": "দৈনিক কারেন্ট অ্যাফেয়ার্স — 2026-12-17",
       "top": [
+        {
+          "en": "Original Bangla headline: পশ্চিমবঙ্গে কয়লা খনিতে বিস্ফোরণ: এখনো নিখোঁজ ৩৭ শ্রমিক",
+          "bn": "পশ্চিমবঙ্গে কয়লা খনিতে বিস্ফোরণ: এখনো নিখোঁজ ৩৭ শ্রমিক"
+        },
         {
           "en": "Original Bangla headline: স্থানীয় সরকারে সমন্বিত আইন প্রণয়নের দাবি সুজনের",
           "bn": "স্থানীয় সরকারে সমন্বিত আইন প্রণয়নের দাবি সুজনের"
@@ -21,10 +25,6 @@
         {
           "en": "Original Bangla headline: আজকের মুদ্রা বিনিময় হার",
           "bn": "আজকের মুদ্রা বিনিময় হার"
-        },
-        {
-          "en": "Original Bangla headline: নাহিদ রানাকে নিয়ে রাজস্থান পূর্ণাঙ্গ স্কোয়াডে রয়েছেন আর কারা?",
-          "bn": "নাহিদ রানাকে নিয়ে রাজস্থান পূর্ণাঙ্গ স্কোয়াডে রয়েছেন আর কারা?"
         }
       ],
       "sections": [
@@ -3538,6 +3538,18 @@
               "feed": "rss",
               "language": "bn",
               "publishedAt": "2026-12-17T06:54:05Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/international/news/1191114",
+              "en": "Original Bangla headline: পশ্চিমবঙ্গে কয়লা খনিতে বিস্ফোরণ: এখনো নিখোঁজ ৩৭ শ্রমিক",
+              "bn": "পশ্চিমবঙ্গে কয়লা খনিতে বিস্ফোরণ: এখনো নিখোঁজ ৩৭ শ্রমিক",
+              "d_en": "Original Bengali-source description: পশ্চিমবঙ্গে কয়লা খনিতে বিস্ফোরণ: এখনো নিখোঁজ ৩৭ শ্রমিক",
+              "d_bn": "পশ্চিমবঙ্গে কয়লা খনিতে বিস্ফোরণ: এখনো নিখোঁজ ৩৭ শ্রমিক",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T07:10:46Z",
               "date": "2026-12-17"
             }
           ]
@@ -38632,7 +38644,7 @@
     {
       "date": "2026-12",
       "source": "researched-archive",
-      "updatedAt": "2026-12-17T07:07:47Z",
+      "updatedAt": "2026-12-17T07:10:53Z",
       "title_en": "December 2026 — Monthly Affairs",
       "title_bn": "মাসিক কারেন্ট অ্যাফেয়ার্স — ডিসেম্বর ২০২৬",
       "top": [
@@ -51913,6 +51925,18 @@
               "feed": "rss",
               "language": "bn",
               "publishedAt": "2026-12-17T06:54:05Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/international/news/1191114",
+              "en": "Original Bangla headline: পশ্চিমবঙ্গে কয়লা খনিতে বিস্ফোরণ: এখনো নিখোঁজ ৩৭ শ্রমিক",
+              "bn": "পশ্চিমবঙ্গে কয়লা খনিতে বিস্ফোরণ: এখনো নিখোঁজ ৩৭ শ্রমিক",
+              "d_en": "Original Bengali-source description: পশ্চিমবঙ্গে কয়লা খনিতে বিস্ফোরণ: এখনো নিখোঁজ ৩৭ শ্রমিক",
+              "d_bn": "পশ্চিমবঙ্গে কয়লা খনিতে বিস্ফোরণ: এখনো নিখোঁজ ৩৭ শ্রমিক",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T07:10:46Z",
               "date": "2026-12-17"
             }
           ]
@@ -70396,7 +70420,7 @@
     {
       "date": "2026",
       "source": "researched-archive",
-      "updatedAt": "2026-12-17T07:07:47Z",
+      "updatedAt": "2026-12-17T07:10:53Z",
       "title_en": "Yearly Current Affairs — 2026",
       "title_bn": "বার্ষিক কারেন্ট অ্যাফেয়ার্স — ২০২৬",
       "top": [
@@ -84125,6 +84149,18 @@
               "feed": "rss",
               "language": "bn",
               "publishedAt": "2026-12-17T06:54:05Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/international/news/1191114",
+              "en": "Original Bangla headline: পশ্চিমবঙ্গে কয়লা খনিতে বিস্ফোরণ: এখনো নিখোঁজ ৩৭ শ্রমিক",
+              "bn": "পশ্চিমবঙ্গে কয়লা খনিতে বিস্ফোরণ: এখনো নিখোঁজ ৩৭ শ্রমিক",
+              "d_en": "Original Bengali-source description: পশ্চিমবঙ্গে কয়লা খনিতে বিস্ফোরণ: এখনো নিখোঁজ ৩৭ শ্রমিক",
+              "d_bn": "পশ্চিমবঙ্গে কয়লা খনিতে বিস্ফোরণ: এখনো নিখোঁজ ৩৭ শ্রমিক",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T07:10:46Z",
               "date": "2026-12-17"
             }
           ]
@@ -103359,7 +103395,7 @@
   "digest": [
     {
       "date": "2026-12-17",
-      "updatedAt": "2026-12-17T07:07:47Z",
+      "updatedAt": "2026-12-17T07:10:53Z",
       "topics": [
         {
           "cat": "intl",
@@ -106461,6 +106497,17 @@
           "url": "https://www.tbsnews.net/bangladesh/bangladesh-morocco-discuss-boosting-bilateral-trade-and-connectivity-1635701",
           "date": "2026-12-17",
           "publishedAt": "2026-12-17T06:50:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: পশ্চিমবঙ্গে কয়লা খনিতে বিস্ফোরণ: এখনো নিখোঁজ ৩৭ শ্রমিক",
+          "title_bn": "পশ্চিমবঙ্গে কয়লা খনিতে বিস্ফোরণ: এখনো নিখোঁজ ৩৭ শ্রমিক",
+          "sum_bn": "পশ্চিমবঙ্গে কয়লা খনিতে বিস্ফোরণ: এখনো নিখোঁজ ৩৭ শ্রমিক",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/international/news/1191114",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T07:10:46Z",
           "feed": "rss"
         }
       ],
@@ -134477,7 +134524,7 @@
     ]
   },
   "collectorStatus": {
-    "checkedAt": "2026-12-17T07:09:44Z",
+    "checkedAt": "2026-12-17T07:12:47Z",
     "intervalMinutes": 15,
     "status": "warning",
     "feeds": [
@@ -134492,13 +134539,13 @@
         "source": "bdnews24",
         "status": "ok",
         "items": 20,
-        "seconds": 0.1
+        "seconds": 0.2
       },
       {
         "source": "The Business Standard",
         "status": "ok",
         "items": 20,
-        "seconds": 0.0
+        "seconds": 1.0
       },
       {
         "source": "Prothom Alo",
@@ -134510,7 +134557,7 @@
         "source": "Jago News 24",
         "status": "ok",
         "items": 80,
-        "seconds": 3.7
+        "seconds": 1.5
       },
       {
         "source": "New Age",
@@ -134523,22 +134570,23 @@
         "source": "BBC World",
         "status": "ok",
         "items": 28,
-        "seconds": 0.0
+        "seconds": 0.1
       },
       {
         "source": "UN News",
-        "status": "ok",
-        "items": 21,
-        "seconds": 0.2
+        "status": "warning",
+        "items": 0,
+        "seconds": 0.1,
+        "message": "Feed responded, but no recent items could be parsed."
       }
     ],
-    "feedSuccess": 6,
+    "feedSuccess": 5,
     "feedTotal": 8,
     "jobs": {
       "source": "Teletalk official live jobs list",
       "status": "ok",
       "activeJobs": 43,
-      "checkedAt": "2026-12-17T07:09:44Z"
+      "checkedAt": "2026-12-17T07:12:47Z"
     },
     "privateJobs": {
       "status": "ok",
@@ -134548,7 +134596,7 @@
       "checkedAt": "2026-12-17"
     },
     "privateJobsChanged": false,
-    "newRssStories": 4,
+    "newRssStories": 1,
     "existingStoriesEnriched": 0,
     "archiveHeadlinesAdded": 0,
     "jobsChanged": false,

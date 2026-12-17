@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-17T13:07:44+06:00",
+  "checkedAt": "2026-12-17T13:10:50+06:00",
   "status": "warning",
   "feedSuccess": 6,
   "feedTotal": 8,
-  "newItems": 0,
+  "newItems": 2,
   "translatedTitles": 0,
   "feeds": [
     {
@@ -21,7 +21,7 @@
     {
       "source": "The Business Standard",
       "status": "ok",
-      "items": 5
+      "items": 6
     },
     {
       "source": "Prothom Alo",
@@ -47,10 +47,23 @@
     {
       "source": "UN News",
       "status": "ok",
-      "items": 10
+      "items": 0
     }
   ],
   "items": [
+    {
+      "id": "watch-91727fd5e8e51c6c",
+      "category": "bd",
+      "date": "2026-12-17",
+      "title": "Bangladesh, Morocco discuss boosting bilateral trade and connectivity",
+      "title_bn": "",
+      "summary": "The meeting reaffirmed the longstanding friendly relations between the two countries, according to a press release.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/bangladesh/bangladesh-morocco-discuss-boosting-bilateral-trade-and-connectivity-1635701",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
     {
       "id": "watch-9498e0e394669c06",
       "category": "intl",
@@ -247,6 +260,19 @@
       "recordType": "publisher-headline"
     },
     {
+      "id": "watch-3a97bef219949d03",
+      "category": "bd",
+      "date": "2026-12-17",
+      "title": "স্থানীয় সরকারে সমন্বিত আইন প্রণয়নের দাবি সুজনের",
+      "title_bn": "",
+      "summary": "জেলা পরিষদে পরোক্ষ নির্বাচন এবং উপজেলা ও ইউনিয়ন পরিষদে প্রত্যক্ষ নির্বাচনের ভিন্ন ব্যবস্থা স্থানীয় সরকার কাঠামোয় সমন্বয়ের প্রয়োজনীয়তা তৈরি...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/national/news/1191113",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
       "id": "watch-e6829edf0b64bc53",
       "category": "bd",
       "date": "2026-12-17",
@@ -299,19 +325,6 @@
       "recordType": "publisher-headline"
     },
     {
-      "id": "watch-0aa2da4d41129e6c",
-      "category": "bd",
-      "date": "2026-12-17",
-      "title": "বিজয়ের আবহে মালয়েশিয়ায় বাংলাদেশ হাইকমিশন",
-      "title_bn": "",
-      "summary": "যথাযোগ্য মর্যাদা, গভীর শ্রদ্ধা ও উৎসবমুখর পরিবেশে মালয়েশিয়ায় বাংলাদেশ হাইকমিশনে মহান বিজয় দিবস উদযাপিত হয়েছে। জাতীয় পতাকা উত্তোলন, রাষ্ট্রীয় বাণী পাঠ, মুক্তিযুদ্ধভিত্তিক...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/probash/news/1191098",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
       "id": "watch-0547f9d42ae6464d",
       "category": "bd",
       "date": "2026-12-17",
@@ -320,6 +333,19 @@
       "summary": "কার্যালয় নিয়ন্ত্রণ নেওয়ার অভিযোগ হল সংসদ নেতাদের, ছাত্রদল বলছে ‘আড্ডা’",
       "source": "Jago News 24",
       "url": "https://www.jagonews24.com/campus/news/1191087",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-0aa2da4d41129e6c",
+      "category": "bd",
+      "date": "2026-12-17",
+      "title": "বিজয়ের আবহে মালয়েশিয়ায় বাংলাদেশ হাইকমিশন",
+      "title_bn": "",
+      "summary": "যথাযোগ্য মর্যাদা, গভীর শ্রদ্ধা ও উৎসবমুখর পরিবেশে মালয়েশিয়ায় বাংলাদেশ হাইকমিশনে মহান বিজয় দিবস উদযাপিত হয়েছে। জাতীয় পতাকা উত্তোলন, রাষ্ট্রীয় বাণী পাঠ, মুক্তিযুদ্ধভিত্তিক...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/probash/news/1191098",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
