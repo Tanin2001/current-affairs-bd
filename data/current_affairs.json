@@ -1037,131 +1037,18 @@
     ]
   },
   {
-    "id": "2025-un-ocean-conference",
-    "date": "2025-06-09",
-    "eventDate": "৯–১৩ জুন ২০২৫",
-    "category_bn": "আন্তর্জাতিক বিষয়াবলি",
-    "category_en": "International Affairs",
-    "title_bn": "তৃতীয় জাতিসংঘ মহাসাগর সম্মেলন (UNOC3) ফ্রান্সের নিসে অনুষ্ঠিত হয় — ৯–১৩ জুন ২০২৫।",
-    "title_en": "The third UN Ocean Conference (UNOC3) was held in Nice, France, from 9 to 13 June 2025.",
-    "place_bn": "",
-    "details_bn": "তৃতীয় জাতিসংঘ মহাসাগর সম্মেলন ৯–১৩ জুন ২০২৫ ফ্রান্সের নিস শহরে অনুষ্ঠিত হয়। ফ্রান্স ও কোস্টারিকা যৌথভাবে সম্মেলনটির আয়োজন করে। এর মূল লক্ষ্য ছিল SDG 14—সমুদ্র, মহাসাগর ও সামুদ্রিক সম্পদের সংরক্ষণ এবং টেকসই ব্যবহার বাস্তবায়নে দ্রুত পদক্ষেপ জোরদার করা।",
-    "details_en": "The third UN Ocean Conference took place in Nice, France, from 9 to 13 June 2025, co-hosted by France and Costa Rica. It focused on accelerating action to conserve and sustainably use oceans and marine resources under SDG 14.",
-    "why_bn": "সম্মেলনের ক্রম, স্থান, আয়োজক দেশ এবং SDG 14-এর সঙ্গে সম্পর্ক মনে রাখার মতো।",
-    "source_url": "https://sdgs.un.org/conferences/ocean2025/about-unoc-2025",
-    "facts": [
-      {
-        "label_bn": "সহ-আয়োজক",
-        "value_bn": "ফ্রান্স ও কোস্টারিকা"
-      },
-      {
-        "label_bn": "সম্পর্কিত SDG",
-        "value_bn": "SDG 14"
-      }
-    ],
-    "mcqs": [
-      {
-        "q_bn": "UNOC3 ২০২৫ কোথায় অনুষ্ঠিত হয়?",
-        "q_en": "Where was the third UN Ocean Conference (UNOC3) held in 2025?",
-        "opts_bn": [
-          "নিস, ফ্রান্স",
-          "বেলেম, ব্রাজিল",
-          "জেনেভা, সুইজারল্যান্ড",
-          "নিউইয়র্ক, যুক্তরাষ্ট্র"
-        ],
-        "opts_en": [
-          "Nice, France",
-          "Belém, Brazil",
-          "Geneva, Switzerland",
-          "New York, USA"
-        ],
-        "ans": 0,
-        "exp_bn": "UNOC3 ফ্রান্সের নিসে অনুষ্ঠিত হয়।",
-        "exp_en": "UNOC3 was held in Nice, France.",
-        "cat": "intl",
-        "src": "United Nations",
-        "date": "2025-06-09",
-        "url": "https://sdgs.un.org/conferences/ocean2025/about-unoc-2025"
-      }
-    ],
-    "source_name": "United Nations"
-  },
-  {
-    "id": "2025-06-13-un-ocean-conference-nice",
-    "date": "2025-06-13",
-    "eventDate": "৯–১৩ জুন ২০২৫",
-    "publishedDate": "2025-06-13",
-    "category_bn": "আন্তর্জাতিক বিষয়াবলি",
-    "category_en": "International Affairs",
-    "title_bn": "ফ্রান্সের নিসে তৃতীয় জাতিসংঘ মহাসাগর সম্মেলন শেষ; ১৭০টির বেশি দেশ ‘Nice Ocean Action Plan’-এ সম্মত হয়।",
-    "title_en": "The third UN Ocean Conference concluded in Nice, France, with more than 170 countries adopting the Nice Ocean Action Plan.",
-    "place_bn": "নিস, ফ্রান্স",
-    "details_bn": "তৃতীয় জাতিসংঘ মহাসাগর সম্মেলন (UNOC3) ৯–১৩ জুন ২০২৫ ফ্রান্সের নিসে অনুষ্ঠিত হয়। ১৩ জুন সম্মেলন শেষে ১৭০টির বেশি দেশ ‘Our ocean, our future: united for urgent action’ শীর্ষক রাজনৈতিক ঘোষণায় সম্মত হয়। ঘোষণাটি ‘Nice Ocean Action Plan’-এর অংশ, যার লক্ষ্য সামুদ্রিক জীববৈচিত্র্য সংরক্ষণ, সামুদ্রিক দূষণ কমানো, জাহাজ চলাচলের কার্বন নিঃসরণ হ্রাস এবং উপকূলীয় ও দ্বীপরাষ্ট্রগুলোর জন্য অর্থায়ন জোরদার করা।",
-    "details_en": "The third UN Ocean Conference (UNOC3) took place in Nice, France, from 9 to 13 June 2025. At its close, more than 170 countries adopted the political declaration titled “Our ocean, our future: united for urgent action”, part of the Nice Ocean Action Plan. It calls for stronger marine protection, action against ocean pollution, decarbonisation of maritime transport and increased support for vulnerable coastal and island states.",
-    "why_bn": "সম্মেলনের ক্রম, আয়োজক দেশ-শহর, ঘোষণার নাম ও সামুদ্রিক পরিবেশ সংরক্ষণের লক্ষ্য—জাতিসংঘ, পরিবেশ ও আন্তর্জাতিক বিষয়াবলির পরীক্ষার জন্য গুরুত্বপূর্ণ।",
-    "source_url": "https://www.un.org/sustainabledevelopment/blog/2025/06/closing-press-release-2025-unoc/",
-    "source_name": "United Nations",
-    "facts": [
-      {
-        "label_bn": "সম্মেলন",
-        "value_bn": "তৃতীয় UN Ocean Conference (UNOC3)"
-      },
-      {
-        "label_bn": "তারিখ",
-        "value_bn": "৯–১৩ জুন ২০২৫"
-      },
-      {
-        "label_bn": "স্থান",
-        "value_bn": "নিস, ফ্রান্স"
-      },
-      {
-        "label_bn": "সম্মত দেশ",
-        "value_bn": "১৭০টির বেশি"
-      },
-      {
-        "label_bn": "ঘোষণা",
-        "value_bn": "Nice Ocean Action Plan"
-      }
-    ],
-    "mcqs": [
-      {
-        "q_bn": "২০২৫ সালের তৃতীয় জাতিসংঘ মহাসাগর সম্মেলন কোথায় অনুষ্ঠিত হয়?",
-        "q_en": "Where was the third UN Ocean Conference held in 2025?",
-        "opts_bn": [
-          "নিস, ফ্রান্স",
-          "সেভিয়া, স্পেন",
-          "রিও ডি জেনেইরো, ব্রাজিল",
-          "নিউইয়র্ক, যুক্তরাষ্ট্র"
-        ],
-        "opts_en": [
-          "Nice, France",
-          "Seville, Spain",
-          "Rio de Janeiro, Brazil",
-          "New York, United States"
-        ],
-        "ans": 0,
-        "exp_bn": "UNOC3 ৯–১৩ জুন ২০২৫ ফ্রান্সের নিসে অনুষ্ঠিত হয়।",
-        "exp_en": "UNOC3 took place in Nice, France, from 9 to 13 June 2025.",
-        "cat": "intl",
-        "src": "United Nations",
-        "date": "2025-06-13",
-        "url": "https://www.un.org/sustainabledevelopment/blog/2025/06/closing-press-release-2025-unoc/"
-      }
-    ]
-  },
-  {
     "id": "2025-06-23-un-water-convention",
-    "date": "2025-06-23",
-    "eventDate": "২৩ জুন ২০২৫",
+    "date": "2025-06-20",
+    "eventDate": "২০ জুন ২০২৫",
     "category_bn": "বাংলাদেশ বিষয়াবলি",
     "category_en": "Bangladesh Affairs",
-    "title_bn": "বাংলাদেশ UN Water Convention-এ যোগ দেয়; দক্ষিণ এশিয়ায় প্রথম এবং বিশ্বে ৫৬তম দেশ হয় — ২৩ জুন ২০২৫।",
+    "title_bn": "বাংলাদেশ UN Water Convention-এ যোগ দেয়; দক্ষিণ এশিয়ায় প্রথম এবং বিশ্বে ৫৬তম দেশ হয় — ২০ জুন ২০২৫।",
     "title_en": "Bangladesh acceded to the UN Water Convention, becoming the first South Asian and 56th global country to do so.",
     "place_bn": "",
-    "details_bn": "বাংলাদেশ ২৩ জুন ২০২৫ আন্তঃসীমান্ত জলপ্রবাহ ও আন্তর্জাতিক হ্রদ সুরক্ষা ও ব্যবস্থাপনা-বিষয়ক UN Water Convention-এ যোগদানের দলিল জমা দেয়। এর মাধ্যমে বাংলাদেশ দক্ষিণ এশিয়ার প্রথম এবং বিশ্বে ৫৬তম দেশ হিসেবে কনভেনশনে যুক্ত হয়। বাংলাদেশের ক্ষেত্রে ১৮ সেপ্টেম্বর ২০২৫ থেকে কনভেনশন কার্যকর হয়। দেশের ৫৭টি অভিন্ন নদীর পানি ব্যবস্থাপনায় আন্তর্জাতিক সহযোগিতার সুযোগ বাড়ানো এ উদ্যোগের গুরুত্বপূর্ণ লক্ষ্য।",
-    "details_en": "Bangladesh deposited its instrument of accession to the Convention on the Protection and Use of Transboundary Watercourses and International Lakes on 23 June 2025. It became the first South Asian country and the 56th globally to join. The Convention entered into force for Bangladesh on 18 September 2025.",
+    "details_bn": "বাংলাদেশ ২০ জুন ২০২৫ আন্তঃসীমান্ত জলপ্রবাহ ও আন্তর্জাতিক হ্রদ সুরক্ষা ও ব্যবস্থাপনা-বিষয়ক UN Water Convention-এ যোগদানের দলিল জাতিসংঘ মহাসচিবের কাছে জমা দেয়। এর মাধ্যমে বাংলাদেশ দক্ষিণ এশিয়ার প্রথম এবং বিশ্বে ৫৬তম দেশ হিসেবে কনভেনশনে যুক্ত হয়। বাংলাদেশের ক্ষেত্রে কনভেনশনটি ১৮ সেপ্টেম্বর ২০২৫ কার্যকর হয়। দেশে ৫৭টি অভিন্ন নদী থাকায় আন্তঃসীমান্ত পানি ব্যবস্থাপনায় আন্তর্জাতিক সহযোগিতার জন্য এ যোগদান গুরুত্বপূর্ণ।",
+    "details_en": "Bangladesh deposited its instrument of accession to the UN Water Convention on 20 June 2025, becoming the first South Asian country and the 56th globally to join. The Convention entered into force for Bangladesh on 18 September 2025. With 57 transboundary rivers, Bangladesh views cooperation on shared-water management as a major priority.",
     "why_bn": "কনভেনশনের নাম, বাংলাদেশের অবস্থান—দক্ষিণ এশিয়ায় প্রথম, বিশ্বে ৫৬তম—এবং ৫৭টি অভিন্ন নদীর তথ্য মনে রাখার মতো।",
-    "source_url": "https://bangladesh.un.org/en/296948-bangladesh-first-south-asian-country-join-un-water-convention-aiming-improve-cross-border",
+    "source_url": "https://treaties.un.org/doc/Publication/CN/2025/CN.337.2025-Eng.pdf",
     "facts": [
       {
         "label_bn": "বিশ্বে অবস্থান",
@@ -1193,16 +1080,16 @@
           "Bhutan"
         ],
         "ans": 0,
-        "exp_bn": "বাংলাদেশ দক্ষিণ এশিয়ার প্রথম দেশ হিসেবে ২৩ জুন ২০২৫ কনভেনশনে যোগ দেয়।",
-        "exp_en": "Bangladesh became the first South Asian country to accede on 23 June 2025.",
+        "exp_bn": "বাংলাদেশ ২০ জুন ২০২৫ UN Water Convention-এ যোগদানের দলিল জমা দেয় এবং দক্ষিণ এশিয়ার প্রথম দেশ হয়।",
+        "exp_en": "Bangladesh deposited its instrument of accession on 20 June 2025, becoming the first South Asian country to join.",
         "cat": "bd",
-        "src": "UNECE / UN Bangladesh",
-        "date": "2025-06-23",
-        "url": "https://bangladesh.un.org/en/296948-bangladesh-first-south-asian-country-join-un-water-convention-aiming-improve-cross-border"
+        "src": "United Nations Treaty Collection",
+        "date": "2025-06-20",
+        "url": "https://treaties.un.org/doc/Publication/CN/2025/CN.337.2025-Eng.pdf"
       }
     ],
-    "source_name": "UNECE / UN Bangladesh",
-    "publishedDate": "2025-06-26"
+    "source_name": "United Nations Treaty Collection / UNECE",
+    "publishedDate": "2025-06-25"
   },
   {
     "id": "2025-07-02-bangladesh-womens-asian-cup",
@@ -1368,69 +1255,6 @@
         "cat": "intl",
         "src": "BRICS Brazil Presidency",
         "date": "2025-07-06",
-        "url": "https://brics.br/en/documents/presidency-documents/250705-brics-leaders-declaration-en.pdf/%40%40download/file"
-      }
-    ]
-  },
-  {
-    "id": "2025-07-07-17th-brics-summit-rio",
-    "date": "2025-07-07",
-    "eventDate": "৬–৭ জুলাই ২০২৫",
-    "publishedDate": "2025-07-07",
-    "category_bn": "আন্তর্জাতিক বিষয়াবলি",
-    "category_en": "International Affairs",
-    "title_bn": "ব্রাজিলের রিও ডি জেনেইরোতে ১৭তম BRICS শীর্ষ সম্মেলন অনুষ্ঠিত; ‘Rio de Janeiro Declaration’ গৃহীত হয়।",
-    "title_en": "The 17th BRICS Summit was held in Rio de Janeiro, Brazil, and adopted the Rio de Janeiro Declaration.",
-    "place_bn": "রিও ডি জেনেইরো, ব্রাজিল",
-    "details_bn": "BRICS-এর ১৭তম শীর্ষ সম্মেলন ৬–৭ জুলাই ২০২৫ ব্রাজিলের রিও ডি জেনেইরোতে অনুষ্ঠিত হয়। সম্মেলনের প্রতিপাদ্য ছিল ‘Strengthening Global South Cooperation for a More Inclusive and Sustainable Governance’। সম্মেলন শেষে Rio de Janeiro Declaration গৃহীত হয়। এতে বৈশ্বিক দক্ষিণের দেশগুলোর সহযোগিতা, আন্তর্জাতিক শাসনব্যবস্থার সংস্কার, টেকসই উন্নয়ন, অর্থনৈতিক ও আর্থিক সহযোগিতা এবং রাজনৈতিক-নিরাপত্তা সহযোগিতা জোরদারের কথা বলা হয়।",
-    "details_en": "The 17th BRICS Summit took place in Rio de Janeiro, Brazil, on 6–7 July 2025 under the theme “Strengthening Global South Cooperation for a More Inclusive and Sustainable Governance”. Leaders adopted the Rio de Janeiro Declaration, reaffirming cooperation across political and security, economic and financial, and cultural and people-to-people pillars, while calling for a more representative multilateral system.",
-    "why_bn": "BRICS-এর ১৭তম সম্মেলনের ক্রম, আয়োজক দেশ-শহর, তারিখ, প্রতিপাদ্য ও ঘোষণার নাম—আন্তর্জাতিক সংস্থা ও বিশ্বরাজনীতিবিষয়ক পরীক্ষায় গুরুত্বপূর্ণ।",
-    "source_url": "https://brics.br/en/documents/presidency-documents/250705-brics-leaders-declaration-en.pdf/%40%40download/file",
-    "source_name": "Brazilian BRICS Presidency",
-    "facts": [
-      {
-        "label_bn": "সম্মেলন",
-        "value_bn": "১৭তম BRICS Summit"
-      },
-      {
-        "label_bn": "তারিখ",
-        "value_bn": "৬–৭ জুলাই ২০২৫"
-      },
-      {
-        "label_bn": "স্থান",
-        "value_bn": "রিও ডি জেনেইরো, ব্রাজিল"
-      },
-      {
-        "label_bn": "প্রতিপাদ্য",
-        "value_bn": "Strengthening Global South Cooperation for a More Inclusive and Sustainable Governance"
-      },
-      {
-        "label_bn": "ঘোষণা",
-        "value_bn": "Rio de Janeiro Declaration"
-      }
-    ],
-    "mcqs": [
-      {
-        "q_bn": "২০২৫ সালে BRICS-এর ১৭তম শীর্ষ সম্মেলন কোন শহরে অনুষ্ঠিত হয়?",
-        "q_en": "In which city was the 17th BRICS Summit held in 2025?",
-        "opts_bn": [
-          "রিও ডি জেনেইরো",
-          "জোহানেসবার্গ",
-          "কাজান",
-          "নয়াদিল্লি"
-        ],
-        "opts_en": [
-          "Rio de Janeiro",
-          "Johannesburg",
-          "Kazan",
-          "New Delhi"
-        ],
-        "ans": 0,
-        "exp_bn": "১৭তম BRICS সম্মেলন ৬–৭ জুলাই ২০২৫ ব্রাজিলের রিও ডি জেনেইরোতে অনুষ্ঠিত হয়।",
-        "exp_en": "The 17th BRICS Summit was held in Rio de Janeiro on 6–7 July 2025.",
-        "cat": "intl",
-        "src": "Brazilian BRICS Presidency",
-        "date": "2025-07-07",
         "url": "https://brics.br/en/documents/presidency-documents/250705-brics-leaders-declaration-en.pdf/%40%40download/file"
       }
     ]
@@ -2038,18 +1862,39 @@
   },
   {
     "id": "2025-bangladesh-ilo-conventions",
-    "date": "2025-12-31",
-    "eventDate": "২০২৫ সাল",
+    "date": "2025-11-20",
+    "eventDate": "২০ নভেম্বর ২০২৫",
     "category_bn": "বাংলাদেশ বিষয়াবলি",
     "category_en": "Bangladesh Affairs",
-    "title_bn": "বাংলাদেশ ২০২৫ সালে ILO-এর ১০টি মৌলিক কনভেনশনই অনুসমর্থনকারী এশিয়ার প্রথম দেশ হয়।",
-    "title_en": "Bangladesh became the first country in Asia to ratify all ten fundamental ILO conventions in 2025.",
+    "title_bn": "বাংলাদেশ ILO-এর ১০টি মৌলিক কনভেনশন অনুসমর্থন সম্পন্ন করে; ২০ নভেম্বর আরও তিনটি শ্রম কনভেনশন অনুমোদন করে।",
+    "title_en": "Bangladesh completed ratification of all ten ILO fundamental conventions and ratified three further labour conventions on 20 November 2025.",
     "place_bn": "",
-    "details_bn": "জাতিসংঘের Country Results Report 2025 অনুযায়ী, বাংলাদেশ ২০২৫ সালে আন্তর্জাতিক শ্রম সংস্থার (ILO) ১০টি মৌলিক কনভেনশনই অনুসমর্থনকারী এশিয়ার প্রথম দেশ হয়। শ্রম অধিকার, কর্মপরিবেশ ও আন্তর্জাতিক শ্রমমানের ক্ষেত্রে এটি গুরুত্বপূর্ণ অগ্রগতি।",
-    "details_en": "The UN Country Results Report 2025 states that Bangladesh became the first country in Asia to ratify all ten fundamental conventions of the International Labour Organization in 2025.",
-    "why_bn": "ILO-এর পূর্ণরূপ, কনভেনশনের সংখ্যা এবং এশিয়ায় বাংলাদেশের প্রথম হওয়ার তথ্য পরীক্ষায় উপযোগী।",
-    "source_url": "https://bangladesh.un.org/sites/default/files/2026-06/UN%20Country%20Results%20Report%20Bangladesh%202025.pdf",
-    "facts": [],
+    "details_bn": "২০ নভেম্বর ২০২৫ জেনেভায় আন্তর্জাতিক শ্রম সংস্থার (ILO) মহাপরিচালকের কাছে বাংলাদেশ C155 (Occupational Safety and Health), C187 (Promotional Framework for Occupational Safety and Health) এবং C190 (Violence and Harassment Convention) অনুসমর্থনের দলিল জমা দেয়। এর ফলে বাংলাদেশ ILO-এর ১০টি মৌলিক কনভেনশনই অনুসমর্থনকারী এশিয়ার প্রথম দেশ হয় এবং দক্ষিণ এশিয়ায় C190 অনুসমর্থনকারী প্রথম দেশ হয়। C190 কর্মক্ষেত্রে সহিংসতা ও হয়রানি প্রতিরোধ এবং প্রতিকারের আন্তর্জাতিক কাঠামো নির্ধারণ করে।",
+    "details_en": "On 20 November 2025, Bangladesh deposited instruments of ratification for ILO Conventions No. 155 (Occupational Safety and Health), No. 187 (Promotional Framework for Occupational Safety and Health) and No. 190 (Violence and Harassment) at ILO headquarters in Geneva. The ratifications completed Bangladesh's set of all ten ILO fundamental conventions, making it the first country in Asia to ratify all ten and the first in South Asia to ratify Convention No. 190.",
+    "why_bn": "ILO-এর পূর্ণরূপ, ১০টি মৌলিক কনভেনশন, C155/C187/C190-এর বিষয় এবং বাংলাদেশের আঞ্চলিক অবস্থান—শ্রম আইন ও আন্তর্জাতিক সংস্থাবিষয়ক পরীক্ষার গুরুত্বপূর্ণ তথ্য।",
+    "source_url": "https://www.ilo.org/resource/news/landmark-ratifications-bangladesh-towards-future-work-safe-healthy",
+    "facts": [
+      {
+        "label_bn": "তারিখ",
+        "value_bn": "২০ নভেম্বর ২০২৫"
+      },
+      {
+        "label_bn": "অনুসমর্থিত কনভেনশন",
+        "value_bn": "C155, C187 ও C190"
+      },
+      {
+        "label_bn": "মৌলিক কনভেনশন",
+        "value_bn": "ILO-এর ১০টি মৌলিক কনভেনশনই অনুসমর্থিত"
+      },
+      {
+        "label_bn": "এশিয়ায় অবস্থান",
+        "value_bn": "১০টি মৌলিক কনভেনশন অনুসমর্থনকারী প্রথম দেশ"
+      },
+      {
+        "label_bn": "দক্ষিণ এশিয়ায় অবস্থান",
+        "value_bn": "C190 অনুসমর্থনকারী প্রথম দেশ"
+      }
+    ],
     "mcqs": [
       {
         "q_bn": "২০২৫ সালে ILO-এর ১০টি মৌলিক কনভেনশনই অনুসমর্থনকারী এশিয়ার প্রথম দেশ কোনটি?",
@@ -2067,15 +1912,16 @@
           "Nepal"
         ],
         "ans": 0,
-        "exp_bn": "বাংলাদেশ এশিয়ার প্রথম দেশ হিসেবে ILO-এর ১০টি মৌলিক কনভেনশন অনুসমর্থন করে।",
-        "exp_en": "Bangladesh was the first Asian country to ratify all ten fundamental ILO conventions.",
+        "exp_bn": "বাংলাদেশ ২০ নভেম্বর ২০২৫ C155, C187 ও C190 অনুসমর্থন করে ১০টি মৌলিক কনভেনশনের সবগুলো সম্পন্ন করে।",
+        "exp_en": "On 20 November 2025, Bangladesh ratified C155, C187 and C190, completing ratification of all ten fundamental conventions.",
         "cat": "bd",
-        "src": "United Nations",
-        "date": "2025-12-31",
-        "url": "https://bangladesh.un.org/sites/default/files/2026-06/UN%20Country%20Results%20Report%20Bangladesh%202025.pdf"
+        "src": "ILO",
+        "date": "2025-11-20",
+        "url": "https://www.ilo.org/resource/news/landmark-ratifications-bangladesh-towards-future-work-safe-healthy"
       }
     ],
-    "source_name": "United Nations"
+    "source_name": "International Labour Organization (ILO)",
+    "publishedDate": "2025-11-20"
   },
   {
     "id": "2025-bd-remittance-record",
@@ -4412,6 +4258,73 @@
         "src": "BSS",
         "date": "2026-12-16",
         "url": "https://www.bssnews.net/news-flash/457517"
+      }
+    ]
+  },
+  {
+    "id": "2025-12-11-bangladesh-election-schedule-announced",
+    "date": "2025-12-11",
+    "eventDate": "১১ ডিসেম্বর ২০২৫",
+    "publishedDate": "2025-12-11",
+    "category_bn": "বাংলাদেশ বিষয়াবলি",
+    "category_en": "Bangladesh Affairs",
+    "title_bn": "ত্রয়োদশ জাতীয় সংসদ নির্বাচন ও জুলাই জাতীয় সনদ বাস্তবায়ন বিষয়ে গণভোটের তারিখ ১২ ফেব্রুয়ারি ২০২৬ ঘোষণা করা হয়।",
+    "title_en": "Bangladesh announced 12 February 2026 for the 13th parliamentary election and the July Charter referendum.",
+    "place_bn": "ঢাকা, বাংলাদেশ",
+    "details_bn": "১১ ডিসেম্বর ২০২৫ প্রধান নির্বাচন কমিশনার এ এম এম নাসির উদ্দিন জাতির উদ্দেশে দেওয়া টেলিভিশন ভাষণে ত্রয়োদশ জাতীয় সংসদ নির্বাচন ও জুলাই জাতীয় সনদ (সংবিধান সংস্কার) বাস্তবায়ন আদেশ ২০২৫-সংক্রান্ত গণভোট একই দিনে, ১২ ফেব্রুয়ারি ২০২৬, অনুষ্ঠানের তফসিল ঘোষণা করেন। ঘোষিত সূচি অনুযায়ী মনোনয়নপত্র জমার শেষ দিন ছিল ২৯ ডিসেম্বর ২০২৫; যাচাই-বাছাই ৩০ ডিসেম্বর থেকে ৪ জানুয়ারি; প্রার্থিতা প্রত্যাহারের শেষ দিন ২০ জানুয়ারি এবং প্রতীক বরাদ্দ ২১ জানুয়ারি ২০২৬। ভোটগ্রহণের সময় নির্ধারিত হয় সকাল ৭টা ৩০ মিনিট থেকে বিকেল ৪টা ৩০ মিনিট।",
+    "details_en": "On 11 December 2025, Chief Election Commissioner A.M.M. Nasir Uddin announced that Bangladesh's 13th parliamentary election and a referendum on the July National Charter (Constitutional Reform) Implementation Order 2025 would be held together on 12 February 2026. The announced schedule set 29 December 2025 as the nomination-submission deadline, scrutiny for 30 December–4 January, 20 January as the withdrawal deadline and 21 January for symbol allocation. Polling hours were set at 7:30 a.m. to 4:30 p.m.",
+    "why_bn": "নির্বাচনের তারিখ, সংসদের ক্রম, প্রধান নির্বাচন কমিশনারের নাম এবং একই দিনে গণভোট আয়োজন—বাংলাদেশের সংবিধান, নির্বাচনব্যবস্থা ও সাধারণ জ্ঞান পরীক্ষার জন্য অত্যন্ত গুরুত্বপূর্ণ।",
+    "source_url": "https://www.tbsnews.net/bangladesh/13th-national-polls-will-be-held-12-february-1307341",
+    "source_name": "The Business Standard",
+    "facts": [
+      {
+        "label_bn": "তফসিল ঘোষণা",
+        "value_bn": "১১ ডিসেম্বর ২০২৫"
+      },
+      {
+        "label_bn": "নির্বাচনের তারিখ",
+        "value_bn": "১২ ফেব্রুয়ারি ২০২৬"
+      },
+      {
+        "label_bn": "নির্বাচন",
+        "value_bn": "ত্রয়োদশ জাতীয় সংসদ নির্বাচন"
+      },
+      {
+        "label_bn": "একই দিনে গণভোট",
+        "value_bn": "জুলাই জাতীয় সনদ (সংবিধান সংস্কার) বাস্তবায়ন আদেশ ২০২৫"
+      },
+      {
+        "label_bn": "প্রধান নির্বাচন কমিশনার",
+        "value_bn": "এ এম এম নাসির উদ্দিন"
+      },
+      {
+        "label_bn": "ভোটগ্রহণের সময়",
+        "value_bn": "সকাল ৭:৩০–বিকেল ৪:৩০"
+      }
+    ],
+    "mcqs": [
+      {
+        "q_bn": "ত্রয়োদশ জাতীয় সংসদ নির্বাচন ও জুলাই জাতীয় সনদ বিষয়ে গণভোটের তারিখ কবে ঘোষণা করা হয়?",
+        "q_en": "On what date was the 13th parliamentary election and July Charter referendum schedule announced?",
+        "opts_bn": [
+          "১১ ডিসেম্বর ২০২৫",
+          "১২ ফেব্রুয়ারি ২০২৬",
+          "১৭ অক্টোবর ২০২৫",
+          "৫ আগস্ট ২০২৫"
+        ],
+        "opts_en": [
+          "11 December 2025",
+          "12 February 2026",
+          "17 October 2025",
+          "5 August 2025"
+        ],
+        "ans": 0,
+        "exp_bn": "প্রধান নির্বাচন কমিশনার ১১ ডিসেম্বর ২০২৫ তফসিল ঘোষণা করেন; ভোটের তারিখ নির্ধারিত হয় ১২ ফেব্রুয়ারি ২০২৬।",
+        "exp_en": "The Chief Election Commissioner announced the schedule on 11 December 2025, setting polling for 12 February 2026.",
+        "cat": "pol",
+        "src": "The Business Standard",
+        "date": "2025-12-11",
+        "url": "https://www.tbsnews.net/bangladesh/13th-national-polls-will-be-held-12-february-1307341"
       }
     ]
   }
