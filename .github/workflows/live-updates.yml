@@ -4,7 +4,7 @@ on:
   push:
     branches: [main]
     paths:
-      - "scripts/live_collector.py"
+      - "scripts/current_affairs_watch.py"\n      - "data/current_affairs_watch.json"\n      - "scripts/live_collector.py"
       - "scripts/private_job_collector.py"
       - "scripts/validate_current_affairs.py"
       - "data/current_affairs.json"
@@ -70,12 +70,14 @@ jobs:
           jobs = status.get("jobs", {})
           affairs = json.loads(Path("data/current_affairs.json").read_text(encoding="utf-8"))
           private = next((g for g in data.get("jobs", []) if g.get("id") == "private-dhakacareers"), {})
+          watch = json.loads(Path("data/current_affairs_watch.json").read_text(encoding="utf-8"))
           lines = [
               "## Collector health",
               f"- Last check: {status.get('checkedAt', 'not recorded')}",
               f"- Overall: {status.get('status', 'unknown')}",
               f"- RSS feeds healthy: {status.get('feedSuccess', 0)}/{status.get('feedTotal', len(feeds))}",
-              f"- Curated Current Affairs entries validated first: {len(affairs)}",
+              f"- Curated Current Affairs entries validated: {len(affairs)}",
+              f"- Current Affairs source leads: {len(watch.get('items', []))} ({watch.get('feedSuccess', 0)}/{watch.get('feedTotal', 0)} feeds healthy)",
               f"- Private job source: {private.get('status', 'unknown')} ({private.get('activeJobs', 0)} current listings)",
               f"- Official Teletalk source: {jobs.get('status', 'unknown')}",
               f"- New RSS stories: {status.get('newRssStories', 0)}",
@@ -105,7 +107,7 @@ jobs:
           fi
 
           for attempt in 1 2 3; do
-            git add data/store.json
+            git add data/store.json data/current_affairs_watch.json
             if git diff --cached --quiet; then
               echo "No data changes to publish."
               exit 0
