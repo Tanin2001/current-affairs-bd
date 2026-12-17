@@ -164,7 +164,7 @@ def main() -> None:
     OUT.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"Current Affairs source watch: {len(recent[:100])} leads; {payload['feedSuccess']}/{len(FEEDS)} feeds healthy.")
     if status == "error":
-        raise SystemExit("All current-affairs source feeds failed; previous leads were retained only if still in the 14-day window.")
+        print("WARNING: all current-affairs feeds failed; continuing so job collectors can still run.")
 
 if __name__ == "__main__":
     main()
