@@ -1,7 +1,8 @@
-const CACHE_NAME = "current-affairs-bd-v10";
-const CORE = ["./", "./index.html", "./archive.html", "./data/archive.json", "./data/current_affairs.json", "./manifest.webmanifest", "./icon.svg"];
+const CACHE_NAME = "current-affairs-bd-v11";
+const CORE = ["./", "./index.html", "./archive.html", "./data/archive.json", "./data/current_affairs.json", "./data/current_affairs_watch.json", "./manifest.webmanifest", "./icon.svg"];
 const STORE_URL = new URL("./data/store.json", self.registration.scope).href;
 const AFFAIRS_URL = new URL("./data/current_affairs.json", self.registration.scope).href;
+const AFFAIRS_WATCH_URL = new URL("./data/current_affairs_watch.json", self.registration.scope).href;
 
 self.addEventListener("install", event => {
   event.waitUntil((async () => {
@@ -48,6 +49,20 @@ self.addEventListener("fetch", event => {
         }
         return response;
       }).catch(async () => (await caches.match(request)) || Response.error())
+    );
+    return;
+  }
+
+  const isAffairsWatch = url.pathname.endsWith("/data/current_affairs_watch.json");
+  if (isAffairsWatch) {
+    event.respondWith(
+      fetch(request, { cache: "no-store" }).then(async response => {
+        if (response.ok) {
+          const cache = await caches.open(CACHE_NAME);
+          await cache.put(AFFAIRS_WATCH_URL, response.clone());
+        }
+        return response;
+      }).catch(async () => (await caches.match(AFFAIRS_WATCH_URL)) || Response.error())
     );
     return;
   }
