@@ -18,7 +18,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: live-content-update-primary
+  group: live-content-update-finalize-20261217
   cancel-in-progress: false
 
 jobs:
