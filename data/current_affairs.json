@@ -506,47 +506,6 @@
     "publishedDate": "2026-12-08"
   },
   {
-    "id": "2026-un-water-conference-uae",
-    "date": "2026-12-02",
-    "eventDate": "২–৪ ডিসেম্বর ২০২৬",
-    "category_bn": "আন্তর্জাতিক বিষয়াবলি",
-    "category_en": "International Affairs",
-    "title_bn": "জাতিসংঘের ২০২৬ সালের পানি সম্মেলন সংযুক্ত আরব আমিরাতে অনুষ্ঠিত হয় — ২–৪ ডিসেম্বর ২০২৬।",
-    "title_en": "The 2026 UN Water Conference was held in the United Arab Emirates from 2 to 4 December 2026.",
-    "place_bn": "",
-    "details_bn": "জাতিসংঘের ২০২৬ সালের পানি সম্মেলন ২–৪ ডিসেম্বর সংযুক্ত আরব আমিরাতে অনুষ্ঠিত হয়। পানি ও স্যানিটেশন-সংক্রান্ত টেকসই উন্নয়ন লক্ষ্যমাত্রা, বিশেষ করে SDG 6 বাস্তবায়নে অগ্রগতি ত্বরান্বিত করা এ ধরনের সম্মেলনের মূল উদ্দেশ্য।",
-    "details_en": "The 2026 UN Water Conference took place in the United Arab Emirates from 2 to 4 December 2026, focusing on accelerating progress on water and sanitation, particularly Sustainable Development Goal 6.",
-    "why_bn": "সম্মেলনের আয়োজক দেশ, তারিখ এবং SDG 6-এর সম্পর্ক মনে রাখার মতো।",
-    "source_url": "https://www.un.org/en/conferences/water/2026",
-    "facts": [],
-    "mcqs": [
-      {
-        "q_bn": "২০২৬ সালের জাতিসংঘ পানি সম্মেলন কোথায় অনুষ্ঠিত হয়?",
-        "q_en": "Where was the 2026 UN Water Conference held?",
-        "opts_bn": [
-          "সংযুক্ত আরব আমিরাত",
-          "কাতার",
-          "সৌদি আরব",
-          "মিশর"
-        ],
-        "opts_en": [
-          "United Arab Emirates",
-          "Qatar",
-          "Saudi Arabia",
-          "Egypt"
-        ],
-        "ans": 0,
-        "exp_bn": "২০২৬ সালের জাতিসংঘ পানি সম্মেলন সংযুক্ত আরব আমিরাতে অনুষ্ঠিত হয়।",
-        "exp_en": "The 2026 UN Water Conference was held in the United Arab Emirates.",
-        "cat": "intl",
-        "src": "United Nations",
-        "date": "2026-12-02",
-        "url": "https://www.un.org/en/conferences/water/2026"
-      }
-    ],
-    "source_name": "United Nations"
-  },
-  {
     "id": "2025-bd-remittance-record",
     "date": "2025-12-31",
     "eventDate": "২০২৫ সাল",
@@ -2740,6 +2699,258 @@
         "src": "BSS",
         "date": "2026-12-15",
         "url": "https://www.bssnews.net/business/457066"
+      }
+    ]
+  },
+  {
+    "id": "2025-05-08-pope-leo-xiv-election",
+    "date": "2025-05-08",
+    "eventDate": "৮ মে ২০২৫",
+    "publishedDate": "2025-05-08",
+    "category_bn": "আন্তর্জাতিক বিষয়াবলি",
+    "category_en": "International Affairs",
+    "title_bn": "রবার্ট ফ্রান্সিস প্রেভোস্ট পোপ নির্বাচিত হয়ে ‘লিও চতুর্দশ’ নাম গ্রহণ করেন; তিনি যুক্তরাষ্ট্রে জন্ম নেওয়া প্রথম পোপ।",
+    "title_en": "Robert Francis Prevost was elected Pope Leo XIV, becoming the first pope from the United States.",
+    "place_bn": "ভ্যাটিকান সিটি",
+    "details_bn": "৭ মে ২০২৫ শুরু হওয়া কনক্লেভের পর ৮ মে কার্ডিনাল রবার্ট ফ্রান্সিস প্রেভোস্ট রোমান ক্যাথলিক চার্চের পোপ নির্বাচিত হন এবং ‘লিও চতুর্দশ’ (Leo XIV) নাম গ্রহণ করেন। ভ্যাটিকানের সরকারি জীবনী অনুযায়ী, তিনি ছিলেন ইতিহাসের ২৬৭তম পোপ, যুক্তরাষ্ট্র থেকে নির্বাচিত প্রথম পোপ এবং অগাস্টিনীয় ধর্মীয় সংঘের প্রথম পোপ। পোপ নির্বাচনের সময় তাঁর বয়স ছিল ৬৯ বছর।",
+    "details_en": "Following the conclave that began on 7 May 2025, Cardinal Robert Francis Prevost was elected pope on 8 May and chose the name Leo XIV. The Vatican identifies him as the 267th successor of Saint Peter, the first pope from the United States and the first Augustinian pope.",
+    "why_bn": "নতুন পোপের পূর্বনাম, গৃহীত নাম, নির্বাচনের তারিখ, পোপের ক্রমসংখ্যা এবং যুক্তরাষ্ট্রের সঙ্গে ঐতিহাসিক সম্পর্ক—আন্তর্জাতিক সাধারণ জ্ঞান ও চাকরির পরীক্ষার উপযোগী তথ্য।",
+    "source_url": "https://www.vatican.va/content/leo-xiv/en/biography/documents/biografia_leone-xiv.html",
+    "source_name": "Holy See (Vatican)",
+    "facts": [
+      {
+        "label_bn": "পূর্বনাম",
+        "value_bn": "কার্ডিনাল রবার্ট ফ্রান্সিস প্রেভোস্ট"
+      },
+      {
+        "label_bn": "পোপের নাম",
+        "value_bn": "লিও চতুর্দশ (Leo XIV)"
+      },
+      {
+        "label_bn": "নির্বাচনের তারিখ",
+        "value_bn": "৮ মে ২০২৫"
+      },
+      {
+        "label_bn": "পোপ হিসেবে ক্রম",
+        "value_bn": "২৬৭তম"
+      },
+      {
+        "label_bn": "বিশেষত্ব",
+        "value_bn": "যুক্তরাষ্ট্রে জন্ম নেওয়া প্রথম পোপ; অগাস্টিনীয় সংঘের প্রথম পোপ"
+      }
+    ],
+    "mcqs": [
+      {
+        "q_bn": "২০২৫ সালের ৮ মে নির্বাচিত নতুন পোপ কোন নাম গ্রহণ করেন?",
+        "q_en": "What papal name did the new pope take when elected on 8 May 2025?",
+        "opts_bn": [
+          "লিও চতুর্দশ",
+          "ফ্রান্সিস দ্বিতীয়",
+          "বেনেডিক্ট সপ্তদশ",
+          "জন পল তৃতীয়"
+        ],
+        "opts_en": [
+          "Leo XIV",
+          "Francis II",
+          "Benedict XVII",
+          "John Paul III"
+        ],
+        "ans": 0,
+        "exp_bn": "কার্ডিনাল রবার্ট ফ্রান্সিস প্রেভোস্ট পোপ নির্বাচিত হয়ে লিও চতুর্দশ নাম গ্রহণ করেন।",
+        "exp_en": "Cardinal Robert Francis Prevost chose the name Leo XIV.",
+        "cat": "intl",
+        "src": "Holy See (Vatican)",
+        "date": "2025-05-08",
+        "url": "https://www.vatican.va/content/leo-xiv/en/biography/documents/biografia_leone-xiv.html"
+      }
+    ]
+  },
+  {
+    "id": "2025-06-02-bangladesh-national-budget-fy26",
+    "date": "2025-06-02",
+    "eventDate": "২ জুন ২০২৫",
+    "publishedDate": "2025-06-02",
+    "category_bn": "বাংলাদেশ বিষয়াবলি",
+    "category_en": "Bangladesh Affairs",
+    "title_bn": "২০২৫–২৬ অর্থবছরের জন্য ৭ লাখ ৯০ হাজার কোটি টাকার জাতীয় বাজেট প্রস্তাব উপস্থাপন করা হয়।",
+    "title_en": "Bangladesh presented a Tk 7.90 lakh crore national budget proposal for FY2025–26.",
+    "place_bn": "ঢাকা, বাংলাদেশ",
+    "details_bn": "২ জুন ২০২৫ অর্থ উপদেষ্টা ড. সালেহউদ্দিন আহমেদ ২০২৫–২৬ অর্থবছরের জাতীয় বাজেট উপস্থাপন করেন। প্রস্তাবিত বাজেটের আকার ছিল ৭ লাখ ৯০ হাজার কোটি টাকা। আগের অর্থবছরের মূল বাজেট ৭ লাখ ৯৭ হাজার কোটি টাকার তুলনায় এটি ৭ হাজার কোটি টাকা কম; বাংলাদেশের ইতিহাসে পরবর্তী অর্থবছরের বাজেটের মোট আকার আগের বছরের চেয়ে কম প্রস্তাব করার ঘটনা হিসেবে বিষয়টি উল্লেখযোগ্য। এটি বাজেট প্রস্তাবের অঙ্ক—পরবর্তী সংশোধিত বা বাস্তব ব্যয়ের সঙ্গে এক নয়।",
+    "details_en": "On 2 June 2025, Finance Adviser Dr Salehuddin Ahmed presented the national budget proposal for FY2025–26. Its proposed size was Tk 7.90 lakh crore, Tk 7,000 crore lower than the original FY2024–25 budget of Tk 7.97 lakh crore. The reduction was described as a first in Bangladesh's budget history. This is the proposed budget figure, not actual expenditure.",
+    "why_bn": "অর্থবছর, বাজেটের আকার, উপস্থাপনের তারিখ ও উপস্থাপনকারীর নাম—ব্যাংক, বিসিএস ও অন্যান্য নিয়োগ পরীক্ষায় গুরুত্বপূর্ণ অর্থনৈতিক তথ্য।",
+    "source_url": "https://nbr.gov.bd/uploads/budget/English.pdf",
+    "source_name": "National Board of Revenue / Ministry of Finance",
+    "facts": [
+      {
+        "label_bn": "অর্থবছর",
+        "value_bn": "২০২৫–২৬"
+      },
+      {
+        "label_bn": "প্রস্তাবিত বাজেট",
+        "value_bn": "৭ লাখ ৯০ হাজার কোটি টাকা"
+      },
+      {
+        "label_bn": "উপস্থাপনের তারিখ",
+        "value_bn": "২ জুন ২০২৫"
+      },
+      {
+        "label_bn": "উপস্থাপনকারী",
+        "value_bn": "ড. সালেহউদ্দিন আহমেদ, অর্থ উপদেষ্টা"
+      },
+      {
+        "label_bn": "আগের অর্থবছরের মূল বাজেট",
+        "value_bn": "৭ লাখ ৯৭ হাজার কোটি টাকা"
+      }
+    ],
+    "mcqs": [
+      {
+        "q_bn": "২০২৫–২৬ অর্থবছরের জাতীয় বাজেটের প্রস্তাবিত আকার কত ছিল?",
+        "q_en": "What was the proposed size of Bangladesh's national budget for FY2025–26?",
+        "opts_bn": [
+          "৭ লাখ ৯০ হাজার কোটি টাকা",
+          "৭ লাখ ৯৭ হাজার কোটি টাকা",
+          "৮ লাখ ১০ হাজার কোটি টাকা",
+          "৭ লাখ ৫০ হাজার কোটি টাকা"
+        ],
+        "opts_en": [
+          "Tk 7.90 lakh crore",
+          "Tk 7.97 lakh crore",
+          "Tk 8.10 lakh crore",
+          "Tk 7.50 lakh crore"
+        ],
+        "ans": 0,
+        "exp_bn": "২০২৫–২৬ অর্থবছরের জন্য ৭ লাখ ৯০ হাজার কোটি টাকার বাজেট প্রস্তাব করা হয়।",
+        "exp_en": "The proposed FY2025–26 budget was Tk 7.90 lakh crore.",
+        "cat": "eco",
+        "src": "Ministry of Finance",
+        "date": "2025-06-02",
+        "url": "https://nbr.gov.bd/uploads/budget/English.pdf"
+      }
+    ]
+  },
+  {
+    "id": "2025-07-06-17th-brics-summit-indonesia-membership",
+    "date": "2025-07-06",
+    "eventDate": "৬–৭ জুলাই ২০২৫",
+    "publishedDate": "2025-07-06",
+    "category_bn": "আন্তর্জাতিক বিষয়াবলি",
+    "category_en": "International Affairs",
+    "title_bn": "ব্রাজিলের রিও ডি জেনেইরোতে ১৭তম BRICS শীর্ষ সম্মেলন অনুষ্ঠিত হয়; ইন্দোনেশিয়া পূর্ণ সদস্য হিসেবে অন্তর্ভুক্ত হয়।",
+    "title_en": "The 17th BRICS Summit met in Rio de Janeiro, and Indonesia was welcomed as a full member.",
+    "place_bn": "রিও ডি জেনেইরো, ব্রাজিল",
+    "details_bn": "১৭তম BRICS শীর্ষ সম্মেলন ৬–৭ জুলাই ২০২৫ ব্রাজিলের রিও ডি জেনেইরোতে অনুষ্ঠিত হয়। সম্মেলনের প্রতিপাদ্য ছিল ‘Strengthening Global South Cooperation for a More Inclusive and Sustainable Governance’। রিও ডি জেনেইরো ঘোষণায় ইন্দোনেশিয়াকে BRICS-এর পূর্ণ সদস্য হিসেবে স্বাগত জানানো হয়। একই ঘোষণায় বেলারুশ, বলিভিয়া, কাজাখস্তান, কিউবা, নাইজেরিয়া, মালয়েশিয়া, থাইল্যান্ড, ভিয়েতনাম, উগান্ডা ও উজবেকিস্তানকে অংশীদার দেশ হিসেবে স্বাগত জানানো হয়।",
+    "details_en": "The 17th BRICS Leaders’ Summit took place in Rio de Janeiro, Brazil, on 6–7 July 2025. Its theme was strengthening Global South cooperation for more inclusive and sustainable governance. The Rio de Janeiro Declaration welcomed Indonesia as a full BRICS member and named ten partner countries: Belarus, Bolivia, Kazakhstan, Cuba, Nigeria, Malaysia, Thailand, Vietnam, Uganda and Uzbekistan.",
+    "why_bn": "BRICS-এর সম্মেলন নম্বর, আয়োজক দেশ ও শহর, ঘোষণার নাম এবং নতুন পূর্ণ সদস্য/অংশীদার দেশ—আন্তর্জাতিক বিষয়াবলির গুরুত্বপূর্ণ পরীক্ষার তথ্য।",
+    "source_url": "https://brics.br/en/documents/presidency-documents/250705-brics-leaders-declaration-en.pdf/%40%40download/file",
+    "source_name": "BRICS Brazil Presidency",
+    "facts": [
+      {
+        "label_bn": "সম্মেলন",
+        "value_bn": "১৭তম BRICS শীর্ষ সম্মেলন"
+      },
+      {
+        "label_bn": "তারিখ",
+        "value_bn": "৬–৭ জুলাই ২০২৫"
+      },
+      {
+        "label_bn": "স্থান",
+        "value_bn": "রিও ডি জেনেইরো, ব্রাজিল"
+      },
+      {
+        "label_bn": "নতুন পূর্ণ সদস্য",
+        "value_bn": "ইন্দোনেশিয়া"
+      },
+      {
+        "label_bn": "অংশীদার দেশ",
+        "value_bn": "বেলারুশ, বলিভিয়া, কাজাখস্তান, কিউবা, নাইজেরিয়া, মালয়েশিয়া, থাইল্যান্ড, ভিয়েতনাম, উগান্ডা ও উজবেকিস্তান"
+      }
+    ],
+    "mcqs": [
+      {
+        "q_bn": "২০২৫ সালের ১৭তম BRICS সম্মেলনে কোন দেশকে পূর্ণ সদস্য হিসেবে স্বাগত জানানো হয়?",
+        "q_en": "Which country was welcomed as a full BRICS member at the 17th Summit in 2025?",
+        "opts_bn": [
+          "ইন্দোনেশিয়া",
+          "মালয়েশিয়া",
+          "থাইল্যান্ড",
+          "ভিয়েতনাম"
+        ],
+        "opts_en": [
+          "Indonesia",
+          "Malaysia",
+          "Thailand",
+          "Vietnam"
+        ],
+        "ans": 0,
+        "exp_bn": "রিও ডি জেনেইরো ঘোষণায় ইন্দোনেশিয়াকে BRICS-এর পূর্ণ সদস্য হিসেবে স্বাগত জানানো হয়।",
+        "exp_en": "The Rio de Janeiro Declaration welcomed Indonesia as a full BRICS member.",
+        "cat": "intl",
+        "src": "BRICS Brazil Presidency",
+        "date": "2025-07-06",
+        "url": "https://brics.br/en/documents/presidency-documents/250705-brics-leaders-declaration-en.pdf/%40%40download/file"
+      }
+    ]
+  },
+  {
+    "id": "2026-02-26-bangladesh-fy25-gdp-final-estimate",
+    "date": "2026-02-26",
+    "eventDate": "২৬ ফেব্রুয়ারি ২০২৬",
+    "publishedDate": "2026-02-26",
+    "category_bn": "বাংলাদেশ বিষয়াবলি",
+    "category_en": "Bangladesh Affairs",
+    "title_bn": "BBS-এর চূড়ান্ত হিসাবে ২০২৪–২৫ অর্থবছরে বাংলাদেশের GDP প্রবৃদ্ধি ৩.৪৯ শতাংশ নির্ধারিত হয়।",
+    "title_en": "BBS's final estimate put Bangladesh's GDP growth at 3.49 percent in FY2024–25.",
+    "place_bn": "ঢাকা, বাংলাদেশ",
+    "details_bn": "২৬ ফেব্রুয়ারি ২০২৬ বাংলাদেশ পরিসংখ্যান ব্যুরো (BBS) ২০২৪–২৫ অর্থবছরের চূড়ান্ত জাতীয় হিসাব প্রকাশ করে। এতে বাংলাদেশের প্রকৃত GDP প্রবৃদ্ধি ৩.৪৯ শতাংশ এবং মাথাপিছু আয় ২,৭৬৯ মার্কিন ডলার নির্ধারণ করা হয়। আগের অর্থবছর ২০২৩–২৪-এ প্রবৃদ্ধি ছিল ৪.২২ শতাংশ। এটি FY25-এর চূড়ান্ত হিসাব; আগের অস্থায়ী বা প্রাথমিক অনুমানের সঙ্গে অঙ্ক ভিন্ন হতে পারে।",
+    "details_en": "On 26 February 2026, the Bangladesh Bureau of Statistics released final national accounts for FY2024–25. The final estimate put real GDP growth at 3.49 percent and per-capita income at US$2,769, compared with GDP growth of 4.22 percent in FY2023–24. These are final figures and may differ from earlier provisional estimates.",
+    "why_bn": "GDP প্রবৃদ্ধির হার, অর্থবছর, মাথাপিছু আয় এবং BBS-এর ভূমিকা—অর্থনীতি ও সাধারণ জ্ঞানভিত্তিক পরীক্ষার গুরুত্বপূর্ণ পরিসংখ্যান।",
+    "source_url": "https://www.bssnews.net/news-flash/364122",
+    "source_name": "Bangladesh Sangbad Sangstha (BSS), citing BBS",
+    "facts": [
+      {
+        "label_bn": "অর্থবছর",
+        "value_bn": "২০২৪–২৫"
+      },
+      {
+        "label_bn": "চূড়ান্ত GDP প্রবৃদ্ধি",
+        "value_bn": "৩.৪৯ শতাংশ"
+      },
+      {
+        "label_bn": "মাথাপিছু আয়",
+        "value_bn": "২,৭৬৯ মার্কিন ডলার"
+      },
+      {
+        "label_bn": "FY2023–24 GDP প্রবৃদ্ধি",
+        "value_bn": "৪.২২ শতাংশ"
+      },
+      {
+        "label_bn": "প্রকাশকারী সংস্থা",
+        "value_bn": "বাংলাদেশ পরিসংখ্যান ব্যুরো (BBS)"
+      }
+    ],
+    "mcqs": [
+      {
+        "q_bn": "BBS-এর চূড়ান্ত হিসাবে ২০২৪–২৫ অর্থবছরে বাংলাদেশের GDP প্রবৃদ্ধি কত ছিল?",
+        "q_en": "What was Bangladesh's GDP growth in FY2024–25 according to the BBS final estimate?",
+        "opts_bn": [
+          "৩.৪৯ শতাংশ",
+          "৪.২২ শতাংশ",
+          "৫.৭৮ শতাংশ",
+          "৩.৯৭ শতাংশ"
+        ],
+        "opts_en": [
+          "3.49 percent",
+          "4.22 percent",
+          "5.78 percent",
+          "3.97 percent"
+        ],
+        "ans": 0,
+        "exp_bn": "BBS-এর ২৬ ফেব্রুয়ারি ২০২৬ প্রকাশিত চূড়ান্ত হিসাবে FY2024–25 GDP প্রবৃদ্ধি ছিল ৩.৪৯ শতাংশ।",
+        "exp_en": "The BBS final estimate released on 26 February 2026 was 3.49 percent.",
+        "cat": "eco",
+        "src": "BSS / BBS",
+        "date": "2026-02-26",
+        "url": "https://www.bssnews.net/news-flash/364122"
       }
     ]
   }
