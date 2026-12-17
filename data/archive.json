@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T20:47:22Z",
+  "updatedAt": "2026-12-17T04:40:46Z",
   "language": "bn",
   "description": "২০২৪ থেকে ১৪ ডিসেম্বর ২০২৬ পর্যন্ত বাছাই করা, উৎস-সংযুক্ত গুরুত্বপূর্ণ পরিবর্তন। এটি প্রাথমিক সংস্করণ; আরও যাচাই করা ঘটনা ধাপে ধাপে যোগ হবে।",
   "categories": [
@@ -10,6 +10,26 @@
       "subtitle": "রাজনীতি, সরকার, প্রশাসন, কূটনীতি, অর্থনীতি, আইন ও জাতীয় পরিবর্তন",
       "icon": "🇧🇩",
       "events": [
+        {
+          "date": "2026-12-17",
+          "category": "বাংলাদেশ",
+          "text": "মুক্তিযুদ্ধের চেতনা ছড়িয়ে দেওয়ার প্রত্যয়ে কুষ্টিয়া বন্ধুসভা",
+          "source": "Prothom Alo",
+          "url": "https://www.bondhushava.com/activities/gzdrvelqfw",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-17",
+          "category": "বাংলাদেশ",
+          "text": "মুক্তিযুদ্ধ বিজয় বইমেলা শুরু হচ্ছে আজ",
+          "source": "Prothom Alo",
+          "url": "https://www.prothomalo.com/bangladesh/capital/80f4zxr268",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
         {
           "date": "2026-12-16",
           "category": "নির্বাচন ও রাজনীতি",
@@ -515,10 +535,10 @@
     }
   ],
   "lastAutomaticCheck": {
-    "checkedAt": "2026-12-16T20:47:22Z",
+    "checkedAt": "2026-12-17T04:40:46Z",
     "feedsOk": 7,
     "feedsTotal": 8,
-    "newHeadlines": 5,
+    "newHeadlines": 2,
     "feeds": [
       {
         "source": "The Daily Star",
@@ -533,17 +553,17 @@
       {
         "source": "The Business Standard",
         "status": "ok",
-        "newItems": 2
+        "newItems": 0
       },
       {
         "source": "Prothom Alo",
         "status": "ok",
-        "newItems": 1
+        "newItems": 2
       },
       {
         "source": "Jago News 24",
         "status": "ok",
-        "newItems": 1
+        "newItems": 0
       },
       {
         "source": "Dhaka Tribune",
@@ -553,7 +573,7 @@
       {
         "source": "BBC World",
         "status": "ok",
-        "newItems": 1
+        "newItems": 0
       },
       {
         "source": "UN News",
