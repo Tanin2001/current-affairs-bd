@@ -3737,5 +3737,261 @@
         "url": "https://www.reuters.com/world/asia-pacific/bangladesh-central-bank-unveils-49-billion-stimulus-growth-slows-2026-05-23/"
       }
     ]
+  },
+  {
+    "id": "2025-06-13-un-ocean-conference-nice",
+    "date": "2025-06-13",
+    "eventDate": "৯–১৩ জুন ২০২৫",
+    "publishedDate": "2025-06-13",
+    "category_bn": "আন্তর্জাতিক বিষয়াবলি",
+    "category_en": "International Affairs",
+    "title_bn": "ফ্রান্সের নিসে তৃতীয় জাতিসংঘ মহাসাগর সম্মেলন শেষ; ১৭০টির বেশি দেশ ‘Nice Ocean Action Plan’-এ সম্মত হয়।",
+    "title_en": "The third UN Ocean Conference concluded in Nice, France, with more than 170 countries adopting the Nice Ocean Action Plan.",
+    "place_bn": "নিস, ফ্রান্স",
+    "details_bn": "তৃতীয় জাতিসংঘ মহাসাগর সম্মেলন (UNOC3) ৯–১৩ জুন ২০২৫ ফ্রান্সের নিসে অনুষ্ঠিত হয়। ১৩ জুন সম্মেলন শেষে ১৭০টির বেশি দেশ ‘Our ocean, our future: united for urgent action’ শীর্ষক রাজনৈতিক ঘোষণায় সম্মত হয়। ঘোষণাটি ‘Nice Ocean Action Plan’-এর অংশ, যার লক্ষ্য সামুদ্রিক জীববৈচিত্র্য সংরক্ষণ, সামুদ্রিক দূষণ কমানো, জাহাজ চলাচলের কার্বন নিঃসরণ হ্রাস এবং উপকূলীয় ও দ্বীপরাষ্ট্রগুলোর জন্য অর্থায়ন জোরদার করা।",
+    "details_en": "The third UN Ocean Conference (UNOC3) took place in Nice, France, from 9 to 13 June 2025. At its close, more than 170 countries adopted the political declaration titled “Our ocean, our future: united for urgent action”, part of the Nice Ocean Action Plan. It calls for stronger marine protection, action against ocean pollution, decarbonisation of maritime transport and increased support for vulnerable coastal and island states.",
+    "why_bn": "সম্মেলনের ক্রম, আয়োজক দেশ-শহর, ঘোষণার নাম ও সামুদ্রিক পরিবেশ সংরক্ষণের লক্ষ্য—জাতিসংঘ, পরিবেশ ও আন্তর্জাতিক বিষয়াবলির পরীক্ষার জন্য গুরুত্বপূর্ণ।",
+    "source_url": "https://www.un.org/sustainabledevelopment/blog/2025/06/closing-press-release-2025-unoc/",
+    "source_name": "United Nations",
+    "facts": [
+      {
+        "label_bn": "সম্মেলন",
+        "value_bn": "তৃতীয় UN Ocean Conference (UNOC3)"
+      },
+      {
+        "label_bn": "তারিখ",
+        "value_bn": "৯–১৩ জুন ২০২৫"
+      },
+      {
+        "label_bn": "স্থান",
+        "value_bn": "নিস, ফ্রান্স"
+      },
+      {
+        "label_bn": "সম্মত দেশ",
+        "value_bn": "১৭০টির বেশি"
+      },
+      {
+        "label_bn": "ঘোষণা",
+        "value_bn": "Nice Ocean Action Plan"
+      }
+    ],
+    "mcqs": [
+      {
+        "q_bn": "২০২৫ সালের তৃতীয় জাতিসংঘ মহাসাগর সম্মেলন কোথায় অনুষ্ঠিত হয়?",
+        "q_en": "Where was the third UN Ocean Conference held in 2025?",
+        "opts_bn": [
+          "নিস, ফ্রান্স",
+          "সেভিয়া, স্পেন",
+          "রিও ডি জেনেইরো, ব্রাজিল",
+          "নিউইয়র্ক, যুক্তরাষ্ট্র"
+        ],
+        "opts_en": [
+          "Nice, France",
+          "Seville, Spain",
+          "Rio de Janeiro, Brazil",
+          "New York, United States"
+        ],
+        "ans": 0,
+        "exp_bn": "UNOC3 ৯–১৩ জুন ২০২৫ ফ্রান্সের নিসে অনুষ্ঠিত হয়।",
+        "exp_en": "UNOC3 took place in Nice, France, from 9 to 13 June 2025.",
+        "cat": "intl",
+        "src": "United Nations",
+        "date": "2025-06-13",
+        "url": "https://www.un.org/sustainabledevelopment/blog/2025/06/closing-press-release-2025-unoc/"
+      }
+    ]
+  },
+  {
+    "id": "2025-07-03-ffd4-sevilla-commitment",
+    "date": "2025-07-03",
+    "eventDate": "৩০ জুন–৩ জুলাই ২০২৫",
+    "publishedDate": "2025-07-03",
+    "category_bn": "আন্তর্জাতিক বিষয়াবলি",
+    "category_en": "International Affairs",
+    "title_bn": "স্পেনের সেভিয়ায় জাতিসংঘের চতুর্থ উন্নয়ন অর্থায়ন সম্মেলন শেষ; গৃহীত হয় ‘Sevilla Commitment’।",
+    "title_en": "The UN's fourth Financing for Development conference concluded in Seville with the Sevilla Commitment.",
+    "place_bn": "সেভিয়া, স্পেন",
+    "details_bn": "জাতিসংঘের চতুর্থ International Conference on Financing for Development (FFD4) ৩০ জুন থেকে ৩ জুলাই ২০২৫ স্পেনের সেভিয়ায় অনুষ্ঠিত হয়। সম্মেলনে ‘Sevilla Commitment’ বা ‘Compromiso de Sevilla’ গৃহীত হয়। এতে টেকসই উন্নয়ন লক্ষ্যমাত্রা (SDGs) বাস্তবায়নে অর্থায়নের ঘাটতি কমানো, উন্নয়নশীল দেশগুলোর ঋণসংকট মোকাবিলা, বিনিয়োগ বাড়ানো এবং আন্তর্জাতিক আর্থিক ব্যবস্থায় উন্নয়নশীল দেশগুলোর অংশগ্রহণ ও প্রতিনিধিত্ব জোরদারের ওপর গুরুত্ব দেওয়া হয়। জাতিসংঘের হিসাবে, SDG বাস্তবায়নে বৈশ্বিক বার্ষিক অর্থায়ন ঘাটতি প্রায় ৪ ট্রিলিয়ন মার্কিন ডলার।",
+    "details_en": "The fourth International Conference on Financing for Development (FFD4) was held in Seville, Spain, from 30 June to 3 July 2025. Governments adopted the Sevilla Commitment (Compromiso de Sevilla), setting out measures to mobilise investment, address developing-country debt pressures and strengthen developing countries' voice in the international financial architecture. The UN highlighted an estimated annual SDG financing gap of about US$4 trillion.",
+    "why_bn": "FFD4-এর পূর্ণরূপ, সম্মেলনের স্থান-তারিখ, Sevilla Commitment-এর নাম এবং SDG অর্থায়ন ঘাটতির পরিমাণ—অর্থনীতি ও আন্তর্জাতিক সংস্থাবিষয়ক পরীক্ষার উপযোগী।",
+    "source_url": "https://www.un.org/sustainabledevelopment/blog/2025/07/ffd4-closing-press-release/",
+    "source_name": "United Nations",
+    "facts": [
+      {
+        "label_bn": "সম্মেলন",
+        "value_bn": "চতুর্থ International Conference on Financing for Development (FFD4)"
+      },
+      {
+        "label_bn": "তারিখ",
+        "value_bn": "৩০ জুন–৩ জুলাই ২০২৫"
+      },
+      {
+        "label_bn": "স্থান",
+        "value_bn": "সেভিয়া, স্পেন"
+      },
+      {
+        "label_bn": "গৃহীত দলিল",
+        "value_bn": "Sevilla Commitment / Compromiso de Sevilla"
+      },
+      {
+        "label_bn": "SDG অর্থায়ন ঘাটতি",
+        "value_bn": "বছরে প্রায় ৪ ট্রিলিয়ন মার্কিন ডলার"
+      }
+    ],
+    "mcqs": [
+      {
+        "q_bn": "FFD4 সম্মেলনে কোন দলিলটি গৃহীত হয়?",
+        "q_en": "Which outcome document was adopted at FFD4?",
+        "opts_bn": [
+          "Sevilla Commitment",
+          "Paris Agreement",
+          "Rio Declaration",
+          "Pact for the Future"
+        ],
+        "opts_en": [
+          "Sevilla Commitment",
+          "Paris Agreement",
+          "Rio Declaration",
+          "Pact for the Future"
+        ],
+        "ans": 0,
+        "exp_bn": "সেভিয়া সম্মেলনে ‘Sevilla Commitment’ গৃহীত হয়।",
+        "exp_en": "The conference adopted the Sevilla Commitment.",
+        "cat": "intl",
+        "src": "United Nations",
+        "date": "2025-07-03",
+        "url": "https://www.un.org/sustainabledevelopment/blog/2025/07/ffd4-closing-press-release/"
+      }
+    ]
+  },
+  {
+    "id": "2025-07-07-17th-brics-summit-rio",
+    "date": "2025-07-07",
+    "eventDate": "৬–৭ জুলাই ২০২৫",
+    "publishedDate": "2025-07-07",
+    "category_bn": "আন্তর্জাতিক বিষয়াবলি",
+    "category_en": "International Affairs",
+    "title_bn": "ব্রাজিলের রিও ডি জেনেইরোতে ১৭তম BRICS শীর্ষ সম্মেলন অনুষ্ঠিত; ‘Rio de Janeiro Declaration’ গৃহীত হয়।",
+    "title_en": "The 17th BRICS Summit was held in Rio de Janeiro, Brazil, and adopted the Rio de Janeiro Declaration.",
+    "place_bn": "রিও ডি জেনেইরো, ব্রাজিল",
+    "details_bn": "BRICS-এর ১৭তম শীর্ষ সম্মেলন ৬–৭ জুলাই ২০২৫ ব্রাজিলের রিও ডি জেনেইরোতে অনুষ্ঠিত হয়। সম্মেলনের প্রতিপাদ্য ছিল ‘Strengthening Global South Cooperation for a More Inclusive and Sustainable Governance’। সম্মেলন শেষে Rio de Janeiro Declaration গৃহীত হয়। এতে বৈশ্বিক দক্ষিণের দেশগুলোর সহযোগিতা, আন্তর্জাতিক শাসনব্যবস্থার সংস্কার, টেকসই উন্নয়ন, অর্থনৈতিক ও আর্থিক সহযোগিতা এবং রাজনৈতিক-নিরাপত্তা সহযোগিতা জোরদারের কথা বলা হয়।",
+    "details_en": "The 17th BRICS Summit took place in Rio de Janeiro, Brazil, on 6–7 July 2025 under the theme “Strengthening Global South Cooperation for a More Inclusive and Sustainable Governance”. Leaders adopted the Rio de Janeiro Declaration, reaffirming cooperation across political and security, economic and financial, and cultural and people-to-people pillars, while calling for a more representative multilateral system.",
+    "why_bn": "BRICS-এর ১৭তম সম্মেলনের ক্রম, আয়োজক দেশ-শহর, তারিখ, প্রতিপাদ্য ও ঘোষণার নাম—আন্তর্জাতিক সংস্থা ও বিশ্বরাজনীতিবিষয়ক পরীক্ষায় গুরুত্বপূর্ণ।",
+    "source_url": "https://brics.br/en/documents/presidency-documents/250705-brics-leaders-declaration-en.pdf/%40%40download/file",
+    "source_name": "Brazilian BRICS Presidency",
+    "facts": [
+      {
+        "label_bn": "সম্মেলন",
+        "value_bn": "১৭তম BRICS Summit"
+      },
+      {
+        "label_bn": "তারিখ",
+        "value_bn": "৬–৭ জুলাই ২০২৫"
+      },
+      {
+        "label_bn": "স্থান",
+        "value_bn": "রিও ডি জেনেইরো, ব্রাজিল"
+      },
+      {
+        "label_bn": "প্রতিপাদ্য",
+        "value_bn": "Strengthening Global South Cooperation for a More Inclusive and Sustainable Governance"
+      },
+      {
+        "label_bn": "ঘোষণা",
+        "value_bn": "Rio de Janeiro Declaration"
+      }
+    ],
+    "mcqs": [
+      {
+        "q_bn": "২০২৫ সালে BRICS-এর ১৭তম শীর্ষ সম্মেলন কোন শহরে অনুষ্ঠিত হয়?",
+        "q_en": "In which city was the 17th BRICS Summit held in 2025?",
+        "opts_bn": [
+          "রিও ডি জেনেইরো",
+          "জোহানেসবার্গ",
+          "কাজান",
+          "নয়াদিল্লি"
+        ],
+        "opts_en": [
+          "Rio de Janeiro",
+          "Johannesburg",
+          "Kazan",
+          "New Delhi"
+        ],
+        "ans": 0,
+        "exp_bn": "১৭তম BRICS সম্মেলন ৬–৭ জুলাই ২০২৫ ব্রাজিলের রিও ডি জেনেইরোতে অনুষ্ঠিত হয়।",
+        "exp_en": "The 17th BRICS Summit was held in Rio de Janeiro on 6–7 July 2025.",
+        "cat": "intl",
+        "src": "Brazilian BRICS Presidency",
+        "date": "2025-07-07",
+        "url": "https://brics.br/en/documents/presidency-documents/250705-brics-leaders-declaration-en.pdf/%40%40download/file"
+      }
+    ]
+  },
+  {
+    "id": "2026-09-08-unga-81st-session-opens",
+    "date": "2026-09-08",
+    "eventDate": "৮ সেপ্টেম্বর ২০২৬",
+    "publishedDate": "2026-09-08",
+    "category_bn": "আন্তর্জাতিক বিষয়াবলি",
+    "category_en": "International Affairs",
+    "title_bn": "জাতিসংঘ সাধারণ পরিষদের ৮১তম অধিবেশন শুরু; সভাপতি বাংলাদেশের ড. খলিলুর রহমান।",
+    "title_en": "The 81st session of the UN General Assembly opened under the presidency of Bangladesh's Dr Khalilur Rahman.",
+    "place_bn": "জাতিসংঘ সদর দপ্তর, নিউইয়র্ক",
+    "details_bn": "৮ সেপ্টেম্বর ২০২৬ জাতিসংঘ সাধারণ পরিষদের ৮১তম নিয়মিত অধিবেশন শুরু হয়। অধিবেশনের সভাপতি ছিলেন বাংলাদেশের পররাষ্ট্রমন্ত্রী ড. খলিলুর রহমান, যিনি ২ জুন ২০২৬ সভাপতি নির্বাচিত হন। অধিবেশনটি ৭ সেপ্টেম্বর ২০২৭ পর্যন্ত চলার কথা। জাতিসংঘ সাধারণ পরিষদে ১৯৩টি সদস্যরাষ্ট্রের প্রত্যেকের একটি করে ভোট রয়েছে। ৮১তম অধিবেশনের প্রতিপাদ্য: ‘Restoring Trust, Managing Transformation: A United Nations That Delivers for All’।",
+    "details_en": "The 81st regular session of the United Nations General Assembly opened on 8 September 2026 under the presidency of Bangladesh's Foreign Minister, Dr Khalilur Rahman, who had been elected on 2 June 2026. The session is scheduled to close on 7 September 2027. The General Assembly comprises all 193 UN Member States, each with one vote. Its theme is “Restoring Trust, Managing Transformation: A United Nations That Delivers for All”.",
+    "why_bn": "জাতিসংঘ সাধারণ পরিষদের অধিবেশন নম্বর, উদ্বোধনের তারিখ, বাংলাদেশের সভাপতির নাম, মেয়াদ ও প্রতিপাদ্য—বাংলাদেশের কূটনৈতিক অর্জন ও আন্তর্জাতিক সাধারণ জ্ঞানের জন্য গুরুত্বপূর্ণ।",
+    "source_url": "https://www.un.org/en/ga/81/",
+    "source_name": "United Nations",
+    "facts": [
+      {
+        "label_bn": "অধিবেশন",
+        "value_bn": "৮১তম নিয়মিত অধিবেশন"
+      },
+      {
+        "label_bn": "শুরু",
+        "value_bn": "৮ সেপ্টেম্বর ২০২৬"
+      },
+      {
+        "label_bn": "সমাপ্তির নির্ধারিত তারিখ",
+        "value_bn": "৭ সেপ্টেম্বর ২০২৭"
+      },
+      {
+        "label_bn": "সভাপতি",
+        "value_bn": "ড. খলিলুর রহমান, বাংলাদেশ"
+      },
+      {
+        "label_bn": "সদস্যরাষ্ট্র",
+        "value_bn": "১৯৩টি"
+      },
+      {
+        "label_bn": "প্রতিপাদ্য",
+        "value_bn": "Restoring Trust, Managing Transformation: A United Nations That Delivers for All"
+      }
+    ],
+    "mcqs": [
+      {
+        "q_bn": "জাতিসংঘ সাধারণ পরিষদের ৮১তম অধিবেশন কবে শুরু হয়?",
+        "q_en": "When did the 81st session of the UN General Assembly open?",
+        "opts_bn": [
+          "৮ সেপ্টেম্বর ২০২৬",
+          "২ জুন ২০২৬",
+          "২২ সেপ্টেম্বর ২০২৬",
+          "৭ সেপ্টেম্বর ২০২৭"
+        ],
+        "opts_en": [
+          "8 September 2026",
+          "2 June 2026",
+          "22 September 2026",
+          "7 September 2027"
+        ],
+        "ans": 0,
+        "exp_bn": "জাতিসংঘের ৮১তম সাধারণ অধিবেশন ৮ সেপ্টেম্বর ২০২৬ শুরু হয়।",
+        "exp_en": "The 81st session opened on 8 September 2026.",
+        "cat": "intl",
+        "src": "United Nations",
+        "date": "2026-09-08",
+        "url": "https://www.un.org/en/ga/81/"
+      }
+    ]
   }
 ]
