@@ -1,15 +1,23 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T05:06:05Z",
+  "updatedAt": "2026-12-17T05:11:18Z",
   "note": "Historical archives use up to 30 linked newspaper clippings per month from the Bangladesh Parliament Library e-Clipping service for 2025 and 2026; these are selected linked headlines, not full-text newspaper reproductions. Curated exam-focused Current Affairs are maintained separately in data/current_affairs.json, with Bangladesh and International categories and related MCQs in Quiz Center. The live RSS/Teletalk collector runs on an approximate 15-minute GitHub Actions schedule.",
   "editions": [
     {
       "date": "2026-12-17",
       "source": "live-feed",
-      "updatedAt": "2026-12-17T05:04:53Z",
+      "updatedAt": "2026-12-17T05:10:08Z",
       "title_en": "Daily Current Affairs — 2026-12-17",
       "title_bn": "দৈনিক কারেন্ট অ্যাফেয়ার্স — 2026-12-17",
       "top": [
+        {
+          "en": "Original Bangla headline: চুয়াডাঙ্গায় আগুন পোহাতে গিয়ে প্রাণ গেল বৃদ্ধার",
+          "bn": "চুয়াডাঙ্গায় আগুন পোহাতে গিয়ে প্রাণ গেল বৃদ্ধার"
+        },
+        {
+          "en": "Original Bangla headline: মুনোজের জোড়া গোলে সেমিফাইনালে লিভারপুল",
+          "bn": "মুনোজের জোড়া গোলে সেমিফাইনালে লিভারপুল"
+        },
         {
           "en": "Original Bangla headline: স্নাতক পাসে চাকরির সুযোগ দিচ্ছে সজীব গ্রুপ",
           "bn": "স্নাতক পাসে চাকরির সুযোগ দিচ্ছে সজীব গ্রুপ"
@@ -17,14 +25,6 @@
         {
           "en": "Original Bangla headline: দেশ রক্ষার জন্যই ছেলেকে দিয়েছি, শহীদ হলেও গর্বিত: বিজিবি সদস্যের বাবা",
           "bn": "দেশ রক্ষার জন্যই ছেলেকে দিয়েছি, শহীদ হলেও গর্বিত: বিজিবি সদস্যের বাবা"
-        },
-        {
-          "en": "Original Bangla headline: ভারতে গিয়ে ‘কুরুচিপূর্ণ’ মন্তব্য, আটক করে ফেরত পাঠানো হলো বাংলাদেশিকে",
-          "bn": "ভারতে গিয়ে ‘কুরুচিপূর্ণ’ মন্তব্য, আটক করে ফেরত পাঠানো হলো বাংলাদেশিকে"
-        },
-        {
-          "en": "Original Bangla headline: ডিএমপির অভিযানে কার্যক্রম নিষিদ্ধ সংগঠনের ৩৬ নেতাকর্মী গ্রেফতার",
-          "bn": "ডিএমপির অভিযানে কার্যক্রম নিষিদ্ধ সংগঠনের ৩৬ নেতাকর্মী গ্রেফতার"
         }
       ],
       "sections": [
@@ -2525,6 +2525,42 @@
               "language": "bn",
               "publishedAt": "2026-12-17T03:21:44Z",
               "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191074",
+              "en": "Original Bangla headline: চুয়াডাঙ্গায় আগুন পোহাতে গিয়ে প্রাণ গেল বৃদ্ধার",
+              "bn": "চুয়াডাঙ্গায় আগুন পোহাতে গিয়ে প্রাণ গেল বৃদ্ধার",
+              "d_en": "Original Bengali-source description: কনকনে ঠান্ডা ও হিমেল বাতাসে বিপর্যস্ত চুয়াডাঙ্গার জনজীবন। টানা দ্বিতীয় দিনের মতো জেলার ওপর দিয়ে বয়ে যাচ্ছে মৃদু শৈত্যপ্রবাহ। তীব্র শীতে আগুন পোহাতে গিয়ে দগ্ধ হয়ে এক বৃদ্ধার মৃত্যু হয়েছে...",
+              "d_bn": "কনকনে ঠান্ডা ও হিমেল বাতাসে বিপর্যস্ত চুয়াডাঙ্গার জনজীবন। টানা দ্বিতীয় দিনের মতো জেলার ওপর দিয়ে বয়ে যাচ্ছে মৃদু শৈত্যপ্রবাহ। তীব্র শীতে আগুন পোহাতে গিয়ে দগ্ধ হয়ে এক বৃদ্ধার মৃত্যু হয়েছে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T05:08:17Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/fun/bc1f0g6l3k",
+              "en": "Original Bangla headline: রিপলি’স বিলিভ ইট অর নট!",
+              "bn": "রিপলি’স বিলিভ ইট অর নট!",
+              "d_en": "Original Bengali-source description: রিপলি’স বিলিভ ইট অর নট!",
+              "d_bn": "রিপলি’স বিলিভ ইট অর নট!",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T04:55:22Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/photo/glimpse/mqb4j3v6i3",
+              "en": "Original Bangla headline: পাহাড়ের নির্মল শৈশব",
+              "bn": "পাহাড়ের নির্মল শৈশব",
+              "d_en": "Original Bengali-source description: পাহাড়ের নির্মল শৈশব",
+              "d_bn": "পাহাড়ের নির্মল শৈশব",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T04:53:24Z",
+              "date": "2026-12-17"
             }
           ]
         },
@@ -2659,6 +2695,36 @@
               "language": "bn",
               "publishedAt": "2026-12-17T02:43:57Z",
               "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/sports/cricket/1191073",
+              "en": "Original Bangla headline: মুনোজের জোড়া গোলে সেমিফাইনালে লিভারপুল",
+              "bn": "মুনোজের জোড়া গোলে সেমিফাইনালে লিভারপুল",
+              "d_en": "Original Bengali-source description: দলের একাধিক তারকা ফুটবলারকে বিশ্রামে রেখেও কারাবাও কাপের সেমিফাইনালে জায়গা করে নিয়েছে লিভারপুল। বুধবার বোর্নমাউথকে ৪-২ গোলে হারিয়েছে অলরেডরা। এ জয়ে সবচেয়ে বড় অবদান ভিক্টর মুনোজের। বদলি স্ট্রাইকার...",
+              "d_bn": "দলের একাধিক তারকা ফুটবলারকে বিশ্রামে রেখেও কারাবাও কাপের সেমিফাইনালে জায়গা করে নিয়েছে লিভারপুল। বুধবার বোর্নমাউথকে ৪-২ গোলে হারিয়েছে অলরেডরা। এ জয়ে সবচেয়ে বড় অবদান ভিক্টর মুনোজের। বদলি স্ট্রাইকার...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T05:07:58Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/world/fifas-peace-prize-be-revamped-after-trump-award-1635556",
+              "en": "FIFA&#039;s Peace Prize to be revamped after Trump award",
+              "bn": "ট্রাম্প পুরস্কারের পর ফিফার শান্তি পুরস্কার পুনর্গঠন করা হবে",
+              "d_en": "FIFA is reworking its Peace Prize, a year after its inaugural award to US President Donald Trump drew widespread criticism and raised questions about the global football governing body's closeness to Trump. The FIFA Council was told on Wednesday that its Football Social Responsibility Committee had recommended relaunching the honour under a new framework. FIFA President Gianni Infantino presented the prize to Trump at the men's World Cup draw in Washington in December 2025, following months of public campaigning by the US president for the Nobel Peace Prize. \"The FIFA administration (will) develop a proposal featuring clear eligibility criteria that reward impact on football, and potentially encompassing more than one prize,\" FIFA said in a statement. The decision comes at the end of a difficult year for Infantino, whose relationship with Trump came under intense scrutiny before, during and after this year's World Cup in the United States, Canada and Mexico. In one of the tournament's most controversial episodes, FIFA suspended an automatic red-card ban imposed on US striker Folarin Balogun after Trump personally urged Infantino to review the case, clearing the player to face Belgium in the last 16. Infantino denied being involved in the final decision, which prompted an angry response from the Belgian federation and raised questions over the integrity of the competition. In July, US Representative Jamie Raskin, a Maryland Democrat, launched an inquiry into FIFA's dealings with the Trump administration, seeking answers on issues including the Peace Prize, FIFA's lease of office space in Trump Tower and its World Cup ticketing practices. Infantino faced further pressure following the collapse of FIFA Forward Enterprise, a multibillion-dollar project that would have opened up the commercial rights to the World Cup and other FIFA competitions to private investment, and outraged fans and federations worldwide. The project's prospective investors included Thrive Capital, the investment firm founded by Joshua Kushner, whose brother Jared is Trump's son-in-law. In October, the Norwegian Football Association lodged formal complaints with FIFA's ethics and governance bodies over the Peace Prize, the Balogun affair and the abandoned investment project. In a document dated 12 December seen by Reuters, FIFA declined to provide further details about the creation of the Peace Prize, citing the ongoing committee review. It also rejected calls for an independent investigation into the abandoned investment project.",
+              "d_bn": "মার্কিন প্রেসিডেন্ট ডোনাল্ড ট্রাম্পের কাছে তার উদ্বোধনী পুরস্কারের এক বছর পর ফিফা তার শান্তি পুরস্কারটি পুনরায় কাজ করছে, ব্যাপক সমালোচনা এবং ট্রাম্পের সাথে বিশ্ব ফুটবলের নিয়ন্ত্রক সংস্থার ঘনিষ্ঠতা নিয়ে প্রশ্ন উত্থাপন করা হয়েছে। বুধবার ফিফা কাউন্সিলকে বলা হয়েছিল যে তার ফুটবল সামাজিক দায়বদ্ধতা কমিটি একটি নতুন কাঠামোর অধীনে সম্মানটি পুনরায় চালু করার সুপারিশ করেছে। ফিফা প্রেসিডেন্ট জিয়ান্নি ইনফান্তিনো নোবেল শান্তি পুরস্কারের জন্য মার্কিন প্রেসিডেন্টের প্রকাশ্য প্রচারণার পর 2025 সালের ডিসেম্বরে ওয়াশিংটনে পুরুষদের বিশ্বকাপের ড্র-তে ট্রাম্পকে পুরস্কারটি উপহার দেন। ফিফা এক বিবৃতিতে বলেছে, \"ফিফা প্রশাসন (ফিফা) এমন একটি প্রস্তাব তৈরি করবে যেখানে স্পষ্ট যোগ্যতার মানদণ্ড রয়েছে যা ফুটবলে পুরস্কারের প্রভাব ফেলবে এবং সম্ভাব্য একাধিক পুরস্কারকে অন্তর্ভুক্ত করবে।\" সিদ্ধান্তটি ইনফ্যান্টিনোর জন্য একটি কঠিন বছরের শেষে আসে, যার সাথে ট্রাম্পের সম্পর্ক মার্কিন যুক্তরাষ্ট্র, কানাডা এবং মেক্সিকোতে এই বছরের বিশ্বকাপের আগে, সময়কালে এবং পরে তীব্র তদন্তের মধ্যে পড়েছিল। টুর্নামেন্টের সবচেয়ে বিতর্কিত পর্বগুলির একটিতে, ফিফা মার্কিন স্ট্রাইকার ফোলারিন বালোগুনের উপর আরোপিত একটি স্বয়ংক্রিয় লাল-কার্ড নিষেধাজ্ঞা স্থগিত করে যখন ট্রাম্প ব্যক্তিগতভাবে ইনফ্যান্টিনোকে মামলাটি পর্যালোচনা করার জন্য অনুরোধ করেছিলেন, খেলোয়াড়কে শেষ 16-এ বেলজিয়ামের মুখোমুখি হতে সাফ করে। ইনফ্যান্টিনো চূড়ান্ত সিদ্ধান্তের সাথে জড়িত থাকার বিষয়টি অস্বীকার করেছিল এবং ফেডারের পক্ষ থেকে ক্ষুব্ধ প্রশ্ন উত্থাপিত হয়েছিল। প্রতিযোগিতার অখণ্ডতা। জুলাই মাসে, মার্কিন প্রতিনিধি জেমি রাস্কিন, একজন মেরিল্যান্ড ডেমোক্র্যাট, ট্রাম্প প্রশাসনের সাথে ফিফার লেনদেনের বিষয়ে একটি তদন্ত শুরু করেছিলেন, শান্তি পুরস্কার, ট্রাম্প টাওয়ারে ফিফার অফিস স্পেস ইজারা এবং বিশ্বকাপের টিকিটিং অনুশীলন সহ বিভিন্ন বিষয়ে উত্তর চেয়েছিলেন৷ ফিফা ফরোয়ার্ড এন্টারপ্রাইজের পতনের পর ইনফ্যান্টিনো আরও চাপের সম্মুখীন হয়েছিল, একটি বহু বিলিয়ন ডলারের প্রকল্প যা বিশ্বকাপ এবং অন্যান্য ফিফা প্রতিযোগিতার বাণিজ্যিক অধিকারগুলি ব্যক্তিগত বিনিয়োগের জন্য উন্মুক্ত করে দেবে এবং বিশ্বব্যাপী ভক্ত ও ফেডারেশনগুলিকে ক্ষুব্ধ করেছে। প্রকল্পের সম্ভাব্য বিনিয়োগকারীদের মধ্যে রয়েছে থ্রাইভ ক্যাপিটাল, জোশুয়া কুশনার প্রতিষ্ঠিত বিনিয়োগ সংস্থা, যার ভাই জ্যারেড ট্রাম্পের জামাতা। অক্টোবরে, নরওয়েজিয়ান ফুটবল অ্যাসোসিয়েশন ফিফার নৈতিকতা এবং প্রশাসনিক সংস্থার কাছে শান্তি পুরস্কার, বালোগুন ব্যাপার এবং পরিত্যক্ত বিনিয়োগ প্রকল্পের বিষয়ে আনুষ্ঠানিক অভিযোগ দায়ের করে। রয়টার্স দ্বারা দেখা 12 ডিসেম্বর তারিখের একটি নথিতে, ফিফা চলমান কমিটির পর্যালোচনার উদ্ধৃতি দিয়ে শান্তি পুরস্কার তৈরির বিষয়ে আরও বিশদ প্রদান করতে অস্বীকার করেছে। এটি পরিত্যক্ত বিনিয়োগ প্রকল্পের একটি স্বাধীন তদন্তের আহ্বানও প্রত্যাখ্যান করেছে।",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T04:50:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T04:50:00Z",
+                "what": "FIFA is reworking its Peace Prize, a year after its inaugural award to US President Donald Trump drew widespread criticism and raised questions about the global football governing body's closeness to Trump. The FIFA Council was told on Wednesday that its Football Social Responsibility Committee had recommended relaunching the honour under a new framework. FIFA President Gianni Infantino presented the prize to Trump at the men's World Cup draw in Washington in December 2025, following months of public campaigning by the US president for the Nobel Peace Prize. \"The FIFA administration (will) develop a proposal featuring clear eligibility criteria that reward impact on football, and potentially encompassing more than one prize,\" FIFA said in a statement. The decision comes at the end of a difficult year for Infantino, whose relationship with Trump came under intense scrutiny before, during and after this year's World Cup in the United States, Canada and Mexico. In one of the tournament's most controversial episodes, FIFA suspended an automatic red-card ban imposed on US striker Folarin Balogun after Trump personally urged Infantino to review the case, clearing the player to face Belgium in the last 16. Infantino denied being involved in the final decision, which prompted an angry response from the Belgian federation and raised questions over the integrity of the competition. In July, US Representative Jamie Raskin, a Maryland Democrat, launched an inquiry into FIFA's dealings with the Trump administration, seeking answers on issues including the Peace Prize, FIFA's lease of office space in Trump Tower and its World Cup ticketing practices. Infantino faced further pressure following the collapse of FIFA Forward Enterprise, a multibillion-dollar project that would have opene"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "translated"
             }
           ]
         },
@@ -2681,6 +2747,31 @@
               "det": {
                 "upd": "2026-12-17T01:45:00Z",
                 "what": "Four Nepalese United Nations peacekeepers were killed and 12 others wounded when an Israeli artillery shell struck a United Nations Disengagement Observer Force (UNDOF) position near Mount Hermon in the Golan Heights buffer zone in southern Syria. The wounded peacekeepers were treated at the scene before being evacuated to Israeli hospitals. The strike hit UNDOF position 12A in the Mount Hermon area. The force monitors the Area of Separation established under the 1974 disengagement agreement between Israel and Syria. According to military sources cited by Israeli broadcaster Kan, an artillery battery near Mount Hermon intended to fire a single shell into an open area during a military exercise, but the shell fell short and struck the UN facility. The Israel Defence Forces (IDF) said it had \"inadvertently struck a UN facility\". \"The IDF regrets the unintended hit on the UN facility. The circumstances of the incident will be immediately and thoroughly investigated, and the necessary lessons will be drawn,\" the military said. UN Secretary-General António Guterres expressed \"profound sorrow\" over the deaths and offered \"deep condolences\" to the families of the peacekeepers and the people of Nepal. \"Israel has acknowledged that their fire struck this position and that it was unintended, and they have announced an investigation. We will share more details as we have them,\" Guterres said. Under-Secretary-General Jean-Pierre Lacroix confirmed the deaths of the four Nepalese personnel, describing it as a \"deeply saddening day\". Nepal's foreign ministry described the incident as a \"heinous attack\" and \"a grave violation of the principles of international law and the protection afforded to UN peacekeepers\". Nepal's mission to the United Nations said the peacekeepers had been \"serv"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "translated"
+            }
+          ]
+        },
+        {
+          "cat": "env",
+          "title_en": "Environment",
+          "title_bn": "পরিবেশ",
+          "items": [
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/analysis/historys-warning-how-not-save-democracy-1635551",
+              "en": "History&#039;s warning: How (not) to save a democracy",
+              "bn": "ইতিহাসের সতর্কবাণী: কিভাবে (না) গণতন্ত্রকে বাঁচানো যায়",
+              "d_en": "Eureka! The guardrails for Bangladesh's democracy have finally been discovered — at least according to a \"significant\" recent announcement by Home Minister Salahuddin Ahmed, who also chairs the special parliamentary body tasked with drafting proposals for constitutional amendments. On 8 December, on the occasion of International Human Rights Day, the home minister stated that \"legal measures and constitutional amendments will be introduced so that fascism, misrule, and autocracy can never again be established in the country, and the dream of a one-party state system can never become a reality.\" The parliamentary body started drafting proposals for changes in the constitution amid a row between the ruling and opposition parties over the modality of the amendments. A bill seeking to amend the constitution is likely to be placed in parliament in the new year session to begin on 4 January. But the big question is: Can the proposed guardrails protect Bangladesh's nascent democracy? In the past, many countries had made such efforts to safeguard democracy by banking on constitutional provisions, but those ended up as futile exercises. The experience of postcolonial Latin America offers glaring examples, as described in the authoritative book \"How Democracies Die: What History Reveals About Our Future\" — by Steven Levitsky and Daniel Ziblatt. \"Many of the region's newly independent republics modeled themselves directly on the United States, adopting US style presidentialism, bicameral legislatures, supreme courts and in some cases, electoral colleges and federal systems. Some wrote constitutions that were near-replicas of the US Constitution. Yet, almost all the region's embryonic republics plunged into civil war and dictatorship,\" they write. For example, they write, \"Argentina's 1853 constitution closely resembled ours [US]: Two-thirds of its text was taken directly from the US Constitution. But these constitutional arrangements did little to prevent fraudulent elections in the late 19th century, military coups in 1930 and 1943 and Peron's populist autocracy.\" History says in the 20th century, Argentina was directly ruled by military dictatorships for roughly 22 years across six separate regimes between 1930 and 1983. The Philippines is another glaring example. In their book, Levitsky and Ziblatt write that the Philippines' 1935 constitution has been described as a \"faithful copy of the US Constitution\". \"Drafted under US colonial tutelage and approved by the US Congress, the chapter 'provided a textbook example of liberal democracy', with separation of powers, a bill of rights, and a two-term limit in the presidency. But President Ferdinand Marcos, who was loath to step down when his second term ended, dispensed with rather easily after declaring martial law in 1972,\" the duo writes. Citing those examples, they say, \"If constitutional rules were enough, then figures such as Peron, Marcos or Brazil's Gutulio Vargas — all of whom took office under US style constitution that, on paper, contained an impressive array of checks and balances — would have been one or two term presidents rather than notorious autocrats.\"",
+              "d_bn": "ইউরেকা ! বাংলাদেশের গণতন্ত্রের জন্য রক্ষণাবেক্ষণ অবশেষে আবিষ্কৃত হয়েছে - অন্তত স্বরাষ্ট্রমন্ত্রী সালাহউদ্দিন আহমেদের একটি \"উল্লেখযোগ্য\" সাম্প্রতিক ঘোষণা অনুসারে, যিনি সাংবিধানিক সংশোধনীর প্রস্তাবের খসড়া তৈরির দায়িত্বপ্রাপ্ত বিশেষ সংসদীয় সংস্থারও সভাপতিত্ব করেন। 8 ডিসেম্বর, আন্তর্জাতিক মানবাধিকার দিবস উপলক্ষে, স্বরাষ্ট্রমন্ত্রী বলেছিলেন যে \"আইনি ব্যবস্থা এবং সাংবিধানিক সংশোধনী প্রবর্তন করা হবে যাতে ফ্যাসিবাদ, অপশাসন এবং স্বৈরাচার দেশে আর কখনও প্রতিষ্ঠিত হতে না পারে এবং একদলীয় রাষ্ট্রব্যবস্থার স্বপ্ন কখনই বাস্তবে পরিণত হতে না পারে।\" সংশোধনীর রূপরেখা নিয়ে ক্ষমতাসীন ও বিরোধী দলগুলোর মধ্যে দ্বন্দ্বের মধ্যে সংসদীয় সংস্থা সংবিধানে পরিবর্তনের প্রস্তাবের খসড়া তৈরি শুরু করে। আগামী ৪ জানুয়ারি শুরু হতে যাওয়া নতুন বছরের অধিবেশনে সংবিধান সংশোধনের একটি বিল সংসদে পেশ হতে পারে। কিন্তু বড় প্রশ্ন হল: প্রস্তাবিত গার্ডেল কি বাংলাদেশের নবজাতক গণতন্ত্রকে রক্ষা করতে পারে? অতীতে, অনেক দেশ সাংবিধানিক বিধানের উপর ভিত্তি করে গণতন্ত্রকে রক্ষা করার জন্য এই ধরনের প্রচেষ্টা করেছিল, কিন্তু সেগুলি নিরর্থক অনুশীলন হিসাবে শেষ হয়েছিল। স্টিভেন লেভিটস্কি এবং ড্যানিয়েল জিব্লাট-এর প্রামাণিক বই \"হাউ ডেমোক্রেসিস ডাই: হোয়াট হিস্ট্রি রিভিলস অ্যাবাউট আওয়ার ফিউচার\"-এ বর্ণিত উত্তর-ঔপনিবেশিক ল্যাটিন আমেরিকার অভিজ্ঞতা উজ্জ্বল উদাহরণ দেয়। \"অনেক অঞ্চলের সদ্য স্বাধীন প্রজাতন্ত্র নিজেদেরকে সরাসরি মার্কিন যুক্তরাষ্ট্রে মডেল করেছে, মার্কিন শৈলীর রাষ্ট্রপতিবাদ, দ্বিকক্ষ বিশিষ্ট আইনসভা, সুপ্রিম কোর্ট এবং কিছু ক্ষেত্রে, নির্বাচনী কলেজ এবং ফেডারেল ব্যবস্থা গ্রহণ করেছে। কেউ কেউ এমন সংবিধান রচনা করেছে যা মার্কিন সংবিধানের কাছাকাছি প্রতিলিপি ছিল। তবুও, প্রায় সমস্ত অঞ্চলের বেসামরিক প্রজাতন্ত্র এবং বেসামরিক প্রজাতন্ত্রগুলিকে অন্তর্ভুক্ত করেছে। একনায়কত্ব,\" তারা লেখে। উদাহরণ স্বরূপ, তারা লেখেন, \"আর্জেন্টিনার 1853 সালের সংবিধান আমাদের [ইউএস]-এর সাথে ঘনিষ্ঠভাবে সাদৃশ্যপূর্ণ: এর দুই-তৃতীয়াংশ টেক্সট সরাসরি মার্কিন সংবিধান থেকে নেওয়া হয়েছিল। কিন্তু এই সাংবিধানিক ব্যবস্থাগুলি 19 শতকের শেষের দিকে জালিয়াতিপূর্ণ নির্বাচন, 1930 এবং 1943 সালে সামরিক অভ্যুত্থান এবং পেরোনক্রেসি অভ্যুত্থান প্রতিরোধে তেমন কিছু করেনি।\" ইতিহাস বলে 20 শতকে, আর্জেন্টিনা 1930 থেকে 1983 সালের মধ্যে ছয়টি পৃথক শাসনে প্রায় 22 বছর ধরে সরাসরি সামরিক একনায়কত্ব দ্বারা শাসিত হয়েছিল। ফিলিপাইন আরেকটি উজ্জ্বল উদাহরণ। তাদের বইতে, লেভিটস্কি এবং জিব্লাট লিখেছেন যে ফিলিপাইনের 1935 সালের সংবিধানকে \"মার্কিন সংবিধানের বিশ্বস্ত অনুলিপি\" হিসাবে বর্ণনা করা হয়েছে। \"মার্কিন ঔপনিবেশিক তত্ত্বাবধানের অধীনে খসড়া তৈরি এবং মার্কিন কংগ্রেস দ্বারা অনুমোদিত, অধ্যায়টি 'উদার গণতন্ত্রের একটি পাঠ্যপুস্তকের উদাহরণ প্রদান করেছে', ক্ষমতা পৃথকীকরণ, অধিকারের একটি বিল এবং প্রেসিডেন্সিতে দুই মেয়াদের সীমা রয়েছে। কিন্তু রাষ্ট্রপতি ফার্দিনান্দ মার্কোস, যিনি তার দ্বিতীয় মেয়াদ শেষ হলে পদত্যাগ করতে ঘৃণা পোষণ করেন, \"এর পরে সহজে মার্কোস 1997-এর ঘোষণা দিয়ে ঘোষণা করেন। এই উদাহরণগুলি উদ্ধৃত করে, তারা বলে, \"যদি সাংবিধানিক নিয়ম যথেষ্ট হত, তাহলে পেরন, মার্কোস বা ব্রাজিলের গুটুলিও ভার্গাসের মতো ব্যক্তিত্বরা - যাদের প্রত্যেকেই মার্কিন শৈলীর সংবিধানের অধীনে অফিস গ্রহণ করেছিলেন যা কাগজে, চেক এবং ব্যালেন্সের একটি চিত্তাকর্ষক বিন্যাস রয়েছে - কুখ্যাত স্বৈরাচারীদের চেয়ে এক বা দুই মেয়াদে রাষ্ট্রপতি হতেন।\"",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T04:40:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T04:40:00Z",
+                "what": "Eureka! The guardrails for Bangladesh's democracy have finally been discovered — at least according to a \"significant\" recent announcement by Home Minister Salahuddin Ahmed, who also chairs the special parliamentary body tasked with drafting proposals for constitutional amendments. On 8 December, on the occasion of International Human Rights Day, the home minister stated that \"legal measures and constitutional amendments will be introduced so that fascism, misrule, and autocracy can never again be established in the country, and the dream of a one-party state system can never become a reality.\" The parliamentary body started drafting proposals for changes in the constitution amid a row between the ruling and opposition parties over the modality of the amendments. A bill seeking to amend the constitution is likely to be placed in parliament in the new year session to begin on 4 January. But the big question is: Can the proposed guardrails protect Bangladesh's nascent democracy? In the past, many countries had made such efforts to safeguard democracy by banking on constitutional provisions, but those ended up as futile exercises. The experience of postcolonial Latin America offers glaring examples, as described in the authoritative book \"How Democracies Die: What History Reveals About Our Future\" — by Steven Levitsky and Daniel Ziblatt. \"Many of the region's newly independent republics modeled themselves directly on the United States, adopting US style presidentialism, bicameral legislatures, supreme courts and in some cases, electoral colleges and federal systems. Some wrote constitutions that were near-replicas of the US Constitution. Yet, almost all the region's embryonic republics plunged into civil war and dictatorship,\" they write. For example, they write, \"Argentin"
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "translated"
@@ -37395,7 +37486,7 @@
     {
       "date": "2026-12",
       "source": "researched-archive",
-      "updatedAt": "2026-12-17T05:04:53Z",
+      "updatedAt": "2026-12-17T05:10:08Z",
       "title_en": "December 2026 — Monthly Affairs",
       "title_bn": "মাসিক কারেন্ট অ্যাফেয়ার্স — ডিসেম্বর ২০২৬",
       "top": [
@@ -50041,6 +50132,42 @@
               "language": "bn",
               "publishedAt": "2026-12-17T03:21:44Z",
               "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191074",
+              "en": "Original Bangla headline: চুয়াডাঙ্গায় আগুন পোহাতে গিয়ে প্রাণ গেল বৃদ্ধার",
+              "bn": "চুয়াডাঙ্গায় আগুন পোহাতে গিয়ে প্রাণ গেল বৃদ্ধার",
+              "d_en": "Original Bengali-source description: কনকনে ঠান্ডা ও হিমেল বাতাসে বিপর্যস্ত চুয়াডাঙ্গার জনজীবন। টানা দ্বিতীয় দিনের মতো জেলার ওপর দিয়ে বয়ে যাচ্ছে মৃদু শৈত্যপ্রবাহ। তীব্র শীতে আগুন পোহাতে গিয়ে দগ্ধ হয়ে এক বৃদ্ধার মৃত্যু হয়েছে...",
+              "d_bn": "কনকনে ঠান্ডা ও হিমেল বাতাসে বিপর্যস্ত চুয়াডাঙ্গার জনজীবন। টানা দ্বিতীয় দিনের মতো জেলার ওপর দিয়ে বয়ে যাচ্ছে মৃদু শৈত্যপ্রবাহ। তীব্র শীতে আগুন পোহাতে গিয়ে দগ্ধ হয়ে এক বৃদ্ধার মৃত্যু হয়েছে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T05:08:17Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/fun/bc1f0g6l3k",
+              "en": "Original Bangla headline: রিপলি’স বিলিভ ইট অর নট!",
+              "bn": "রিপলি’স বিলিভ ইট অর নট!",
+              "d_en": "Original Bengali-source description: রিপলি’স বিলিভ ইট অর নট!",
+              "d_bn": "রিপলি’স বিলিভ ইট অর নট!",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T04:55:22Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/photo/glimpse/mqb4j3v6i3",
+              "en": "Original Bangla headline: পাহাড়ের নির্মল শৈশব",
+              "bn": "পাহাড়ের নির্মল শৈশব",
+              "d_en": "Original Bengali-source description: পাহাড়ের নির্মল শৈশব",
+              "d_bn": "পাহাড়ের নির্মল শৈশব",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T04:53:24Z",
+              "date": "2026-12-17"
             }
           ]
         },
@@ -50745,6 +50872,24 @@
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "translated"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/analysis/historys-warning-how-not-save-democracy-1635551",
+              "en": "History&#039;s warning: How (not) to save a democracy",
+              "bn": "ইতিহাসের সতর্কবাণী: কিভাবে (না) গণতন্ত্রকে বাঁচানো যায়",
+              "d_en": "Eureka! The guardrails for Bangladesh's democracy have finally been discovered — at least according to a \"significant\" recent announcement by Home Minister Salahuddin Ahmed, who also chairs the special parliamentary body tasked with drafting proposals for constitutional amendments. On 8 December, on the occasion of International Human Rights Day, the home minister stated that \"legal measures and constitutional amendments will be introduced so that fascism, misrule, and autocracy can never again be established in the country, and the dream of a one-party state system can never become a reality.\" The parliamentary body started drafting proposals for changes in the constitution amid a row between the ruling and opposition parties over the modality of the amendments. A bill seeking to amend the constitution is likely to be placed in parliament in the new year session to begin on 4 January. But the big question is: Can the proposed guardrails protect Bangladesh's nascent democracy? In the past, many countries had made such efforts to safeguard democracy by banking on constitutional provisions, but those ended up as futile exercises. The experience of postcolonial Latin America offers glaring examples, as described in the authoritative book \"How Democracies Die: What History Reveals About Our Future\" — by Steven Levitsky and Daniel Ziblatt. \"Many of the region's newly independent republics modeled themselves directly on the United States, adopting US style presidentialism, bicameral legislatures, supreme courts and in some cases, electoral colleges and federal systems. Some wrote constitutions that were near-replicas of the US Constitution. Yet, almost all the region's embryonic republics plunged into civil war and dictatorship,\" they write. For example, they write, \"Argentina's 1853 constitution closely resembled ours [US]: Two-thirds of its text was taken directly from the US Constitution. But these constitutional arrangements did little to prevent fraudulent elections in the late 19th century, military coups in 1930 and 1943 and Peron's populist autocracy.\" History says in the 20th century, Argentina was directly ruled by military dictatorships for roughly 22 years across six separate regimes between 1930 and 1983. The Philippines is another glaring example. In their book, Levitsky and Ziblatt write that the Philippines' 1935 constitution has been described as a \"faithful copy of the US Constitution\". \"Drafted under US colonial tutelage and approved by the US Congress, the chapter 'provided a textbook example of liberal democracy', with separation of powers, a bill of rights, and a two-term limit in the presidency. But President Ferdinand Marcos, who was loath to step down when his second term ended, dispensed with rather easily after declaring martial law in 1972,\" the duo writes. Citing those examples, they say, \"If constitutional rules were enough, then figures such as Peron, Marcos or Brazil's Gutulio Vargas — all of whom took office under US style constitution that, on paper, contained an impressive array of checks and balances — would have been one or two term presidents rather than notorious autocrats.\"",
+              "d_bn": "ইউরেকা ! বাংলাদেশের গণতন্ত্রের জন্য রক্ষণাবেক্ষণ অবশেষে আবিষ্কৃত হয়েছে - অন্তত স্বরাষ্ট্রমন্ত্রী সালাহউদ্দিন আহমেদের একটি \"উল্লেখযোগ্য\" সাম্প্রতিক ঘোষণা অনুসারে, যিনি সাংবিধানিক সংশোধনীর প্রস্তাবের খসড়া তৈরির দায়িত্বপ্রাপ্ত বিশেষ সংসদীয় সংস্থারও সভাপতিত্ব করেন। 8 ডিসেম্বর, আন্তর্জাতিক মানবাধিকার দিবস উপলক্ষে, স্বরাষ্ট্রমন্ত্রী বলেছিলেন যে \"আইনি ব্যবস্থা এবং সাংবিধানিক সংশোধনী প্রবর্তন করা হবে যাতে ফ্যাসিবাদ, অপশাসন এবং স্বৈরাচার দেশে আর কখনও প্রতিষ্ঠিত হতে না পারে এবং একদলীয় রাষ্ট্রব্যবস্থার স্বপ্ন কখনই বাস্তবে পরিণত হতে না পারে।\" সংশোধনীর রূপরেখা নিয়ে ক্ষমতাসীন ও বিরোধী দলগুলোর মধ্যে দ্বন্দ্বের মধ্যে সংসদীয় সংস্থা সংবিধানে পরিবর্তনের প্রস্তাবের খসড়া তৈরি শুরু করে। আগামী ৪ জানুয়ারি শুরু হতে যাওয়া নতুন বছরের অধিবেশনে সংবিধান সংশোধনের একটি বিল সংসদে পেশ হতে পারে। কিন্তু বড় প্রশ্ন হল: প্রস্তাবিত গার্ডেল কি বাংলাদেশের নবজাতক গণতন্ত্রকে রক্ষা করতে পারে? অতীতে, অনেক দেশ সাংবিধানিক বিধানের উপর ভিত্তি করে গণতন্ত্রকে রক্ষা করার জন্য এই ধরনের প্রচেষ্টা করেছিল, কিন্তু সেগুলি নিরর্থক অনুশীলন হিসাবে শেষ হয়েছিল। স্টিভেন লেভিটস্কি এবং ড্যানিয়েল জিব্লাট-এর প্রামাণিক বই \"হাউ ডেমোক্রেসিস ডাই: হোয়াট হিস্ট্রি রিভিলস অ্যাবাউট আওয়ার ফিউচার\"-এ বর্ণিত উত্তর-ঔপনিবেশিক ল্যাটিন আমেরিকার অভিজ্ঞতা উজ্জ্বল উদাহরণ দেয়। \"অনেক অঞ্চলের সদ্য স্বাধীন প্রজাতন্ত্র নিজেদেরকে সরাসরি মার্কিন যুক্তরাষ্ট্রে মডেল করেছে, মার্কিন শৈলীর রাষ্ট্রপতিবাদ, দ্বিকক্ষ বিশিষ্ট আইনসভা, সুপ্রিম কোর্ট এবং কিছু ক্ষেত্রে, নির্বাচনী কলেজ এবং ফেডারেল ব্যবস্থা গ্রহণ করেছে। কেউ কেউ এমন সংবিধান রচনা করেছে যা মার্কিন সংবিধানের কাছাকাছি প্রতিলিপি ছিল। তবুও, প্রায় সমস্ত অঞ্চলের বেসামরিক প্রজাতন্ত্র এবং বেসামরিক প্রজাতন্ত্রগুলিকে অন্তর্ভুক্ত করেছে। একনায়কত্ব,\" তারা লেখে। উদাহরণ স্বরূপ, তারা লেখেন, \"আর্জেন্টিনার 1853 সালের সংবিধান আমাদের [ইউএস]-এর সাথে ঘনিষ্ঠভাবে সাদৃশ্যপূর্ণ: এর দুই-তৃতীয়াংশ টেক্সট সরাসরি মার্কিন সংবিধান থেকে নেওয়া হয়েছিল। কিন্তু এই সাংবিধানিক ব্যবস্থাগুলি 19 শতকের শেষের দিকে জালিয়াতিপূর্ণ নির্বাচন, 1930 এবং 1943 সালে সামরিক অভ্যুত্থান এবং পেরোনক্রেসি অভ্যুত্থান প্রতিরোধে তেমন কিছু করেনি।\" ইতিহাস বলে 20 শতকে, আর্জেন্টিনা 1930 থেকে 1983 সালের মধ্যে ছয়টি পৃথক শাসনে প্রায় 22 বছর ধরে সরাসরি সামরিক একনায়কত্ব দ্বারা শাসিত হয়েছিল। ফিলিপাইন আরেকটি উজ্জ্বল উদাহরণ। তাদের বইতে, লেভিটস্কি এবং জিব্লাট লিখেছেন যে ফিলিপাইনের 1935 সালের সংবিধানকে \"মার্কিন সংবিধানের বিশ্বস্ত অনুলিপি\" হিসাবে বর্ণনা করা হয়েছে। \"মার্কিন ঔপনিবেশিক তত্ত্বাবধানের অধীনে খসড়া তৈরি এবং মার্কিন কংগ্রেস দ্বারা অনুমোদিত, অধ্যায়টি 'উদার গণতন্ত্রের একটি পাঠ্যপুস্তকের উদাহরণ প্রদান করেছে', ক্ষমতা পৃথকীকরণ, অধিকারের একটি বিল এবং প্রেসিডেন্সিতে দুই মেয়াদের সীমা রয়েছে। কিন্তু রাষ্ট্রপতি ফার্দিনান্দ মার্কোস, যিনি তার দ্বিতীয় মেয়াদ শেষ হলে পদত্যাগ করতে ঘৃণা পোষণ করেন, \"এর পরে সহজে মার্কোস 1997-এর ঘোষণা দিয়ে ঘোষণা করেন। এই উদাহরণগুলি উদ্ধৃত করে, তারা বলে, \"যদি সাংবিধানিক নিয়ম যথেষ্ট হত, তাহলে পেরন, মার্কোস বা ব্রাজিলের গুটুলিও ভার্গাসের মতো ব্যক্তিত্বরা - যাদের প্রত্যেকেই মার্কিন শৈলীর সংবিধানের অধীনে অফিস গ্রহণ করেছিলেন যা কাগজে, চেক এবং ব্যালেন্সের একটি চিত্তাকর্ষক বিন্যাস রয়েছে - কুখ্যাত স্বৈরাচারীদের চেয়ে এক বা দুই মেয়াদে রাষ্ট্রপতি হতেন।\"",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T04:40:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T04:40:00Z",
+                "what": "Eureka! The guardrails for Bangladesh's democracy have finally been discovered — at least according to a \"significant\" recent announcement by Home Minister Salahuddin Ahmed, who also chairs the special parliamentary body tasked with drafting proposals for constitutional amendments. On 8 December, on the occasion of International Human Rights Day, the home minister stated that \"legal measures and constitutional amendments will be introduced so that fascism, misrule, and autocracy can never again be established in the country, and the dream of a one-party state system can never become a reality.\" The parliamentary body started drafting proposals for changes in the constitution amid a row between the ruling and opposition parties over the modality of the amendments. A bill seeking to amend the constitution is likely to be placed in parliament in the new year session to begin on 4 January. But the big question is: Can the proposed guardrails protect Bangladesh's nascent democracy? In the past, many countries had made such efforts to safeguard democracy by banking on constitutional provisions, but those ended up as futile exercises. The experience of postcolonial Latin America offers glaring examples, as described in the authoritative book \"How Democracies Die: What History Reveals About Our Future\" — by Steven Levitsky and Daniel Ziblatt. \"Many of the region's newly independent republics modeled themselves directly on the United States, adopting US style presidentialism, bicameral legislatures, supreme courts and in some cases, electoral colleges and federal systems. Some wrote constitutions that were near-replicas of the US Constitution. Yet, almost all the region's embryonic republics plunged into civil war and dictatorship,\" they write. For example, they write, \"Argentin"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "translated"
             }
           ]
         },
@@ -51268,6 +51413,36 @@
               "language": "bn",
               "publishedAt": "2026-12-17T02:43:57Z",
               "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/sports/cricket/1191073",
+              "en": "Original Bangla headline: মুনোজের জোড়া গোলে সেমিফাইনালে লিভারপুল",
+              "bn": "মুনোজের জোড়া গোলে সেমিফাইনালে লিভারপুল",
+              "d_en": "Original Bengali-source description: দলের একাধিক তারকা ফুটবলারকে বিশ্রামে রেখেও কারাবাও কাপের সেমিফাইনালে জায়গা করে নিয়েছে লিভারপুল। বুধবার বোর্নমাউথকে ৪-২ গোলে হারিয়েছে অলরেডরা। এ জয়ে সবচেয়ে বড় অবদান ভিক্টর মুনোজের। বদলি স্ট্রাইকার...",
+              "d_bn": "দলের একাধিক তারকা ফুটবলারকে বিশ্রামে রেখেও কারাবাও কাপের সেমিফাইনালে জায়গা করে নিয়েছে লিভারপুল। বুধবার বোর্নমাউথকে ৪-২ গোলে হারিয়েছে অলরেডরা। এ জয়ে সবচেয়ে বড় অবদান ভিক্টর মুনোজের। বদলি স্ট্রাইকার...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T05:07:58Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/world/fifas-peace-prize-be-revamped-after-trump-award-1635556",
+              "en": "FIFA&#039;s Peace Prize to be revamped after Trump award",
+              "bn": "ট্রাম্প পুরস্কারের পর ফিফার শান্তি পুরস্কার পুনর্গঠন করা হবে",
+              "d_en": "FIFA is reworking its Peace Prize, a year after its inaugural award to US President Donald Trump drew widespread criticism and raised questions about the global football governing body's closeness to Trump. The FIFA Council was told on Wednesday that its Football Social Responsibility Committee had recommended relaunching the honour under a new framework. FIFA President Gianni Infantino presented the prize to Trump at the men's World Cup draw in Washington in December 2025, following months of public campaigning by the US president for the Nobel Peace Prize. \"The FIFA administration (will) develop a proposal featuring clear eligibility criteria that reward impact on football, and potentially encompassing more than one prize,\" FIFA said in a statement. The decision comes at the end of a difficult year for Infantino, whose relationship with Trump came under intense scrutiny before, during and after this year's World Cup in the United States, Canada and Mexico. In one of the tournament's most controversial episodes, FIFA suspended an automatic red-card ban imposed on US striker Folarin Balogun after Trump personally urged Infantino to review the case, clearing the player to face Belgium in the last 16. Infantino denied being involved in the final decision, which prompted an angry response from the Belgian federation and raised questions over the integrity of the competition. In July, US Representative Jamie Raskin, a Maryland Democrat, launched an inquiry into FIFA's dealings with the Trump administration, seeking answers on issues including the Peace Prize, FIFA's lease of office space in Trump Tower and its World Cup ticketing practices. Infantino faced further pressure following the collapse of FIFA Forward Enterprise, a multibillion-dollar project that would have opened up the commercial rights to the World Cup and other FIFA competitions to private investment, and outraged fans and federations worldwide. The project's prospective investors included Thrive Capital, the investment firm founded by Joshua Kushner, whose brother Jared is Trump's son-in-law. In October, the Norwegian Football Association lodged formal complaints with FIFA's ethics and governance bodies over the Peace Prize, the Balogun affair and the abandoned investment project. In a document dated 12 December seen by Reuters, FIFA declined to provide further details about the creation of the Peace Prize, citing the ongoing committee review. It also rejected calls for an independent investigation into the abandoned investment project.",
+              "d_bn": "মার্কিন প্রেসিডেন্ট ডোনাল্ড ট্রাম্পের কাছে তার উদ্বোধনী পুরস্কারের এক বছর পর ফিফা তার শান্তি পুরস্কারটি পুনরায় কাজ করছে, ব্যাপক সমালোচনা এবং ট্রাম্পের সাথে বিশ্ব ফুটবলের নিয়ন্ত্রক সংস্থার ঘনিষ্ঠতা নিয়ে প্রশ্ন উত্থাপন করা হয়েছে। বুধবার ফিফা কাউন্সিলকে বলা হয়েছিল যে তার ফুটবল সামাজিক দায়বদ্ধতা কমিটি একটি নতুন কাঠামোর অধীনে সম্মানটি পুনরায় চালু করার সুপারিশ করেছে। ফিফা প্রেসিডেন্ট জিয়ান্নি ইনফান্তিনো নোবেল শান্তি পুরস্কারের জন্য মার্কিন প্রেসিডেন্টের প্রকাশ্য প্রচারণার পর 2025 সালের ডিসেম্বরে ওয়াশিংটনে পুরুষদের বিশ্বকাপের ড্র-তে ট্রাম্পকে পুরস্কারটি উপহার দেন। ফিফা এক বিবৃতিতে বলেছে, \"ফিফা প্রশাসন (ফিফা) এমন একটি প্রস্তাব তৈরি করবে যেখানে স্পষ্ট যোগ্যতার মানদণ্ড রয়েছে যা ফুটবলে পুরস্কারের প্রভাব ফেলবে এবং সম্ভাব্য একাধিক পুরস্কারকে অন্তর্ভুক্ত করবে।\" সিদ্ধান্তটি ইনফ্যান্টিনোর জন্য একটি কঠিন বছরের শেষে আসে, যার সাথে ট্রাম্পের সম্পর্ক মার্কিন যুক্তরাষ্ট্র, কানাডা এবং মেক্সিকোতে এই বছরের বিশ্বকাপের আগে, সময়কালে এবং পরে তীব্র তদন্তের মধ্যে পড়েছিল। টুর্নামেন্টের সবচেয়ে বিতর্কিত পর্বগুলির একটিতে, ফিফা মার্কিন স্ট্রাইকার ফোলারিন বালোগুনের উপর আরোপিত একটি স্বয়ংক্রিয় লাল-কার্ড নিষেধাজ্ঞা স্থগিত করে যখন ট্রাম্প ব্যক্তিগতভাবে ইনফ্যান্টিনোকে মামলাটি পর্যালোচনা করার জন্য অনুরোধ করেছিলেন, খেলোয়াড়কে শেষ 16-এ বেলজিয়ামের মুখোমুখি হতে সাফ করে। ইনফ্যান্টিনো চূড়ান্ত সিদ্ধান্তের সাথে জড়িত থাকার বিষয়টি অস্বীকার করেছিল এবং ফেডারের পক্ষ থেকে ক্ষুব্ধ প্রশ্ন উত্থাপিত হয়েছিল। প্রতিযোগিতার অখণ্ডতা। জুলাই মাসে, মার্কিন প্রতিনিধি জেমি রাস্কিন, একজন মেরিল্যান্ড ডেমোক্র্যাট, ট্রাম্প প্রশাসনের সাথে ফিফার লেনদেনের বিষয়ে একটি তদন্ত শুরু করেছিলেন, শান্তি পুরস্কার, ট্রাম্প টাওয়ারে ফিফার অফিস স্পেস ইজারা এবং বিশ্বকাপের টিকিটিং অনুশীলন সহ বিভিন্ন বিষয়ে উত্তর চেয়েছিলেন৷ ফিফা ফরোয়ার্ড এন্টারপ্রাইজের পতনের পর ইনফ্যান্টিনো আরও চাপের সম্মুখীন হয়েছিল, একটি বহু বিলিয়ন ডলারের প্রকল্প যা বিশ্বকাপ এবং অন্যান্য ফিফা প্রতিযোগিতার বাণিজ্যিক অধিকারগুলি ব্যক্তিগত বিনিয়োগের জন্য উন্মুক্ত করে দেবে এবং বিশ্বব্যাপী ভক্ত ও ফেডারেশনগুলিকে ক্ষুব্ধ করেছে। প্রকল্পের সম্ভাব্য বিনিয়োগকারীদের মধ্যে রয়েছে থ্রাইভ ক্যাপিটাল, জোশুয়া কুশনার প্রতিষ্ঠিত বিনিয়োগ সংস্থা, যার ভাই জ্যারেড ট্রাম্পের জামাতা। অক্টোবরে, নরওয়েজিয়ান ফুটবল অ্যাসোসিয়েশন ফিফার নৈতিকতা এবং প্রশাসনিক সংস্থার কাছে শান্তি পুরস্কার, বালোগুন ব্যাপার এবং পরিত্যক্ত বিনিয়োগ প্রকল্পের বিষয়ে আনুষ্ঠানিক অভিযোগ দায়ের করে। রয়টার্স দ্বারা দেখা 12 ডিসেম্বর তারিখের একটি নথিতে, ফিফা চলমান কমিটির পর্যালোচনার উদ্ধৃতি দিয়ে শান্তি পুরস্কার তৈরির বিষয়ে আরও বিশদ প্রদান করতে অস্বীকার করেছে। এটি পরিত্যক্ত বিনিয়োগ প্রকল্পের একটি স্বাধীন তদন্তের আহ্বানও প্রত্যাখ্যান করেছে।",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T04:50:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T04:50:00Z",
+                "what": "FIFA is reworking its Peace Prize, a year after its inaugural award to US President Donald Trump drew widespread criticism and raised questions about the global football governing body's closeness to Trump. The FIFA Council was told on Wednesday that its Football Social Responsibility Committee had recommended relaunching the honour under a new framework. FIFA President Gianni Infantino presented the prize to Trump at the men's World Cup draw in Washington in December 2025, following months of public campaigning by the US president for the Nobel Peace Prize. \"The FIFA administration (will) develop a proposal featuring clear eligibility criteria that reward impact on football, and potentially encompassing more than one prize,\" FIFA said in a statement. The decision comes at the end of a difficult year for Infantino, whose relationship with Trump came under intense scrutiny before, during and after this year's World Cup in the United States, Canada and Mexico. In one of the tournament's most controversial episodes, FIFA suspended an automatic red-card ban imposed on US striker Folarin Balogun after Trump personally urged Infantino to review the case, clearing the player to face Belgium in the last 16. Infantino denied being involved in the final decision, which prompted an angry response from the Belgian federation and raised questions over the integrity of the competition. In July, US Representative Jamie Raskin, a Maryland Democrat, launched an inquiry into FIFA's dealings with the Trump administration, seeking answers on issues including the Peace Prize, FIFA's lease of office space in Trump Tower and its World Cup ticketing practices. Infantino faced further pressure following the collapse of FIFA Forward Enterprise, a multibillion-dollar project that would have opene"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "translated"
             }
           ]
         },
@@ -67929,7 +68104,7 @@
     {
       "date": "2026",
       "source": "researched-archive",
-      "updatedAt": "2026-12-17T05:04:53Z",
+      "updatedAt": "2026-12-17T05:10:08Z",
       "title_en": "Yearly Current Affairs — 2026",
       "title_bn": "বার্ষিক কারেন্ট অ্যাফেয়ার্স — ২০২৬",
       "top": [
@@ -81023,6 +81198,42 @@
               "language": "bn",
               "publishedAt": "2026-12-17T03:21:44Z",
               "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191074",
+              "en": "Original Bangla headline: চুয়াডাঙ্গায় আগুন পোহাতে গিয়ে প্রাণ গেল বৃদ্ধার",
+              "bn": "চুয়াডাঙ্গায় আগুন পোহাতে গিয়ে প্রাণ গেল বৃদ্ধার",
+              "d_en": "Original Bengali-source description: কনকনে ঠান্ডা ও হিমেল বাতাসে বিপর্যস্ত চুয়াডাঙ্গার জনজীবন। টানা দ্বিতীয় দিনের মতো জেলার ওপর দিয়ে বয়ে যাচ্ছে মৃদু শৈত্যপ্রবাহ। তীব্র শীতে আগুন পোহাতে গিয়ে দগ্ধ হয়ে এক বৃদ্ধার মৃত্যু হয়েছে...",
+              "d_bn": "কনকনে ঠান্ডা ও হিমেল বাতাসে বিপর্যস্ত চুয়াডাঙ্গার জনজীবন। টানা দ্বিতীয় দিনের মতো জেলার ওপর দিয়ে বয়ে যাচ্ছে মৃদু শৈত্যপ্রবাহ। তীব্র শীতে আগুন পোহাতে গিয়ে দগ্ধ হয়ে এক বৃদ্ধার মৃত্যু হয়েছে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T05:08:17Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/fun/bc1f0g6l3k",
+              "en": "Original Bangla headline: রিপলি’স বিলিভ ইট অর নট!",
+              "bn": "রিপলি’স বিলিভ ইট অর নট!",
+              "d_en": "Original Bengali-source description: রিপলি’স বিলিভ ইট অর নট!",
+              "d_bn": "রিপলি’স বিলিভ ইট অর নট!",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T04:55:22Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/photo/glimpse/mqb4j3v6i3",
+              "en": "Original Bangla headline: পাহাড়ের নির্মল শৈশব",
+              "bn": "পাহাড়ের নির্মল শৈশব",
+              "d_en": "Original Bengali-source description: পাহাড়ের নির্মল শৈশব",
+              "d_bn": "পাহাড়ের নির্মল শৈশব",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T04:53:24Z",
+              "date": "2026-12-17"
             }
           ]
         },
@@ -81751,6 +81962,24 @@
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "translated"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/analysis/historys-warning-how-not-save-democracy-1635551",
+              "en": "History&#039;s warning: How (not) to save a democracy",
+              "bn": "ইতিহাসের সতর্কবাণী: কিভাবে (না) গণতন্ত্রকে বাঁচানো যায়",
+              "d_en": "Eureka! The guardrails for Bangladesh's democracy have finally been discovered — at least according to a \"significant\" recent announcement by Home Minister Salahuddin Ahmed, who also chairs the special parliamentary body tasked with drafting proposals for constitutional amendments. On 8 December, on the occasion of International Human Rights Day, the home minister stated that \"legal measures and constitutional amendments will be introduced so that fascism, misrule, and autocracy can never again be established in the country, and the dream of a one-party state system can never become a reality.\" The parliamentary body started drafting proposals for changes in the constitution amid a row between the ruling and opposition parties over the modality of the amendments. A bill seeking to amend the constitution is likely to be placed in parliament in the new year session to begin on 4 January. But the big question is: Can the proposed guardrails protect Bangladesh's nascent democracy? In the past, many countries had made such efforts to safeguard democracy by banking on constitutional provisions, but those ended up as futile exercises. The experience of postcolonial Latin America offers glaring examples, as described in the authoritative book \"How Democracies Die: What History Reveals About Our Future\" — by Steven Levitsky and Daniel Ziblatt. \"Many of the region's newly independent republics modeled themselves directly on the United States, adopting US style presidentialism, bicameral legislatures, supreme courts and in some cases, electoral colleges and federal systems. Some wrote constitutions that were near-replicas of the US Constitution. Yet, almost all the region's embryonic republics plunged into civil war and dictatorship,\" they write. For example, they write, \"Argentina's 1853 constitution closely resembled ours [US]: Two-thirds of its text was taken directly from the US Constitution. But these constitutional arrangements did little to prevent fraudulent elections in the late 19th century, military coups in 1930 and 1943 and Peron's populist autocracy.\" History says in the 20th century, Argentina was directly ruled by military dictatorships for roughly 22 years across six separate regimes between 1930 and 1983. The Philippines is another glaring example. In their book, Levitsky and Ziblatt write that the Philippines' 1935 constitution has been described as a \"faithful copy of the US Constitution\". \"Drafted under US colonial tutelage and approved by the US Congress, the chapter 'provided a textbook example of liberal democracy', with separation of powers, a bill of rights, and a two-term limit in the presidency. But President Ferdinand Marcos, who was loath to step down when his second term ended, dispensed with rather easily after declaring martial law in 1972,\" the duo writes. Citing those examples, they say, \"If constitutional rules were enough, then figures such as Peron, Marcos or Brazil's Gutulio Vargas — all of whom took office under US style constitution that, on paper, contained an impressive array of checks and balances — would have been one or two term presidents rather than notorious autocrats.\"",
+              "d_bn": "ইউরেকা ! বাংলাদেশের গণতন্ত্রের জন্য রক্ষণাবেক্ষণ অবশেষে আবিষ্কৃত হয়েছে - অন্তত স্বরাষ্ট্রমন্ত্রী সালাহউদ্দিন আহমেদের একটি \"উল্লেখযোগ্য\" সাম্প্রতিক ঘোষণা অনুসারে, যিনি সাংবিধানিক সংশোধনীর প্রস্তাবের খসড়া তৈরির দায়িত্বপ্রাপ্ত বিশেষ সংসদীয় সংস্থারও সভাপতিত্ব করেন। 8 ডিসেম্বর, আন্তর্জাতিক মানবাধিকার দিবস উপলক্ষে, স্বরাষ্ট্রমন্ত্রী বলেছিলেন যে \"আইনি ব্যবস্থা এবং সাংবিধানিক সংশোধনী প্রবর্তন করা হবে যাতে ফ্যাসিবাদ, অপশাসন এবং স্বৈরাচার দেশে আর কখনও প্রতিষ্ঠিত হতে না পারে এবং একদলীয় রাষ্ট্রব্যবস্থার স্বপ্ন কখনই বাস্তবে পরিণত হতে না পারে।\" সংশোধনীর রূপরেখা নিয়ে ক্ষমতাসীন ও বিরোধী দলগুলোর মধ্যে দ্বন্দ্বের মধ্যে সংসদীয় সংস্থা সংবিধানে পরিবর্তনের প্রস্তাবের খসড়া তৈরি শুরু করে। আগামী ৪ জানুয়ারি শুরু হতে যাওয়া নতুন বছরের অধিবেশনে সংবিধান সংশোধনের একটি বিল সংসদে পেশ হতে পারে। কিন্তু বড় প্রশ্ন হল: প্রস্তাবিত গার্ডেল কি বাংলাদেশের নবজাতক গণতন্ত্রকে রক্ষা করতে পারে? অতীতে, অনেক দেশ সাংবিধানিক বিধানের উপর ভিত্তি করে গণতন্ত্রকে রক্ষা করার জন্য এই ধরনের প্রচেষ্টা করেছিল, কিন্তু সেগুলি নিরর্থক অনুশীলন হিসাবে শেষ হয়েছিল। স্টিভেন লেভিটস্কি এবং ড্যানিয়েল জিব্লাট-এর প্রামাণিক বই \"হাউ ডেমোক্রেসিস ডাই: হোয়াট হিস্ট্রি রিভিলস অ্যাবাউট আওয়ার ফিউচার\"-এ বর্ণিত উত্তর-ঔপনিবেশিক ল্যাটিন আমেরিকার অভিজ্ঞতা উজ্জ্বল উদাহরণ দেয়। \"অনেক অঞ্চলের সদ্য স্বাধীন প্রজাতন্ত্র নিজেদেরকে সরাসরি মার্কিন যুক্তরাষ্ট্রে মডেল করেছে, মার্কিন শৈলীর রাষ্ট্রপতিবাদ, দ্বিকক্ষ বিশিষ্ট আইনসভা, সুপ্রিম কোর্ট এবং কিছু ক্ষেত্রে, নির্বাচনী কলেজ এবং ফেডারেল ব্যবস্থা গ্রহণ করেছে। কেউ কেউ এমন সংবিধান রচনা করেছে যা মার্কিন সংবিধানের কাছাকাছি প্রতিলিপি ছিল। তবুও, প্রায় সমস্ত অঞ্চলের বেসামরিক প্রজাতন্ত্র এবং বেসামরিক প্রজাতন্ত্রগুলিকে অন্তর্ভুক্ত করেছে। একনায়কত্ব,\" তারা লেখে। উদাহরণ স্বরূপ, তারা লেখেন, \"আর্জেন্টিনার 1853 সালের সংবিধান আমাদের [ইউএস]-এর সাথে ঘনিষ্ঠভাবে সাদৃশ্যপূর্ণ: এর দুই-তৃতীয়াংশ টেক্সট সরাসরি মার্কিন সংবিধান থেকে নেওয়া হয়েছিল। কিন্তু এই সাংবিধানিক ব্যবস্থাগুলি 19 শতকের শেষের দিকে জালিয়াতিপূর্ণ নির্বাচন, 1930 এবং 1943 সালে সামরিক অভ্যুত্থান এবং পেরোনক্রেসি অভ্যুত্থান প্রতিরোধে তেমন কিছু করেনি।\" ইতিহাস বলে 20 শতকে, আর্জেন্টিনা 1930 থেকে 1983 সালের মধ্যে ছয়টি পৃথক শাসনে প্রায় 22 বছর ধরে সরাসরি সামরিক একনায়কত্ব দ্বারা শাসিত হয়েছিল। ফিলিপাইন আরেকটি উজ্জ্বল উদাহরণ। তাদের বইতে, লেভিটস্কি এবং জিব্লাট লিখেছেন যে ফিলিপাইনের 1935 সালের সংবিধানকে \"মার্কিন সংবিধানের বিশ্বস্ত অনুলিপি\" হিসাবে বর্ণনা করা হয়েছে। \"মার্কিন ঔপনিবেশিক তত্ত্বাবধানের অধীনে খসড়া তৈরি এবং মার্কিন কংগ্রেস দ্বারা অনুমোদিত, অধ্যায়টি 'উদার গণতন্ত্রের একটি পাঠ্যপুস্তকের উদাহরণ প্রদান করেছে', ক্ষমতা পৃথকীকরণ, অধিকারের একটি বিল এবং প্রেসিডেন্সিতে দুই মেয়াদের সীমা রয়েছে। কিন্তু রাষ্ট্রপতি ফার্দিনান্দ মার্কোস, যিনি তার দ্বিতীয় মেয়াদ শেষ হলে পদত্যাগ করতে ঘৃণা পোষণ করেন, \"এর পরে সহজে মার্কোস 1997-এর ঘোষণা দিয়ে ঘোষণা করেন। এই উদাহরণগুলি উদ্ধৃত করে, তারা বলে, \"যদি সাংবিধানিক নিয়ম যথেষ্ট হত, তাহলে পেরন, মার্কোস বা ব্রাজিলের গুটুলিও ভার্গাসের মতো ব্যক্তিত্বরা - যাদের প্রত্যেকেই মার্কিন শৈলীর সংবিধানের অধীনে অফিস গ্রহণ করেছিলেন যা কাগজে, চেক এবং ব্যালেন্সের একটি চিত্তাকর্ষক বিন্যাস রয়েছে - কুখ্যাত স্বৈরাচারীদের চেয়ে এক বা দুই মেয়াদে রাষ্ট্রপতি হতেন।\"",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T04:40:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T04:40:00Z",
+                "what": "Eureka! The guardrails for Bangladesh's democracy have finally been discovered — at least according to a \"significant\" recent announcement by Home Minister Salahuddin Ahmed, who also chairs the special parliamentary body tasked with drafting proposals for constitutional amendments. On 8 December, on the occasion of International Human Rights Day, the home minister stated that \"legal measures and constitutional amendments will be introduced so that fascism, misrule, and autocracy can never again be established in the country, and the dream of a one-party state system can never become a reality.\" The parliamentary body started drafting proposals for changes in the constitution amid a row between the ruling and opposition parties over the modality of the amendments. A bill seeking to amend the constitution is likely to be placed in parliament in the new year session to begin on 4 January. But the big question is: Can the proposed guardrails protect Bangladesh's nascent democracy? In the past, many countries had made such efforts to safeguard democracy by banking on constitutional provisions, but those ended up as futile exercises. The experience of postcolonial Latin America offers glaring examples, as described in the authoritative book \"How Democracies Die: What History Reveals About Our Future\" — by Steven Levitsky and Daniel Ziblatt. \"Many of the region's newly independent republics modeled themselves directly on the United States, adopting US style presidentialism, bicameral legislatures, supreme courts and in some cases, electoral colleges and federal systems. Some wrote constitutions that were near-replicas of the US Constitution. Yet, almost all the region's embryonic republics plunged into civil war and dictatorship,\" they write. For example, they write, \"Argentin"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "translated"
             }
           ]
         },
@@ -82274,6 +82503,36 @@
               "language": "bn",
               "publishedAt": "2026-12-17T02:43:57Z",
               "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/sports/cricket/1191073",
+              "en": "Original Bangla headline: মুনোজের জোড়া গোলে সেমিফাইনালে লিভারপুল",
+              "bn": "মুনোজের জোড়া গোলে সেমিফাইনালে লিভারপুল",
+              "d_en": "Original Bengali-source description: দলের একাধিক তারকা ফুটবলারকে বিশ্রামে রেখেও কারাবাও কাপের সেমিফাইনালে জায়গা করে নিয়েছে লিভারপুল। বুধবার বোর্নমাউথকে ৪-২ গোলে হারিয়েছে অলরেডরা। এ জয়ে সবচেয়ে বড় অবদান ভিক্টর মুনোজের। বদলি স্ট্রাইকার...",
+              "d_bn": "দলের একাধিক তারকা ফুটবলারকে বিশ্রামে রেখেও কারাবাও কাপের সেমিফাইনালে জায়গা করে নিয়েছে লিভারপুল। বুধবার বোর্নমাউথকে ৪-২ গোলে হারিয়েছে অলরেডরা। এ জয়ে সবচেয়ে বড় অবদান ভিক্টর মুনোজের। বদলি স্ট্রাইকার...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T05:07:58Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/world/fifas-peace-prize-be-revamped-after-trump-award-1635556",
+              "en": "FIFA&#039;s Peace Prize to be revamped after Trump award",
+              "bn": "ট্রাম্প পুরস্কারের পর ফিফার শান্তি পুরস্কার পুনর্গঠন করা হবে",
+              "d_en": "FIFA is reworking its Peace Prize, a year after its inaugural award to US President Donald Trump drew widespread criticism and raised questions about the global football governing body's closeness to Trump. The FIFA Council was told on Wednesday that its Football Social Responsibility Committee had recommended relaunching the honour under a new framework. FIFA President Gianni Infantino presented the prize to Trump at the men's World Cup draw in Washington in December 2025, following months of public campaigning by the US president for the Nobel Peace Prize. \"The FIFA administration (will) develop a proposal featuring clear eligibility criteria that reward impact on football, and potentially encompassing more than one prize,\" FIFA said in a statement. The decision comes at the end of a difficult year for Infantino, whose relationship with Trump came under intense scrutiny before, during and after this year's World Cup in the United States, Canada and Mexico. In one of the tournament's most controversial episodes, FIFA suspended an automatic red-card ban imposed on US striker Folarin Balogun after Trump personally urged Infantino to review the case, clearing the player to face Belgium in the last 16. Infantino denied being involved in the final decision, which prompted an angry response from the Belgian federation and raised questions over the integrity of the competition. In July, US Representative Jamie Raskin, a Maryland Democrat, launched an inquiry into FIFA's dealings with the Trump administration, seeking answers on issues including the Peace Prize, FIFA's lease of office space in Trump Tower and its World Cup ticketing practices. Infantino faced further pressure following the collapse of FIFA Forward Enterprise, a multibillion-dollar project that would have opened up the commercial rights to the World Cup and other FIFA competitions to private investment, and outraged fans and federations worldwide. The project's prospective investors included Thrive Capital, the investment firm founded by Joshua Kushner, whose brother Jared is Trump's son-in-law. In October, the Norwegian Football Association lodged formal complaints with FIFA's ethics and governance bodies over the Peace Prize, the Balogun affair and the abandoned investment project. In a document dated 12 December seen by Reuters, FIFA declined to provide further details about the creation of the Peace Prize, citing the ongoing committee review. It also rejected calls for an independent investigation into the abandoned investment project.",
+              "d_bn": "মার্কিন প্রেসিডেন্ট ডোনাল্ড ট্রাম্পের কাছে তার উদ্বোধনী পুরস্কারের এক বছর পর ফিফা তার শান্তি পুরস্কারটি পুনরায় কাজ করছে, ব্যাপক সমালোচনা এবং ট্রাম্পের সাথে বিশ্ব ফুটবলের নিয়ন্ত্রক সংস্থার ঘনিষ্ঠতা নিয়ে প্রশ্ন উত্থাপন করা হয়েছে। বুধবার ফিফা কাউন্সিলকে বলা হয়েছিল যে তার ফুটবল সামাজিক দায়বদ্ধতা কমিটি একটি নতুন কাঠামোর অধীনে সম্মানটি পুনরায় চালু করার সুপারিশ করেছে। ফিফা প্রেসিডেন্ট জিয়ান্নি ইনফান্তিনো নোবেল শান্তি পুরস্কারের জন্য মার্কিন প্রেসিডেন্টের প্রকাশ্য প্রচারণার পর 2025 সালের ডিসেম্বরে ওয়াশিংটনে পুরুষদের বিশ্বকাপের ড্র-তে ট্রাম্পকে পুরস্কারটি উপহার দেন। ফিফা এক বিবৃতিতে বলেছে, \"ফিফা প্রশাসন (ফিফা) এমন একটি প্রস্তাব তৈরি করবে যেখানে স্পষ্ট যোগ্যতার মানদণ্ড রয়েছে যা ফুটবলে পুরস্কারের প্রভাব ফেলবে এবং সম্ভাব্য একাধিক পুরস্কারকে অন্তর্ভুক্ত করবে।\" সিদ্ধান্তটি ইনফ্যান্টিনোর জন্য একটি কঠিন বছরের শেষে আসে, যার সাথে ট্রাম্পের সম্পর্ক মার্কিন যুক্তরাষ্ট্র, কানাডা এবং মেক্সিকোতে এই বছরের বিশ্বকাপের আগে, সময়কালে এবং পরে তীব্র তদন্তের মধ্যে পড়েছিল। টুর্নামেন্টের সবচেয়ে বিতর্কিত পর্বগুলির একটিতে, ফিফা মার্কিন স্ট্রাইকার ফোলারিন বালোগুনের উপর আরোপিত একটি স্বয়ংক্রিয় লাল-কার্ড নিষেধাজ্ঞা স্থগিত করে যখন ট্রাম্প ব্যক্তিগতভাবে ইনফ্যান্টিনোকে মামলাটি পর্যালোচনা করার জন্য অনুরোধ করেছিলেন, খেলোয়াড়কে শেষ 16-এ বেলজিয়ামের মুখোমুখি হতে সাফ করে। ইনফ্যান্টিনো চূড়ান্ত সিদ্ধান্তের সাথে জড়িত থাকার বিষয়টি অস্বীকার করেছিল এবং ফেডারের পক্ষ থেকে ক্ষুব্ধ প্রশ্ন উত্থাপিত হয়েছিল। প্রতিযোগিতার অখণ্ডতা। জুলাই মাসে, মার্কিন প্রতিনিধি জেমি রাস্কিন, একজন মেরিল্যান্ড ডেমোক্র্যাট, ট্রাম্প প্রশাসনের সাথে ফিফার লেনদেনের বিষয়ে একটি তদন্ত শুরু করেছিলেন, শান্তি পুরস্কার, ট্রাম্প টাওয়ারে ফিফার অফিস স্পেস ইজারা এবং বিশ্বকাপের টিকিটিং অনুশীলন সহ বিভিন্ন বিষয়ে উত্তর চেয়েছিলেন৷ ফিফা ফরোয়ার্ড এন্টারপ্রাইজের পতনের পর ইনফ্যান্টিনো আরও চাপের সম্মুখীন হয়েছিল, একটি বহু বিলিয়ন ডলারের প্রকল্প যা বিশ্বকাপ এবং অন্যান্য ফিফা প্রতিযোগিতার বাণিজ্যিক অধিকারগুলি ব্যক্তিগত বিনিয়োগের জন্য উন্মুক্ত করে দেবে এবং বিশ্বব্যাপী ভক্ত ও ফেডারেশনগুলিকে ক্ষুব্ধ করেছে। প্রকল্পের সম্ভাব্য বিনিয়োগকারীদের মধ্যে রয়েছে থ্রাইভ ক্যাপিটাল, জোশুয়া কুশনার প্রতিষ্ঠিত বিনিয়োগ সংস্থা, যার ভাই জ্যারেড ট্রাম্পের জামাতা। অক্টোবরে, নরওয়েজিয়ান ফুটবল অ্যাসোসিয়েশন ফিফার নৈতিকতা এবং প্রশাসনিক সংস্থার কাছে শান্তি পুরস্কার, বালোগুন ব্যাপার এবং পরিত্যক্ত বিনিয়োগ প্রকল্পের বিষয়ে আনুষ্ঠানিক অভিযোগ দায়ের করে। রয়টার্স দ্বারা দেখা 12 ডিসেম্বর তারিখের একটি নথিতে, ফিফা চলমান কমিটির পর্যালোচনার উদ্ধৃতি দিয়ে শান্তি পুরস্কার তৈরির বিষয়ে আরও বিশদ প্রদান করতে অস্বীকার করেছে। এটি পরিত্যক্ত বিনিয়োগ প্রকল্পের একটি স্বাধীন তদন্তের আহ্বানও প্রত্যাখ্যান করেছে।",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T04:50:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T04:50:00Z",
+                "what": "FIFA is reworking its Peace Prize, a year after its inaugural award to US President Donald Trump drew widespread criticism and raised questions about the global football governing body's closeness to Trump. The FIFA Council was told on Wednesday that its Football Social Responsibility Committee had recommended relaunching the honour under a new framework. FIFA President Gianni Infantino presented the prize to Trump at the men's World Cup draw in Washington in December 2025, following months of public campaigning by the US president for the Nobel Peace Prize. \"The FIFA administration (will) develop a proposal featuring clear eligibility criteria that reward impact on football, and potentially encompassing more than one prize,\" FIFA said in a statement. The decision comes at the end of a difficult year for Infantino, whose relationship with Trump came under intense scrutiny before, during and after this year's World Cup in the United States, Canada and Mexico. In one of the tournament's most controversial episodes, FIFA suspended an automatic red-card ban imposed on US striker Folarin Balogun after Trump personally urged Infantino to review the case, clearing the player to face Belgium in the last 16. Infantino denied being involved in the final decision, which prompted an angry response from the Belgian federation and raised questions over the integrity of the competition. In July, US Representative Jamie Raskin, a Maryland Democrat, launched an inquiry into FIFA's dealings with the Trump administration, seeking answers on issues including the Peace Prize, FIFA's lease of office space in Trump Tower and its World Cup ticketing practices. Infantino faced further pressure following the collapse of FIFA Forward Enterprise, a multibillion-dollar project that would have opene"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "translated"
             }
           ]
         },
@@ -99662,7 +99921,7 @@
   "digest": [
     {
       "date": "2026-12-17",
-      "updatedAt": "2026-12-17T05:04:53Z",
+      "updatedAt": "2026-12-17T05:10:08Z",
       "topics": [
         {
           "cat": "intl",
@@ -101774,6 +102033,72 @@
           "url": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o?at_medium=RSS&at_campaign=rss",
           "date": "2026-12-17",
           "publishedAt": "2026-12-17T02:00:49Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: চুয়াডাঙ্গায় আগুন পোহাতে গিয়ে প্রাণ গেল বৃদ্ধার",
+          "title_bn": "চুয়াডাঙ্গায় আগুন পোহাতে গিয়ে প্রাণ গেল বৃদ্ধার",
+          "sum_bn": "কনকনে ঠান্ডা ও হিমেল বাতাসে বিপর্যস্ত চুয়াডাঙ্গার জনজীবন। টানা দ্বিতীয় দিনের মতো জেলার ওপর দিয়ে বয়ে যাচ্ছে মৃদু শৈত্যপ্রবাহ। তীব্র শীতে আগুন পোহাতে গিয়ে দগ্ধ হয়ে এক বৃদ্ধার মৃত্যু হয়েছে...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1191074",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T05:08:17Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "sport",
+          "title_en": "Original Bangla headline: মুনোজের জোড়া গোলে সেমিফাইনালে লিভারপুল",
+          "title_bn": "মুনোজের জোড়া গোলে সেমিফাইনালে লিভারপুল",
+          "sum_bn": "দলের একাধিক তারকা ফুটবলারকে বিশ্রামে রেখেও কারাবাও কাপের সেমিফাইনালে জায়গা করে নিয়েছে লিভারপুল। বুধবার বোর্নমাউথকে ৪-২ গোলে হারিয়েছে অলরেডরা। এ জয়ে সবচেয়ে বড় অবদান ভিক্টর মুনোজের। বদলি স্ট্রাইকার...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/sports/cricket/1191073",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T05:07:58Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: রিপলি’স বিলিভ ইট অর নট!",
+          "title_bn": "রিপলি’স বিলিভ ইট অর নট!",
+          "sum_bn": "রিপলি’স বিলিভ ইট অর নট!",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/fun/bc1f0g6l3k",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T04:55:22Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: পাহাড়ের নির্মল শৈশব",
+          "title_bn": "পাহাড়ের নির্মল শৈশব",
+          "sum_bn": "পাহাড়ের নির্মল শৈশব",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/photo/glimpse/mqb4j3v6i3",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T04:53:24Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "sport",
+          "title_en": "FIFA&#039;s Peace Prize to be revamped after Trump award",
+          "title_bn": "",
+          "sum_bn": "",
+          "src": "The Business Standard",
+          "url": "https://www.tbsnews.net/world/fifas-peace-prize-be-revamped-after-trump-award-1635556",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T04:50:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "env",
+          "title_en": "History&#039;s warning: How (not) to save a democracy",
+          "title_bn": "",
+          "sum_bn": "",
+          "src": "The Business Standard",
+          "url": "https://www.tbsnews.net/analysis/historys-warning-how-not-save-democracy-1635551",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T04:40:00Z",
           "feed": "rss"
         }
       ],
@@ -129781,7 +130106,7 @@
     ]
   },
   "collectorStatus": {
-    "checkedAt": "2026-12-17T05:06:05Z",
+    "checkedAt": "2026-12-17T05:11:18Z",
     "intervalMinutes": 15,
     "status": "warning",
     "feeds": [
@@ -129789,45 +130114,45 @@
         "source": "The Daily Star",
         "status": "warning",
         "items": 0,
-        "seconds": 1.6,
+        "seconds": 0.2,
         "message": "Feed responded, but no recent items could be parsed."
       },
       {
         "source": "bdnews24",
         "status": "ok",
         "items": 20,
-        "seconds": 0.3
+        "seconds": 0.2
       },
       {
         "source": "The Business Standard",
         "status": "ok",
         "items": 20,
-        "seconds": 0.0
+        "seconds": 0.1
       },
       {
         "source": "Prothom Alo",
         "status": "ok",
-        "items": 43,
+        "items": 41,
         "seconds": 0.1
       },
       {
         "source": "Jago News 24",
         "status": "ok",
         "items": 80,
-        "seconds": 0.7
+        "seconds": 1.7
       },
       {
         "source": "Dhaka Tribune",
         "status": "error",
         "items": 0,
-        "seconds": 6.2,
+        "seconds": 6.1,
         "message": "Request failed after 3 attempts: HTTP Error 403: Forbidden"
       },
       {
         "source": "BBC World",
         "status": "ok",
         "items": 28,
-        "seconds": 0.1
+        "seconds": 0.2
       },
       {
         "source": "UN News",
@@ -129843,12 +130168,12 @@
       "source": "Teletalk official live jobs list",
       "status": "ok",
       "activeJobs": 43,
-      "checkedAt": "2026-12-17T05:06:05Z"
+      "checkedAt": "2026-12-17T05:11:18Z"
     },
-    "newRssStories": 48,
-    "existingStoriesEnriched": 10,
+    "newRssStories": 6,
+    "existingStoriesEnriched": 0,
     "archiveHeadlinesAdded": 0,
-    "jobsChanged": true,
+    "jobsChanged": false,
     "result": "published"
   }
 }
