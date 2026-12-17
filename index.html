@@ -523,13 +523,14 @@ async function refresh(){
 }
 function scope(s){return s}
 function setLang(l){L=l;ls('ca3-l',l);['en','bn','both'].forEach(function(x){$('#l-'+x).className=x===l?'on':''});render()}
-async function runFullUpdate(){
+async function runFullUpdate(btn){
   if(window.CA_AI_BUSY)return;
+  btn=btn||$('#ai-update');
   var before=storeUpdatedAt||'';
   var beforeCheck=collectorStatus&&collectorStatus.checkedAt||'';
   var beforeWatchCheck=affairsWatchCheckedAt||'';
   window.CA_AI_BUSY=true;
-  var btn=$('#ai-update');btn.textContent='…';btn.disabled=true;
+  btn.textContent='…';btn.disabled=true;
   try{
     var response=await fetch('https://current-affairs-one-click.current-affairs-bd-tanin.workers.dev/update',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({source:'website'})});
     var result={};try{result=await response.json()}catch(e){}
@@ -566,7 +567,7 @@ async function runFullUpdate(){
   }catch(e){
     toast(e.message|| (L==='en'?'Could not start the live collector.':'লাইভ collector চালু করা যায়নি।'));
   }finally{
-    window.CA_AI_BUSY=false;btn.textContent=idleLabel;btn.disabled=false;render();
+    window.CA_AI_BUSY=false;btn.textContent=btn.id==='ref'?'↻':'⚡';btn.disabled=false;render();
   }
 }
 $('#l-en').onclick=function(){setLang('en')};$('#l-bn').onclick=function(){setLang('bn')};$('#l-both').onclick=function(){setLang('both')};$('#ref').onclick=function(){runFullUpdate($('#ref'))};$('#ai-update').onclick=function(){runFullUpdate($('#ai-update'))};$('#srch').onclick=function(){goTab('search')};
