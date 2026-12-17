@@ -198,6 +198,21 @@ def main():
     if group is None:
         group={"id":"private-dhakacareers","source":"DhakaCareers public listing","checked":TODAY.isoformat(),"items":[]}
         jobs.append(group)
+
+    # Expire undated/over-age vacancies even when the upstream aggregator is
+    # temporarily unreachable. A stale posting date must never be presented
+    # as an active vacancy just because the source fetch failed.
+    def is_stale(item):
+        end=parse_date(item.get("end"))
+        start=parse_date(item.get("start"))
+        if end and dt.date.fromisoformat(end) < TODAY:
+            return True
+        if not end and start:
+            age=(TODAY-dt.date.fromisoformat(start)).days
+            return age > MAX_UNDATED_AGE_DAYS
+        return False
+
+    group["items"]=[item for item in group.get("items",[]) if not is_stale(item)]
     try:
         found=collect()
         old={x.get("id"):x for x in group.get("items",[])}
