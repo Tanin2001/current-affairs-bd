@@ -27,12 +27,12 @@ MONTH_ID = TODAY.strftime("%Y-%m")
 YEAR_ID = TODAY.strftime("%Y")
 
 FEEDS = [
-    ("The Daily Star", "https://www.thedailystar.net/frontpage/rss.xml", "en"),
+    ("The Daily Star", "https://www.thedailystar.net/rss.xml", "en"),
     ("bdnews24", "https://prod-qt-images.s3.amazonaws.com/production/bdnews24-english/feed.xml", "en"),
     ("The Business Standard", "https://www.tbsnews.net/top-news/rss.xml", "en"),
     ("Prothom Alo", "https://www.prothomalo.com/feed/", "bn"),
     ("Jago News 24", "https://www.jagonews24.com/rss/rss.xml", "bn"),
-    ("Dhaka Tribune", "https://www.dhakatribune.com/feed/", "en"),
+    ("Dhaka Tribune", "https://www.dhakatribune.com/rss/home", "en"),
     ("BBC World", "https://feeds.bbci.co.uk/news/world/rss.xml", "en"),
     ("UN News", "https://news.un.org/feed/subscribe/en/news/all/rss.xml", "en"),
 ]
