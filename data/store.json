@@ -1,30 +1,30 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T07:45:03Z",
+  "updatedAt": "2026-12-17T08:11:25Z",
   "note": "Historical archives use up to 30 linked newspaper clippings per month from the Bangladesh Parliament Library e-Clipping service for 2025 and 2026; these are selected linked headlines, not full-text newspaper reproductions. Curated exam-focused Current Affairs are maintained separately in data/current_affairs.json, with Bangladesh and International categories and related MCQs in Quiz Center. The live RSS/Teletalk collector runs on an approximate 15-minute GitHub Actions schedule.",
   "editions": [
     {
       "date": "2026-12-17",
       "source": "live-feed",
-      "updatedAt": "2026-12-17T07:44:17Z",
+      "updatedAt": "2026-12-17T08:10:52Z",
       "title_en": "Daily Current Affairs — 2026-12-17",
       "title_bn": "দৈনিক কারেন্ট অ্যাফেয়ার্স — 2026-12-17",
       "top": [
         {
-          "en": "Original Bangla headline: ইসরায়েলি হামলায় চার শান্তিরক্ষী নিহত, পূর্ণাঙ্গ তদন্তের দাবি নেপালের",
-          "bn": "ইসরায়েলি হামলায় চার শান্তিরক্ষী নিহত, পূর্ণাঙ্গ তদন্তের দাবি নেপালের"
+          "en": "Original Bangla headline: বিজয় দিবসের খাবার বঞ্চিত নজরুল বিশ্ববিদ্যালয়ের ৭১ শতাংশ শিক্ষার্থী",
+          "bn": "বিজয় দিবসের খাবার বঞ্চিত নজরুল বিশ্ববিদ্যালয়ের ৭১ শতাংশ শিক্ষার্থী"
         },
         {
-          "en": "Original Bangla headline: গায়কের সঙ্গে সেই কয়েক সেকেন্ডের ভিডিও, এক বছর পর মুখ খুললেন অভিনেত্রী",
-          "bn": "গায়কের সঙ্গে সেই কয়েক সেকেন্ডের ভিডিও, এক বছর পর মুখ খুললেন অভিনেত্রী"
+          "en": "Original Bangla headline: ‘চল ভাই মাঠে যাই বেলা বয়ে যায়’",
+          "bn": "‘চল ভাই মাঠে যাই বেলা বয়ে যায়’"
         },
         {
-          "en": "Original Bangla headline: স্থানীয় নির্বাচনে প্রতীক না থাকলেও দলগুলোর সমর্থনে আইন লঙ্ঘন হচ্ছে",
-          "bn": "স্থানীয় নির্বাচনে প্রতীক না থাকলেও দলগুলোর সমর্থনে আইন লঙ্ঘন হচ্ছে"
+          "en": "Original Bangla headline: জাবির সাবেক ছাত্রদল নেতা পিয়াসকে হত্যার পর মেঝেতে লাশ রেখে তিন দিন একই ফ্ল্যাটে ছিলেন রুমমেট সাজ্জাদ",
+          "bn": "জাবির সাবেক ছাত্রদল নেতা পিয়াসকে হত্যার পর মেঝেতে লাশ রেখে তিন দিন একই ফ্ল্যাটে ছিলেন রুমমেট সাজ্জাদ"
         },
         {
-          "en": "Original Bangla headline: এটিইউয়ের নাম এসআরইউ, গেজেট প্রকাশ",
-          "bn": "এটিইউয়ের নাম এসআরইউ, গেজেট প্রকাশ"
+          "en": "Original Bangla headline: ঢাকা সেন্ট্রাল ইউনিভার্সিটির ৩য় বর্ষের কোর্স এনরোলমেন্ট শুরু",
+          "bn": "ঢাকা সেন্ট্রাল ইউনিভার্সিটির ৩য় বর্ষের কোর্স এনরোলমেন্ট শুরু"
         }
       ],
       "sections": [
@@ -956,6 +956,30 @@
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "translated"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/campus/news/1191133",
+              "en": "Original Bangla headline: বিজয় দিবসের খাবার বঞ্চিত নজরুল বিশ্ববিদ্যালয়ের ৭১ শতাংশ শিক্ষার্থী",
+              "bn": "বিজয় দিবসের খাবার বঞ্চিত নজরুল বিশ্ববিদ্যালয়ের ৭১ শতাংশ শিক্ষার্থী",
+              "d_en": "Original Bengali-source description: বিজয়ের আনন্দ সবার হলেও জাতীয় কবি কাজী নজরুল ইসলাম বিশ্ববিদ্যালয়ে বিজয় দিবসের খাবার থেকে বঞ্চিত হয়েছেন বিশ্ববিদ্যালয়ের ৭১ শতাংশ শিক্ষার্থী...",
+              "d_bn": "বিজয়ের আনন্দ সবার হলেও জাতীয় কবি কাজী নজরুল ইসলাম বিশ্ববিদ্যালয়ে বিজয় দিবসের খাবার থেকে বঞ্চিত হয়েছেন বিশ্ববিদ্যালয়ের ৭১ শতাংশ শিক্ষার্থী...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T08:06:00Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/education/news/1191132",
+              "en": "Original Bangla headline: ঢাকা সেন্ট্রাল ইউনিভার্সিটির ৩য় বর্ষের কোর্স এনরোলমেন্ট শুরু",
+              "bn": "ঢাকা সেন্ট্রাল ইউনিভার্সিটির ৩য় বর্ষের কোর্স এনরোলমেন্ট শুরু",
+              "d_en": "Original Bengali-source description: ঢাকা বিশ্ববিদ্যালয় থেকে মাইগ্রেশন করা ২০২৫ সালের স্নাতক (সম্মান) তৃতীয় বর্ষের পরীক্ষায় অংশগ্রহণেচ্ছু শিক্ষার্থীদের জন্য অনলাইন কোর্স এনরোলমেন্ট শুরু করেছে ঢাকা...",
+              "d_bn": "ঢাকা বিশ্ববিদ্যালয় থেকে মাইগ্রেশন করা ২০২৫ সালের স্নাতক (সম্মান) তৃতীয় বর্ষের পরীক্ষায় অংশগ্রহণেচ্ছু শিক্ষার্থীদের জন্য অনলাইন কোর্স এনরোলমেন্ট শুরু করেছে ঢাকা...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T07:58:47Z",
+              "date": "2026-12-17"
             }
           ]
         },
@@ -1356,6 +1380,24 @@
               "det": {
                 "upd": "2026-12-17T07:10:00Z",
                 "what": "Four men sustained burn injuries in an explosion at Bhojeshwar Bazar in Shariatpur's Naria upazila last night (16 December), with a doctor reporting an odour of chemicals and explosive substances on their bodies. The blast occurred around 8pm near the house of Rasel Howladar, joint general secretary of Naria upazila BNP. Police and the hospital physician have offered differing preliminary accounts regarding the nature of the explosion, with its actual cause yet to be confirmed. Naria Police Station Officer-in-Charge Anwar Hossain said police had received reports of several people being injured in an explosion at a house near Bhojeshwar Bazar. Police personnel were sent to the scene after receiving the report, he said, adding that they had initially heard that the explosion might have been caused by a gas cylinder. However, he said he did not have further details about the incident. Additional Superintendent of Police (Crime and Operations) Zakaria Rahman said he had received information that one person had been injured in a crude bomb explosion and taken to Shariatpur Sadar Hospital for treatment. According to local residents and Naria police, people rushed to the scene after hearing the loud explosion and found four men lying injured. Locals rescued them and took them to Shariatpur Sadar Hospital. The injured were identified as Siam, 35, Rajan Mokdam, 30, Hasan Kazi, 30, and Jony, 30. Further details about their identities and current conditions were not immediately available. After receiving initial treatment at the hospital's emergency department, all four were taken to Dhaka by their relatives for advanced treatment. Abdur Rashid, a physician at the emergency department of Shariatpur Sadar Hospital, told the media that the four injured men had been brought to the ho"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "translated"
+            },
+            {
+              "src": "BBC World",
+              "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
+              "en": "Watch: Moment Trump's Epstein files veto comes minutes before deadline",
+              "bn": "দেখুন: মুহূর্ত ট্রাম্পের এপস্টাইন ফাইল ভেটোর সময়সীমার কয়েক মিনিট আগে আসে",
+              "d_en": "US President Donald Trump has vetoed a bill that would have forced his administration to release more files connected to the late convicted sex offender Jeffrey Epstein. The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter by the president that was read out to the House of Representatives for ten minutes. Trump said the legislation was \"unconstitutional, anti-victim and anti-witness disaster\" and called the Epstein files \"old yesterday's news\". The Epstein Files Transparency Act II would have allowed victims, members of Congress and state prosecutors to sue the justice department over documents they believe were unlawfully withheld or redacted. Watch: Moment Trump's Epstein files veto comes minutes before deadline. Video, 00:01:37 Watch: Moment Trump's Epstein files veto comes minutes before deadline Up Next. BBC explains the Trump-related Epstein files the DOJ is accused of withholding. Video, 00:02:54 BBC explains the Trump-related Epstein files the DOJ is accused of withholding Watch: Why is no-one being prosecuted over the Epstein files? Video, 00:01:14 Watch: Why is no-one being prosecuted over the Epstein files? BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack. Video, 00:01:52 BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack 'We had a great chat': New Harry Potter on meeting Daniel Radcliffe. Video, 00:00:49 'We had a great chat': New Harry Potter on meeting Daniel Radcliffe How does the public feel about a universal fee for the BBC? Video, 00:01:15 How does the public feel about a universal fee for the BBC? What's behind Marvel's Avengers: Doomsday's bad reviews? Video, 00:00:56 What's behind Marvel's Avengers: Doomsday's bad reviews? What does the £150 'household fee' mean for the BBC? Video, 00:01:02 What does the £150 'household fee' mean for the BBC?",
+              "d_bn": "মার্কিন প্রেসিডেন্ট ডোনাল্ড ট্রাম্প একটি বিল ভেটো দিয়েছেন যা তার প্রশাসনকে প্রয়াত দোষী সাব্যস্ত যৌন অপরাধী জেফরি এপস্টেইনের সাথে যুক্ত আরও ফাইল প্রকাশ করতে বাধ্য করবে। বুধবার বিলটি আইনে পরিণত হওয়ার 20 মিনিট আগে রাষ্ট্রপতির একটি চিঠিতে ভেটো ঘোষণা করা হয়েছিল যা প্রতিনিধি পরিষদে দশ মিনিটের জন্য পাঠ করা হয়েছিল। ট্রাম্প বলেছিলেন যে এই আইনটি \"অসাংবিধানিক, ভিকটিম বিরোধী এবং সাক্ষী বিরোধী বিপর্যয়\" এবং এপস্টাইন ফাইলগুলিকে \"গতকালের পুরানো খবর\" বলে অভিহিত করেছেন। এপস্টেইন ফাইল ট্রান্সপারেন্সি অ্যাক্ট II ভুক্তভোগীদের, কংগ্রেসের সদস্যদের এবং রাষ্ট্রীয় প্রসিকিউটরদের এমন নথিগুলির জন্য বিচার বিভাগের বিরুদ্ধে মামলা করার অনুমতি দেবে যা তারা বিশ্বাস করে যে অবৈধভাবে আটকানো বা সংশোধন করা হয়েছে। দেখুন: মুহূর্ত ট্রাম্পের এপস্টাইন ফাইল ভেটোর সময়সীমার কয়েক মিনিট আগে আসে। ভিডিও, 00:01:37 দেখুন: মুহূর্ত ট্রাম্পের এপস্টাইন ফাইল ভেটো পরবর্তী সময়সীমার কয়েক মিনিট আগে আসে। বিবিসি ব্যাখ্যা করে যে ট্রাম্প-সম্পর্কিত এপস্টাইন ফাইলগুলি ডিওজেকে আটকে রাখার জন্য অভিযুক্ত। ভিডিও, 00:02:54 বিবিসি ব্যাখ্যা করে ট্রাম্প-সম্পর্কিত এপস্টাইন ফাইলগুলি ডিওজেকে আটকে রাখার জন্য অভিযুক্ত করা হয়েছে দেখুন: কেন এপস্টাইন ফাইলগুলির জন্য কাউকে বিচার করা হচ্ছে না? ভিডিও, 00:01:14 দেখুন: কেন এপস্টাইন ফাইলের জন্য কাউকে বিচার করা হচ্ছে না? বিবিসি ভেরিফাই সিসিটিভি ফুটেজ ভেঙ্গেছে যা নিউ ইয়র্কের পাতাল রেলে হামলার আগের মুহূর্তগুলোকে দেখানো হয়েছে। ভিডিও, 00:01:52 বিবিসি ভেরিফাই সিসিটিভি ফুটেজ ভেঙে দিয়েছে মারাত্মক নিউইয়র্ক সাবওয়ে হামলার আগের মুহূর্তগুলি দেখায় 'আমরা একটি দুর্দান্ত চ্যাট করেছি': ড্যানিয়েল র‌্যাডক্লিফের সাথে দেখা করার বিষয়ে নিউ হ্যারি পটার। ভিডিও, 00:00:49 'আমাদের একটি দুর্দান্ত চ্যাট ছিল': ড্যানিয়েল র‌্যাডক্লিফের সাথে দেখা করার জন্য নতুন হ্যারি পটার বিবিসির সর্বজনীন ফি সম্পর্কে জনসাধারণ কেমন অনুভব করে? ভিডিও, 00:01:15 বিবিসির জন্য সর্বজনীন ফি সম্পর্কে জনসাধারণ কেমন অনুভব করে? মার্ভেলের অ্যাভেঞ্জার্সের পিছনে কী রয়েছে: ডুমসডে এর খারাপ পর্যালোচনা? ভিডিও, 00:00:56 মার্ভেল এর অ্যাভেঞ্জারস এর পিছনে কি: ডুমসডে এর খারাপ পর্যালোচনা? BBC এর জন্য £150 'গৃহস্থালী ফি' মানে কি? ভিডিও, 00:01:02 বিবিসির জন্য £150 'পরিবার ফি' মানে কী?",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T07:52:54Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T07:52:54Z",
+                "what": "US President Donald Trump has vetoed a bill that would have forced his administration to release more files connected to the late convicted sex offender Jeffrey Epstein. The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter by the president that was read out to the House of Representatives for ten minutes. Trump said the legislation was \"unconstitutional, anti-victim and anti-witness disaster\" and called the Epstein files \"old yesterday's news\". The Epstein Files Transparency Act II would have allowed victims, members of Congress and state prosecutors to sue the justice department over documents they believe were unlawfully withheld or redacted. Watch: Moment Trump's Epstein files veto comes minutes before deadline. Video, 00:01:37 Watch: Moment Trump's Epstein files veto comes minutes before deadline Up Next. BBC explains the Trump-related Epstein files the DOJ is accused of withholding. Video, 00:02:54 BBC explains the Trump-related Epstein files the DOJ is accused of withholding Watch: Why is no-one being prosecuted over the Epstein files? Video, 00:01:14 Watch: Why is no-one being prosecuted over the Epstein files? BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack. Video, 00:01:52 BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack 'We had a great chat': New Harry Potter on meeting Daniel Radcliffe. Video, 00:00:49 'We had a great chat': New Harry Potter on meeting Daniel Radcliffe How does the public feel about a universal fee for the BBC? Video, 00:01:15 How does the public feel about a universal fee for the BBC? What's behind Marvel's Avengers: Doomsday's bad reviews? Video, 00:00:56 What's behind Marvel's Avengers: Doomsday's bad reviews? What d"
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "translated"
@@ -3851,6 +3893,126 @@
               "language": "bn",
               "publishedAt": "2026-12-17T07:00:00Z",
               "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/photo/bangladesh/mhz2h1u2si",
+              "en": "Original Bangla headline: ‘চল ভাই মাঠে যাই বেলা বয়ে যায়’",
+              "bn": "‘চল ভাই মাঠে যাই বেলা বয়ে যায়’",
+              "d_en": "Original Bengali-source description: ‘চল ভাই মাঠে যাই বেলা বয়ে যায়’",
+              "d_bn": "‘চল ভাই মাঠে যাই বেলা বয়ে যায়’",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T08:00:00Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/crime/80yuu3pcma",
+              "en": "Original Bangla headline: জাবির সাবেক ছাত্রদল নেতা পিয়াসকে হত্যার পর মেঝেতে লাশ রেখে তিন দিন একই ফ্ল্যাটে ছিলেন রুমমেট সাজ্জাদ",
+              "bn": "জাবির সাবেক ছাত্রদল নেতা পিয়াসকে হত্যার পর মেঝেতে লাশ রেখে তিন দিন একই ফ্ল্যাটে ছিলেন রুমমেট সাজ্জাদ",
+              "d_en": "Original Bengali-source description: জাবির সাবেক ছাত্রদল নেতা পিয়াসকে হত্যার পর মেঝেতে লাশ রেখে তিন দিন একই ফ্ল্যাটে ছিলেন রুমমেট সাজ্জাদ",
+              "d_bn": "জাবির সাবেক ছাত্রদল নেতা পিয়াসকে হত্যার পর মেঝেতে লাশ রেখে তিন দিন একই ফ্ল্যাটে ছিলেন রুমমেট সাজ্জাদ",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T07:59:09Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/sports/cricket/heu39vo4fa",
+              "en": "Original Bangla headline: উপেক্ষিত সিরাজ উইকেট পাক, চেয়েছিলেন কিষানরা",
+              "bn": "উপেক্ষিত সিরাজ উইকেট পাক, চেয়েছিলেন কিষানরা",
+              "d_en": "Original Bengali-source description: এত আলোচনার কেন্দ্রে থাকা সিরাজ অবশেষে গতকাল শ্রীলঙ্কার বিপক্ষে দ্বিতীয় ওয়ানডেতে একাদশে সুযোগ পেয়েছেন।",
+              "d_bn": "এত আলোচনার কেন্দ্রে থাকা সিরাজ অবশেষে গতকাল শ্রীলঙ্কার বিপক্ষে দ্বিতীয় ওয়ানডেতে একাদশে সুযোগ পেয়েছেন।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T07:53:27Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1191130",
+              "en": "Original Bangla headline: ইউপি নির্বাচনে দলীয় সমর্থন দেওয়া ব্যক্তিদের প্রার্থিতা বাতিলের দাবি",
+              "bn": "ইউপি নির্বাচনে দলীয় সমর্থন দেওয়া ব্যক্তিদের প্রার্থিতা বাতিলের দাবি",
+              "d_en": "Original Bengali-source description: নির্দলীয় স্থানীয় সরকার নির্বাচনে রাজনৈতিক দলগুলোর পক্ষ থেকে প্রার্থী ঘোষণা বা কাউকে আনুষ্ঠানিক সমর্থন দেওয়ার বিরুদ্ধে নির্বাচন কমিশনকে...",
+              "d_bn": "নির্দলীয় স্থানীয় সরকার নির্বাচনে রাজনৈতিক দলগুলোর পক্ষ থেকে প্রার্থী ঘোষণা বা কাউকে আনুষ্ঠানিক সমর্থন দেওয়ার বিরুদ্ধে নির্বাচন কমিশনকে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T07:49:10Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/mass-media/news/1191129",
+              "en": "Original Bangla headline: মাইগ্রেশন মিডিয়া অ্যাওয়ার্ড পেলেন জাগো নিউজের সালাহ উদ্দিন জসিম",
+              "bn": "মাইগ্রেশন মিডিয়া অ্যাওয়ার্ড পেলেন জাগো নিউজের সালাহ উদ্দিন জসিম",
+              "d_en": "Original Bengali-source description: অভিবাসন খাতে অনুসন্ধানী সাংবাদিকতায় অবদানের স্বীকৃতিস্বরূপ ১১তম মাইগ্রেশন মিডিয়া অ্যাওয়ার্ড পেয়েছেন জাগো নিউজের জ্যেষ্ঠ প্রতিবেদক সালাহ উদ্দিন জসিম...",
+              "d_bn": "অভিবাসন খাতে অনুসন্ধানী সাংবাদিকতায় অবদানের স্বীকৃতিস্বরূপ ১১তম মাইগ্রেশন মিডিয়া অ্যাওয়ার্ড পেয়েছেন জাগো নিউজের জ্যেষ্ঠ প্রতিবেদক সালাহ উদ্দিন জসিম...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T07:48:18Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/lifestyle/health/u2s8ewg444",
+              "en": "Original Bangla headline: কিছু মানুষ কেন অন্যের সঙ্গে মিশতে পারে না",
+              "bn": "কিছু মানুষ কেন অন্যের সঙ্গে মিশতে পারে না",
+              "d_en": "Original Bengali-source description: কিছু মানুষ কেন অন্যের সঙ্গে মিশতে পারে না",
+              "d_bn": "কিছু মানুষ কেন অন্যের সঙ্গে মিশতে পারে না",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T07:47:49Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/video/international/kzkkypmtpp",
+              "en": "Original Bangla headline: মোদির সামনে গালিচা নিয়ে ট্রাম্পের মজার মন্তব্য",
+              "bn": "মোদির সামনে গালিচা নিয়ে ট্রাম্পের মজার মন্তব্য",
+              "d_en": "Original Bengali-source description: মোদির সামনে গালিচা নিয়ে ট্রাম্পের মজার মন্তব্য",
+              "d_bn": "মোদির সামনে গালিচা নিয়ে ট্রাম্পের মজার মন্তব্য",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T07:40:00Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/video/international/0qudlegvvk",
+              "en": "Original Bangla headline: মোদির সামনে গালিচা নিয়ে ট্রাম্পের মজার মন্তব্য",
+              "bn": "মোদির সামনে গালিচা নিয়ে ট্রাম্পের মজার মন্তব্য",
+              "d_en": "Original Bengali-source description: মোদির সামনে গালিচা নিয়ে ট্রাম্পের মজার মন্তব্য",
+              "d_bn": "মোদির সামনে গালিচা নিয়ে ট্রাম্পের মজার মন্তব্য",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T07:40:00Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.haal.fashion/arrangement/event/tysst0vz47",
+              "en": "Original Bangla headline: পৌষের শুরুতেই শহুরে শীতের পরিপূর্ণ উদযাপন: আজ মাইডাস সেন্টারে শুরু হয়েছে ‘উইন্টার ফিয়েস্তা’",
+              "bn": "পৌষের শুরুতেই শহুরে শীতের পরিপূর্ণ উদযাপন: আজ মাইডাস সেন্টারে শুরু হয়েছে ‘উইন্টার ফিয়েস্তা’",
+              "d_en": "Original Bengali-source description: শহুরে শীতের পরিপূর্ণ উদযাপন করতে আজ থেকে মাইডাস সেন্টারে চলবে তিন দিনের 'উইন্টার ফিয়েস্তা'। হাল ফ্যাশন ও এনেক্স কমিউনিকেশনস লিমিটেড যৌথভাবে আয়োজন করছে এটি।",
+              "d_bn": "শহুরে শীতের পরিপূর্ণ উদযাপন করতে আজ থেকে মাইডাস সেন্টারে চলবে তিন দিনের 'উইন্টার ফিয়েস্তা'। হাল ফ্যাশন ও এনেক্স কমিউনিকেশনস লিমিটেড যৌথভাবে আয়োজন করছে এটি।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T07:34:01Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/tmrbj1fcnu",
+              "en": "Original Bangla headline: তিতাসের মিটারযুক্ত গ্রাহকেরা ৩০ ঘণ্টা গ্যাস বিল দিতে পারবেন না",
+              "bn": "তিতাসের মিটারযুক্ত গ্রাহকেরা ৩০ ঘণ্টা গ্যাস বিল দিতে পারবেন না",
+              "d_en": "Original Bengali-source description: তিতাসের বিজ্ঞপ্তিতে বলা হয়, কোম্পানির মিটার্ড বিলিং সফটওয়্যার হালনাগাদ করা হবে। বৃহস্পতিবার সন্ধ্যা ৬টা থেকে শুক্রবার দিবাগত রাত ১২টা পর্যন্ত এই কার্যক্রম চলবে।",
+              "d_bn": "তিতাসের বিজ্ঞপ্তিতে বলা হয়, কোম্পানির মিটার্ড বিলিং সফটওয়্যার হালনাগাদ করা হবে। বৃহস্পতিবার সন্ধ্যা ৬টা থেকে শুক্রবার দিবাগত রাত ১২টা পর্যন্ত এই কার্যক্রম চলবে।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T07:31:50Z",
+              "date": "2026-12-17"
             }
           ]
         },
@@ -4159,6 +4321,18 @@
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "translated"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/sports/football/1191131",
+              "en": "Original Bangla headline: ট্রাম্পকে শান্তি পুরস্কার দিয়ে সমালোচনার মুখে ফিফা, আনা হচ্ছে পরিবর্তন",
+              "bn": "ট্রাম্পকে শান্তি পুরস্কার দিয়ে সমালোচনার মুখে ফিফা, আনা হচ্ছে পরিবর্তন",
+              "d_en": "Original Bengali-source description: ফিফার বিতর্কিত শান্তি পুরস্কারের লক্ষ্য ও ধরন পরিবর্তনের উদ্যোগ নেওয়া হয়েছে। বিশ্বজুড়ে সমালোচনার মুখে প্রথমবারের মতো যুক্তরাষ্ট্রের প্রেসিডেন্ট ডোনাল্ড ট্রাম্পকে এই পুরস্কার দেওয়ার পর এবার ফুটবলে অবদান ও প্রভাবকে...",
+              "d_bn": "ফিফার বিতর্কিত শান্তি পুরস্কারের লক্ষ্য ও ধরন পরিবর্তনের উদ্যোগ নেওয়া হয়েছে। বিশ্বজুড়ে সমালোচনার মুখে প্রথমবারের মতো যুক্তরাষ্ট্রের প্রেসিডেন্ট ডোনাল্ড ট্রাম্পকে এই পুরস্কার দেওয়ার পর এবার ফুটবলে অবদান ও প্রভাবকে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T07:50:25Z",
+              "date": "2026-12-17"
             }
           ]
         },
@@ -38944,7 +39118,7 @@
     {
       "date": "2026-12",
       "source": "researched-archive",
-      "updatedAt": "2026-12-17T07:44:17Z",
+      "updatedAt": "2026-12-17T08:10:52Z",
       "title_en": "December 2026 — Monthly Affairs",
       "title_bn": "মাসিক কারেন্ট অ্যাফেয়ার্স — ডিসেম্বর ২০২৬",
       "top": [
@@ -52406,6 +52580,126 @@
               "language": "bn",
               "publishedAt": "2026-12-17T07:00:00Z",
               "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/photo/bangladesh/mhz2h1u2si",
+              "en": "Original Bangla headline: ‘চল ভাই মাঠে যাই বেলা বয়ে যায়’",
+              "bn": "‘চল ভাই মাঠে যাই বেলা বয়ে যায়’",
+              "d_en": "Original Bengali-source description: ‘চল ভাই মাঠে যাই বেলা বয়ে যায়’",
+              "d_bn": "‘চল ভাই মাঠে যাই বেলা বয়ে যায়’",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T08:00:00Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/crime/80yuu3pcma",
+              "en": "Original Bangla headline: জাবির সাবেক ছাত্রদল নেতা পিয়াসকে হত্যার পর মেঝেতে লাশ রেখে তিন দিন একই ফ্ল্যাটে ছিলেন রুমমেট সাজ্জাদ",
+              "bn": "জাবির সাবেক ছাত্রদল নেতা পিয়াসকে হত্যার পর মেঝেতে লাশ রেখে তিন দিন একই ফ্ল্যাটে ছিলেন রুমমেট সাজ্জাদ",
+              "d_en": "Original Bengali-source description: জাবির সাবেক ছাত্রদল নেতা পিয়াসকে হত্যার পর মেঝেতে লাশ রেখে তিন দিন একই ফ্ল্যাটে ছিলেন রুমমেট সাজ্জাদ",
+              "d_bn": "জাবির সাবেক ছাত্রদল নেতা পিয়াসকে হত্যার পর মেঝেতে লাশ রেখে তিন দিন একই ফ্ল্যাটে ছিলেন রুমমেট সাজ্জাদ",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T07:59:09Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/sports/cricket/heu39vo4fa",
+              "en": "Original Bangla headline: উপেক্ষিত সিরাজ উইকেট পাক, চেয়েছিলেন কিষানরা",
+              "bn": "উপেক্ষিত সিরাজ উইকেট পাক, চেয়েছিলেন কিষানরা",
+              "d_en": "Original Bengali-source description: এত আলোচনার কেন্দ্রে থাকা সিরাজ অবশেষে গতকাল শ্রীলঙ্কার বিপক্ষে দ্বিতীয় ওয়ানডেতে একাদশে সুযোগ পেয়েছেন।",
+              "d_bn": "এত আলোচনার কেন্দ্রে থাকা সিরাজ অবশেষে গতকাল শ্রীলঙ্কার বিপক্ষে দ্বিতীয় ওয়ানডেতে একাদশে সুযোগ পেয়েছেন।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T07:53:27Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1191130",
+              "en": "Original Bangla headline: ইউপি নির্বাচনে দলীয় সমর্থন দেওয়া ব্যক্তিদের প্রার্থিতা বাতিলের দাবি",
+              "bn": "ইউপি নির্বাচনে দলীয় সমর্থন দেওয়া ব্যক্তিদের প্রার্থিতা বাতিলের দাবি",
+              "d_en": "Original Bengali-source description: নির্দলীয় স্থানীয় সরকার নির্বাচনে রাজনৈতিক দলগুলোর পক্ষ থেকে প্রার্থী ঘোষণা বা কাউকে আনুষ্ঠানিক সমর্থন দেওয়ার বিরুদ্ধে নির্বাচন কমিশনকে...",
+              "d_bn": "নির্দলীয় স্থানীয় সরকার নির্বাচনে রাজনৈতিক দলগুলোর পক্ষ থেকে প্রার্থী ঘোষণা বা কাউকে আনুষ্ঠানিক সমর্থন দেওয়ার বিরুদ্ধে নির্বাচন কমিশনকে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T07:49:10Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/mass-media/news/1191129",
+              "en": "Original Bangla headline: মাইগ্রেশন মিডিয়া অ্যাওয়ার্ড পেলেন জাগো নিউজের সালাহ উদ্দিন জসিম",
+              "bn": "মাইগ্রেশন মিডিয়া অ্যাওয়ার্ড পেলেন জাগো নিউজের সালাহ উদ্দিন জসিম",
+              "d_en": "Original Bengali-source description: অভিবাসন খাতে অনুসন্ধানী সাংবাদিকতায় অবদানের স্বীকৃতিস্বরূপ ১১তম মাইগ্রেশন মিডিয়া অ্যাওয়ার্ড পেয়েছেন জাগো নিউজের জ্যেষ্ঠ প্রতিবেদক সালাহ উদ্দিন জসিম...",
+              "d_bn": "অভিবাসন খাতে অনুসন্ধানী সাংবাদিকতায় অবদানের স্বীকৃতিস্বরূপ ১১তম মাইগ্রেশন মিডিয়া অ্যাওয়ার্ড পেয়েছেন জাগো নিউজের জ্যেষ্ঠ প্রতিবেদক সালাহ উদ্দিন জসিম...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T07:48:18Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/lifestyle/health/u2s8ewg444",
+              "en": "Original Bangla headline: কিছু মানুষ কেন অন্যের সঙ্গে মিশতে পারে না",
+              "bn": "কিছু মানুষ কেন অন্যের সঙ্গে মিশতে পারে না",
+              "d_en": "Original Bengali-source description: কিছু মানুষ কেন অন্যের সঙ্গে মিশতে পারে না",
+              "d_bn": "কিছু মানুষ কেন অন্যের সঙ্গে মিশতে পারে না",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T07:47:49Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/video/international/kzkkypmtpp",
+              "en": "Original Bangla headline: মোদির সামনে গালিচা নিয়ে ট্রাম্পের মজার মন্তব্য",
+              "bn": "মোদির সামনে গালিচা নিয়ে ট্রাম্পের মজার মন্তব্য",
+              "d_en": "Original Bengali-source description: মোদির সামনে গালিচা নিয়ে ট্রাম্পের মজার মন্তব্য",
+              "d_bn": "মোদির সামনে গালিচা নিয়ে ট্রাম্পের মজার মন্তব্য",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T07:40:00Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/video/international/0qudlegvvk",
+              "en": "Original Bangla headline: মোদির সামনে গালিচা নিয়ে ট্রাম্পের মজার মন্তব্য",
+              "bn": "মোদির সামনে গালিচা নিয়ে ট্রাম্পের মজার মন্তব্য",
+              "d_en": "Original Bengali-source description: মোদির সামনে গালিচা নিয়ে ট্রাম্পের মজার মন্তব্য",
+              "d_bn": "মোদির সামনে গালিচা নিয়ে ট্রাম্পের মজার মন্তব্য",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T07:40:00Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.haal.fashion/arrangement/event/tysst0vz47",
+              "en": "Original Bangla headline: পৌষের শুরুতেই শহুরে শীতের পরিপূর্ণ উদযাপন: আজ মাইডাস সেন্টারে শুরু হয়েছে ‘উইন্টার ফিয়েস্তা’",
+              "bn": "পৌষের শুরুতেই শহুরে শীতের পরিপূর্ণ উদযাপন: আজ মাইডাস সেন্টারে শুরু হয়েছে ‘উইন্টার ফিয়েস্তা’",
+              "d_en": "Original Bengali-source description: শহুরে শীতের পরিপূর্ণ উদযাপন করতে আজ থেকে মাইডাস সেন্টারে চলবে তিন দিনের 'উইন্টার ফিয়েস্তা'। হাল ফ্যাশন ও এনেক্স কমিউনিকেশনস লিমিটেড যৌথভাবে আয়োজন করছে এটি।",
+              "d_bn": "শহুরে শীতের পরিপূর্ণ উদযাপন করতে আজ থেকে মাইডাস সেন্টারে চলবে তিন দিনের 'উইন্টার ফিয়েস্তা'। হাল ফ্যাশন ও এনেক্স কমিউনিকেশনস লিমিটেড যৌথভাবে আয়োজন করছে এটি।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T07:34:01Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/tmrbj1fcnu",
+              "en": "Original Bangla headline: তিতাসের মিটারযুক্ত গ্রাহকেরা ৩০ ঘণ্টা গ্যাস বিল দিতে পারবেন না",
+              "bn": "তিতাসের মিটারযুক্ত গ্রাহকেরা ৩০ ঘণ্টা গ্যাস বিল দিতে পারবেন না",
+              "d_en": "Original Bengali-source description: তিতাসের বিজ্ঞপ্তিতে বলা হয়, কোম্পানির মিটার্ড বিলিং সফটওয়্যার হালনাগাদ করা হবে। বৃহস্পতিবার সন্ধ্যা ৬টা থেকে শুক্রবার দিবাগত রাত ১২টা পর্যন্ত এই কার্যক্রম চলবে।",
+              "d_bn": "তিতাসের বিজ্ঞপ্তিতে বলা হয়, কোম্পানির মিটার্ড বিলিং সফটওয়্যার হালনাগাদ করা হবে। বৃহস্পতিবার সন্ধ্যা ৬টা থেকে শুক্রবার দিবাগত রাত ১২টা পর্যন্ত এই কার্যক্রম চলবে।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T07:31:50Z",
+              "date": "2026-12-17"
             }
           ]
         },
@@ -53735,6 +54029,18 @@
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/sports/football/1191131",
+              "en": "Original Bangla headline: ট্রাম্পকে শান্তি পুরস্কার দিয়ে সমালোচনার মুখে ফিফা, আনা হচ্ছে পরিবর্তন",
+              "bn": "ট্রাম্পকে শান্তি পুরস্কার দিয়ে সমালোচনার মুখে ফিফা, আনা হচ্ছে পরিবর্তন",
+              "d_en": "Original Bengali-source description: ফিফার বিতর্কিত শান্তি পুরস্কারের লক্ষ্য ও ধরন পরিবর্তনের উদ্যোগ নেওয়া হয়েছে। বিশ্বজুড়ে সমালোচনার মুখে প্রথমবারের মতো যুক্তরাষ্ট্রের প্রেসিডেন্ট ডোনাল্ড ট্রাম্পকে এই পুরস্কার দেওয়ার পর এবার ফুটবলে অবদান ও প্রভাবকে...",
+              "d_bn": "ফিফার বিতর্কিত শান্তি পুরস্কারের লক্ষ্য ও ধরন পরিবর্তনের উদ্যোগ নেওয়া হয়েছে। বিশ্বজুড়ে সমালোচনার মুখে প্রথমবারের মতো যুক্তরাষ্ট্রের প্রেসিডেন্ট ডোনাল্ড ট্রাম্পকে এই পুরস্কার দেওয়ার পর এবার ফুটবলে অবদান ও প্রভাবকে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T07:50:25Z",
+              "date": "2026-12-17"
             }
           ]
         },
@@ -59133,6 +59439,30 @@
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "translated"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/campus/news/1191133",
+              "en": "Original Bangla headline: বিজয় দিবসের খাবার বঞ্চিত নজরুল বিশ্ববিদ্যালয়ের ৭১ শতাংশ শিক্ষার্থী",
+              "bn": "বিজয় দিবসের খাবার বঞ্চিত নজরুল বিশ্ববিদ্যালয়ের ৭১ শতাংশ শিক্ষার্থী",
+              "d_en": "Original Bengali-source description: বিজয়ের আনন্দ সবার হলেও জাতীয় কবি কাজী নজরুল ইসলাম বিশ্ববিদ্যালয়ে বিজয় দিবসের খাবার থেকে বঞ্চিত হয়েছেন বিশ্ববিদ্যালয়ের ৭১ শতাংশ শিক্ষার্থী...",
+              "d_bn": "বিজয়ের আনন্দ সবার হলেও জাতীয় কবি কাজী নজরুল ইসলাম বিশ্ববিদ্যালয়ে বিজয় দিবসের খাবার থেকে বঞ্চিত হয়েছেন বিশ্ববিদ্যালয়ের ৭১ শতাংশ শিক্ষার্থী...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T08:06:00Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/education/news/1191132",
+              "en": "Original Bangla headline: ঢাকা সেন্ট্রাল ইউনিভার্সিটির ৩য় বর্ষের কোর্স এনরোলমেন্ট শুরু",
+              "bn": "ঢাকা সেন্ট্রাল ইউনিভার্সিটির ৩য় বর্ষের কোর্স এনরোলমেন্ট শুরু",
+              "d_en": "Original Bengali-source description: ঢাকা বিশ্ববিদ্যালয় থেকে মাইগ্রেশন করা ২০২৫ সালের স্নাতক (সম্মান) তৃতীয় বর্ষের পরীক্ষায় অংশগ্রহণেচ্ছু শিক্ষার্থীদের জন্য অনলাইন কোর্স এনরোলমেন্ট শুরু করেছে ঢাকা...",
+              "d_bn": "ঢাকা বিশ্ববিদ্যালয় থেকে মাইগ্রেশন করা ২০২৫ সালের স্নাতক (সম্মান) তৃতীয় বর্ষের পরীক্ষায় অংশগ্রহণেচ্ছু শিক্ষার্থীদের জন্য অনলাইন কোর্স এনরোলমেন্ট শুরু করেছে ঢাকা...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T07:58:47Z",
+              "date": "2026-12-17"
             }
           ]
         },
@@ -61502,6 +61832,24 @@
               "det": {
                 "upd": "2026-12-17T07:10:00Z",
                 "what": "Four men sustained burn injuries in an explosion at Bhojeshwar Bazar in Shariatpur's Naria upazila last night (16 December), with a doctor reporting an odour of chemicals and explosive substances on their bodies. The blast occurred around 8pm near the house of Rasel Howladar, joint general secretary of Naria upazila BNP. Police and the hospital physician have offered differing preliminary accounts regarding the nature of the explosion, with its actual cause yet to be confirmed. Naria Police Station Officer-in-Charge Anwar Hossain said police had received reports of several people being injured in an explosion at a house near Bhojeshwar Bazar. Police personnel were sent to the scene after receiving the report, he said, adding that they had initially heard that the explosion might have been caused by a gas cylinder. However, he said he did not have further details about the incident. Additional Superintendent of Police (Crime and Operations) Zakaria Rahman said he had received information that one person had been injured in a crude bomb explosion and taken to Shariatpur Sadar Hospital for treatment. According to local residents and Naria police, people rushed to the scene after hearing the loud explosion and found four men lying injured. Locals rescued them and took them to Shariatpur Sadar Hospital. The injured were identified as Siam, 35, Rajan Mokdam, 30, Hasan Kazi, 30, and Jony, 30. Further details about their identities and current conditions were not immediately available. After receiving initial treatment at the hospital's emergency department, all four were taken to Dhaka by their relatives for advanced treatment. Abdur Rashid, a physician at the emergency department of Shariatpur Sadar Hospital, told the media that the four injured men had been brought to the ho"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "translated"
+            },
+            {
+              "src": "BBC World",
+              "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
+              "en": "Watch: Moment Trump's Epstein files veto comes minutes before deadline",
+              "bn": "দেখুন: মুহূর্ত ট্রাম্পের এপস্টাইন ফাইল ভেটোর সময়সীমার কয়েক মিনিট আগে আসে",
+              "d_en": "US President Donald Trump has vetoed a bill that would have forced his administration to release more files connected to the late convicted sex offender Jeffrey Epstein. The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter by the president that was read out to the House of Representatives for ten minutes. Trump said the legislation was \"unconstitutional, anti-victim and anti-witness disaster\" and called the Epstein files \"old yesterday's news\". The Epstein Files Transparency Act II would have allowed victims, members of Congress and state prosecutors to sue the justice department over documents they believe were unlawfully withheld or redacted. Watch: Moment Trump's Epstein files veto comes minutes before deadline. Video, 00:01:37 Watch: Moment Trump's Epstein files veto comes minutes before deadline Up Next. BBC explains the Trump-related Epstein files the DOJ is accused of withholding. Video, 00:02:54 BBC explains the Trump-related Epstein files the DOJ is accused of withholding Watch: Why is no-one being prosecuted over the Epstein files? Video, 00:01:14 Watch: Why is no-one being prosecuted over the Epstein files? BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack. Video, 00:01:52 BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack 'We had a great chat': New Harry Potter on meeting Daniel Radcliffe. Video, 00:00:49 'We had a great chat': New Harry Potter on meeting Daniel Radcliffe How does the public feel about a universal fee for the BBC? Video, 00:01:15 How does the public feel about a universal fee for the BBC? What's behind Marvel's Avengers: Doomsday's bad reviews? Video, 00:00:56 What's behind Marvel's Avengers: Doomsday's bad reviews? What does the £150 'household fee' mean for the BBC? Video, 00:01:02 What does the £150 'household fee' mean for the BBC?",
+              "d_bn": "মার্কিন প্রেসিডেন্ট ডোনাল্ড ট্রাম্প একটি বিল ভেটো দিয়েছেন যা তার প্রশাসনকে প্রয়াত দোষী সাব্যস্ত যৌন অপরাধী জেফরি এপস্টেইনের সাথে যুক্ত আরও ফাইল প্রকাশ করতে বাধ্য করবে। বুধবার বিলটি আইনে পরিণত হওয়ার 20 মিনিট আগে রাষ্ট্রপতির একটি চিঠিতে ভেটো ঘোষণা করা হয়েছিল যা প্রতিনিধি পরিষদে দশ মিনিটের জন্য পাঠ করা হয়েছিল। ট্রাম্প বলেছিলেন যে এই আইনটি \"অসাংবিধানিক, ভিকটিম বিরোধী এবং সাক্ষী বিরোধী বিপর্যয়\" এবং এপস্টাইন ফাইলগুলিকে \"গতকালের পুরানো খবর\" বলে অভিহিত করেছেন। এপস্টেইন ফাইল ট্রান্সপারেন্সি অ্যাক্ট II ভুক্তভোগীদের, কংগ্রেসের সদস্যদের এবং রাষ্ট্রীয় প্রসিকিউটরদের এমন নথিগুলির জন্য বিচার বিভাগের বিরুদ্ধে মামলা করার অনুমতি দেবে যা তারা বিশ্বাস করে যে অবৈধভাবে আটকানো বা সংশোধন করা হয়েছে। দেখুন: মুহূর্ত ট্রাম্পের এপস্টাইন ফাইল ভেটোর সময়সীমার কয়েক মিনিট আগে আসে। ভিডিও, 00:01:37 দেখুন: মুহূর্ত ট্রাম্পের এপস্টাইন ফাইল ভেটো পরবর্তী সময়সীমার কয়েক মিনিট আগে আসে। বিবিসি ব্যাখ্যা করে যে ট্রাম্প-সম্পর্কিত এপস্টাইন ফাইলগুলি ডিওজেকে আটকে রাখার জন্য অভিযুক্ত। ভিডিও, 00:02:54 বিবিসি ব্যাখ্যা করে ট্রাম্প-সম্পর্কিত এপস্টাইন ফাইলগুলি ডিওজেকে আটকে রাখার জন্য অভিযুক্ত করা হয়েছে দেখুন: কেন এপস্টাইন ফাইলগুলির জন্য কাউকে বিচার করা হচ্ছে না? ভিডিও, 00:01:14 দেখুন: কেন এপস্টাইন ফাইলের জন্য কাউকে বিচার করা হচ্ছে না? বিবিসি ভেরিফাই সিসিটিভি ফুটেজ ভেঙ্গেছে যা নিউ ইয়র্কের পাতাল রেলে হামলার আগের মুহূর্তগুলোকে দেখানো হয়েছে। ভিডিও, 00:01:52 বিবিসি ভেরিফাই সিসিটিভি ফুটেজ ভেঙে দিয়েছে মারাত্মক নিউইয়র্ক সাবওয়ে হামলার আগের মুহূর্তগুলি দেখায় 'আমরা একটি দুর্দান্ত চ্যাট করেছি': ড্যানিয়েল র‌্যাডক্লিফের সাথে দেখা করার বিষয়ে নিউ হ্যারি পটার। ভিডিও, 00:00:49 'আমাদের একটি দুর্দান্ত চ্যাট ছিল': ড্যানিয়েল র‌্যাডক্লিফের সাথে দেখা করার জন্য নতুন হ্যারি পটার বিবিসির সর্বজনীন ফি সম্পর্কে জনসাধারণ কেমন অনুভব করে? ভিডিও, 00:01:15 বিবিসির জন্য সর্বজনীন ফি সম্পর্কে জনসাধারণ কেমন অনুভব করে? মার্ভেলের অ্যাভেঞ্জার্সের পিছনে কী রয়েছে: ডুমসডে এর খারাপ পর্যালোচনা? ভিডিও, 00:00:56 মার্ভেল এর অ্যাভেঞ্জারস এর পিছনে কি: ডুমসডে এর খারাপ পর্যালোচনা? BBC এর জন্য £150 'গৃহস্থালী ফি' মানে কি? ভিডিও, 00:01:02 বিবিসির জন্য £150 'পরিবার ফি' মানে কী?",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T07:52:54Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T07:52:54Z",
+                "what": "US President Donald Trump has vetoed a bill that would have forced his administration to release more files connected to the late convicted sex offender Jeffrey Epstein. The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter by the president that was read out to the House of Representatives for ten minutes. Trump said the legislation was \"unconstitutional, anti-victim and anti-witness disaster\" and called the Epstein files \"old yesterday's news\". The Epstein Files Transparency Act II would have allowed victims, members of Congress and state prosecutors to sue the justice department over documents they believe were unlawfully withheld or redacted. Watch: Moment Trump's Epstein files veto comes minutes before deadline. Video, 00:01:37 Watch: Moment Trump's Epstein files veto comes minutes before deadline Up Next. BBC explains the Trump-related Epstein files the DOJ is accused of withholding. Video, 00:02:54 BBC explains the Trump-related Epstein files the DOJ is accused of withholding Watch: Why is no-one being prosecuted over the Epstein files? Video, 00:01:14 Watch: Why is no-one being prosecuted over the Epstein files? BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack. Video, 00:01:52 BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack 'We had a great chat': New Harry Potter on meeting Daniel Radcliffe. Video, 00:00:49 'We had a great chat': New Harry Potter on meeting Daniel Radcliffe How does the public feel about a universal fee for the BBC? Video, 00:01:15 How does the public feel about a universal fee for the BBC? What's behind Marvel's Avengers: Doomsday's bad reviews? Video, 00:00:56 What's behind Marvel's Avengers: Doomsday's bad reviews? What d"
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "translated"
@@ -71020,7 +71368,7 @@
     {
       "date": "2026",
       "source": "researched-archive",
-      "updatedAt": "2026-12-17T07:44:17Z",
+      "updatedAt": "2026-12-17T08:10:52Z",
       "title_en": "Yearly Current Affairs — 2026",
       "title_bn": "বার্ষিক কারেন্ট অ্যাফেয়ার্স — ২০২৬",
       "top": [
@@ -84930,6 +85278,126 @@
               "language": "bn",
               "publishedAt": "2026-12-17T07:00:00Z",
               "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/photo/bangladesh/mhz2h1u2si",
+              "en": "Original Bangla headline: ‘চল ভাই মাঠে যাই বেলা বয়ে যায়’",
+              "bn": "‘চল ভাই মাঠে যাই বেলা বয়ে যায়’",
+              "d_en": "Original Bengali-source description: ‘চল ভাই মাঠে যাই বেলা বয়ে যায়’",
+              "d_bn": "‘চল ভাই মাঠে যাই বেলা বয়ে যায়’",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T08:00:00Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/crime/80yuu3pcma",
+              "en": "Original Bangla headline: জাবির সাবেক ছাত্রদল নেতা পিয়াসকে হত্যার পর মেঝেতে লাশ রেখে তিন দিন একই ফ্ল্যাটে ছিলেন রুমমেট সাজ্জাদ",
+              "bn": "জাবির সাবেক ছাত্রদল নেতা পিয়াসকে হত্যার পর মেঝেতে লাশ রেখে তিন দিন একই ফ্ল্যাটে ছিলেন রুমমেট সাজ্জাদ",
+              "d_en": "Original Bengali-source description: জাবির সাবেক ছাত্রদল নেতা পিয়াসকে হত্যার পর মেঝেতে লাশ রেখে তিন দিন একই ফ্ল্যাটে ছিলেন রুমমেট সাজ্জাদ",
+              "d_bn": "জাবির সাবেক ছাত্রদল নেতা পিয়াসকে হত্যার পর মেঝেতে লাশ রেখে তিন দিন একই ফ্ল্যাটে ছিলেন রুমমেট সাজ্জাদ",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T07:59:09Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/sports/cricket/heu39vo4fa",
+              "en": "Original Bangla headline: উপেক্ষিত সিরাজ উইকেট পাক, চেয়েছিলেন কিষানরা",
+              "bn": "উপেক্ষিত সিরাজ উইকেট পাক, চেয়েছিলেন কিষানরা",
+              "d_en": "Original Bengali-source description: এত আলোচনার কেন্দ্রে থাকা সিরাজ অবশেষে গতকাল শ্রীলঙ্কার বিপক্ষে দ্বিতীয় ওয়ানডেতে একাদশে সুযোগ পেয়েছেন।",
+              "d_bn": "এত আলোচনার কেন্দ্রে থাকা সিরাজ অবশেষে গতকাল শ্রীলঙ্কার বিপক্ষে দ্বিতীয় ওয়ানডেতে একাদশে সুযোগ পেয়েছেন।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T07:53:27Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1191130",
+              "en": "Original Bangla headline: ইউপি নির্বাচনে দলীয় সমর্থন দেওয়া ব্যক্তিদের প্রার্থিতা বাতিলের দাবি",
+              "bn": "ইউপি নির্বাচনে দলীয় সমর্থন দেওয়া ব্যক্তিদের প্রার্থিতা বাতিলের দাবি",
+              "d_en": "Original Bengali-source description: নির্দলীয় স্থানীয় সরকার নির্বাচনে রাজনৈতিক দলগুলোর পক্ষ থেকে প্রার্থী ঘোষণা বা কাউকে আনুষ্ঠানিক সমর্থন দেওয়ার বিরুদ্ধে নির্বাচন কমিশনকে...",
+              "d_bn": "নির্দলীয় স্থানীয় সরকার নির্বাচনে রাজনৈতিক দলগুলোর পক্ষ থেকে প্রার্থী ঘোষণা বা কাউকে আনুষ্ঠানিক সমর্থন দেওয়ার বিরুদ্ধে নির্বাচন কমিশনকে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T07:49:10Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/mass-media/news/1191129",
+              "en": "Original Bangla headline: মাইগ্রেশন মিডিয়া অ্যাওয়ার্ড পেলেন জাগো নিউজের সালাহ উদ্দিন জসিম",
+              "bn": "মাইগ্রেশন মিডিয়া অ্যাওয়ার্ড পেলেন জাগো নিউজের সালাহ উদ্দিন জসিম",
+              "d_en": "Original Bengali-source description: অভিবাসন খাতে অনুসন্ধানী সাংবাদিকতায় অবদানের স্বীকৃতিস্বরূপ ১১তম মাইগ্রেশন মিডিয়া অ্যাওয়ার্ড পেয়েছেন জাগো নিউজের জ্যেষ্ঠ প্রতিবেদক সালাহ উদ্দিন জসিম...",
+              "d_bn": "অভিবাসন খাতে অনুসন্ধানী সাংবাদিকতায় অবদানের স্বীকৃতিস্বরূপ ১১তম মাইগ্রেশন মিডিয়া অ্যাওয়ার্ড পেয়েছেন জাগো নিউজের জ্যেষ্ঠ প্রতিবেদক সালাহ উদ্দিন জসিম...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T07:48:18Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/lifestyle/health/u2s8ewg444",
+              "en": "Original Bangla headline: কিছু মানুষ কেন অন্যের সঙ্গে মিশতে পারে না",
+              "bn": "কিছু মানুষ কেন অন্যের সঙ্গে মিশতে পারে না",
+              "d_en": "Original Bengali-source description: কিছু মানুষ কেন অন্যের সঙ্গে মিশতে পারে না",
+              "d_bn": "কিছু মানুষ কেন অন্যের সঙ্গে মিশতে পারে না",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T07:47:49Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/video/international/kzkkypmtpp",
+              "en": "Original Bangla headline: মোদির সামনে গালিচা নিয়ে ট্রাম্পের মজার মন্তব্য",
+              "bn": "মোদির সামনে গালিচা নিয়ে ট্রাম্পের মজার মন্তব্য",
+              "d_en": "Original Bengali-source description: মোদির সামনে গালিচা নিয়ে ট্রাম্পের মজার মন্তব্য",
+              "d_bn": "মোদির সামনে গালিচা নিয়ে ট্রাম্পের মজার মন্তব্য",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T07:40:00Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/video/international/0qudlegvvk",
+              "en": "Original Bangla headline: মোদির সামনে গালিচা নিয়ে ট্রাম্পের মজার মন্তব্য",
+              "bn": "মোদির সামনে গালিচা নিয়ে ট্রাম্পের মজার মন্তব্য",
+              "d_en": "Original Bengali-source description: মোদির সামনে গালিচা নিয়ে ট্রাম্পের মজার মন্তব্য",
+              "d_bn": "মোদির সামনে গালিচা নিয়ে ট্রাম্পের মজার মন্তব্য",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T07:40:00Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.haal.fashion/arrangement/event/tysst0vz47",
+              "en": "Original Bangla headline: পৌষের শুরুতেই শহুরে শীতের পরিপূর্ণ উদযাপন: আজ মাইডাস সেন্টারে শুরু হয়েছে ‘উইন্টার ফিয়েস্তা’",
+              "bn": "পৌষের শুরুতেই শহুরে শীতের পরিপূর্ণ উদযাপন: আজ মাইডাস সেন্টারে শুরু হয়েছে ‘উইন্টার ফিয়েস্তা’",
+              "d_en": "Original Bengali-source description: শহুরে শীতের পরিপূর্ণ উদযাপন করতে আজ থেকে মাইডাস সেন্টারে চলবে তিন দিনের 'উইন্টার ফিয়েস্তা'। হাল ফ্যাশন ও এনেক্স কমিউনিকেশনস লিমিটেড যৌথভাবে আয়োজন করছে এটি।",
+              "d_bn": "শহুরে শীতের পরিপূর্ণ উদযাপন করতে আজ থেকে মাইডাস সেন্টারে চলবে তিন দিনের 'উইন্টার ফিয়েস্তা'। হাল ফ্যাশন ও এনেক্স কমিউনিকেশনস লিমিটেড যৌথভাবে আয়োজন করছে এটি।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T07:34:01Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/tmrbj1fcnu",
+              "en": "Original Bangla headline: তিতাসের মিটারযুক্ত গ্রাহকেরা ৩০ ঘণ্টা গ্যাস বিল দিতে পারবেন না",
+              "bn": "তিতাসের মিটারযুক্ত গ্রাহকেরা ৩০ ঘণ্টা গ্যাস বিল দিতে পারবেন না",
+              "d_en": "Original Bengali-source description: তিতাসের বিজ্ঞপ্তিতে বলা হয়, কোম্পানির মিটার্ড বিলিং সফটওয়্যার হালনাগাদ করা হবে। বৃহস্পতিবার সন্ধ্যা ৬টা থেকে শুক্রবার দিবাগত রাত ১২টা পর্যন্ত এই কার্যক্রম চলবে।",
+              "d_bn": "তিতাসের বিজ্ঞপ্তিতে বলা হয়, কোম্পানির মিটার্ড বিলিং সফটওয়্যার হালনাগাদ করা হবে। বৃহস্পতিবার সন্ধ্যা ৬টা থেকে শুক্রবার দিবাগত রাত ১২টা পর্যন্ত এই কার্যক্রম চলবে।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T07:31:50Z",
+              "date": "2026-12-17"
             }
           ]
         },
@@ -86283,6 +86751,18 @@
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/sports/football/1191131",
+              "en": "Original Bangla headline: ট্রাম্পকে শান্তি পুরস্কার দিয়ে সমালোচনার মুখে ফিফা, আনা হচ্ছে পরিবর্তন",
+              "bn": "ট্রাম্পকে শান্তি পুরস্কার দিয়ে সমালোচনার মুখে ফিফা, আনা হচ্ছে পরিবর্তন",
+              "d_en": "Original Bengali-source description: ফিফার বিতর্কিত শান্তি পুরস্কারের লক্ষ্য ও ধরন পরিবর্তনের উদ্যোগ নেওয়া হয়েছে। বিশ্বজুড়ে সমালোচনার মুখে প্রথমবারের মতো যুক্তরাষ্ট্রের প্রেসিডেন্ট ডোনাল্ড ট্রাম্পকে এই পুরস্কার দেওয়ার পর এবার ফুটবলে অবদান ও প্রভাবকে...",
+              "d_bn": "ফিফার বিতর্কিত শান্তি পুরস্কারের লক্ষ্য ও ধরন পরিবর্তনের উদ্যোগ নেওয়া হয়েছে। বিশ্বজুড়ে সমালোচনার মুখে প্রথমবারের মতো যুক্তরাষ্ট্রের প্রেসিডেন্ট ডোনাল্ড ট্রাম্পকে এই পুরস্কার দেওয়ার পর এবার ফুটবলে অবদান ও প্রভাবকে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T07:50:25Z",
+              "date": "2026-12-17"
             }
           ]
         },
@@ -92233,6 +92713,30 @@
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "translated"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/campus/news/1191133",
+              "en": "Original Bangla headline: বিজয় দিবসের খাবার বঞ্চিত নজরুল বিশ্ববিদ্যালয়ের ৭১ শতাংশ শিক্ষার্থী",
+              "bn": "বিজয় দিবসের খাবার বঞ্চিত নজরুল বিশ্ববিদ্যালয়ের ৭১ শতাংশ শিক্ষার্থী",
+              "d_en": "Original Bengali-source description: বিজয়ের আনন্দ সবার হলেও জাতীয় কবি কাজী নজরুল ইসলাম বিশ্ববিদ্যালয়ে বিজয় দিবসের খাবার থেকে বঞ্চিত হয়েছেন বিশ্ববিদ্যালয়ের ৭১ শতাংশ শিক্ষার্থী...",
+              "d_bn": "বিজয়ের আনন্দ সবার হলেও জাতীয় কবি কাজী নজরুল ইসলাম বিশ্ববিদ্যালয়ে বিজয় দিবসের খাবার থেকে বঞ্চিত হয়েছেন বিশ্ববিদ্যালয়ের ৭১ শতাংশ শিক্ষার্থী...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T08:06:00Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/education/news/1191132",
+              "en": "Original Bangla headline: ঢাকা সেন্ট্রাল ইউনিভার্সিটির ৩য় বর্ষের কোর্স এনরোলমেন্ট শুরু",
+              "bn": "ঢাকা সেন্ট্রাল ইউনিভার্সিটির ৩য় বর্ষের কোর্স এনরোলমেন্ট শুরু",
+              "d_en": "Original Bengali-source description: ঢাকা বিশ্ববিদ্যালয় থেকে মাইগ্রেশন করা ২০২৫ সালের স্নাতক (সম্মান) তৃতীয় বর্ষের পরীক্ষায় অংশগ্রহণেচ্ছু শিক্ষার্থীদের জন্য অনলাইন কোর্স এনরোলমেন্ট শুরু করেছে ঢাকা...",
+              "d_bn": "ঢাকা বিশ্ববিদ্যালয় থেকে মাইগ্রেশন করা ২০২৫ সালের স্নাতক (সম্মান) তৃতীয় বর্ষের পরীক্ষায় অংশগ্রহণেচ্ছু শিক্ষার্থীদের জন্য অনলাইন কোর্স এনরোলমেন্ট শুরু করেছে ঢাকা...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T07:58:47Z",
+              "date": "2026-12-17"
             }
           ]
         },
@@ -97722,6 +98226,24 @@
               "det": {
                 "upd": "2026-12-17T07:10:00Z",
                 "what": "Four men sustained burn injuries in an explosion at Bhojeshwar Bazar in Shariatpur's Naria upazila last night (16 December), with a doctor reporting an odour of chemicals and explosive substances on their bodies. The blast occurred around 8pm near the house of Rasel Howladar, joint general secretary of Naria upazila BNP. Police and the hospital physician have offered differing preliminary accounts regarding the nature of the explosion, with its actual cause yet to be confirmed. Naria Police Station Officer-in-Charge Anwar Hossain said police had received reports of several people being injured in an explosion at a house near Bhojeshwar Bazar. Police personnel were sent to the scene after receiving the report, he said, adding that they had initially heard that the explosion might have been caused by a gas cylinder. However, he said he did not have further details about the incident. Additional Superintendent of Police (Crime and Operations) Zakaria Rahman said he had received information that one person had been injured in a crude bomb explosion and taken to Shariatpur Sadar Hospital for treatment. According to local residents and Naria police, people rushed to the scene after hearing the loud explosion and found four men lying injured. Locals rescued them and took them to Shariatpur Sadar Hospital. The injured were identified as Siam, 35, Rajan Mokdam, 30, Hasan Kazi, 30, and Jony, 30. Further details about their identities and current conditions were not immediately available. After receiving initial treatment at the hospital's emergency department, all four were taken to Dhaka by their relatives for advanced treatment. Abdur Rashid, a physician at the emergency department of Shariatpur Sadar Hospital, told the media that the four injured men had been brought to the ho"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "translated"
+            },
+            {
+              "src": "BBC World",
+              "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
+              "en": "Watch: Moment Trump's Epstein files veto comes minutes before deadline",
+              "bn": "দেখুন: মুহূর্ত ট্রাম্পের এপস্টাইন ফাইল ভেটোর সময়সীমার কয়েক মিনিট আগে আসে",
+              "d_en": "US President Donald Trump has vetoed a bill that would have forced his administration to release more files connected to the late convicted sex offender Jeffrey Epstein. The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter by the president that was read out to the House of Representatives for ten minutes. Trump said the legislation was \"unconstitutional, anti-victim and anti-witness disaster\" and called the Epstein files \"old yesterday's news\". The Epstein Files Transparency Act II would have allowed victims, members of Congress and state prosecutors to sue the justice department over documents they believe were unlawfully withheld or redacted. Watch: Moment Trump's Epstein files veto comes minutes before deadline. Video, 00:01:37 Watch: Moment Trump's Epstein files veto comes minutes before deadline Up Next. BBC explains the Trump-related Epstein files the DOJ is accused of withholding. Video, 00:02:54 BBC explains the Trump-related Epstein files the DOJ is accused of withholding Watch: Why is no-one being prosecuted over the Epstein files? Video, 00:01:14 Watch: Why is no-one being prosecuted over the Epstein files? BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack. Video, 00:01:52 BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack 'We had a great chat': New Harry Potter on meeting Daniel Radcliffe. Video, 00:00:49 'We had a great chat': New Harry Potter on meeting Daniel Radcliffe How does the public feel about a universal fee for the BBC? Video, 00:01:15 How does the public feel about a universal fee for the BBC? What's behind Marvel's Avengers: Doomsday's bad reviews? Video, 00:00:56 What's behind Marvel's Avengers: Doomsday's bad reviews? What does the £150 'household fee' mean for the BBC? Video, 00:01:02 What does the £150 'household fee' mean for the BBC?",
+              "d_bn": "মার্কিন প্রেসিডেন্ট ডোনাল্ড ট্রাম্প একটি বিল ভেটো দিয়েছেন যা তার প্রশাসনকে প্রয়াত দোষী সাব্যস্ত যৌন অপরাধী জেফরি এপস্টেইনের সাথে যুক্ত আরও ফাইল প্রকাশ করতে বাধ্য করবে। বুধবার বিলটি আইনে পরিণত হওয়ার 20 মিনিট আগে রাষ্ট্রপতির একটি চিঠিতে ভেটো ঘোষণা করা হয়েছিল যা প্রতিনিধি পরিষদে দশ মিনিটের জন্য পাঠ করা হয়েছিল। ট্রাম্প বলেছিলেন যে এই আইনটি \"অসাংবিধানিক, ভিকটিম বিরোধী এবং সাক্ষী বিরোধী বিপর্যয়\" এবং এপস্টাইন ফাইলগুলিকে \"গতকালের পুরানো খবর\" বলে অভিহিত করেছেন। এপস্টেইন ফাইল ট্রান্সপারেন্সি অ্যাক্ট II ভুক্তভোগীদের, কংগ্রেসের সদস্যদের এবং রাষ্ট্রীয় প্রসিকিউটরদের এমন নথিগুলির জন্য বিচার বিভাগের বিরুদ্ধে মামলা করার অনুমতি দেবে যা তারা বিশ্বাস করে যে অবৈধভাবে আটকানো বা সংশোধন করা হয়েছে। দেখুন: মুহূর্ত ট্রাম্পের এপস্টাইন ফাইল ভেটোর সময়সীমার কয়েক মিনিট আগে আসে। ভিডিও, 00:01:37 দেখুন: মুহূর্ত ট্রাম্পের এপস্টাইন ফাইল ভেটো পরবর্তী সময়সীমার কয়েক মিনিট আগে আসে। বিবিসি ব্যাখ্যা করে যে ট্রাম্প-সম্পর্কিত এপস্টাইন ফাইলগুলি ডিওজেকে আটকে রাখার জন্য অভিযুক্ত। ভিডিও, 00:02:54 বিবিসি ব্যাখ্যা করে ট্রাম্প-সম্পর্কিত এপস্টাইন ফাইলগুলি ডিওজেকে আটকে রাখার জন্য অভিযুক্ত করা হয়েছে দেখুন: কেন এপস্টাইন ফাইলগুলির জন্য কাউকে বিচার করা হচ্ছে না? ভিডিও, 00:01:14 দেখুন: কেন এপস্টাইন ফাইলের জন্য কাউকে বিচার করা হচ্ছে না? বিবিসি ভেরিফাই সিসিটিভি ফুটেজ ভেঙ্গেছে যা নিউ ইয়র্কের পাতাল রেলে হামলার আগের মুহূর্তগুলোকে দেখানো হয়েছে। ভিডিও, 00:01:52 বিবিসি ভেরিফাই সিসিটিভি ফুটেজ ভেঙে দিয়েছে মারাত্মক নিউইয়র্ক সাবওয়ে হামলার আগের মুহূর্তগুলি দেখায় 'আমরা একটি দুর্দান্ত চ্যাট করেছি': ড্যানিয়েল র‌্যাডক্লিফের সাথে দেখা করার বিষয়ে নিউ হ্যারি পটার। ভিডিও, 00:00:49 'আমাদের একটি দুর্দান্ত চ্যাট ছিল': ড্যানিয়েল র‌্যাডক্লিফের সাথে দেখা করার জন্য নতুন হ্যারি পটার বিবিসির সর্বজনীন ফি সম্পর্কে জনসাধারণ কেমন অনুভব করে? ভিডিও, 00:01:15 বিবিসির জন্য সর্বজনীন ফি সম্পর্কে জনসাধারণ কেমন অনুভব করে? মার্ভেলের অ্যাভেঞ্জার্সের পিছনে কী রয়েছে: ডুমসডে এর খারাপ পর্যালোচনা? ভিডিও, 00:00:56 মার্ভেল এর অ্যাভেঞ্জারস এর পিছনে কি: ডুমসডে এর খারাপ পর্যালোচনা? BBC এর জন্য £150 'গৃহস্থালী ফি' মানে কি? ভিডিও, 00:01:02 বিবিসির জন্য £150 'পরিবার ফি' মানে কী?",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T07:52:54Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T07:52:54Z",
+                "what": "US President Donald Trump has vetoed a bill that would have forced his administration to release more files connected to the late convicted sex offender Jeffrey Epstein. The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter by the president that was read out to the House of Representatives for ten minutes. Trump said the legislation was \"unconstitutional, anti-victim and anti-witness disaster\" and called the Epstein files \"old yesterday's news\". The Epstein Files Transparency Act II would have allowed victims, members of Congress and state prosecutors to sue the justice department over documents they believe were unlawfully withheld or redacted. Watch: Moment Trump's Epstein files veto comes minutes before deadline. Video, 00:01:37 Watch: Moment Trump's Epstein files veto comes minutes before deadline Up Next. BBC explains the Trump-related Epstein files the DOJ is accused of withholding. Video, 00:02:54 BBC explains the Trump-related Epstein files the DOJ is accused of withholding Watch: Why is no-one being prosecuted over the Epstein files? Video, 00:01:14 Watch: Why is no-one being prosecuted over the Epstein files? BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack. Video, 00:01:52 BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack 'We had a great chat': New Harry Potter on meeting Daniel Radcliffe. Video, 00:00:49 'We had a great chat': New Harry Potter on meeting Daniel Radcliffe How does the public feel about a universal fee for the BBC? Video, 00:01:15 How does the public feel about a universal fee for the BBC? What's behind Marvel's Avengers: Doomsday's bad reviews? Video, 00:00:56 What's behind Marvel's Avengers: Doomsday's bad reviews? What d"
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "translated"
@@ -104295,7 +104817,7 @@
   "digest": [
     {
       "date": "2026-12-17",
-      "updatedAt": "2026-12-17T07:44:17Z",
+      "updatedAt": "2026-12-17T08:10:52Z",
       "topics": [
         {
           "cat": "intl",
@@ -107650,6 +108172,160 @@
           "url": "https://www.prothomalo.com/world/africa/15p5mimsl0",
           "date": "2026-12-17",
           "publishedAt": "2026-12-17T07:00:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "intl",
+          "title_en": "Original Bangla headline: বিজয় দিবসের খাবার বঞ্চিত নজরুল বিশ্ববিদ্যালয়ের ৭১ শতাংশ শিক্ষার্থী",
+          "title_bn": "বিজয় দিবসের খাবার বঞ্চিত নজরুল বিশ্ববিদ্যালয়ের ৭১ শতাংশ শিক্ষার্থী",
+          "sum_bn": "বিজয়ের আনন্দ সবার হলেও জাতীয় কবি কাজী নজরুল ইসলাম বিশ্ববিদ্যালয়ে বিজয় দিবসের খাবার থেকে বঞ্চিত হয়েছেন বিশ্ববিদ্যালয়ের ৭১ শতাংশ শিক্ষার্থী...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/campus/news/1191133",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T08:06:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: ‘চল ভাই মাঠে যাই বেলা বয়ে যায়’",
+          "title_bn": "‘চল ভাই মাঠে যাই বেলা বয়ে যায়’",
+          "sum_bn": "‘চল ভাই মাঠে যাই বেলা বয়ে যায়’",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/photo/bangladesh/mhz2h1u2si",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T08:00:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: জাবির সাবেক ছাত্রদল নেতা পিয়াসকে হত্যার পর মেঝেতে লাশ রেখে তিন দিন একই ফ্ল্যাটে ছিলেন রুমমেট সাজ্জাদ",
+          "title_bn": "জাবির সাবেক ছাত্রদল নেতা পিয়াসকে হত্যার পর মেঝেতে লাশ রেখে তিন দিন একই ফ্ল্যাটে ছিলেন রুমমেট সাজ্জাদ",
+          "sum_bn": "জাবির সাবেক ছাত্রদল নেতা পিয়াসকে হত্যার পর মেঝেতে লাশ রেখে তিন দিন একই ফ্ল্যাটে ছিলেন রুমমেট সাজ্জাদ",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/bangladesh/crime/80yuu3pcma",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T07:59:09Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "intl",
+          "title_en": "Original Bangla headline: ঢাকা সেন্ট্রাল ইউনিভার্সিটির ৩য় বর্ষের কোর্স এনরোলমেন্ট শুরু",
+          "title_bn": "ঢাকা সেন্ট্রাল ইউনিভার্সিটির ৩য় বর্ষের কোর্স এনরোলমেন্ট শুরু",
+          "sum_bn": "ঢাকা বিশ্ববিদ্যালয় থেকে মাইগ্রেশন করা ২০২৫ সালের স্নাতক (সম্মান) তৃতীয় বর্ষের পরীক্ষায় অংশগ্রহণেচ্ছু শিক্ষার্থীদের জন্য অনলাইন কোর্স এনরোলমেন্ট শুরু করেছে ঢাকা...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/education/news/1191132",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T07:58:47Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: উপেক্ষিত সিরাজ উইকেট পাক, চেয়েছিলেন কিষানরা",
+          "title_bn": "উপেক্ষিত সিরাজ উইকেট পাক, চেয়েছিলেন কিষানরা",
+          "sum_bn": "এত আলোচনার কেন্দ্রে থাকা সিরাজ অবশেষে গতকাল শ্রীলঙ্কার বিপক্ষে দ্বিতীয় ওয়ানডেতে একাদশে সুযোগ পেয়েছেন।",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/sports/cricket/heu39vo4fa",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T07:53:27Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "pol",
+          "title_en": "Watch: Moment Trump's Epstein files veto comes minutes before deadline",
+          "title_bn": "",
+          "sum_bn": "",
+          "src": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T07:52:54Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "sport",
+          "title_en": "Original Bangla headline: ট্রাম্পকে শান্তি পুরস্কার দিয়ে সমালোচনার মুখে ফিফা, আনা হচ্ছে পরিবর্তন",
+          "title_bn": "ট্রাম্পকে শান্তি পুরস্কার দিয়ে সমালোচনার মুখে ফিফা, আনা হচ্ছে পরিবর্তন",
+          "sum_bn": "ফিফার বিতর্কিত শান্তি পুরস্কারের লক্ষ্য ও ধরন পরিবর্তনের উদ্যোগ নেওয়া হয়েছে। বিশ্বজুড়ে সমালোচনার মুখে প্রথমবারের মতো যুক্তরাষ্ট্রের প্রেসিডেন্ট ডোনাল্ড ট্রাম্পকে এই পুরস্কার দেওয়ার পর এবার ফুটবলে অবদান ও প্রভাবকে...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/sports/football/1191131",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T07:50:25Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: ইউপি নির্বাচনে দলীয় সমর্থন দেওয়া ব্যক্তিদের প্রার্থিতা বাতিলের দাবি",
+          "title_bn": "ইউপি নির্বাচনে দলীয় সমর্থন দেওয়া ব্যক্তিদের প্রার্থিতা বাতিলের দাবি",
+          "sum_bn": "নির্দলীয় স্থানীয় সরকার নির্বাচনে রাজনৈতিক দলগুলোর পক্ষ থেকে প্রার্থী ঘোষণা বা কাউকে আনুষ্ঠানিক সমর্থন দেওয়ার বিরুদ্ধে নির্বাচন কমিশনকে...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1191130",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T07:49:10Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: মাইগ্রেশন মিডিয়া অ্যাওয়ার্ড পেলেন জাগো নিউজের সালাহ উদ্দিন জসিম",
+          "title_bn": "মাইগ্রেশন মিডিয়া অ্যাওয়ার্ড পেলেন জাগো নিউজের সালাহ উদ্দিন জসিম",
+          "sum_bn": "অভিবাসন খাতে অনুসন্ধানী সাংবাদিকতায় অবদানের স্বীকৃতিস্বরূপ ১১তম মাইগ্রেশন মিডিয়া অ্যাওয়ার্ড পেয়েছেন জাগো নিউজের জ্যেষ্ঠ প্রতিবেদক সালাহ উদ্দিন জসিম...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/mass-media/news/1191129",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T07:48:18Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: কিছু মানুষ কেন অন্যের সঙ্গে মিশতে পারে না",
+          "title_bn": "কিছু মানুষ কেন অন্যের সঙ্গে মিশতে পারে না",
+          "sum_bn": "কিছু মানুষ কেন অন্যের সঙ্গে মিশতে পারে না",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/lifestyle/health/u2s8ewg444",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T07:47:49Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: মোদির সামনে গালিচা নিয়ে ট্রাম্পের মজার মন্তব্য",
+          "title_bn": "মোদির সামনে গালিচা নিয়ে ট্রাম্পের মজার মন্তব্য",
+          "sum_bn": "মোদির সামনে গালিচা নিয়ে ট্রাম্পের মজার মন্তব্য",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/video/international/kzkkypmtpp",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T07:40:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: মোদির সামনে গালিচা নিয়ে ট্রাম্পের মজার মন্তব্য",
+          "title_bn": "মোদির সামনে গালিচা নিয়ে ট্রাম্পের মজার মন্তব্য",
+          "sum_bn": "মোদির সামনে গালিচা নিয়ে ট্রাম্পের মজার মন্তব্য",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/video/international/0qudlegvvk",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T07:40:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: পৌষের শুরুতেই শহুরে শীতের পরিপূর্ণ উদযাপন: আজ মাইডাস সেন্টারে শুরু হয়েছে ‘উইন্টার ফিয়েস্তা’",
+          "title_bn": "পৌষের শুরুতেই শহুরে শীতের পরিপূর্ণ উদযাপন: আজ মাইডাস সেন্টারে শুরু হয়েছে ‘উইন্টার ফিয়েস্তা’",
+          "sum_bn": "শহুরে শীতের পরিপূর্ণ উদযাপন করতে আজ থেকে মাইডাস সেন্টারে চলবে তিন দিনের 'উইন্টার ফিয়েস্তা'। হাল ফ্যাশন ও এনেক্স কমিউনিকেশনস লিমিটেড যৌথভাবে আয়োজন করছে এটি।",
+          "src": "Prothom Alo",
+          "url": "https://www.haal.fashion/arrangement/event/tysst0vz47",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T07:34:01Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: তিতাসের মিটারযুক্ত গ্রাহকেরা ৩০ ঘণ্টা গ্যাস বিল দিতে পারবেন না",
+          "title_bn": "তিতাসের মিটারযুক্ত গ্রাহকেরা ৩০ ঘণ্টা গ্যাস বিল দিতে পারবেন না",
+          "sum_bn": "তিতাসের বিজ্ঞপ্তিতে বলা হয়, কোম্পানির মিটার্ড বিলিং সফটওয়্যার হালনাগাদ করা হবে। বৃহস্পতিবার সন্ধ্যা ৬টা থেকে শুক্রবার দিবাগত রাত ১২টা পর্যন্ত এই কার্যক্রম চলবে।",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/bangladesh/tmrbj1fcnu",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T07:31:50Z",
           "feed": "rss"
         }
       ],
@@ -135666,7 +136342,7 @@
     ]
   },
   "collectorStatus": {
-    "checkedAt": "2026-12-17T07:45:03Z",
+    "checkedAt": "2026-12-17T08:11:25Z",
     "intervalMinutes": 15,
     "status": "warning",
     "feeds": [
@@ -135681,44 +136357,44 @@
         "source": "bdnews24",
         "status": "ok",
         "items": 20,
-        "seconds": 0.2
+        "seconds": 0.3
       },
       {
         "source": "The Business Standard",
         "status": "ok",
         "items": 20,
-        "seconds": 0.0
+        "seconds": 0.1
       },
       {
         "source": "Prothom Alo",
         "status": "ok",
-        "items": 59,
-        "seconds": 0.1
+        "items": 60,
+        "seconds": 0.2
       },
       {
         "source": "Jago News 24",
         "status": "ok",
         "items": 80,
-        "seconds": 1.6
+        "seconds": 1.5
       },
       {
         "source": "New Age",
         "status": "error",
         "items": 0,
-        "seconds": 6.1,
+        "seconds": 6.3,
         "message": "Request failed after 3 attempts: HTTP Error 403: Forbidden"
       },
       {
         "source": "BBC World",
         "status": "ok",
-        "items": 28,
-        "seconds": 0.2
+        "items": 30,
+        "seconds": 0.1
       },
       {
         "source": "UN News",
         "status": "ok",
         "items": 21,
-        "seconds": 0.0
+        "seconds": 0.1
       }
     ],
     "feedSuccess": 6,
@@ -135727,7 +136403,7 @@
       "source": "Teletalk official live jobs list",
       "status": "ok",
       "activeJobs": 43,
-      "checkedAt": "2026-12-17T07:45:03Z"
+      "checkedAt": "2026-12-17T08:11:25Z"
     },
     "privateJobs": {
       "status": "error",
@@ -135737,8 +136413,8 @@
       "checkedAt": "2026-12-17"
     },
     "privateJobsChanged": false,
-    "newRssStories": 22,
-    "existingStoriesEnriched": 15,
+    "newRssStories": 14,
+    "existingStoriesEnriched": 0,
     "archiveHeadlinesAdded": 0,
     "jobsChanged": false,
     "result": "published"

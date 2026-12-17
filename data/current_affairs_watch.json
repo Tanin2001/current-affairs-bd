@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-17T13:44:13+06:00",
+  "checkedAt": "2026-12-17T14:10:49+06:00",
   "status": "warning",
   "feedSuccess": 6,
   "feedTotal": 8,
-  "newItems": 5,
+  "newItems": 3,
   "translatedTitles": 8,
   "feeds": [
     {
@@ -26,12 +26,12 @@
     {
       "source": "Prothom Alo",
       "status": "ok",
-      "items": 4
+      "items": 3
     },
     {
       "source": "Jago News 24",
       "status": "ok",
-      "items": 6
+      "items": 7
     },
     {
       "source": "New Age",
@@ -42,7 +42,7 @@
     {
       "source": "BBC World",
       "status": "ok",
-      "items": 4
+      "items": 6
     },
     {
       "source": "UN News",
@@ -273,6 +273,19 @@
       "recordType": "publisher-headline"
     },
     {
+      "id": "watch-254008f64e9ac1e8",
+      "category": "bd",
+      "date": "2026-12-17",
+      "title": "ইউপি নির্বাচনে দলীয় সমর্থন দেওয়া ব্যক্তিদের প্রার্থিতা বাতিলের দাবি",
+      "title_bn": "",
+      "summary": "নির্দলীয় স্থানীয় সরকার নির্বাচনে রাজনৈতিক দলগুলোর পক্ষ থেকে প্রার্থী ঘোষণা বা কাউকে আনুষ্ঠানিক সমর্থন দেওয়ার বিরুদ্ধে নির্বাচন কমিশনকে...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/national/news/1191130",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
       "id": "watch-dade18c0679bc816",
       "category": "bd",
       "date": "2026-12-17",
@@ -468,6 +481,32 @@
       "recordType": "publisher-headline"
     },
     {
+      "id": "watch-6b523d90eb9fbc28",
+      "category": "intl",
+      "date": "2026-12-17",
+      "title": "Watch: Moment Trump's Epstein files veto comes minutes before deadline",
+      "title_bn": "দেখুন: মুহূর্ত ট্রাম্পের এপস্টাইন ফাইল ভেটোর সময়সীমার কয়েক মিনিট আগে আসে",
+      "summary": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter by the president that was read out to the House of Representatives for ten minutes.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-c10984618c59d16e",
+      "category": "intl",
+      "date": "2026-12-17",
+      "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+      "title_bn": "জেলেনস্কি বলেছেন, ট্রাম্প মন্তব্য করেছেন যে ইউক্রেন শান্তি চুক্তি 'বাজে' চায় না",
+      "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
       "id": "watch-aab60c6ea2abfb6d",
       "category": "intl",
       "date": "2026-12-17",
@@ -563,7 +602,7 @@
       "category": "intl",
       "date": "2026-12-15",
       "title": "Cuba facing its ‘most difficult year’ in decades",
-      "title_bn": "",
+      "title_bn": "কয়েক দশকের মধ্যে কিউবা তার 'সবচেয়ে কঠিন বছরের' মুখোমুখি",
       "summary": "Health, water and food needs across Cuba have grown dramatically since US sanctions were tightened in January, in what may be the most difficult year in the country’s recent history, the UN’s top official there told journalists on Tuesday.",
       "source": "UN News",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169010",
@@ -576,7 +615,7 @@
       "category": "intl",
       "date": "2026-12-15",
       "title": "Security Council LIVE: Young peacebuilders need a seat at the table, funding and protection",
-      "title_bn": "",
+      "title_bn": "নিরাপত্তা পরিষদ লাইভ: তরুণ শান্তি নির্মাতাদের টেবিলে একটি আসন, তহবিল এবং সুরক্ষা প্রয়োজন",
       "summary": "Eleven years after the Security Council first recognised that young people have a vital part to play in building lasting peace, ambassadors are meeting in New York Tuesday to take stock. There has been real progress, but young peacebuilders still too often lack influence, funding and protection – and the space to speak out is shrinking.",
       "source": "UN News",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169008",
@@ -589,7 +628,7 @@
       "category": "intl",
       "date": "2026-12-15",
       "title": "Security Council LIVE: ‘Libya must not become an arena for external conflict’",
-      "title_bn": "",
+      "title_bn": "নিরাপত্তা পরিষদ লাইভ: 'লিবিয়াকে বাহ্যিক সংঘাতের ক্ষেত্র হয়ে উঠতে হবে না'",
       "summary": "Libya’s long-stalled path to elections opened up in August, when rival blocs signed a UN-brokered deal for presidential and parliamentary polls under a unified government within two years. The country’s de facto upper house of parliament – The High Council of State – initially rejected it, but ambassadors heard Tuesday in New York that more than half its members have now signed on. Meanwhile insecurity, smuggling and soaring prices are fuelling public anger.",
       "source": "UN News",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169006",
@@ -602,7 +641,7 @@
       "category": "intl",
       "date": "2026-12-15",
       "title": "AI is outpacing the rules, UN chief warns as global internet forum opens in Nairobi",
-      "title_bn": "",
+      "title_bn": "AI নিয়মের বাইরে চলে যাচ্ছে, নাইরোবিতে গ্লোবাল ইন্টারনেট ফোরাম খোলার সাথে সাথে জাতিসংঘের প্রধান সতর্ক করেছেন",
       "summary": "The people who build or govern the internet and those whose lives continue to be shaped by it have gathered in the Kenyan capital this week to help forge a resilient global digital future amid the promise and threat of artificial intelligence (AI).",
       "source": "UN News",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169005",
@@ -615,7 +654,7 @@
       "category": "intl",
       "date": "2026-12-14",
       "title": "Syria finds two more suspected chemical bombs, watchdog tells Security Council",
-      "title_bn": "",
+      "title_bn": "সিরিয়া আরও দুটি সন্দেহভাজন রাসায়নিক বোমার সন্ধান পেয়েছে, নিরাপত্তা পরিষদকে পর্যবেক্ষণকারী সংস্থা জানিয়েছে",
       "summary": "Syrian authorities have found two more large chemical bombs of the type used in the deadly 2017 sarin attack on Khan Shaykhun, the head of the global chemical weapons watchdog told the UN Security Council on Monday, hailing the work as “successful multilateralism in action”.",
       "source": "UN News",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169002",
@@ -628,7 +667,7 @@
       "category": "intl",
       "date": "2026-12-14",
       "title": "‘Imperfect, yes. But indispensable’: Guterres reflects on a decade leading the UN",
-      "title_bn": "",
+      "title_bn": "'অসম্পূর্ণ, হ্যাঁ। কিন্তু অপরিহার্য': গুতেরেস জাতিসংঘের নেতৃত্বাধীন এক দশকের প্রতিফলন করেছেন",
       "summary": "As he prepares to step down after a decade at the helm of the United Nations, Secretary-General António Guterres addressed the General Assembly on Monday, reflecting on his work, the state of the world and the future of the Organization.",
       "source": "UN News",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169000",
