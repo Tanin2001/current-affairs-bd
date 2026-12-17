@@ -1,170 +1,174 @@
 #!/usr/bin/env python3
-"""Discover exam-relevant, source-linked current-affairs leads from public RSS feeds.
+"""Build the high-priority, source-linked Current Affairs watch list.
 
-This deliberately creates a review/watch list, not fabricated curated entries.
-It does not write data/current_affairs.json or generate explanations/MCQs.
+This is a discovery feed, not an AI fact checker. It stores recent publisher
+headlines that match the repository's exam-relevance rules. Curated facts and
+Quiz Center MCQs remain in data/current_affairs.json and are never fabricated.
 """
 from __future__ import annotations
+
 import datetime as dt
-import email.utils
+import hashlib
 import json
-import re
-import time
-import urllib.request
-import xml.etree.ElementTree as ET
+import sys
 from pathlib import Path
-from urllib.parse import urljoin
+from urllib.parse import urlsplit, urlunsplit
+from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "data" / "current_affairs_watch.json"
-TZ = dt.timezone.utc
-NOW = dt.datetime.now(TZ)
-CUTOFF = NOW - dt.timedelta(days=14)
-HEADERS = {"User-Agent": "CurrentAffairsBD/1.0 (+https://tanin2001.github.io/current-affairs-bd/)"}
-FEEDS = [
-    ("The Daily Star", "https://www.thedailystar.net/frontpage/rss.xml", "bd"),
-    ("bdnews24", "https://prod-qt-images.s3.amazonaws.com/production/bdnews24-english/feed.xml", "bd"),
-    ("The Business Standard", "https://www.tbsnews.net/top-news/rss.xml", "bd"),
-    ("Prothom Alo", "https://www.prothomalo.com/feed/", "bd"),
-    ("Jago News 24", "https://www.jagonews24.com/rss/rss.xml", "bd"),
-    ("BBC World", "https://feeds.bbci.co.uk/news/world/rss.xml", "intl"),
-    ("UN News", "https://news.un.org/feed/subscribe/en/news/all/rss.xml", "intl"),
-]
-# High-value themes commonly tested in Bangladesh recruitment examinations.
-KEYWORDS = [
-    "budget", "gdp", "inflation", "remittance", "foreign reserve", "foreign exchange",
-    "export", "import", "trade deficit", "balance of payments", "bangladesh bank",
-    "interest rate", "monetary policy", "national election", "parliament", "constitution",
-    "chief election commissioner", "supreme court", "high court", "ordinance",
-    "treaty", "agreement", "memorandum of understanding", "fta", "free trade",
-    "united nations", "un secretary-general", "unesco", "who ", "world health organization",
-    "world bank", "imf", "wto", "ilo", "unicef", "unfccc", "cop30", "cop31",
-    "climate change", "biodiversity", "nobel", "pulitzer", "oscar", "world cup",
-    "olympic", "asian games", "metro rail", "padma bridge", "deep sea port",
-    "rooppur", "nuclear power", "blue economy", "lDC", "graduation",
-    "জাতীয় বাজেট", "বাজেট", "জিডিপি", "মূল্যস্ফীতি", "রেমিট্যান্স", "রিজার্ভ",
-    "রপ্তানি", "আমদানি", "বাণিজ্য ঘাটতি", "বাংলাদেশ ব্যাংক", "মুদ্রানীতি",
-    "জাতীয় নির্বাচন", "সংসদ", "সংবিধান", "নির্বাচন কমিশন", "সুপ্রিম কোর্ট",
-    "চুক্তি", "সমঝোতা স্মারক", "জাতিসংঘ", "ইউনেস্কো", "বিশ্ব স্বাস্থ্য সংস্থা",
-    "বিশ্বব্যাংক", "আইএমএফ", "বিশ্ব বাণিজ্য সংস্থা", "জলবায়ু পরিবর্তন",
-    "নোবেল", "অস্কার", "বিশ্বকাপ", "অলিম্পিক", "মেট্রোরেল", "পদ্মা সেতু",
-    "রূপপুর", "পারমাণবিক বিদ্যুৎ", "এলডিসি উত্তরণ",
-]
-INTERNATIONAL_HINTS = (
-    "united nations", "un secretary", "unesco", "world health", "world bank", "imf",
-    "wto", "ilo", "unicef", "unfccc", "cop30", "cop31", "nobel", "olympic",
-    "world cup", "asian games", "g20", "nato", "eu ", "european union",
-    "আন্তর্জাতিক", "জাতিসংঘ", "ইউনেস্কো", "বিশ্ব স্বাস্থ্য সংস্থা", "বিশ্বব্যাংক",
-    "আইএমএফ", "বিশ্ব বাণিজ্য সংস্থা", "জলবায়ু", "নোবেল", "অলিম্পিক", "বিশ্বকাপ",
-)
+TZ = ZoneInfo("Asia/Dhaka")
+NOW = dt.datetime.now(dt.timezone.utc)
+CUTOFF = NOW - dt.timedelta(days=3)
+RETAIN_AFTER = NOW - dt.timedelta(days=7)
+MAX_ITEMS = 60
+TRANSLATE_LIMIT = 8
 
-def clean(value: str) -> str:
-    return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", value or "")).strip()
+sys.path.insert(0, str(ROOT / "scripts"))
+import live_collector as collector
+import update_archive as archive_rules
 
-def parse_date(value: str) -> dt.datetime | None:
-    if not value:
-        return None
+
+def canonical(url: str) -> str:
+    parts = urlsplit((url or "").strip())
+    return urlunsplit((parts.scheme.lower(), parts.netloc.lower(), parts.path.rstrip("/"), parts.query, ""))
+
+
+def category_for(source: str, language: str, title: str, summary: str) -> str:
+    text = (title + " " + summary).casefold()
+    local_markers = (
+        "bangladesh", "dhaka", "chattogram", "chittagong", "sylhet",
+        "khulna", "rajshahi", "rangpur", "cox's bazar", "বাংলাদেশ",
+        "ঢাকা", "চট্টগ্রাম", "সিলেট", "খুলনা", "রাজশাহী", "রংপুর",
+    )
+    local_publishers = {"The Daily Star", "bdnews24", "The Business Standard", "Dhaka Tribune"}
+    if language == "bn" or (source in local_publishers and any(x in text for x in local_markers)):
+        return "bd"
+    return "intl"
+
+
+def read_previous() -> tuple[dict[str, dict], dict]:
+    if not OUT.exists():
+        return {}, {}
     try:
-        parsed = dt.datetime.fromisoformat(value.replace("Z", "+00:00"))
-        return parsed.replace(tzinfo=TZ) if parsed.tzinfo is None else parsed.astimezone(TZ)
-    except Exception:
+        data = json.loads(OUT.read_text(encoding="utf-8"))
+        items = data.get("items", [])
+        return {x.get("id"): x for x in items if isinstance(x, dict) and x.get("id")}, data
+    except Exception as exc:
+        print(f"Previous watch file could not be read; rebuilding from sources: {exc}", file=sys.stderr)
+        return {}, {}
+
+
+def main() -> int:
+    previous, previous_doc = read_previous()
+    found: dict[str, dict] = {}
+    feed_status = []
+    new_ids = set()
+
+    for source, feed_url, language in collector.FEEDS:
         try:
-            parsed = email.utils.parsedate_to_datetime(value)
-            return parsed.replace(tzinfo=TZ) if parsed.tzinfo is None else parsed.astimezone(TZ)
-        except Exception:
-            return None
+            payload = collector.fetch(feed_url, timeout=20, retries=2)
+            entries = collector.parse_feed(payload, source, language)
+            entries = sorted(entries, key=lambda x: x.get("publishedAt", ""), reverse=True)[:30]
+            accepted = 0
+            for entry in entries:
+                published_at = entry.get("publishedAt") or ""
+                if not published_at or not entry.get("url"):
+                    continue
+                try:
+                    published = dt.datetime.fromisoformat(published_at.replace("Z", "+00:00")).astimezone(dt.timezone.utc)
+                except Exception:
+                    continue
+                if published < CUTOFF or published > NOW + dt.timedelta(hours=2):
+                    continue
 
-def tag(root: ET.Element, name: str) -> str:
-    for el in root.iter():
-        if el.tag.rsplit("}", 1)[-1].lower() == name.lower() and el.text:
-            return clean(el.text)
-    return ""
+                title = (entry.get("title") or "").strip()
+                summary = (entry.get("description") or "").strip()
+                if not title or not archive_rules.exam_relevance(title, summary):
+                    continue
 
-def link_for(node: ET.Element) -> str:
-    for el in node.iter():
-        if el.tag.rsplit("}", 1)[-1].lower() == "link":
-            href = el.attrib.get("href")
-            if href:
-                return href
-            if el.text:
-                return el.text.strip()
-    return ""
+                url = canonical(entry["url"])
+                ident = "watch-" + hashlib.sha1(url.encode("utf-8")).hexdigest()[:16]
+                old = previous.get(ident, {})
+                found[ident] = {
+                    "id": ident,
+                    "category": category_for(source, language, title, summary),
+                    "date": published.date().isoformat(),
+                    "title": title[:350],
+                    "title_bn": old.get("title_bn", ""),
+                    "summary": summary[:500],
+                    "source": source,
+                    "url": entry["url"],
+                    "language": language,
+                    "verified": False,
+                    "recordType": "publisher-headline",
+                }
+                if ident not in previous:
+                    new_ids.add(ident)
+                accepted += 1
+                if len(found) >= MAX_ITEMS:
+                    break
 
-def parse_feed(source: str, url: str, default_region: str) -> tuple[list[dict], dict]:
-    started = time.monotonic()
-    req = urllib.request.Request(url, headers=HEADERS)
-    with urllib.request.urlopen(req, timeout=18) as response:
-        raw = response.read(3_000_000)
-    root = ET.fromstring(raw)
-    nodes = [el for el in root.iter() if el.tag.rsplit("}", 1)[-1].lower() in ("item", "entry")]
-    found = []
-    for node in nodes[:80]:
-        title = tag(node, "title")
-        href = link_for(node)
-        if not title or not href:
-            continue
-        href = urljoin(url, href)
-        pub = tag(node, "pubDate") or tag(node, "published") or tag(node, "updated") or tag(node, "date")
-        published = parse_date(pub)
-        if published and published < CUTOFF:
-            continue
-        description = tag(node, "description") or tag(node, "summary") or tag(node, "content")
-        text = (title + " " + description).lower()
-        hits = [word for word in KEYWORDS if word.lower() in text]
-        score = min(10, len(hits) * 2 + (2 if any(x in text for x in ("bangladesh", "বাংলাদেশ")) else 0))
-        if score < 2:
-            continue
-        region = "intl" if any(x in text for x in INTERNATIONAL_HINTS) else default_region
-        found.append({
-            "id": "watch-" + __import__("hashlib").sha1(href.encode()).hexdigest()[:16],
-            "date": (published or NOW).date().isoformat(),
-            "publishedAt": (published or NOW).isoformat(),
-            "category": region,
-            "title": title[:300],
-            "summary": description[:700],
-            "source": source,
-            "url": href,
-            "relevanceScore": score,
-            "status": "source-lead",
-        })
-    return found, {"source": source, "status": "ok", "items": len(found), "seconds": round(time.monotonic()-started, 2)}
-
-def main() -> None:
-    old = {}
-    if OUT.exists():
-        try:
-            previous = json.loads(OUT.read_text(encoding="utf-8"))
-            old = {x.get("url"): x for x in previous.get("items", []) if x.get("url")}
-        except Exception:
-            old = {}
-    feeds, errors = [], []
-    items = dict(old)
-    for source, url, region in FEEDS:
-        try:
-            batch, health = parse_feed(source, url, region)
-            feeds.append(health)
-            for item in batch:
-                items[item["url"]] = item
+            feed_status.append({"source": source, "status": "ok", "items": accepted})
         except Exception as exc:
-            feeds.append({"source": source, "status": "error", "items": 0, "message": str(exc)[:180]})
-            errors.append(source)
-    recent = [x for x in items.values() if (parse_date(x.get("publishedAt", "")) or NOW) >= CUTOFF]
-    recent.sort(key=lambda x: (x.get("publishedAt", ""), x.get("relevanceScore", 0)), reverse=True)
-    status = "ok" if any(x["status"] == "ok" for x in feeds) else "error"
-    payload = {
+            feed_status.append({"source": source, "status": "error", "items": 0, "message": str(exc)[:180]})
+
+        if len(found) >= MAX_ITEMS:
+            break
+
+    # Keep a short rolling window when a publisher feed is temporarily unavailable.
+    for ident, item in previous.items():
+        if ident in found:
+            continue
+        try:
+            date = dt.datetime.strptime(item.get("date", ""), "%Y-%m-%d").replace(tzinfo=dt.timezone.utc)
+        except Exception:
+            continue
+        if date >= RETAIN_AFTER:
+            found[ident] = item
+
+    # Translate a small number of English headlines per run; keep the original title too.
+    translated = 0
+    for item in sorted(found.values(), key=lambda x: x.get("date", ""), reverse=True):
+        if translated >= TRANSLATE_LIMIT:
+            break
+        if item.get("language") == "en" and not item.get("title_bn"):
+            bn = collector.translate_to_bangla(item.get("title", ""))
+            if bn:
+                item["title_bn"] = bn
+                translated += 1
+
+    items = sorted(found.values(), key=lambda x: (x.get("date", ""), x.get("source", "")), reverse=True)[:MAX_ITEMS]
+    success_count = sum(x["status"] == "ok" for x in feed_status)
+    checked_at = dt.datetime.now(TZ).isoformat(timespec="seconds")
+    status = "ok" if success_count == len(collector.FEEDS) else ("warning" if success_count else "error")
+    doc = {
         "schemaVersion": 1,
-        "checkedAt": NOW.isoformat(),
+        "checkedAt": checked_at,
         "status": status,
-        "note": "Source-linked RSS leads for editorial review only; not verified curated affairs and no MCQs are generated.",
-        "feedSuccess": sum(x["status"] == "ok" for x in feeds),
-        "feedTotal": len(FEEDS),
-        "feeds": feeds,
-        "items": recent[:100],
+        "feedSuccess": success_count,
+        "feedTotal": len(collector.FEEDS),
+        "newItems": len(new_ids),
+        "translatedTitles": translated,
+        "feeds": feed_status,
+        "items": items,
+        "note": "Recent exam-relevant publisher headlines only. These are unverified leads, not curated facts or MCQs.",
     }
-    OUT.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"Current Affairs source watch: {len(recent[:100])} leads; {payload['feedSuccess']}/{len(FEEDS)} feeds healthy.")
-    if status == "error":
-        print("WARNING: all current-affairs feeds failed; continuing so job collectors can still run.")
+    OUT.parent.mkdir(parents=True, exist_ok=True)
+    tmp = OUT.with_suffix(".json.tmp")
+    tmp.write_text(json.dumps(doc, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    tmp.replace(OUT)
+    print(json.dumps({
+        "status": status,
+        "feedsOk": success_count,
+        "feedsTotal": len(collector.FEEDS),
+        "newLeads": len(new_ids),
+        "retainedLeads": len(items),
+        "translatedTitles": translated,
+    }, ensure_ascii=False))
+    # A source outage must not block the higher-priority job collectors.
+    return 0
+
 
 if __name__ == "__main__":
-    main()
+    raise SystemExit(main())
