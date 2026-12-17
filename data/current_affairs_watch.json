@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-17T17:52:10+06:00",
+  "checkedAt": "2026-12-17T23:38:59+06:00",
   "status": "warning",
   "feedSuccess": 6,
   "feedTotal": 8,
-  "newItems": 10,
-  "translatedTitles": 0,
+  "newItems": 21,
+  "translatedTitles": 8,
   "feeds": [
     {
       "source": "Bangla News 24",
@@ -21,17 +21,17 @@
     {
       "source": "The Business Standard",
       "status": "ok",
-      "items": 5
+      "items": 3
     },
     {
       "source": "Prothom Alo",
       "status": "ok",
-      "items": 3
+      "items": 1
     },
     {
       "source": "Jago News 24",
       "status": "ok",
-      "items": 9
+      "items": 1
     },
     {
       "source": "New Age",
@@ -42,15 +42,54 @@
     {
       "source": "BBC World",
       "status": "ok",
-      "items": 9
+      "items": 10
     },
     {
       "source": "UN News",
       "status": "ok",
-      "items": 0
+      "items": 7
     }
   ],
   "items": [
+    {
+      "id": "watch-d52c66df4a9462f4",
+      "category": "intl",
+      "date": "2026-12-17",
+      "title": "EC bars personal slander, defamatory remarks during UP polls campaign",
+      "title_bn": "ইউপি নির্বাচনের প্রচারণার সময় ব্যক্তিগত অপবাদ, মানহানিকর মন্তব্যে ইসি বাধা দেয়",
+      "summary": "Important persons and officials and employees of government or statutory institutions cannot participate in any campaign or election-related activities in the electoral area during the pre-election period.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/bangladesh/ec-bars-personal-slander-defamatory-remarks-during-polls-campaign-1636216",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-4c8f8e786f2f486b",
+      "category": "intl",
+      "date": "2026-12-17",
+      "title": "Trump vows to repeatedly veto Epstein files bill even though US Constitution says he can&#039;t",
+      "title_bn": "ট্রাম্প বারবার এপস্টাইন ফাইল বিল ভেটো করার প্রতিশ্রুতি দিয়েছেন যদিও মার্কিন সংবিধান বলছে যে তিনি পারবেন না",
+      "summary": "The president also does not have the power to unilaterally repeal a law.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/worldbiz/usa/trump-vows-repeatedly-veto-epstein-files-bill-even-though-us-constitution-says-he-cant",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-9a1ca4379a0da70d",
+      "category": "bd",
+      "date": "2026-12-17",
+      "title": "IAEA okays Phase 3 review of Bangladesh’s nuclear infrastructure as Rooppur plant nears commissioning",
+      "title_bn": "IAEA বাংলাদেশের পারমাণবিক অবকাঠামোর ৩য় পর্যায় পর্যালোচনা অনুমোদন করেছে কারণ রূপপুর প্ল্যান্ট চালু হওয়ার কাছাকাছি",
+      "summary": "The IAEA team leader praised Bangladesh’s progress, while the project director said reaching first criticality is only the beginning of preparations for the next stage.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/economy/energy/iaea-okays-phase-3-review-bangladeshs-nuclear-infrastructure-rooppur-plant-nears",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
     {
       "id": "watch-ebfc7a7751bdfb53",
       "category": "bd",
@@ -247,6 +286,19 @@
       "recordType": "publisher-headline"
     },
     {
+      "id": "watch-8f722d7ee89fa837",
+      "category": "bd",
+      "date": "2026-12-17",
+      "title": "প্রধানমন্ত্রীর ভারত সফর ও গঙ্গার পানিবণ্টন নিয়ে আলোচনা চলছে ও অন্যান্য খবর",
+      "title_bn": "",
+      "summary": "",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/video/bangladesh/8fejdz7r1l",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
       "id": "watch-cb39b787fef7939a",
       "category": "bd",
       "date": "2026-12-17",
@@ -424,6 +476,19 @@
       "summary": "",
       "source": "Prothom Alo",
       "url": "https://www.prothomalo.com/education/higher-education/pnjtts1sf3",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-bbe3b3af8c989914",
+      "category": "bd",
+      "date": "2026-12-17",
+      "title": "৩৩ জেলায় ৯১টি প্রতিষ্ঠানকে জরিমানা",
+      "title_bn": "",
+      "summary": "৩৩ জেলায় ৯১টি প্রতিষ্ঠানকে জরিমানা",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/national/news/1191297",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
@@ -763,71 +828,6 @@
       "source": "Jago News 24",
       "url": "https://www.jagonews24.com/probash/news/1191098",
       "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-a3923df9dc7aa3f5",
-      "category": "bd",
-      "date": "2026-12-17",
-      "title": "কয়েকজনের দুর্নীতিতে বিচার বিভাগ আস্থার সংকটে পড়ুক, তা চাই না",
-      "title_bn": "",
-      "summary": "হাতেগোনা কয়েকজন দুর্নীতিবাজ কর্মকর্তার কারণে পুরো বিচার বিভাগ জনআস্থার সংকটে পড়ুক, তা কাম্য নয় বলে মন্তব্য করেছেন আইন, বিচার ও সংসদ বিষয়কমন্ত্রী মো. আসাদুজ্জামান...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/national/news/1191092",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-02e18041bb2e561f",
-      "category": "bd",
-      "date": "2026-12-17",
-      "title": "২২৬ কোটি টাকা ঋণ, নিলামে উঠতে পারে অনন্ত জলিলের কোম্পানি",
-      "title_bn": "",
-      "summary": "ব্যাংকের ঋণ পরিশোধ করতে না পারলে বড় ধরনের সংকটে পড়তে যাচ্ছে চিত্রনায়ক ও ব্যবসায়ী অনন্ত জলিলের মালিকানাধীন পোশাক প্রতিষ্ঠান এবি অ্যাপারেলস.....",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/entertainment/news/1191081",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-8aed83a53bee5cdc",
-      "category": "bd",
-      "date": "2026-12-17",
-      "title": "বিশ্ববাজারে শক্তিশালী অবস্থানে ডলার, চাপে ইউরো-পাউন্ড",
-      "title_bn": "",
-      "summary": "বিশ্ববাজারে মার্কিন ডলারের দাম ২১ মাসের মধ্যে সর্বোচ্চ অবস্থানের কাছাকাছি রয়েছে। আগামী বছরও যুক্তরাষ্ট্রের কেন্দ্রীয় ব্যাংক ফেডারেল রিজার্ভ সুদের হার বাড়াতে পারে...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/international/news/1191078",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-58af26508bbe962b",
-      "category": "bd",
-      "date": "2026-12-17",
-      "title": "ইসরায়েলের হামলায় জাতিসংঘের ৪ শান্তিরক্ষী নিহত, সবাই নেপালের",
-      "title_bn": "",
-      "summary": "ইসরায়েলের হামলায় জাতিসংঘের ৪ শান্তিরক্ষী নিহত, সবাই নেপালের",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/international/news/1191044",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-8265865313ca5d94",
-      "category": "intl",
-      "date": "2026-12-17",
-      "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
-      "title_bn": "",
-      "summary": "The Senate impeachment court convicts the 48-year-old of unexplained wealth.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
-      "language": "en",
       "verified": false,
       "recordType": "publisher-headline"
     }
