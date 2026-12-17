@@ -387,7 +387,7 @@ function rCurrentAffairs(a){
   head.appendChild(h('div','src',N(all.length)+(L==='en'?' curated affairs':'টি বাছাইকৃত তথ্য')));
   a.appendChild(head);
   var regions=h('div','chips');
-  [['bd','🇧🇩 '+(L==='en'?'Bangladesh':'বাংলাদেশ')],['intl','🌍 '+(L==='en'?'International':'আন্তর্জাতিক')]].forEach(function(x){
+  [['bd','🇧🇩 '+(L==='en'?'Bangladesh Affairs':'বাংলাদেশ বিষয়াবলি')],['intl','🌍 '+(L==='en'?'International Affairs':'আন্তর্জাতিক বিষয়াবলি')]].forEach(function(x){
     var b=h('button','chip'+(region===x[0]?' on':''),x[1]);b.onclick=function(){window.CA_AFFAIR_REGION=x[0];render()};regions.appendChild(b)
   });
   a.appendChild(regions);
