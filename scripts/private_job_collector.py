@@ -21,6 +21,7 @@ BASE = "https://dhakacareers.com"
 LIST_URL = BASE + "/jobs/"
 HEADERS = {"User-Agent": "CurrentAffairsBD/1.0 (+https://tanin2001.github.io/current-affairs-bd/)"}
 TODAY = dt.datetime.now(dt.timezone(dt.timedelta(hours=6))).date()
+MAX_UNDATED_AGE_DAYS = 60
 
 def fetch(url: str, timeout: int = 15) -> str:
     req = urllib.request.Request(url, headers=HEADERS)
@@ -96,10 +97,12 @@ def collect():
         if "/page/" in p.path: continue
         if absolute not in detail_urls: detail_urls.append(absolute)
     records=[]
+    successful_detail_pages=0
     # Keep the request load modest; a later run will pick up subsequent listings.
     for detail_url in detail_urls[:24]:
         try:
             html=fetch(detail_url)
+            successful_detail_pages += 1
             low=html.lower()
             if re.search(r">\s*expired\s*<",low): continue
             sp=Scripts(); sp.feed(html)
@@ -142,6 +145,10 @@ def collect():
             posted=parse_date(post.get("datePosted"))
             if valid and dt.date.fromisoformat(valid)<TODAY:
                 time.sleep(0.35); continue
+            # Listings without an application deadline are not assumed open forever.
+            # Drop records whose posting date is older than 60 days.
+            if not valid and posted and (TODAY - dt.date.fromisoformat(posted)).days > MAX_UNDATED_AGE_DAYS:
+                time.sleep(0.35); continue
             location=""
             loc=post.get("jobLocation") or []
             if isinstance(loc,dict): loc=[loc]
@@ -180,6 +187,8 @@ def collect():
         except Exception as exc:
             print(f"Private listing skipped ({detail_url}): {exc}")
         time.sleep(0.35)
+    if successful_detail_pages == 0:
+        raise RuntimeError("No job detail pages could be fetched; keeping the previous set.")
     return records
 
 def main():
@@ -191,8 +200,6 @@ def main():
         jobs.append(group)
     try:
         found=collect()
-        if not found:
-            raise RuntimeError("No job listings could be parsed from the public source page.")
         old={x.get("id"):x for x in group.get("items",[])}
         current=[]
         for item in found:
