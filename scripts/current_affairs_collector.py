@@ -80,7 +80,7 @@ def local_name(tag: str) -> str:
 def node_text(node: ET.Element | None) -> str:
     if node is None:
         return ""
-    return re.sub(r"\\s+", " ", " ".join(node.itertext())).strip()
+    return re.sub(r"\s+", " ", " ".join(node.itertext())).strip()
 
 def published_at(value: str) -> str:
     if not value:
@@ -205,7 +205,7 @@ def main() -> None:
         "feedHealth": feed_health,
         "candidates": candidates,
     }
-    CANDIDATES.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+    CANDIDATES.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     good = sum(1 for x in feed_health if x["status"] == "ok")
     print(f"Current Affairs discovery: {len(curated)} curated records checked; {len(candidates)} pending candidates; {good}/{len(FEEDS)} feeds reachable.")
 
