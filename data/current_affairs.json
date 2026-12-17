@@ -799,65 +799,6 @@
     ]
   },
   {
-    "id": "2025-10-17-bd-july-national-charter",
-    "date": "2025-10-17",
-    "eventDate": "১৭ অক্টোবর ২০২৫",
-    "category_bn": "বাংলাদেশ বিষয়াবলি",
-    "category_en": "Bangladesh Affairs",
-    "title_bn": "জুলাই জাতীয় সনদ ২০২৫-এ ২২টি রাজনৈতিক দল স্বাক্ষর করে — ১৭ অক্টোবর ২০২৫।",
-    "title_en": "Twenty-two political parties signed the July National Charter 2025 on 17 October 2025.",
-    "place_bn": "ঢাকা, বাংলাদেশ",
-    "details_bn": "১৭ অক্টোবর ২০২৫ জাতীয় সংসদ ভবনে ২২টি রাজনৈতিক দল ‘জুলাই জাতীয় সনদ ২০২৫’-এ স্বাক্ষর করে। সনদে রাষ্ট্রীয় ও সাংবিধানিক সংস্কারের প্রস্তাব অন্তর্ভুক্ত ছিল; আলোচিত প্রস্তাবের মধ্যে দ্বিকক্ষবিশিষ্ট সংসদ এবং প্রধানমন্ত্রীর মেয়াদসীমার বিষয় ছিল। এগুলোকে স্বাক্ষরের দিন গৃহীত রাজনৈতিক সংস্কার-প্রস্তাব হিসেবে বুঝতে হবে, বাস্তবায়িত আইন হিসেবে নয়।",
-    "details_en": "On 17 October 2025, 22 political parties signed the July National Charter 2025 at the Jatiya Sangsad Bhaban. It proposed wide-ranging state and constitutional reforms, including a bicameral parliament and limits on the prime minister’s tenure. These were proposals in the signed charter, not automatically enacted law.",
-    "why_bn": "সনদের নাম, স্বাক্ষরের তারিখ, স্বাক্ষরকারী দলের সংখ্যা এবং প্রস্তাবিত সংস্কারের বিষয়গুলো বাংলাদেশ রাজনীতি ও সংবিধানবিষয়ক পরীক্ষায় গুরুত্বপূর্ণ।",
-    "source_name": "The Business Standard",
-    "source_url": "https://www.tbsnews.net/bangladesh/2025-review-events-shaped-bangladesh-1321981",
-    "publicationDate": "2025-12-29",
-    "facts": [
-      {
-        "label_bn": "সনদের নাম",
-        "value_bn": "জুলাই জাতীয় সনদ ২০২৫"
-      },
-      {
-        "label_bn": "স্বাক্ষরের তারিখ",
-        "value_bn": "১৭ অক্টোবর ২০২৫"
-      },
-      {
-        "label_bn": "স্বাক্ষরকারী",
-        "value_bn": "২২টি রাজনৈতিক দল"
-      },
-      {
-        "label_bn": "উল্লেখযোগ্য প্রস্তাব",
-        "value_bn": "দ্বিকক্ষবিশিষ্ট সংসদ ও প্রধানমন্ত্রীর মেয়াদসীমা"
-      }
-    ],
-    "mcqs": [
-      {
-        "q_en": "How many political parties signed the July National Charter 2025?",
-        "q_bn": "জুলাই জাতীয় সনদ ২০২৫-এ কতটি রাজনৈতিক দল স্বাক্ষর করে?",
-        "opts_en": [
-          "22",
-          "12",
-          "17",
-          "30"
-        ],
-        "opts_bn": [
-          "২২টি",
-          "১২টি",
-          "১৭টি",
-          "৩০টি"
-        ],
-        "ans": 0,
-        "exp_en": "The year-in-review report says 22 political parties signed the charter on 17 October 2025.",
-        "exp_bn": "বার্ষিক পর্যালোচনা অনুযায়ী ১৭ অক্টোবর ২০২৫ সনদে ২২টি রাজনৈতিক দল স্বাক্ষর করে।",
-        "cat": "bd",
-        "src": "The Business Standard",
-        "date": "2025-10-17",
-        "url": "https://www.tbsnews.net/bangladesh/2025-review-events-shaped-bangladesh-1321981"
-      }
-    ]
-  },
-  {
     "id": "2025-10-17-july-national-charter",
     "date": "2025-10-17",
     "eventDate": "১৭ অক্টোবর ২০২৫",
