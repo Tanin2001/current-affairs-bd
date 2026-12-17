@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T06:35:30Z",
+  "updatedAt": "2026-12-17T06:39:33Z",
   "note": "Historical archives use up to 30 linked newspaper clippings per month from the Bangladesh Parliament Library e-Clipping service for 2025 and 2026; these are selected linked headlines, not full-text newspaper reproductions. Curated exam-focused Current Affairs are maintained separately in data/current_affairs.json, with Bangladesh and International categories and related MCQs in Quiz Center. The live RSS/Teletalk collector runs on an approximate 15-minute GitHub Actions schedule.",
   "editions": [
     {
       "date": "2026-12-17",
       "source": "live-feed",
-      "updatedAt": "2026-12-17T06:34:25Z",
+      "updatedAt": "2026-12-17T06:38:29Z",
       "title_en": "Daily Current Affairs — 2026-12-17",
       "title_bn": "দৈনিক কারেন্ট অ্যাফেয়ার্স — 2026-12-17",
       "top": [
@@ -15,16 +15,16 @@
           "bn": "বিটকয়েনের ধারাবাহিক দরপতন, বর্তমান মূল্য কত?"
         },
         {
+          "en": "Original Bangla headline: কম্পিউটার বাজারে স্থিতিশীল রয়েছে প্রযুক্তিপণ্যের দাম",
+          "bn": "কম্পিউটার বাজারে স্থিতিশীল রয়েছে প্রযুক্তিপণ্যের দাম"
+        },
+        {
+          "en": "Original Bangla headline: সন্তানের মানসিক স্বাবলম্বীতার কতটুকু জরুরি",
+          "bn": "সন্তানের মানসিক স্বাবলম্বীতার কতটুকু জরুরি"
+        },
+        {
           "en": "Original Bangla headline: মালয়েশিয়ায় জাল পাসপোর্ট তৈরির কারিগর বাংলাদেশি গ্রেফতার",
           "bn": "মালয়েশিয়ায় জাল পাসপোর্ট তৈরির কারিগর বাংলাদেশি গ্রেফতার"
-        },
-        {
-          "en": "Original Bangla headline: চাঁদপুর সরকারি কলেজের শিক্ষা সফরের বাস দুর্ঘটনায় চালক নিহত, আহত ২০",
-          "bn": "চাঁদপুর সরকারি কলেজের শিক্ষা সফরের বাস দুর্ঘটনায় চালক নিহত, আহত ২০"
-        },
-        {
-          "en": "Original Bangla headline: নিয়ন্ত্রণ হারিয়ে বিদ্যুতের খুঁটিতে বাসের ধাক্কা, সুপারভাইজার নিহত",
-          "bn": "নিয়ন্ত্রণ হারিয়ে বিদ্যুতের খুঁটিতে বাসের ধাক্কা, সুপারভাইজার নিহত"
         }
       ],
       "sections": [
@@ -1239,6 +1239,18 @@
               "feed": "rss",
               "language": "bn",
               "publishedAt": "2026-12-17T06:18:40Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/technology/cjbmik66jl",
+              "en": "Original Bangla headline: কম্পিউটার বাজারে স্থিতিশীল রয়েছে প্রযুক্তিপণ্যের দাম",
+              "bn": "কম্পিউটার বাজারে স্থিতিশীল রয়েছে প্রযুক্তিপণ্যের দাম",
+              "d_en": "Original Bengali-source description: কম্পিউটার বাজারে স্থিতিশীল রয়েছে প্রযুক্তিপণ্যের দাম",
+              "d_bn": "কম্পিউটার বাজারে স্থিতিশীল রয়েছে প্রযুক্তিপণ্যের দাম",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:33:28Z",
               "date": "2026-12-17"
             }
           ]
@@ -3155,6 +3167,90 @@
               "language": "bn",
               "publishedAt": "2026-12-17T06:32:52Z",
               "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://trust.prothomalo.com/activities/drug-abuse/w6vsldtefz",
+              "en": "Original Bangla headline: সন্তানের মানসিক স্বাবলম্বীতার কতটুকু জরুরি",
+              "bn": "সন্তানের মানসিক স্বাবলম্বীতার কতটুকু জরুরি",
+              "d_en": "Original Bengali-source description: সন্তানের মানসিক স্বাবলম্বীতার কতটুকু জরুরি",
+              "d_bn": "সন্তানের মানসিক স্বাবলম্বীতার কতটুকু জরুরি",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:33:19Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/fun/9u2d2vsbj7",
+              "en": "Original Bangla headline: এখনকার দিনে সবচেয়ে বেশি মুড সুইং হয় সোনার",
+              "bn": "এখনকার দিনে সবচেয়ে বেশি মুড সুইং হয় সোনার",
+              "d_en": "Original Bengali-source description: এখনকার দিনে সবচেয়ে বেশি মুড সুইং হয় সোনার",
+              "d_bn": "এখনকার দিনে সবচেয়ে বেশি মুড সুইং হয় সোনার",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:30:00Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/education/cx21yaym4j",
+              "en": "Original Bangla headline: সনদ বাড়ছে, মননশীল মানুষ তৈরি হচ্ছে কি",
+              "bn": "সনদ বাড়ছে, মননশীল মানুষ তৈরি হচ্ছে কি",
+              "d_en": "Original Bengali-source description: সনদ বাড়ছে, মননশীল মানুষ তৈরি হচ্ছে কি",
+              "d_bn": "সনদ বাড়ছে, মননশীল মানুষ তৈরি হচ্ছে কি",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:27:58Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/zqbvhpyh4v",
+              "en": "Original Bangla headline: যেভাবে গেরিলা হলেন ক্লাস টেনের ছেলেটি",
+              "bn": "যেভাবে গেরিলা হলেন ক্লাস টেনের ছেলেটি",
+              "d_en": "Original Bengali-source description: এই কিশোরের নাম তৌফিকুর রহমান। ডাকনাম পাশা। পরবর্তী সময়ে তিনি সেনাবাহিনীতে কর্নেল পদে দায়িত্ব পালন করেছেন। তাঁর বই গেরিলা ১৯৭১-এ মুক্তিযুদ্ধের স্মৃতি উঠে এসেছে।",
+              "d_bn": "এই কিশোরের নাম তৌফিকুর রহমান। ডাকনাম পাশা। পরবর্তী সময়ে তিনি সেনাবাহিনীতে কর্নেল পদে দায়িত্ব পালন করেছেন। তাঁর বই গেরিলা ১৯৭১-এ মুক্তিযুদ্ধের স্মৃতি উঠে এসেছে।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:26:14Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/district/ud5duatt4o",
+              "en": "Original Bangla headline: কাভার্ড ভ্যানের ধাক্কায় ছিটকে পড়ে মেয়ের মৃত্যু, এ দৃশ্য দেখে পরে মারা গেলেন মা",
+              "bn": "কাভার্ড ভ্যানের ধাক্কায় ছিটকে পড়ে মেয়ের মৃত্যু, এ দৃশ্য দেখে পরে মারা গেলেন মা",
+              "d_en": "Original Bengali-source description: বুধবার সন্ধ্যা পৌনে ছয়টার দিকে একটি কাভার্ড ভ্যানের সঙ্গে মোটরসাইকেলের ধাক্কা লাগে।",
+              "d_bn": "বুধবার সন্ধ্যা পৌনে ছয়টার দিকে একটি কাভার্ড ভ্যানের সঙ্গে মোটরসাইকেলের ধাক্কা লাগে।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:26:11Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/world/india/0srqp2ntce",
+              "en": "Original Bangla headline: আসামে ‘মিয়া খেদাও’ আন্দোলনের নামে মুসলিমদের উচ্ছেদ করছে বিজেপি সরকার",
+              "bn": "আসামে ‘মিয়া খেদাও’ আন্দোলনের নামে মুসলিমদের উচ্ছেদ করছে বিজেপি সরকার",
+              "d_en": "Original Bengali-source description: আসামে ‘মিয়া খেদাও’ আন্দোলনের নামে মুসলিমদের উচ্ছেদ করছে বিজেপি সরকার",
+              "d_bn": "আসামে ‘মিয়া খেদাও’ আন্দোলনের নামে মুসলিমদের উচ্ছেদ করছে বিজেপি সরকার",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:24:09Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/crime/mpzkkqdd3f",
+              "en": "Original Bangla headline: ঢাকার তিনটি গুরুত্বপূর্ণ স্থাপনায় পেট্রলবোমা হামলার পরিকল্পনার অভিযোগে নিষিদ্ধ ছাত্রলীগ কর্মী গ্রেপ্তার",
+              "bn": "ঢাকার তিনটি গুরুত্বপূর্ণ স্থাপনায় পেট্রলবোমা হামলার পরিকল্পনার অভিযোগে নিষিদ্ধ ছাত্রলীগ কর্মী গ্রেপ্তার",
+              "d_en": "Original Bengali-source description: পুলিশ বলছে, হৃদয় নিষিদ্ধঘোষিত সংগঠন ছাত্রলীগের কর্মী। ঢাকেশ্বরী মন্দির, পুলিশের লালবাগ বিভাগের উপকমিশনারের (ডিসি) কার্যালয় ও লালবাগ থানায় পেট্রলবোমা হামলার পরিকল্পনায় জড়িত তিনি।",
+              "d_bn": "পুলিশ বলছে, হৃদয় নিষিদ্ধঘোষিত সংগঠন ছাত্রলীগের কর্মী। ঢাকেশ্বরী মন্দির, পুলিশের লালবাগ বিভাগের উপকমিশনারের (ডিসি) কার্যালয় ও লালবাগ থানায় পেট্রলবোমা হামলার পরিকল্পনায় জড়িত তিনি।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:22:23Z",
+              "date": "2026-12-17"
             }
           ]
         },
@@ -3457,6 +3553,18 @@
               "feed": "rss",
               "language": "bn",
               "publishedAt": "2026-12-17T06:13:40Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/education/examination/ndor0ej3uq",
+              "en": "Original Bangla headline: মেডিকেল-ডেন্টালে ভর্তি পরীক্ষা কাল, স্বাস্থ্য শিক্ষা অধিদপ্তরের ৫ নির্দেশনা",
+              "bn": "মেডিকেল-ডেন্টালে ভর্তি পরীক্ষা কাল, স্বাস্থ্য শিক্ষা অধিদপ্তরের ৫ নির্দেশনা",
+              "d_en": "Original Bengali-source description: সকাল ১০টা থেকে বেলা ১১টা ১৫ মিনিট পর্যন্ত অনুষ্ঠিত হবে ভর্তি পরীক্ষা।",
+              "d_bn": "সকাল ১০টা থেকে বেলা ১১টা ১৫ মিনিট পর্যন্ত অনুষ্ঠিত হবে ভর্তি পরীক্ষা।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:32:12Z",
               "date": "2026-12-17"
             }
           ]
@@ -38194,7 +38302,7 @@
     {
       "date": "2026-12",
       "source": "researched-archive",
-      "updatedAt": "2026-12-17T06:34:25Z",
+      "updatedAt": "2026-12-17T06:38:29Z",
       "title_en": "December 2026 — Monthly Affairs",
       "title_bn": "মাসিক কারেন্ট অ্যাফেয়ার্স — ডিসেম্বর ২০২৬",
       "top": [
@@ -51224,6 +51332,90 @@
               "language": "bn",
               "publishedAt": "2026-12-17T06:32:52Z",
               "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://trust.prothomalo.com/activities/drug-abuse/w6vsldtefz",
+              "en": "Original Bangla headline: সন্তানের মানসিক স্বাবলম্বীতার কতটুকু জরুরি",
+              "bn": "সন্তানের মানসিক স্বাবলম্বীতার কতটুকু জরুরি",
+              "d_en": "Original Bengali-source description: সন্তানের মানসিক স্বাবলম্বীতার কতটুকু জরুরি",
+              "d_bn": "সন্তানের মানসিক স্বাবলম্বীতার কতটুকু জরুরি",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:33:19Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/fun/9u2d2vsbj7",
+              "en": "Original Bangla headline: এখনকার দিনে সবচেয়ে বেশি মুড সুইং হয় সোনার",
+              "bn": "এখনকার দিনে সবচেয়ে বেশি মুড সুইং হয় সোনার",
+              "d_en": "Original Bengali-source description: এখনকার দিনে সবচেয়ে বেশি মুড সুইং হয় সোনার",
+              "d_bn": "এখনকার দিনে সবচেয়ে বেশি মুড সুইং হয় সোনার",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:30:00Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/education/cx21yaym4j",
+              "en": "Original Bangla headline: সনদ বাড়ছে, মননশীল মানুষ তৈরি হচ্ছে কি",
+              "bn": "সনদ বাড়ছে, মননশীল মানুষ তৈরি হচ্ছে কি",
+              "d_en": "Original Bengali-source description: সনদ বাড়ছে, মননশীল মানুষ তৈরি হচ্ছে কি",
+              "d_bn": "সনদ বাড়ছে, মননশীল মানুষ তৈরি হচ্ছে কি",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:27:58Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/zqbvhpyh4v",
+              "en": "Original Bangla headline: যেভাবে গেরিলা হলেন ক্লাস টেনের ছেলেটি",
+              "bn": "যেভাবে গেরিলা হলেন ক্লাস টেনের ছেলেটি",
+              "d_en": "Original Bengali-source description: এই কিশোরের নাম তৌফিকুর রহমান। ডাকনাম পাশা। পরবর্তী সময়ে তিনি সেনাবাহিনীতে কর্নেল পদে দায়িত্ব পালন করেছেন। তাঁর বই গেরিলা ১৯৭১-এ মুক্তিযুদ্ধের স্মৃতি উঠে এসেছে।",
+              "d_bn": "এই কিশোরের নাম তৌফিকুর রহমান। ডাকনাম পাশা। পরবর্তী সময়ে তিনি সেনাবাহিনীতে কর্নেল পদে দায়িত্ব পালন করেছেন। তাঁর বই গেরিলা ১৯৭১-এ মুক্তিযুদ্ধের স্মৃতি উঠে এসেছে।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:26:14Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/district/ud5duatt4o",
+              "en": "Original Bangla headline: কাভার্ড ভ্যানের ধাক্কায় ছিটকে পড়ে মেয়ের মৃত্যু, এ দৃশ্য দেখে পরে মারা গেলেন মা",
+              "bn": "কাভার্ড ভ্যানের ধাক্কায় ছিটকে পড়ে মেয়ের মৃত্যু, এ দৃশ্য দেখে পরে মারা গেলেন মা",
+              "d_en": "Original Bengali-source description: বুধবার সন্ধ্যা পৌনে ছয়টার দিকে একটি কাভার্ড ভ্যানের সঙ্গে মোটরসাইকেলের ধাক্কা লাগে।",
+              "d_bn": "বুধবার সন্ধ্যা পৌনে ছয়টার দিকে একটি কাভার্ড ভ্যানের সঙ্গে মোটরসাইকেলের ধাক্কা লাগে।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:26:11Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/world/india/0srqp2ntce",
+              "en": "Original Bangla headline: আসামে ‘মিয়া খেদাও’ আন্দোলনের নামে মুসলিমদের উচ্ছেদ করছে বিজেপি সরকার",
+              "bn": "আসামে ‘মিয়া খেদাও’ আন্দোলনের নামে মুসলিমদের উচ্ছেদ করছে বিজেপি সরকার",
+              "d_en": "Original Bengali-source description: আসামে ‘মিয়া খেদাও’ আন্দোলনের নামে মুসলিমদের উচ্ছেদ করছে বিজেপি সরকার",
+              "d_bn": "আসামে ‘মিয়া খেদাও’ আন্দোলনের নামে মুসলিমদের উচ্ছেদ করছে বিজেপি সরকার",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:24:09Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/crime/mpzkkqdd3f",
+              "en": "Original Bangla headline: ঢাকার তিনটি গুরুত্বপূর্ণ স্থাপনায় পেট্রলবোমা হামলার পরিকল্পনার অভিযোগে নিষিদ্ধ ছাত্রলীগ কর্মী গ্রেপ্তার",
+              "bn": "ঢাকার তিনটি গুরুত্বপূর্ণ স্থাপনায় পেট্রলবোমা হামলার পরিকল্পনার অভিযোগে নিষিদ্ধ ছাত্রলীগ কর্মী গ্রেপ্তার",
+              "d_en": "Original Bengali-source description: পুলিশ বলছে, হৃদয় নিষিদ্ধঘোষিত সংগঠন ছাত্রলীগের কর্মী। ঢাকেশ্বরী মন্দির, পুলিশের লালবাগ বিভাগের উপকমিশনারের (ডিসি) কার্যালয় ও লালবাগ থানায় পেট্রলবোমা হামলার পরিকল্পনায় জড়িত তিনি।",
+              "d_bn": "পুলিশ বলছে, হৃদয় নিষিদ্ধঘোষিত সংগঠন ছাত্রলীগের কর্মী। ঢাকেশ্বরী মন্দির, পুলিশের লালবাগ বিভাগের উপকমিশনারের (ডিসি) কার্যালয় ও লালবাগ থানায় পেট্রলবোমা হামলার পরিকল্পনায় জড়িত তিনি।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:22:23Z",
+              "date": "2026-12-17"
             }
           ]
         },
@@ -51764,6 +51956,18 @@
               "feed": "rss",
               "language": "bn",
               "publishedAt": "2026-12-17T06:13:40Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/education/examination/ndor0ej3uq",
+              "en": "Original Bangla headline: মেডিকেল-ডেন্টালে ভর্তি পরীক্ষা কাল, স্বাস্থ্য শিক্ষা অধিদপ্তরের ৫ নির্দেশনা",
+              "bn": "মেডিকেল-ডেন্টালে ভর্তি পরীক্ষা কাল, স্বাস্থ্য শিক্ষা অধিদপ্তরের ৫ নির্দেশনা",
+              "d_en": "Original Bengali-source description: সকাল ১০টা থেকে বেলা ১১টা ১৫ মিনিট পর্যন্ত অনুষ্ঠিত হবে ভর্তি পরীক্ষা।",
+              "d_bn": "সকাল ১০টা থেকে বেলা ১১টা ১৫ মিনিট পর্যন্ত অনুষ্ঠিত হবে ভর্তি পরীক্ষা।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:32:12Z",
               "date": "2026-12-17"
             }
           ]
@@ -58245,6 +58449,18 @@
               "feed": "rss",
               "language": "bn",
               "publishedAt": "2026-12-17T06:18:40Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/technology/cjbmik66jl",
+              "en": "Original Bangla headline: কম্পিউটার বাজারে স্থিতিশীল রয়েছে প্রযুক্তিপণ্যের দাম",
+              "bn": "কম্পিউটার বাজারে স্থিতিশীল রয়েছে প্রযুক্তিপণ্যের দাম",
+              "d_en": "Original Bengali-source description: কম্পিউটার বাজারে স্থিতিশীল রয়েছে প্রযুক্তিপণ্যের দাম",
+              "d_bn": "কম্পিউটার বাজারে স্থিতিশীল রয়েছে প্রযুক্তিপণ্যের দাম",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:33:28Z",
               "date": "2026-12-17"
             }
           ]
@@ -69520,7 +69736,7 @@
     {
       "date": "2026",
       "source": "researched-archive",
-      "updatedAt": "2026-12-17T06:34:25Z",
+      "updatedAt": "2026-12-17T06:38:29Z",
       "title_en": "Yearly Current Affairs — 2026",
       "title_bn": "বার্ষিক কারেন্ট অ্যাফেয়ার্স — ২০২৬",
       "top": [
@@ -82998,6 +83214,90 @@
               "language": "bn",
               "publishedAt": "2026-12-17T06:32:52Z",
               "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://trust.prothomalo.com/activities/drug-abuse/w6vsldtefz",
+              "en": "Original Bangla headline: সন্তানের মানসিক স্বাবলম্বীতার কতটুকু জরুরি",
+              "bn": "সন্তানের মানসিক স্বাবলম্বীতার কতটুকু জরুরি",
+              "d_en": "Original Bengali-source description: সন্তানের মানসিক স্বাবলম্বীতার কতটুকু জরুরি",
+              "d_bn": "সন্তানের মানসিক স্বাবলম্বীতার কতটুকু জরুরি",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:33:19Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/fun/9u2d2vsbj7",
+              "en": "Original Bangla headline: এখনকার দিনে সবচেয়ে বেশি মুড সুইং হয় সোনার",
+              "bn": "এখনকার দিনে সবচেয়ে বেশি মুড সুইং হয় সোনার",
+              "d_en": "Original Bengali-source description: এখনকার দিনে সবচেয়ে বেশি মুড সুইং হয় সোনার",
+              "d_bn": "এখনকার দিনে সবচেয়ে বেশি মুড সুইং হয় সোনার",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:30:00Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/education/cx21yaym4j",
+              "en": "Original Bangla headline: সনদ বাড়ছে, মননশীল মানুষ তৈরি হচ্ছে কি",
+              "bn": "সনদ বাড়ছে, মননশীল মানুষ তৈরি হচ্ছে কি",
+              "d_en": "Original Bengali-source description: সনদ বাড়ছে, মননশীল মানুষ তৈরি হচ্ছে কি",
+              "d_bn": "সনদ বাড়ছে, মননশীল মানুষ তৈরি হচ্ছে কি",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:27:58Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/zqbvhpyh4v",
+              "en": "Original Bangla headline: যেভাবে গেরিলা হলেন ক্লাস টেনের ছেলেটি",
+              "bn": "যেভাবে গেরিলা হলেন ক্লাস টেনের ছেলেটি",
+              "d_en": "Original Bengali-source description: এই কিশোরের নাম তৌফিকুর রহমান। ডাকনাম পাশা। পরবর্তী সময়ে তিনি সেনাবাহিনীতে কর্নেল পদে দায়িত্ব পালন করেছেন। তাঁর বই গেরিলা ১৯৭১-এ মুক্তিযুদ্ধের স্মৃতি উঠে এসেছে।",
+              "d_bn": "এই কিশোরের নাম তৌফিকুর রহমান। ডাকনাম পাশা। পরবর্তী সময়ে তিনি সেনাবাহিনীতে কর্নেল পদে দায়িত্ব পালন করেছেন। তাঁর বই গেরিলা ১৯৭১-এ মুক্তিযুদ্ধের স্মৃতি উঠে এসেছে।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:26:14Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/district/ud5duatt4o",
+              "en": "Original Bangla headline: কাভার্ড ভ্যানের ধাক্কায় ছিটকে পড়ে মেয়ের মৃত্যু, এ দৃশ্য দেখে পরে মারা গেলেন মা",
+              "bn": "কাভার্ড ভ্যানের ধাক্কায় ছিটকে পড়ে মেয়ের মৃত্যু, এ দৃশ্য দেখে পরে মারা গেলেন মা",
+              "d_en": "Original Bengali-source description: বুধবার সন্ধ্যা পৌনে ছয়টার দিকে একটি কাভার্ড ভ্যানের সঙ্গে মোটরসাইকেলের ধাক্কা লাগে।",
+              "d_bn": "বুধবার সন্ধ্যা পৌনে ছয়টার দিকে একটি কাভার্ড ভ্যানের সঙ্গে মোটরসাইকেলের ধাক্কা লাগে।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:26:11Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/world/india/0srqp2ntce",
+              "en": "Original Bangla headline: আসামে ‘মিয়া খেদাও’ আন্দোলনের নামে মুসলিমদের উচ্ছেদ করছে বিজেপি সরকার",
+              "bn": "আসামে ‘মিয়া খেদাও’ আন্দোলনের নামে মুসলিমদের উচ্ছেদ করছে বিজেপি সরকার",
+              "d_en": "Original Bengali-source description: আসামে ‘মিয়া খেদাও’ আন্দোলনের নামে মুসলিমদের উচ্ছেদ করছে বিজেপি সরকার",
+              "d_bn": "আসামে ‘মিয়া খেদাও’ আন্দোলনের নামে মুসলিমদের উচ্ছেদ করছে বিজেপি সরকার",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:24:09Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/crime/mpzkkqdd3f",
+              "en": "Original Bangla headline: ঢাকার তিনটি গুরুত্বপূর্ণ স্থাপনায় পেট্রলবোমা হামলার পরিকল্পনার অভিযোগে নিষিদ্ধ ছাত্রলীগ কর্মী গ্রেপ্তার",
+              "bn": "ঢাকার তিনটি গুরুত্বপূর্ণ স্থাপনায় পেট্রলবোমা হামলার পরিকল্পনার অভিযোগে নিষিদ্ধ ছাত্রলীগ কর্মী গ্রেপ্তার",
+              "d_en": "Original Bengali-source description: পুলিশ বলছে, হৃদয় নিষিদ্ধঘোষিত সংগঠন ছাত্রলীগের কর্মী। ঢাকেশ্বরী মন্দির, পুলিশের লালবাগ বিভাগের উপকমিশনারের (ডিসি) কার্যালয় ও লালবাগ থানায় পেট্রলবোমা হামলার পরিকল্পনায় জড়িত তিনি।",
+              "d_bn": "পুলিশ বলছে, হৃদয় নিষিদ্ধঘোষিত সংগঠন ছাত্রলীগের কর্মী। ঢাকেশ্বরী মন্দির, পুলিশের লালবাগ বিভাগের উপকমিশনারের (ডিসি) কার্যালয় ও লালবাগ থানায় পেট্রলবোমা হামলার পরিকল্পনায় জড়িত তিনি।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:22:23Z",
+              "date": "2026-12-17"
             }
           ]
         },
@@ -83550,6 +83850,18 @@
               "feed": "rss",
               "language": "bn",
               "publishedAt": "2026-12-17T06:13:40Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/education/examination/ndor0ej3uq",
+              "en": "Original Bangla headline: মেডিকেল-ডেন্টালে ভর্তি পরীক্ষা কাল, স্বাস্থ্য শিক্ষা অধিদপ্তরের ৫ নির্দেশনা",
+              "bn": "মেডিকেল-ডেন্টালে ভর্তি পরীক্ষা কাল, স্বাস্থ্য শিক্ষা অধিদপ্তরের ৫ নির্দেশনা",
+              "d_en": "Original Bengali-source description: সকাল ১০টা থেকে বেলা ১১টা ১৫ মিনিট পর্যন্ত অনুষ্ঠিত হবে ভর্তি পরীক্ষা।",
+              "d_bn": "সকাল ১০টা থেকে বেলা ১১টা ১৫ মিনিট পর্যন্ত অনুষ্ঠিত হবে ভর্তি পরীক্ষা।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:32:12Z",
               "date": "2026-12-17"
             }
           ]
@@ -90595,6 +90907,18 @@
               "feed": "rss",
               "language": "bn",
               "publishedAt": "2026-12-17T06:18:40Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/technology/cjbmik66jl",
+              "en": "Original Bangla headline: কম্পিউটার বাজারে স্থিতিশীল রয়েছে প্রযুক্তিপণ্যের দাম",
+              "bn": "কম্পিউটার বাজারে স্থিতিশীল রয়েছে প্রযুক্তিপণ্যের দাম",
+              "d_en": "Original Bengali-source description: কম্পিউটার বাজারে স্থিতিশীল রয়েছে প্রযুক্তিপণ্যের দাম",
+              "d_bn": "কম্পিউটার বাজারে স্থিতিশীল রয়েছে প্রযুক্তিপণ্যের দাম",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:33:28Z",
               "date": "2026-12-17"
             }
           ]
@@ -102045,7 +102369,7 @@
   "digest": [
     {
       "date": "2026-12-17",
-      "updatedAt": "2026-12-17T06:34:25Z",
+      "updatedAt": "2026-12-17T06:38:29Z",
       "topics": [
         {
           "cat": "intl",
@@ -104784,6 +105108,105 @@
           "url": "https://www.jagonews24.com/probash/news/1191102",
           "date": "2026-12-17",
           "publishedAt": "2026-12-17T06:32:52Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "sci",
+          "title_en": "Original Bangla headline: কম্পিউটার বাজারে স্থিতিশীল রয়েছে প্রযুক্তিপণ্যের দাম",
+          "title_bn": "কম্পিউটার বাজারে স্থিতিশীল রয়েছে প্রযুক্তিপণ্যের দাম",
+          "sum_bn": "কম্পিউটার বাজারে স্থিতিশীল রয়েছে প্রযুক্তিপণ্যের দাম",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/technology/cjbmik66jl",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T06:33:28Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: সন্তানের মানসিক স্বাবলম্বীতার কতটুকু জরুরি",
+          "title_bn": "সন্তানের মানসিক স্বাবলম্বীতার কতটুকু জরুরি",
+          "sum_bn": "সন্তানের মানসিক স্বাবলম্বীতার কতটুকু জরুরি",
+          "src": "Prothom Alo",
+          "url": "https://trust.prothomalo.com/activities/drug-abuse/w6vsldtefz",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T06:33:19Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "hlt",
+          "title_en": "Original Bangla headline: মেডিকেল-ডেন্টালে ভর্তি পরীক্ষা কাল, স্বাস্থ্য শিক্ষা অধিদপ্তরের ৫ নির্দেশনা",
+          "title_bn": "মেডিকেল-ডেন্টালে ভর্তি পরীক্ষা কাল, স্বাস্থ্য শিক্ষা অধিদপ্তরের ৫ নির্দেশনা",
+          "sum_bn": "সকাল ১০টা থেকে বেলা ১১টা ১৫ মিনিট পর্যন্ত অনুষ্ঠিত হবে ভর্তি পরীক্ষা।",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/education/examination/ndor0ej3uq",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T06:32:12Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: এখনকার দিনে সবচেয়ে বেশি মুড সুইং হয় সোনার",
+          "title_bn": "এখনকার দিনে সবচেয়ে বেশি মুড সুইং হয় সোনার",
+          "sum_bn": "এখনকার দিনে সবচেয়ে বেশি মুড সুইং হয় সোনার",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/fun/9u2d2vsbj7",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T06:30:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: সনদ বাড়ছে, মননশীল মানুষ তৈরি হচ্ছে কি",
+          "title_bn": "সনদ বাড়ছে, মননশীল মানুষ তৈরি হচ্ছে কি",
+          "sum_bn": "সনদ বাড়ছে, মননশীল মানুষ তৈরি হচ্ছে কি",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/education/cx21yaym4j",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T06:27:58Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: যেভাবে গেরিলা হলেন ক্লাস টেনের ছেলেটি",
+          "title_bn": "যেভাবে গেরিলা হলেন ক্লাস টেনের ছেলেটি",
+          "sum_bn": "এই কিশোরের নাম তৌফিকুর রহমান। ডাকনাম পাশা। পরবর্তী সময়ে তিনি সেনাবাহিনীতে কর্নেল পদে দায়িত্ব পালন করেছেন। তাঁর বই গেরিলা ১৯৭১-এ মুক্তিযুদ্ধের স্মৃতি উঠে এসেছে।",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/bangladesh/zqbvhpyh4v",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T06:26:14Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: কাভার্ড ভ্যানের ধাক্কায় ছিটকে পড়ে মেয়ের মৃত্যু, এ দৃশ্য দেখে পরে মারা গেলেন মা",
+          "title_bn": "কাভার্ড ভ্যানের ধাক্কায় ছিটকে পড়ে মেয়ের মৃত্যু, এ দৃশ্য দেখে পরে মারা গেলেন মা",
+          "sum_bn": "বুধবার সন্ধ্যা পৌনে ছয়টার দিকে একটি কাভার্ড ভ্যানের সঙ্গে মোটরসাইকেলের ধাক্কা লাগে।",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/bangladesh/district/ud5duatt4o",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T06:26:11Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: আসামে ‘মিয়া খেদাও’ আন্দোলনের নামে মুসলিমদের উচ্ছেদ করছে বিজেপি সরকার",
+          "title_bn": "আসামে ‘মিয়া খেদাও’ আন্দোলনের নামে মুসলিমদের উচ্ছেদ করছে বিজেপি সরকার",
+          "sum_bn": "আসামে ‘মিয়া খেদাও’ আন্দোলনের নামে মুসলিমদের উচ্ছেদ করছে বিজেপি সরকার",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/world/india/0srqp2ntce",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T06:24:09Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: ঢাকার তিনটি গুরুত্বপূর্ণ স্থাপনায় পেট্রলবোমা হামলার পরিকল্পনার অভিযোগে নিষিদ্ধ ছাত্রলীগ কর্মী গ্রেপ্তার",
+          "title_bn": "ঢাকার তিনটি গুরুত্বপূর্ণ স্থাপনায় পেট্রলবোমা হামলার পরিকল্পনার অভিযোগে নিষিদ্ধ ছাত্রলীগ কর্মী গ্রেপ্তার",
+          "sum_bn": "পুলিশ বলছে, হৃদয় নিষিদ্ধঘোষিত সংগঠন ছাত্রলীগের কর্মী। ঢাকেশ্বরী মন্দির, পুলিশের লালবাগ বিভাগের উপকমিশনারের (ডিসি) কার্যালয় ও লালবাগ থানায় পেট্রলবোমা হামলার পরিকল্পনায় জড়িত তিনি।",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/bangladesh/crime/mpzkkqdd3f",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T06:22:23Z",
           "feed": "rss"
         }
       ],
@@ -132884,8 +133307,9 @@
           "status": "open"
         }
       ],
-      "status": "ok",
-      "activeJobs": 7
+      "status": "error",
+      "activeJobs": 7,
+      "message": "<urlopen error [Errno 101] Network is unreachable>"
     }
   ],
   "archiveMeta": {
@@ -132919,7 +133343,7 @@
     ]
   },
   "collectorStatus": {
-    "checkedAt": "2026-12-17T06:35:30Z",
+    "checkedAt": "2026-12-17T06:39:33Z",
     "intervalMinutes": 15,
     "status": "warning",
     "feeds": [
@@ -132940,38 +133364,38 @@
         "source": "The Business Standard",
         "status": "ok",
         "items": 20,
-        "seconds": 0.1
+        "seconds": 0.0
       },
       {
         "source": "Prothom Alo",
         "status": "ok",
-        "items": 45,
+        "items": 52,
         "seconds": 0.1
       },
       {
         "source": "Jago News 24",
         "status": "ok",
         "items": 80,
-        "seconds": 0.4
+        "seconds": 0.3
       },
       {
         "source": "Dhaka Tribune",
         "status": "error",
         "items": 0,
-        "seconds": 6.2,
+        "seconds": 6.1,
         "message": "Request failed after 3 attempts: HTTP Error 403: Forbidden"
       },
       {
         "source": "BBC World",
         "status": "ok",
         "items": 28,
-        "seconds": 0.2
+        "seconds": 0.1
       },
       {
         "source": "UN News",
         "status": "ok",
         "items": 21,
-        "seconds": 0.1
+        "seconds": 0.0
       }
     ],
     "feedSuccess": 6,
@@ -132980,24 +133404,24 @@
       "source": "Teletalk official live jobs list",
       "status": "ok",
       "activeJobs": 43,
-      "checkedAt": "2026-12-17T06:35:30Z"
+      "checkedAt": "2026-12-17T06:39:33Z"
     },
     "privateJobs": {
-      "status": "ok",
+      "status": "error",
       "source": "DhakaCareers",
       "activeJobs": 7,
       "changed": false,
       "checkedAt": "2026-12-17"
     },
     "privateJobsChanged": false,
-    "newRssStories": 2,
+    "newRssStories": 9,
     "existingStoriesEnriched": 0,
     "archiveHeadlinesAdded": 0,
     "jobsChanged": false,
     "result": "published"
   },
   "privateJobStatus": {
-    "status": "ok",
+    "status": "error",
     "source": "DhakaCareers",
     "activeJobs": 7,
     "changed": false,

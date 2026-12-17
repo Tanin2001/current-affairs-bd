@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-17T12:34:19+06:00",
+  "checkedAt": "2026-12-17T12:37:58+06:00",
   "status": "warning",
   "feedSuccess": 7,
   "feedTotal": 8,
-  "newItems": 0,
+  "newItems": 2,
   "translatedTitles": 0,
   "feeds": [
     {
@@ -25,12 +25,12 @@
     {
       "source": "Prothom Alo",
       "status": "ok",
-      "items": 5
+      "items": 4
     },
     {
       "source": "Jago News 24",
       "status": "ok",
-      "items": 3
+      "items": 4
     },
     {
       "source": "Dhaka Tribune",
@@ -86,6 +86,19 @@
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/analysis/historys-warning-how-not-save-democracy-1635551",
       "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-e159257e3d200128",
+      "category": "bd",
+      "date": "2026-12-17",
+      "title": "যেভাবে গেরিলা হলেন ক্লাস টেনের ছেলেটি",
+      "title_bn": "",
+      "summary": "এই কিশোরের নাম তৌফিকুর রহমান। ডাকনাম পাশা। পরবর্তী সময়ে তিনি সেনাবাহিনীতে কর্নেল পদে দায়িত্ব পালন করেছেন। তাঁর বই গেরিলা ১৯৭১-এ মুক্তিযুদ্ধের স্মৃতি উঠে এসেছে।",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/bangladesh/zqbvhpyh4v",
+      "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
     },
@@ -163,6 +176,19 @@
       "summary": "",
       "source": "Prothom Alo",
       "url": "https://www.prothomalo.com/education/higher-education/pnjtts1sf3",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-608f46a59af9f2b3",
+      "category": "bd",
+      "date": "2026-12-17",
+      "title": "বিটকয়েনের ধারাবাহিক দরপতন, বর্তমান মূল্য কত?",
+      "title_bn": "",
+      "summary": "স্পট বিটকয়েন এক্সচেঞ্জ-ট্রেডেড ফান্ডে (ইটিএফ) ধারাবাহিকভাবে বিনিয়োগ প্রত্যাহার এবং কঠোর মুদ্রানীতির চাপে ক্রিপ্টোকারেন্সির বাজারে এ দরপতন...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/economy/news/1191103",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
