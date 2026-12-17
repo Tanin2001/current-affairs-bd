@@ -772,29 +772,7 @@
         "src": "UNFCCC",
         "date": "2025-11-10",
         "url": "https://unfccc.int/cop30/about-cop30"
-      }
-    ]
-  },
-  {
-    "id": "2025-cop30-belem",
-    "date": "2025-11-10",
-    "eventDate": "১০–২১ নভেম্বর ২০২৫",
-    "category_bn": "আন্তর্জাতিক বিষয়াবলি",
-    "category_en": "International Affairs",
-    "title_bn": "জাতিসংঘ জলবায়ু সম্মেলন COP30 ব্রাজিলের বেলেমে অনুষ্ঠিত হয় — ১০–২১ নভেম্বর ২০২৫।",
-    "title_en": "The UN Climate Change Conference COP30 was held in Belém, Brazil, from 10 to 21 November 2025.",
-    "place_bn": "",
-    "details_bn": "COP30 হলো UN Framework Convention on Climate Change-এর Conference of the Parties-এর ৩০তম অধিবেশন। ১০–২১ নভেম্বর ২০২৫ ব্রাজিলের বেলেমে সম্মেলনটি অনুষ্ঠিত হয়। জলবায়ু পরিবর্তন প্রশমন, অভিযোজন এবং প্যারিস চুক্তির লক্ষ্য বাস্তবায়ন ছিল আলোচনার কেন্দ্রীয় বিষয়।",
-    "details_en": "COP30, the 30th Conference of the Parties to the UN Framework Convention on Climate Change, took place in Belém, Brazil, from 10 to 21 November 2025. Discussions focused on climate mitigation, adaptation and implementation of the Paris Agreement.",
-    "why_bn": "COP-এর পূর্ণরূপ, ৩০তম অধিবেশন, আয়োজক দেশ ও শহর জলবায়ু বিষয়াবলির গুরুত্বপূর্ণ তথ্য।",
-    "source_url": "https://unfccc.int/cop30/about-cop30",
-    "facts": [
-      {
-        "label_bn": "অধিবেশন",
-        "value_bn": "COP-এর ৩০তম অধিবেশন"
-      }
-    ],
-    "mcqs": [
+      },
       {
         "q_bn": "COP30 ২০২৫ কোন শহরে অনুষ্ঠিত হয়?",
         "q_en": "Which city hosted COP30 in 2025?",
@@ -818,8 +796,7 @@
         "date": "2025-11-10",
         "url": "https://unfccc.int/cop30/about-cop30"
       }
-    ],
-    "source_name": "UNFCCC"
+    ]
   },
   {
     "id": "2025-10-17-bd-july-national-charter",
@@ -990,60 +967,6 @@
     ]
   },
   {
-    "id": "2025-nobel-laureates",
-    "date": "2025-10-10",
-    "eventDate": "অক্টোবর ২০২৫",
-    "category_bn": "আন্তর্জাতিক বিষয়াবলি",
-    "category_en": "International Affairs",
-    "title_bn": "২০২৫ সালের নোবেল পুরস্কার বিজয়ীদের ঘোষণা করা হয় — অক্টোবর ২০২৫।",
-    "title_en": "The 2025 Nobel Prize laureates were announced in October 2025.",
-    "place_bn": "",
-    "details_bn": "২০২৫ সালে পদার্থবিজ্ঞানে জন ক্লার্ক, মিশেল এইচ. ডেভোরে ও জন এম. মার্টিনিস; রসায়নে সুসুমু কিতাগাওয়া, রিচার্ড রবসন ও ওমর এম. ইয়াগি; চিকিৎসায় মেরি ই. ব্রাঙ্কো, ফ্রেড র‍্যামসডেল ও শিমন সাকাগুচি পুরস্কার পান। সাহিত্যে লাসলো ক্রাসনাহোরকাই, শান্তিতে মারিয়া কোরিনা মাচাদো এবং অর্থনীতিতে জোয়েল মোকির, ফিলিপ আগিয়োঁ ও পিটার হাউইট পুরস্কার পান।",
-    "details_en": "The 2025 Nobel laureates included John Clarke, Michel H. Devoret and John M. Martinis in Physics; Susumu Kitagawa, Richard Robson and Omar M. Yaghi in Chemistry; and Mary E. Brunkow, Fred Ramsdell and Shimon Sakaguchi in Medicine. The Literature Prize went to László Krasznahorkai, the Peace Prize to María Corina Machado, and the Economics Prize to Joel Mokyr, Philippe Aghion and Peter Howitt.",
-    "why_bn": "নোবেল পুরস্কারের বিভাগভিত্তিক বিজয়ীদের নাম আন্তর্জাতিক সাধারণ জ্ঞানের গুরুত্বপূর্ণ অংশ।",
-    "source_url": "https://www.nobelprize.org/uploads/2026/04/annual-report-2025.pdf",
-    "facts": [
-      {
-        "label_bn": "শান্তি",
-        "value_bn": "মারিয়া কোরিনা মাচাদো"
-      },
-      {
-        "label_bn": "সাহিত্য",
-        "value_bn": "লাসলো ক্রাসনাহোরকাই"
-      },
-      {
-        "label_bn": "অর্থনীতি",
-        "value_bn": "জোয়েল মোকির, ফিলিপ আগিয়োঁ ও পিটার হাউইট"
-      }
-    ],
-    "mcqs": [
-      {
-        "q_bn": "২০২৫ সালের নোবেল শান্তি পুরস্কার কে পান?",
-        "q_en": "Who received the 2025 Nobel Peace Prize?",
-        "opts_bn": [
-          "মারিয়া কোরিনা মাচাদো",
-          "লাসলো ক্রাসনাহোরকাই",
-          "জোয়েল মোকির",
-          "ওমর এম. ইয়াগি"
-        ],
-        "opts_en": [
-          "María Corina Machado",
-          "László Krasznahorkai",
-          "Joel Mokyr",
-          "Omar M. Yaghi"
-        ],
-        "ans": 0,
-        "exp_bn": "২০২৫ সালের নোবেল শান্তি পুরস্কার পান মারিয়া কোরিনা মাচাদো।",
-        "exp_en": "María Corina Machado received the 2025 Nobel Peace Prize.",
-        "cat": "awd",
-        "src": "Nobel Foundation",
-        "date": "2025-10-10",
-        "url": "https://www.nobelprize.org/uploads/2026/04/annual-report-2025.pdf"
-      }
-    ],
-    "source_name": "Nobel Foundation"
-  },
-  {
     "id": "2025-09-23-un-unga-80th-session-high-level-week",
     "date": "2025-09-23",
     "eventDate": "২৩–২৯ সেপ্টেম্বর ২০২৫",
@@ -1095,24 +1018,7 @@
         "src": "United Nations",
         "date": "2025-09-23",
         "url": "https://www.un.org/en/academic-impact/2025-calendar-selected-united-nations-events"
-      }
-    ]
-  },
-  {
-    "id": "2025-unga-80-high-level-week",
-    "date": "2025-09-23",
-    "eventDate": "২৩–২৯ সেপ্টেম্বর ২০২৫",
-    "category_bn": "আন্তর্জাতিক বিষয়াবলি",
-    "category_en": "International Affairs",
-    "title_bn": "জাতিসংঘ সাধারণ পরিষদের ৮০তম অধিবেশনের উচ্চপর্যায়ের সপ্তাহ অনুষ্ঠিত হয় — ২৩–২৯ সেপ্টেম্বর ২০২৫।",
-    "title_en": "The high-level week of the 80th session of the UN General Assembly took place from 23 to 29 September 2025.",
-    "place_bn": "",
-    "details_bn": "জাতিসংঘ সাধারণ পরিষদের ৮০তম অধিবেশন ২০২৫ সালে অনুষ্ঠিত হয়। এর উচ্চপর্যায়ের সপ্তাহ ২৩–২৯ সেপ্টেম্বর নির্ধারিত ছিল। এ সময়ে রাষ্ট্র ও সরকারপ্রধানসহ সদস্যরাষ্ট্রের প্রতিনিধিরা বৈশ্বিক শান্তি, নিরাপত্তা, উন্নয়ন ও বহুপাক্ষিক সহযোগিতা নিয়ে বক্তব্য ও আলোচনা করেন।",
-    "details_en": "The 80th session of the UN General Assembly took place in 2025, with its high-level week scheduled for 23–29 September. Leaders and representatives discussed global peace, security, development and multilateral cooperation.",
-    "why_bn": "জাতিসংঘ সাধারণ পরিষদের অধিবেশন নম্বর ও উচ্চপর্যায়ের সপ্তাহের তারিখ আন্তর্জাতিক বিষয়াবলির জন্য গুরুত্বপূর্ণ।",
-    "source_url": "https://www.un.org/en/academic-impact/2025-calendar-selected-united-nations-events",
-    "facts": [],
-    "mcqs": [
+      },
       {
         "q_bn": "২০২৫ সালে জাতিসংঘ সাধারণ পরিষদের কততম অধিবেশনের উচ্চপর্যায়ের সপ্তাহ অনুষ্ঠিত হয়?",
         "q_en": "Which session of the UN General Assembly held its high-level week in September 2025?",
@@ -1136,8 +1042,7 @@
         "date": "2025-09-23",
         "url": "https://www.un.org/en/academic-impact/2025-calendar-selected-united-nations-events"
       }
-    ],
-    "source_name": "United Nations"
+    ]
   },
   {
     "id": "2025-09-09-ducsu-election",
@@ -1233,24 +1138,7 @@
         "src": "The Business Standard",
         "date": "2025-08-05",
         "url": "https://www.tbsnews.net/bangladesh/2025-review-events-shaped-bangladesh-1321981"
-      }
-    ]
-  },
-  {
-    "id": "2025-08-05-july-uprising-day",
-    "date": "2025-08-05",
-    "eventDate": "৫ আগস্ট ২০২৫",
-    "category_bn": "বাংলাদেশ বিষয়াবলি",
-    "category_en": "Bangladesh Affairs",
-    "title_bn": "৫ আগস্ট ‘জুলাই গণ-অভ্যুত্থান দিবস’ বা Student–People Uprising Day হিসেবে পালিত হয় — ২০২৫।",
-    "title_en": "5 August was observed as July Uprising Day (Student–People Uprising Day) in 2025.",
-    "place_bn": "",
-    "details_bn": "২০২৫ সালে ৫ আগস্টকে ‘জুলাই গণ-অভ্যুত্থান দিবস’ বা Student–People Uprising Day হিসেবে সরকারি ছুটিসহ পালন করা হয়। দিনটি ২০২৪ সালের জুলাই-আগস্টের ছাত্র-জনতার অভ্যুত্থানের স্মরণে নির্ধারিত হয়। একই দিনে জাতীয় সংসদ ভবনের দক্ষিণ প্লাজায় জুলাই ঘোষণাপত্র উপস্থাপন করা হয়।",
-    "details_en": "In 2025, 5 August was observed as July Uprising Day, also called Student–People Uprising Day, with a public holiday. The date commemorates the 2024 student–people uprising; the July Declaration was presented at the Jatiya Sangsad South Plaza that day.",
-    "why_bn": "দিবসটির সরকারি নাম, তারিখ এবং জুলাই ঘোষণাপত্রের সঙ্গে সম্পর্ক মনে রাখা জরুরি।",
-    "source_url": "https://www.tbsnews.net/bangladesh/2025-review-events-shaped-bangladesh-1321981",
-    "facts": [],
-    "mcqs": [
+      },
       {
         "q_bn": "Student–People Uprising Day কোন তারিখে পালিত হয়?",
         "q_en": "On what date is Student–People Uprising Day observed?",
@@ -1272,63 +1160,6 @@
         "cat": "bd",
         "src": "The Business Standard",
         "date": "2025-08-05",
-        "url": "https://www.tbsnews.net/bangladesh/2025-review-events-shaped-bangladesh-1321981"
-      }
-    ],
-    "source_name": "The Business Standard",
-    "publishedDate": "2025-12-29"
-  },
-  {
-    "id": "2025-07-16-bd-july-martyrs-day",
-    "date": "2025-07-16",
-    "eventDate": "১৬ জুলাই ২০২৫",
-    "category_bn": "বাংলাদেশ বিষয়াবলি",
-    "category_en": "Bangladesh Affairs",
-    "title_bn": "বাংলাদেশে প্রথমবারের মতো ‘জুলাই শহীদ দিবস’ পালিত — ১৬ জুলাই ২০২৫।",
-    "title_en": "Bangladesh observed July Martyrs’ Day for the first time on 16 July 2025.",
-    "place_bn": "বাংলাদেশ",
-    "details_bn": "২০২৪ সালের জুলাই গণ-অভ্যুত্থানের স্মৃতিকে ধারণ করে ২০২৫ সালের ১৬ জুলাই বাংলাদেশে ‘জুলাই শহীদ দিবস’ পালন করা হয়। দিনটি ২০২৪ সালের জুলাই আন্দোলনে নিহতদের স্মরণে নির্ধারিত হয়। ২০২৫ সালের বর্ষপঞ্জিতে এটি একটি গুরুত্বপূর্ণ জাতীয় স্মরণদিবস হিসেবে স্থান পায়।",
-    "details_en": "Bangladesh observed July Martyrs’ Day on 16 July 2025 in remembrance of those killed during the July 2024 uprising. The day became a significant national commemorative observance in the country's post-uprising calendar.",
-    "why_bn": "দিবসটির নাম, তারিখ এবং কোন ঐতিহাসিক ঘটনার স্মরণে পালিত হয়—বাংলাদেশ বিষয়াবলির গুরুত্বপূর্ণ তথ্য।",
-    "source_name": "The Business Standard",
-    "source_url": "https://www.tbsnews.net/bangladesh/2025-review-events-shaped-bangladesh-1321981",
-    "publicationDate": "2025-12-29",
-    "facts": [
-      {
-        "label_bn": "দিবস",
-        "value_bn": "জুলাই শহীদ দিবস (July Martyrs’ Day)"
-      },
-      {
-        "label_bn": "তারিখ",
-        "value_bn": "১৬ জুলাই"
-      },
-      {
-        "label_bn": "স্মরণ",
-        "value_bn": "২০২৪ সালের জুলাই গণ-অভ্যুত্থানে নিহতদের"
-      }
-    ],
-    "mcqs": [
-      {
-        "q_en": "On which date did Bangladesh observe July Martyrs’ Day in 2025?",
-        "q_bn": "২০২৫ সালে বাংলাদেশে জুলাই শহীদ দিবস কবে পালিত হয়?",
-        "opts_en": [
-          "16 July",
-          "5 August",
-          "8 August",
-          "17 October"
-        ],
-        "opts_bn": [
-          "১৬ জুলাই",
-          "৫ আগস্ট",
-          "৮ আগস্ট",
-          "১৭ অক্টোবর"
-        ],
-        "ans": 0,
-        "exp_en": "July Martyrs’ Day was observed on 16 July 2025.",
-        "exp_bn": "২০২৫ সালে ১৬ জুলাই জুলাই শহীদ দিবস পালিত হয়।",
-        "cat": "bd",
-        "src": "The Business Standard",
-        "date": "2025-07-16",
         "url": "https://www.tbsnews.net/bangladesh/2025-review-events-shaped-bangladesh-1321981"
       }
     ]
@@ -1366,6 +1197,29 @@
         "ans": 0,
         "exp_bn": "প্রথমবার দিবসটি ১৬ জুলাই ২০২৫ পালিত হয়।",
         "exp_en": "The day was first observed on 16 July 2025.",
+        "cat": "bd",
+        "src": "The Business Standard",
+        "date": "2025-07-16",
+        "url": "https://www.tbsnews.net/bangladesh/2025-review-events-shaped-bangladesh-1321981"
+      },
+      {
+        "q_en": "On which date did Bangladesh observe July Martyrs’ Day in 2025?",
+        "q_bn": "২০২৫ সালে বাংলাদেশে জুলাই শহীদ দিবস কবে পালিত হয়?",
+        "opts_en": [
+          "16 July",
+          "5 August",
+          "8 August",
+          "17 October"
+        ],
+        "opts_bn": [
+          "১৬ জুলাই",
+          "৫ আগস্ট",
+          "৮ আগস্ট",
+          "১৭ অক্টোবর"
+        ],
+        "ans": 0,
+        "exp_en": "July Martyrs’ Day was observed on 16 July 2025.",
+        "exp_bn": "২০২৫ সালে ১৬ জুলাই জুলাই শহীদ দিবস পালিত হয়।",
         "cat": "bd",
         "src": "The Business Standard",
         "date": "2025-07-16",
@@ -1645,24 +1499,7 @@
         "src": "Bangladesh Gazette",
         "date": "2025-05-21",
         "url": "https://www.dpp.gov.bd/bgpress/index.php/document/get_extraordinary/57587"
-      }
-    ]
-  },
-  {
-    "id": "2025-05-21-cyber-security-ordinance",
-    "date": "2025-05-21",
-    "eventDate": "২১ মে ২০২৫",
-    "category_bn": "বাংলাদেশ বিষয়াবলি",
-    "category_en": "Bangladesh Affairs",
-    "title_bn": "সাইবার সুরক্ষা অধ্যাদেশ, ২০২৫ জারি হয় — ২১ মে ২০২৫।",
-    "title_en": "The Cyber Security Ordinance 2025 was promulgated on 21 May 2025.",
-    "place_bn": "",
-    "details_bn": "বাংলাদেশে ২১ মে ২০২৫ সাইবার সুরক্ষা অধ্যাদেশ, ২০২৫ জারি করা হয়। ডিজিটাল পরিসরে অপরাধ, নিরাপত্তা এবং নাগরিক অধিকারসংক্রান্ত আইনি কাঠামোর পরিবর্তনের অংশ হিসেবে অধ্যাদেশটি গুরুত্বপূর্ণ। পরীক্ষার জন্য অধ্যাদেশের নাম ও জারির তারিখ মনে রাখা প্রয়োজন।",
-    "details_en": "Bangladesh promulgated the Cyber Security Ordinance 2025 on 21 May 2025, changing the legal framework concerning cyber offences, security and rights in the digital sphere.",
-    "why_bn": "অধ্যাদেশের সঠিক নাম ও জারির তারিখ আইন ও সাম্প্রতিক ঘটনাবলির প্রশ্নে আসতে পারে।",
-    "source_url": "https://www.dpp.gov.bd/bgpress/index.php/document/get_extraordinary/57587",
-    "facts": [],
-    "mcqs": [
+      },
       {
         "q_bn": "সাইবার সুরক্ষা অধ্যাদেশ, ২০২৫ কবে জারি হয়?",
         "q_en": "When was the Cyber Security Ordinance 2025 promulgated?",
@@ -1686,8 +1523,7 @@
         "date": "2025-05-21",
         "url": "https://www.dpp.gov.bd/bgpress/index.php/document/get_extraordinary/57587"
       }
-    ],
-    "source_name": "বাংলাদেশ গেজেট"
+    ]
   },
   {
     "id": "2025-05-12-bd-awami-league-activities-ban",
