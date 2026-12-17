@@ -1,15 +1,23 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T06:32:01Z",
+  "updatedAt": "2026-12-17T06:35:30Z",
   "note": "Historical archives use up to 30 linked newspaper clippings per month from the Bangladesh Parliament Library e-Clipping service for 2025 and 2026; these are selected linked headlines, not full-text newspaper reproductions. Curated exam-focused Current Affairs are maintained separately in data/current_affairs.json, with Bangladesh and International categories and related MCQs in Quiz Center. The live RSS/Teletalk collector runs on an approximate 15-minute GitHub Actions schedule.",
   "editions": [
     {
       "date": "2026-12-17",
       "source": "live-feed",
-      "updatedAt": "2026-12-17T06:29:59Z",
+      "updatedAt": "2026-12-17T06:34:25Z",
       "title_en": "Daily Current Affairs — 2026-12-17",
       "title_bn": "দৈনিক কারেন্ট অ্যাফেয়ার্স — 2026-12-17",
       "top": [
+        {
+          "en": "Original Bangla headline: বিটকয়েনের ধারাবাহিক দরপতন, বর্তমান মূল্য কত?",
+          "bn": "বিটকয়েনের ধারাবাহিক দরপতন, বর্তমান মূল্য কত?"
+        },
+        {
+          "en": "Original Bangla headline: মালয়েশিয়ায় জাল পাসপোর্ট তৈরির কারিগর বাংলাদেশি গ্রেফতার",
+          "bn": "মালয়েশিয়ায় জাল পাসপোর্ট তৈরির কারিগর বাংলাদেশি গ্রেফতার"
+        },
         {
           "en": "Original Bangla headline: চাঁদপুর সরকারি কলেজের শিক্ষা সফরের বাস দুর্ঘটনায় চালক নিহত, আহত ২০",
           "bn": "চাঁদপুর সরকারি কলেজের শিক্ষা সফরের বাস দুর্ঘটনায় চালক নিহত, আহত ২০"
@@ -17,14 +25,6 @@
         {
           "en": "Original Bangla headline: নিয়ন্ত্রণ হারিয়ে বিদ্যুতের খুঁটিতে বাসের ধাক্কা, সুপারভাইজার নিহত",
           "bn": "নিয়ন্ত্রণ হারিয়ে বিদ্যুতের খুঁটিতে বাসের ধাক্কা, সুপারভাইজার নিহত"
-        },
-        {
-          "en": "Original Bangla headline: বিজয়ের আবহে মালয়েশিয়ায় বাংলাদেশ হাইকমিশন",
-          "bn": "বিজয়ের আবহে মালয়েশিয়ায় বাংলাদেশ হাইকমিশন"
-        },
-        {
-          "en": "Original Bangla headline: ব্র্যাকনেটে নিয়োগ, ২২ বছর হলেই আবেদন",
-          "bn": "ব্র্যাকনেটে নিয়োগ, ২২ বছর হলেই আবেদন"
         }
       ],
       "sections": [
@@ -3130,6 +3130,30 @@
               "feed": "rss",
               "language": "bn",
               "publishedAt": "2026-12-17T04:53:24Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/economy/news/1191103",
+              "en": "Original Bangla headline: বিটকয়েনের ধারাবাহিক দরপতন, বর্তমান মূল্য কত?",
+              "bn": "বিটকয়েনের ধারাবাহিক দরপতন, বর্তমান মূল্য কত?",
+              "d_en": "Original Bengali-source description: স্পট বিটকয়েন এক্সচেঞ্জ-ট্রেডেড ফান্ডে (ইটিএফ) ধারাবাহিকভাবে বিনিয়োগ প্রত্যাহার এবং কঠোর মুদ্রানীতির চাপে ক্রিপ্টোকারেন্সির বাজারে এ দরপতন...",
+              "d_bn": "স্পট বিটকয়েন এক্সচেঞ্জ-ট্রেডেড ফান্ডে (ইটিএফ) ধারাবাহিকভাবে বিনিয়োগ প্রত্যাহার এবং কঠোর মুদ্রানীতির চাপে ক্রিপ্টোকারেন্সির বাজারে এ দরপতন...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:33:49Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/probash/news/1191102",
+              "en": "Original Bangla headline: মালয়েশিয়ায় জাল পাসপোর্ট তৈরির কারিগর বাংলাদেশি গ্রেফতার",
+              "bn": "মালয়েশিয়ায় জাল পাসপোর্ট তৈরির কারিগর বাংলাদেশি গ্রেফতার",
+              "d_en": "Original Bengali-source description: মালয়েশিয়ায় জাল ভ্রমণ নথি ও পাসপোর্ট তৈরির সঙ্গে জড়িত থাকার অভিযোগে ৩১ বছর বয়সী এক বাংলাদেশিকে গ্রেফতার করেছে দেশটির অভিবাসন বিভাগ...",
+              "d_bn": "মালয়েশিয়ায় জাল ভ্রমণ নথি ও পাসপোর্ট তৈরির সঙ্গে জড়িত থাকার অভিযোগে ৩১ বছর বয়সী এক বাংলাদেশিকে গ্রেফতার করেছে দেশটির অভিবাসন বিভাগ...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:32:52Z",
               "date": "2026-12-17"
             }
           ]
@@ -38170,7 +38194,7 @@
     {
       "date": "2026-12",
       "source": "researched-archive",
-      "updatedAt": "2026-12-17T06:29:59Z",
+      "updatedAt": "2026-12-17T06:34:25Z",
       "title_en": "December 2026 — Monthly Affairs",
       "title_bn": "মাসিক কারেন্ট অ্যাফেয়ার্স — ডিসেম্বর ২০২৬",
       "top": [
@@ -51175,6 +51199,30 @@
               "feed": "rss",
               "language": "bn",
               "publishedAt": "2026-12-17T04:53:24Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/economy/news/1191103",
+              "en": "Original Bangla headline: বিটকয়েনের ধারাবাহিক দরপতন, বর্তমান মূল্য কত?",
+              "bn": "বিটকয়েনের ধারাবাহিক দরপতন, বর্তমান মূল্য কত?",
+              "d_en": "Original Bengali-source description: স্পট বিটকয়েন এক্সচেঞ্জ-ট্রেডেড ফান্ডে (ইটিএফ) ধারাবাহিকভাবে বিনিয়োগ প্রত্যাহার এবং কঠোর মুদ্রানীতির চাপে ক্রিপ্টোকারেন্সির বাজারে এ দরপতন...",
+              "d_bn": "স্পট বিটকয়েন এক্সচেঞ্জ-ট্রেডেড ফান্ডে (ইটিএফ) ধারাবাহিকভাবে বিনিয়োগ প্রত্যাহার এবং কঠোর মুদ্রানীতির চাপে ক্রিপ্টোকারেন্সির বাজারে এ দরপতন...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:33:49Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/probash/news/1191102",
+              "en": "Original Bangla headline: মালয়েশিয়ায় জাল পাসপোর্ট তৈরির কারিগর বাংলাদেশি গ্রেফতার",
+              "bn": "মালয়েশিয়ায় জাল পাসপোর্ট তৈরির কারিগর বাংলাদেশি গ্রেফতার",
+              "d_en": "Original Bengali-source description: মালয়েশিয়ায় জাল ভ্রমণ নথি ও পাসপোর্ট তৈরির সঙ্গে জড়িত থাকার অভিযোগে ৩১ বছর বয়সী এক বাংলাদেশিকে গ্রেফতার করেছে দেশটির অভিবাসন বিভাগ...",
+              "d_bn": "মালয়েশিয়ায় জাল ভ্রমণ নথি ও পাসপোর্ট তৈরির সঙ্গে জড়িত থাকার অভিযোগে ৩১ বছর বয়সী এক বাংলাদেশিকে গ্রেফতার করেছে দেশটির অভিবাসন বিভাগ...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:32:52Z",
               "date": "2026-12-17"
             }
           ]
@@ -69472,7 +69520,7 @@
     {
       "date": "2026",
       "source": "researched-archive",
-      "updatedAt": "2026-12-17T06:29:59Z",
+      "updatedAt": "2026-12-17T06:34:25Z",
       "title_en": "Yearly Current Affairs — 2026",
       "title_bn": "বার্ষিক কারেন্ট অ্যাফেয়ার্স — ২০২৬",
       "top": [
@@ -82925,6 +82973,30 @@
               "feed": "rss",
               "language": "bn",
               "publishedAt": "2026-12-17T04:53:24Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/economy/news/1191103",
+              "en": "Original Bangla headline: বিটকয়েনের ধারাবাহিক দরপতন, বর্তমান মূল্য কত?",
+              "bn": "বিটকয়েনের ধারাবাহিক দরপতন, বর্তমান মূল্য কত?",
+              "d_en": "Original Bengali-source description: স্পট বিটকয়েন এক্সচেঞ্জ-ট্রেডেড ফান্ডে (ইটিএফ) ধারাবাহিকভাবে বিনিয়োগ প্রত্যাহার এবং কঠোর মুদ্রানীতির চাপে ক্রিপ্টোকারেন্সির বাজারে এ দরপতন...",
+              "d_bn": "স্পট বিটকয়েন এক্সচেঞ্জ-ট্রেডেড ফান্ডে (ইটিএফ) ধারাবাহিকভাবে বিনিয়োগ প্রত্যাহার এবং কঠোর মুদ্রানীতির চাপে ক্রিপ্টোকারেন্সির বাজারে এ দরপতন...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:33:49Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/probash/news/1191102",
+              "en": "Original Bangla headline: মালয়েশিয়ায় জাল পাসপোর্ট তৈরির কারিগর বাংলাদেশি গ্রেফতার",
+              "bn": "মালয়েশিয়ায় জাল পাসপোর্ট তৈরির কারিগর বাংলাদেশি গ্রেফতার",
+              "d_en": "Original Bengali-source description: মালয়েশিয়ায় জাল ভ্রমণ নথি ও পাসপোর্ট তৈরির সঙ্গে জড়িত থাকার অভিযোগে ৩১ বছর বয়সী এক বাংলাদেশিকে গ্রেফতার করেছে দেশটির অভিবাসন বিভাগ...",
+              "d_bn": "মালয়েশিয়ায় জাল ভ্রমণ নথি ও পাসপোর্ট তৈরির সঙ্গে জড়িত থাকার অভিযোগে ৩১ বছর বয়সী এক বাংলাদেশিকে গ্রেফতার করেছে দেশটির অভিবাসন বিভাগ...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T06:32:52Z",
               "date": "2026-12-17"
             }
           ]
@@ -101973,7 +102045,7 @@
   "digest": [
     {
       "date": "2026-12-17",
-      "updatedAt": "2026-12-17T06:29:59Z",
+      "updatedAt": "2026-12-17T06:34:25Z",
       "topics": [
         {
           "cat": "intl",
@@ -104690,6 +104762,28 @@
           "url": "https://www.prothomalo.com/photo/bangladesh/mqb4j3v6i3",
           "date": "2026-12-17",
           "publishedAt": "2026-12-17T04:53:24Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: বিটকয়েনের ধারাবাহিক দরপতন, বর্তমান মূল্য কত?",
+          "title_bn": "বিটকয়েনের ধারাবাহিক দরপতন, বর্তমান মূল্য কত?",
+          "sum_bn": "স্পট বিটকয়েন এক্সচেঞ্জ-ট্রেডেড ফান্ডে (ইটিএফ) ধারাবাহিকভাবে বিনিয়োগ প্রত্যাহার এবং কঠোর মুদ্রানীতির চাপে ক্রিপ্টোকারেন্সির বাজারে এ দরপতন...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/economy/news/1191103",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T06:33:49Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: মালয়েশিয়ায় জাল পাসপোর্ট তৈরির কারিগর বাংলাদেশি গ্রেফতার",
+          "title_bn": "মালয়েশিয়ায় জাল পাসপোর্ট তৈরির কারিগর বাংলাদেশি গ্রেফতার",
+          "sum_bn": "মালয়েশিয়ায় জাল ভ্রমণ নথি ও পাসপোর্ট তৈরির সঙ্গে জড়িত থাকার অভিযোগে ৩১ বছর বয়সী এক বাংলাদেশিকে গ্রেফতার করেছে দেশটির অভিবাসন বিভাগ...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/probash/news/1191102",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T06:32:52Z",
           "feed": "rss"
         }
       ],
@@ -132825,7 +132919,7 @@
     ]
   },
   "collectorStatus": {
-    "checkedAt": "2026-12-17T06:32:01Z",
+    "checkedAt": "2026-12-17T06:35:30Z",
     "intervalMinutes": 15,
     "status": "warning",
     "feeds": [
@@ -132858,13 +132952,13 @@
         "source": "Jago News 24",
         "status": "ok",
         "items": 80,
-        "seconds": 1.0
+        "seconds": 0.4
       },
       {
         "source": "Dhaka Tribune",
         "status": "error",
         "items": 0,
-        "seconds": 6.1,
+        "seconds": 6.2,
         "message": "Request failed after 3 attempts: HTTP Error 403: Forbidden"
       },
       {
@@ -132886,7 +132980,7 @@
       "source": "Teletalk official live jobs list",
       "status": "ok",
       "activeJobs": 43,
-      "checkedAt": "2026-12-17T06:32:01Z"
+      "checkedAt": "2026-12-17T06:35:30Z"
     },
     "privateJobs": {
       "status": "ok",
@@ -132896,7 +132990,7 @@
       "checkedAt": "2026-12-17"
     },
     "privateJobsChanged": false,
-    "newRssStories": 32,
+    "newRssStories": 2,
     "existingStoriesEnriched": 0,
     "archiveHeadlinesAdded": 0,
     "jobsChanged": false,
