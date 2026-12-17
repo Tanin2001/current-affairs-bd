@@ -545,10 +545,10 @@ async function runFullUpdate(){
       await window.StaticDB.reloadAll();
       var latestCheck=collectorStatus&&collectorStatus.checkedAt||'';
       var latestWatchCheck=affairsWatchCheckedAt||'';
-      if((storeUpdatedAt&&storeUpdatedAt!==before)||(latestCheck&&latestCheck!==beforeCheck)||(latestWatchCheck&&latestWatchCheck!==beforeWatchCheck)){
-        completed=(!!latestCheck&&latestCheck!==beforeCheck)||(!!latestWatchCheck&&latestWatchCheck!==beforeWatchCheck);
-        contentChanged=(!!storeUpdatedAt&&storeUpdatedAt!==before)||(!!latestWatchCheck&&latestWatchCheck!==beforeWatchCheck);
-        if(completed||contentChanged)break;
+      contentChanged=(!!storeUpdatedAt&&storeUpdatedAt!==before)||(!!latestWatchCheck&&latestWatchCheck!==beforeWatchCheck);
+      if(latestCheck&&latestCheck!==beforeCheck){
+        completed=true;
+        break;
       }
     }
     var health=collectorStatus||{};
