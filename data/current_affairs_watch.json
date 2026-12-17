@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-17T11:33:42+06:00",
+  "status": "warning",
+  "feedSuccess": 7,
+  "feedTotal": 8,
+  "newItems": 15,
+  "translatedTitles": 7,
+  "feeds": [
+    {
+      "source": "The Daily Star",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "source": "bdnews24",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "source": "The Business Standard",
+      "status": "ok",
+      "items": 3
+    },
+    {
+      "source": "Prothom Alo",
+      "status": "ok",
+      "items": 5
+    },
+    {
+      "source": "Jago News 24",
+      "status": "ok",
+      "items": 3
+    },
+    {
+      "source": "Dhaka Tribune",
+      "status": "error",
+      "items": 0,
+      "message": "Request failed after 2 attempts: HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "BBC World",
+      "status": "ok",
+      "items": 4
+    },
+    {
+      "source": "UN News",
+      "status": "ok",
+      "items": 0
+    }
+  ],
+  "items": [
+    {
+      "id": "watch-844b7b7ac1616776",
+      "category": "intl",
+      "date": "2026-12-17",
+      "title": "EU and India sign free trade agreement",
+      "title_bn": "ইইউ এবং ভারত মুক্ত বাণিজ্য চুক্তি স্বাক্ষর করেছে",
+      "summary": "The two sides held on-and-off negotiations for almost 20 years, concluding talks on what some called \"the mother of all deals\" in January, a year after US President Donald Trump&#039;s return to office and his subsequent imposition of tariffs on trading partners.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/worldbiz/europe/eu-and-india-sign-free-trade-agreement-1635566",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-094f9b18f5909e6c",
+      "category": "intl",
+      "date": "2026-12-17",
+      "title": "Philippines VP Duterte faces make-or-break ruling in impeachment trial",
+      "title_bn": "ফিলিপাইনের ভিপি দুতার্তে অভিশংসনের বিচারে মেক-অর-ব্রেক রুলের মুখোমুখি হয়েছেন",
+      "summary": "Much is riding on the verdict, which could reshape the Philippine political landscape, with Duterte currently the leading contender to succeed President Ferdinand Marcos Jr in 2028",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/worldbiz/asia/philippines-vp-duterte-faces-make-or-break-ruling-impeachment-trial-1635561",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-836c382e7507e965",
+      "category": "intl",
+      "date": "2026-12-17",
+      "title": "History&#039;s warning: How (not) to save a democracy",
+      "title_bn": "ইতিহাসের সতর্কবাণী: কিভাবে (না) গণতন্ত্রকে বাঁচানো যায়",
+      "summary": "Without strengthening institutions and ensuring democratic practices within political parties, attempts to prevent ‘fascism’, ‘misrule’, ‘autocracy’, and a ‘one-party state’ merely through constitutional amendment is akin to passing a law against flooding while neglecting the required work of river training",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/analysis/historys-warning-how-not-save-democracy-1635551",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-4f9c8b7b59546101",
+      "category": "bd",
+      "date": "2026-12-17",
+      "title": "ইইউর সঙ্গে মুক্ত বাণিজ্য চুক্তি, পোশাক, চামড়াসহ যেসব খাতে শুল্কসুবিধা পাবে ভারত",
+      "title_bn": "",
+      "summary": "",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/business/9qkng6oue7",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-cac6abff1dd0484a",
+      "category": "bd",
+      "date": "2026-12-17",
+      "title": "মুক্তিযুদ্ধের চেতনা ছড়িয়ে দেওয়ার প্রত্যয়ে কুষ্টিয়া বন্ধুসভা",
+      "title_bn": "",
+      "summary": "দীর্ঘ নয় মাস রক্তক্ষয়ী যুদ্ধের পর অর্জিত লাল–সবুজের পতাকা, একটি স্বাধীন সার্বভৌম দেশ, আমাদের বাংলাদেশ। দিনটি উপলক্ষে গতকাল বুধবার সকাল সাড়ে আটটায় জেলা কালেক্টরেট চত্বরে শহীদ স্মৃতিস্তম্ভে পুষ্পস্তবক অর্পণ করেছে কুষ্টিয়া বন্ধুসভা।",
+      "source": "Prothom Alo",
+      "url": "https://www.bondhushava.com/activities/gzdrvelqfw",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-68435e8c8195a9af",
+      "category": "bd",
+      "date": "2026-12-17",
+      "title": "মুক্তিযুদ্ধ বিজয় বইমেলা শুরু হচ্ছে আজ",
+      "title_bn": "",
+      "summary": "মেলায় প্রতিদিনের অনুষ্ঠানমালায় থাকছে বিতর্ক, নাটক, দেশের গান ও কবিতা এবং কৃত্রিম বুদ্ধিমত্তা (এআই) নিয়ে আলোচনা ও কর্মশালা।",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/bangladesh/capital/80f4zxr268",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-381415da750a5064",
+      "category": "bd",
+      "date": "2026-12-17",
+      "title": "২০২৭ সাল পৃথিবীর ইতিহাসে সবচেয়ে গরম বছর হতে যাচ্ছে, কেন",
+      "title_bn": "",
+      "summary": "প্যারিস জলবায়ু চুক্তিতে পৃথিবীর তাপমাত্রা বৃদ্ধি ১ দশমিক ৫ ডিগ্রি সেলসিয়াসের মধ্যে রাখার লক্ষ্য ঠিক করা হয়েছিল। কিন্তু ২০২৬ সালেই পৃথিবীর গড় তাপমাত্রা আগের যেকোনো বছরের চেয়ে বেশি সময় এ সীমার ওপরে ছিল",
+      "source": "Prothom Alo",
+      "url": "https://www.kishoralo.com/feature/32xbgzwn9h",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-a6159b1964dbf530",
+      "category": "bd",
+      "date": "2026-12-17",
+      "title": "শিক্ষাপ্রতিষ্ঠানে এআই ব্যবহারে কী নীতি থাকা উচিত",
+      "title_bn": "",
+      "summary": "",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/education/higher-education/pnjtts1sf3",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-02e18041bb2e561f",
+      "category": "bd",
+      "date": "2026-12-17",
+      "title": "২২৬ কোটি টাকা ঋণ, নিলামে উঠতে পারে অনন্ত জলিলের কোম্পানি",
+      "title_bn": "",
+      "summary": "ব্যাংকের ঋণ পরিশোধ করতে না পারলে বড় ধরনের সংকটে পড়তে যাচ্ছে চিত্রনায়ক ও ব্যবসায়ী অনন্ত জলিলের মালিকানাধীন পোশাক প্রতিষ্ঠান এবি অ্যাপারেলস.....",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/entertainment/news/1191081",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-8aed83a53bee5cdc",
+      "category": "bd",
+      "date": "2026-12-17",
+      "title": "বিশ্ববাজারে শক্তিশালী অবস্থানে ডলার, চাপে ইউরো-পাউন্ড",
+      "title_bn": "",
+      "summary": "বিশ্ববাজারে মার্কিন ডলারের দাম ২১ মাসের মধ্যে সর্বোচ্চ অবস্থানের কাছাকাছি রয়েছে। আগামী বছরও যুক্তরাষ্ট্রের কেন্দ্রীয় ব্যাংক ফেডারেল রিজার্ভ সুদের হার বাড়াতে পারে...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/international/news/1191078",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-58af26508bbe962b",
+      "category": "bd",
+      "date": "2026-12-17",
+      "title": "ইসরায়েলের হামলায় জাতিসংঘের ৪ শান্তিরক্ষী নিহত, সবাই নেপালের",
+      "title_bn": "",
+      "summary": "ইসরায়েলের হামলায় জাতিসংঘের ৪ শান্তিরক্ষী নিহত, সবাই নেপালের",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/international/news/1191044",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-aab60c6ea2abfb6d",
+      "category": "intl",
+      "date": "2026-12-17",
+      "title": "Former Bachelor Australia star pleads guilty to strangling wife",
+      "title_bn": "স্ত্রীকে শ্বাসরোধ করে হত্যার অভিযোগ স্বীকার করেছেন সাবেক ব্যাচেলর অস্ট্রেলিয়া তারকা",
+      "summary": "Sam Wood, who rose to fame in 2015 on the reality TV show, was charged in October with two domestic violence offences.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o?at_medium=RSS&at_campaign=rss",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-f1f82a8a2f796cfa",
+      "category": "intl",
+      "date": "2026-12-16",
+      "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
+      "title_bn": "মার্কিন সুপ্রিম কোর্ট ট্রাম্পের বিরুদ্ধে ই জিন ক্যারলের রায় পর্যালোচনা করবে",
+      "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-286a0c28ab56e6eb",
+      "category": "intl",
+      "date": "2026-12-16",
+      "title": "Unrest challenges Lebanese government's pledge to disarm Hezbollah",
+      "title_bn": "অস্থিরতা হিজবুল্লাহকে নিরস্ত্র করার লেবাননের সরকারের অঙ্গীকারকে চ্যালেঞ্জ করে",
+      "summary": "At the heart of the standoff is an issue that has long divided the country: Hezbollah's arsenal, and the question of who has the right to keep weapons.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo?at_medium=RSS&at_campaign=rss",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-18242001953d5662",
+      "category": "intl",
+      "date": "2026-12-16",
+      "title": "G20 exposes rifts between Trump and allies on Russia",
+      "title_bn": "G20 রাশিয়া নিয়ে ট্রাম্প এবং মিত্রদের মধ্যে ফাটল প্রকাশ করেছে",
+      "summary": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    }
+  ],
+  "note": "Recent exam-relevant publisher headlines only. These are unverified leads, not curated facts or MCQs."
+}

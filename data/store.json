@@ -1,15 +1,23 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T05:21:30Z",
+  "updatedAt": "2026-12-17T05:34:45Z",
   "note": "Historical archives use up to 30 linked newspaper clippings per month from the Bangladesh Parliament Library e-Clipping service for 2025 and 2026; these are selected linked headlines, not full-text newspaper reproductions. Curated exam-focused Current Affairs are maintained separately in data/current_affairs.json, with Bangladesh and International categories and related MCQs in Quiz Center. The live RSS/Teletalk collector runs on an approximate 15-minute GitHub Actions schedule.",
   "editions": [
     {
       "date": "2026-12-17",
       "source": "live-feed",
-      "updatedAt": "2026-12-17T05:20:58Z",
+      "updatedAt": "2026-12-17T05:33:46Z",
       "title_en": "Daily Current Affairs — 2026-12-17",
       "title_bn": "দৈনিক কারেন্ট অ্যাফেয়ার্স — 2026-12-17",
       "top": [
+        {
+          "en": "Original Bangla headline: ২২৬ কোটি টাকা ঋণ, নিলামে উঠতে পারে অনন্ত জলিলের কোম্পানি",
+          "bn": "২২৬ কোটি টাকা ঋণ, নিলামে উঠতে পারে অনন্ত জলিলের কোম্পানি"
+        },
+        {
+          "en": "Original Bangla headline: শতবর্ষী বিরল এক রেকর্ডে ভাগ বসালেন রোনালদো",
+          "bn": "শতবর্ষী বিরল এক রেকর্ডে ভাগ বসালেন রোনালদো"
+        },
         {
           "en": "Original Bangla headline: বিএসএফের নিপীড়নের অভিযোগ, সীমান্ত পেরিয়ে দেশে ফিরলেন সাতজন",
           "bn": "বিএসএফের নিপীড়নের অভিযোগ, সীমান্ত পেরিয়ে দেশে ফিরলেন সাতজন"
@@ -17,14 +25,6 @@
         {
           "en": "Original Bangla headline: বিশ্ববাজারে শক্তিশালী অবস্থানে ডলার, চাপে ইউরো-পাউন্ড",
           "bn": "বিশ্ববাজারে শক্তিশালী অবস্থানে ডলার, চাপে ইউরো-পাউন্ড"
-        },
-        {
-          "en": "Original Bangla headline: ঢাকা-ভাঙ্গা এক্সপ্রেসওয়েতে সড়ক দুর্ঘটনায় নিহত ২",
-          "bn": "ঢাকা-ভাঙ্গা এক্সপ্রেসওয়েতে সড়ক দুর্ঘটনায় নিহত ২"
-        },
-        {
-          "en": "Original Bangla headline: ৩০ ঘণ্টা বন্ধ থাকবে তিতাস গ্যাসের বিল পরিশোধ",
-          "bn": "৩০ ঘণ্টা বন্ধ থাকবে তিতাস গ্যাসের বিল পরিশোধ"
         }
       ],
       "sections": [
@@ -647,6 +647,42 @@
               "det": {
                 "upd": "2026-12-17T04:55:00Z",
                 "what": "With \"Minotaur\" -- the French film vying for an Oscar in the international category -- Russian director Andrey Zvyagintsev learned that every cloud has a silver lining. Following the success of his 2017 thriller \"Loveless,\" the filmmaker now living in exile in France began exploring French classics in search of inspiration for his next project. He found it in Claude Chabrol's 1969 psychological drama, \"La femme infidele\" (\"The Unfaithful Wife\"). But legal hurdles forced him to wait four years before he could film an adaptation. \"Looking back, I'm actually happy that at the time in 2018, we were not able to acquire those rights because the film would have been completely different,\" Zvyagintsev told AFP. \"Part of the film is intimate and very personal... and the other part is more social, it's in a larger context. \"The political body of the film just stems from what happened in 2022 to all of us.\" Much like Chabrol's original, \"Minotaur\" follows a businessman who suspects his wife -- a woman whose days are ostensibly spent between the hair salon and social engagements -- of infidelity. The backdrop for this adaptation, which is set in a fictional Russian city, is Russia's full-scale invasion of Ukraine, which began in February 2022. The film explores themes such as institutional corruption and social inequality, framed within the story of a marital crisis. These elements came to Zvyagintsev following the military mobilization ordered by Moscow, when a friend revealed how the Russian business elite had struck backroom deals with the political establishment: they would provide workers for the trenches in exchange for protection for their own business interests. \"It's a completely true, real story,\" the filmmaker said."
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "translated"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/tech/tech-firms-resume-gains-fresh-ai-linked-optimism-1635581",
+              "en": "Tech firms resume gains on fresh AI-linked optimism",
+              "bn": "প্রযুক্তি সংস্থাগুলি নতুন এআই-সংযুক্ত আশাবাদের উপর লাভ পুনরায় শুরু করে৷",
+              "d_en": "Tech firms rose on Thursday on another bout of AI optimism as industry giants unveiled a series of moves to boost investment in the sector, despite long-running worries about profitability and rising interest rates. Investors have spent the second half of this year fretting over when companies will see returns on the vast sums they have pumped into all things artificial intelligence in a bid to take advantage of a sector that has seen breakneck growth. But they appeared to welcome a fresh string of announcements that will see tens of billions more spent. South Korean titan Samsung Electronics said it planned to spend more than $130 billion on new US chipmaking operations – up from the $37 billion previously staked – including factories and other infrastructure. The firm announced a $14.5 billion deal last week to buy US cooling specialist Modexus, ramping up its data centre capacities. Meanwhile, Claude creator Anthropic is reportedly trying to raise $17 billion to buy Nvidia chips, while Apple and Micron Technology unveiled a multi-billion-dollar tie-up to make memory for cellular modems. Observers warned that while the news showed companies' confidence in the AI build-out, investors remained nervous about whether the eye-watering spending could be justified – a concern that has fuelled a sharp retreat in tech stocks from record highs in recent months. Micron's earnings later in the day will be closely watched for a better idea of the outlook, after Oracle posted healthy revenues earlier in the week. Eyes will be on US Commerce Secretary Howard Lutnick's appearance before Congress later in the day, when he is expected to face tough questioning over how he managed oversight of cutting-edge Nvidia chips that were diverted to China. His testimony is the latest in the Nvidia saga after boss Jensen Huang admitted to an affair with a number of women, including one suspected of being a Chinese spy. Wall Street's Nasdaq ended more than 1% higher, along with the S&P 500, continuing a rollercoaster week for the markets. And Asia extended the gains, with tech-rich Seoul and Tokyo up more than 2%, while Taipei advanced almost 4%.",
+              "d_bn": "কারিগরি সংস্থাগুলি বৃহস্পতিবার এআই আশাবাদের আরেকটি ধাক্কায় বেড়েছে কারণ শিল্প জায়ান্টরা লাভজনকতা এবং ক্রমবর্ধমান সুদের হার সম্পর্কে দীর্ঘকাল ধরে চলমান উদ্বেগ সত্ত্বেও, এই খাতে বিনিয়োগ বাড়ানোর জন্য একাধিক পদক্ষেপ উন্মোচন করেছে। বিনিয়োগকারীরা এই বছরের দ্বিতীয়ার্ধে উদ্বিগ্ন হয়ে কাটিয়েছেন যখন কোম্পানিগুলি কৃত্রিম বুদ্ধিমত্তার সমস্ত জিনিসগুলিতে পাম্প করা বিশাল অঙ্কের রিটার্ন দেখতে পাবে এমন একটি সেক্টরের সুবিধা নেওয়ার জন্য যা ভয়ঙ্কর বৃদ্ধি পেয়েছে। কিন্তু তারা একটি নতুন স্ট্রিং ঘোষণাকে স্বাগত জানাতে দেখা গেছে যা আরও কয়েক বিলিয়ন ব্যয় দেখতে পাবে। দক্ষিণ কোরিয়ার টাইটান স্যামসাং ইলেকট্রনিক্স বলেছে যে তারা নতুন ইউএস চিপমেকিং অপারেশনে $130 বিলিয়নের বেশি খরচ করার পরিকল্পনা করেছে - যা পূর্বে 37 বিলিয়ন ডলার থেকে বেশি - কারখানা এবং অন্যান্য অবকাঠামো সহ। ফার্মটি গত সপ্তাহে মার্কিন কুলিং বিশেষজ্ঞ মোডেক্সাসকে কেনার জন্য 14.5 বিলিয়ন ডলারের চুক্তির ঘোষণা করেছে, তার ডেটা সেন্টারের ক্ষমতা বাড়াচ্ছে। এদিকে, ক্লড স্রষ্টা অ্যানথ্রপিক এনভিডিয়া চিপস কেনার জন্য $17 বিলিয়ন সংগ্রহ করার চেষ্টা করছেন বলে জানা গেছে, যখন অ্যাপল এবং মাইক্রোন টেকনোলজি সেলুলার মডেমের জন্য মেমরি তৈরির জন্য বহু-বিলিয়ন ডলারের টাই-আপ উন্মোচন করেছে। পর্যবেক্ষকরা সতর্ক করেছেন যে খবরটি এআই বিল্ড-আউটে কোম্পানির আস্থা দেখিয়েছে, বিনিয়োগকারীরা চোখের জলের ব্যয় ন্যায্য হতে পারে কিনা তা নিয়ে নার্ভাস রয়ে গেছে - একটি উদ্বেগ যা সাম্প্রতিক মাসগুলিতে রেকর্ড উচ্চতা থেকে প্রযুক্তির স্টকগুলিতে তীব্র পশ্চাদপসরণ করেছে। ওরাকল সপ্তাহের শুরুতে স্বাস্থ্যকর রাজস্ব পোস্ট করার পরে, দিনের পরে মাইক্রনের উপার্জনগুলি দৃষ্টিভঙ্গির আরও ভাল ধারণার জন্য ঘনিষ্ঠভাবে পর্যবেক্ষণ করা হবে। পরের দিন কংগ্রেসের সামনে মার্কিন বাণিজ্য সচিব হাওয়ার্ড লুটনিকের উপস্থিতির দিকে চোখ থাকবে, যখন তিনি চীনে সরিয়ে নেওয়া অত্যাধুনিক এনভিডিয়া চিপগুলির তদারকি কীভাবে পরিচালনা করেছিলেন তা নিয়ে কঠিন প্রশ্নের মুখোমুখি হবেন বলে আশা করা হচ্ছে। বস জেনসেন হুয়াং চীনের গুপ্তচর হিসেবে সন্দেহভাজন একজন সহ বেশ কয়েকজন মহিলার সাথে সম্পর্কের কথা স্বীকার করার পরে তার সাক্ষ্য এনভিডিয়া গল্পের সর্বশেষতম। ওয়াল স্ট্রিটের Nasdaq S&P 500-এর সাথে বাজারের জন্য একটি রোলারকোস্টার সপ্তাহ অব্যাহত রেখে 1% এরও বেশি বেড়েছে। এবং এশিয়া প্রযুক্তি-সমৃদ্ধ সিউল এবং টোকিও 2%-এর বেশি, যখন তাইপেই প্রায় 4% অগ্রসর হয়েছে।",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T05:10:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T05:10:00Z",
+                "what": "Tech firms rose on Thursday on another bout of AI optimism as industry giants unveiled a series of moves to boost investment in the sector, despite long-running worries about profitability and rising interest rates. Investors have spent the second half of this year fretting over when companies will see returns on the vast sums they have pumped into all things artificial intelligence in a bid to take advantage of a sector that has seen breakneck growth. But they appeared to welcome a fresh string of announcements that will see tens of billions more spent. South Korean titan Samsung Electronics said it planned to spend more than $130 billion on new US chipmaking operations – up from the $37 billion previously staked – including factories and other infrastructure. The firm announced a $14.5 billion deal last week to buy US cooling specialist Modexus, ramping up its data centre capacities. Meanwhile, Claude creator Anthropic is reportedly trying to raise $17 billion to buy Nvidia chips, while Apple and Micron Technology unveiled a multi-billion-dollar tie-up to make memory for cellular modems. Observers warned that while the news showed companies' confidence in the AI build-out, investors remained nervous about whether the eye-watering spending could be justified – a concern that has fuelled a sharp retreat in tech stocks from record highs in recent months. Micron's earnings later in the day will be closely watched for a better idea of the outlook, after Oracle posted healthy revenues earlier in the week. Eyes will be on US Commerce Secretary Howard Lutnick's appearance before Congress later in the day, when he is expected to face tough questioning over how he managed oversight of cutting-edge Nvidia chips that were diverted to China. His testimony is the latest in the Nvid"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "translated"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/world/south-asia/india-coal-mine-rescue-hampered-toxic-gas-18-dead-dozens-still-missing-1635576",
+              "en": "India coal mine rescue hampered by toxic gas; 18 dead, dozens still missing",
+              "bn": "ভারতের কয়লা খনি উদ্ধার বিষাক্ত গ্যাস দ্বারা ব্যাহত; 18 জন নিহত, কয়েক ডজন এখনও নিখোঁজ",
+              "d_en": "Rescue operations at a coal mine in eastern India made little progress on Thursday, with teams struggling to locate workers after a blast on Sunday killed at least 18 people and left up to 60 trapped underground, authorities said. Carbon monoxide levels in several sections of the mine have exceeded 40 times the permissible limit, experts said, with rescuers and officials privately telling Reuters that the chances of finding any survivors were low. \"There has not been much progress since Wednesday. The teams still have to reach the end point (of the mine), and repair work is underway to clear the way,\" Pranav Kumar, police commissioner of the Asansol-Durgapur region, where the mine is located, told Reuters. Rescuers continue to face the threat of toxic gas and debris, with efforts to control the gas about 60% complete, Kumar said. Rescuers recovered 17 bodies late on Tuesday and on Wednesday. One person was killed in the explosion on Sunday. No further bodies had been spotted, Kumar said, adding that DNA testing and an investigation into the blast were under way. About 60 people are estimated to be missing, West Bengal Chief Minister Suvendu Adhikari said at a press conference late on Wednesday. Eastern Coalfields Ltd (ECL), a subsidiary of state-run Coal India Ltd, the world's largest coal producer, operates the Chinakuri No. 3 mine in West Bengal with private partner Innovative Mining Projects under a revenue-sharing arrangement. The federal government has rushed more rescuers to assist, and an Australian team joined the operation on Wednesday evening. Eight rescue teams are currently deployed underground, ECL said. Meanwhile, relatives of the trapped miners have been waiting at the mine site since Sunday, with some scrambling to find out if their loved ones were among the bodies recovered and taken to hospital. Holding up a photograph of her missing son, Bholanath Mahato, on her mobile phone, his mother, Sajani Mahato, pleaded for news of his whereabouts from her home in the nearby village of Binod Bandh.",
+              "d_bn": "পূর্ব ভারতের একটি কয়লা খনিতে উদ্ধার অভিযানে বৃহস্পতিবার সামান্য অগ্রগতি হয়েছে, রবিবার একটি বিস্ফোরণে কমপক্ষে 18 জন নিহত হওয়ার পরে এবং 60 জন ভূগর্ভস্থ আটকে থাকার পরে দলগুলি শ্রমিকদের খুঁজে বের করার জন্য সংগ্রাম করছে, কর্তৃপক্ষ জানিয়েছে। খনির বেশ কয়েকটি অংশে কার্বন মনোক্সাইডের মাত্রা অনুমোদিত সীমার 40 গুণ অতিক্রম করেছে, বিশেষজ্ঞরা বলেছেন, উদ্ধারকারী এবং কর্মকর্তারা ব্যক্তিগতভাবে রয়টার্সকে বলেছেন যে কোনও জীবিত ব্যক্তিকে খুঁজে পাওয়ার সম্ভাবনা কম ছিল। \"বুধবার থেকে খুব বেশি অগ্রগতি হয়নি। দলগুলিকে এখনও শেষ বিন্দুতে (খনির) পৌঁছতে হবে এবং পথ পরিষ্কার করার জন্য মেরামতের কাজ চলছে,\" আসানসোল-দুর্গাপুর অঞ্চলের পুলিশ কমিশনার প্রণব কুমার, যেখানে খনিটি অবস্থিত, রয়টার্সকে বলেছেন। কুমার বলেন, উদ্ধারকারীরা বিষাক্ত গ্যাস এবং ধ্বংসাবশেষের হুমকির মুখোমুখি হচ্ছে, গ্যাস নিয়ন্ত্রণের প্রচেষ্টা প্রায় 60% সম্পূর্ণ হয়েছে। মঙ্গলবার গভীর রাতে এবং বুধবার উদ্ধারকারীরা 17টি মৃতদেহ উদ্ধার করেছে। রোববার বিস্ফোরণে একজন নিহত হয়েছেন। আর কোন মৃতদেহ দেখা যায়নি, কুমার বলেন, ডিএনএ পরীক্ষা এবং বিস্ফোরণের তদন্ত চলছে। পশ্চিমবঙ্গের মুখ্যমন্ত্রী শুভেন্দু অধিকারী বুধবার গভীর রাতে এক সংবাদ সম্মেলনে বলেছেন, প্রায় 60 জন নিখোঁজ রয়েছে বলে অনুমান করা হচ্ছে। ইস্টার্ন কোলফিল্ডস লিমিটেড (ইসিএল), রাষ্ট্র-চালিত কোল ইন্ডিয়া লিমিটেডের একটি সহযোগী সংস্থা, বিশ্বের বৃহত্তম কয়লা উৎপাদনকারী, একটি রাজস্ব ভাগাভাগি ব্যবস্থার অধীনে ব্যক্তিগত অংশীদার উদ্ভাবনী খনির প্রকল্পগুলির সাথে পশ্চিমবঙ্গের চিনাকুরি নং 3 খনি পরিচালনা করে৷ ফেডারেল সরকার সহায়তার জন্য আরও উদ্ধারকারীদের ছুটে এসেছে এবং বুধবার সন্ধ্যায় একটি অস্ট্রেলিয়ান দল অভিযানে যোগ দিয়েছে। আটটি উদ্ধারকারী দল বর্তমানে আন্ডারগ্রাউন্ডে মোতায়েন রয়েছে, ইসিএল জানিয়েছে। এদিকে, আটকে পড়া খনি শ্রমিকদের স্বজনরা রবিবার থেকে খনি সাইটে অপেক্ষা করছেন, উদ্ধারকৃত এবং হাসপাতালে নিয়ে যাওয়া মৃতদেহগুলির মধ্যে তাদের প্রিয়জন আছে কিনা তা খুঁজে বের করার জন্য কিছু ঝাঁকুনি দিয়ে। তার মোবাইল ফোনে তার নিখোঁজ ছেলে ভোলানাথ মাহাতোর একটি ছবি ধরে রেখে, তার মা, সজানি মাহাতো, নিকটবর্তী বিনোদ বাঁধ গ্রামে তার বাড়ি থেকে তার অবস্থানের খবরের জন্য অনুরোধ করেছিলেন।",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T05:10:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T05:10:00Z",
+                "what": "Rescue operations at a coal mine in eastern India made little progress on Thursday, with teams struggling to locate workers after a blast on Sunday killed at least 18 people and left up to 60 trapped underground, authorities said. Carbon monoxide levels in several sections of the mine have exceeded 40 times the permissible limit, experts said, with rescuers and officials privately telling Reuters that the chances of finding any survivors were low. \"There has not been much progress since Wednesday. The teams still have to reach the end point (of the mine), and repair work is underway to clear the way,\" Pranav Kumar, police commissioner of the Asansol-Durgapur region, where the mine is located, told Reuters. Rescuers continue to face the threat of toxic gas and debris, with efforts to control the gas about 60% complete, Kumar said. Rescuers recovered 17 bodies late on Tuesday and on Wednesday. One person was killed in the explosion on Sunday. No further bodies had been spotted, Kumar said, adding that DNA testing and an investigation into the blast were under way. About 60 people are estimated to be missing, West Bengal Chief Minister Suvendu Adhikari said at a press conference late on Wednesday. Eastern Coalfields Ltd (ECL), a subsidiary of state-run Coal India Ltd, the world's largest coal producer, operates the Chinakuri No. 3 mine in West Bengal with private partner Innovative Mining Projects under a revenue-sharing arrangement. The federal government has rushed more rescuers to assist, and an Australian team joined the operation on Wednesday evening. Eight rescue teams are currently deployed underground, ECL said. Meanwhile, relatives of the trapped miners have been waiting at the mine site since Sunday, with some scrambling to find out if their loved ones were among"
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "translated"
@@ -2687,6 +2723,42 @@
               "language": "bn",
               "publishedAt": "2026-12-17T05:04:10Z",
               "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/sports/football/1191080",
+              "en": "Original Bangla headline: শতবর্ষী বিরল এক রেকর্ডে ভাগ বসালেন রোনালদো",
+              "bn": "শতবর্ষী বিরল এক রেকর্ডে ভাগ বসালেন রোনালদো",
+              "d_en": "Original Bengali-source description: ৪১ বছর বয়সেও একের পর এক রেকর্ডের সামনে ক্রিশ্চিয়ানো রোনালদো। সৌদি প্রো লিগে আল ফাইহার বিপক্ষে জোড়া গোল করে ক্যারিয়ারের গোলসংখ্যা ৯৯১-এ নেওয়ার পাশাপাশি প্রায় ১০০ বছর ধরে অক্ষত থাকা একটি রেকর্ডেও ভাগ বসিয়েছেন...",
+              "d_bn": "৪১ বছর বয়সেও একের পর এক রেকর্ডের সামনে ক্রিশ্চিয়ানো রোনালদো। সৌদি প্রো লিগে আল ফাইহার বিপক্ষে জোড়া গোল করে ক্যারিয়ারের গোলসংখ্যা ৯৯১-এ নেওয়ার পাশাপাশি প্রায় ১০০ বছর ধরে অক্ষত থাকা একটি রেকর্ডেও ভাগ বসিয়েছেন...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T05:22:27Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/chakri/employment/nvsolw7tai",
+              "en": "Original Bangla headline: ধান গবেষণা ইনস্টিটিউটে ৪৫ জনের চাকরির সুযোগ, আবেদন শুরু ২০ ডিসেম্বর",
+              "bn": "ধান গবেষণা ইনস্টিটিউটে ৪৫ জনের চাকরির সুযোগ, আবেদন শুরু ২০ ডিসেম্বর",
+              "d_en": "Original Bengali-source description: ধান গবেষণা ইনস্টিটিউটে ৪৫ জনের চাকরির সুযোগ, আবেদন শুরু ২০ ডিসেম্বর",
+              "d_bn": "ধান গবেষণা ইনস্টিটিউটে ৪৫ জনের চাকরির সুযোগ, আবেদন শুরু ২০ ডিসেম্বর",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T05:17:26Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/business/9qkng6oue7",
+              "en": "Original Bangla headline: ইইউর সঙ্গে মুক্ত বাণিজ্য চুক্তি, পোশাক, চামড়াসহ যেসব খাতে শুল্কসুবিধা পাবে ভারত",
+              "bn": "ইইউর সঙ্গে মুক্ত বাণিজ্য চুক্তি, পোশাক, চামড়াসহ যেসব খাতে শুল্কসুবিধা পাবে ভারত",
+              "d_en": "Original Bengali-source description: ইইউর সঙ্গে মুক্ত বাণিজ্য চুক্তি, পোশাক, চামড়াসহ যেসব খাতে শুল্কসুবিধা পাবে ভারত",
+              "d_bn": "ইইউর সঙ্গে মুক্ত বাণিজ্য চুক্তি, পোশাক, চামড়াসহ যেসব খাতে শুল্কসুবিধা পাবে ভারত",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T05:17:09Z",
+              "date": "2026-12-17"
             }
           ]
         },
@@ -2832,6 +2904,18 @@
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "translated"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/entertainment/news/1191081",
+              "en": "Original Bangla headline: ২২৬ কোটি টাকা ঋণ, নিলামে উঠতে পারে অনন্ত জলিলের কোম্পানি",
+              "bn": "২২৬ কোটি টাকা ঋণ, নিলামে উঠতে পারে অনন্ত জলিলের কোম্পানি",
+              "d_en": "Original Bengali-source description: ব্যাংকের ঋণ পরিশোধ করতে না পারলে বড় ধরনের সংকটে পড়তে যাচ্ছে চিত্রনায়ক ও ব্যবসায়ী অনন্ত জলিলের মালিকানাধীন পোশাক প্রতিষ্ঠান এবি অ্যাপারেলস.....",
+              "d_bn": "ব্যাংকের ঋণ পরিশোধ করতে না পারলে বড় ধরনের সংকটে পড়তে যাচ্ছে চিত্রনায়ক ও ব্যবসায়ী অনন্ত জলিলের মালিকানাধীন পোশাক প্রতিষ্ঠান এবি অ্যাপারেলস.....",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T05:28:09Z",
+              "date": "2026-12-17"
             }
           ]
         },
@@ -37654,7 +37738,7 @@
     {
       "date": "2026-12",
       "source": "researched-archive",
-      "updatedAt": "2026-12-17T05:20:58Z",
+      "updatedAt": "2026-12-17T05:33:46Z",
       "title_en": "December 2026 — Monthly Affairs",
       "title_bn": "মাসিক কারেন্ট অ্যাফেয়ার্স — ডিসেম্বর ২০২৬",
       "top": [
@@ -50372,6 +50456,42 @@
               "language": "bn",
               "publishedAt": "2026-12-17T05:04:10Z",
               "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/sports/football/1191080",
+              "en": "Original Bangla headline: শতবর্ষী বিরল এক রেকর্ডে ভাগ বসালেন রোনালদো",
+              "bn": "শতবর্ষী বিরল এক রেকর্ডে ভাগ বসালেন রোনালদো",
+              "d_en": "Original Bengali-source description: ৪১ বছর বয়সেও একের পর এক রেকর্ডের সামনে ক্রিশ্চিয়ানো রোনালদো। সৌদি প্রো লিগে আল ফাইহার বিপক্ষে জোড়া গোল করে ক্যারিয়ারের গোলসংখ্যা ৯৯১-এ নেওয়ার পাশাপাশি প্রায় ১০০ বছর ধরে অক্ষত থাকা একটি রেকর্ডেও ভাগ বসিয়েছেন...",
+              "d_bn": "৪১ বছর বয়সেও একের পর এক রেকর্ডের সামনে ক্রিশ্চিয়ানো রোনালদো। সৌদি প্রো লিগে আল ফাইহার বিপক্ষে জোড়া গোল করে ক্যারিয়ারের গোলসংখ্যা ৯৯১-এ নেওয়ার পাশাপাশি প্রায় ১০০ বছর ধরে অক্ষত থাকা একটি রেকর্ডেও ভাগ বসিয়েছেন...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T05:22:27Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/chakri/employment/nvsolw7tai",
+              "en": "Original Bangla headline: ধান গবেষণা ইনস্টিটিউটে ৪৫ জনের চাকরির সুযোগ, আবেদন শুরু ২০ ডিসেম্বর",
+              "bn": "ধান গবেষণা ইনস্টিটিউটে ৪৫ জনের চাকরির সুযোগ, আবেদন শুরু ২০ ডিসেম্বর",
+              "d_en": "Original Bengali-source description: ধান গবেষণা ইনস্টিটিউটে ৪৫ জনের চাকরির সুযোগ, আবেদন শুরু ২০ ডিসেম্বর",
+              "d_bn": "ধান গবেষণা ইনস্টিটিউটে ৪৫ জনের চাকরির সুযোগ, আবেদন শুরু ২০ ডিসেম্বর",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T05:17:26Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/business/9qkng6oue7",
+              "en": "Original Bangla headline: ইইউর সঙ্গে মুক্ত বাণিজ্য চুক্তি, পোশাক, চামড়াসহ যেসব খাতে শুল্কসুবিধা পাবে ভারত",
+              "bn": "ইইউর সঙ্গে মুক্ত বাণিজ্য চুক্তি, পোশাক, চামড়াসহ যেসব খাতে শুল্কসুবিধা পাবে ভারত",
+              "d_en": "Original Bengali-source description: ইইউর সঙ্গে মুক্ত বাণিজ্য চুক্তি, পোশাক, চামড়াসহ যেসব খাতে শুল্কসুবিধা পাবে ভারত",
+              "d_bn": "ইইউর সঙ্গে মুক্ত বাণিজ্য চুক্তি, পোশাক, চামড়াসহ যেসব খাতে শুল্কসুবিধা পাবে ভারত",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T05:17:09Z",
+              "date": "2026-12-17"
             }
           ]
         },
@@ -52778,6 +52898,18 @@
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "translated"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/entertainment/news/1191081",
+              "en": "Original Bangla headline: ২২৬ কোটি টাকা ঋণ, নিলামে উঠতে পারে অনন্ত জলিলের কোম্পানি",
+              "bn": "২২৬ কোটি টাকা ঋণ, নিলামে উঠতে পারে অনন্ত জলিলের কোম্পানি",
+              "d_en": "Original Bengali-source description: ব্যাংকের ঋণ পরিশোধ করতে না পারলে বড় ধরনের সংকটে পড়তে যাচ্ছে চিত্রনায়ক ও ব্যবসায়ী অনন্ত জলিলের মালিকানাধীন পোশাক প্রতিষ্ঠান এবি অ্যাপারেলস.....",
+              "d_bn": "ব্যাংকের ঋণ পরিশোধ করতে না পারলে বড় ধরনের সংকটে পড়তে যাচ্ছে চিত্রনায়ক ও ব্যবসায়ী অনন্ত জলিলের মালিকানাধীন পোশাক প্রতিষ্ঠান এবি অ্যাপারেলস.....",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T05:28:09Z",
+              "date": "2026-12-17"
             }
           ]
         },
@@ -56664,6 +56796,42 @@
               "det": {
                 "upd": "2026-12-17T04:55:00Z",
                 "what": "With \"Minotaur\" -- the French film vying for an Oscar in the international category -- Russian director Andrey Zvyagintsev learned that every cloud has a silver lining. Following the success of his 2017 thriller \"Loveless,\" the filmmaker now living in exile in France began exploring French classics in search of inspiration for his next project. He found it in Claude Chabrol's 1969 psychological drama, \"La femme infidele\" (\"The Unfaithful Wife\"). But legal hurdles forced him to wait four years before he could film an adaptation. \"Looking back, I'm actually happy that at the time in 2018, we were not able to acquire those rights because the film would have been completely different,\" Zvyagintsev told AFP. \"Part of the film is intimate and very personal... and the other part is more social, it's in a larger context. \"The political body of the film just stems from what happened in 2022 to all of us.\" Much like Chabrol's original, \"Minotaur\" follows a businessman who suspects his wife -- a woman whose days are ostensibly spent between the hair salon and social engagements -- of infidelity. The backdrop for this adaptation, which is set in a fictional Russian city, is Russia's full-scale invasion of Ukraine, which began in February 2022. The film explores themes such as institutional corruption and social inequality, framed within the story of a marital crisis. These elements came to Zvyagintsev following the military mobilization ordered by Moscow, when a friend revealed how the Russian business elite had struck backroom deals with the political establishment: they would provide workers for the trenches in exchange for protection for their own business interests. \"It's a completely true, real story,\" the filmmaker said."
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "translated"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/tech/tech-firms-resume-gains-fresh-ai-linked-optimism-1635581",
+              "en": "Tech firms resume gains on fresh AI-linked optimism",
+              "bn": "প্রযুক্তি সংস্থাগুলি নতুন এআই-সংযুক্ত আশাবাদের উপর লাভ পুনরায় শুরু করে৷",
+              "d_en": "Tech firms rose on Thursday on another bout of AI optimism as industry giants unveiled a series of moves to boost investment in the sector, despite long-running worries about profitability and rising interest rates. Investors have spent the second half of this year fretting over when companies will see returns on the vast sums they have pumped into all things artificial intelligence in a bid to take advantage of a sector that has seen breakneck growth. But they appeared to welcome a fresh string of announcements that will see tens of billions more spent. South Korean titan Samsung Electronics said it planned to spend more than $130 billion on new US chipmaking operations – up from the $37 billion previously staked – including factories and other infrastructure. The firm announced a $14.5 billion deal last week to buy US cooling specialist Modexus, ramping up its data centre capacities. Meanwhile, Claude creator Anthropic is reportedly trying to raise $17 billion to buy Nvidia chips, while Apple and Micron Technology unveiled a multi-billion-dollar tie-up to make memory for cellular modems. Observers warned that while the news showed companies' confidence in the AI build-out, investors remained nervous about whether the eye-watering spending could be justified – a concern that has fuelled a sharp retreat in tech stocks from record highs in recent months. Micron's earnings later in the day will be closely watched for a better idea of the outlook, after Oracle posted healthy revenues earlier in the week. Eyes will be on US Commerce Secretary Howard Lutnick's appearance before Congress later in the day, when he is expected to face tough questioning over how he managed oversight of cutting-edge Nvidia chips that were diverted to China. His testimony is the latest in the Nvidia saga after boss Jensen Huang admitted to an affair with a number of women, including one suspected of being a Chinese spy. Wall Street's Nasdaq ended more than 1% higher, along with the S&P 500, continuing a rollercoaster week for the markets. And Asia extended the gains, with tech-rich Seoul and Tokyo up more than 2%, while Taipei advanced almost 4%.",
+              "d_bn": "কারিগরি সংস্থাগুলি বৃহস্পতিবার এআই আশাবাদের আরেকটি ধাক্কায় বেড়েছে কারণ শিল্প জায়ান্টরা লাভজনকতা এবং ক্রমবর্ধমান সুদের হার সম্পর্কে দীর্ঘকাল ধরে চলমান উদ্বেগ সত্ত্বেও, এই খাতে বিনিয়োগ বাড়ানোর জন্য একাধিক পদক্ষেপ উন্মোচন করেছে। বিনিয়োগকারীরা এই বছরের দ্বিতীয়ার্ধে উদ্বিগ্ন হয়ে কাটিয়েছেন যখন কোম্পানিগুলি কৃত্রিম বুদ্ধিমত্তার সমস্ত জিনিসগুলিতে পাম্প করা বিশাল অঙ্কের রিটার্ন দেখতে পাবে এমন একটি সেক্টরের সুবিধা নেওয়ার জন্য যা ভয়ঙ্কর বৃদ্ধি পেয়েছে। কিন্তু তারা একটি নতুন স্ট্রিং ঘোষণাকে স্বাগত জানাতে দেখা গেছে যা আরও কয়েক বিলিয়ন ব্যয় দেখতে পাবে। দক্ষিণ কোরিয়ার টাইটান স্যামসাং ইলেকট্রনিক্স বলেছে যে তারা নতুন ইউএস চিপমেকিং অপারেশনে $130 বিলিয়নের বেশি খরচ করার পরিকল্পনা করেছে - যা পূর্বে 37 বিলিয়ন ডলার থেকে বেশি - কারখানা এবং অন্যান্য অবকাঠামো সহ। ফার্মটি গত সপ্তাহে মার্কিন কুলিং বিশেষজ্ঞ মোডেক্সাসকে কেনার জন্য 14.5 বিলিয়ন ডলারের চুক্তির ঘোষণা করেছে, তার ডেটা সেন্টারের ক্ষমতা বাড়াচ্ছে। এদিকে, ক্লড স্রষ্টা অ্যানথ্রপিক এনভিডিয়া চিপস কেনার জন্য $17 বিলিয়ন সংগ্রহ করার চেষ্টা করছেন বলে জানা গেছে, যখন অ্যাপল এবং মাইক্রোন টেকনোলজি সেলুলার মডেমের জন্য মেমরি তৈরির জন্য বহু-বিলিয়ন ডলারের টাই-আপ উন্মোচন করেছে। পর্যবেক্ষকরা সতর্ক করেছেন যে খবরটি এআই বিল্ড-আউটে কোম্পানির আস্থা দেখিয়েছে, বিনিয়োগকারীরা চোখের জলের ব্যয় ন্যায্য হতে পারে কিনা তা নিয়ে নার্ভাস রয়ে গেছে - একটি উদ্বেগ যা সাম্প্রতিক মাসগুলিতে রেকর্ড উচ্চতা থেকে প্রযুক্তির স্টকগুলিতে তীব্র পশ্চাদপসরণ করেছে। ওরাকল সপ্তাহের শুরুতে স্বাস্থ্যকর রাজস্ব পোস্ট করার পরে, দিনের পরে মাইক্রনের উপার্জনগুলি দৃষ্টিভঙ্গির আরও ভাল ধারণার জন্য ঘনিষ্ঠভাবে পর্যবেক্ষণ করা হবে। পরের দিন কংগ্রেসের সামনে মার্কিন বাণিজ্য সচিব হাওয়ার্ড লুটনিকের উপস্থিতির দিকে চোখ থাকবে, যখন তিনি চীনে সরিয়ে নেওয়া অত্যাধুনিক এনভিডিয়া চিপগুলির তদারকি কীভাবে পরিচালনা করেছিলেন তা নিয়ে কঠিন প্রশ্নের মুখোমুখি হবেন বলে আশা করা হচ্ছে। বস জেনসেন হুয়াং চীনের গুপ্তচর হিসেবে সন্দেহভাজন একজন সহ বেশ কয়েকজন মহিলার সাথে সম্পর্কের কথা স্বীকার করার পরে তার সাক্ষ্য এনভিডিয়া গল্পের সর্বশেষতম। ওয়াল স্ট্রিটের Nasdaq S&P 500-এর সাথে বাজারের জন্য একটি রোলারকোস্টার সপ্তাহ অব্যাহত রেখে 1% এরও বেশি বেড়েছে। এবং এশিয়া প্রযুক্তি-সমৃদ্ধ সিউল এবং টোকিও 2%-এর বেশি, যখন তাইপেই প্রায় 4% অগ্রসর হয়েছে।",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T05:10:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T05:10:00Z",
+                "what": "Tech firms rose on Thursday on another bout of AI optimism as industry giants unveiled a series of moves to boost investment in the sector, despite long-running worries about profitability and rising interest rates. Investors have spent the second half of this year fretting over when companies will see returns on the vast sums they have pumped into all things artificial intelligence in a bid to take advantage of a sector that has seen breakneck growth. But they appeared to welcome a fresh string of announcements that will see tens of billions more spent. South Korean titan Samsung Electronics said it planned to spend more than $130 billion on new US chipmaking operations – up from the $37 billion previously staked – including factories and other infrastructure. The firm announced a $14.5 billion deal last week to buy US cooling specialist Modexus, ramping up its data centre capacities. Meanwhile, Claude creator Anthropic is reportedly trying to raise $17 billion to buy Nvidia chips, while Apple and Micron Technology unveiled a multi-billion-dollar tie-up to make memory for cellular modems. Observers warned that while the news showed companies' confidence in the AI build-out, investors remained nervous about whether the eye-watering spending could be justified – a concern that has fuelled a sharp retreat in tech stocks from record highs in recent months. Micron's earnings later in the day will be closely watched for a better idea of the outlook, after Oracle posted healthy revenues earlier in the week. Eyes will be on US Commerce Secretary Howard Lutnick's appearance before Congress later in the day, when he is expected to face tough questioning over how he managed oversight of cutting-edge Nvidia chips that were diverted to China. His testimony is the latest in the Nvid"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "translated"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/world/south-asia/india-coal-mine-rescue-hampered-toxic-gas-18-dead-dozens-still-missing-1635576",
+              "en": "India coal mine rescue hampered by toxic gas; 18 dead, dozens still missing",
+              "bn": "ভারতের কয়লা খনি উদ্ধার বিষাক্ত গ্যাস দ্বারা ব্যাহত; 18 জন নিহত, কয়েক ডজন এখনও নিখোঁজ",
+              "d_en": "Rescue operations at a coal mine in eastern India made little progress on Thursday, with teams struggling to locate workers after a blast on Sunday killed at least 18 people and left up to 60 trapped underground, authorities said. Carbon monoxide levels in several sections of the mine have exceeded 40 times the permissible limit, experts said, with rescuers and officials privately telling Reuters that the chances of finding any survivors were low. \"There has not been much progress since Wednesday. The teams still have to reach the end point (of the mine), and repair work is underway to clear the way,\" Pranav Kumar, police commissioner of the Asansol-Durgapur region, where the mine is located, told Reuters. Rescuers continue to face the threat of toxic gas and debris, with efforts to control the gas about 60% complete, Kumar said. Rescuers recovered 17 bodies late on Tuesday and on Wednesday. One person was killed in the explosion on Sunday. No further bodies had been spotted, Kumar said, adding that DNA testing and an investigation into the blast were under way. About 60 people are estimated to be missing, West Bengal Chief Minister Suvendu Adhikari said at a press conference late on Wednesday. Eastern Coalfields Ltd (ECL), a subsidiary of state-run Coal India Ltd, the world's largest coal producer, operates the Chinakuri No. 3 mine in West Bengal with private partner Innovative Mining Projects under a revenue-sharing arrangement. The federal government has rushed more rescuers to assist, and an Australian team joined the operation on Wednesday evening. Eight rescue teams are currently deployed underground, ECL said. Meanwhile, relatives of the trapped miners have been waiting at the mine site since Sunday, with some scrambling to find out if their loved ones were among the bodies recovered and taken to hospital. Holding up a photograph of her missing son, Bholanath Mahato, on her mobile phone, his mother, Sajani Mahato, pleaded for news of his whereabouts from her home in the nearby village of Binod Bandh.",
+              "d_bn": "পূর্ব ভারতের একটি কয়লা খনিতে উদ্ধার অভিযানে বৃহস্পতিবার সামান্য অগ্রগতি হয়েছে, রবিবার একটি বিস্ফোরণে কমপক্ষে 18 জন নিহত হওয়ার পরে এবং 60 জন ভূগর্ভস্থ আটকে থাকার পরে দলগুলি শ্রমিকদের খুঁজে বের করার জন্য সংগ্রাম করছে, কর্তৃপক্ষ জানিয়েছে। খনির বেশ কয়েকটি অংশে কার্বন মনোক্সাইডের মাত্রা অনুমোদিত সীমার 40 গুণ অতিক্রম করেছে, বিশেষজ্ঞরা বলেছেন, উদ্ধারকারী এবং কর্মকর্তারা ব্যক্তিগতভাবে রয়টার্সকে বলেছেন যে কোনও জীবিত ব্যক্তিকে খুঁজে পাওয়ার সম্ভাবনা কম ছিল। \"বুধবার থেকে খুব বেশি অগ্রগতি হয়নি। দলগুলিকে এখনও শেষ বিন্দুতে (খনির) পৌঁছতে হবে এবং পথ পরিষ্কার করার জন্য মেরামতের কাজ চলছে,\" আসানসোল-দুর্গাপুর অঞ্চলের পুলিশ কমিশনার প্রণব কুমার, যেখানে খনিটি অবস্থিত, রয়টার্সকে বলেছেন। কুমার বলেন, উদ্ধারকারীরা বিষাক্ত গ্যাস এবং ধ্বংসাবশেষের হুমকির মুখোমুখি হচ্ছে, গ্যাস নিয়ন্ত্রণের প্রচেষ্টা প্রায় 60% সম্পূর্ণ হয়েছে। মঙ্গলবার গভীর রাতে এবং বুধবার উদ্ধারকারীরা 17টি মৃতদেহ উদ্ধার করেছে। রোববার বিস্ফোরণে একজন নিহত হয়েছেন। আর কোন মৃতদেহ দেখা যায়নি, কুমার বলেন, ডিএনএ পরীক্ষা এবং বিস্ফোরণের তদন্ত চলছে। পশ্চিমবঙ্গের মুখ্যমন্ত্রী শুভেন্দু অধিকারী বুধবার গভীর রাতে এক সংবাদ সম্মেলনে বলেছেন, প্রায় 60 জন নিখোঁজ রয়েছে বলে অনুমান করা হচ্ছে। ইস্টার্ন কোলফিল্ডস লিমিটেড (ইসিএল), রাষ্ট্র-চালিত কোল ইন্ডিয়া লিমিটেডের একটি সহযোগী সংস্থা, বিশ্বের বৃহত্তম কয়লা উৎপাদনকারী, একটি রাজস্ব ভাগাভাগি ব্যবস্থার অধীনে ব্যক্তিগত অংশীদার উদ্ভাবনী খনির প্রকল্পগুলির সাথে পশ্চিমবঙ্গের চিনাকুরি নং 3 খনি পরিচালনা করে৷ ফেডারেল সরকার সহায়তার জন্য আরও উদ্ধারকারীদের ছুটে এসেছে এবং বুধবার সন্ধ্যায় একটি অস্ট্রেলিয়ান দল অভিযানে যোগ দিয়েছে। আটটি উদ্ধারকারী দল বর্তমানে আন্ডারগ্রাউন্ডে মোতায়েন রয়েছে, ইসিএল জানিয়েছে। এদিকে, আটকে পড়া খনি শ্রমিকদের স্বজনরা রবিবার থেকে খনি সাইটে অপেক্ষা করছেন, উদ্ধারকৃত এবং হাসপাতালে নিয়ে যাওয়া মৃতদেহগুলির মধ্যে তাদের প্রিয়জন আছে কিনা তা খুঁজে বের করার জন্য কিছু ঝাঁকুনি দিয়ে। তার মোবাইল ফোনে তার নিখোঁজ ছেলে ভোলানাথ মাহাতোর একটি ছবি ধরে রেখে, তার মা, সজানি মাহাতো, নিকটবর্তী বিনোদ বাঁধ গ্রামে তার বাড়ি থেকে তার অবস্থানের খবরের জন্য অনুরোধ করেছিলেন।",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T05:10:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T05:10:00Z",
+                "what": "Rescue operations at a coal mine in eastern India made little progress on Thursday, with teams struggling to locate workers after a blast on Sunday killed at least 18 people and left up to 60 trapped underground, authorities said. Carbon monoxide levels in several sections of the mine have exceeded 40 times the permissible limit, experts said, with rescuers and officials privately telling Reuters that the chances of finding any survivors were low. \"There has not been much progress since Wednesday. The teams still have to reach the end point (of the mine), and repair work is underway to clear the way,\" Pranav Kumar, police commissioner of the Asansol-Durgapur region, where the mine is located, told Reuters. Rescuers continue to face the threat of toxic gas and debris, with efforts to control the gas about 60% complete, Kumar said. Rescuers recovered 17 bodies late on Tuesday and on Wednesday. One person was killed in the explosion on Sunday. No further bodies had been spotted, Kumar said, adding that DNA testing and an investigation into the blast were under way. About 60 people are estimated to be missing, West Bengal Chief Minister Suvendu Adhikari said at a press conference late on Wednesday. Eastern Coalfields Ltd (ECL), a subsidiary of state-run Coal India Ltd, the world's largest coal producer, operates the Chinakuri No. 3 mine in West Bengal with private partner Innovative Mining Projects under a revenue-sharing arrangement. The federal government has rushed more rescuers to assist, and an Australian team joined the operation on Wednesday evening. Eight rescue teams are currently deployed underground, ECL said. Meanwhile, relatives of the trapped miners have been waiting at the mine site since Sunday, with some scrambling to find out if their loved ones were among"
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "translated"
@@ -68440,7 +68608,7 @@
     {
       "date": "2026",
       "source": "researched-archive",
-      "updatedAt": "2026-12-17T05:20:58Z",
+      "updatedAt": "2026-12-17T05:33:46Z",
       "title_en": "Yearly Current Affairs — 2026",
       "title_bn": "বার্ষিক কারেন্ট অ্যাফেয়ার্স — ২০২৬",
       "top": [
@@ -81606,6 +81774,42 @@
               "language": "bn",
               "publishedAt": "2026-12-17T05:04:10Z",
               "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/sports/football/1191080",
+              "en": "Original Bangla headline: শতবর্ষী বিরল এক রেকর্ডে ভাগ বসালেন রোনালদো",
+              "bn": "শতবর্ষী বিরল এক রেকর্ডে ভাগ বসালেন রোনালদো",
+              "d_en": "Original Bengali-source description: ৪১ বছর বয়সেও একের পর এক রেকর্ডের সামনে ক্রিশ্চিয়ানো রোনালদো। সৌদি প্রো লিগে আল ফাইহার বিপক্ষে জোড়া গোল করে ক্যারিয়ারের গোলসংখ্যা ৯৯১-এ নেওয়ার পাশাপাশি প্রায় ১০০ বছর ধরে অক্ষত থাকা একটি রেকর্ডেও ভাগ বসিয়েছেন...",
+              "d_bn": "৪১ বছর বয়সেও একের পর এক রেকর্ডের সামনে ক্রিশ্চিয়ানো রোনালদো। সৌদি প্রো লিগে আল ফাইহার বিপক্ষে জোড়া গোল করে ক্যারিয়ারের গোলসংখ্যা ৯৯১-এ নেওয়ার পাশাপাশি প্রায় ১০০ বছর ধরে অক্ষত থাকা একটি রেকর্ডেও ভাগ বসিয়েছেন...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T05:22:27Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/chakri/employment/nvsolw7tai",
+              "en": "Original Bangla headline: ধান গবেষণা ইনস্টিটিউটে ৪৫ জনের চাকরির সুযোগ, আবেদন শুরু ২০ ডিসেম্বর",
+              "bn": "ধান গবেষণা ইনস্টিটিউটে ৪৫ জনের চাকরির সুযোগ, আবেদন শুরু ২০ ডিসেম্বর",
+              "d_en": "Original Bengali-source description: ধান গবেষণা ইনস্টিটিউটে ৪৫ জনের চাকরির সুযোগ, আবেদন শুরু ২০ ডিসেম্বর",
+              "d_bn": "ধান গবেষণা ইনস্টিটিউটে ৪৫ জনের চাকরির সুযোগ, আবেদন শুরু ২০ ডিসেম্বর",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T05:17:26Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/business/9qkng6oue7",
+              "en": "Original Bangla headline: ইইউর সঙ্গে মুক্ত বাণিজ্য চুক্তি, পোশাক, চামড়াসহ যেসব খাতে শুল্কসুবিধা পাবে ভারত",
+              "bn": "ইইউর সঙ্গে মুক্ত বাণিজ্য চুক্তি, পোশাক, চামড়াসহ যেসব খাতে শুল্কসুবিধা পাবে ভারত",
+              "d_en": "Original Bengali-source description: ইইউর সঙ্গে মুক্ত বাণিজ্য চুক্তি, পোশাক, চামড়াসহ যেসব খাতে শুল্কসুবিধা পাবে ভারত",
+              "d_bn": "ইইউর সঙ্গে মুক্ত বাণিজ্য চুক্তি, পোশাক, চামড়াসহ যেসব খাতে শুল্কসুবিধা পাবে ভারত",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T05:17:09Z",
+              "date": "2026-12-17"
             }
           ]
         },
@@ -84048,6 +84252,18 @@
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "translated"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/entertainment/news/1191081",
+              "en": "Original Bangla headline: ২২৬ কোটি টাকা ঋণ, নিলামে উঠতে পারে অনন্ত জলিলের কোম্পানি",
+              "bn": "২২৬ কোটি টাকা ঋণ, নিলামে উঠতে পারে অনন্ত জলিলের কোম্পানি",
+              "d_en": "Original Bengali-source description: ব্যাংকের ঋণ পরিশোধ করতে না পারলে বড় ধরনের সংকটে পড়তে যাচ্ছে চিত্রনায়ক ও ব্যবসায়ী অনন্ত জলিলের মালিকানাধীন পোশাক প্রতিষ্ঠান এবি অ্যাপারেলস.....",
+              "d_bn": "ব্যাংকের ঋণ পরিশোধ করতে না পারলে বড় ধরনের সংকটে পড়তে যাচ্ছে চিত্রনায়ক ও ব্যবসায়ী অনন্ত জলিলের মালিকানাধীন পোশাক প্রতিষ্ঠান এবি অ্যাপারেলস.....",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T05:28:09Z",
+              "date": "2026-12-17"
             }
           ]
         },
@@ -88474,6 +88690,42 @@
               "det": {
                 "upd": "2026-12-17T04:55:00Z",
                 "what": "With \"Minotaur\" -- the French film vying for an Oscar in the international category -- Russian director Andrey Zvyagintsev learned that every cloud has a silver lining. Following the success of his 2017 thriller \"Loveless,\" the filmmaker now living in exile in France began exploring French classics in search of inspiration for his next project. He found it in Claude Chabrol's 1969 psychological drama, \"La femme infidele\" (\"The Unfaithful Wife\"). But legal hurdles forced him to wait four years before he could film an adaptation. \"Looking back, I'm actually happy that at the time in 2018, we were not able to acquire those rights because the film would have been completely different,\" Zvyagintsev told AFP. \"Part of the film is intimate and very personal... and the other part is more social, it's in a larger context. \"The political body of the film just stems from what happened in 2022 to all of us.\" Much like Chabrol's original, \"Minotaur\" follows a businessman who suspects his wife -- a woman whose days are ostensibly spent between the hair salon and social engagements -- of infidelity. The backdrop for this adaptation, which is set in a fictional Russian city, is Russia's full-scale invasion of Ukraine, which began in February 2022. The film explores themes such as institutional corruption and social inequality, framed within the story of a marital crisis. These elements came to Zvyagintsev following the military mobilization ordered by Moscow, when a friend revealed how the Russian business elite had struck backroom deals with the political establishment: they would provide workers for the trenches in exchange for protection for their own business interests. \"It's a completely true, real story,\" the filmmaker said."
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "translated"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/tech/tech-firms-resume-gains-fresh-ai-linked-optimism-1635581",
+              "en": "Tech firms resume gains on fresh AI-linked optimism",
+              "bn": "প্রযুক্তি সংস্থাগুলি নতুন এআই-সংযুক্ত আশাবাদের উপর লাভ পুনরায় শুরু করে৷",
+              "d_en": "Tech firms rose on Thursday on another bout of AI optimism as industry giants unveiled a series of moves to boost investment in the sector, despite long-running worries about profitability and rising interest rates. Investors have spent the second half of this year fretting over when companies will see returns on the vast sums they have pumped into all things artificial intelligence in a bid to take advantage of a sector that has seen breakneck growth. But they appeared to welcome a fresh string of announcements that will see tens of billions more spent. South Korean titan Samsung Electronics said it planned to spend more than $130 billion on new US chipmaking operations – up from the $37 billion previously staked – including factories and other infrastructure. The firm announced a $14.5 billion deal last week to buy US cooling specialist Modexus, ramping up its data centre capacities. Meanwhile, Claude creator Anthropic is reportedly trying to raise $17 billion to buy Nvidia chips, while Apple and Micron Technology unveiled a multi-billion-dollar tie-up to make memory for cellular modems. Observers warned that while the news showed companies' confidence in the AI build-out, investors remained nervous about whether the eye-watering spending could be justified – a concern that has fuelled a sharp retreat in tech stocks from record highs in recent months. Micron's earnings later in the day will be closely watched for a better idea of the outlook, after Oracle posted healthy revenues earlier in the week. Eyes will be on US Commerce Secretary Howard Lutnick's appearance before Congress later in the day, when he is expected to face tough questioning over how he managed oversight of cutting-edge Nvidia chips that were diverted to China. His testimony is the latest in the Nvidia saga after boss Jensen Huang admitted to an affair with a number of women, including one suspected of being a Chinese spy. Wall Street's Nasdaq ended more than 1% higher, along with the S&P 500, continuing a rollercoaster week for the markets. And Asia extended the gains, with tech-rich Seoul and Tokyo up more than 2%, while Taipei advanced almost 4%.",
+              "d_bn": "কারিগরি সংস্থাগুলি বৃহস্পতিবার এআই আশাবাদের আরেকটি ধাক্কায় বেড়েছে কারণ শিল্প জায়ান্টরা লাভজনকতা এবং ক্রমবর্ধমান সুদের হার সম্পর্কে দীর্ঘকাল ধরে চলমান উদ্বেগ সত্ত্বেও, এই খাতে বিনিয়োগ বাড়ানোর জন্য একাধিক পদক্ষেপ উন্মোচন করেছে। বিনিয়োগকারীরা এই বছরের দ্বিতীয়ার্ধে উদ্বিগ্ন হয়ে কাটিয়েছেন যখন কোম্পানিগুলি কৃত্রিম বুদ্ধিমত্তার সমস্ত জিনিসগুলিতে পাম্প করা বিশাল অঙ্কের রিটার্ন দেখতে পাবে এমন একটি সেক্টরের সুবিধা নেওয়ার জন্য যা ভয়ঙ্কর বৃদ্ধি পেয়েছে। কিন্তু তারা একটি নতুন স্ট্রিং ঘোষণাকে স্বাগত জানাতে দেখা গেছে যা আরও কয়েক বিলিয়ন ব্যয় দেখতে পাবে। দক্ষিণ কোরিয়ার টাইটান স্যামসাং ইলেকট্রনিক্স বলেছে যে তারা নতুন ইউএস চিপমেকিং অপারেশনে $130 বিলিয়নের বেশি খরচ করার পরিকল্পনা করেছে - যা পূর্বে 37 বিলিয়ন ডলার থেকে বেশি - কারখানা এবং অন্যান্য অবকাঠামো সহ। ফার্মটি গত সপ্তাহে মার্কিন কুলিং বিশেষজ্ঞ মোডেক্সাসকে কেনার জন্য 14.5 বিলিয়ন ডলারের চুক্তির ঘোষণা করেছে, তার ডেটা সেন্টারের ক্ষমতা বাড়াচ্ছে। এদিকে, ক্লড স্রষ্টা অ্যানথ্রপিক এনভিডিয়া চিপস কেনার জন্য $17 বিলিয়ন সংগ্রহ করার চেষ্টা করছেন বলে জানা গেছে, যখন অ্যাপল এবং মাইক্রোন টেকনোলজি সেলুলার মডেমের জন্য মেমরি তৈরির জন্য বহু-বিলিয়ন ডলারের টাই-আপ উন্মোচন করেছে। পর্যবেক্ষকরা সতর্ক করেছেন যে খবরটি এআই বিল্ড-আউটে কোম্পানির আস্থা দেখিয়েছে, বিনিয়োগকারীরা চোখের জলের ব্যয় ন্যায্য হতে পারে কিনা তা নিয়ে নার্ভাস রয়ে গেছে - একটি উদ্বেগ যা সাম্প্রতিক মাসগুলিতে রেকর্ড উচ্চতা থেকে প্রযুক্তির স্টকগুলিতে তীব্র পশ্চাদপসরণ করেছে। ওরাকল সপ্তাহের শুরুতে স্বাস্থ্যকর রাজস্ব পোস্ট করার পরে, দিনের পরে মাইক্রনের উপার্জনগুলি দৃষ্টিভঙ্গির আরও ভাল ধারণার জন্য ঘনিষ্ঠভাবে পর্যবেক্ষণ করা হবে। পরের দিন কংগ্রেসের সামনে মার্কিন বাণিজ্য সচিব হাওয়ার্ড লুটনিকের উপস্থিতির দিকে চোখ থাকবে, যখন তিনি চীনে সরিয়ে নেওয়া অত্যাধুনিক এনভিডিয়া চিপগুলির তদারকি কীভাবে পরিচালনা করেছিলেন তা নিয়ে কঠিন প্রশ্নের মুখোমুখি হবেন বলে আশা করা হচ্ছে। বস জেনসেন হুয়াং চীনের গুপ্তচর হিসেবে সন্দেহভাজন একজন সহ বেশ কয়েকজন মহিলার সাথে সম্পর্কের কথা স্বীকার করার পরে তার সাক্ষ্য এনভিডিয়া গল্পের সর্বশেষতম। ওয়াল স্ট্রিটের Nasdaq S&P 500-এর সাথে বাজারের জন্য একটি রোলারকোস্টার সপ্তাহ অব্যাহত রেখে 1% এরও বেশি বেড়েছে। এবং এশিয়া প্রযুক্তি-সমৃদ্ধ সিউল এবং টোকিও 2%-এর বেশি, যখন তাইপেই প্রায় 4% অগ্রসর হয়েছে।",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T05:10:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T05:10:00Z",
+                "what": "Tech firms rose on Thursday on another bout of AI optimism as industry giants unveiled a series of moves to boost investment in the sector, despite long-running worries about profitability and rising interest rates. Investors have spent the second half of this year fretting over when companies will see returns on the vast sums they have pumped into all things artificial intelligence in a bid to take advantage of a sector that has seen breakneck growth. But they appeared to welcome a fresh string of announcements that will see tens of billions more spent. South Korean titan Samsung Electronics said it planned to spend more than $130 billion on new US chipmaking operations – up from the $37 billion previously staked – including factories and other infrastructure. The firm announced a $14.5 billion deal last week to buy US cooling specialist Modexus, ramping up its data centre capacities. Meanwhile, Claude creator Anthropic is reportedly trying to raise $17 billion to buy Nvidia chips, while Apple and Micron Technology unveiled a multi-billion-dollar tie-up to make memory for cellular modems. Observers warned that while the news showed companies' confidence in the AI build-out, investors remained nervous about whether the eye-watering spending could be justified – a concern that has fuelled a sharp retreat in tech stocks from record highs in recent months. Micron's earnings later in the day will be closely watched for a better idea of the outlook, after Oracle posted healthy revenues earlier in the week. Eyes will be on US Commerce Secretary Howard Lutnick's appearance before Congress later in the day, when he is expected to face tough questioning over how he managed oversight of cutting-edge Nvidia chips that were diverted to China. His testimony is the latest in the Nvid"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "translated"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/world/south-asia/india-coal-mine-rescue-hampered-toxic-gas-18-dead-dozens-still-missing-1635576",
+              "en": "India coal mine rescue hampered by toxic gas; 18 dead, dozens still missing",
+              "bn": "ভারতের কয়লা খনি উদ্ধার বিষাক্ত গ্যাস দ্বারা ব্যাহত; 18 জন নিহত, কয়েক ডজন এখনও নিখোঁজ",
+              "d_en": "Rescue operations at a coal mine in eastern India made little progress on Thursday, with teams struggling to locate workers after a blast on Sunday killed at least 18 people and left up to 60 trapped underground, authorities said. Carbon monoxide levels in several sections of the mine have exceeded 40 times the permissible limit, experts said, with rescuers and officials privately telling Reuters that the chances of finding any survivors were low. \"There has not been much progress since Wednesday. The teams still have to reach the end point (of the mine), and repair work is underway to clear the way,\" Pranav Kumar, police commissioner of the Asansol-Durgapur region, where the mine is located, told Reuters. Rescuers continue to face the threat of toxic gas and debris, with efforts to control the gas about 60% complete, Kumar said. Rescuers recovered 17 bodies late on Tuesday and on Wednesday. One person was killed in the explosion on Sunday. No further bodies had been spotted, Kumar said, adding that DNA testing and an investigation into the blast were under way. About 60 people are estimated to be missing, West Bengal Chief Minister Suvendu Adhikari said at a press conference late on Wednesday. Eastern Coalfields Ltd (ECL), a subsidiary of state-run Coal India Ltd, the world's largest coal producer, operates the Chinakuri No. 3 mine in West Bengal with private partner Innovative Mining Projects under a revenue-sharing arrangement. The federal government has rushed more rescuers to assist, and an Australian team joined the operation on Wednesday evening. Eight rescue teams are currently deployed underground, ECL said. Meanwhile, relatives of the trapped miners have been waiting at the mine site since Sunday, with some scrambling to find out if their loved ones were among the bodies recovered and taken to hospital. Holding up a photograph of her missing son, Bholanath Mahato, on her mobile phone, his mother, Sajani Mahato, pleaded for news of his whereabouts from her home in the nearby village of Binod Bandh.",
+              "d_bn": "পূর্ব ভারতের একটি কয়লা খনিতে উদ্ধার অভিযানে বৃহস্পতিবার সামান্য অগ্রগতি হয়েছে, রবিবার একটি বিস্ফোরণে কমপক্ষে 18 জন নিহত হওয়ার পরে এবং 60 জন ভূগর্ভস্থ আটকে থাকার পরে দলগুলি শ্রমিকদের খুঁজে বের করার জন্য সংগ্রাম করছে, কর্তৃপক্ষ জানিয়েছে। খনির বেশ কয়েকটি অংশে কার্বন মনোক্সাইডের মাত্রা অনুমোদিত সীমার 40 গুণ অতিক্রম করেছে, বিশেষজ্ঞরা বলেছেন, উদ্ধারকারী এবং কর্মকর্তারা ব্যক্তিগতভাবে রয়টার্সকে বলেছেন যে কোনও জীবিত ব্যক্তিকে খুঁজে পাওয়ার সম্ভাবনা কম ছিল। \"বুধবার থেকে খুব বেশি অগ্রগতি হয়নি। দলগুলিকে এখনও শেষ বিন্দুতে (খনির) পৌঁছতে হবে এবং পথ পরিষ্কার করার জন্য মেরামতের কাজ চলছে,\" আসানসোল-দুর্গাপুর অঞ্চলের পুলিশ কমিশনার প্রণব কুমার, যেখানে খনিটি অবস্থিত, রয়টার্সকে বলেছেন। কুমার বলেন, উদ্ধারকারীরা বিষাক্ত গ্যাস এবং ধ্বংসাবশেষের হুমকির মুখোমুখি হচ্ছে, গ্যাস নিয়ন্ত্রণের প্রচেষ্টা প্রায় 60% সম্পূর্ণ হয়েছে। মঙ্গলবার গভীর রাতে এবং বুধবার উদ্ধারকারীরা 17টি মৃতদেহ উদ্ধার করেছে। রোববার বিস্ফোরণে একজন নিহত হয়েছেন। আর কোন মৃতদেহ দেখা যায়নি, কুমার বলেন, ডিএনএ পরীক্ষা এবং বিস্ফোরণের তদন্ত চলছে। পশ্চিমবঙ্গের মুখ্যমন্ত্রী শুভেন্দু অধিকারী বুধবার গভীর রাতে এক সংবাদ সম্মেলনে বলেছেন, প্রায় 60 জন নিখোঁজ রয়েছে বলে অনুমান করা হচ্ছে। ইস্টার্ন কোলফিল্ডস লিমিটেড (ইসিএল), রাষ্ট্র-চালিত কোল ইন্ডিয়া লিমিটেডের একটি সহযোগী সংস্থা, বিশ্বের বৃহত্তম কয়লা উৎপাদনকারী, একটি রাজস্ব ভাগাভাগি ব্যবস্থার অধীনে ব্যক্তিগত অংশীদার উদ্ভাবনী খনির প্রকল্পগুলির সাথে পশ্চিমবঙ্গের চিনাকুরি নং 3 খনি পরিচালনা করে৷ ফেডারেল সরকার সহায়তার জন্য আরও উদ্ধারকারীদের ছুটে এসেছে এবং বুধবার সন্ধ্যায় একটি অস্ট্রেলিয়ান দল অভিযানে যোগ দিয়েছে। আটটি উদ্ধারকারী দল বর্তমানে আন্ডারগ্রাউন্ডে মোতায়েন রয়েছে, ইসিএল জানিয়েছে। এদিকে, আটকে পড়া খনি শ্রমিকদের স্বজনরা রবিবার থেকে খনি সাইটে অপেক্ষা করছেন, উদ্ধারকৃত এবং হাসপাতালে নিয়ে যাওয়া মৃতদেহগুলির মধ্যে তাদের প্রিয়জন আছে কিনা তা খুঁজে বের করার জন্য কিছু ঝাঁকুনি দিয়ে। তার মোবাইল ফোনে তার নিখোঁজ ছেলে ভোলানাথ মাহাতোর একটি ছবি ধরে রেখে, তার মা, সজানি মাহাতো, নিকটবর্তী বিনোদ বাঁধ গ্রামে তার বাড়ি থেকে তার অবস্থানের খবরের জন্য অনুরোধ করেছিলেন।",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T05:10:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T05:10:00Z",
+                "what": "Rescue operations at a coal mine in eastern India made little progress on Thursday, with teams struggling to locate workers after a blast on Sunday killed at least 18 people and left up to 60 trapped underground, authorities said. Carbon monoxide levels in several sections of the mine have exceeded 40 times the permissible limit, experts said, with rescuers and officials privately telling Reuters that the chances of finding any survivors were low. \"There has not been much progress since Wednesday. The teams still have to reach the end point (of the mine), and repair work is underway to clear the way,\" Pranav Kumar, police commissioner of the Asansol-Durgapur region, where the mine is located, told Reuters. Rescuers continue to face the threat of toxic gas and debris, with efforts to control the gas about 60% complete, Kumar said. Rescuers recovered 17 bodies late on Tuesday and on Wednesday. One person was killed in the explosion on Sunday. No further bodies had been spotted, Kumar said, adding that DNA testing and an investigation into the blast were under way. About 60 people are estimated to be missing, West Bengal Chief Minister Suvendu Adhikari said at a press conference late on Wednesday. Eastern Coalfields Ltd (ECL), a subsidiary of state-run Coal India Ltd, the world's largest coal producer, operates the Chinakuri No. 3 mine in West Bengal with private partner Innovative Mining Projects under a revenue-sharing arrangement. The federal government has rushed more rescuers to assist, and an Australian team joined the operation on Wednesday evening. Eight rescue teams are currently deployed underground, ECL said. Meanwhile, relatives of the trapped miners have been waiting at the mine site since Sunday, with some scrambling to find out if their loved ones were among"
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "translated"
@@ -100425,7 +100677,7 @@
   "digest": [
     {
       "date": "2026-12-17",
-      "updatedAt": "2026-12-17T05:20:58Z",
+      "updatedAt": "2026-12-17T05:33:46Z",
       "topics": [
         {
           "cat": "intl",
@@ -102724,6 +102976,72 @@
           "url": "https://www.tbsnews.net/splash/filmmaker-zvyagintsev-adapting-french-classic-russian-war-1635571",
           "date": "2026-12-17",
           "publishedAt": "2026-12-17T04:55:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "eco",
+          "title_en": "Original Bangla headline: ২২৬ কোটি টাকা ঋণ, নিলামে উঠতে পারে অনন্ত জলিলের কোম্পানি",
+          "title_bn": "২২৬ কোটি টাকা ঋণ, নিলামে উঠতে পারে অনন্ত জলিলের কোম্পানি",
+          "sum_bn": "ব্যাংকের ঋণ পরিশোধ করতে না পারলে বড় ধরনের সংকটে পড়তে যাচ্ছে চিত্রনায়ক ও ব্যবসায়ী অনন্ত জলিলের মালিকানাধীন পোশাক প্রতিষ্ঠান এবি অ্যাপারেলস.....",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/entertainment/news/1191081",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T05:28:09Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: শতবর্ষী বিরল এক রেকর্ডে ভাগ বসালেন রোনালদো",
+          "title_bn": "শতবর্ষী বিরল এক রেকর্ডে ভাগ বসালেন রোনালদো",
+          "sum_bn": "৪১ বছর বয়সেও একের পর এক রেকর্ডের সামনে ক্রিশ্চিয়ানো রোনালদো। সৌদি প্রো লিগে আল ফাইহার বিপক্ষে জোড়া গোল করে ক্যারিয়ারের গোলসংখ্যা ৯৯১-এ নেওয়ার পাশাপাশি প্রায় ১০০ বছর ধরে অক্ষত থাকা একটি রেকর্ডেও ভাগ বসিয়েছেন...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/sports/football/1191080",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T05:22:27Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: ধান গবেষণা ইনস্টিটিউটে ৪৫ জনের চাকরির সুযোগ, আবেদন শুরু ২০ ডিসেম্বর",
+          "title_bn": "ধান গবেষণা ইনস্টিটিউটে ৪৫ জনের চাকরির সুযোগ, আবেদন শুরু ২০ ডিসেম্বর",
+          "sum_bn": "ধান গবেষণা ইনস্টিটিউটে ৪৫ জনের চাকরির সুযোগ, আবেদন শুরু ২০ ডিসেম্বর",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/chakri/employment/nvsolw7tai",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T05:17:26Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: ইইউর সঙ্গে মুক্ত বাণিজ্য চুক্তি, পোশাক, চামড়াসহ যেসব খাতে শুল্কসুবিধা পাবে ভারত",
+          "title_bn": "ইইউর সঙ্গে মুক্ত বাণিজ্য চুক্তি, পোশাক, চামড়াসহ যেসব খাতে শুল্কসুবিধা পাবে ভারত",
+          "sum_bn": "ইইউর সঙ্গে মুক্ত বাণিজ্য চুক্তি, পোশাক, চামড়াসহ যেসব খাতে শুল্কসুবিধা পাবে ভারত",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/business/9qkng6oue7",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T05:17:09Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "intl",
+          "title_en": "Tech firms resume gains on fresh AI-linked optimism",
+          "title_bn": "",
+          "sum_bn": "",
+          "src": "The Business Standard",
+          "url": "https://www.tbsnews.net/tech/tech-firms-resume-gains-fresh-ai-linked-optimism-1635581",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T05:10:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "intl",
+          "title_en": "India coal mine rescue hampered by toxic gas; 18 dead, dozens still missing",
+          "title_bn": "",
+          "sum_bn": "",
+          "src": "The Business Standard",
+          "url": "https://www.tbsnews.net/world/south-asia/india-coal-mine-rescue-hampered-toxic-gas-18-dead-dozens-still-missing-1635576",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T05:10:00Z",
           "feed": "rss"
         }
       ],
@@ -130698,6 +131016,134 @@
           "source": "Teletalk official live jobs list"
         }
       ]
+    },
+    {
+      "id": "private-dhakacareers",
+      "source": "DhakaCareers public listing",
+      "checked": "2026-12-17",
+      "items": [
+        {
+          "id": "private-dhakacareers-c436b414ca1e1e",
+          "sector": "private",
+          "org_en": "R-I I I Global Sourcing",
+          "title_en": "Marketing Specialist (Apparel Sourcing &amp; Multi-Sector) — R-I I I Global Sourcing",
+          "org_bn": "",
+          "title_bn": "",
+          "cat": "other",
+          "start": "2026-06-28",
+          "end": "",
+          "note": "Private-sector listing • Dhaka • FULL_TIME • R-I I I Global Sourcing Limited is seeking an entry-level Marketing Specialist to join its corporate headquarters in Dhaka, Bangladesh. This full-time, on-site role supports the development and execution of marketing strategies that promote the company's apparel sourcing solutions and multi-sector services across global markets. The ideal candidate will cond • Source: DhakaCareers aggregator; verify details with the employer before applying.",
+          "link": "https://www.linkedin.com/jobs/view/4432937545",
+          "source": "DhakaCareers public listing",
+          "sourceUrl": "https://dhakacareers.com/jobs/marketing-specialist-dhaka-r-i-i-i-global-sourcing/",
+          "added": "2026-12-17",
+          "status": "open"
+        },
+        {
+          "id": "private-dhakacareers-3caf0910590e21",
+          "sector": "private",
+          "org_en": "Algowork",
+          "title_en": "Cold Call Specialist (Night Shift, On-Premises) — Algowork",
+          "org_bn": "",
+          "title_bn": "",
+          "cat": "edu",
+          "start": "2026-06-28",
+          "end": "",
+          "note": "Private-sector listing • Dhanmondi • FULL_TIME • Salary: {'@type': 'MonetaryAmount', 'currency': 'BDT', 'value': {'@type': 'QuantitativeValue', 'unitText': 'MONTH', 'minValue': 25000, 'maxValue': 30000}} • Algowork is seeking a confident and English-fluent Cold Call Specialist to join its Dhanmondi, Dhaka office. This full-time, on-premises position operates on a night shift schedule from 10:00 PM to 7:00 AM Bangladesh time, aligning with US business hours. As a Business Development Representative, you will make outbound calls to homeowners in the United State • Source: DhakaCareers aggregator; verify details with the employer before applying.",
+          "link": "https://www.linkedin.com/jobs/view/4433216755",
+          "source": "DhakaCareers public listing",
+          "sourceUrl": "https://dhakacareers.com/jobs/cold-call-specialist-dhanmondi-algowork/",
+          "added": "2026-12-17",
+          "status": "open"
+        },
+        {
+          "id": "private-dhakacareers-bdb338e91bfe32",
+          "sector": "private",
+          "org_en": "Cisco",
+          "title_en": "Account Executive - Portfolio (Government Sector) — Cisco",
+          "org_bn": "",
+          "title_bn": "",
+          "cat": "bank",
+          "start": "2026-06-27",
+          "end": "",
+          "note": "Private-sector listing • Dhaka • FULL_TIME • As an Account Executive - Portfolio at Cisco in Dhaka, you will lead the company's strategic engagement with Central Government accounts across Bangladesh, driving digital transformation agendas and influencing policy-driven initiatives. This entry-level yet high-impact role involves positioning Cisco's end-to-end technology portfolio including Networking, S • Source: DhakaCareers aggregator; verify details with the employer before applying.",
+          "link": "https://www.linkedin.com/jobs/view/4432964621",
+          "source": "DhakaCareers public listing",
+          "sourceUrl": "https://dhakacareers.com/jobs/account-executive-portfolio-dhaka-cisco/",
+          "added": "2026-12-17",
+          "status": "open"
+        },
+        {
+          "id": "private-dhakacareers-ea8c81e00fca58",
+          "sector": "private",
+          "org_en": "EN Global Education Ltd.",
+          "title_en": "Senior Counselor / Manager (UK & Ireland) — EN Global Education Ltd.",
+          "org_bn": "",
+          "title_bn": "",
+          "cat": "edu",
+          "start": "2026-06-27",
+          "end": "",
+          "note": "Private-sector listing • Dhaka • FULL_TIME • EN Global Education Ltd. is seeking a Senior Counselor / Manager (UK &amp; Ireland) to lead student counseling operations from its Dhaka office. This full-time, on-site role focuses on advising prospective students on study options in the UK and Ireland, including programs, institutions, admission requirements, and visa processes. The successful candidate wi • Source: DhakaCareers aggregator; verify details with the employer before applying.",
+          "link": "https://www.linkedin.com/jobs/view/4432943167",
+          "source": "DhakaCareers public listing",
+          "sourceUrl": "https://dhakacareers.com/jobs/senior-counselor-manager-uk-ireland-dhaka-en-global-education-ltd/",
+          "added": "2026-12-17",
+          "status": "open"
+        },
+        {
+          "id": "private-dhakacareers-a3b12a735d2eb3",
+          "sector": "private",
+          "org_en": "Navon",
+          "title_en": "Telesales Executive (Full-Time, On-Site, Dhaka) — Navon",
+          "org_bn": "",
+          "title_bn": "",
+          "cat": "other",
+          "start": "2026-06-27",
+          "end": "",
+          "note": "Private-sector listing • Dhaka • FULL_TIME • Navon is looking for a dedicated Telesales Executive to join its team in Dhaka. This is a full-time, on-site opportunity where you will engage potential and existing customers over the phone, present Navon's services clearly, and generate qualified leads to support business growth. If you are searching for Telesales Executive jobs in Dhaka or exploring Navon • Source: DhakaCareers aggregator; verify details with the employer before applying.",
+          "link": "https://www.linkedin.com/jobs/view/4432990016",
+          "source": "DhakaCareers public listing",
+          "sourceUrl": "https://dhakacareers.com/jobs/telesales-executive-dhaka-navon/",
+          "added": "2026-12-17",
+          "status": "open"
+        },
+        {
+          "id": "private-dhakacareers-8022be184ab940",
+          "sector": "private",
+          "org_en": "Mastercard",
+          "title_en": "Director, Account Management — Mastercard",
+          "org_bn": "",
+          "title_bn": "",
+          "cat": "other",
+          "start": "2026-06-27",
+          "end": "",
+          "note": "Private-sector listing • Dhaka • FULL_TIME • Mastercard is seeking a Director, Account Management to join their team in Dhaka, Bangladesh. This leadership role focuses on providing superior strategic account management by building deep understanding of customer needs and delivering creative solutions. The ideal candidate will have strong experience in payments, financial institutions, or technology bus • Source: DhakaCareers aggregator; verify details with the employer before applying.",
+          "link": "https://www.linkedin.com/jobs/view/4430629371",
+          "source": "DhakaCareers public listing",
+          "sourceUrl": "https://dhakacareers.com/jobs/director-account-management-dhaka-mastercard/",
+          "added": "2026-12-17",
+          "status": "open"
+        },
+        {
+          "id": "private-dhakacareers-a7012577f927ef",
+          "sector": "private",
+          "org_en": "Singer Bangladesh Ltd",
+          "title_en": "Branch Manager (Singer/Beko) – Retail & Consumer Durables — Singer Bangladesh Ltd",
+          "org_bn": "",
+          "title_bn": "",
+          "cat": "other",
+          "start": "2026-06-27",
+          "end": "",
+          "note": "Private-sector listing • Gazipur • FULL_TIME • Singer Bangladesh Ltd, a century-old multinational leader in consumer durables and electronics, is seeking a Branch Manager (Singer/Beko) for its Gazipur location in Dhaka, Bangladesh. This full-time, mid-level role is ideal for experienced retail professionals who thrive on leading branch operations, driving sales, and ensuring excellent customer service. A • Source: DhakaCareers aggregator; verify details with the employer before applying.",
+          "link": "https://www.linkedin.com/jobs/view/4432969359",
+          "source": "DhakaCareers public listing",
+          "sourceUrl": "https://dhakacareers.com/jobs/branch-manager-singerbeco-gazipur-singer-bangladesh-ltd/",
+          "added": "2026-12-17",
+          "status": "open"
+        }
+      ],
+      "status": "ok",
+      "activeJobs": 7
     }
   ],
   "archiveMeta": {
@@ -130731,7 +131177,7 @@
     ]
   },
   "collectorStatus": {
-    "checkedAt": "2026-12-17T05:21:30Z",
+    "checkedAt": "2026-12-17T05:34:45Z",
     "intervalMinutes": 15,
     "status": "warning",
     "feeds": [
@@ -130757,27 +131203,27 @@
       {
         "source": "Prothom Alo",
         "status": "ok",
-        "items": 42,
-        "seconds": 0.2
+        "items": 44,
+        "seconds": 0.1
       },
       {
         "source": "Jago News 24",
         "status": "ok",
         "items": 80,
-        "seconds": 1.0
+        "seconds": 1.2
       },
       {
         "source": "Dhaka Tribune",
         "status": "error",
         "items": 0,
-        "seconds": 6.2,
+        "seconds": 6.1,
         "message": "Request failed after 3 attempts: HTTP Error 403: Forbidden"
       },
       {
         "source": "BBC World",
         "status": "ok",
         "items": 28,
-        "seconds": 1.2
+        "seconds": 0.7
       },
       {
         "source": "UN News",
@@ -130793,12 +131239,27 @@
       "source": "Teletalk official live jobs list",
       "status": "ok",
       "activeJobs": 43,
-      "checkedAt": "2026-12-17T05:21:30Z"
+      "checkedAt": "2026-12-17T05:34:45Z"
     },
-    "newRssStories": 11,
+    "privateJobs": {
+      "status": "ok",
+      "source": "DhakaCareers",
+      "activeJobs": 7,
+      "changed": true,
+      "checkedAt": "2026-12-17"
+    },
+    "privateJobsChanged": true,
+    "newRssStories": 6,
     "existingStoriesEnriched": 0,
     "archiveHeadlinesAdded": 0,
     "jobsChanged": false,
     "result": "published"
+  },
+  "privateJobStatus": {
+    "status": "ok",
+    "source": "DhakaCareers",
+    "activeJobs": 7,
+    "changed": true,
+    "checkedAt": "2026-12-17"
   }
 }
