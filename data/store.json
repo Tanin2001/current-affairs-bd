@@ -1,30 +1,30 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T05:11:18Z",
+  "updatedAt": "2026-12-17T05:21:30Z",
   "note": "Historical archives use up to 30 linked newspaper clippings per month from the Bangladesh Parliament Library e-Clipping service for 2025 and 2026; these are selected linked headlines, not full-text newspaper reproductions. Curated exam-focused Current Affairs are maintained separately in data/current_affairs.json, with Bangladesh and International categories and related MCQs in Quiz Center. The live RSS/Teletalk collector runs on an approximate 15-minute GitHub Actions schedule.",
   "editions": [
     {
       "date": "2026-12-17",
       "source": "live-feed",
-      "updatedAt": "2026-12-17T05:10:08Z",
+      "updatedAt": "2026-12-17T05:20:58Z",
       "title_en": "Daily Current Affairs — 2026-12-17",
       "title_bn": "দৈনিক কারেন্ট অ্যাফেয়ার্স — 2026-12-17",
       "top": [
         {
-          "en": "Original Bangla headline: চুয়াডাঙ্গায় আগুন পোহাতে গিয়ে প্রাণ গেল বৃদ্ধার",
-          "bn": "চুয়াডাঙ্গায় আগুন পোহাতে গিয়ে প্রাণ গেল বৃদ্ধার"
+          "en": "Original Bangla headline: বিএসএফের নিপীড়নের অভিযোগ, সীমান্ত পেরিয়ে দেশে ফিরলেন সাতজন",
+          "bn": "বিএসএফের নিপীড়নের অভিযোগ, সীমান্ত পেরিয়ে দেশে ফিরলেন সাতজন"
         },
         {
-          "en": "Original Bangla headline: মুনোজের জোড়া গোলে সেমিফাইনালে লিভারপুল",
-          "bn": "মুনোজের জোড়া গোলে সেমিফাইনালে লিভারপুল"
+          "en": "Original Bangla headline: বিশ্ববাজারে শক্তিশালী অবস্থানে ডলার, চাপে ইউরো-পাউন্ড",
+          "bn": "বিশ্ববাজারে শক্তিশালী অবস্থানে ডলার, চাপে ইউরো-পাউন্ড"
         },
         {
-          "en": "Original Bangla headline: স্নাতক পাসে চাকরির সুযোগ দিচ্ছে সজীব গ্রুপ",
-          "bn": "স্নাতক পাসে চাকরির সুযোগ দিচ্ছে সজীব গ্রুপ"
+          "en": "Original Bangla headline: ঢাকা-ভাঙ্গা এক্সপ্রেসওয়েতে সড়ক দুর্ঘটনায় নিহত ২",
+          "bn": "ঢাকা-ভাঙ্গা এক্সপ্রেসওয়েতে সড়ক দুর্ঘটনায় নিহত ২"
         },
         {
-          "en": "Original Bangla headline: দেশ রক্ষার জন্যই ছেলেকে দিয়েছি, শহীদ হলেও গর্বিত: বিজিবি সদস্যের বাবা",
-          "bn": "দেশ রক্ষার জন্যই ছেলেকে দিয়েছি, শহীদ হলেও গর্বিত: বিজিবি সদস্যের বাবা"
+          "en": "Original Bangla headline: ৩০ ঘণ্টা বন্ধ থাকবে তিতাস গ্যাসের বিল পরিশোধ",
+          "bn": "৩০ ঘণ্টা বন্ধ থাকবে তিতাস গ্যাসের বিল পরিশোধ"
         }
       ],
       "sections": [
@@ -614,6 +614,42 @@
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "translated"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/worldbiz/asia/philippines-vp-duterte-faces-make-or-break-ruling-impeachment-trial-1635561",
+              "en": "Philippines VP Duterte faces make-or-break ruling in impeachment trial",
+              "bn": "ফিলিপাইনের ভিপি দুতার্তে অভিশংসনের বিচারে মেক-অর-ব্রেক রুলের মুখোমুখি হয়েছেন",
+              "d_en": "The Philippine Senate is set to deliver a verdict on Thursday in the impeachment trial of Vice-President Sara Duterte, in the final act of a politically charged, 23-week spectacle that could derail her bid to become the country's next leader. Much is riding on the verdict, which could reshape the Philippine political landscape, with Duterte currently the leading contender to succeed President Ferdinand Marcos Jr in 2028, but facing the prospect of being removed from her post and barred from running for future public office. The daughter of former President Rodrigo Duterte is accused of accumulating unexplained wealth as vice-president, based on what prosecutors say are clear discrepancies in her financial records and asset declarations. She denies wrongdoing. The trial, which the vice-president has described as \"political persecution\", is the biggest escalation in a bitter feud between Duterte and Marcos, whose powerful families joined forces to sweep the 2022 election, before seeing their alliance collapse just over a year later. The opening of the trial in July followed weeks of political drama in the Philippines, including a heated battle for the upper house leadership and a shooting incident at the Senate after the reappearance from hiding of a lawmaker and Duterte loyalist wanted by the International Criminal Court. The Philippines has been gripped by the impeachment trial, with the stakes also high for the senators who will deliver their judgement, which could test their own political allegiances ahead of the 2028 election. Marcos is limited to a single term in office and cannot run against Duterte. Like most incumbents, he is expected to back a successor who can protect his legacy and insulate him from political vendettas when he leaves office. In her 4 December testimony, Duterte, 48, said her impeachment was the work of rivals who were \"trying to eliminate me as a candidate for the 2028 election\". The trial underlines the dramatic reversal of fortunes for the influential Duterte family, which dominated politics for much of the past decade. The proceedings in Manila are taking place at the same time as the trial of her 81-year-old father at the ICC in The Hague, where he is charged with three counts of crimes against humanity over a bloody drugs crackdown that killed thousands of people. He has pleaded not guilty. The voting process is expected to begin at 1pm (0500 GMT), with the Senate first determining the number of senator-judges on which to base the two-thirds majority required for conviction. Four senators have so far been missing from proceedings because of pending legal cases, and the court ruled in September that the threshold for conviction should be adjusted to account for their absence.",
+              "d_bn": "ফিলিপাইনের সিনেট বৃহস্পতিবার ভাইস-প্রেসিডেন্ট সারা দুতের্তের অভিশংসনের বিচারে একটি রায় দিতে প্রস্তুত, রাজনৈতিকভাবে অভিযুক্ত, 23-সপ্তাহের দর্শনের চূড়ান্ত কাজ যা দেশের পরবর্তী নেতা হওয়ার জন্য তার বিড লাইনচ্যুত করতে পারে। অনেক কিছুই এই রায়ের উপর নির্ভর করছে, যা ফিলিপাইনের রাজনৈতিক ল্যান্ডস্কেপকে নতুন আকার দিতে পারে, দুতার্তে বর্তমানে 2028 সালে রাষ্ট্রপতি ফার্দিনান্দ মার্কোস জুনিয়রের স্থলাভিষিক্ত হওয়ার জন্য প্রধান প্রতিযোগী, কিন্তু তার পদ থেকে অপসারিত হওয়ার সম্ভাবনার মুখোমুখি এবং ভবিষ্যতের পাবলিক অফিসে প্রতিদ্বন্দ্বিতা করা থেকে বাধা দেওয়া হচ্ছে। প্রাক্তন রাষ্ট্রপতি রদ্রিগো দুতের্তের কন্যার বিরুদ্ধে ভাইস-প্রেসিডেন্ট হিসাবে অব্যক্ত সম্পদ সঞ্চয় করার অভিযোগ রয়েছে, তার উপর ভিত্তি করে প্রসিকিউটররা তার আর্থিক রেকর্ড এবং সম্পদ ঘোষণায় স্পষ্ট অসঙ্গতি রয়েছে। সে অন্যায়কে অস্বীকার করে। এই বিচার, যা ভাইস-প্রেসিডেন্ট \"রাজনৈতিক নিপীড়ন\" হিসাবে বর্ণনা করেছেন, দুতের্তে এবং মার্কোসের মধ্যে একটি তিক্ত দ্বন্দ্বের সবচেয়ে বড় বৃদ্ধি, যাদের শক্তিশালী পরিবার 2022 সালের নির্বাচনে ঝাঁপিয়ে পড়ার জন্য বাহিনীতে যোগ দিয়েছিল, ঠিক এক বছর পরে তাদের জোটের পতন দেখার আগে। জুলাই মাসে বিচারের সূচনা ফিলিপাইনে কয়েক সপ্তাহের রাজনৈতিক নাটকের অনুসরণ করে, যার মধ্যে উচ্চ কক্ষের নেতৃত্বের জন্য একটি উত্তপ্ত যুদ্ধ এবং আন্তর্জাতিক অপরাধ আদালতের দ্বারা কাঙ্ক্ষিত একজন আইন প্রণেতা এবং দুতের্তে অনুগতের আত্মগোপন থেকে পুনরায় আবির্ভূত হওয়ার পরে সেনেটে একটি গুলির ঘটনা সহ। ফিলিপাইন ইমপিচমেন্ট ট্রায়াল দ্বারা আঁকড়ে ধরেছে, সেনেটরদের জন্যও বাজি রয়েছে যারা তাদের রায় দেবেন, যা 2028 সালের নির্বাচনের আগে তাদের নিজস্ব রাজনৈতিক আনুগত্য পরীক্ষা করতে পারে। মার্কোস অফিসে একক মেয়াদে সীমাবদ্ধ এবং দুতের্তের বিরুদ্ধে লড়াই করতে পারবেন না। বেশিরভাগ পদাধিকারীর মতো, তিনি এমন একজন উত্তরাধিকারীকে সমর্থন করবেন বলে আশা করা হচ্ছে যিনি তার উত্তরাধিকারকে রক্ষা করতে পারেন এবং যখন তিনি অফিস ত্যাগ করেন তখন তাকে রাজনৈতিক প্রতিহিংসা থেকে বিরত রাখতে পারেন। ৪ ডিসেম্বর তার সাক্ষ্যদানে, ৪৮ বছর বয়সী দুতার্তে বলেছিলেন যে তার অভিশংসন প্রতিদ্বন্দ্বীদের কাজ যারা \"আমাকে 2028 সালের নির্বাচনে প্রার্থী হিসাবে বাদ দেওয়ার চেষ্টা করছিল\"। বিচারটি প্রভাবশালী দুতের্তে পরিবারের ভাগ্যের নাটকীয় উল্টে যাওয়ার কথা তুলে ধরে, যেটি গত এক দশকের বেশির ভাগ সময় ধরে রাজনীতিতে আধিপত্য বিস্তার করেছিল। ম্যানিলায় কার্যক্রম একই সময়ে দ্য হেগের আইসিসিতে তার 81 বছর বয়সী বাবার বিচারের সময় হচ্ছে, যেখানে হাজার হাজার মানুষকে হত্যাকারী রক্তাক্ত মাদক ক্র্যাকডাউনের জন্য মানবতার বিরুদ্ধে তিনটি অপরাধের অভিযোগে অভিযুক্ত করা হয়েছে। তিনি দোষী নয় বলে স্বীকার করেছেন। ভোটের প্রক্রিয়াটি দুপুর 1 টায় (0500 GMT) শুরু হবে বলে আশা করা হচ্ছে, সিনেট প্রথমে সিনেটর-বিচারকের সংখ্যা নির্ধারণ করবে যার ভিত্তিতে দোষী সাব্যস্ত হওয়ার জন্য প্রয়োজনীয় দুই-তৃতীয়াংশ সংখ্যাগরিষ্ঠতা থাকবে। বিচারাধীন আইনী মামলার কারণে চারজন সিনেটর এখনও পর্যন্ত কার্যধারা থেকে নিখোঁজ রয়েছেন এবং আদালত সেপ্টেম্বরে রায় দিয়েছিল যে তাদের অনুপস্থিতির জন্য দোষী সাব্যস্ত হওয়ার থ্রেশহোল্ডকে সামঞ্জস্য করা উচিত।",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T05:00:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T05:00:00Z",
+                "what": "The Philippine Senate is set to deliver a verdict on Thursday in the impeachment trial of Vice-President Sara Duterte, in the final act of a politically charged, 23-week spectacle that could derail her bid to become the country's next leader. Much is riding on the verdict, which could reshape the Philippine political landscape, with Duterte currently the leading contender to succeed President Ferdinand Marcos Jr in 2028, but facing the prospect of being removed from her post and barred from running for future public office. The daughter of former President Rodrigo Duterte is accused of accumulating unexplained wealth as vice-president, based on what prosecutors say are clear discrepancies in her financial records and asset declarations. She denies wrongdoing. The trial, which the vice-president has described as \"political persecution\", is the biggest escalation in a bitter feud between Duterte and Marcos, whose powerful families joined forces to sweep the 2022 election, before seeing their alliance collapse just over a year later. The opening of the trial in July followed weeks of political drama in the Philippines, including a heated battle for the upper house leadership and a shooting incident at the Senate after the reappearance from hiding of a lawmaker and Duterte loyalist wanted by the International Criminal Court. The Philippines has been gripped by the impeachment trial, with the stakes also high for the senators who will deliver their judgement, which could test their own political allegiances ahead of the 2028 election. Marcos is limited to a single term in office and cannot run against Duterte. Like most incumbents, he is expected to back a successor who can protect his legacy and insulate him from political vendettas when he leaves office. In her 4 December "
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "translated"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/splash/filmmaker-zvyagintsev-adapting-french-classic-russian-war-1635571",
+              "en": "Filmmaker Zvyagintsev, on adapting a French classic for a Russian war",
+              "bn": "রাশিয়ান যুদ্ধের জন্য একটি ফরাসি ক্লাসিককে অভিযোজিত করার বিষয়ে চলচ্চিত্র নির্মাতা জাভ্যাগিনসেভ",
+              "d_en": "With \"Minotaur\" -- the French film vying for an Oscar in the international category -- Russian director Andrey Zvyagintsev learned that every cloud has a silver lining. Following the success of his 2017 thriller \"Loveless,\" the filmmaker now living in exile in France began exploring French classics in search of inspiration for his next project. He found it in Claude Chabrol's 1969 psychological drama, \"La femme infidele\" (\"The Unfaithful Wife\"). But legal hurdles forced him to wait four years before he could film an adaptation. \"Looking back, I'm actually happy that at the time in 2018, we were not able to acquire those rights because the film would have been completely different,\" Zvyagintsev told AFP. \"Part of the film is intimate and very personal... and the other part is more social, it's in a larger context. \"The political body of the film just stems from what happened in 2022 to all of us.\" Much like Chabrol's original, \"Minotaur\" follows a businessman who suspects his wife -- a woman whose days are ostensibly spent between the hair salon and social engagements -- of infidelity. The backdrop for this adaptation, which is set in a fictional Russian city, is Russia's full-scale invasion of Ukraine, which began in February 2022. The film explores themes such as institutional corruption and social inequality, framed within the story of a marital crisis. These elements came to Zvyagintsev following the military mobilization ordered by Moscow, when a friend revealed how the Russian business elite had struck backroom deals with the political establishment: they would provide workers for the trenches in exchange for protection for their own business interests. \"It's a completely true, real story,\" the filmmaker said.",
+              "d_bn": "\"মিনোটাউর\" এর সাথে - ফরাসি চলচ্চিত্রটি আন্তর্জাতিক বিভাগে অস্কারের জন্য প্রতিদ্বন্দ্বিতা করছে - রাশিয়ান পরিচালক আন্দ্রে জাভ্যাগিনসেভ শিখেছেন যে প্রতিটি মেঘের একটি রূপালী আস্তরণ রয়েছে৷ তার 2017 সালের থ্রিলার \"লাভলেস\" এর সাফল্যের পরে, চলচ্চিত্র নির্মাতা এখন ফ্রান্সে নির্বাসিত জীবনযাপন করছেন তার পরবর্তী প্রকল্পের জন্য অনুপ্রেরণার সন্ধানে ফরাসি ক্লাসিকগুলি অন্বেষণ করতে শুরু করেছেন৷ তিনি ক্লদ চ্যাব্রোলের 1969 সালের মনস্তাত্ত্বিক নাটক \"লা ফেমে ইনফিডেল\" (\"দ্য অবিশ্বস্ত স্ত্রী\") এ এটি খুঁজে পান। কিন্তু আইনি বাধা তাকে চার বছর অপেক্ষা করতে বাধ্য করেছিল তার অভিযোজন ফিল্ম করার আগে। \"পেছন ফিরে তাকালে, আমি আসলেই খুশি যে 2018 সালে, আমরা সেই অধিকারগুলি অর্জন করতে পারিনি কারণ ছবিটি সম্পূর্ণ আলাদা হত,\" Zvyagintsev এএফপিকে বলেছেন। \"ফিল্মটির অংশটি অন্তরঙ্গ এবং অত্যন্ত ব্যক্তিগত... এবং অন্য অংশটি আরও সামাজিক, এটি একটি বৃহত্তর প্রেক্ষাপটে।\" চলচ্চিত্রের রাজনৈতিক অঙ্গটি 2022 সালে আমাদের সকলের কাছে যা ঘটেছিল তা থেকে উদ্ভূত হয়েছে।\" অনেকটা চ্যাবরলের মূলের মতো, \"মিনোটর\" একজন ব্যবসায়ীকে অনুসরণ করে যে তার স্ত্রীকে সন্দেহ করে -- একজন মহিলা যার দিনগুলি স্পষ্টতই সামাজিকতার জন্য এই চুলচেরা এবং সামাজিকতার পিছনে ব্যস্ত সময় কাটায়। অভিযোজন, যা একটি কাল্পনিক রাশিয়ান শহরে সেট করা হয়েছে, রাশিয়ার ইউক্রেনে পূর্ণ মাত্রার আগ্রাসন, যা 2022 সালের ফেব্রুয়ারিতে শুরু হয়েছিল। ফিল্মটি প্রাতিষ্ঠানিক দুর্নীতি এবং সামাজিক বৈষম্যের মতো বিষয়গুলিকে অন্বেষণ করে, যা একটি বৈবাহিক সংকটের গল্পের মধ্যে তৈরি করা হয়েছিল, এই উপাদানগুলি জ্যাগিনসেভের কাছে এসেছিল যখন মস্কোর সাথে একটি রাজনৈতিক বন্ধুর ব্যবসায়িক চুক্তির আদেশ দেওয়া হয়েছিল। প্রতিষ্ঠা: তারা তাদের নিজস্ব ব্যবসায়িক স্বার্থ রক্ষার বিনিময়ে পরিখার জন্য শ্রমিক প্রদান করবে \"এটি একটি সম্পূর্ণ সত্য, বাস্তব গল্প,\" চলচ্চিত্র নির্মাতা বলেছেন।",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T04:55:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T04:55:00Z",
+                "what": "With \"Minotaur\" -- the French film vying for an Oscar in the international category -- Russian director Andrey Zvyagintsev learned that every cloud has a silver lining. Following the success of his 2017 thriller \"Loveless,\" the filmmaker now living in exile in France began exploring French classics in search of inspiration for his next project. He found it in Claude Chabrol's 1969 psychological drama, \"La femme infidele\" (\"The Unfaithful Wife\"). But legal hurdles forced him to wait four years before he could film an adaptation. \"Looking back, I'm actually happy that at the time in 2018, we were not able to acquire those rights because the film would have been completely different,\" Zvyagintsev told AFP. \"Part of the film is intimate and very personal... and the other part is more social, it's in a larger context. \"The political body of the film just stems from what happened in 2022 to all of us.\" Much like Chabrol's original, \"Minotaur\" follows a businessman who suspects his wife -- a woman whose days are ostensibly spent between the hair salon and social engagements -- of infidelity. The backdrop for this adaptation, which is set in a fictional Russian city, is Russia's full-scale invasion of Ukraine, which began in February 2022. The film explores themes such as institutional corruption and social inequality, framed within the story of a marital crisis. These elements came to Zvyagintsev following the military mobilization ordered by Moscow, when a friend revealed how the Russian business elite had struck backroom deals with the political establishment: they would provide workers for the trenches in exchange for protection for their own business interests. \"It's a completely true, real story,\" the filmmaker said."
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "translated"
             }
           ]
         },
@@ -891,6 +927,42 @@
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "translated"
+            },
+            {
+              "src": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+              "en": "Trump vetoes Epstein files bill minutes before deadline",
+              "bn": "সময়সীমার কয়েক মিনিট আগে এপস্টেইনের বিল ফাইলে ভেটো দিয়েছেন ট্রাম্প",
+              "d_en": "The bipartisan legislation was spearheaded by Democrat Rho Khanna (left) and Republican Thomas Massie (right). Donald Trump has vetoed a bill that would have forced his administration to release more files connected to the late convicted sex offender Jeffrey Epstein. No reason for the veto, announced just 20 minutes before the bill was set to become law, was immediately given. Passed earlier in December, the Epstein Files Transparency Act II allows victims, members of Congress and state prosecutors to sue the justice department over documents they believe have been unlawfully withheld or redacted. More than three million documents linked to Epstein were released after a similar bill became law last year. Some victims, however, accused the government of not complying and withholding millions of files. The latest Epstein bill was set to become law at 00:01 local time (05:01 GMT) on 17 December if Trump had not exercised his veto power. Congress can still override the veto, which had overwhelming bipartisan support. Ahead of the deadline, the US president had given little indication on whether he would sign or not, although earlier in December he described it as a \"lot of time wasted\" and that \"Congress has better things to do\". The justice department has repeatedly said that any Epstein-related documents that have been withheld were due to concerns over exposing victims' identities and violating attorney-client privilege. The second bill was spearheaded by California Democratic Representative Ro Khanna and outgoing Kentucky Republican Thomas Massie, a vocal critic of Trump's. On Tuesday, Massie wrote on X that he believed Trump was in \"checkmate\" and that he had little option but to let it become law. Khanna, for his part, questioned why Trump had not signed the legislation despite massive support on Capitol Hill.",
+              "d_bn": "দ্বিদলীয় আইনের নেতৃত্বে ছিলেন ডেমোক্র্যাট রো খান্না (বাম) এবং রিপাবলিকান থমাস ম্যাসি (ডানে)। ডোনাল্ড ট্রাম্প একটি বিল ভেটো দিয়েছেন যা তার প্রশাসনকে প্রয়াত দোষী সাব্যস্ত যৌন অপরাধী জেফরি এপস্টাইনের সাথে যুক্ত আরও ফাইল প্রকাশ করতে বাধ্য করবে। বিলটি আইনে পরিণত হওয়ার মাত্র 20 মিনিট আগে ঘোষণা করা ভেটোর কোনও কারণ অবিলম্বে দেওয়া হয়নি। ডিসেম্বরের শুরুতে পাস করা, এপস্টাইন ফাইল ট্রান্সপারেন্সি অ্যাক্ট II ভুক্তভোগীদের, কংগ্রেসের সদস্যদের এবং রাষ্ট্রীয় প্রসিকিউটরদের এমন নথিগুলির জন্য বিচার বিভাগের বিরুদ্ধে মামলা করার অনুমতি দেয় যা তারা বিশ্বাস করে যে অবৈধভাবে আটকানো বা সংশোধন করা হয়েছে। গত বছর একই ধরনের বিল আইন হওয়ার পর এপস্টাইনের সাথে যুক্ত ত্রিশ লাখেরও বেশি নথি প্রকাশ করা হয়েছিল। কিছু ভুক্তভোগী অবশ্য সরকারকে লক্ষাধিক ফাইল মেনে না নেওয়া এবং আটকে রাখার অভিযোগ করেছেন। সর্বশেষ এপস্টাইন বিলটি 17 ডিসেম্বর স্থানীয় সময় 00:01 (05:01 GMT) এ আইনে পরিণত হওয়ার জন্য সেট করা হয়েছিল যদি ট্রাম্প তার ভেটো ক্ষমতা প্রয়োগ না করতেন। কংগ্রেস এখনও ভেটোকে অগ্রাহ্য করতে পারে, যার অপ্রতিরোধ্য দ্বিদলীয় সমর্থন ছিল। সময়সীমার আগে, মার্কিন প্রেসিডেন্ট তিনি স্বাক্ষর করবেন কি করবেন না সে বিষয়ে সামান্য ইঙ্গিত দিয়েছিলেন, যদিও ডিসেম্বরের শুরুতে তিনি এটিকে \"অনেক সময় নষ্ট\" এবং \"কংগ্রেসের আরও ভালো কিছু করার আছে\" বলে বর্ণনা করেছিলেন। বিচার বিভাগ বারবার বলেছে যে এপস্টাইন-সম্পর্কিত যে কোনও নথি আটকে রাখা হয়েছে তা ভিকটিমদের পরিচয় প্রকাশ এবং অ্যাটর্নি-ক্লায়েন্টের বিশেষাধিকার লঙ্ঘনের উদ্বেগের কারণে। দ্বিতীয় বিলটির নেতৃত্বে ছিলেন ক্যালিফোর্নিয়ার ডেমোক্রেটিক প্রতিনিধি রো খান্না এবং বিদায়ী কেনটাকি রিপাবলিকান টমাস ম্যাসি, ট্রাম্পের একজন সোচ্চার সমালোচক। মঙ্গলবার, ম্যাসি এক্স-এ লিখেছিলেন যে তিনি বিশ্বাস করেন যে ট্রাম্প \"চেকমেটে\" ছিলেন এবং এটিকে আইনে পরিণত করা ছাড়া তার কাছে খুব কম বিকল্প ছিল। খান্না, তার পক্ষের জন্য, প্রশ্ন করেছিলেন কেন ট্রাম্প ক্যাপিটল হিলে ব্যাপক সমর্থন সত্ত্বেও আইনটিতে স্বাক্ষর করেননি।",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T05:07:15Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T05:07:15Z",
+                "what": "The bipartisan legislation was spearheaded by Democrat Rho Khanna (left) and Republican Thomas Massie (right). Donald Trump has vetoed a bill that would have forced his administration to release more files connected to the late convicted sex offender Jeffrey Epstein. No reason for the veto, announced just 20 minutes before the bill was set to become law, was immediately given. Passed earlier in December, the Epstein Files Transparency Act II allows victims, members of Congress and state prosecutors to sue the justice department over documents they believe have been unlawfully withheld or redacted. More than three million documents linked to Epstein were released after a similar bill became law last year. Some victims, however, accused the government of not complying and withholding millions of files. The latest Epstein bill was set to become law at 00:01 local time (05:01 GMT) on 17 December if Trump had not exercised his veto power. Congress can still override the veto, which had overwhelming bipartisan support. Ahead of the deadline, the US president had given little indication on whether he would sign or not, although earlier in December he described it as a \"lot of time wasted\" and that \"Congress has better things to do\". The justice department has repeatedly said that any Epstein-related documents that have been withheld were due to concerns over exposing victims' identities and violating attorney-client privilege. The second bill was spearheaded by California Democratic Representative Ro Khanna and outgoing Kentucky Republican Thomas Massie, a vocal critic of Trump's. On Tuesday, Massie wrote on X that he believed Trump was in \"checkmate\" and that he had little option but to let it become law. Khanna, for his part, questioned why Trump had not signed the legislati"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "translated"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/dpp-flaws-stall-daycare-project-costs-surge-421-1635511",
+              "en": "DPP flaws stall daycare project as costs surge 421%",
+              "bn": "DPP ত্রুটিগুলি 421% খরচ বেড়ে যাওয়ায় ডে কেয়ার প্রকল্প স্থগিত করেছে",
+              "d_en": "The government's plan to increase the number of daycare centres across the country from 60 to 164 has made little progress due to errors in the project proposal and missing economic codes that have prevented implementation. Meanwhile, its estimated cost is set to rise by Tk892.05 crore, or 421%. The revised project cost is proposed to increase from Tk211.71 crore to Tk1,103.76 crore. The average cost per daycare centrewill also rise from Tk3.53 crore to Tk6.73 crore, nearly doubling the original estimate. While the number of centres will increase by around 173%, the project cost will surge by 421%, raising the average expenditure per centre by around 91%. Although the project was originally scheduled for implementation from July 2024 to June 2027, a substantial part of its implementation period has elapsed without significant progress. Despite receiving approval in December 2024, the project had recorded cumulative financial progress of just Tk57.59 lakh as of October 2026. Project Director Mamun Sardar said several errors in the Development Project Proposal (DPP) had necessitated multiple revisions, delaying the start of implementation. He said expanding the project's scope and extending its services nationwide were policy decisions. The approved DPP lacked several economic codes required to establish and operate the centres, including provisions for interior decoration, computers, internet, transport and training. It also contained errors in cost estimates for office equipment and furniture. As a result, project activities could not begin, he added. The Ministry of Women and Children Affairs has proposed the first revision of the project, originally titled Establishment of 60 Daycare Centres under the Ministry of Women and Children Affairs. Under the revised proposal, it will be renamed Establishment of Daycare Centres. According to project documents, the revised plan will integrate the activities of the original 60-centre project with those of a recently completed project to establish 20 childcare centres, while adding 84 new locations. This will bring the total number of daycare centres to 164 across 64 districts in all eight divisions.",
+              "d_bn": "সারা দেশে ডে-কেয়ার সেন্টারের সংখ্যা 60 থেকে 164-এ উন্নীত করার সরকারের পরিকল্পনা প্রকল্প প্রস্তাবে ত্রুটি এবং অনুপস্থিত অর্থনৈতিক কোডের কারণে যা বাস্তবায়ন বাধাগ্রস্ত হয়েছে তাতে সামান্য অগ্রগতি হয়েছে। এদিকে, এর আনুমানিক ব্যয় 892.05 কোটি টাকা বা 421% বৃদ্ধি পাবে। সংশোধিত প্রকল্প ব্যয় 211.71 কোটি টাকা থেকে বাড়িয়ে 1,103.76 কোটি টাকা করার প্রস্তাব করা হয়েছে। ডে-কেয়ার সেন্টারে গড় খরচও ৩.৫৩ কোটি টাকা থেকে বেড়ে দাঁড়াবে ৬.৭৩ কোটি টাকা, যা মূল অনুমানের প্রায় দ্বিগুণ। কেন্দ্রের সংখ্যা প্রায় 173% বৃদ্ধি পাবে, প্রকল্প ব্যয় 421% বৃদ্ধি পাবে, যা কেন্দ্র প্রতি গড় ব্যয় প্রায় 91% বৃদ্ধি পাবে। যদিও প্রকল্পটি মূলত জুলাই 2024 থেকে জুন 2027 পর্যন্ত বাস্তবায়নের জন্য নির্ধারিত ছিল, তবে এর বাস্তবায়ন সময়ের একটি উল্লেখযোগ্য অংশ উল্লেখযোগ্য অগ্রগতি ছাড়াই অতিবাহিত হয়েছে। 2024 সালের ডিসেম্বরে অনুমোদন পাওয়া সত্ত্বেও, প্রকল্পটি অক্টোবর 2026 পর্যন্ত মাত্র 57.59 লাখ টাকার ক্রমবর্ধমান আর্থিক অগ্রগতি রেকর্ড করেছে। প্রকল্প পরিচালক মামুন সরদার বলেন, উন্নয়ন প্রকল্প প্রস্তাবে (ডিপিপি) বেশ কয়েকটি ত্রুটির কারণে একাধিক সংশোধনের প্রয়োজন ছিল, যা বাস্তবায়ন শুরু করতে বিলম্ব করেছে। তিনি বলেন, প্রকল্পের পরিধি সম্প্রসারণ এবং দেশব্যাপী এর সেবা সম্প্রসারণ নীতিগত সিদ্ধান্ত। অনুমোদিত ডিপিপিতে অভ্যন্তরীণ সজ্জা, কম্পিউটার, ইন্টারনেট, পরিবহন এবং প্রশিক্ষণের বিধান সহ কেন্দ্রগুলি স্থাপন এবং পরিচালনা করার জন্য প্রয়োজনীয় বেশ কয়েকটি অর্থনৈতিক কোডের অভাব ছিল। এটি অফিস সরঞ্জাম এবং আসবাবপত্র জন্য খরচ অনুমান ত্রুটি রয়েছে. ফলে প্রকল্পের কার্যক্রম শুরু করা যাচ্ছে না বলেও জানান তিনি। মহিলা ও শিশু বিষয়ক মন্ত্রক প্রকল্পটির প্রথম সংশোধনের প্রস্তাব করেছে, মূলত মহিলা ও শিশু বিষয়ক মন্ত্রকের অধীনে 60টি দিবাযত্ন কেন্দ্র স্থাপনের শিরোনাম। সংশোধিত প্রস্তাবের অধীনে, এটির নামকরণ করা হবে ডে কেয়ার সেন্টার স্থাপন। প্রকল্পের নথি অনুসারে, সংশোধিত পরিকল্পনাটি মূল 60-কেন্দ্র প্রকল্পের কার্যক্রমকে 20টি শিশু যত্ন কেন্দ্র স্থাপনের জন্য সম্প্রতি সমাপ্ত প্রকল্পের সাথে একীভূত করবে এবং 84টি নতুন স্থান যুক্ত করবে। এর ফলে আটটি বিভাগের ৬৪টি জেলায় মোট ডে-কেয়ার সেন্টারের সংখ্যা ১৬৪টি হবে।",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T05:00:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T05:00:00Z",
+                "what": "The government's plan to increase the number of daycare centres across the country from 60 to 164 has made little progress due to errors in the project proposal and missing economic codes that have prevented implementation. Meanwhile, its estimated cost is set to rise by Tk892.05 crore, or 421%. The revised project cost is proposed to increase from Tk211.71 crore to Tk1,103.76 crore. The average cost per daycare centrewill also rise from Tk3.53 crore to Tk6.73 crore, nearly doubling the original estimate. While the number of centres will increase by around 173%, the project cost will surge by 421%, raising the average expenditure per centre by around 91%. Although the project was originally scheduled for implementation from July 2024 to June 2027, a substantial part of its implementation period has elapsed without significant progress. Despite receiving approval in December 2024, the project had recorded cumulative financial progress of just Tk57.59 lakh as of October 2026. Project Director Mamun Sardar said several errors in the Development Project Proposal (DPP) had necessitated multiple revisions, delaying the start of implementation. He said expanding the project's scope and extending its services nationwide were policy decisions. The approved DPP lacked several economic codes required to establish and operate the centres, including provisions for interior decoration, computers, internet, transport and training. It also contained errors in cost estimates for office equipment and furniture. As a result, project activities could not begin, he added. The Ministry of Women and Children Affairs has proposed the first revision of the project, originally titled Establishment of 60 Daycare Centres under the Ministry of Women and Children Affairs. Under the revised proposal,"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "translated"
             }
           ]
         },
@@ -991,6 +1063,24 @@
               "det": {
                 "upd": "2026-12-17T04:30:00Z",
                 "what": "In the wake of US concerns about chipmaker Nvidia and new restrictions on China's access to AI chips that followed, Chinese companies have been seeking avenues – legal or illegal – to obtain the computing power they need for their AI models. Tencent and Alibaba have both looked into using US data centres, which can still legally rent the Chinese tech companies cutting-edge computing power through remote access, according to two people familiar with the matter. A US rule published last month limits how much computing power overseas data centres can provide Chinese customers without US approval. \"Chinese companies have been saying, 'We can't do it in Southeast Asia, so let's move to Northern Virginia,'\" said a third person familiar with the matter. Tencent and Alibaba did not immediately respond to requests for comment. US data centres may be only a short-term solution, however, as policymakers push to close that loophole in the not-too-distant future. US Representative John Moolenaar, the Michigan Republican who is chair of the House Select Committee on China, sent a letter to Commerce Secretary Howard Lutnick this week, saying Congress is working to pass legislation to rein in Chinese remote access to US-based data centres, among others, and that he was ready to work with Lutnick to enact it. The Commerce Department did not immediately respond to a request for comment. Companies have also developed chip-smuggling routes through Europe and South Korea, three other people familiar with the matter said, as the US began requiring licences for shipments of advanced chips to several Southeast Asian countries over concerns that chips sent there would be diverted to China. The new routes include Poland and countries in Eastern Europe, two of the people said. A spokesperson for "
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "translated"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/interviews/better-life-farming-aims-build-resilient-agricultural-ecosystem-bayer-cropscience-1635506",
+              "en": "Better Life Farming aims to build a resilient agricultural ecosystem: Bayer CropScience",
+              "bn": "বেটার লাইফ ফার্মিংয়ের লক্ষ্য একটি স্থিতিস্থাপক কৃষি ইকোসিস্টেম তৈরি করা: বেয়ার ক্রপসায়েন্স",
+              "d_en": "Bayer CropScience Limited Bangladesh is a joint venture between Germany's Bayer AG and the Bangladesh Chemical Industries Corporation (BCIC). Present since 1972 through legacy companies, Bayer works in crop protection, hybrid seeds and farm advisory services. In an interview with The Business Standard recently, Managing Director Zahidul Islam spoke about farming challenges, agricultural innovation and the company's Better Life Farming initiative. The interview was conducted by TBS Senior Correspondent Abbas Uddin Noyon. What are the key challenges facing Bangladeshi farmers? Farmers face a far more complex environment: climate variability, pest pressure and limited access to quality inputs, modern knowledge and reliable markets. However, Bangladesh's opportunities far outweigh its challenges, and with government and local cooperation, we are confident of overcoming them. Beyond products or technologies, farmers need technical knowledge, financial inclusion, market linkages and trusted advice. This drives our Better Life Farming (BLF) work. What is Better Life Farming, and how does it work? Bayer launched BLF in 2020 with local partners and the International Finance Corporation (IFC), a global alliance partner. It helps smallholders move from subsistence farming to sustainable, profitable agribusiness, improving incomes and living standards through higher yields and efficiency. Our roughly 2,000 centres offer crop protection solutions, high-yield hybrid seeds and knowledge through training, demonstrations and agronomists' guidance. How do these centres reach underserved farming communities? BLF follows a community-led, partnership-driven, last-mile model. Local agricultural entrepreneurs, farmers or agriculture graduates generally own and operate the centres. Each typically serves 300–400 farmers across five to six nearby villages, sparing them long journeys. Centres combine Bayer's seed, crop protection and agronomy expertise with partners' crop nutrition, micro-irrigation, financing, digital and market-linkage capabilities. How do agricultural entrepreneurs support farmers? Agricultural entrepreneurs and consultants are central, with Bayer-trained consultants providing frontline support to those running the centres. Through partners and local suppliers, they offer seeds, crop protection products, fertilisers and precision or drip irrigation equipment.",
+              "d_bn": "বেয়ার ক্রপসায়েন্স লিমিটেড বাংলাদেশ জার্মানির বেয়ার এজি এবং বাংলাদেশ কেমিক্যাল ইন্ডাস্ট্রিজ কর্পোরেশন (বিসিআইসি) এর মধ্যে একটি যৌথ উদ্যোগ। উত্তরাধিকার সংস্থাগুলির মাধ্যমে 1972 সাল থেকে বর্তমান, বায়ার শস্য সুরক্ষা, হাইব্রিড বীজ এবং খামার উপদেষ্টা পরিষেবাগুলিতে কাজ করে। সম্প্রতি দ্য বিজনেস স্ট্যান্ডার্ডের সাথে এক সাক্ষাৎকারে ব্যবস্থাপনা পরিচালক জাহিদুল ইসলাম কৃষি চ্যালেঞ্জ, কৃষি উদ্ভাবন এবং কোম্পানির বেটার লাইফ ফার্মিং উদ্যোগ সম্পর্কে কথা বলেছেন। সাক্ষাৎকারটি নিয়েছেন টিবিএসের সিনিয়র করেসপন্ডেন্ট আব্বাস উদ্দিন নয়ন। বাংলাদেশী কৃষকদের মুখ্য চ্যালেঞ্জগুলো কি কি? কৃষকরা অনেক বেশি জটিল পরিবেশের মুখোমুখি: জলবায়ু পরিবর্তনশীলতা, কীটপতঙ্গের চাপ এবং মানসম্পন্ন ইনপুটগুলিতে সীমিত অ্যাক্সেস, আধুনিক জ্ঞান এবং নির্ভরযোগ্য বাজার। যাইহোক, বাংলাদেশের সুযোগগুলি তার চ্যালেঞ্জগুলির চেয়ে অনেক বেশি, এবং সরকার এবং স্থানীয় সহযোগিতায়, আমরা সেগুলি কাটিয়ে উঠতে আত্মবিশ্বাসী। পণ্য বা প্রযুক্তির বাইরে, কৃষকদের প্রযুক্তিগত জ্ঞান, আর্থিক অন্তর্ভুক্তি, বাজার সংযোগ এবং বিশ্বস্ত পরামর্শ প্রয়োজন। এটি আমাদের বেটার লাইফ ফার্মিং (BLF) কাজকে চালিত করে। বেটার লাইফ ফার্মিং কি এবং এটা কিভাবে কাজ করে? Bayer 2020 সালে স্থানীয় অংশীদার এবং আন্তর্জাতিক ফিনান্স কর্পোরেশন (IFC), একটি গ্লোবাল অ্যালায়েন্স পার্টনারের সাথে BLF চালু করেছে। এটি ক্ষুদ্র ধারকদের জীবিকা চাষ থেকে টেকসই, লাভজনক কৃষি ব্যবসায়, উচ্চ ফলন এবং দক্ষতার মাধ্যমে আয় এবং জীবনযাত্রার মান উন্নত করতে সহায়তা করে। আমাদের মোটামুটি 2,000 কেন্দ্র শস্য সুরক্ষা সমাধান, উচ্চ-ফলনশীল হাইব্রিড বীজ এবং প্রশিক্ষণ, প্রদর্শন এবং কৃষিবিদদের নির্দেশনার মাধ্যমে জ্ঞান সরবরাহ করে। এই কেন্দ্রগুলি কীভাবে অনুন্নত চাষি সম্প্রদায়ের কাছে পৌঁছায়? BLF একটি সম্প্রদায়-নেতৃত্বাধীন, অংশীদারিত্ব-চালিত, শেষ-মাইল মডেল অনুসরণ করে। স্থানীয় কৃষি উদ্যোক্তা, কৃষক বা কৃষি গ্র্যাজুয়েটরা সাধারণত কেন্দ্রগুলির মালিক এবং পরিচালনা করেন। প্রত্যেকে সাধারণত পাঁচ থেকে ছয়টি গ্রাম জুড়ে 300-400 জন কৃষককে সেবা দেয়, তাদের দীর্ঘ যাত্রা বাঁচায়। কেন্দ্রগুলি অংশীদারদের ফসলের পুষ্টি, মাইক্রো-সেচ, অর্থায়ন, ডিজিটাল এবং বাজার-সংযোগ ক্ষমতার সাথে বায়ারের বীজ, শস্য সুরক্ষা এবং কৃষিবিদ্যার দক্ষতাকে একত্রিত করে। কৃষি উদ্যোক্তারা কীভাবে কৃষকদের সহায়তা করেন? কৃষি উদ্যোক্তা এবং পরামর্শদাতারা কেন্দ্রীয়, বায়ার-প্রশিক্ষিত পরামর্শদাতারা যারা কেন্দ্রগুলি পরিচালনা করছেন তাদের ফ্রন্টলাইন সহায়তা প্রদান করে। অংশীদার এবং স্থানীয় সরবরাহকারীদের মাধ্যমে, তারা বীজ, ফসল সুরক্ষা পণ্য, সার এবং নির্ভুলতা বা ড্রিপ সেচ সরঞ্জাম সরবরাহ করে।",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T05:00:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T05:00:00Z",
+                "what": "Bayer CropScience Limited Bangladesh is a joint venture between Germany's Bayer AG and the Bangladesh Chemical Industries Corporation (BCIC). Present since 1972 through legacy companies, Bayer works in crop protection, hybrid seeds and farm advisory services. In an interview with The Business Standard recently, Managing Director Zahidul Islam spoke about farming challenges, agricultural innovation and the company's Better Life Farming initiative. The interview was conducted by TBS Senior Correspondent Abbas Uddin Noyon. What are the key challenges facing Bangladeshi farmers? Farmers face a far more complex environment: climate variability, pest pressure and limited access to quality inputs, modern knowledge and reliable markets. However, Bangladesh's opportunities far outweigh its challenges, and with government and local cooperation, we are confident of overcoming them. Beyond products or technologies, farmers need technical knowledge, financial inclusion, market linkages and trusted advice. This drives our Better Life Farming (BLF) work. What is Better Life Farming, and how does it work? Bayer launched BLF in 2020 with local partners and the International Finance Corporation (IFC), a global alliance partner. It helps smallholders move from subsistence farming to sustainable, profitable agribusiness, improving incomes and living standards through higher yields and efficiency. Our roughly 2,000 centres offer crop protection solutions, high-yield hybrid seeds and knowledge through training, demonstrations and agronomists' guidance. How do these centres reach underserved farming communities? BLF follows a community-led, partnership-driven, last-mile model. Local agricultural entrepreneurs, farmers or agriculture graduates generally own and operate the centres. Each typica"
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "translated"
@@ -2561,6 +2651,42 @@
               "language": "bn",
               "publishedAt": "2026-12-17T04:53:24Z",
               "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191079",
+              "en": "Original Bangla headline: বিএসএফের নিপীড়নের অভিযোগ, সীমান্ত পেরিয়ে দেশে ফিরলেন সাতজন",
+              "bn": "বিএসএফের নিপীড়নের অভিযোগ, সীমান্ত পেরিয়ে দেশে ফিরলেন সাতজন",
+              "d_en": "Original Bengali-source description: খাগড়াছড়ির রামগড় সীমান্ত দিয়ে অবৈধভাবে বাংলাদেশে প্রবেশের অভিযোগে নারী ও শিশুসহ সাতজনকে আটক করেছে বর্ডার গার্ড বাংলাদেশ (বিজিবি)। পরে তাদের পরিচয় ও ঠিকানা যাচাই করে...",
+              "d_bn": "খাগড়াছড়ির রামগড় সীমান্ত দিয়ে অবৈধভাবে বাংলাদেশে প্রবেশের অভিযোগে নারী ও শিশুসহ সাতজনকে আটক করেছে বর্ডার গার্ড বাংলাদেশ (বিজিবি)। পরে তাদের পরিচয় ও ঠিকানা যাচাই করে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T05:19:22Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191077",
+              "en": "Original Bangla headline: ঢাকা-ভাঙ্গা এক্সপ্রেসওয়েতে সড়ক দুর্ঘটনায় নিহত ২",
+              "bn": "ঢাকা-ভাঙ্গা এক্সপ্রেসওয়েতে সড়ক দুর্ঘটনায় নিহত ২",
+              "d_en": "Original Bengali-source description: মাদারীপুরের শিবচরে সূর্যনগর বাজার সংলগ্ন মহাসড়কে দুই পরিবহনের সংঘর্ষের ঘটনা ঘটেছে। এসময় একটি বাসের চালকের সহকারী ও সুপারভাইজার ঘটনাস্থলেই নিহত হন। আহত হয়েছেন আরও ৫ যাত্রী...",
+              "d_bn": "মাদারীপুরের শিবচরে সূর্যনগর বাজার সংলগ্ন মহাসড়কে দুই পরিবহনের সংঘর্ষের ঘটনা ঘটেছে। এসময় একটি বাসের চালকের সহকারী ও সুপারভাইজার ঘটনাস্থলেই নিহত হন। আহত হয়েছেন আরও ৫ যাত্রী...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T05:15:27Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/religion/islam/w1txkp06ss",
+              "en": "Original Bangla headline: মুমিন যেভাবে মুঠোফোন ব্যবহার করেন: ১০ বৈশিষ্ট্য",
+              "bn": "মুমিন যেভাবে মুঠোফোন ব্যবহার করেন: ১০ বৈশিষ্ট্য",
+              "d_en": "Original Bengali-source description: হাতের মুঠোয় থাকা ছোট্ট যন্ত্রটি সবার ক্ষেত্রেই এক—একই পর্দা, একই অ্যাপ, একই ইন্টারনেট জগৎ। কিন্তু এর ব্যবহারে একজন মুমিন ও সাধারণ মানুষের দৃষ্টিভঙ্গি এক হয় না।",
+              "d_bn": "হাতের মুঠোয় থাকা ছোট্ট যন্ত্রটি সবার ক্ষেত্রেই এক—একই পর্দা, একই অ্যাপ, একই ইন্টারনেট জগৎ। কিন্তু এর ব্যবহারে একজন মুমিন ও সাধারণ মানুষের দৃষ্টিভঙ্গি এক হয় না।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T05:04:10Z",
+              "date": "2026-12-17"
             }
           ]
         },
@@ -2664,6 +2790,48 @@
               "language": "bn",
               "publishedAt": "2026-12-17T03:25:43Z",
               "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/international/news/1191078",
+              "en": "Original Bangla headline: বিশ্ববাজারে শক্তিশালী অবস্থানে ডলার, চাপে ইউরো-পাউন্ড",
+              "bn": "বিশ্ববাজারে শক্তিশালী অবস্থানে ডলার, চাপে ইউরো-পাউন্ড",
+              "d_en": "Original Bengali-source description: বিশ্ববাজারে মার্কিন ডলারের দাম ২১ মাসের মধ্যে সর্বোচ্চ অবস্থানের কাছাকাছি রয়েছে। আগামী বছরও যুক্তরাষ্ট্রের কেন্দ্রীয় ব্যাংক ফেডারেল রিজার্ভ সুদের হার বাড়াতে পারে...",
+              "d_bn": "বিশ্ববাজারে মার্কিন ডলারের দাম ২১ মাসের মধ্যে সর্বোচ্চ অবস্থানের কাছাকাছি রয়েছে। আগামী বছরও যুক্তরাষ্ট্রের কেন্দ্রীয় ব্যাংক ফেডারেল রিজার্ভ সুদের হার বাড়াতে পারে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T05:17:38Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1191076",
+              "en": "Original Bangla headline: ৩০ ঘণ্টা বন্ধ থাকবে তিতাস গ্যাসের বিল পরিশোধ",
+              "bn": "৩০ ঘণ্টা বন্ধ থাকবে তিতাস গ্যাসের বিল পরিশোধ",
+              "d_en": "Original Bengali-source description: মিটারে গ্যাস ব্যবহার করা গ্রাহকদের তিতাস গ্যাসের বিল পরিশোধের সব ব্যাংকিং চ্যানেল ও মোবাইল ফাইন্যান্সিয়াল সার্ভিস (এমএফএস) সাময়িকভাবে বন্ধ থাকবে...",
+              "d_bn": "মিটারে গ্যাস ব্যবহার করা গ্রাহকদের তিতাস গ্যাসের বিল পরিশোধের সব ব্যাংকিং চ্যানেল ও মোবাইল ফাইন্যান্সিয়াল সার্ভিস (এমএফএস) সাময়িকভাবে বন্ধ থাকবে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T05:13:44Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/worldbiz/europe/eu-and-india-sign-free-trade-agreement-1635566",
+              "en": "EU and India sign free trade agreement",
+              "bn": "ইইউ এবং ভারত মুক্ত বাণিজ্য চুক্তি স্বাক্ষর করেছে",
+              "d_en": "The European Union and India signed a free trade agreement on Wednesday to liberalise a market of nearly 2 billion people and reduce each partner's dependence on China and a less reliable US. The two sides held on-and-off negotiations for almost 20 years, concluding talks on what some called \"the mother of all deals\" in January, a year after US President Donald Trump's return to office and his subsequent imposition of tariffs on trading partners. The signing comes in the same week that India has concluded talks for pacts with the US and Canada. The flurry of deals signals India's intent to establish free trade with the developed world, as New Delhi makes a new bet on sustaining its rapid economic growth and emerging as a developed economy over the next two decades. The EU and India already trade more than €180 billion ($192.64 billion) worth of goods and services per year. The European Commission, which oversees EU trade policy, said it expected EU exports to India to increase by 54% by 2037. Indian commerce secretary Rajesh Agrawal said he expected ratification to take three to four months, with another month required for implementation, meaning the agreement would be in place by mid-2027. While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000",
+              "d_bn": "ইউরোপীয় ইউনিয়ন এবং ভারত বুধবার একটি মুক্ত বাণিজ্য চুক্তি স্বাক্ষর করেছে যাতে প্রায় 2 বিলিয়ন মানুষের বাজার উদার করা যায় এবং চীন ও কম নির্ভরযোগ্য মার্কিন যুক্তরাষ্ট্রের উপর প্রতিটি অংশীদারের নির্ভরতা হ্রাস করা যায়। দুই পক্ষ প্রায় 20 বছর ধরে অন-অফ আলোচনা চালিয়েছিল, মার্কিন প্রেসিডেন্ট ডোনাল্ড ট্রাম্পের অফিসে প্রত্যাবর্তনের এক বছর পর এবং বাণিজ্য অংশীদারদের উপর তার পরবর্তী শুল্ক আরোপের এক বছর পর জানুয়ারিতে \"সকল চুক্তির মা\" বলে আলোচনার সমাপ্তি ঘটে। স্বাক্ষরটি সেই সপ্তাহে আসে যখন ভারত মার্কিন যুক্তরাষ্ট্র এবং কানাডার সাথে চুক্তির জন্য আলোচনা শেষ করেছে। চুক্তির ঝাঁকুনি উন্নত বিশ্বের সাথে মুক্ত বাণিজ্য প্রতিষ্ঠার ভারতের অভিপ্রায়কে ইঙ্গিত করে, কারণ নয়াদিল্লি তার দ্রুত অর্থনৈতিক প্রবৃদ্ধি বজায় রাখার এবং পরবর্তী দুই দশকে একটি উন্নত অর্থনীতি হিসেবে আবির্ভূত হওয়ার জন্য একটি নতুন বাজি তৈরি করে। ইইউ এবং ভারত ইতিমধ্যে প্রতি বছর €180 বিলিয়ন ($192.64 বিলিয়ন) মূল্যের পণ্য ও পরিষেবা বাণিজ্য করে। ইউরোপীয় কমিশন, যা ইইউ বাণিজ্য নীতির তত্ত্বাবধান করে, বলেছে যে তারা 2037 সালের মধ্যে ভারতে ইইউ রপ্তানি 54% বৃদ্ধি পাবে বলে আশা করছে। ভারতীয় বাণিজ্য সচিব রাজেশ আগরওয়াল বলেছেন যে তিনি অনুমোদনের জন্য তিন থেকে চার মাস সময় লাগবে বলে আশা করছেন, বাস্তবায়নের জন্য আরও এক মাস লাগবে, যার অর্থ চুক্তিটি 2027 সালের মাঝামাঝি হবে। যদিও বেশিরভাগ মন্তব্য পোস্ট করা হবে যদি সেগুলি বিষয়ভিত্তিক হয় এবং আপত্তিজনক না হয়, তবে সংযম সিদ্ধান্তগুলি বিষয়ভিত্তিক হয়৷ প্রকাশিত মন্তব্য পাঠকদের নিজস্ব মতামত এবং বিজনেস স্ট্যান্ডার্ড পাঠকদের কোনো মন্তব্যকে সমর্থন করে না। প্রধান কার্যালয়-৪/এ, ইস্কাটন গার্ডেন, ঢাকা- ১০০০",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T05:00:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T05:00:00Z",
+                "what": "The European Union and India signed a free trade agreement on Wednesday to liberalise a market of nearly 2 billion people and reduce each partner's dependence on China and a less reliable US. The two sides held on-and-off negotiations for almost 20 years, concluding talks on what some called \"the mother of all deals\" in January, a year after US President Donald Trump's return to office and his subsequent imposition of tariffs on trading partners. The signing comes in the same week that India has concluded talks for pacts with the US and Canada. The flurry of deals signals India's intent to establish free trade with the developed world, as New Delhi makes a new bet on sustaining its rapid economic growth and emerging as a developed economy over the next two decades. The EU and India already trade more than €180 billion ($192.64 billion) worth of goods and services per year. The European Commission, which oversees EU trade policy, said it expected EU exports to India to increase by 54% by 2037. Indian commerce secretary Rajesh Agrawal said he expected ratification to take three to four months, with another month required for implementation, meaning the agreement would be in place by mid-2027. While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "translated"
             }
           ]
         },
@@ -37486,7 +37654,7 @@
     {
       "date": "2026-12",
       "source": "researched-archive",
-      "updatedAt": "2026-12-17T05:10:08Z",
+      "updatedAt": "2026-12-17T05:20:58Z",
       "title_en": "December 2026 — Monthly Affairs",
       "title_bn": "মাসিক কারেন্ট অ্যাফেয়ার্স — ডিসেম্বর ২০২৬",
       "top": [
@@ -50168,6 +50336,42 @@
               "language": "bn",
               "publishedAt": "2026-12-17T04:53:24Z",
               "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191079",
+              "en": "Original Bangla headline: বিএসএফের নিপীড়নের অভিযোগ, সীমান্ত পেরিয়ে দেশে ফিরলেন সাতজন",
+              "bn": "বিএসএফের নিপীড়নের অভিযোগ, সীমান্ত পেরিয়ে দেশে ফিরলেন সাতজন",
+              "d_en": "Original Bengali-source description: খাগড়াছড়ির রামগড় সীমান্ত দিয়ে অবৈধভাবে বাংলাদেশে প্রবেশের অভিযোগে নারী ও শিশুসহ সাতজনকে আটক করেছে বর্ডার গার্ড বাংলাদেশ (বিজিবি)। পরে তাদের পরিচয় ও ঠিকানা যাচাই করে...",
+              "d_bn": "খাগড়াছড়ির রামগড় সীমান্ত দিয়ে অবৈধভাবে বাংলাদেশে প্রবেশের অভিযোগে নারী ও শিশুসহ সাতজনকে আটক করেছে বর্ডার গার্ড বাংলাদেশ (বিজিবি)। পরে তাদের পরিচয় ও ঠিকানা যাচাই করে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T05:19:22Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191077",
+              "en": "Original Bangla headline: ঢাকা-ভাঙ্গা এক্সপ্রেসওয়েতে সড়ক দুর্ঘটনায় নিহত ২",
+              "bn": "ঢাকা-ভাঙ্গা এক্সপ্রেসওয়েতে সড়ক দুর্ঘটনায় নিহত ২",
+              "d_en": "Original Bengali-source description: মাদারীপুরের শিবচরে সূর্যনগর বাজার সংলগ্ন মহাসড়কে দুই পরিবহনের সংঘর্ষের ঘটনা ঘটেছে। এসময় একটি বাসের চালকের সহকারী ও সুপারভাইজার ঘটনাস্থলেই নিহত হন। আহত হয়েছেন আরও ৫ যাত্রী...",
+              "d_bn": "মাদারীপুরের শিবচরে সূর্যনগর বাজার সংলগ্ন মহাসড়কে দুই পরিবহনের সংঘর্ষের ঘটনা ঘটেছে। এসময় একটি বাসের চালকের সহকারী ও সুপারভাইজার ঘটনাস্থলেই নিহত হন। আহত হয়েছেন আরও ৫ যাত্রী...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T05:15:27Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/religion/islam/w1txkp06ss",
+              "en": "Original Bangla headline: মুমিন যেভাবে মুঠোফোন ব্যবহার করেন: ১০ বৈশিষ্ট্য",
+              "bn": "মুমিন যেভাবে মুঠোফোন ব্যবহার করেন: ১০ বৈশিষ্ট্য",
+              "d_en": "Original Bengali-source description: হাতের মুঠোয় থাকা ছোট্ট যন্ত্রটি সবার ক্ষেত্রেই এক—একই পর্দা, একই অ্যাপ, একই ইন্টারনেট জগৎ। কিন্তু এর ব্যবহারে একজন মুমিন ও সাধারণ মানুষের দৃষ্টিভঙ্গি এক হয় না।",
+              "d_bn": "হাতের মুঠোয় থাকা ছোট্ট যন্ত্রটি সবার ক্ষেত্রেই এক—একই পর্দা, একই অ্যাপ, একই ইন্টারনেট জগৎ। কিন্তু এর ব্যবহারে একজন মুমিন ও সাধারণ মানুষের দৃষ্টিভঙ্গি এক হয় না।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T05:04:10Z",
+              "date": "2026-12-17"
             }
           ]
         },
@@ -52532,6 +52736,48 @@
               "language": "bn",
               "publishedAt": "2026-12-17T03:25:43Z",
               "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/international/news/1191078",
+              "en": "Original Bangla headline: বিশ্ববাজারে শক্তিশালী অবস্থানে ডলার, চাপে ইউরো-পাউন্ড",
+              "bn": "বিশ্ববাজারে শক্তিশালী অবস্থানে ডলার, চাপে ইউরো-পাউন্ড",
+              "d_en": "Original Bengali-source description: বিশ্ববাজারে মার্কিন ডলারের দাম ২১ মাসের মধ্যে সর্বোচ্চ অবস্থানের কাছাকাছি রয়েছে। আগামী বছরও যুক্তরাষ্ট্রের কেন্দ্রীয় ব্যাংক ফেডারেল রিজার্ভ সুদের হার বাড়াতে পারে...",
+              "d_bn": "বিশ্ববাজারে মার্কিন ডলারের দাম ২১ মাসের মধ্যে সর্বোচ্চ অবস্থানের কাছাকাছি রয়েছে। আগামী বছরও যুক্তরাষ্ট্রের কেন্দ্রীয় ব্যাংক ফেডারেল রিজার্ভ সুদের হার বাড়াতে পারে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T05:17:38Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1191076",
+              "en": "Original Bangla headline: ৩০ ঘণ্টা বন্ধ থাকবে তিতাস গ্যাসের বিল পরিশোধ",
+              "bn": "৩০ ঘণ্টা বন্ধ থাকবে তিতাস গ্যাসের বিল পরিশোধ",
+              "d_en": "Original Bengali-source description: মিটারে গ্যাস ব্যবহার করা গ্রাহকদের তিতাস গ্যাসের বিল পরিশোধের সব ব্যাংকিং চ্যানেল ও মোবাইল ফাইন্যান্সিয়াল সার্ভিস (এমএফএস) সাময়িকভাবে বন্ধ থাকবে...",
+              "d_bn": "মিটারে গ্যাস ব্যবহার করা গ্রাহকদের তিতাস গ্যাসের বিল পরিশোধের সব ব্যাংকিং চ্যানেল ও মোবাইল ফাইন্যান্সিয়াল সার্ভিস (এমএফএস) সাময়িকভাবে বন্ধ থাকবে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T05:13:44Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/worldbiz/europe/eu-and-india-sign-free-trade-agreement-1635566",
+              "en": "EU and India sign free trade agreement",
+              "bn": "ইইউ এবং ভারত মুক্ত বাণিজ্য চুক্তি স্বাক্ষর করেছে",
+              "d_en": "The European Union and India signed a free trade agreement on Wednesday to liberalise a market of nearly 2 billion people and reduce each partner's dependence on China and a less reliable US. The two sides held on-and-off negotiations for almost 20 years, concluding talks on what some called \"the mother of all deals\" in January, a year after US President Donald Trump's return to office and his subsequent imposition of tariffs on trading partners. The signing comes in the same week that India has concluded talks for pacts with the US and Canada. The flurry of deals signals India's intent to establish free trade with the developed world, as New Delhi makes a new bet on sustaining its rapid economic growth and emerging as a developed economy over the next two decades. The EU and India already trade more than €180 billion ($192.64 billion) worth of goods and services per year. The European Commission, which oversees EU trade policy, said it expected EU exports to India to increase by 54% by 2037. Indian commerce secretary Rajesh Agrawal said he expected ratification to take three to four months, with another month required for implementation, meaning the agreement would be in place by mid-2027. While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000",
+              "d_bn": "ইউরোপীয় ইউনিয়ন এবং ভারত বুধবার একটি মুক্ত বাণিজ্য চুক্তি স্বাক্ষর করেছে যাতে প্রায় 2 বিলিয়ন মানুষের বাজার উদার করা যায় এবং চীন ও কম নির্ভরযোগ্য মার্কিন যুক্তরাষ্ট্রের উপর প্রতিটি অংশীদারের নির্ভরতা হ্রাস করা যায়। দুই পক্ষ প্রায় 20 বছর ধরে অন-অফ আলোচনা চালিয়েছিল, মার্কিন প্রেসিডেন্ট ডোনাল্ড ট্রাম্পের অফিসে প্রত্যাবর্তনের এক বছর পর এবং বাণিজ্য অংশীদারদের উপর তার পরবর্তী শুল্ক আরোপের এক বছর পর জানুয়ারিতে \"সকল চুক্তির মা\" বলে আলোচনার সমাপ্তি ঘটে। স্বাক্ষরটি সেই সপ্তাহে আসে যখন ভারত মার্কিন যুক্তরাষ্ট্র এবং কানাডার সাথে চুক্তির জন্য আলোচনা শেষ করেছে। চুক্তির ঝাঁকুনি উন্নত বিশ্বের সাথে মুক্ত বাণিজ্য প্রতিষ্ঠার ভারতের অভিপ্রায়কে ইঙ্গিত করে, কারণ নয়াদিল্লি তার দ্রুত অর্থনৈতিক প্রবৃদ্ধি বজায় রাখার এবং পরবর্তী দুই দশকে একটি উন্নত অর্থনীতি হিসেবে আবির্ভূত হওয়ার জন্য একটি নতুন বাজি তৈরি করে। ইইউ এবং ভারত ইতিমধ্যে প্রতি বছর €180 বিলিয়ন ($192.64 বিলিয়ন) মূল্যের পণ্য ও পরিষেবা বাণিজ্য করে। ইউরোপীয় কমিশন, যা ইইউ বাণিজ্য নীতির তত্ত্বাবধান করে, বলেছে যে তারা 2037 সালের মধ্যে ভারতে ইইউ রপ্তানি 54% বৃদ্ধি পাবে বলে আশা করছে। ভারতীয় বাণিজ্য সচিব রাজেশ আগরওয়াল বলেছেন যে তিনি অনুমোদনের জন্য তিন থেকে চার মাস সময় লাগবে বলে আশা করছেন, বাস্তবায়নের জন্য আরও এক মাস লাগবে, যার অর্থ চুক্তিটি 2027 সালের মাঝামাঝি হবে। যদিও বেশিরভাগ মন্তব্য পোস্ট করা হবে যদি সেগুলি বিষয়ভিত্তিক হয় এবং আপত্তিজনক না হয়, তবে সংযম সিদ্ধান্তগুলি বিষয়ভিত্তিক হয়৷ প্রকাশিত মন্তব্য পাঠকদের নিজস্ব মতামত এবং বিজনেস স্ট্যান্ডার্ড পাঠকদের কোনো মন্তব্যকে সমর্থন করে না। প্রধান কার্যালয়-৪/এ, ইস্কাটন গার্ডেন, ঢাকা- ১০০০",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T05:00:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T05:00:00Z",
+                "what": "The European Union and India signed a free trade agreement on Wednesday to liberalise a market of nearly 2 billion people and reduce each partner's dependence on China and a less reliable US. The two sides held on-and-off negotiations for almost 20 years, concluding talks on what some called \"the mother of all deals\" in January, a year after US President Donald Trump's return to office and his subsequent imposition of tariffs on trading partners. The signing comes in the same week that India has concluded talks for pacts with the US and Canada. The flurry of deals signals India's intent to establish free trade with the developed world, as New Delhi makes a new bet on sustaining its rapid economic growth and emerging as a developed economy over the next two decades. The EU and India already trade more than €180 billion ($192.64 billion) worth of goods and services per year. The European Commission, which oversees EU trade policy, said it expected EU exports to India to increase by 54% by 2037. Indian commerce secretary Rajesh Agrawal said he expected ratification to take three to four months, with another month required for implementation, meaning the agreement would be in place by mid-2027. While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "translated"
             }
           ]
         },
@@ -56385,6 +56631,42 @@
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "translated"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/worldbiz/asia/philippines-vp-duterte-faces-make-or-break-ruling-impeachment-trial-1635561",
+              "en": "Philippines VP Duterte faces make-or-break ruling in impeachment trial",
+              "bn": "ফিলিপাইনের ভিপি দুতার্তে অভিশংসনের বিচারে মেক-অর-ব্রেক রুলের মুখোমুখি হয়েছেন",
+              "d_en": "The Philippine Senate is set to deliver a verdict on Thursday in the impeachment trial of Vice-President Sara Duterte, in the final act of a politically charged, 23-week spectacle that could derail her bid to become the country's next leader. Much is riding on the verdict, which could reshape the Philippine political landscape, with Duterte currently the leading contender to succeed President Ferdinand Marcos Jr in 2028, but facing the prospect of being removed from her post and barred from running for future public office. The daughter of former President Rodrigo Duterte is accused of accumulating unexplained wealth as vice-president, based on what prosecutors say are clear discrepancies in her financial records and asset declarations. She denies wrongdoing. The trial, which the vice-president has described as \"political persecution\", is the biggest escalation in a bitter feud between Duterte and Marcos, whose powerful families joined forces to sweep the 2022 election, before seeing their alliance collapse just over a year later. The opening of the trial in July followed weeks of political drama in the Philippines, including a heated battle for the upper house leadership and a shooting incident at the Senate after the reappearance from hiding of a lawmaker and Duterte loyalist wanted by the International Criminal Court. The Philippines has been gripped by the impeachment trial, with the stakes also high for the senators who will deliver their judgement, which could test their own political allegiances ahead of the 2028 election. Marcos is limited to a single term in office and cannot run against Duterte. Like most incumbents, he is expected to back a successor who can protect his legacy and insulate him from political vendettas when he leaves office. In her 4 December testimony, Duterte, 48, said her impeachment was the work of rivals who were \"trying to eliminate me as a candidate for the 2028 election\". The trial underlines the dramatic reversal of fortunes for the influential Duterte family, which dominated politics for much of the past decade. The proceedings in Manila are taking place at the same time as the trial of her 81-year-old father at the ICC in The Hague, where he is charged with three counts of crimes against humanity over a bloody drugs crackdown that killed thousands of people. He has pleaded not guilty. The voting process is expected to begin at 1pm (0500 GMT), with the Senate first determining the number of senator-judges on which to base the two-thirds majority required for conviction. Four senators have so far been missing from proceedings because of pending legal cases, and the court ruled in September that the threshold for conviction should be adjusted to account for their absence.",
+              "d_bn": "ফিলিপাইনের সিনেট বৃহস্পতিবার ভাইস-প্রেসিডেন্ট সারা দুতের্তের অভিশংসনের বিচারে একটি রায় দিতে প্রস্তুত, রাজনৈতিকভাবে অভিযুক্ত, 23-সপ্তাহের দর্শনের চূড়ান্ত কাজ যা দেশের পরবর্তী নেতা হওয়ার জন্য তার বিড লাইনচ্যুত করতে পারে। অনেক কিছুই এই রায়ের উপর নির্ভর করছে, যা ফিলিপাইনের রাজনৈতিক ল্যান্ডস্কেপকে নতুন আকার দিতে পারে, দুতার্তে বর্তমানে 2028 সালে রাষ্ট্রপতি ফার্দিনান্দ মার্কোস জুনিয়রের স্থলাভিষিক্ত হওয়ার জন্য প্রধান প্রতিযোগী, কিন্তু তার পদ থেকে অপসারিত হওয়ার সম্ভাবনার মুখোমুখি এবং ভবিষ্যতের পাবলিক অফিসে প্রতিদ্বন্দ্বিতা করা থেকে বাধা দেওয়া হচ্ছে। প্রাক্তন রাষ্ট্রপতি রদ্রিগো দুতের্তের কন্যার বিরুদ্ধে ভাইস-প্রেসিডেন্ট হিসাবে অব্যক্ত সম্পদ সঞ্চয় করার অভিযোগ রয়েছে, তার উপর ভিত্তি করে প্রসিকিউটররা তার আর্থিক রেকর্ড এবং সম্পদ ঘোষণায় স্পষ্ট অসঙ্গতি রয়েছে। সে অন্যায়কে অস্বীকার করে। এই বিচার, যা ভাইস-প্রেসিডেন্ট \"রাজনৈতিক নিপীড়ন\" হিসাবে বর্ণনা করেছেন, দুতের্তে এবং মার্কোসের মধ্যে একটি তিক্ত দ্বন্দ্বের সবচেয়ে বড় বৃদ্ধি, যাদের শক্তিশালী পরিবার 2022 সালের নির্বাচনে ঝাঁপিয়ে পড়ার জন্য বাহিনীতে যোগ দিয়েছিল, ঠিক এক বছর পরে তাদের জোটের পতন দেখার আগে। জুলাই মাসে বিচারের সূচনা ফিলিপাইনে কয়েক সপ্তাহের রাজনৈতিক নাটকের অনুসরণ করে, যার মধ্যে উচ্চ কক্ষের নেতৃত্বের জন্য একটি উত্তপ্ত যুদ্ধ এবং আন্তর্জাতিক অপরাধ আদালতের দ্বারা কাঙ্ক্ষিত একজন আইন প্রণেতা এবং দুতের্তে অনুগতের আত্মগোপন থেকে পুনরায় আবির্ভূত হওয়ার পরে সেনেটে একটি গুলির ঘটনা সহ। ফিলিপাইন ইমপিচমেন্ট ট্রায়াল দ্বারা আঁকড়ে ধরেছে, সেনেটরদের জন্যও বাজি রয়েছে যারা তাদের রায় দেবেন, যা 2028 সালের নির্বাচনের আগে তাদের নিজস্ব রাজনৈতিক আনুগত্য পরীক্ষা করতে পারে। মার্কোস অফিসে একক মেয়াদে সীমাবদ্ধ এবং দুতের্তের বিরুদ্ধে লড়াই করতে পারবেন না। বেশিরভাগ পদাধিকারীর মতো, তিনি এমন একজন উত্তরাধিকারীকে সমর্থন করবেন বলে আশা করা হচ্ছে যিনি তার উত্তরাধিকারকে রক্ষা করতে পারেন এবং যখন তিনি অফিস ত্যাগ করেন তখন তাকে রাজনৈতিক প্রতিহিংসা থেকে বিরত রাখতে পারেন। ৪ ডিসেম্বর তার সাক্ষ্যদানে, ৪৮ বছর বয়সী দুতার্তে বলেছিলেন যে তার অভিশংসন প্রতিদ্বন্দ্বীদের কাজ যারা \"আমাকে 2028 সালের নির্বাচনে প্রার্থী হিসাবে বাদ দেওয়ার চেষ্টা করছিল\"। বিচারটি প্রভাবশালী দুতের্তে পরিবারের ভাগ্যের নাটকীয় উল্টে যাওয়ার কথা তুলে ধরে, যেটি গত এক দশকের বেশির ভাগ সময় ধরে রাজনীতিতে আধিপত্য বিস্তার করেছিল। ম্যানিলায় কার্যক্রম একই সময়ে দ্য হেগের আইসিসিতে তার 81 বছর বয়সী বাবার বিচারের সময় হচ্ছে, যেখানে হাজার হাজার মানুষকে হত্যাকারী রক্তাক্ত মাদক ক্র্যাকডাউনের জন্য মানবতার বিরুদ্ধে তিনটি অপরাধের অভিযোগে অভিযুক্ত করা হয়েছে। তিনি দোষী নয় বলে স্বীকার করেছেন। ভোটের প্রক্রিয়াটি দুপুর 1 টায় (0500 GMT) শুরু হবে বলে আশা করা হচ্ছে, সিনেট প্রথমে সিনেটর-বিচারকের সংখ্যা নির্ধারণ করবে যার ভিত্তিতে দোষী সাব্যস্ত হওয়ার জন্য প্রয়োজনীয় দুই-তৃতীয়াংশ সংখ্যাগরিষ্ঠতা থাকবে। বিচারাধীন আইনী মামলার কারণে চারজন সিনেটর এখনও পর্যন্ত কার্যধারা থেকে নিখোঁজ রয়েছেন এবং আদালত সেপ্টেম্বরে রায় দিয়েছিল যে তাদের অনুপস্থিতির জন্য দোষী সাব্যস্ত হওয়ার থ্রেশহোল্ডকে সামঞ্জস্য করা উচিত।",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T05:00:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T05:00:00Z",
+                "what": "The Philippine Senate is set to deliver a verdict on Thursday in the impeachment trial of Vice-President Sara Duterte, in the final act of a politically charged, 23-week spectacle that could derail her bid to become the country's next leader. Much is riding on the verdict, which could reshape the Philippine political landscape, with Duterte currently the leading contender to succeed President Ferdinand Marcos Jr in 2028, but facing the prospect of being removed from her post and barred from running for future public office. The daughter of former President Rodrigo Duterte is accused of accumulating unexplained wealth as vice-president, based on what prosecutors say are clear discrepancies in her financial records and asset declarations. She denies wrongdoing. The trial, which the vice-president has described as \"political persecution\", is the biggest escalation in a bitter feud between Duterte and Marcos, whose powerful families joined forces to sweep the 2022 election, before seeing their alliance collapse just over a year later. The opening of the trial in July followed weeks of political drama in the Philippines, including a heated battle for the upper house leadership and a shooting incident at the Senate after the reappearance from hiding of a lawmaker and Duterte loyalist wanted by the International Criminal Court. The Philippines has been gripped by the impeachment trial, with the stakes also high for the senators who will deliver their judgement, which could test their own political allegiances ahead of the 2028 election. Marcos is limited to a single term in office and cannot run against Duterte. Like most incumbents, he is expected to back a successor who can protect his legacy and insulate him from political vendettas when he leaves office. In her 4 December "
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "translated"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/splash/filmmaker-zvyagintsev-adapting-french-classic-russian-war-1635571",
+              "en": "Filmmaker Zvyagintsev, on adapting a French classic for a Russian war",
+              "bn": "রাশিয়ান যুদ্ধের জন্য একটি ফরাসি ক্লাসিককে অভিযোজিত করার বিষয়ে চলচ্চিত্র নির্মাতা জাভ্যাগিনসেভ",
+              "d_en": "With \"Minotaur\" -- the French film vying for an Oscar in the international category -- Russian director Andrey Zvyagintsev learned that every cloud has a silver lining. Following the success of his 2017 thriller \"Loveless,\" the filmmaker now living in exile in France began exploring French classics in search of inspiration for his next project. He found it in Claude Chabrol's 1969 psychological drama, \"La femme infidele\" (\"The Unfaithful Wife\"). But legal hurdles forced him to wait four years before he could film an adaptation. \"Looking back, I'm actually happy that at the time in 2018, we were not able to acquire those rights because the film would have been completely different,\" Zvyagintsev told AFP. \"Part of the film is intimate and very personal... and the other part is more social, it's in a larger context. \"The political body of the film just stems from what happened in 2022 to all of us.\" Much like Chabrol's original, \"Minotaur\" follows a businessman who suspects his wife -- a woman whose days are ostensibly spent between the hair salon and social engagements -- of infidelity. The backdrop for this adaptation, which is set in a fictional Russian city, is Russia's full-scale invasion of Ukraine, which began in February 2022. The film explores themes such as institutional corruption and social inequality, framed within the story of a marital crisis. These elements came to Zvyagintsev following the military mobilization ordered by Moscow, when a friend revealed how the Russian business elite had struck backroom deals with the political establishment: they would provide workers for the trenches in exchange for protection for their own business interests. \"It's a completely true, real story,\" the filmmaker said.",
+              "d_bn": "\"মিনোটাউর\" এর সাথে - ফরাসি চলচ্চিত্রটি আন্তর্জাতিক বিভাগে অস্কারের জন্য প্রতিদ্বন্দ্বিতা করছে - রাশিয়ান পরিচালক আন্দ্রে জাভ্যাগিনসেভ শিখেছেন যে প্রতিটি মেঘের একটি রূপালী আস্তরণ রয়েছে৷ তার 2017 সালের থ্রিলার \"লাভলেস\" এর সাফল্যের পরে, চলচ্চিত্র নির্মাতা এখন ফ্রান্সে নির্বাসিত জীবনযাপন করছেন তার পরবর্তী প্রকল্পের জন্য অনুপ্রেরণার সন্ধানে ফরাসি ক্লাসিকগুলি অন্বেষণ করতে শুরু করেছেন৷ তিনি ক্লদ চ্যাব্রোলের 1969 সালের মনস্তাত্ত্বিক নাটক \"লা ফেমে ইনফিডেল\" (\"দ্য অবিশ্বস্ত স্ত্রী\") এ এটি খুঁজে পান। কিন্তু আইনি বাধা তাকে চার বছর অপেক্ষা করতে বাধ্য করেছিল তার অভিযোজন ফিল্ম করার আগে। \"পেছন ফিরে তাকালে, আমি আসলেই খুশি যে 2018 সালে, আমরা সেই অধিকারগুলি অর্জন করতে পারিনি কারণ ছবিটি সম্পূর্ণ আলাদা হত,\" Zvyagintsev এএফপিকে বলেছেন। \"ফিল্মটির অংশটি অন্তরঙ্গ এবং অত্যন্ত ব্যক্তিগত... এবং অন্য অংশটি আরও সামাজিক, এটি একটি বৃহত্তর প্রেক্ষাপটে।\" চলচ্চিত্রের রাজনৈতিক অঙ্গটি 2022 সালে আমাদের সকলের কাছে যা ঘটেছিল তা থেকে উদ্ভূত হয়েছে।\" অনেকটা চ্যাবরলের মূলের মতো, \"মিনোটর\" একজন ব্যবসায়ীকে অনুসরণ করে যে তার স্ত্রীকে সন্দেহ করে -- একজন মহিলা যার দিনগুলি স্পষ্টতই সামাজিকতার জন্য এই চুলচেরা এবং সামাজিকতার পিছনে ব্যস্ত সময় কাটায়। অভিযোজন, যা একটি কাল্পনিক রাশিয়ান শহরে সেট করা হয়েছে, রাশিয়ার ইউক্রেনে পূর্ণ মাত্রার আগ্রাসন, যা 2022 সালের ফেব্রুয়ারিতে শুরু হয়েছিল। ফিল্মটি প্রাতিষ্ঠানিক দুর্নীতি এবং সামাজিক বৈষম্যের মতো বিষয়গুলিকে অন্বেষণ করে, যা একটি বৈবাহিক সংকটের গল্পের মধ্যে তৈরি করা হয়েছিল, এই উপাদানগুলি জ্যাগিনসেভের কাছে এসেছিল যখন মস্কোর সাথে একটি রাজনৈতিক বন্ধুর ব্যবসায়িক চুক্তির আদেশ দেওয়া হয়েছিল। প্রতিষ্ঠা: তারা তাদের নিজস্ব ব্যবসায়িক স্বার্থ রক্ষার বিনিময়ে পরিখার জন্য শ্রমিক প্রদান করবে \"এটি একটি সম্পূর্ণ সত্য, বাস্তব গল্প,\" চলচ্চিত্র নির্মাতা বলেছেন।",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T04:55:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T04:55:00Z",
+                "what": "With \"Minotaur\" -- the French film vying for an Oscar in the international category -- Russian director Andrey Zvyagintsev learned that every cloud has a silver lining. Following the success of his 2017 thriller \"Loveless,\" the filmmaker now living in exile in France began exploring French classics in search of inspiration for his next project. He found it in Claude Chabrol's 1969 psychological drama, \"La femme infidele\" (\"The Unfaithful Wife\"). But legal hurdles forced him to wait four years before he could film an adaptation. \"Looking back, I'm actually happy that at the time in 2018, we were not able to acquire those rights because the film would have been completely different,\" Zvyagintsev told AFP. \"Part of the film is intimate and very personal... and the other part is more social, it's in a larger context. \"The political body of the film just stems from what happened in 2022 to all of us.\" Much like Chabrol's original, \"Minotaur\" follows a businessman who suspects his wife -- a woman whose days are ostensibly spent between the hair salon and social engagements -- of infidelity. The backdrop for this adaptation, which is set in a fictional Russian city, is Russia's full-scale invasion of Ukraine, which began in February 2022. The film explores themes such as institutional corruption and social inequality, framed within the story of a marital crisis. These elements came to Zvyagintsev following the military mobilization ordered by Moscow, when a friend revealed how the Russian business elite had struck backroom deals with the political establishment: they would provide workers for the trenches in exchange for protection for their own business interests. \"It's a completely true, real story,\" the filmmaker said."
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "translated"
             }
           ]
         },
@@ -56881,6 +57163,24 @@
               "det": {
                 "upd": "2026-12-17T04:30:00Z",
                 "what": "In the wake of US concerns about chipmaker Nvidia and new restrictions on China's access to AI chips that followed, Chinese companies have been seeking avenues – legal or illegal – to obtain the computing power they need for their AI models. Tencent and Alibaba have both looked into using US data centres, which can still legally rent the Chinese tech companies cutting-edge computing power through remote access, according to two people familiar with the matter. A US rule published last month limits how much computing power overseas data centres can provide Chinese customers without US approval. \"Chinese companies have been saying, 'We can't do it in Southeast Asia, so let's move to Northern Virginia,'\" said a third person familiar with the matter. Tencent and Alibaba did not immediately respond to requests for comment. US data centres may be only a short-term solution, however, as policymakers push to close that loophole in the not-too-distant future. US Representative John Moolenaar, the Michigan Republican who is chair of the House Select Committee on China, sent a letter to Commerce Secretary Howard Lutnick this week, saying Congress is working to pass legislation to rein in Chinese remote access to US-based data centres, among others, and that he was ready to work with Lutnick to enact it. The Commerce Department did not immediately respond to a request for comment. Companies have also developed chip-smuggling routes through Europe and South Korea, three other people familiar with the matter said, as the US began requiring licences for shipments of advanced chips to several Southeast Asian countries over concerns that chips sent there would be diverted to China. The new routes include Poland and countries in Eastern Europe, two of the people said. A spokesperson for "
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "translated"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/interviews/better-life-farming-aims-build-resilient-agricultural-ecosystem-bayer-cropscience-1635506",
+              "en": "Better Life Farming aims to build a resilient agricultural ecosystem: Bayer CropScience",
+              "bn": "বেটার লাইফ ফার্মিংয়ের লক্ষ্য একটি স্থিতিস্থাপক কৃষি ইকোসিস্টেম তৈরি করা: বেয়ার ক্রপসায়েন্স",
+              "d_en": "Bayer CropScience Limited Bangladesh is a joint venture between Germany's Bayer AG and the Bangladesh Chemical Industries Corporation (BCIC). Present since 1972 through legacy companies, Bayer works in crop protection, hybrid seeds and farm advisory services. In an interview with The Business Standard recently, Managing Director Zahidul Islam spoke about farming challenges, agricultural innovation and the company's Better Life Farming initiative. The interview was conducted by TBS Senior Correspondent Abbas Uddin Noyon. What are the key challenges facing Bangladeshi farmers? Farmers face a far more complex environment: climate variability, pest pressure and limited access to quality inputs, modern knowledge and reliable markets. However, Bangladesh's opportunities far outweigh its challenges, and with government and local cooperation, we are confident of overcoming them. Beyond products or technologies, farmers need technical knowledge, financial inclusion, market linkages and trusted advice. This drives our Better Life Farming (BLF) work. What is Better Life Farming, and how does it work? Bayer launched BLF in 2020 with local partners and the International Finance Corporation (IFC), a global alliance partner. It helps smallholders move from subsistence farming to sustainable, profitable agribusiness, improving incomes and living standards through higher yields and efficiency. Our roughly 2,000 centres offer crop protection solutions, high-yield hybrid seeds and knowledge through training, demonstrations and agronomists' guidance. How do these centres reach underserved farming communities? BLF follows a community-led, partnership-driven, last-mile model. Local agricultural entrepreneurs, farmers or agriculture graduates generally own and operate the centres. Each typically serves 300–400 farmers across five to six nearby villages, sparing them long journeys. Centres combine Bayer's seed, crop protection and agronomy expertise with partners' crop nutrition, micro-irrigation, financing, digital and market-linkage capabilities. How do agricultural entrepreneurs support farmers? Agricultural entrepreneurs and consultants are central, with Bayer-trained consultants providing frontline support to those running the centres. Through partners and local suppliers, they offer seeds, crop protection products, fertilisers and precision or drip irrigation equipment.",
+              "d_bn": "বেয়ার ক্রপসায়েন্স লিমিটেড বাংলাদেশ জার্মানির বেয়ার এজি এবং বাংলাদেশ কেমিক্যাল ইন্ডাস্ট্রিজ কর্পোরেশন (বিসিআইসি) এর মধ্যে একটি যৌথ উদ্যোগ। উত্তরাধিকার সংস্থাগুলির মাধ্যমে 1972 সাল থেকে বর্তমান, বায়ার শস্য সুরক্ষা, হাইব্রিড বীজ এবং খামার উপদেষ্টা পরিষেবাগুলিতে কাজ করে। সম্প্রতি দ্য বিজনেস স্ট্যান্ডার্ডের সাথে এক সাক্ষাৎকারে ব্যবস্থাপনা পরিচালক জাহিদুল ইসলাম কৃষি চ্যালেঞ্জ, কৃষি উদ্ভাবন এবং কোম্পানির বেটার লাইফ ফার্মিং উদ্যোগ সম্পর্কে কথা বলেছেন। সাক্ষাৎকারটি নিয়েছেন টিবিএসের সিনিয়র করেসপন্ডেন্ট আব্বাস উদ্দিন নয়ন। বাংলাদেশী কৃষকদের মুখ্য চ্যালেঞ্জগুলো কি কি? কৃষকরা অনেক বেশি জটিল পরিবেশের মুখোমুখি: জলবায়ু পরিবর্তনশীলতা, কীটপতঙ্গের চাপ এবং মানসম্পন্ন ইনপুটগুলিতে সীমিত অ্যাক্সেস, আধুনিক জ্ঞান এবং নির্ভরযোগ্য বাজার। যাইহোক, বাংলাদেশের সুযোগগুলি তার চ্যালেঞ্জগুলির চেয়ে অনেক বেশি, এবং সরকার এবং স্থানীয় সহযোগিতায়, আমরা সেগুলি কাটিয়ে উঠতে আত্মবিশ্বাসী। পণ্য বা প্রযুক্তির বাইরে, কৃষকদের প্রযুক্তিগত জ্ঞান, আর্থিক অন্তর্ভুক্তি, বাজার সংযোগ এবং বিশ্বস্ত পরামর্শ প্রয়োজন। এটি আমাদের বেটার লাইফ ফার্মিং (BLF) কাজকে চালিত করে। বেটার লাইফ ফার্মিং কি এবং এটা কিভাবে কাজ করে? Bayer 2020 সালে স্থানীয় অংশীদার এবং আন্তর্জাতিক ফিনান্স কর্পোরেশন (IFC), একটি গ্লোবাল অ্যালায়েন্স পার্টনারের সাথে BLF চালু করেছে। এটি ক্ষুদ্র ধারকদের জীবিকা চাষ থেকে টেকসই, লাভজনক কৃষি ব্যবসায়, উচ্চ ফলন এবং দক্ষতার মাধ্যমে আয় এবং জীবনযাত্রার মান উন্নত করতে সহায়তা করে। আমাদের মোটামুটি 2,000 কেন্দ্র শস্য সুরক্ষা সমাধান, উচ্চ-ফলনশীল হাইব্রিড বীজ এবং প্রশিক্ষণ, প্রদর্শন এবং কৃষিবিদদের নির্দেশনার মাধ্যমে জ্ঞান সরবরাহ করে। এই কেন্দ্রগুলি কীভাবে অনুন্নত চাষি সম্প্রদায়ের কাছে পৌঁছায়? BLF একটি সম্প্রদায়-নেতৃত্বাধীন, অংশীদারিত্ব-চালিত, শেষ-মাইল মডেল অনুসরণ করে। স্থানীয় কৃষি উদ্যোক্তা, কৃষক বা কৃষি গ্র্যাজুয়েটরা সাধারণত কেন্দ্রগুলির মালিক এবং পরিচালনা করেন। প্রত্যেকে সাধারণত পাঁচ থেকে ছয়টি গ্রাম জুড়ে 300-400 জন কৃষককে সেবা দেয়, তাদের দীর্ঘ যাত্রা বাঁচায়। কেন্দ্রগুলি অংশীদারদের ফসলের পুষ্টি, মাইক্রো-সেচ, অর্থায়ন, ডিজিটাল এবং বাজার-সংযোগ ক্ষমতার সাথে বায়ারের বীজ, শস্য সুরক্ষা এবং কৃষিবিদ্যার দক্ষতাকে একত্রিত করে। কৃষি উদ্যোক্তারা কীভাবে কৃষকদের সহায়তা করেন? কৃষি উদ্যোক্তা এবং পরামর্শদাতারা কেন্দ্রীয়, বায়ার-প্রশিক্ষিত পরামর্শদাতারা যারা কেন্দ্রগুলি পরিচালনা করছেন তাদের ফ্রন্টলাইন সহায়তা প্রদান করে। অংশীদার এবং স্থানীয় সরবরাহকারীদের মাধ্যমে, তারা বীজ, ফসল সুরক্ষা পণ্য, সার এবং নির্ভুলতা বা ড্রিপ সেচ সরঞ্জাম সরবরাহ করে।",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T05:00:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T05:00:00Z",
+                "what": "Bayer CropScience Limited Bangladesh is a joint venture between Germany's Bayer AG and the Bangladesh Chemical Industries Corporation (BCIC). Present since 1972 through legacy companies, Bayer works in crop protection, hybrid seeds and farm advisory services. In an interview with The Business Standard recently, Managing Director Zahidul Islam spoke about farming challenges, agricultural innovation and the company's Better Life Farming initiative. The interview was conducted by TBS Senior Correspondent Abbas Uddin Noyon. What are the key challenges facing Bangladeshi farmers? Farmers face a far more complex environment: climate variability, pest pressure and limited access to quality inputs, modern knowledge and reliable markets. However, Bangladesh's opportunities far outweigh its challenges, and with government and local cooperation, we are confident of overcoming them. Beyond products or technologies, farmers need technical knowledge, financial inclusion, market linkages and trusted advice. This drives our Better Life Farming (BLF) work. What is Better Life Farming, and how does it work? Bayer launched BLF in 2020 with local partners and the International Finance Corporation (IFC), a global alliance partner. It helps smallholders move from subsistence farming to sustainable, profitable agribusiness, improving incomes and living standards through higher yields and efficiency. Our roughly 2,000 centres offer crop protection solutions, high-yield hybrid seeds and knowledge through training, demonstrations and agronomists' guidance. How do these centres reach underserved farming communities? BLF follows a community-led, partnership-driven, last-mile model. Local agricultural entrepreneurs, farmers or agriculture graduates generally own and operate the centres. Each typica"
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "translated"
@@ -58589,6 +58889,42 @@
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "source-language-only"
+            },
+            {
+              "src": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+              "en": "Trump vetoes Epstein files bill minutes before deadline",
+              "bn": "সময়সীমার কয়েক মিনিট আগে এপস্টেইনের বিল ফাইলে ভেটো দিয়েছেন ট্রাম্প",
+              "d_en": "The bipartisan legislation was spearheaded by Democrat Rho Khanna (left) and Republican Thomas Massie (right). Donald Trump has vetoed a bill that would have forced his administration to release more files connected to the late convicted sex offender Jeffrey Epstein. No reason for the veto, announced just 20 minutes before the bill was set to become law, was immediately given. Passed earlier in December, the Epstein Files Transparency Act II allows victims, members of Congress and state prosecutors to sue the justice department over documents they believe have been unlawfully withheld or redacted. More than three million documents linked to Epstein were released after a similar bill became law last year. Some victims, however, accused the government of not complying and withholding millions of files. The latest Epstein bill was set to become law at 00:01 local time (05:01 GMT) on 17 December if Trump had not exercised his veto power. Congress can still override the veto, which had overwhelming bipartisan support. Ahead of the deadline, the US president had given little indication on whether he would sign or not, although earlier in December he described it as a \"lot of time wasted\" and that \"Congress has better things to do\". The justice department has repeatedly said that any Epstein-related documents that have been withheld were due to concerns over exposing victims' identities and violating attorney-client privilege. The second bill was spearheaded by California Democratic Representative Ro Khanna and outgoing Kentucky Republican Thomas Massie, a vocal critic of Trump's. On Tuesday, Massie wrote on X that he believed Trump was in \"checkmate\" and that he had little option but to let it become law. Khanna, for his part, questioned why Trump had not signed the legislation despite massive support on Capitol Hill.",
+              "d_bn": "দ্বিদলীয় আইনের নেতৃত্বে ছিলেন ডেমোক্র্যাট রো খান্না (বাম) এবং রিপাবলিকান থমাস ম্যাসি (ডানে)। ডোনাল্ড ট্রাম্প একটি বিল ভেটো দিয়েছেন যা তার প্রশাসনকে প্রয়াত দোষী সাব্যস্ত যৌন অপরাধী জেফরি এপস্টাইনের সাথে যুক্ত আরও ফাইল প্রকাশ করতে বাধ্য করবে। বিলটি আইনে পরিণত হওয়ার মাত্র 20 মিনিট আগে ঘোষণা করা ভেটোর কোনও কারণ অবিলম্বে দেওয়া হয়নি। ডিসেম্বরের শুরুতে পাস করা, এপস্টাইন ফাইল ট্রান্সপারেন্সি অ্যাক্ট II ভুক্তভোগীদের, কংগ্রেসের সদস্যদের এবং রাষ্ট্রীয় প্রসিকিউটরদের এমন নথিগুলির জন্য বিচার বিভাগের বিরুদ্ধে মামলা করার অনুমতি দেয় যা তারা বিশ্বাস করে যে অবৈধভাবে আটকানো বা সংশোধন করা হয়েছে। গত বছর একই ধরনের বিল আইন হওয়ার পর এপস্টাইনের সাথে যুক্ত ত্রিশ লাখেরও বেশি নথি প্রকাশ করা হয়েছিল। কিছু ভুক্তভোগী অবশ্য সরকারকে লক্ষাধিক ফাইল মেনে না নেওয়া এবং আটকে রাখার অভিযোগ করেছেন। সর্বশেষ এপস্টাইন বিলটি 17 ডিসেম্বর স্থানীয় সময় 00:01 (05:01 GMT) এ আইনে পরিণত হওয়ার জন্য সেট করা হয়েছিল যদি ট্রাম্প তার ভেটো ক্ষমতা প্রয়োগ না করতেন। কংগ্রেস এখনও ভেটোকে অগ্রাহ্য করতে পারে, যার অপ্রতিরোধ্য দ্বিদলীয় সমর্থন ছিল। সময়সীমার আগে, মার্কিন প্রেসিডেন্ট তিনি স্বাক্ষর করবেন কি করবেন না সে বিষয়ে সামান্য ইঙ্গিত দিয়েছিলেন, যদিও ডিসেম্বরের শুরুতে তিনি এটিকে \"অনেক সময় নষ্ট\" এবং \"কংগ্রেসের আরও ভালো কিছু করার আছে\" বলে বর্ণনা করেছিলেন। বিচার বিভাগ বারবার বলেছে যে এপস্টাইন-সম্পর্কিত যে কোনও নথি আটকে রাখা হয়েছে তা ভিকটিমদের পরিচয় প্রকাশ এবং অ্যাটর্নি-ক্লায়েন্টের বিশেষাধিকার লঙ্ঘনের উদ্বেগের কারণে। দ্বিতীয় বিলটির নেতৃত্বে ছিলেন ক্যালিফোর্নিয়ার ডেমোক্রেটিক প্রতিনিধি রো খান্না এবং বিদায়ী কেনটাকি রিপাবলিকান টমাস ম্যাসি, ট্রাম্পের একজন সোচ্চার সমালোচক। মঙ্গলবার, ম্যাসি এক্স-এ লিখেছিলেন যে তিনি বিশ্বাস করেন যে ট্রাম্প \"চেকমেটে\" ছিলেন এবং এটিকে আইনে পরিণত করা ছাড়া তার কাছে খুব কম বিকল্প ছিল। খান্না, তার পক্ষের জন্য, প্রশ্ন করেছিলেন কেন ট্রাম্প ক্যাপিটল হিলে ব্যাপক সমর্থন সত্ত্বেও আইনটিতে স্বাক্ষর করেননি।",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T05:07:15Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T05:07:15Z",
+                "what": "The bipartisan legislation was spearheaded by Democrat Rho Khanna (left) and Republican Thomas Massie (right). Donald Trump has vetoed a bill that would have forced his administration to release more files connected to the late convicted sex offender Jeffrey Epstein. No reason for the veto, announced just 20 minutes before the bill was set to become law, was immediately given. Passed earlier in December, the Epstein Files Transparency Act II allows victims, members of Congress and state prosecutors to sue the justice department over documents they believe have been unlawfully withheld or redacted. More than three million documents linked to Epstein were released after a similar bill became law last year. Some victims, however, accused the government of not complying and withholding millions of files. The latest Epstein bill was set to become law at 00:01 local time (05:01 GMT) on 17 December if Trump had not exercised his veto power. Congress can still override the veto, which had overwhelming bipartisan support. Ahead of the deadline, the US president had given little indication on whether he would sign or not, although earlier in December he described it as a \"lot of time wasted\" and that \"Congress has better things to do\". The justice department has repeatedly said that any Epstein-related documents that have been withheld were due to concerns over exposing victims' identities and violating attorney-client privilege. The second bill was spearheaded by California Democratic Representative Ro Khanna and outgoing Kentucky Republican Thomas Massie, a vocal critic of Trump's. On Tuesday, Massie wrote on X that he believed Trump was in \"checkmate\" and that he had little option but to let it become law. Khanna, for his part, questioned why Trump had not signed the legislati"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "translated"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/dpp-flaws-stall-daycare-project-costs-surge-421-1635511",
+              "en": "DPP flaws stall daycare project as costs surge 421%",
+              "bn": "DPP ত্রুটিগুলি 421% খরচ বেড়ে যাওয়ায় ডে কেয়ার প্রকল্প স্থগিত করেছে",
+              "d_en": "The government's plan to increase the number of daycare centres across the country from 60 to 164 has made little progress due to errors in the project proposal and missing economic codes that have prevented implementation. Meanwhile, its estimated cost is set to rise by Tk892.05 crore, or 421%. The revised project cost is proposed to increase from Tk211.71 crore to Tk1,103.76 crore. The average cost per daycare centrewill also rise from Tk3.53 crore to Tk6.73 crore, nearly doubling the original estimate. While the number of centres will increase by around 173%, the project cost will surge by 421%, raising the average expenditure per centre by around 91%. Although the project was originally scheduled for implementation from July 2024 to June 2027, a substantial part of its implementation period has elapsed without significant progress. Despite receiving approval in December 2024, the project had recorded cumulative financial progress of just Tk57.59 lakh as of October 2026. Project Director Mamun Sardar said several errors in the Development Project Proposal (DPP) had necessitated multiple revisions, delaying the start of implementation. He said expanding the project's scope and extending its services nationwide were policy decisions. The approved DPP lacked several economic codes required to establish and operate the centres, including provisions for interior decoration, computers, internet, transport and training. It also contained errors in cost estimates for office equipment and furniture. As a result, project activities could not begin, he added. The Ministry of Women and Children Affairs has proposed the first revision of the project, originally titled Establishment of 60 Daycare Centres under the Ministry of Women and Children Affairs. Under the revised proposal, it will be renamed Establishment of Daycare Centres. According to project documents, the revised plan will integrate the activities of the original 60-centre project with those of a recently completed project to establish 20 childcare centres, while adding 84 new locations. This will bring the total number of daycare centres to 164 across 64 districts in all eight divisions.",
+              "d_bn": "সারা দেশে ডে-কেয়ার সেন্টারের সংখ্যা 60 থেকে 164-এ উন্নীত করার সরকারের পরিকল্পনা প্রকল্প প্রস্তাবে ত্রুটি এবং অনুপস্থিত অর্থনৈতিক কোডের কারণে যা বাস্তবায়ন বাধাগ্রস্ত হয়েছে তাতে সামান্য অগ্রগতি হয়েছে। এদিকে, এর আনুমানিক ব্যয় 892.05 কোটি টাকা বা 421% বৃদ্ধি পাবে। সংশোধিত প্রকল্প ব্যয় 211.71 কোটি টাকা থেকে বাড়িয়ে 1,103.76 কোটি টাকা করার প্রস্তাব করা হয়েছে। ডে-কেয়ার সেন্টারে গড় খরচও ৩.৫৩ কোটি টাকা থেকে বেড়ে দাঁড়াবে ৬.৭৩ কোটি টাকা, যা মূল অনুমানের প্রায় দ্বিগুণ। কেন্দ্রের সংখ্যা প্রায় 173% বৃদ্ধি পাবে, প্রকল্প ব্যয় 421% বৃদ্ধি পাবে, যা কেন্দ্র প্রতি গড় ব্যয় প্রায় 91% বৃদ্ধি পাবে। যদিও প্রকল্পটি মূলত জুলাই 2024 থেকে জুন 2027 পর্যন্ত বাস্তবায়নের জন্য নির্ধারিত ছিল, তবে এর বাস্তবায়ন সময়ের একটি উল্লেখযোগ্য অংশ উল্লেখযোগ্য অগ্রগতি ছাড়াই অতিবাহিত হয়েছে। 2024 সালের ডিসেম্বরে অনুমোদন পাওয়া সত্ত্বেও, প্রকল্পটি অক্টোবর 2026 পর্যন্ত মাত্র 57.59 লাখ টাকার ক্রমবর্ধমান আর্থিক অগ্রগতি রেকর্ড করেছে। প্রকল্প পরিচালক মামুন সরদার বলেন, উন্নয়ন প্রকল্প প্রস্তাবে (ডিপিপি) বেশ কয়েকটি ত্রুটির কারণে একাধিক সংশোধনের প্রয়োজন ছিল, যা বাস্তবায়ন শুরু করতে বিলম্ব করেছে। তিনি বলেন, প্রকল্পের পরিধি সম্প্রসারণ এবং দেশব্যাপী এর সেবা সম্প্রসারণ নীতিগত সিদ্ধান্ত। অনুমোদিত ডিপিপিতে অভ্যন্তরীণ সজ্জা, কম্পিউটার, ইন্টারনেট, পরিবহন এবং প্রশিক্ষণের বিধান সহ কেন্দ্রগুলি স্থাপন এবং পরিচালনা করার জন্য প্রয়োজনীয় বেশ কয়েকটি অর্থনৈতিক কোডের অভাব ছিল। এটি অফিস সরঞ্জাম এবং আসবাবপত্র জন্য খরচ অনুমান ত্রুটি রয়েছে. ফলে প্রকল্পের কার্যক্রম শুরু করা যাচ্ছে না বলেও জানান তিনি। মহিলা ও শিশু বিষয়ক মন্ত্রক প্রকল্পটির প্রথম সংশোধনের প্রস্তাব করেছে, মূলত মহিলা ও শিশু বিষয়ক মন্ত্রকের অধীনে 60টি দিবাযত্ন কেন্দ্র স্থাপনের শিরোনাম। সংশোধিত প্রস্তাবের অধীনে, এটির নামকরণ করা হবে ডে কেয়ার সেন্টার স্থাপন। প্রকল্পের নথি অনুসারে, সংশোধিত পরিকল্পনাটি মূল 60-কেন্দ্র প্রকল্পের কার্যক্রমকে 20টি শিশু যত্ন কেন্দ্র স্থাপনের জন্য সম্প্রতি সমাপ্ত প্রকল্পের সাথে একীভূত করবে এবং 84টি নতুন স্থান যুক্ত করবে। এর ফলে আটটি বিভাগের ৬৪টি জেলায় মোট ডে-কেয়ার সেন্টারের সংখ্যা ১৬৪টি হবে।",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T05:00:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T05:00:00Z",
+                "what": "The government's plan to increase the number of daycare centres across the country from 60 to 164 has made little progress due to errors in the project proposal and missing economic codes that have prevented implementation. Meanwhile, its estimated cost is set to rise by Tk892.05 crore, or 421%. The revised project cost is proposed to increase from Tk211.71 crore to Tk1,103.76 crore. The average cost per daycare centrewill also rise from Tk3.53 crore to Tk6.73 crore, nearly doubling the original estimate. While the number of centres will increase by around 173%, the project cost will surge by 421%, raising the average expenditure per centre by around 91%. Although the project was originally scheduled for implementation from July 2024 to June 2027, a substantial part of its implementation period has elapsed without significant progress. Despite receiving approval in December 2024, the project had recorded cumulative financial progress of just Tk57.59 lakh as of October 2026. Project Director Mamun Sardar said several errors in the Development Project Proposal (DPP) had necessitated multiple revisions, delaying the start of implementation. He said expanding the project's scope and extending its services nationwide were policy decisions. The approved DPP lacked several economic codes required to establish and operate the centres, including provisions for interior decoration, computers, internet, transport and training. It also contained errors in cost estimates for office equipment and furniture. As a result, project activities could not begin, he added. The Ministry of Women and Children Affairs has proposed the first revision of the project, originally titled Establishment of 60 Daycare Centres under the Ministry of Women and Children Affairs. Under the revised proposal,"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "translated"
             }
           ]
         },
@@ -68104,7 +68440,7 @@
     {
       "date": "2026",
       "source": "researched-archive",
-      "updatedAt": "2026-12-17T05:10:08Z",
+      "updatedAt": "2026-12-17T05:20:58Z",
       "title_en": "Yearly Current Affairs — 2026",
       "title_bn": "বার্ষিক কারেন্ট অ্যাফেয়ার্স — ২০২৬",
       "top": [
@@ -81234,6 +81570,42 @@
               "language": "bn",
               "publishedAt": "2026-12-17T04:53:24Z",
               "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191079",
+              "en": "Original Bangla headline: বিএসএফের নিপীড়নের অভিযোগ, সীমান্ত পেরিয়ে দেশে ফিরলেন সাতজন",
+              "bn": "বিএসএফের নিপীড়নের অভিযোগ, সীমান্ত পেরিয়ে দেশে ফিরলেন সাতজন",
+              "d_en": "Original Bengali-source description: খাগড়াছড়ির রামগড় সীমান্ত দিয়ে অবৈধভাবে বাংলাদেশে প্রবেশের অভিযোগে নারী ও শিশুসহ সাতজনকে আটক করেছে বর্ডার গার্ড বাংলাদেশ (বিজিবি)। পরে তাদের পরিচয় ও ঠিকানা যাচাই করে...",
+              "d_bn": "খাগড়াছড়ির রামগড় সীমান্ত দিয়ে অবৈধভাবে বাংলাদেশে প্রবেশের অভিযোগে নারী ও শিশুসহ সাতজনকে আটক করেছে বর্ডার গার্ড বাংলাদেশ (বিজিবি)। পরে তাদের পরিচয় ও ঠিকানা যাচাই করে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T05:19:22Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191077",
+              "en": "Original Bangla headline: ঢাকা-ভাঙ্গা এক্সপ্রেসওয়েতে সড়ক দুর্ঘটনায় নিহত ২",
+              "bn": "ঢাকা-ভাঙ্গা এক্সপ্রেসওয়েতে সড়ক দুর্ঘটনায় নিহত ২",
+              "d_en": "Original Bengali-source description: মাদারীপুরের শিবচরে সূর্যনগর বাজার সংলগ্ন মহাসড়কে দুই পরিবহনের সংঘর্ষের ঘটনা ঘটেছে। এসময় একটি বাসের চালকের সহকারী ও সুপারভাইজার ঘটনাস্থলেই নিহত হন। আহত হয়েছেন আরও ৫ যাত্রী...",
+              "d_bn": "মাদারীপুরের শিবচরে সূর্যনগর বাজার সংলগ্ন মহাসড়কে দুই পরিবহনের সংঘর্ষের ঘটনা ঘটেছে। এসময় একটি বাসের চালকের সহকারী ও সুপারভাইজার ঘটনাস্থলেই নিহত হন। আহত হয়েছেন আরও ৫ যাত্রী...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T05:15:27Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/religion/islam/w1txkp06ss",
+              "en": "Original Bangla headline: মুমিন যেভাবে মুঠোফোন ব্যবহার করেন: ১০ বৈশিষ্ট্য",
+              "bn": "মুমিন যেভাবে মুঠোফোন ব্যবহার করেন: ১০ বৈশিষ্ট্য",
+              "d_en": "Original Bengali-source description: হাতের মুঠোয় থাকা ছোট্ট যন্ত্রটি সবার ক্ষেত্রেই এক—একই পর্দা, একই অ্যাপ, একই ইন্টারনেট জগৎ। কিন্তু এর ব্যবহারে একজন মুমিন ও সাধারণ মানুষের দৃষ্টিভঙ্গি এক হয় না।",
+              "d_bn": "হাতের মুঠোয় থাকা ছোট্ট যন্ত্রটি সবার ক্ষেত্রেই এক—একই পর্দা, একই অ্যাপ, একই ইন্টারনেট জগৎ। কিন্তু এর ব্যবহারে একজন মুমিন ও সাধারণ মানুষের দৃষ্টিভঙ্গি এক হয় না।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T05:04:10Z",
+              "date": "2026-12-17"
             }
           ]
         },
@@ -83634,6 +84006,48 @@
               "language": "bn",
               "publishedAt": "2026-12-17T03:25:43Z",
               "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/international/news/1191078",
+              "en": "Original Bangla headline: বিশ্ববাজারে শক্তিশালী অবস্থানে ডলার, চাপে ইউরো-পাউন্ড",
+              "bn": "বিশ্ববাজারে শক্তিশালী অবস্থানে ডলার, চাপে ইউরো-পাউন্ড",
+              "d_en": "Original Bengali-source description: বিশ্ববাজারে মার্কিন ডলারের দাম ২১ মাসের মধ্যে সর্বোচ্চ অবস্থানের কাছাকাছি রয়েছে। আগামী বছরও যুক্তরাষ্ট্রের কেন্দ্রীয় ব্যাংক ফেডারেল রিজার্ভ সুদের হার বাড়াতে পারে...",
+              "d_bn": "বিশ্ববাজারে মার্কিন ডলারের দাম ২১ মাসের মধ্যে সর্বোচ্চ অবস্থানের কাছাকাছি রয়েছে। আগামী বছরও যুক্তরাষ্ট্রের কেন্দ্রীয় ব্যাংক ফেডারেল রিজার্ভ সুদের হার বাড়াতে পারে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T05:17:38Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1191076",
+              "en": "Original Bangla headline: ৩০ ঘণ্টা বন্ধ থাকবে তিতাস গ্যাসের বিল পরিশোধ",
+              "bn": "৩০ ঘণ্টা বন্ধ থাকবে তিতাস গ্যাসের বিল পরিশোধ",
+              "d_en": "Original Bengali-source description: মিটারে গ্যাস ব্যবহার করা গ্রাহকদের তিতাস গ্যাসের বিল পরিশোধের সব ব্যাংকিং চ্যানেল ও মোবাইল ফাইন্যান্সিয়াল সার্ভিস (এমএফএস) সাময়িকভাবে বন্ধ থাকবে...",
+              "d_bn": "মিটারে গ্যাস ব্যবহার করা গ্রাহকদের তিতাস গ্যাসের বিল পরিশোধের সব ব্যাংকিং চ্যানেল ও মোবাইল ফাইন্যান্সিয়াল সার্ভিস (এমএফএস) সাময়িকভাবে বন্ধ থাকবে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T05:13:44Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/worldbiz/europe/eu-and-india-sign-free-trade-agreement-1635566",
+              "en": "EU and India sign free trade agreement",
+              "bn": "ইইউ এবং ভারত মুক্ত বাণিজ্য চুক্তি স্বাক্ষর করেছে",
+              "d_en": "The European Union and India signed a free trade agreement on Wednesday to liberalise a market of nearly 2 billion people and reduce each partner's dependence on China and a less reliable US. The two sides held on-and-off negotiations for almost 20 years, concluding talks on what some called \"the mother of all deals\" in January, a year after US President Donald Trump's return to office and his subsequent imposition of tariffs on trading partners. The signing comes in the same week that India has concluded talks for pacts with the US and Canada. The flurry of deals signals India's intent to establish free trade with the developed world, as New Delhi makes a new bet on sustaining its rapid economic growth and emerging as a developed economy over the next two decades. The EU and India already trade more than €180 billion ($192.64 billion) worth of goods and services per year. The European Commission, which oversees EU trade policy, said it expected EU exports to India to increase by 54% by 2037. Indian commerce secretary Rajesh Agrawal said he expected ratification to take three to four months, with another month required for implementation, meaning the agreement would be in place by mid-2027. While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000",
+              "d_bn": "ইউরোপীয় ইউনিয়ন এবং ভারত বুধবার একটি মুক্ত বাণিজ্য চুক্তি স্বাক্ষর করেছে যাতে প্রায় 2 বিলিয়ন মানুষের বাজার উদার করা যায় এবং চীন ও কম নির্ভরযোগ্য মার্কিন যুক্তরাষ্ট্রের উপর প্রতিটি অংশীদারের নির্ভরতা হ্রাস করা যায়। দুই পক্ষ প্রায় 20 বছর ধরে অন-অফ আলোচনা চালিয়েছিল, মার্কিন প্রেসিডেন্ট ডোনাল্ড ট্রাম্পের অফিসে প্রত্যাবর্তনের এক বছর পর এবং বাণিজ্য অংশীদারদের উপর তার পরবর্তী শুল্ক আরোপের এক বছর পর জানুয়ারিতে \"সকল চুক্তির মা\" বলে আলোচনার সমাপ্তি ঘটে। স্বাক্ষরটি সেই সপ্তাহে আসে যখন ভারত মার্কিন যুক্তরাষ্ট্র এবং কানাডার সাথে চুক্তির জন্য আলোচনা শেষ করেছে। চুক্তির ঝাঁকুনি উন্নত বিশ্বের সাথে মুক্ত বাণিজ্য প্রতিষ্ঠার ভারতের অভিপ্রায়কে ইঙ্গিত করে, কারণ নয়াদিল্লি তার দ্রুত অর্থনৈতিক প্রবৃদ্ধি বজায় রাখার এবং পরবর্তী দুই দশকে একটি উন্নত অর্থনীতি হিসেবে আবির্ভূত হওয়ার জন্য একটি নতুন বাজি তৈরি করে। ইইউ এবং ভারত ইতিমধ্যে প্রতি বছর €180 বিলিয়ন ($192.64 বিলিয়ন) মূল্যের পণ্য ও পরিষেবা বাণিজ্য করে। ইউরোপীয় কমিশন, যা ইইউ বাণিজ্য নীতির তত্ত্বাবধান করে, বলেছে যে তারা 2037 সালের মধ্যে ভারতে ইইউ রপ্তানি 54% বৃদ্ধি পাবে বলে আশা করছে। ভারতীয় বাণিজ্য সচিব রাজেশ আগরওয়াল বলেছেন যে তিনি অনুমোদনের জন্য তিন থেকে চার মাস সময় লাগবে বলে আশা করছেন, বাস্তবায়নের জন্য আরও এক মাস লাগবে, যার অর্থ চুক্তিটি 2027 সালের মাঝামাঝি হবে। যদিও বেশিরভাগ মন্তব্য পোস্ট করা হবে যদি সেগুলি বিষয়ভিত্তিক হয় এবং আপত্তিজনক না হয়, তবে সংযম সিদ্ধান্তগুলি বিষয়ভিত্তিক হয়৷ প্রকাশিত মন্তব্য পাঠকদের নিজস্ব মতামত এবং বিজনেস স্ট্যান্ডার্ড পাঠকদের কোনো মন্তব্যকে সমর্থন করে না। প্রধান কার্যালয়-৪/এ, ইস্কাটন গার্ডেন, ঢাকা- ১০০০",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T05:00:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T05:00:00Z",
+                "what": "The European Union and India signed a free trade agreement on Wednesday to liberalise a market of nearly 2 billion people and reduce each partner's dependence on China and a less reliable US. The two sides held on-and-off negotiations for almost 20 years, concluding talks on what some called \"the mother of all deals\" in January, a year after US President Donald Trump's return to office and his subsequent imposition of tariffs on trading partners. The signing comes in the same week that India has concluded talks for pacts with the US and Canada. The flurry of deals signals India's intent to establish free trade with the developed world, as New Delhi makes a new bet on sustaining its rapid economic growth and emerging as a developed economy over the next two decades. The EU and India already trade more than €180 billion ($192.64 billion) worth of goods and services per year. The European Commission, which oversees EU trade policy, said it expected EU exports to India to increase by 54% by 2037. Indian commerce secretary Rajesh Agrawal said he expected ratification to take three to four months, with another month required for implementation, meaning the agreement would be in place by mid-2027. While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "translated"
             }
           ]
         },
@@ -88027,6 +88441,42 @@
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "translated"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/worldbiz/asia/philippines-vp-duterte-faces-make-or-break-ruling-impeachment-trial-1635561",
+              "en": "Philippines VP Duterte faces make-or-break ruling in impeachment trial",
+              "bn": "ফিলিপাইনের ভিপি দুতার্তে অভিশংসনের বিচারে মেক-অর-ব্রেক রুলের মুখোমুখি হয়েছেন",
+              "d_en": "The Philippine Senate is set to deliver a verdict on Thursday in the impeachment trial of Vice-President Sara Duterte, in the final act of a politically charged, 23-week spectacle that could derail her bid to become the country's next leader. Much is riding on the verdict, which could reshape the Philippine political landscape, with Duterte currently the leading contender to succeed President Ferdinand Marcos Jr in 2028, but facing the prospect of being removed from her post and barred from running for future public office. The daughter of former President Rodrigo Duterte is accused of accumulating unexplained wealth as vice-president, based on what prosecutors say are clear discrepancies in her financial records and asset declarations. She denies wrongdoing. The trial, which the vice-president has described as \"political persecution\", is the biggest escalation in a bitter feud between Duterte and Marcos, whose powerful families joined forces to sweep the 2022 election, before seeing their alliance collapse just over a year later. The opening of the trial in July followed weeks of political drama in the Philippines, including a heated battle for the upper house leadership and a shooting incident at the Senate after the reappearance from hiding of a lawmaker and Duterte loyalist wanted by the International Criminal Court. The Philippines has been gripped by the impeachment trial, with the stakes also high for the senators who will deliver their judgement, which could test their own political allegiances ahead of the 2028 election. Marcos is limited to a single term in office and cannot run against Duterte. Like most incumbents, he is expected to back a successor who can protect his legacy and insulate him from political vendettas when he leaves office. In her 4 December testimony, Duterte, 48, said her impeachment was the work of rivals who were \"trying to eliminate me as a candidate for the 2028 election\". The trial underlines the dramatic reversal of fortunes for the influential Duterte family, which dominated politics for much of the past decade. The proceedings in Manila are taking place at the same time as the trial of her 81-year-old father at the ICC in The Hague, where he is charged with three counts of crimes against humanity over a bloody drugs crackdown that killed thousands of people. He has pleaded not guilty. The voting process is expected to begin at 1pm (0500 GMT), with the Senate first determining the number of senator-judges on which to base the two-thirds majority required for conviction. Four senators have so far been missing from proceedings because of pending legal cases, and the court ruled in September that the threshold for conviction should be adjusted to account for their absence.",
+              "d_bn": "ফিলিপাইনের সিনেট বৃহস্পতিবার ভাইস-প্রেসিডেন্ট সারা দুতের্তের অভিশংসনের বিচারে একটি রায় দিতে প্রস্তুত, রাজনৈতিকভাবে অভিযুক্ত, 23-সপ্তাহের দর্শনের চূড়ান্ত কাজ যা দেশের পরবর্তী নেতা হওয়ার জন্য তার বিড লাইনচ্যুত করতে পারে। অনেক কিছুই এই রায়ের উপর নির্ভর করছে, যা ফিলিপাইনের রাজনৈতিক ল্যান্ডস্কেপকে নতুন আকার দিতে পারে, দুতার্তে বর্তমানে 2028 সালে রাষ্ট্রপতি ফার্দিনান্দ মার্কোস জুনিয়রের স্থলাভিষিক্ত হওয়ার জন্য প্রধান প্রতিযোগী, কিন্তু তার পদ থেকে অপসারিত হওয়ার সম্ভাবনার মুখোমুখি এবং ভবিষ্যতের পাবলিক অফিসে প্রতিদ্বন্দ্বিতা করা থেকে বাধা দেওয়া হচ্ছে। প্রাক্তন রাষ্ট্রপতি রদ্রিগো দুতের্তের কন্যার বিরুদ্ধে ভাইস-প্রেসিডেন্ট হিসাবে অব্যক্ত সম্পদ সঞ্চয় করার অভিযোগ রয়েছে, তার উপর ভিত্তি করে প্রসিকিউটররা তার আর্থিক রেকর্ড এবং সম্পদ ঘোষণায় স্পষ্ট অসঙ্গতি রয়েছে। সে অন্যায়কে অস্বীকার করে। এই বিচার, যা ভাইস-প্রেসিডেন্ট \"রাজনৈতিক নিপীড়ন\" হিসাবে বর্ণনা করেছেন, দুতের্তে এবং মার্কোসের মধ্যে একটি তিক্ত দ্বন্দ্বের সবচেয়ে বড় বৃদ্ধি, যাদের শক্তিশালী পরিবার 2022 সালের নির্বাচনে ঝাঁপিয়ে পড়ার জন্য বাহিনীতে যোগ দিয়েছিল, ঠিক এক বছর পরে তাদের জোটের পতন দেখার আগে। জুলাই মাসে বিচারের সূচনা ফিলিপাইনে কয়েক সপ্তাহের রাজনৈতিক নাটকের অনুসরণ করে, যার মধ্যে উচ্চ কক্ষের নেতৃত্বের জন্য একটি উত্তপ্ত যুদ্ধ এবং আন্তর্জাতিক অপরাধ আদালতের দ্বারা কাঙ্ক্ষিত একজন আইন প্রণেতা এবং দুতের্তে অনুগতের আত্মগোপন থেকে পুনরায় আবির্ভূত হওয়ার পরে সেনেটে একটি গুলির ঘটনা সহ। ফিলিপাইন ইমপিচমেন্ট ট্রায়াল দ্বারা আঁকড়ে ধরেছে, সেনেটরদের জন্যও বাজি রয়েছে যারা তাদের রায় দেবেন, যা 2028 সালের নির্বাচনের আগে তাদের নিজস্ব রাজনৈতিক আনুগত্য পরীক্ষা করতে পারে। মার্কোস অফিসে একক মেয়াদে সীমাবদ্ধ এবং দুতের্তের বিরুদ্ধে লড়াই করতে পারবেন না। বেশিরভাগ পদাধিকারীর মতো, তিনি এমন একজন উত্তরাধিকারীকে সমর্থন করবেন বলে আশা করা হচ্ছে যিনি তার উত্তরাধিকারকে রক্ষা করতে পারেন এবং যখন তিনি অফিস ত্যাগ করেন তখন তাকে রাজনৈতিক প্রতিহিংসা থেকে বিরত রাখতে পারেন। ৪ ডিসেম্বর তার সাক্ষ্যদানে, ৪৮ বছর বয়সী দুতার্তে বলেছিলেন যে তার অভিশংসন প্রতিদ্বন্দ্বীদের কাজ যারা \"আমাকে 2028 সালের নির্বাচনে প্রার্থী হিসাবে বাদ দেওয়ার চেষ্টা করছিল\"। বিচারটি প্রভাবশালী দুতের্তে পরিবারের ভাগ্যের নাটকীয় উল্টে যাওয়ার কথা তুলে ধরে, যেটি গত এক দশকের বেশির ভাগ সময় ধরে রাজনীতিতে আধিপত্য বিস্তার করেছিল। ম্যানিলায় কার্যক্রম একই সময়ে দ্য হেগের আইসিসিতে তার 81 বছর বয়সী বাবার বিচারের সময় হচ্ছে, যেখানে হাজার হাজার মানুষকে হত্যাকারী রক্তাক্ত মাদক ক্র্যাকডাউনের জন্য মানবতার বিরুদ্ধে তিনটি অপরাধের অভিযোগে অভিযুক্ত করা হয়েছে। তিনি দোষী নয় বলে স্বীকার করেছেন। ভোটের প্রক্রিয়াটি দুপুর 1 টায় (0500 GMT) শুরু হবে বলে আশা করা হচ্ছে, সিনেট প্রথমে সিনেটর-বিচারকের সংখ্যা নির্ধারণ করবে যার ভিত্তিতে দোষী সাব্যস্ত হওয়ার জন্য প্রয়োজনীয় দুই-তৃতীয়াংশ সংখ্যাগরিষ্ঠতা থাকবে। বিচারাধীন আইনী মামলার কারণে চারজন সিনেটর এখনও পর্যন্ত কার্যধারা থেকে নিখোঁজ রয়েছেন এবং আদালত সেপ্টেম্বরে রায় দিয়েছিল যে তাদের অনুপস্থিতির জন্য দোষী সাব্যস্ত হওয়ার থ্রেশহোল্ডকে সামঞ্জস্য করা উচিত।",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T05:00:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T05:00:00Z",
+                "what": "The Philippine Senate is set to deliver a verdict on Thursday in the impeachment trial of Vice-President Sara Duterte, in the final act of a politically charged, 23-week spectacle that could derail her bid to become the country's next leader. Much is riding on the verdict, which could reshape the Philippine political landscape, with Duterte currently the leading contender to succeed President Ferdinand Marcos Jr in 2028, but facing the prospect of being removed from her post and barred from running for future public office. The daughter of former President Rodrigo Duterte is accused of accumulating unexplained wealth as vice-president, based on what prosecutors say are clear discrepancies in her financial records and asset declarations. She denies wrongdoing. The trial, which the vice-president has described as \"political persecution\", is the biggest escalation in a bitter feud between Duterte and Marcos, whose powerful families joined forces to sweep the 2022 election, before seeing their alliance collapse just over a year later. The opening of the trial in July followed weeks of political drama in the Philippines, including a heated battle for the upper house leadership and a shooting incident at the Senate after the reappearance from hiding of a lawmaker and Duterte loyalist wanted by the International Criminal Court. The Philippines has been gripped by the impeachment trial, with the stakes also high for the senators who will deliver their judgement, which could test their own political allegiances ahead of the 2028 election. Marcos is limited to a single term in office and cannot run against Duterte. Like most incumbents, he is expected to back a successor who can protect his legacy and insulate him from political vendettas when he leaves office. In her 4 December "
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "translated"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/splash/filmmaker-zvyagintsev-adapting-french-classic-russian-war-1635571",
+              "en": "Filmmaker Zvyagintsev, on adapting a French classic for a Russian war",
+              "bn": "রাশিয়ান যুদ্ধের জন্য একটি ফরাসি ক্লাসিককে অভিযোজিত করার বিষয়ে চলচ্চিত্র নির্মাতা জাভ্যাগিনসেভ",
+              "d_en": "With \"Minotaur\" -- the French film vying for an Oscar in the international category -- Russian director Andrey Zvyagintsev learned that every cloud has a silver lining. Following the success of his 2017 thriller \"Loveless,\" the filmmaker now living in exile in France began exploring French classics in search of inspiration for his next project. He found it in Claude Chabrol's 1969 psychological drama, \"La femme infidele\" (\"The Unfaithful Wife\"). But legal hurdles forced him to wait four years before he could film an adaptation. \"Looking back, I'm actually happy that at the time in 2018, we were not able to acquire those rights because the film would have been completely different,\" Zvyagintsev told AFP. \"Part of the film is intimate and very personal... and the other part is more social, it's in a larger context. \"The political body of the film just stems from what happened in 2022 to all of us.\" Much like Chabrol's original, \"Minotaur\" follows a businessman who suspects his wife -- a woman whose days are ostensibly spent between the hair salon and social engagements -- of infidelity. The backdrop for this adaptation, which is set in a fictional Russian city, is Russia's full-scale invasion of Ukraine, which began in February 2022. The film explores themes such as institutional corruption and social inequality, framed within the story of a marital crisis. These elements came to Zvyagintsev following the military mobilization ordered by Moscow, when a friend revealed how the Russian business elite had struck backroom deals with the political establishment: they would provide workers for the trenches in exchange for protection for their own business interests. \"It's a completely true, real story,\" the filmmaker said.",
+              "d_bn": "\"মিনোটাউর\" এর সাথে - ফরাসি চলচ্চিত্রটি আন্তর্জাতিক বিভাগে অস্কারের জন্য প্রতিদ্বন্দ্বিতা করছে - রাশিয়ান পরিচালক আন্দ্রে জাভ্যাগিনসেভ শিখেছেন যে প্রতিটি মেঘের একটি রূপালী আস্তরণ রয়েছে৷ তার 2017 সালের থ্রিলার \"লাভলেস\" এর সাফল্যের পরে, চলচ্চিত্র নির্মাতা এখন ফ্রান্সে নির্বাসিত জীবনযাপন করছেন তার পরবর্তী প্রকল্পের জন্য অনুপ্রেরণার সন্ধানে ফরাসি ক্লাসিকগুলি অন্বেষণ করতে শুরু করেছেন৷ তিনি ক্লদ চ্যাব্রোলের 1969 সালের মনস্তাত্ত্বিক নাটক \"লা ফেমে ইনফিডেল\" (\"দ্য অবিশ্বস্ত স্ত্রী\") এ এটি খুঁজে পান। কিন্তু আইনি বাধা তাকে চার বছর অপেক্ষা করতে বাধ্য করেছিল তার অভিযোজন ফিল্ম করার আগে। \"পেছন ফিরে তাকালে, আমি আসলেই খুশি যে 2018 সালে, আমরা সেই অধিকারগুলি অর্জন করতে পারিনি কারণ ছবিটি সম্পূর্ণ আলাদা হত,\" Zvyagintsev এএফপিকে বলেছেন। \"ফিল্মটির অংশটি অন্তরঙ্গ এবং অত্যন্ত ব্যক্তিগত... এবং অন্য অংশটি আরও সামাজিক, এটি একটি বৃহত্তর প্রেক্ষাপটে।\" চলচ্চিত্রের রাজনৈতিক অঙ্গটি 2022 সালে আমাদের সকলের কাছে যা ঘটেছিল তা থেকে উদ্ভূত হয়েছে।\" অনেকটা চ্যাবরলের মূলের মতো, \"মিনোটর\" একজন ব্যবসায়ীকে অনুসরণ করে যে তার স্ত্রীকে সন্দেহ করে -- একজন মহিলা যার দিনগুলি স্পষ্টতই সামাজিকতার জন্য এই চুলচেরা এবং সামাজিকতার পিছনে ব্যস্ত সময় কাটায়। অভিযোজন, যা একটি কাল্পনিক রাশিয়ান শহরে সেট করা হয়েছে, রাশিয়ার ইউক্রেনে পূর্ণ মাত্রার আগ্রাসন, যা 2022 সালের ফেব্রুয়ারিতে শুরু হয়েছিল। ফিল্মটি প্রাতিষ্ঠানিক দুর্নীতি এবং সামাজিক বৈষম্যের মতো বিষয়গুলিকে অন্বেষণ করে, যা একটি বৈবাহিক সংকটের গল্পের মধ্যে তৈরি করা হয়েছিল, এই উপাদানগুলি জ্যাগিনসেভের কাছে এসেছিল যখন মস্কোর সাথে একটি রাজনৈতিক বন্ধুর ব্যবসায়িক চুক্তির আদেশ দেওয়া হয়েছিল। প্রতিষ্ঠা: তারা তাদের নিজস্ব ব্যবসায়িক স্বার্থ রক্ষার বিনিময়ে পরিখার জন্য শ্রমিক প্রদান করবে \"এটি একটি সম্পূর্ণ সত্য, বাস্তব গল্প,\" চলচ্চিত্র নির্মাতা বলেছেন।",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T04:55:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T04:55:00Z",
+                "what": "With \"Minotaur\" -- the French film vying for an Oscar in the international category -- Russian director Andrey Zvyagintsev learned that every cloud has a silver lining. Following the success of his 2017 thriller \"Loveless,\" the filmmaker now living in exile in France began exploring French classics in search of inspiration for his next project. He found it in Claude Chabrol's 1969 psychological drama, \"La femme infidele\" (\"The Unfaithful Wife\"). But legal hurdles forced him to wait four years before he could film an adaptation. \"Looking back, I'm actually happy that at the time in 2018, we were not able to acquire those rights because the film would have been completely different,\" Zvyagintsev told AFP. \"Part of the film is intimate and very personal... and the other part is more social, it's in a larger context. \"The political body of the film just stems from what happened in 2022 to all of us.\" Much like Chabrol's original, \"Minotaur\" follows a businessman who suspects his wife -- a woman whose days are ostensibly spent between the hair salon and social engagements -- of infidelity. The backdrop for this adaptation, which is set in a fictional Russian city, is Russia's full-scale invasion of Ukraine, which began in February 2022. The film explores themes such as institutional corruption and social inequality, framed within the story of a marital crisis. These elements came to Zvyagintsev following the military mobilization ordered by Moscow, when a friend revealed how the Russian business elite had struck backroom deals with the political establishment: they would provide workers for the trenches in exchange for protection for their own business interests. \"It's a completely true, real story,\" the filmmaker said."
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "translated"
             }
           ]
         },
@@ -88523,6 +88973,24 @@
               "det": {
                 "upd": "2026-12-17T04:30:00Z",
                 "what": "In the wake of US concerns about chipmaker Nvidia and new restrictions on China's access to AI chips that followed, Chinese companies have been seeking avenues – legal or illegal – to obtain the computing power they need for their AI models. Tencent and Alibaba have both looked into using US data centres, which can still legally rent the Chinese tech companies cutting-edge computing power through remote access, according to two people familiar with the matter. A US rule published last month limits how much computing power overseas data centres can provide Chinese customers without US approval. \"Chinese companies have been saying, 'We can't do it in Southeast Asia, so let's move to Northern Virginia,'\" said a third person familiar with the matter. Tencent and Alibaba did not immediately respond to requests for comment. US data centres may be only a short-term solution, however, as policymakers push to close that loophole in the not-too-distant future. US Representative John Moolenaar, the Michigan Republican who is chair of the House Select Committee on China, sent a letter to Commerce Secretary Howard Lutnick this week, saying Congress is working to pass legislation to rein in Chinese remote access to US-based data centres, among others, and that he was ready to work with Lutnick to enact it. The Commerce Department did not immediately respond to a request for comment. Companies have also developed chip-smuggling routes through Europe and South Korea, three other people familiar with the matter said, as the US began requiring licences for shipments of advanced chips to several Southeast Asian countries over concerns that chips sent there would be diverted to China. The new routes include Poland and countries in Eastern Europe, two of the people said. A spokesperson for "
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "translated"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/interviews/better-life-farming-aims-build-resilient-agricultural-ecosystem-bayer-cropscience-1635506",
+              "en": "Better Life Farming aims to build a resilient agricultural ecosystem: Bayer CropScience",
+              "bn": "বেটার লাইফ ফার্মিংয়ের লক্ষ্য একটি স্থিতিস্থাপক কৃষি ইকোসিস্টেম তৈরি করা: বেয়ার ক্রপসায়েন্স",
+              "d_en": "Bayer CropScience Limited Bangladesh is a joint venture between Germany's Bayer AG and the Bangladesh Chemical Industries Corporation (BCIC). Present since 1972 through legacy companies, Bayer works in crop protection, hybrid seeds and farm advisory services. In an interview with The Business Standard recently, Managing Director Zahidul Islam spoke about farming challenges, agricultural innovation and the company's Better Life Farming initiative. The interview was conducted by TBS Senior Correspondent Abbas Uddin Noyon. What are the key challenges facing Bangladeshi farmers? Farmers face a far more complex environment: climate variability, pest pressure and limited access to quality inputs, modern knowledge and reliable markets. However, Bangladesh's opportunities far outweigh its challenges, and with government and local cooperation, we are confident of overcoming them. Beyond products or technologies, farmers need technical knowledge, financial inclusion, market linkages and trusted advice. This drives our Better Life Farming (BLF) work. What is Better Life Farming, and how does it work? Bayer launched BLF in 2020 with local partners and the International Finance Corporation (IFC), a global alliance partner. It helps smallholders move from subsistence farming to sustainable, profitable agribusiness, improving incomes and living standards through higher yields and efficiency. Our roughly 2,000 centres offer crop protection solutions, high-yield hybrid seeds and knowledge through training, demonstrations and agronomists' guidance. How do these centres reach underserved farming communities? BLF follows a community-led, partnership-driven, last-mile model. Local agricultural entrepreneurs, farmers or agriculture graduates generally own and operate the centres. Each typically serves 300–400 farmers across five to six nearby villages, sparing them long journeys. Centres combine Bayer's seed, crop protection and agronomy expertise with partners' crop nutrition, micro-irrigation, financing, digital and market-linkage capabilities. How do agricultural entrepreneurs support farmers? Agricultural entrepreneurs and consultants are central, with Bayer-trained consultants providing frontline support to those running the centres. Through partners and local suppliers, they offer seeds, crop protection products, fertilisers and precision or drip irrigation equipment.",
+              "d_bn": "বেয়ার ক্রপসায়েন্স লিমিটেড বাংলাদেশ জার্মানির বেয়ার এজি এবং বাংলাদেশ কেমিক্যাল ইন্ডাস্ট্রিজ কর্পোরেশন (বিসিআইসি) এর মধ্যে একটি যৌথ উদ্যোগ। উত্তরাধিকার সংস্থাগুলির মাধ্যমে 1972 সাল থেকে বর্তমান, বায়ার শস্য সুরক্ষা, হাইব্রিড বীজ এবং খামার উপদেষ্টা পরিষেবাগুলিতে কাজ করে। সম্প্রতি দ্য বিজনেস স্ট্যান্ডার্ডের সাথে এক সাক্ষাৎকারে ব্যবস্থাপনা পরিচালক জাহিদুল ইসলাম কৃষি চ্যালেঞ্জ, কৃষি উদ্ভাবন এবং কোম্পানির বেটার লাইফ ফার্মিং উদ্যোগ সম্পর্কে কথা বলেছেন। সাক্ষাৎকারটি নিয়েছেন টিবিএসের সিনিয়র করেসপন্ডেন্ট আব্বাস উদ্দিন নয়ন। বাংলাদেশী কৃষকদের মুখ্য চ্যালেঞ্জগুলো কি কি? কৃষকরা অনেক বেশি জটিল পরিবেশের মুখোমুখি: জলবায়ু পরিবর্তনশীলতা, কীটপতঙ্গের চাপ এবং মানসম্পন্ন ইনপুটগুলিতে সীমিত অ্যাক্সেস, আধুনিক জ্ঞান এবং নির্ভরযোগ্য বাজার। যাইহোক, বাংলাদেশের সুযোগগুলি তার চ্যালেঞ্জগুলির চেয়ে অনেক বেশি, এবং সরকার এবং স্থানীয় সহযোগিতায়, আমরা সেগুলি কাটিয়ে উঠতে আত্মবিশ্বাসী। পণ্য বা প্রযুক্তির বাইরে, কৃষকদের প্রযুক্তিগত জ্ঞান, আর্থিক অন্তর্ভুক্তি, বাজার সংযোগ এবং বিশ্বস্ত পরামর্শ প্রয়োজন। এটি আমাদের বেটার লাইফ ফার্মিং (BLF) কাজকে চালিত করে। বেটার লাইফ ফার্মিং কি এবং এটা কিভাবে কাজ করে? Bayer 2020 সালে স্থানীয় অংশীদার এবং আন্তর্জাতিক ফিনান্স কর্পোরেশন (IFC), একটি গ্লোবাল অ্যালায়েন্স পার্টনারের সাথে BLF চালু করেছে। এটি ক্ষুদ্র ধারকদের জীবিকা চাষ থেকে টেকসই, লাভজনক কৃষি ব্যবসায়, উচ্চ ফলন এবং দক্ষতার মাধ্যমে আয় এবং জীবনযাত্রার মান উন্নত করতে সহায়তা করে। আমাদের মোটামুটি 2,000 কেন্দ্র শস্য সুরক্ষা সমাধান, উচ্চ-ফলনশীল হাইব্রিড বীজ এবং প্রশিক্ষণ, প্রদর্শন এবং কৃষিবিদদের নির্দেশনার মাধ্যমে জ্ঞান সরবরাহ করে। এই কেন্দ্রগুলি কীভাবে অনুন্নত চাষি সম্প্রদায়ের কাছে পৌঁছায়? BLF একটি সম্প্রদায়-নেতৃত্বাধীন, অংশীদারিত্ব-চালিত, শেষ-মাইল মডেল অনুসরণ করে। স্থানীয় কৃষি উদ্যোক্তা, কৃষক বা কৃষি গ্র্যাজুয়েটরা সাধারণত কেন্দ্রগুলির মালিক এবং পরিচালনা করেন। প্রত্যেকে সাধারণত পাঁচ থেকে ছয়টি গ্রাম জুড়ে 300-400 জন কৃষককে সেবা দেয়, তাদের দীর্ঘ যাত্রা বাঁচায়। কেন্দ্রগুলি অংশীদারদের ফসলের পুষ্টি, মাইক্রো-সেচ, অর্থায়ন, ডিজিটাল এবং বাজার-সংযোগ ক্ষমতার সাথে বায়ারের বীজ, শস্য সুরক্ষা এবং কৃষিবিদ্যার দক্ষতাকে একত্রিত করে। কৃষি উদ্যোক্তারা কীভাবে কৃষকদের সহায়তা করেন? কৃষি উদ্যোক্তা এবং পরামর্শদাতারা কেন্দ্রীয়, বায়ার-প্রশিক্ষিত পরামর্শদাতারা যারা কেন্দ্রগুলি পরিচালনা করছেন তাদের ফ্রন্টলাইন সহায়তা প্রদান করে। অংশীদার এবং স্থানীয় সরবরাহকারীদের মাধ্যমে, তারা বীজ, ফসল সুরক্ষা পণ্য, সার এবং নির্ভুলতা বা ড্রিপ সেচ সরঞ্জাম সরবরাহ করে।",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T05:00:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T05:00:00Z",
+                "what": "Bayer CropScience Limited Bangladesh is a joint venture between Germany's Bayer AG and the Bangladesh Chemical Industries Corporation (BCIC). Present since 1972 through legacy companies, Bayer works in crop protection, hybrid seeds and farm advisory services. In an interview with The Business Standard recently, Managing Director Zahidul Islam spoke about farming challenges, agricultural innovation and the company's Better Life Farming initiative. The interview was conducted by TBS Senior Correspondent Abbas Uddin Noyon. What are the key challenges facing Bangladeshi farmers? Farmers face a far more complex environment: climate variability, pest pressure and limited access to quality inputs, modern knowledge and reliable markets. However, Bangladesh's opportunities far outweigh its challenges, and with government and local cooperation, we are confident of overcoming them. Beyond products or technologies, farmers need technical knowledge, financial inclusion, market linkages and trusted advice. This drives our Better Life Farming (BLF) work. What is Better Life Farming, and how does it work? Bayer launched BLF in 2020 with local partners and the International Finance Corporation (IFC), a global alliance partner. It helps smallholders move from subsistence farming to sustainable, profitable agribusiness, improving incomes and living standards through higher yields and efficiency. Our roughly 2,000 centres offer crop protection solutions, high-yield hybrid seeds and knowledge through training, demonstrations and agronomists' guidance. How do these centres reach underserved farming communities? BLF follows a community-led, partnership-driven, last-mile model. Local agricultural entrepreneurs, farmers or agriculture graduates generally own and operate the centres. Each typica"
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "translated"
@@ -93351,6 +93819,42 @@
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "source-language-only"
+            },
+            {
+              "src": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+              "en": "Trump vetoes Epstein files bill minutes before deadline",
+              "bn": "সময়সীমার কয়েক মিনিট আগে এপস্টেইনের বিল ফাইলে ভেটো দিয়েছেন ট্রাম্প",
+              "d_en": "The bipartisan legislation was spearheaded by Democrat Rho Khanna (left) and Republican Thomas Massie (right). Donald Trump has vetoed a bill that would have forced his administration to release more files connected to the late convicted sex offender Jeffrey Epstein. No reason for the veto, announced just 20 minutes before the bill was set to become law, was immediately given. Passed earlier in December, the Epstein Files Transparency Act II allows victims, members of Congress and state prosecutors to sue the justice department over documents they believe have been unlawfully withheld or redacted. More than three million documents linked to Epstein were released after a similar bill became law last year. Some victims, however, accused the government of not complying and withholding millions of files. The latest Epstein bill was set to become law at 00:01 local time (05:01 GMT) on 17 December if Trump had not exercised his veto power. Congress can still override the veto, which had overwhelming bipartisan support. Ahead of the deadline, the US president had given little indication on whether he would sign or not, although earlier in December he described it as a \"lot of time wasted\" and that \"Congress has better things to do\". The justice department has repeatedly said that any Epstein-related documents that have been withheld were due to concerns over exposing victims' identities and violating attorney-client privilege. The second bill was spearheaded by California Democratic Representative Ro Khanna and outgoing Kentucky Republican Thomas Massie, a vocal critic of Trump's. On Tuesday, Massie wrote on X that he believed Trump was in \"checkmate\" and that he had little option but to let it become law. Khanna, for his part, questioned why Trump had not signed the legislation despite massive support on Capitol Hill.",
+              "d_bn": "দ্বিদলীয় আইনের নেতৃত্বে ছিলেন ডেমোক্র্যাট রো খান্না (বাম) এবং রিপাবলিকান থমাস ম্যাসি (ডানে)। ডোনাল্ড ট্রাম্প একটি বিল ভেটো দিয়েছেন যা তার প্রশাসনকে প্রয়াত দোষী সাব্যস্ত যৌন অপরাধী জেফরি এপস্টাইনের সাথে যুক্ত আরও ফাইল প্রকাশ করতে বাধ্য করবে। বিলটি আইনে পরিণত হওয়ার মাত্র 20 মিনিট আগে ঘোষণা করা ভেটোর কোনও কারণ অবিলম্বে দেওয়া হয়নি। ডিসেম্বরের শুরুতে পাস করা, এপস্টাইন ফাইল ট্রান্সপারেন্সি অ্যাক্ট II ভুক্তভোগীদের, কংগ্রেসের সদস্যদের এবং রাষ্ট্রীয় প্রসিকিউটরদের এমন নথিগুলির জন্য বিচার বিভাগের বিরুদ্ধে মামলা করার অনুমতি দেয় যা তারা বিশ্বাস করে যে অবৈধভাবে আটকানো বা সংশোধন করা হয়েছে। গত বছর একই ধরনের বিল আইন হওয়ার পর এপস্টাইনের সাথে যুক্ত ত্রিশ লাখেরও বেশি নথি প্রকাশ করা হয়েছিল। কিছু ভুক্তভোগী অবশ্য সরকারকে লক্ষাধিক ফাইল মেনে না নেওয়া এবং আটকে রাখার অভিযোগ করেছেন। সর্বশেষ এপস্টাইন বিলটি 17 ডিসেম্বর স্থানীয় সময় 00:01 (05:01 GMT) এ আইনে পরিণত হওয়ার জন্য সেট করা হয়েছিল যদি ট্রাম্প তার ভেটো ক্ষমতা প্রয়োগ না করতেন। কংগ্রেস এখনও ভেটোকে অগ্রাহ্য করতে পারে, যার অপ্রতিরোধ্য দ্বিদলীয় সমর্থন ছিল। সময়সীমার আগে, মার্কিন প্রেসিডেন্ট তিনি স্বাক্ষর করবেন কি করবেন না সে বিষয়ে সামান্য ইঙ্গিত দিয়েছিলেন, যদিও ডিসেম্বরের শুরুতে তিনি এটিকে \"অনেক সময় নষ্ট\" এবং \"কংগ্রেসের আরও ভালো কিছু করার আছে\" বলে বর্ণনা করেছিলেন। বিচার বিভাগ বারবার বলেছে যে এপস্টাইন-সম্পর্কিত যে কোনও নথি আটকে রাখা হয়েছে তা ভিকটিমদের পরিচয় প্রকাশ এবং অ্যাটর্নি-ক্লায়েন্টের বিশেষাধিকার লঙ্ঘনের উদ্বেগের কারণে। দ্বিতীয় বিলটির নেতৃত্বে ছিলেন ক্যালিফোর্নিয়ার ডেমোক্রেটিক প্রতিনিধি রো খান্না এবং বিদায়ী কেনটাকি রিপাবলিকান টমাস ম্যাসি, ট্রাম্পের একজন সোচ্চার সমালোচক। মঙ্গলবার, ম্যাসি এক্স-এ লিখেছিলেন যে তিনি বিশ্বাস করেন যে ট্রাম্প \"চেকমেটে\" ছিলেন এবং এটিকে আইনে পরিণত করা ছাড়া তার কাছে খুব কম বিকল্প ছিল। খান্না, তার পক্ষের জন্য, প্রশ্ন করেছিলেন কেন ট্রাম্প ক্যাপিটল হিলে ব্যাপক সমর্থন সত্ত্বেও আইনটিতে স্বাক্ষর করেননি।",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T05:07:15Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T05:07:15Z",
+                "what": "The bipartisan legislation was spearheaded by Democrat Rho Khanna (left) and Republican Thomas Massie (right). Donald Trump has vetoed a bill that would have forced his administration to release more files connected to the late convicted sex offender Jeffrey Epstein. No reason for the veto, announced just 20 minutes before the bill was set to become law, was immediately given. Passed earlier in December, the Epstein Files Transparency Act II allows victims, members of Congress and state prosecutors to sue the justice department over documents they believe have been unlawfully withheld or redacted. More than three million documents linked to Epstein were released after a similar bill became law last year. Some victims, however, accused the government of not complying and withholding millions of files. The latest Epstein bill was set to become law at 00:01 local time (05:01 GMT) on 17 December if Trump had not exercised his veto power. Congress can still override the veto, which had overwhelming bipartisan support. Ahead of the deadline, the US president had given little indication on whether he would sign or not, although earlier in December he described it as a \"lot of time wasted\" and that \"Congress has better things to do\". The justice department has repeatedly said that any Epstein-related documents that have been withheld were due to concerns over exposing victims' identities and violating attorney-client privilege. The second bill was spearheaded by California Democratic Representative Ro Khanna and outgoing Kentucky Republican Thomas Massie, a vocal critic of Trump's. On Tuesday, Massie wrote on X that he believed Trump was in \"checkmate\" and that he had little option but to let it become law. Khanna, for his part, questioned why Trump had not signed the legislati"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "translated"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/dpp-flaws-stall-daycare-project-costs-surge-421-1635511",
+              "en": "DPP flaws stall daycare project as costs surge 421%",
+              "bn": "DPP ত্রুটিগুলি 421% খরচ বেড়ে যাওয়ায় ডে কেয়ার প্রকল্প স্থগিত করেছে",
+              "d_en": "The government's plan to increase the number of daycare centres across the country from 60 to 164 has made little progress due to errors in the project proposal and missing economic codes that have prevented implementation. Meanwhile, its estimated cost is set to rise by Tk892.05 crore, or 421%. The revised project cost is proposed to increase from Tk211.71 crore to Tk1,103.76 crore. The average cost per daycare centrewill also rise from Tk3.53 crore to Tk6.73 crore, nearly doubling the original estimate. While the number of centres will increase by around 173%, the project cost will surge by 421%, raising the average expenditure per centre by around 91%. Although the project was originally scheduled for implementation from July 2024 to June 2027, a substantial part of its implementation period has elapsed without significant progress. Despite receiving approval in December 2024, the project had recorded cumulative financial progress of just Tk57.59 lakh as of October 2026. Project Director Mamun Sardar said several errors in the Development Project Proposal (DPP) had necessitated multiple revisions, delaying the start of implementation. He said expanding the project's scope and extending its services nationwide were policy decisions. The approved DPP lacked several economic codes required to establish and operate the centres, including provisions for interior decoration, computers, internet, transport and training. It also contained errors in cost estimates for office equipment and furniture. As a result, project activities could not begin, he added. The Ministry of Women and Children Affairs has proposed the first revision of the project, originally titled Establishment of 60 Daycare Centres under the Ministry of Women and Children Affairs. Under the revised proposal, it will be renamed Establishment of Daycare Centres. According to project documents, the revised plan will integrate the activities of the original 60-centre project with those of a recently completed project to establish 20 childcare centres, while adding 84 new locations. This will bring the total number of daycare centres to 164 across 64 districts in all eight divisions.",
+              "d_bn": "সারা দেশে ডে-কেয়ার সেন্টারের সংখ্যা 60 থেকে 164-এ উন্নীত করার সরকারের পরিকল্পনা প্রকল্প প্রস্তাবে ত্রুটি এবং অনুপস্থিত অর্থনৈতিক কোডের কারণে যা বাস্তবায়ন বাধাগ্রস্ত হয়েছে তাতে সামান্য অগ্রগতি হয়েছে। এদিকে, এর আনুমানিক ব্যয় 892.05 কোটি টাকা বা 421% বৃদ্ধি পাবে। সংশোধিত প্রকল্প ব্যয় 211.71 কোটি টাকা থেকে বাড়িয়ে 1,103.76 কোটি টাকা করার প্রস্তাব করা হয়েছে। ডে-কেয়ার সেন্টারে গড় খরচও ৩.৫৩ কোটি টাকা থেকে বেড়ে দাঁড়াবে ৬.৭৩ কোটি টাকা, যা মূল অনুমানের প্রায় দ্বিগুণ। কেন্দ্রের সংখ্যা প্রায় 173% বৃদ্ধি পাবে, প্রকল্প ব্যয় 421% বৃদ্ধি পাবে, যা কেন্দ্র প্রতি গড় ব্যয় প্রায় 91% বৃদ্ধি পাবে। যদিও প্রকল্পটি মূলত জুলাই 2024 থেকে জুন 2027 পর্যন্ত বাস্তবায়নের জন্য নির্ধারিত ছিল, তবে এর বাস্তবায়ন সময়ের একটি উল্লেখযোগ্য অংশ উল্লেখযোগ্য অগ্রগতি ছাড়াই অতিবাহিত হয়েছে। 2024 সালের ডিসেম্বরে অনুমোদন পাওয়া সত্ত্বেও, প্রকল্পটি অক্টোবর 2026 পর্যন্ত মাত্র 57.59 লাখ টাকার ক্রমবর্ধমান আর্থিক অগ্রগতি রেকর্ড করেছে। প্রকল্প পরিচালক মামুন সরদার বলেন, উন্নয়ন প্রকল্প প্রস্তাবে (ডিপিপি) বেশ কয়েকটি ত্রুটির কারণে একাধিক সংশোধনের প্রয়োজন ছিল, যা বাস্তবায়ন শুরু করতে বিলম্ব করেছে। তিনি বলেন, প্রকল্পের পরিধি সম্প্রসারণ এবং দেশব্যাপী এর সেবা সম্প্রসারণ নীতিগত সিদ্ধান্ত। অনুমোদিত ডিপিপিতে অভ্যন্তরীণ সজ্জা, কম্পিউটার, ইন্টারনেট, পরিবহন এবং প্রশিক্ষণের বিধান সহ কেন্দ্রগুলি স্থাপন এবং পরিচালনা করার জন্য প্রয়োজনীয় বেশ কয়েকটি অর্থনৈতিক কোডের অভাব ছিল। এটি অফিস সরঞ্জাম এবং আসবাবপত্র জন্য খরচ অনুমান ত্রুটি রয়েছে. ফলে প্রকল্পের কার্যক্রম শুরু করা যাচ্ছে না বলেও জানান তিনি। মহিলা ও শিশু বিষয়ক মন্ত্রক প্রকল্পটির প্রথম সংশোধনের প্রস্তাব করেছে, মূলত মহিলা ও শিশু বিষয়ক মন্ত্রকের অধীনে 60টি দিবাযত্ন কেন্দ্র স্থাপনের শিরোনাম। সংশোধিত প্রস্তাবের অধীনে, এটির নামকরণ করা হবে ডে কেয়ার সেন্টার স্থাপন। প্রকল্পের নথি অনুসারে, সংশোধিত পরিকল্পনাটি মূল 60-কেন্দ্র প্রকল্পের কার্যক্রমকে 20টি শিশু যত্ন কেন্দ্র স্থাপনের জন্য সম্প্রতি সমাপ্ত প্রকল্পের সাথে একীভূত করবে এবং 84টি নতুন স্থান যুক্ত করবে। এর ফলে আটটি বিভাগের ৬৪টি জেলায় মোট ডে-কেয়ার সেন্টারের সংখ্যা ১৬৪টি হবে।",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T05:00:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T05:00:00Z",
+                "what": "The government's plan to increase the number of daycare centres across the country from 60 to 164 has made little progress due to errors in the project proposal and missing economic codes that have prevented implementation. Meanwhile, its estimated cost is set to rise by Tk892.05 crore, or 421%. The revised project cost is proposed to increase from Tk211.71 crore to Tk1,103.76 crore. The average cost per daycare centrewill also rise from Tk3.53 crore to Tk6.73 crore, nearly doubling the original estimate. While the number of centres will increase by around 173%, the project cost will surge by 421%, raising the average expenditure per centre by around 91%. Although the project was originally scheduled for implementation from July 2024 to June 2027, a substantial part of its implementation period has elapsed without significant progress. Despite receiving approval in December 2024, the project had recorded cumulative financial progress of just Tk57.59 lakh as of October 2026. Project Director Mamun Sardar said several errors in the Development Project Proposal (DPP) had necessitated multiple revisions, delaying the start of implementation. He said expanding the project's scope and extending its services nationwide were policy decisions. The approved DPP lacked several economic codes required to establish and operate the centres, including provisions for interior decoration, computers, internet, transport and training. It also contained errors in cost estimates for office equipment and furniture. As a result, project activities could not begin, he added. The Ministry of Women and Children Affairs has proposed the first revision of the project, originally titled Establishment of 60 Daycare Centres under the Ministry of Women and Children Affairs. Under the revised proposal,"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "translated"
             }
           ]
         },
@@ -99921,7 +100425,7 @@
   "digest": [
     {
       "date": "2026-12-17",
-      "updatedAt": "2026-12-17T05:10:08Z",
+      "updatedAt": "2026-12-17T05:20:58Z",
       "topics": [
         {
           "cat": "intl",
@@ -102099,6 +102603,127 @@
           "url": "https://www.tbsnews.net/analysis/historys-warning-how-not-save-democracy-1635551",
           "date": "2026-12-17",
           "publishedAt": "2026-12-17T04:40:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: বিএসএফের নিপীড়নের অভিযোগ, সীমান্ত পেরিয়ে দেশে ফিরলেন সাতজন",
+          "title_bn": "বিএসএফের নিপীড়নের অভিযোগ, সীমান্ত পেরিয়ে দেশে ফিরলেন সাতজন",
+          "sum_bn": "খাগড়াছড়ির রামগড় সীমান্ত দিয়ে অবৈধভাবে বাংলাদেশে প্রবেশের অভিযোগে নারী ও শিশুসহ সাতজনকে আটক করেছে বর্ডার গার্ড বাংলাদেশ (বিজিবি)। পরে তাদের পরিচয় ও ঠিকানা যাচাই করে...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1191079",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T05:19:22Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "eco",
+          "title_en": "Original Bangla headline: বিশ্ববাজারে শক্তিশালী অবস্থানে ডলার, চাপে ইউরো-পাউন্ড",
+          "title_bn": "বিশ্ববাজারে শক্তিশালী অবস্থানে ডলার, চাপে ইউরো-পাউন্ড",
+          "sum_bn": "বিশ্ববাজারে মার্কিন ডলারের দাম ২১ মাসের মধ্যে সর্বোচ্চ অবস্থানের কাছাকাছি রয়েছে। আগামী বছরও যুক্তরাষ্ট্রের কেন্দ্রীয় ব্যাংক ফেডারেল রিজার্ভ সুদের হার বাড়াতে পারে...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/international/news/1191078",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T05:17:38Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: ঢাকা-ভাঙ্গা এক্সপ্রেসওয়েতে সড়ক দুর্ঘটনায় নিহত ২",
+          "title_bn": "ঢাকা-ভাঙ্গা এক্সপ্রেসওয়েতে সড়ক দুর্ঘটনায় নিহত ২",
+          "sum_bn": "মাদারীপুরের শিবচরে সূর্যনগর বাজার সংলগ্ন মহাসড়কে দুই পরিবহনের সংঘর্ষের ঘটনা ঘটেছে। এসময় একটি বাসের চালকের সহকারী ও সুপারভাইজার ঘটনাস্থলেই নিহত হন। আহত হয়েছেন আরও ৫ যাত্রী...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1191077",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T05:15:27Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "eco",
+          "title_en": "Original Bangla headline: ৩০ ঘণ্টা বন্ধ থাকবে তিতাস গ্যাসের বিল পরিশোধ",
+          "title_bn": "৩০ ঘণ্টা বন্ধ থাকবে তিতাস গ্যাসের বিল পরিশোধ",
+          "sum_bn": "মিটারে গ্যাস ব্যবহার করা গ্রাহকদের তিতাস গ্যাসের বিল পরিশোধের সব ব্যাংকিং চ্যানেল ও মোবাইল ফাইন্যান্সিয়াল সার্ভিস (এমএফএস) সাময়িকভাবে বন্ধ থাকবে...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1191076",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T05:13:44Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "pol",
+          "title_en": "Trump vetoes Epstein files bill minutes before deadline",
+          "title_bn": "",
+          "sum_bn": "",
+          "src": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T05:07:15Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: মুমিন যেভাবে মুঠোফোন ব্যবহার করেন: ১০ বৈশিষ্ট্য",
+          "title_bn": "মুমিন যেভাবে মুঠোফোন ব্যবহার করেন: ১০ বৈশিষ্ট্য",
+          "sum_bn": "হাতের মুঠোয় থাকা ছোট্ট যন্ত্রটি সবার ক্ষেত্রেই এক—একই পর্দা, একই অ্যাপ, একই ইন্টারনেট জগৎ। কিন্তু এর ব্যবহারে একজন মুমিন ও সাধারণ মানুষের দৃষ্টিভঙ্গি এক হয় না।",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/religion/islam/w1txkp06ss",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T05:04:10Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "pol",
+          "title_en": "DPP flaws stall daycare project as costs surge 421%",
+          "title_bn": "",
+          "sum_bn": "",
+          "src": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/dpp-flaws-stall-daycare-project-costs-surge-421-1635511",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T05:00:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "sci",
+          "title_en": "Better Life Farming aims to build a resilient agricultural ecosystem: Bayer CropScience",
+          "title_bn": "",
+          "sum_bn": "",
+          "src": "The Business Standard",
+          "url": "https://www.tbsnews.net/interviews/better-life-farming-aims-build-resilient-agricultural-ecosystem-bayer-cropscience-1635506",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T05:00:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "eco",
+          "title_en": "EU and India sign free trade agreement",
+          "title_bn": "",
+          "sum_bn": "",
+          "src": "The Business Standard",
+          "url": "https://www.tbsnews.net/worldbiz/europe/eu-and-india-sign-free-trade-agreement-1635566",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T05:00:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "intl",
+          "title_en": "Philippines VP Duterte faces make-or-break ruling in impeachment trial",
+          "title_bn": "",
+          "sum_bn": "",
+          "src": "The Business Standard",
+          "url": "https://www.tbsnews.net/worldbiz/asia/philippines-vp-duterte-faces-make-or-break-ruling-impeachment-trial-1635561",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T05:00:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "intl",
+          "title_en": "Filmmaker Zvyagintsev, on adapting a French classic for a Russian war",
+          "title_bn": "",
+          "sum_bn": "",
+          "src": "The Business Standard",
+          "url": "https://www.tbsnews.net/splash/filmmaker-zvyagintsev-adapting-french-classic-russian-war-1635571",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T04:55:00Z",
           "feed": "rss"
         }
       ],
@@ -130106,7 +130731,7 @@
     ]
   },
   "collectorStatus": {
-    "checkedAt": "2026-12-17T05:11:18Z",
+    "checkedAt": "2026-12-17T05:21:30Z",
     "intervalMinutes": 15,
     "status": "warning",
     "feeds": [
@@ -130114,7 +130739,7 @@
         "source": "The Daily Star",
         "status": "warning",
         "items": 0,
-        "seconds": 0.2,
+        "seconds": 0.1,
         "message": "Feed responded, but no recent items could be parsed."
       },
       {
@@ -130132,27 +130757,27 @@
       {
         "source": "Prothom Alo",
         "status": "ok",
-        "items": 41,
-        "seconds": 0.1
+        "items": 42,
+        "seconds": 0.2
       },
       {
         "source": "Jago News 24",
         "status": "ok",
         "items": 80,
-        "seconds": 1.7
+        "seconds": 1.0
       },
       {
         "source": "Dhaka Tribune",
         "status": "error",
         "items": 0,
-        "seconds": 6.1,
+        "seconds": 6.2,
         "message": "Request failed after 3 attempts: HTTP Error 403: Forbidden"
       },
       {
         "source": "BBC World",
         "status": "ok",
         "items": 28,
-        "seconds": 0.2
+        "seconds": 1.2
       },
       {
         "source": "UN News",
@@ -130168,9 +130793,9 @@
       "source": "Teletalk official live jobs list",
       "status": "ok",
       "activeJobs": 43,
-      "checkedAt": "2026-12-17T05:11:18Z"
+      "checkedAt": "2026-12-17T05:21:30Z"
     },
-    "newRssStories": 6,
+    "newRssStories": 11,
     "existingStoriesEnriched": 0,
     "archiveHeadlinesAdded": 0,
     "jobsChanged": false,
