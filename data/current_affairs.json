@@ -3410,5 +3410,332 @@
         "url": "https://www.un.org/pga/81/office-of-the-president/president/"
       }
     ]
+  },
+  {
+    "id": "2026-05-02-babar-ali-makalu-summit",
+    "date": "2026-05-02",
+    "eventDate": "২ মে ২০২৬",
+    "publishedDate": "2026-05-02",
+    "category_bn": "বাংলাদেশ বিষয়াবলি",
+    "category_en": "Bangladesh Affairs",
+    "title_bn": "বাংলাদেশি পর্বতারোহী বাবর আলী প্রথম বাংলাদেশি হিসেবে বিশ্বের পঞ্চম সর্বোচ্চ শৃঙ্গ মাকালু জয় করেন।",
+    "title_en": "Babar Ali became the first Bangladeshi to summit Mount Makalu, the world's fifth-highest peak.",
+    "place_bn": "মাকালু, নেপাল",
+    "details_bn": "২ মে ২০২৬ বাংলাদেশি পর্বতারোহী বাবর আলী ৮,৪৮৫ মিটার উচ্চতার মাকালু পর্বতশৃঙ্গে পৌঁছান। মাকালু বিশ্বের পঞ্চম সর্বোচ্চ পর্বত এবং নেপালের মহালাঙ্গুর হিমাল অঞ্চলে অবস্থিত। তিনি প্রথম বাংলাদেশি হিসেবে মাকালু জয় করেন। এ অভিযানের মাধ্যমে তাঁর ৮,০০০ মিটারের বেশি উচ্চতার ১৪টি শৃঙ্গের মধ্যে পাঁচটিতে সফল আরোহণ সম্পন্ন হয়—এমন কৃতিত্ব অর্জনকারী প্রথম বাংলাদেশি পর্বতারোহী হিসেবে তিনি পরিচিত হন।",
+    "details_en": "On 2 May 2026, Bangladeshi mountaineer Babar Ali reached the 8,485-metre summit of Mount Makalu, the world's fifth-highest mountain, located in Nepal's Mahalangur Himal range. He became the first Bangladeshi to summit Makalu and completed successful ascents of five of the world's fourteen peaks above 8,000 metres.",
+    "why_bn": "মাকালুর উচ্চতা, বিশ্বের সর্বোচ্চ পর্বতগুলোর মধ্যে অবস্থান, দেশ ও বাবর আলীর ঐতিহাসিক অর্জন—বাংলাদেশ ও ভূগোলবিষয়ক সাধারণ জ্ঞানের জন্য প্রাসঙ্গিক।",
+    "source_url": "https://www.thedailystar.net/news/bangladesh/news/babar-ali-becomes-first-bangladeshi-summit-makalu-4165656",
+    "source_name": "The Daily Star",
+    "facts": [
+      {
+        "label_bn": "পর্বতারোহী",
+        "value_bn": "বাবর আলী"
+      },
+      {
+        "label_bn": "শৃঙ্গ",
+        "value_bn": "মাকালু (Mount Makalu)"
+      },
+      {
+        "label_bn": "উচ্চতা",
+        "value_bn": "৮,৪৮৫ মিটার"
+      },
+      {
+        "label_bn": "বিশ্বে অবস্থান",
+        "value_bn": "পঞ্চম সর্বোচ্চ পর্বত"
+      },
+      {
+        "label_bn": "অবস্থান",
+        "value_bn": "নেপাল; মহালাঙ্গুর হিমাল অঞ্চল"
+      },
+      {
+        "label_bn": "অর্জন",
+        "value_bn": "মাকালু জয় করা প্রথম বাংলাদেশি"
+      }
+    ],
+    "mcqs": [
+      {
+        "q_bn": "মাকালু পর্বত বিশ্বের কততম সর্বোচ্চ শৃঙ্গ?",
+        "q_en": "What is the global height ranking of Mount Makalu?",
+        "opts_bn": [
+          "পঞ্চম",
+          "চতুর্থ",
+          "ষষ্ঠ",
+          "অষ্টম"
+        ],
+        "opts_en": [
+          "Fifth",
+          "Fourth",
+          "Sixth",
+          "Eighth"
+        ],
+        "ans": 0,
+        "exp_bn": "৮,৪৮৫ মিটার উচ্চতার মাকালু বিশ্বের পঞ্চম সর্বোচ্চ পর্বত।",
+        "exp_en": "At 8,485 metres, Makalu is the world's fifth-highest mountain.",
+        "cat": "geo",
+        "src": "The Daily Star",
+        "date": "2026-05-02",
+        "url": "https://www.thedailystar.net/news/bangladesh/news/babar-ali-becomes-first-bangladeshi-summit-makalu-4165656"
+      }
+    ]
+  },
+  {
+    "id": "2026-05-03-reserved-women-mps-oath",
+    "date": "2026-05-03",
+    "eventDate": "৩ মে ২০২৬",
+    "publishedDate": "2026-05-03",
+    "category_bn": "বাংলাদেশ বিষয়াবলি",
+    "category_en": "Bangladesh Affairs",
+    "title_bn": "ত্রয়োদশ জাতীয় সংসদের সংরক্ষিত নারী আসনে নির্বাচিত ৪৯ জন সংসদ সদস্য শপথ নেন।",
+    "title_en": "Forty-nine MPs elected to the reserved women's seats of the 13th Parliament took oath.",
+    "place_bn": "জাতীয় সংসদ ভবন, ঢাকা",
+    "details_bn": "৩ মে ২০২৬ ত্রয়োদশ জাতীয় সংসদের সংরক্ষিত নারী আসনে নির্বাচিত ৪৯ জন সংসদ সদস্য শপথ গ্রহণ করেন। স্পিকার মেজর (অব.) হাফিজ উদ্দিন আহমদ বীর বিক্রম তাঁদের শপথ পড়ান। আসন বণ্টন অনুযায়ী ৩৬ জন বিএনপি-নেতৃত্বাধীন জোট, ১২ জন জামায়াত-নেতৃত্বাধীন জোট এবং একজন স্বতন্ত্র প্রার্থী ছিলেন। ৫০তম সংরক্ষিত আসনের সদস্য নুসরাত তাবাসসুম জ্যোতি ৬ মে পৃথকভাবে শপথ নেন; তাই ৩ মে-র ঘটনাটি ৪৯ জনের শপথ হিসেবে উল্লেখ করা হয়েছে।",
+    "details_en": "On 3 May 2026, 49 members elected to the reserved women's seats of the 13th Jatiya Sangsad took oath. Speaker Major (Retd.) Hafiz Uddin Ahmed administered the oath. The group comprised 36 MPs from the BNP-led alliance, 12 from the Jamaat-led alliance and one independent. The 50th reserved-seat MP, Nusrat Tabassum Jyoti, took oath separately on 6 May.",
+    "why_bn": "সংরক্ষিত নারী আসনের সংখ্যা, শপথের তারিখ, সংসদের ক্রম ও দলভিত্তিক আসন বণ্টন—সংবিধান ও জাতীয় সংসদবিষয়ক পরীক্ষার গুরুত্বপূর্ণ তথ্য।",
+    "source_url": "https://www.bssnews.net/news/national/383889",
+    "source_name": "Bangladesh Sangbad Sangstha (BSS)",
+    "facts": [
+      {
+        "label_bn": "শপথের তারিখ",
+        "value_bn": "৩ মে ২০২৬"
+      },
+      {
+        "label_bn": "শপথ নেওয়া সদস্য",
+        "value_bn": "৪৯ জন"
+      },
+      {
+        "label_bn": "বিএনপি-নেতৃত্বাধীন জোট",
+        "value_bn": "৩৬ জন"
+      },
+      {
+        "label_bn": "জামায়াত-নেতৃত্বাধীন জোট",
+        "value_bn": "১২ জন"
+      },
+      {
+        "label_bn": "স্বতন্ত্র",
+        "value_bn": "১ জন"
+      },
+      {
+        "label_bn": "৫০তম সদস্য",
+        "value_bn": "নুসরাত তাবাসসুম জ্যোতি; শপথ ৬ মে ২০২৬"
+      }
+    ],
+    "mcqs": [
+      {
+        "q_bn": "৩ মে ২০২৬ ত্রয়োদশ জাতীয় সংসদের সংরক্ষিত নারী আসনে কতজন সদস্য শপথ নেন?",
+        "q_en": "How many reserved-seat women MPs took oath in the 13th Parliament on 3 May 2026?",
+        "opts_bn": [
+          "৪৯ জন",
+          "৫০ জন",
+          "৪৮ জন",
+          "৪৫ জন"
+        ],
+        "opts_en": [
+          "49",
+          "50",
+          "48",
+          "45"
+        ],
+        "ans": 0,
+        "exp_bn": "৩ মে ২০২৬ মোট ৪৯ জন শপথ নেন; ৫০তম সদস্য পরে ৬ মে শপথ নেন।",
+        "exp_en": "Forty-nine MPs took oath on 3 May; the 50th member took oath on 6 May.",
+        "cat": "pol",
+        "src": "BSS",
+        "date": "2026-05-03",
+        "url": "https://www.bssnews.net/news/national/383889"
+      }
+    ]
+  },
+  {
+    "id": "2026-05-07-bogura-city-corporation-five-upazilas",
+    "date": "2026-05-07",
+    "eventDate": "৭ মে ২০২৬",
+    "publishedDate": "2026-05-07",
+    "category_bn": "বাংলাদেশ বিষয়াবলি",
+    "category_en": "Bangladesh Affairs",
+    "title_bn": "বগুড়া দেশের ১৩তম সিটি করপোরেশন হিসেবে অনুমোদন পায়; NICAR পাঁচটি নতুন উপজেলা গঠনের সিদ্ধান্ত নেয়।",
+    "title_en": "Bogura was approved as Bangladesh's 13th city corporation, alongside approval for five new upazilas.",
+    "place_bn": "বাংলাদেশ সচিবালয়, ঢাকা",
+    "details_bn": "৭ মে ২০২৬ জাতীয় বাস্তবায়ন কমিটি (NICAR)-এর ১২০তম সভায় বগুড়াকে বাংলাদেশের ১৩তম সিটি করপোরেশন হিসেবে অনুমোদন দেওয়া হয়। একই সভায় পাঁচটি নতুন উপজেলা গঠনের সিদ্ধান্ত হয়: বগুড়ায় মোকামতলা, কক্সবাজারে মাতামুহুরী, ঠাকুরগাঁওয়ে রুহিয়া ও ভুল্লী এবং লক্ষ্মীপুরে চন্দ্রগঞ্জ। প্রধানমন্ত্রী তারেক রহমান সভায় সভাপতিত্ব করেন। উপজেলা গঠনের প্রস্তাবগুলো সংশ্লিষ্ট বিদ্যমান উপজেলা বিভাজনের মাধ্যমে বাস্তবায়নের কথা বলা হয়।",
+    "details_en": "At its 120th meeting on 7 May 2026, the National Implementation Committee on Administrative Reform (NICAR) approved Bogura as Bangladesh's 13th city corporation and approved five new upazilas: Mokamtala in Bogura, Matamuhuri in Cox's Bazar, Ruhea and Bhully in Thakurgaon, and Chandrogonj in Lakshmipur. Prime Minister Tarique Rahman chaired the meeting.",
+    "why_bn": "বাংলাদেশের সিটি করপোরেশনের সংখ্যা, NICAR-এর পূর্ণরূপ, নতুন উপজেলা ও জেলার নাম—বাংলাদেশের প্রশাসনিক ভূগোল ও স্থানীয় সরকারবিষয়ক পরীক্ষার জন্য অত্যন্ত গুরুত্বপূর্ণ।",
+    "source_url": "https://www.bssnews.net/news-flash/385117",
+    "source_name": "Bangladesh Sangbad Sangstha (BSS)",
+    "facts": [
+      {
+        "label_bn": "নতুন সিটি করপোরেশন",
+        "value_bn": "বগুড়া; দেশের ১৩তম"
+      },
+      {
+        "label_bn": "সিদ্ধান্ত গ্রহণকারী কমিটি",
+        "value_bn": "National Implementation Committee on Administrative Reform (NICAR)"
+      },
+      {
+        "label_bn": "নতুন উপজেলা",
+        "value_bn": "মোকামতলা, মাতামুহুরী, রুহিয়া, ভুল্লী ও চন্দ্রগঞ্জ"
+      },
+      {
+        "label_bn": "জেলা",
+        "value_bn": "বগুড়া, কক্সবাজার, ঠাকুরগাঁও ও লক্ষ্মীপুর"
+      },
+      {
+        "label_bn": "সভা",
+        "value_bn": "NICAR-এর ১২০তম সভা; ৭ মে ২০২৬"
+      }
+    ],
+    "mcqs": [
+      {
+        "q_bn": "২০২৬ সালের মে মাসে বগুড়া বাংলাদেশের কততম সিটি করপোরেশন হিসেবে অনুমোদন পায়?",
+        "q_en": "What number city corporation did Bogura become after the May 2026 approval?",
+        "opts_bn": [
+          "১৩তম",
+          "১২তম",
+          "১৪তম",
+          "১৫তম"
+        ],
+        "opts_en": [
+          "13th",
+          "12th",
+          "14th",
+          "15th"
+        ],
+        "ans": 0,
+        "exp_bn": "NICAR-এর ৭ মে ২০২৬-এর সিদ্ধান্তে বগুড়া দেশের ১৩তম সিটি করপোরেশন হিসেবে অনুমোদন পায়।",
+        "exp_en": "NICAR approved Bogura as Bangladesh's 13th city corporation on 7 May 2026.",
+        "cat": "bd",
+        "src": "BSS",
+        "date": "2026-05-07",
+        "url": "https://www.bssnews.net/news-flash/385117"
+      }
+    ]
+  },
+  {
+    "id": "2026-05-11-bangladesh-bank-e-loan",
+    "date": "2026-05-11",
+    "eventDate": "১১ মে ২০২৬",
+    "publishedDate": "2026-05-11",
+    "category_bn": "বাংলাদেশ বিষয়াবলি",
+    "category_en": "Bangladesh Affairs",
+    "title_bn": "বাংলাদেশ ব্যাংক সর্বোচ্চ ৫০ হাজার টাকার ডিজিটাল ‘ই-লোন’ চালুর নীতিমালা প্রকাশ করে।",
+    "title_en": "Bangladesh Bank introduced a framework for digital e-loans of up to Tk 50,000.",
+    "place_bn": "বাংলাদেশ ব্যাংক, ঢাকা",
+    "details_bn": "১১ মে ২০২৬ বাংলাদেশ ব্যাংকের BRPD-1 Circular No. 11-এর মাধ্যমে বাণিজ্যিকভাবে ‘e-loan’ চালুর কাঠামো প্রকাশ করা হয়। এতে সর্বোচ্চ ৫০,০০০ টাকা পর্যন্ত ঋণ, সর্বোচ্চ ১২ মাস মেয়াদ, সম্পূর্ণ ডিজিটাল প্রক্রিয়াকরণ, গ্রাহক যাচাই, CIB পরীক্ষা, দায়িত্বশীল ঋণদান ও সাইবার নিরাপত্তার শর্ত রাখা হয়। ব্যাংকগুলোকে বাণিজ্যিকভাবে চালুর আগে ন্যূনতম ছয় মাসের পাইলট পরিচালনা, পরিচালনা পর্ষদের অনুমোদন এবং বাংলাদেশ ব্যাংককে অবহিত করার নির্দেশ দেওয়া হয়।",
+    "details_en": "On 11 May 2026, Bangladesh Bank issued BRPD-1 Circular No. 11 setting out a framework for commercial e-loans of up to Tk 50,000 with a maximum tenure of 12 months. The loans must be processed fully digitally with customer verification, CIB checks, responsible-lending safeguards and cybersecurity controls. Banks must run a minimum six-month pilot and obtain board approval before commercial launch.",
+    "why_bn": "ই-লোনের সর্বোচ্চ অঙ্ক, মেয়াদ, নিয়ন্ত্রক সংস্থা ও পাইলটের সময়সীমা—ব্যাংক, অর্থনীতি ও প্রযুক্তিনির্ভর আর্থিক সেবাবিষয়ক পরীক্ষার জন্য প্রাসঙ্গিক।",
+    "source_url": "https://www.bb.org.bd/pub/quaterly/bbquarterly/bangladesh%20bank%20quarterly%2C%20%20vol%20xxiii%2C%20no%204.pdf",
+    "source_name": "Bangladesh Bank",
+    "facts": [
+      {
+        "label_bn": "নীতিমালা",
+        "value_bn": "BRPD-1 Circular No. 11"
+      },
+      {
+        "label_bn": "তারিখ",
+        "value_bn": "১১ মে ২০২৬"
+      },
+      {
+        "label_bn": "সর্বোচ্চ ঋণ",
+        "value_bn": "৫০,০০০ টাকা"
+      },
+      {
+        "label_bn": "সর্বোচ্চ মেয়াদ",
+        "value_bn": "১২ মাস"
+      },
+      {
+        "label_bn": "পাইলট",
+        "value_bn": "ন্যূনতম ৬ মাস"
+      },
+      {
+        "label_bn": "প্রক্রিয়া",
+        "value_bn": "সম্পূর্ণ ডিজিটাল"
+      }
+    ],
+    "mcqs": [
+      {
+        "q_bn": "বাংলাদেশ ব্যাংকের ২০২৬ সালের ই-লোন কাঠামোয় সর্বোচ্চ ঋণের পরিমাণ কত?",
+        "q_en": "What is the maximum loan amount under Bangladesh Bank's 2026 e-loan framework?",
+        "opts_bn": [
+          "৫০,০০০ টাকা",
+          "১ লাখ টাকা",
+          "২৫,০০০ টাকা",
+          "২ লাখ টাকা"
+        ],
+        "opts_en": [
+          "Tk 50,000",
+          "Tk 100,000",
+          "Tk 25,000",
+          "Tk 200,000"
+        ],
+        "ans": 0,
+        "exp_bn": "বাংলাদেশ ব্যাংকের ই-লোন কাঠামোয় সর্বোচ্চ ৫০,০০০ টাকা ঋণের কথা বলা হয়েছে।",
+        "exp_en": "The framework sets a maximum e-loan amount of Tk 50,000.",
+        "cat": "eco",
+        "src": "Bangladesh Bank",
+        "date": "2026-05-11",
+        "url": "https://www.bb.org.bd/pub/quaterly/bbquarterly/bangladesh%20bank%20quarterly%2C%20%20vol%20xxiii%2C%20no%204.pdf"
+      }
+    ]
+  },
+  {
+    "id": "2026-05-23-bangladesh-bank-stimulus-package",
+    "date": "2026-05-23",
+    "eventDate": "২৩ মে ২০২৬",
+    "publishedDate": "2026-05-23",
+    "category_bn": "বাংলাদেশ বিষয়াবলি",
+    "category_en": "Bangladesh Affairs",
+    "title_bn": "অর্থনৈতিক কর্মকাণ্ড পুনরুজ্জীবনে বাংলাদেশ ব্যাংক ৬০ হাজার কোটি টাকার প্রণোদনা কর্মসূচি ঘোষণা করে।",
+    "title_en": "Bangladesh Bank announced a Tk 600 billion stimulus package to support businesses and revive distressed factories.",
+    "place_bn": "ঢাকা, বাংলাদেশ",
+    "details_bn": "২৩ মে ২০২৬ বাংলাদেশ ব্যাংক প্রায় ৬০ হাজার কোটি টাকা (৬০০ বিলিয়ন টাকা) সমমূল্যের একটি অর্থায়ন ও পুনরুজ্জীবন কর্মসূচি ঘোষণা করে। Reuters-এর প্রতিবেদন অনুযায়ী, এর মধ্যে ৪১ হাজার কোটি টাকা ব্যাংকগুলোর অতিরিক্ত তারল্য থেকে অর্থায়িত পুনঃঅর্থায়ন তহবিল এবং ১৯ হাজার কোটি টাকা সরকারি গ্যারান্টি-সমর্থিত কেন্দ্রীয় ব্যাংকের অর্থায়ন হিসেবে পরিকল্পিত হয়। কর্মসূচির সবচেয়ে বড় ২০ হাজার কোটি টাকার অংশ বন্ধ বা সংকটাপন্ন কারখানা পুনরায় চালু ও সেবা খাতের ব্যবসা সহায়তায় ব্যবহারের কথা বলা হয়; কৃষি ও গ্রামীণ কর্মসংস্থানের জন্য ১০ হাজার কোটি টাকা বরাদ্দের পরিকল্পনাও প্রতিবেদনে উল্লেখ করা হয়।",
+    "details_en": "On 23 May 2026, Bangladesh Bank announced a Tk 600 billion (Tk 60,000 crore) financing package to support businesses and revive distressed factories. Reuters reported that Tk 410 billion would come through a refinancing fund financed by banks with excess liquidity and Tk 190 billion from central-bank resources backed by a government guarantee. The largest allocation, Tk 200 billion, was intended to help reopen distressed factories and support service businesses; Tk 100 billion was earmarked for agriculture and rural employment.",
+    "why_bn": "প্রণোদনা কর্মসূচির মোট আকার, অর্থায়নের উৎস, কারখানা পুনরুজ্জীবন ও কৃষি খাতে বরাদ্দ—ব্যাংক ও অর্থনীতি নিয়োগ পরীক্ষার গুরুত্বপূর্ণ সাম্প্রতিক তথ্য।",
+    "source_url": "https://www.reuters.com/world/asia-pacific/bangladesh-central-bank-unveils-49-billion-stimulus-growth-slows-2026-05-23/",
+    "source_name": "Reuters",
+    "facts": [
+      {
+        "label_bn": "মোট কর্মসূচি",
+        "value_bn": "৬০,০০০ কোটি টাকা"
+      },
+      {
+        "label_bn": "পুনঃঅর্থায়ন তহবিল",
+        "value_bn": "৪১,০০০ কোটি টাকা"
+      },
+      {
+        "label_bn": "কেন্দ্রীয় ব্যাংকের অর্থায়ন (সরকারি গ্যারান্টিসহ)",
+        "value_bn": "১৯,০০০ কোটি টাকা"
+      },
+      {
+        "label_bn": "কারখানা ও সেবা খাত",
+        "value_bn": "২০,০০০ কোটি টাকা"
+      },
+      {
+        "label_bn": "কৃষি ও গ্রামীণ কর্মসংস্থান",
+        "value_bn": "১০,০০০ কোটি টাকা"
+      }
+    ],
+    "mcqs": [
+      {
+        "q_bn": "২০২৬ সালের মে মাসে বাংলাদেশ ব্যাংকের ঘোষিত প্রণোদনা কর্মসূচির মোট আকার কত ছিল?",
+        "q_en": "What was the total size of Bangladesh Bank's stimulus package announced in May 2026?",
+        "opts_bn": [
+          "৬০,০০০ কোটি টাকা",
+          "৪১,০০০ কোটি টাকা",
+          "১৯,০০০ কোটি টাকা",
+          "২০,০০০ কোটি টাকা"
+        ],
+        "opts_en": [
+          "Tk 60,000 crore",
+          "Tk 41,000 crore",
+          "Tk 19,000 crore",
+          "Tk 20,000 crore"
+        ],
+        "ans": 0,
+        "exp_bn": "বাংলাদেশ ব্যাংক ৬০ হাজার কোটি টাকার অর্থায়ন কর্মসূচি ঘোষণা করে।",
+        "exp_en": "Bangladesh Bank announced a Tk 600 billion, or Tk 60,000 crore, package.",
+        "cat": "eco",
+        "src": "Reuters",
+        "date": "2026-05-23",
+        "url": "https://www.reuters.com/world/asia-pacific/bangladesh-central-bank-unveils-49-billion-stimulus-growth-slows-2026-05-23/"
+      }
+    ]
   }
 ]
