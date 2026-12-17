@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-17T17:12:09+06:00",
+  "checkedAt": "2026-12-17T17:52:10+06:00",
   "status": "warning",
   "feedSuccess": 6,
   "feedTotal": 8,
-  "newItems": 15,
+  "newItems": 10,
   "translatedTitles": 0,
   "feeds": [
     {
@@ -26,12 +26,12 @@
     {
       "source": "Prothom Alo",
       "status": "ok",
-      "items": 4
+      "items": 3
     },
     {
       "source": "Jago News 24",
       "status": "ok",
-      "items": 5
+      "items": 9
     },
     {
       "source": "New Age",
@@ -42,7 +42,7 @@
     {
       "source": "BBC World",
       "status": "ok",
-      "items": 8
+      "items": 9
     },
     {
       "source": "UN News",
@@ -429,6 +429,97 @@
       "recordType": "publisher-headline"
     },
     {
+      "id": "watch-7488cf9d0c01ae26",
+      "category": "bd",
+      "date": "2026-12-17",
+      "title": "মুক্তিযোদ্ধাদের অভিজ্ঞতা ও সাহসে দেশ গড়তে চাই: এমপি মিলন",
+      "title_bn": "",
+      "summary": "দেশের স্বাধীনতা ও সার্বভৌমত্ব রক্ষায় প্রয়োজনে বীর মুক্তিযোদ্ধাদের অভিজ্ঞতা কাজে লাগিয়ে সামনের সারিতে থেকে লড়াই করার প্রত্যয় ব্যক্ত করেছেন রাজশাহী-৩ আসনের সংসদ সদস্য অ্যাডভোকেট মো. শফিকুল হক মিলন...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/country/news/1191232",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-6e155f3fc733bf92",
+      "category": "bd",
+      "date": "2026-12-17",
+      "title": "গোপালগঞ্জে নির্বাচন অফিসে তালা, বিভিন্ন সরঞ্জাম লুট",
+      "title_bn": "",
+      "summary": "ইউনিয়ন পরিষদ নির্বাচনকে কেন্দ্র করে গোপালগঞ্জের কাশিয়ানী উপজেলা নির্বাচন অফিসের বিভিন্ন নির্বাচনি নথিপত্র ও সরঞ্জাম লুট করে তালা দিয়েছে দুর্বৃত্তরা...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/country/news/1191228",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-0c777fbc16678d31",
+      "category": "bd",
+      "date": "2026-12-17",
+      "title": "২৪ ডিসেম্বর সারাদেশে পাঠ্যবই বিতরণ, কোনো প্রতিষ্ঠান বাদ পড়বে না",
+      "title_bn": "",
+      "summary": "বই বিতরণ কার্যক্রম থেকে কোনো শিক্ষাপ্রতিষ্ঠান বাদ পড়বে না। একই দিনে বার্ষিক পরীক্ষার ফলাফল ও নতুন শিক্ষাবর্ষের বই নিয়ে বাড়ি ফিরবে শিক্ষার্থীরা...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/education/news/1191226",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-97a11911d3158bb0",
+      "category": "bd",
+      "date": "2026-12-17",
+      "title": "বান্দরবানে ৩ ইটভাটাকে ৯ লাখ টাকা জরিমানা",
+      "title_bn": "",
+      "summary": "বান্দরবানের আলীকদমে অবৈধভাবে ইটভাটা পরিচালনার দায়ে তিনটি প্রতিষ্ঠানকে ৯ লাখ টাকা জরিমানা করেছে ভ্রাম্যমাণ আদালত...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/country/news/1191222",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-c1241d86940a1ac6",
+      "category": "bd",
+      "date": "2026-12-17",
+      "title": "অবসর-কল্যাণের টাকার অপেক্ষায় ৪২ হাজার শিক্ষক, পাওনা ২৭৬১ কোটি",
+      "title_bn": "",
+      "summary": "অবসরে যাওয়ার পরও প্রাপ্য অবসর ও কল্যাণ সুবিধার টাকা পাননি বেসরকারি শিক্ষাপ্রতিষ্ঠানের হাজারো শিক্ষক-কর্মচারী। বর্তমানে এ সুবিধার টাকা পেতে জমা দেওয়া ৪২ হাজার...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/education/news/1191221",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-15977ab494e7c82d",
+      "category": "bd",
+      "date": "2026-12-17",
+      "title": "ডাকসু নির্বাচনে ভোট কারচুপির অভিযোগ ছাত্রদল নেতা ইয়ানাথের",
+      "title_bn": "",
+      "summary": "তার দাবি, একাধিকবার ভোট দেওয়ার অভিযোগে তার দুটি ভোট বাতিল করা হলেও প্রতিপক্ষকে দুই ভোটের ব্যবধানে বিজয়ী ঘোষণা করা হয়। এ বিষয়ে তৎকালীন প্রশাসনের কাছে...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/education/news/1191220",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-bc1007158c389d86",
+      "category": "bd",
+      "date": "2026-12-17",
+      "title": "সংসদের সাউন্ড সিস্টেম মেরামতে অনিয়ম, ৫ জনের বিরুদ্ধে দুদকের মামলা",
+      "title_bn": "",
+      "summary": "সংসদের সাউন্ড সিস্টেম মেরামতে অনিয়ম, ৫ জনের বিরুদ্ধে দুদকের মামলা",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/national/news/1191214",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
       "id": "watch-bbee7bf98d6408de",
       "category": "bd",
       "date": "2026-12-17",
@@ -447,7 +538,7 @@
       "date": "2026-12-17",
       "title": "ইউপি নির্বাচনে বিদ্রোহী প্রার্থী হওয়ায় জামায়াত নেতা বহিষ্কার",
       "title_bn": "",
-      "summary": "দলীয় সিদ্ধান্ত অমান্য করে ইউনিয়ন পরিষদ নির্বাচনে বিদ্রোহী চেয়ারম্যান প্রার্থী হওয়ায় মোংলা উপজেলা শ্রমিক কল্যাণ ফেডারেশনের...",
+      "summary": "ইউপি নির্বাচনে বিদ্রোহী প্রার্থী হওয়ায় জামায়াত নেতা বহিষ্কার",
       "source": "Jago News 24",
       "url": "https://www.jagonews24.com/country/news/1191205",
       "language": "bn",
@@ -728,105 +819,14 @@
       "recordType": "publisher-headline"
     },
     {
-      "id": "watch-c10984618c59d16e",
+      "id": "watch-8265865313ca5d94",
       "category": "intl",
       "date": "2026-12-17",
-      "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
-      "title_bn": "জেলেনস্কি বলেছেন, ট্রাম্প মন্তব্য করেছেন যে ইউক্রেন শান্তি চুক্তি 'বাজে' চায় না",
-      "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-a13608dfee87b7db",
-      "category": "intl",
-      "date": "2026-12-17",
-      "title": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
-      "title_bn": "G20 বাদ দিয়ে নীরবতার জন্য দক্ষিণ আফ্রিকা নাইজেরিয়া এবং কেনিয়ার সমালোচনা করেছে",
-      "summary": "Donald Trump did not invite South Africa to the recent G20 summit after criticising the government over a number of issues.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o?at_medium=RSS&at_campaign=rss",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-956570181df3dd87",
-      "category": "intl",
-      "date": "2026-12-17",
-      "title": "New Zealand mayor to undergo conflict resolution training after threat to kill journalist",
-      "title_bn": "সাংবাদিককে হত্যার হুমকির পর নিউজিল্যান্ডের মেয়রকে সংঘাত সমাধানের প্রশিক্ষণ নিতে হবে",
-      "summary": "Wayne Brown launched expletives and a death threat against a journalist who questioned him about his views on China.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o?at_medium=RSS&at_campaign=rss",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-6b523d90eb9fbc28",
-      "category": "intl",
-      "date": "2026-12-17",
-      "title": "Watch: Moment Trump's Epstein files veto comes minutes before deadline",
-      "title_bn": "দেখুন: মুহূর্ত ট্রাম্পের এপস্টাইন ফাইল ভেটোর সময়সীমার কয়েক মিনিট আগে আসে",
-      "summary": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter by the president that was read out to the House of Representatives for ten minutes.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-a601ed24888b03dd",
-      "category": "intl",
-      "date": "2026-12-17",
-      "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+      "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
       "title_bn": "",
-      "summary": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
+      "summary": "The Senate impeachment court convicts the 48-year-old of unexplained wealth.",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-aab60c6ea2abfb6d",
-      "category": "intl",
-      "date": "2026-12-17",
-      "title": "Former Bachelor Australia star pleads guilty to strangling wife",
-      "title_bn": "স্ত্রীকে শ্বাসরোধ করে হত্যার অভিযোগ স্বীকার করেছেন সাবেক ব্যাচেলর অস্ট্রেলিয়া তারকা",
-      "summary": "Sam Wood, who rose to fame in 2015 on the reality TV show, was charged in October with two domestic violence offences.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o?at_medium=RSS&at_campaign=rss",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-e6a43f039dc092de",
-      "category": "intl",
-      "date": "2026-12-16",
-      "title": "Security Council LIVE: How do we make peace last?",
-      "title_bn": "নিরাপত্তা পরিষদ লাইভ: কিভাবে আমরা শান্তি স্থায়ী করতে পারি?",
-      "summary": "Wars appear to be escalating in every region of the world, affecting millions as efforts continue to establish lasting peace agreements. The UN Security Council under the gavel of Liberia – which knows all too well the horror of unchecked war – is holding an open debate Tuesday to discuss how best to make peace last.&nbsp;",
-      "source": "UN News",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169013",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-044a6c8decaae3ec",
-      "category": "intl",
-      "date": "2026-12-16",
-      "title": "Bhutan certified malaria-free by WHO",
-      "title_bn": "ভুটান WHO দ্বারা ম্যালেরিয়া-মুক্ত প্রত্যয়িত",
-      "summary": "Bhutan has been certified malaria-free by the World Health Organization (WHO), which on Wednesday hailed the country&#039;s decades-long commitment to tackling the potentially deadly disease.",
-      "source": "UN News",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169011",
+      "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
       "language": "en",
       "verified": false,
       "recordType": "publisher-headline"

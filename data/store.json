@@ -1,30 +1,30 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T11:16:22Z",
+  "updatedAt": "2026-12-17T11:55:30Z",
   "note": "Historical archives use up to 30 linked newspaper clippings per month from the Bangladesh Parliament Library e-Clipping service for 2025 and 2026; these are selected linked headlines, not full-text newspaper reproductions. Curated exam-focused Current Affairs are maintained separately in data/current_affairs.json, with Bangladesh and International categories and related MCQs in Quiz Center. The live RSS/Teletalk collector runs on an approximate 15-minute GitHub Actions schedule.",
   "editions": [
     {
       "date": "2026-12-17",
       "source": "live-feed",
-      "updatedAt": "2026-12-17T11:12:13Z",
+      "updatedAt": "2026-12-17T11:52:14Z",
       "title_en": "Daily Current Affairs — 2026-12-17",
       "title_bn": "দৈনিক কারেন্ট অ্যাফেয়ার্স — 2026-12-17",
       "top": [
         {
-          "en": "Original Bangla headline: বিতর্ক পেছনে ফেলে গানে ফিরলেন নোবেল, ছয় বছর পর সাউন্ডটেকে",
-          "bn": "বিতর্ক পেছনে ফেলে গানে ফিরলেন নোবেল, ছয় বছর পর সাউন্ডটেকে"
+          "en": "Original Bangla headline: ঘরোয়া ক্রিকেটে স্বপ্ন, ডি থ্রিতে অনিয়মের বিরুদ্ধে হুঁশিয়ারি তামিমের",
+          "bn": "ঘরোয়া ক্রিকেটে স্বপ্ন, ডি থ্রিতে অনিয়মের বিরুদ্ধে হুঁশিয়ারি তামিমের"
         },
         {
-          "en": "Original Bangla headline: মেডিকেল-ডেন্টালে ভর্তিযুদ্ধ শুক্রবার, লড়বেন ৯৩ হাজার শিক্ষার্থী",
-          "bn": "মেডিকেল-ডেন্টালে ভর্তিযুদ্ধ শুক্রবার, লড়বেন ৯৩ হাজার শিক্ষার্থী"
+          "en": "Original Bangla headline: মুক্তিযোদ্ধাদের অভিজ্ঞতা ও সাহসে দেশ গড়তে চাই: এমপি মিলন",
+          "bn": "মুক্তিযোদ্ধাদের অভিজ্ঞতা ও সাহসে দেশ গড়তে চাই: এমপি মিলন"
         },
         {
-          "en": "Original Bangla headline: ঢাকা-চট্টগ্রাম মহাসড়ক থেকে সরানো হলো পড়ে থাকা সেই লোহার যন্ত্রাংশ",
-          "bn": "ঢাকা-চট্টগ্রাম মহাসড়ক থেকে সরানো হলো পড়ে থাকা সেই লোহার যন্ত্রাংশ"
+          "en": "Original Bangla headline: ‘গত বছরের পরিস্থিতি টেনে আনবেন না’ নাহিদ রানাকে নিয়ে বিসিসিআই সচিব",
+          "bn": "‘গত বছরের পরিস্থিতি টেনে আনবেন না’ নাহিদ রানাকে নিয়ে বিসিসিআই সচিব"
         },
         {
-          "en": "Original Bangla headline: আল-আরাফাহ ইসলামী ব্যাংকে চাকরির সুযোগ",
-          "bn": "আল-আরাফাহ ইসলামী ব্যাংকে চাকরির সুযোগ"
+          "en": "Original Bangla headline: বাংলাদেশের সিনেমায় মুগ্ধ কেরালার মন্ত্রী, নির্মাতাকে বাড়িতে আমন্ত্রণ",
+          "bn": "বাংলাদেশের সিনেমায় মুগ্ধ কেরালার মন্ত্রী, নির্মাতাকে বাড়িতে আমন্ত্রণ"
         }
       ],
       "sections": [
@@ -1322,6 +1322,72 @@
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "source-language-only"
+            },
+            {
+              "src": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+              "en": "TikTok fined €1.9bn and told to stop 'addictive features'",
+              "bn": "",
+              "d_en": "TikTok has been fined €1.91bn (£1.6bn) and told to remove \"addictive features\" such as infinite scroll on its platform in the European Union (EU). The European Commission said the Chinese-owned company had failed to address risks relating to the harm of users. Henna Virkkunen, the one of the commissioners responsible for technology, said TikTok \"functions like a slot machine, that even minors can access 24/7\". The social media platform said it strongly disagreed with the decision and would be appealing. A TikTok spokesperson told the BBC that the Commission \"chose to disregard\" proposals it had put forward, adding the decision was not based on \"objective evidence\". In a post on its website , external , it called it \"a political decision to walk away without meaningful engagement on our proposals, despite publicly stating they would carefully review them only last week\". The platform, which has 189 million users in the EU, said the fine should not have been imposed. But the Commission said TikTok failed to put in measures mitigating risks related to addictive design. It said features such as autoplay and highly personalised feeds \"reinforce the excessive and compulsive use of its service, making it extremely difficult for many users to disengage\". Virkkunen said the platform \"must now adapt its design and set effective usage boundaries and safeguards\". \"TikTok's tools to curb excessive use, such as its screen-time limits, do not effectively help users manage their time on the platform,\" the Commission said. Under the Digital Services Act, large online platforms have to submit risk assessments of features which could affect physical or mental wellbeing.",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T11:38:23Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T11:38:23Z",
+                "what": "TikTok has been fined €1.91bn (£1.6bn) and told to remove \"addictive features\" such as infinite scroll on its platform in the European Union (EU). The European Commission said the Chinese-owned company had failed to address risks relating to the harm of users. Henna Virkkunen, the one of the commissioners responsible for technology, said TikTok \"functions like a slot machine, that even minors can access 24/7\". The social media platform said it strongly disagreed with the decision and would be appealing. A TikTok spokesperson told the BBC that the Commission \"chose to disregard\" proposals it had put forward, adding the decision was not based on \"objective evidence\". In a post on its website , external , it called it \"a political decision to walk away without meaningful engagement on our proposals, despite publicly stating they would carefully review them only last week\". The platform, which has 189 million users in the EU, said the fine should not have been imposed. But the Commission said TikTok failed to put in measures mitigating risks related to addictive design. It said features such as autoplay and highly personalised feeds \"reinforce the excessive and compulsive use of its service, making it extremely difficult for many users to disengage\". Virkkunen said the platform \"must now adapt its design and set effective usage boundaries and safeguards\". \"TikTok's tools to curb excessive use, such as its screen-time limits, do not effectively help users manage their time on the platform,\" the Commission said. Under the Digital Services Act, large online platforms have to submit risk assessments of features which could affect physical or mental wellbeing."
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
+              "en": "Seven missing after fire breaks out on tanker off Djibouti's coast",
+              "bn": "",
+              "d_en": "The fire began on the tanker near the Bab al-Mandab Strait that separates Djibouti and Yemen Seven people are missing and 19 others have been rescued after a fire broke out on board a Saudi-linked tanker off Djibouti, its finance minister says. Ilyas Dawaleh said the Dominica-flagged oil products carrier Lilac had unloaded its cargo at the port of Djibouti and was sailing through international waters in the Gulf of Aden when the fire started. He added that the cause was unknown. Djibouti's navy and French forces are searching for the missing crew. The UK Maritime Trade Operations centre said it had received a report that a tanker was hit by an unknown projectile 33 nautical miles (61km) north-east of the port on Wednesday, resulting in multiple casualties and the vessel sinking. It gave no further details but advised other vessels to exercise caution in the area, which is not far from the Bab al-Mandab Strait waterway connecting the Gulf of Aden and the Red Sea. An analyst at maritime security firm Vanguard Tech told AFP news agency that the tanker was likely to have been attacked by Yemen's Iran-backed Houthi movement, which is fighting Saudi-backed pro-government forces in the country's civil war and controls territory overlooking Bab al-Mandab. MT Lilac is operated by a Dubai-based company controlled by the Bakri Group, a Saudi family-run energy and shipping conglomerate, according to shipping news outlet Lloyd's List. It was headed to Fujairah in the United Arab Emirates when the fire broke out. The Houthis began attacking commercial shipping in the Red Sea and the Gulf of Aden with missiles, drones and small boats soon after the start of the Gaza war in 2023, saying they were acting in support of the Palestinians. Hundreds of vessels were targeted, four were sunk, and nine crew members were killed before the Houthis paused their attacks last year in response to the Gaza ceasefire. In July, they announced a \"maritime embargo\" on Saudi Arabia and threatened to target Saudi-linked ships in retaliation for what they consider a Saudi blockade of ports and airports in their territory, as well as an air strike on Sanaa airport that they blamed on the kingdom. There was a surge in Houthi attacks on ships in the Red Sea in July and August, when the Egyptian-owned cargo vessel Tihamah and a Yemeni coastguard vessel were struck by missiles in the Bab al-Mandab Strait, killing six people .",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T11:22:57Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T11:22:57Z",
+                "what": "The fire began on the tanker near the Bab al-Mandab Strait that separates Djibouti and Yemen Seven people are missing and 19 others have been rescued after a fire broke out on board a Saudi-linked tanker off Djibouti, its finance minister says. Ilyas Dawaleh said the Dominica-flagged oil products carrier Lilac had unloaded its cargo at the port of Djibouti and was sailing through international waters in the Gulf of Aden when the fire started. He added that the cause was unknown. Djibouti's navy and French forces are searching for the missing crew. The UK Maritime Trade Operations centre said it had received a report that a tanker was hit by an unknown projectile 33 nautical miles (61km) north-east of the port on Wednesday, resulting in multiple casualties and the vessel sinking. It gave no further details but advised other vessels to exercise caution in the area, which is not far from the Bab al-Mandab Strait waterway connecting the Gulf of Aden and the Red Sea. An analyst at maritime security firm Vanguard Tech told AFP news agency that the tanker was likely to have been attacked by Yemen's Iran-backed Houthi movement, which is fighting Saudi-backed pro-government forces in the country's civil war and controls territory overlooking Bab al-Mandab. MT Lilac is operated by a Dubai-based company controlled by the Bakri Group, a Saudi family-run energy and shipping conglomerate, according to shipping news outlet Lloyd's List. It was headed to Fujairah in the United Arab Emirates when the fire broke out. The Houthis began attacking commercial shipping in the Red Sea and the Gulf of Aden with missiles, drones and small boats soon after the start of the Gaza war in 2023, saying they were acting in support of the Palestinians. Hundreds of vessels were targeted, four were sunk, "
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/sports/other-sports/y25wcy8wrm",
+              "en": "Original Bangla headline: ফাহাদকে নিয়ে ইউরোপ অভিযানে নিয়াজ, লক্ষ্য গ্র্যান্ডমাস্টার",
+              "bn": "ফাহাদকে নিয়ে ইউরোপ অভিযানে নিয়াজ, লক্ষ্য গ্র্যান্ডমাস্টার",
+              "d_en": "Original Bengali-source description: ইউরোপে তাঁদের প্রথম গন্তব্য পোল্যান্ড। ১২ ডিসেম্বর দেশ ছেড়েছেন, ফিরবেন ২৩ জানুয়ারি।",
+              "d_bn": "ইউরোপে তাঁদের প্রথম গন্তব্য পোল্যান্ড। ১২ ডিসেম্বর দেশ ছেড়েছেন, ফিরবেন ২৩ জানুয়ারি।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:11:11Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/world/israeli-pm-eisenkot-meet-trump-22-dec-his-office-says-1635946",
+              "en": "Israeli PM Eisenkot to meet Trump on 22 Dec, his office says",
+              "bn": "",
+              "d_en": "Israeli Prime Minister Gadi Eisenkot will meet US President Donald Trump in the United States on 22 December, Eisenkot's office said today (17 December). Eisenkot's office said the meeting would take place at 4pm ET (2100 GMT) and that Eisenkot would return to Israel straight after what it said would be \"a flash visit for the purpose of an introductory work meeting\". A US official said on 13 December that the meeting would take place at Trump's private members' club Mar-a-Lago in Palm Beach, Florida, where he is spending the holidays. Eisenkot's office confirmed the venue. Analysts say Eisenkot's replacement of Netanyahu could mean less public friction with Washington and a greater willingness to turn military gains into diplomatic arrangements. Eisenkot has promised Israel would honour its commitment to implementing Trump's stalled peace plan for the Gaza Strip. Trump this week described Eisenkot as \"a great warrior\" and has previously said the two are \"on the same wavelength\" regarding Iran. Israeli Prime Minister Gadi Eisenkot / Donald Trump / USA / Israel While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T10:20:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T10:20:00Z",
+                "what": "Israeli Prime Minister Gadi Eisenkot will meet US President Donald Trump in the United States on 22 December, Eisenkot's office said today (17 December). Eisenkot's office said the meeting would take place at 4pm ET (2100 GMT) and that Eisenkot would return to Israel straight after what it said would be \"a flash visit for the purpose of an introductory work meeting\". A US official said on 13 December that the meeting would take place at Trump's private members' club Mar-a-Lago in Palm Beach, Florida, where he is spending the holidays. Eisenkot's office confirmed the venue. Analysts say Eisenkot's replacement of Netanyahu could mean less public friction with Washington and a greater willingness to turn military gains into diplomatic arrangements. Eisenkot has promised Israel would honour its commitment to implementing Trump's stalled peace plan for the Gaza Strip. Trump this week described Eisenkot as \"a great warrior\" and has previously said the two are \"on the same wavelength\" regarding Iran. Israeli Prime Minister Gadi Eisenkot / Donald Trump / USA / Israel While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             }
           ]
         },
@@ -1884,6 +1950,42 @@
               "det": {
                 "upd": "2026-12-17T09:15:00Z",
                 "what": "The Asian Development Bank (ADB) and the government of Bangladesh today (17 December) signed four loan agreements worth a combined $795.19 million to improve education outcomes, increase agricultural productivity, expand access to safe water and sanitation, and modernise passenger rail services. With the latest agreements, ADB's sovereign lending commitments to Bangladesh in 2026 have reached $2.69 billion, according to the reports. Md Shahriar Kader Siddiky, secretary of the Economic Relations Division (ERD), and Qingfeng Zhang, ADB country director for Bangladesh, signed the agreements on behalf of the government and ADB, respectively, at the ERD office in Dhaka. \"These investments will make a difference in people's daily lives,\" Zhang said. \"More students will have the chance to learn and succeed, more farmers will be able to earn more from what they grow, and communities will benefit from safer water and more reliable rail travel. Better services and stronger connections will help Bangladesh build a more competitive and inclusive economy.\" A $300 million results-based loan, complemented by a $50 million grant from the Global Partnership for Education, will support the government's NextGen Education Program. The programme covers pre-primary to secondary education across general, madrasa and vocational streams. It is expected to reach more than 21 million students at around 65,000 government primary schools and 31,000 secondary institutions. It will also support skills development for 852,000 teachers, education leaders and managers. A $100 million concessional loan for the High-Value Crop Commercialisation and Productivity Improvement Project will help more than 190,000 farmers increase yields, reduce post-harvest losses and access higher-value markets. An additional"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+              "en": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+              "bn": "",
+              "d_en": "Former President Rodrigo Duterte's daughter had planned to run for president in 2028 The Philippine Senate has voted to oust Vice-President Sara Duterte and ban her from holding public office as it found her guilty of amassing unexplained wealth. The decision of the Senate impeachment court on Thursday deals a serious blow to Duterte's plans to run for president in 2028 , where she is the clear frontrunner. The Philippines is now entering uncharted political waters. Duterte is the first vice-president to be ousted after conviction in an impeachment trial and her case will test how processes in its aftermath are implemented. Duterte's lawyer told reporters he had not yet discussed next steps with the 48-year-old vice-president, who did not attend the verdict hearing. Sara Duterte: The 'alpha' VP who picked a fight with Philippines' president There is no appeal process for an impeachment under Philippine law. A vacancy in the vice-presidency is usually filled by the president, who nominates a replacement from among members of the Senate and the House of Representatives. The nominee must also be confirmed by both chambers of Congress. This has happened before, in 2001, when Joseph Estrada's removal as president on corruption charges led to his vice-president Gloria Arroyo taking over. Arroyo then nominated a senator, Teofisto Guingona, to take over as vice-president. Thursday's nail-biter session saw 15 guilty votes cast, meeting the two-thirds threshold of the 20 senators present that was needed to convict Duterte. Four voted not guilty while one senator entered a \"mistrial\" vote - this was counted as an abstention.",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T11:20:14Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T11:20:14Z",
+                "what": "Former President Rodrigo Duterte's daughter had planned to run for president in 2028 The Philippine Senate has voted to oust Vice-President Sara Duterte and ban her from holding public office as it found her guilty of amassing unexplained wealth. The decision of the Senate impeachment court on Thursday deals a serious blow to Duterte's plans to run for president in 2028 , where she is the clear frontrunner. The Philippines is now entering uncharted political waters. Duterte is the first vice-president to be ousted after conviction in an impeachment trial and her case will test how processes in its aftermath are implemented. Duterte's lawyer told reporters he had not yet discussed next steps with the 48-year-old vice-president, who did not attend the verdict hearing. Sara Duterte: The 'alpha' VP who picked a fight with Philippines' president There is no appeal process for an impeachment under Philippine law. A vacancy in the vice-presidency is usually filled by the president, who nominates a replacement from among members of the Senate and the House of Representatives. The nominee must also be confirmed by both chambers of Congress. This has happened before, in 2001, when Joseph Estrada's removal as president on corruption charges led to his vice-president Gloria Arroyo taking over. Arroyo then nominated a senator, Teofisto Guingona, to take over as vice-president. Thursday's nail-biter session saw 15 guilty votes cast, meeting the two-thirds threshold of the 20 senators present that was needed to convict Duterte. Four voted not guilty while one senator entered a \"mistrial\" vote - this was counted as an abstention."
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro?at_medium=RSS&at_campaign=rss",
+              "en": "What's in the new Epstein bill and why is Trump trying to block it?",
+              "bn": "",
+              "d_en": "Watch: Moment Trump's Epstein files veto comes minutes before deadline The US Congress is in a battle with President Donald Trump as it tries to pass a bill aimed at compelling officials to release more files connected to the late convicted sex offender Jeffrey Epstein. Trump vetoed the bill on Wednesday just before it was due to enter into law. Congress now plans to use its powers to override him. This is what the legislation would set out to do, how it differs from the previous Epstein act and what could happen next in the political saga. The bill vows to empower survivors of Epstein's abuse. Its essential aim is to provide an enforcement mechanism for the first transparency act, which passed in late 2025 with Trump's signature, but did not deliver the results sought by Epstein campaigners. The bill would allow survivors, members of Congress and individual US states to sue the Department of Justice (DOJ) for any perceived failures to comply with the act. If passed into law, it will be known as the Epstein Files Transparency Act II. The legislation has been championed in Congress by figures including Republican Representative Thomas Massie and Democratic Representative Ro Khanna, who have been two of the key campaigners for more government transparency over what US authorities knew about Epstein. The measure cleared both the House of Representatives and the Senate with the overwhelming support of both Democrats and Republicans. Trump's last-minute presidential veto was read out in the House, just minutes before the bill was due to become law when the clock passed midnight. He described the bill as a \"disaster\". The US Department of Justice (DOJ), he said, had \"already released every permissible Epstein document without violating the privacy rights of victims\".",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T10:59:20Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T10:59:20Z",
+                "what": "Watch: Moment Trump's Epstein files veto comes minutes before deadline The US Congress is in a battle with President Donald Trump as it tries to pass a bill aimed at compelling officials to release more files connected to the late convicted sex offender Jeffrey Epstein. Trump vetoed the bill on Wednesday just before it was due to enter into law. Congress now plans to use its powers to override him. This is what the legislation would set out to do, how it differs from the previous Epstein act and what could happen next in the political saga. The bill vows to empower survivors of Epstein's abuse. Its essential aim is to provide an enforcement mechanism for the first transparency act, which passed in late 2025 with Trump's signature, but did not deliver the results sought by Epstein campaigners. The bill would allow survivors, members of Congress and individual US states to sue the Department of Justice (DOJ) for any perceived failures to comply with the act. If passed into law, it will be known as the Epstein Files Transparency Act II. The legislation has been championed in Congress by figures including Republican Representative Thomas Massie and Democratic Representative Ro Khanna, who have been two of the key campaigners for more government transparency over what US authorities knew about Epstein. The measure cleared both the House of Representatives and the Senate with the overwhelming support of both Democrats and Republicans. Trump's last-minute presidential veto was read out in the House, just minutes before the bill was due to become law when the clock passed midnight. He described the bill as a \"disaster\". The US Department of Justice (DOJ), he said, had \"already released every permissible Epstein document without violating the privacy rights of victims\"."
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "source-language-only"
@@ -5363,6 +5465,402 @@
               "language": "bn",
               "publishedAt": "2026-12-17T09:00:16Z",
               "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191232",
+              "en": "Original Bangla headline: মুক্তিযোদ্ধাদের অভিজ্ঞতা ও সাহসে দেশ গড়তে চাই: এমপি মিলন",
+              "bn": "মুক্তিযোদ্ধাদের অভিজ্ঞতা ও সাহসে দেশ গড়তে চাই: এমপি মিলন",
+              "d_en": "Original Bengali-source description: দেশের স্বাধীনতা ও সার্বভৌমত্ব রক্ষায় প্রয়োজনে বীর মুক্তিযোদ্ধাদের অভিজ্ঞতা কাজে লাগিয়ে সামনের সারিতে থেকে লড়াই করার প্রত্যয় ব্যক্ত করেছেন রাজশাহী-৩ আসনের সংসদ সদস্য অ্যাডভোকেট মো. শফিকুল হক মিলন...",
+              "d_bn": "দেশের স্বাধীনতা ও সার্বভৌমত্ব রক্ষায় প্রয়োজনে বীর মুক্তিযোদ্ধাদের অভিজ্ঞতা কাজে লাগিয়ে সামনের সারিতে থেকে লড়াই করার প্রত্যয় ব্যক্ত করেছেন রাজশাহী-৩ আসনের সংসদ সদস্য অ্যাডভোকেট মো. শফিকুল হক মিলন...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:47:11Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/entertainment/news/1191229",
+              "en": "Original Bangla headline: বাংলাদেশের সিনেমায় মুগ্ধ কেরালার মন্ত্রী, নির্মাতাকে বাড়িতে আমন্ত্রণ",
+              "bn": "বাংলাদেশের সিনেমায় মুগ্ধ কেরালার মন্ত্রী, নির্মাতাকে বাড়িতে আমন্ত্রণ",
+              "d_en": "Original Bengali-source description: ভারতের দক্ষিণ-পশ্চিমাঞ্চলে রাজ্য কেরালা আন্তর্জাতিক চলচ্চিত্র উৎসবে (আইএফএফকে) প্রথম আন্তর্জাতিক প্রদর্শনী হলো মাসুদ হাসান উজ্জ্বল....",
+              "d_bn": "ভারতের দক্ষিণ-পশ্চিমাঞ্চলে রাজ্য কেরালা আন্তর্জাতিক চলচ্চিত্র উৎসবে (আইএফএফকে) প্রথম আন্তর্জাতিক প্রদর্শনী হলো মাসুদ হাসান উজ্জ্বল....",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:44:53Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191228",
+              "en": "Original Bangla headline: গোপালগঞ্জে নির্বাচন অফিসে তালা, বিভিন্ন সরঞ্জাম লুট",
+              "bn": "গোপালগঞ্জে নির্বাচন অফিসে তালা, বিভিন্ন সরঞ্জাম লুট",
+              "d_en": "Original Bengali-source description: ইউনিয়ন পরিষদ নির্বাচনকে কেন্দ্র করে গোপালগঞ্জের কাশিয়ানী উপজেলা নির্বাচন অফিসের বিভিন্ন নির্বাচনি নথিপত্র ও সরঞ্জাম লুট করে তালা দিয়েছে দুর্বৃত্তরা...",
+              "d_bn": "ইউনিয়ন পরিষদ নির্বাচনকে কেন্দ্র করে গোপালগঞ্জের কাশিয়ানী উপজেলা নির্বাচন অফিসের বিভিন্ন নির্বাচনি নথিপত্র ও সরঞ্জাম লুট করে তালা দিয়েছে দুর্বৃত্তরা...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:43:01Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/education/news/1191227",
+              "en": "Original Bangla headline: তদবিরে কোনো শিক্ষক বদলি হলে আবার বদলি করে দেবো: শিক্ষামন্ত্রী",
+              "bn": "তদবিরে কোনো শিক্ষক বদলি হলে আবার বদলি করে দেবো: শিক্ষামন্ত্রী",
+              "d_en": "Original Bengali-source description: শিক্ষকদের বদলিতে আর্থিক লেনদেন ও তদবির বন্ধে ব্যবস্থা নেওয়ার কথা জানিয়েছেন শিক্ষা এবং প্রাথমিক ও গণশিক্ষামন্ত্রী ড. আ ন ম এহছানুল হক মিলন...",
+              "d_bn": "শিক্ষকদের বদলিতে আর্থিক লেনদেন ও তদবির বন্ধে ব্যবস্থা নেওয়ার কথা জানিয়েছেন শিক্ষা এবং প্রাথমিক ও গণশিক্ষামন্ত্রী ড. আ ন ম এহছানুল হক মিলন...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:42:57Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/education/news/1191226",
+              "en": "Original Bangla headline: ২৪ ডিসেম্বর সারাদেশে পাঠ্যবই বিতরণ, কোনো প্রতিষ্ঠান বাদ পড়বে না",
+              "bn": "২৪ ডিসেম্বর সারাদেশে পাঠ্যবই বিতরণ, কোনো প্রতিষ্ঠান বাদ পড়বে না",
+              "d_en": "Original Bengali-source description: বই বিতরণ কার্যক্রম থেকে কোনো শিক্ষাপ্রতিষ্ঠান বাদ পড়বে না। একই দিনে বার্ষিক পরীক্ষার ফলাফল ও নতুন শিক্ষাবর্ষের বই নিয়ে বাড়ি ফিরবে শিক্ষার্থীরা...",
+              "d_bn": "বই বিতরণ কার্যক্রম থেকে কোনো শিক্ষাপ্রতিষ্ঠান বাদ পড়বে না। একই দিনে বার্ষিক পরীক্ষার ফলাফল ও নতুন শিক্ষাবর্ষের বই নিয়ে বাড়ি ফিরবে শিক্ষার্থীরা...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:41:09Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/video/international/gdqtjdivn7",
+              "en": "Original Bangla headline: মন্ত্রিত্ব রেখেই ইসরায়েলে পার্লামেন্ট থেকে ৯ সদস্যের পদত্যাগ",
+              "bn": "মন্ত্রিত্ব রেখেই ইসরায়েলে পার্লামেন্ট থেকে ৯ সদস্যের পদত্যাগ",
+              "d_en": "Original Bengali-source description: মন্ত্রিত্ব রেখেই ইসরায়েলে পার্লামেন্ট থেকে ৯ সদস্যের পদত্যাগ",
+              "d_bn": "মন্ত্রিত্ব রেখেই ইসরায়েলে পার্লামেন্ট থেকে ৯ সদস্যের পদত্যাগ",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:40:00Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191225",
+              "en": "Original Bangla headline: ২৫ বছরের পাঠদান শেষে ফুলেল জিপে শিক্ষকের রাজকীয় বিদায়",
+              "bn": "২৫ বছরের পাঠদান শেষে ফুলেল জিপে শিক্ষকের রাজকীয় বিদায়",
+              "d_en": "Original Bengali-source description: একটি বিদায়। অথচ সেখানে ছিল না কোনো বিচ্ছেদের আনুষ্ঠানিকতা। ছিল শুধু ২৫ বছরের স্মৃতি, শিক্ষার্থীদের ভালোবাসা, সহকর্মীদের শ্রদ্ধা আর প্রিয় মানুষটিকে হারানোর বেদনা...",
+              "d_bn": "একটি বিদায়। অথচ সেখানে ছিল না কোনো বিচ্ছেদের আনুষ্ঠানিকতা। ছিল শুধু ২৫ বছরের স্মৃতি, শিক্ষার্থীদের ভালোবাসা, সহকর্মীদের শ্রদ্ধা আর প্রিয় মানুষটিকে হারানোর বেদনা...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:38:56Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/jago-jobs/news/1191224",
+              "en": "Original Bangla headline: ম্যানেজার পদে নিয়োগ দেবে নগদ, আবেদন অনলাইনে",
+              "bn": "ম্যানেজার পদে নিয়োগ দেবে নগদ, আবেদন অনলাইনে",
+              "d_en": "Original Bengali-source description: অর্থ লেনদেনকারী প্রতিষ্ঠান নগদ লিমিটেড ‘অ্যাপ্লিকেশন সিকিউরিটি ইঞ্জিনিয়ার (সিনিয়র ম্যানেজার টু ম্যানেজার)’ পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ করেছে। এরই মধ্যে আবেদন...",
+              "d_bn": "অর্থ লেনদেনকারী প্রতিষ্ঠান নগদ লিমিটেড ‘অ্যাপ্লিকেশন সিকিউরিটি ইঞ্জিনিয়ার (সিনিয়র ম্যানেজার টু ম্যানেজার)’ পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ করেছে। এরই মধ্যে আবেদন...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:38:55Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/district/bj9xx85vf9",
+              "en": "Original Bangla headline: ‘উনি কি বাঁইচা আছেন, কানতে কানতে চোখের পানি শুকাইয়া যাইতাছে’",
+              "bn": "‘উনি কি বাঁইচা আছেন, কানতে কানতে চোখের পানি শুকাইয়া যাইতাছে’",
+              "d_en": "Original Bengali-source description: নিখোঁজ স্বামীকে নিয়ে এ কথা বলেন রওশন আরা বেগম। আজ বৃহস্পতিবার বেলা ১১টার দিকে চাঁদপুরের মতলব দক্ষিণ উপজেলার টিঅ্যান্ডটি এলাকায় ভাড়া করা বাসায় তাঁর সঙ্গে কথা হয়।",
+              "d_bn": "নিখোঁজ স্বামীকে নিয়ে এ কথা বলেন রওশন আরা বেগম। আজ বৃহস্পতিবার বেলা ১১টার দিকে চাঁদপুরের মতলব দক্ষিণ উপজেলার টিঅ্যান্ডটি এলাকায় ভাড়া করা বাসায় তাঁর সঙ্গে কথা হয়।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:38:44Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191222",
+              "en": "Original Bangla headline: বান্দরবানে ৩ ইটভাটাকে ৯ লাখ টাকা জরিমানা",
+              "bn": "বান্দরবানে ৩ ইটভাটাকে ৯ লাখ টাকা জরিমানা",
+              "d_en": "Original Bengali-source description: বান্দরবানের আলীকদমে অবৈধভাবে ইটভাটা পরিচালনার দায়ে তিনটি প্রতিষ্ঠানকে ৯ লাখ টাকা জরিমানা করেছে ভ্রাম্যমাণ আদালত...",
+              "d_bn": "বান্দরবানের আলীকদমে অবৈধভাবে ইটভাটা পরিচালনার দায়ে তিনটি প্রতিষ্ঠানকে ৯ লাখ টাকা জরিমানা করেছে ভ্রাম্যমাণ আদালত...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:35:17Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/education/news/1191221",
+              "en": "Original Bangla headline: অবসর-কল্যাণের টাকার অপেক্ষায় ৪২ হাজার শিক্ষক, পাওনা ২৭৬১ কোটি",
+              "bn": "অবসর-কল্যাণের টাকার অপেক্ষায় ৪২ হাজার শিক্ষক, পাওনা ২৭৬১ কোটি",
+              "d_en": "Original Bengali-source description: অবসরে যাওয়ার পরও প্রাপ্য অবসর ও কল্যাণ সুবিধার টাকা পাননি বেসরকারি শিক্ষাপ্রতিষ্ঠানের হাজারো শিক্ষক-কর্মচারী। বর্তমানে এ সুবিধার টাকা পেতে জমা দেওয়া ৪২ হাজার...",
+              "d_bn": "অবসরে যাওয়ার পরও প্রাপ্য অবসর ও কল্যাণ সুবিধার টাকা পাননি বেসরকারি শিক্ষাপ্রতিষ্ঠানের হাজারো শিক্ষক-কর্মচারী। বর্তমানে এ সুবিধার টাকা পেতে জমা দেওয়া ৪২ হাজার...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:35:06Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/education/news/1191220",
+              "en": "Original Bangla headline: ডাকসু নির্বাচনে ভোট কারচুপির অভিযোগ ছাত্রদল নেতা ইয়ানাথের",
+              "bn": "ডাকসু নির্বাচনে ভোট কারচুপির অভিযোগ ছাত্রদল নেতা ইয়ানাথের",
+              "d_en": "Original Bengali-source description: তার দাবি, একাধিকবার ভোট দেওয়ার অভিযোগে তার দুটি ভোট বাতিল করা হলেও প্রতিপক্ষকে দুই ভোটের ব্যবধানে বিজয়ী ঘোষণা করা হয়। এ বিষয়ে তৎকালীন প্রশাসনের কাছে...",
+              "d_bn": "তার দাবি, একাধিকবার ভোট দেওয়ার অভিযোগে তার দুটি ভোট বাতিল করা হলেও প্রতিপক্ষকে দুই ভোটের ব্যবধানে বিজয়ী ঘোষণা করা হয়। এ বিষয়ে তৎকালীন প্রশাসনের কাছে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:33:53Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.bigganchinta.com/technology/4h768tcnml",
+              "en": "Original Bangla headline: গুগল ম্যাপসে যেভাবে ভ্রমণের পরিকল্পনা করা যায়",
+              "bn": "গুগল ম্যাপসে যেভাবে ভ্রমণের পরিকল্পনা করা যায়",
+              "d_en": "Original Bengali-source description: গুগল ম্যাপসে যেভাবে ভ্রমণের পরিকল্পনা করা যায়",
+              "d_bn": "গুগল ম্যাপসে যেভাবে ভ্রমণের পরিকল্পনা করা যায়",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:29:54Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/zsw8eve4ye",
+              "en": "Original Bangla headline: একই প্রস্তাব, দুই পাঠ",
+              "bn": "একই প্রস্তাব, দুই পাঠ",
+              "d_en": "Original Bengali-source description: একই প্রস্তাব, দুই পাঠ",
+              "d_bn": "একই প্রস্তাব, দুই পাঠ",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:27:23Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/world/india/e2dsjrtu5b",
+              "en": "Original Bangla headline: আসানসোলের কয়লাখনিতে আরও ১৫ মরদেহ উদ্ধার, এখনো নিখোঁজ ২৫ শ্রমিক",
+              "bn": "আসানসোলের কয়লাখনিতে আরও ১৫ মরদেহ উদ্ধার, এখনো নিখোঁজ ২৫ শ্রমিক",
+              "d_en": "Original Bengali-source description: পশ্চিমবঙ্গের চিনাকুড়ি কয়লাখনিতে বিস্ফোরণের চার দিন পরও উদ্ধারকাজ চলছে। আজ আরও ১৫ জনের মরদেহ উদ্ধারের পর নিহতের সংখ্যা বেড়ে দাঁড়িয়েছে ৩৩।",
+              "d_bn": "পশ্চিমবঙ্গের চিনাকুড়ি কয়লাখনিতে বিস্ফোরণের চার দিন পরও উদ্ধারকাজ চলছে। আজ আরও ১৫ জনের মরদেহ উদ্ধারের পর নিহতের সংখ্যা বেড়ে দাঁড়িয়েছে ৩৩।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:25:09Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/education/news/1191219",
+              "en": "Original Bangla headline: নতুন পে-স্কেলে বেতন পেতে এমপিও শিক্ষকদের অপেক্ষা বাড়ছে",
+              "bn": "নতুন পে-স্কেলে বেতন পেতে এমপিও শিক্ষকদের অপেক্ষা বাড়ছে",
+              "d_en": "Original Bengali-source description: নবম পে-স্কেলে অন্তর্ভুক্তির জন্য পৃথক গেজেট জারির অপেক্ষায় রয়েছেন এমপিওভুক্ত শিক্ষক-কর্মচারীরা। শিক্ষা মন্ত্রণালয় থেকে অর্থ বিভাগে চিঠি পাঠানোর প্রায়...",
+              "d_bn": "নবম পে-স্কেলে অন্তর্ভুক্তির জন্য পৃথক গেজেট জারির অপেক্ষায় রয়েছেন এমপিওভুক্ত শিক্ষক-কর্মচারীরা। শিক্ষা মন্ত্রণালয় থেকে অর্থ বিভাগে চিঠি পাঠানোর প্রায়...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:24:43Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://trust.prothomalo.com/activities/alor-school/a02h7dzsz4",
+              "en": "Original Bangla headline: আলোর পাঠশালাগুলোতে মহান বিজয় দিবস উদযাপন",
+              "bn": "আলোর পাঠশালাগুলোতে মহান বিজয় দিবস উদযাপন",
+              "d_en": "Original Bengali-source description: আলোর পাঠশালাগুলোতে মহান বিজয় দিবস উদযাপন",
+              "d_bn": "আলোর পাঠশালাগুলোতে মহান বিজয় দিবস উদযাপন",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:20:00Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/sports/cricket/dcp7kzalo4",
+              "en": "Original Bangla headline: আইপিএলে মোস্তাফিজের মতো ঘটনা নাহিদ রানার সঙ্গে ঘটবে না: বিসিসিআই সচিব",
+              "bn": "আইপিএলে মোস্তাফিজের মতো ঘটনা নাহিদ রানার সঙ্গে ঘটবে না: বিসিসিআই সচিব",
+              "d_en": "Original Bengali-source description: আইপিএলে মোস্তাফিজের মতো ঘটনা নাহিদ রানার সঙ্গে ঘটবে না: বিসিসিআই সচিব",
+              "d_bn": "আইপিএলে মোস্তাফিজের মতো ঘটনা নাহিদ রানার সঙ্গে ঘটবে না: বিসিসিআই সচিব",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:18:29Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1191217",
+              "en": "Original Bangla headline: ঢামেকে ওষুধ চুরির অভিযোগে দুই নারী আটক",
+              "bn": "ঢামেকে ওষুধ চুরির অভিযোগে দুই নারী আটক",
+              "d_en": "Original Bengali-source description: ঢামেকে ওষুধ চুরির অভিযোগে দুই নারী আটক",
+              "d_bn": "ঢামেকে ওষুধ চুরির অভিযোগে দুই নারী আটক",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:17:51Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/business/economics/7cyu3rbp0n",
+              "en": "Original Bangla headline: সঞ্চয়পত্র কিনলে ১০০ টাকা করে ফি দিতে হবে, শিগগিরই প্রজ্ঞাপন",
+              "bn": "সঞ্চয়পত্র কিনলে ১০০ টাকা করে ফি দিতে হবে, শিগগিরই প্রজ্ঞাপন",
+              "d_en": "Original Bengali-source description: সঞ্চয়পত্র কিনলে ১০০ টাকা করে ফি দিতে হবে, শিগগিরই প্রজ্ঞাপন",
+              "d_bn": "সঞ্চয়পত্র কিনলে ১০০ টাকা করে ফি দিতে হবে, শিগগিরই প্রজ্ঞাপন",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:17:26Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1191216",
+              "en": "Original Bangla headline: ১৭ বছরের কাজ ১৭ মাসে সম্ভব নয়, ধৈর্য ধরতে হবে: পানিসম্পদমন্ত্রী",
+              "bn": "১৭ বছরের কাজ ১৭ মাসে সম্ভব নয়, ধৈর্য ধরতে হবে: পানিসম্পদমন্ত্রী",
+              "d_en": "Original Bengali-source description: ১৭ বছরের কাজ ১৭ মাসে সম্ভব নয়, ধৈর্য ধরতে হবে: পানিসম্পদমন্ত্রী",
+              "d_bn": "১৭ বছরের কাজ ১৭ মাসে সম্ভব নয়, ধৈর্য ধরতে হবে: পানিসম্পদমন্ত্রী",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:17:18Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/video/bangladesh/elbdvpp131",
+              "en": "Original Bangla headline: সাবেক ছাত্রদল নেতা পিয়াসকে হত্যার পর লাশ মেঝেতে রেখে তিন দিন একই ফ্ল্যাটে ছিলেন সাজ্জাদ",
+              "bn": "সাবেক ছাত্রদল নেতা পিয়াসকে হত্যার পর লাশ মেঝেতে রেখে তিন দিন একই ফ্ল্যাটে ছিলেন সাজ্জাদ",
+              "d_en": "Original Bengali-source description: সাবেক ছাত্রদল নেতা পিয়াসকে হত্যার পর লাশ মেঝেতে রেখে তিন দিন একই ফ্ল্যাটে ছিলেন সাজ্জাদ",
+              "d_bn": "সাবেক ছাত্রদল নেতা পিয়াসকে হত্যার পর লাশ মেঝেতে রেখে তিন দিন একই ফ্ল্যাটে ছিলেন সাজ্জাদ",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:16:50Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191215",
+              "en": "Original Bangla headline: কারাগারে ইয়াবা সরবরাহের চেষ্টা, কারারক্ষীসহ গ্রেফতার ৩",
+              "bn": "কারাগারে ইয়াবা সরবরাহের চেষ্টা, কারারক্ষীসহ গ্রেফতার ৩",
+              "d_en": "Original Bengali-source description: কারাগারে ইয়াবা সরবরাহের চেষ্টা, কারারক্ষীসহ গ্রেফতার ৩",
+              "d_bn": "কারাগারে ইয়াবা সরবরাহের চেষ্টা, কারারক্ষীসহ গ্রেফতার ৩",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:16:34Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1191214",
+              "en": "Original Bangla headline: সংসদের সাউন্ড সিস্টেম মেরামতে অনিয়ম, ৫ জনের বিরুদ্ধে দুদকের মামলা",
+              "bn": "সংসদের সাউন্ড সিস্টেম মেরামতে অনিয়ম, ৫ জনের বিরুদ্ধে দুদকের মামলা",
+              "d_en": "Original Bengali-source description: সংসদের সাউন্ড সিস্টেম মেরামতে অনিয়ম, ৫ জনের বিরুদ্ধে দুদকের মামলা",
+              "d_bn": "সংসদের সাউন্ড সিস্টেম মেরামতে অনিয়ম, ৫ জনের বিরুদ্ধে দুদকের মামলা",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:16:18Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/lifestyle/fashion/0dlslt2912",
+              "en": "Original Bangla headline: কলকাতায় বাঙালি বাবু সেজে ঘুরলেন দিলজিৎ দোসাঞ্জ",
+              "bn": "কলকাতায় বাঙালি বাবু সেজে ঘুরলেন দিলজিৎ দোসাঞ্জ",
+              "d_en": "Original Bengali-source description: কলকাতায় বাঙালি বাবু সেজে ঘুরলেন দিলজিৎ দোসাঞ্জ",
+              "d_bn": "কলকাতায় বাঙালি বাবু সেজে ঘুরলেন দিলজিৎ দোসাঞ্জ",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:16:14Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191213",
+              "en": "Original Bangla headline: কারাগারে ইয়াবা সরবরাহের চেষ্টা, কারারক্ষীসহ গ্রেফতার ৩",
+              "bn": "কারাগারে ইয়াবা সরবরাহের চেষ্টা, কারারক্ষীসহ গ্রেফতার ৩",
+              "d_en": "Original Bengali-source description: কারাগারে ইয়াবা সরবরাহের চেষ্টা, কারারক্ষীসহ গ্রেফতার ৩",
+              "d_bn": "কারাগারে ইয়াবা সরবরাহের চেষ্টা, কারারক্ষীসহ গ্রেফতার ৩",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:16:13Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/video/bangladesh/5emjjat7kn",
+              "en": "Original Bangla headline: সাবেক ছাত্রদল নেতা পিয়াসকে হত্যার পর লাশ মেঝেতে রেখে তিন দিন একই ফ্ল্যাটে ছিলেন সাজ্জাদ",
+              "bn": "সাবেক ছাত্রদল নেতা পিয়াসকে হত্যার পর লাশ মেঝেতে রেখে তিন দিন একই ফ্ল্যাটে ছিলেন সাজ্জাদ",
+              "d_en": "Original Bengali-source description: সাবেক ছাত্রদল নেতা পিয়াসকে হত্যার পর লাশ মেঝেতে রেখে তিন দিন একই ফ্ল্যাটে ছিলেন সাজ্জাদ",
+              "d_bn": "সাবেক ছাত্রদল নেতা পিয়াসকে হত্যার পর লাশ মেঝেতে রেখে তিন দিন একই ফ্ল্যাটে ছিলেন সাজ্জাদ",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:16:08Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191212",
+              "en": "Original Bangla headline: বীরশ্রেষ্ঠ মুন্সী আব্দুর রউফের সমাধিতে বিজিবির শ্রদ্ধা",
+              "bn": "বীরশ্রেষ্ঠ মুন্সী আব্দুর রউফের সমাধিতে বিজিবির শ্রদ্ধা",
+              "d_en": "Original Bengali-source description: বীরশ্রেষ্ঠ মুন্সী আব্দুর রউফের সমাধিতে বিজিবির শ্রদ্ধা",
+              "d_bn": "বীরশ্রেষ্ঠ মুন্সী আব্দুর রউফের সমাধিতে বিজিবির শ্রদ্ধা",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:12:31Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/entertainment/tollywood/8qd175u56f",
+              "en": "Original Bangla headline: ‘সাঁতার কেটে বাংলাদেশে চলে যাব’, ভিডিওতে কলকাতার অভিনেত্রী অরিত্রিকা",
+              "bn": "‘সাঁতার কেটে বাংলাদেশে চলে যাব’, ভিডিওতে কলকাতার অভিনেত্রী অরিত্রিকা",
+              "d_en": "Original Bengali-source description: ‘সাঁতার কেটে বাংলাদেশে চলে যাব’, ভিডিওতে কলকাতার অভিনেত্রী অরিত্রিকা",
+              "d_bn": "‘সাঁতার কেটে বাংলাদেশে চলে যাব’, ভিডিওতে কলকাতার অভিনেত্রী অরিত্রিকা",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:11:13Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/video/bangladesh/20g044l2m8",
+              "en": "Original Bangla headline: ছাত্রাবাসে আটকে রেখে মারধর ও অর্থ কেড়ে নেওয়ার অভিযোগ ছাত্রদল নেতার বিরুদ্ধে",
+              "bn": "ছাত্রাবাসে আটকে রেখে মারধর ও অর্থ কেড়ে নেওয়ার অভিযোগ ছাত্রদল নেতার বিরুদ্ধে",
+              "d_en": "Original Bengali-source description: ছাত্রাবাসে আটকে রেখে মারধর ও অর্থ কেড়ে নেওয়ার অভিযোগ ছাত্রদল নেতার বিরুদ্ধে",
+              "d_bn": "ছাত্রাবাসে আটকে রেখে মারধর ও অর্থ কেড়ে নেওয়ার অভিযোগ ছাত্রদল নেতার বিরুদ্ধে",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:07:16Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/world/asia/pfvg9ppt2o",
+              "en": "Original Bangla headline: ফিলিপাইনের সাবেক প্রেসিডেন্ট দুতার্তের মেয়ে ভাইস প্রেসিডেন্ট সারার বিরুদ্ধে অভিশংসন প্রস্তাব পাস",
+              "bn": "ফিলিপাইনের সাবেক প্রেসিডেন্ট দুতার্তের মেয়ে ভাইস প্রেসিডেন্ট সারার বিরুদ্ধে অভিশংসন প্রস্তাব পাস",
+              "d_en": "Original Bengali-source description: ফিলিপাইনের সাবেক প্রেসিডেন্ট দুতার্তের মেয়ে ভাইস প্রেসিডেন্ট সারার বিরুদ্ধে অভিশংসন প্রস্তাব পাস",
+              "d_bn": "ফিলিপাইনের সাবেক প্রেসিডেন্ট দুতার্তের মেয়ে ভাইস প্রেসিডেন্ট সারার বিরুদ্ধে অভিশংসন প্রস্তাব পাস",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:03:28Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.haal.fashion/arrangement/event/3i7ttx85h0",
+              "en": "Original Bangla headline: উইন্টার ফিয়েস্তায় বিশেষ ছাড়, কেনাকাটায় মিলবে বিদেশ ভ্রমণ ও পাঁচ তারকা হোটেলে ডিনারের সুযোগ",
+              "bn": "উইন্টার ফিয়েস্তায় বিশেষ ছাড়, কেনাকাটায় মিলবে বিদেশ ভ্রমণ ও পাঁচ তারকা হোটেলে ডিনারের সুযোগ",
+              "d_en": "Original Bengali-source description: শীতের পোশাক, ফ্যাশন অনুষঙ্গ ও লাইফস্টাইল পণ্যের সমাহারের পাশাপাশি মেলায় থাকছে বিভিন্ন ব্র্যান্ডের বিশেষ মূল্যছাড় এবং আকর্ষণীয় পুরস্কার জেতার সুযোগ।",
+              "d_bn": "শীতের পোশাক, ফ্যাশন অনুষঙ্গ ও লাইফস্টাইল পণ্যের সমাহারের পাশাপাশি মেলায় থাকছে বিভিন্ন ব্র্যান্ডের বিশেষ মূল্যছাড় এবং আকর্ষণীয় পুরস্কার জেতার সুযোগ।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T10:59:49Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/business/industry/w2jpkq22h2",
+              "en": "Original Bangla headline: আনোয়ার গ্রুপ দেশে আনল নতুন বৈদ্যুতিক গাড়ি, দাম কত",
+              "bn": "আনোয়ার গ্রুপ দেশে আনল নতুন বৈদ্যুতিক গাড়ি, দাম কত",
+              "d_en": "Original Bengali-source description: আনোয়ার গ্রুপ দেশে আনল নতুন বৈদ্যুতিক গাড়ি, দাম কত",
+              "d_bn": "আনোয়ার গ্রুপ দেশে আনল নতুন বৈদ্যুতিক গাড়ি, দাম কত",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T10:25:10Z",
+              "date": "2026-12-17"
             }
           ]
         },
@@ -5808,6 +6306,30 @@
               "feed": "rss",
               "language": "bn",
               "publishedAt": "2026-12-17T10:00:19Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/sports/cricket/1191233",
+              "en": "Original Bangla headline: ঘরোয়া ক্রিকেটে স্বপ্ন, ডি থ্রিতে অনিয়মের বিরুদ্ধে হুঁশিয়ারি তামিমের",
+              "bn": "ঘরোয়া ক্রিকেটে স্বপ্ন, ডি থ্রিতে অনিয়মের বিরুদ্ধে হুঁশিয়ারি তামিমের",
+              "d_en": "Original Bengali-source description: ঘরোয়া ক্রিকেটের প্রতিযোগিতা বাড়িয়ে সেখান থেকে ভবিষ্যতের জাতীয় দলের ক্রিকেটার তুলে আনতে চায় বাংলাদেশ ক্রিকেট বোর্ড (বিসিবি)। সেই পরিকল্পনার অংশ ডি থ্রি টুর্নামেন্ট...",
+              "d_bn": "ঘরোয়া ক্রিকেটের প্রতিযোগিতা বাড়িয়ে সেখান থেকে ভবিষ্যতের জাতীয় দলের ক্রিকেটার তুলে আনতে চায় বাংলাদেশ ক্রিকেট বোর্ড (বিসিবি)। সেই পরিকল্পনার অংশ ডি থ্রি টুর্নামেন্ট...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:48:24Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/sports/cricket/1191230",
+              "en": "Original Bangla headline: ‘গত বছরের পরিস্থিতি টেনে আনবেন না’ নাহিদ রানাকে নিয়ে বিসিসিআই সচিব",
+              "bn": "‘গত বছরের পরিস্থিতি টেনে আনবেন না’ নাহিদ রানাকে নিয়ে বিসিসিআই সচিব",
+              "d_en": "Original Bengali-source description: ভারত ও বাংলাদেশের ক্রিকেটীয় সম্পর্কে জমে থাকা বরফ কি তবে গলতে শুরু করেছে! আইপিএলের নিলামে বাংলাদেশের পেসার নাহিদ রানার দল পাওয়ার পর দুই দেশের ক্রিকেটীয় সম্পর্ক নিয়ে ইতিবাচক...",
+              "d_bn": "ভারত ও বাংলাদেশের ক্রিকেটীয় সম্পর্কে জমে থাকা বরফ কি তবে গলতে শুরু করেছে! আইপিএলের নিলামে বাংলাদেশের পেসার নাহিদ রানার দল পাওয়ার পর দুই দেশের ক্রিকেটীয় সম্পর্ক নিয়ে ইতিবাচক...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:45:21Z",
               "date": "2026-12-17"
             }
           ]
@@ -40660,7 +41182,7 @@
     {
       "date": "2026-12",
       "source": "researched-archive",
-      "updatedAt": "2026-12-17T11:12:13Z",
+      "updatedAt": "2026-12-17T11:52:14Z",
       "title_en": "December 2026 — Monthly Affairs",
       "title_bn": "মাসিক কারেন্ট অ্যাফেয়ার্স — ডিসেম্বর ২০২৬",
       "top": [
@@ -55094,6 +55616,402 @@
               "language": "bn",
               "publishedAt": "2026-12-17T09:00:16Z",
               "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191232",
+              "en": "Original Bangla headline: মুক্তিযোদ্ধাদের অভিজ্ঞতা ও সাহসে দেশ গড়তে চাই: এমপি মিলন",
+              "bn": "মুক্তিযোদ্ধাদের অভিজ্ঞতা ও সাহসে দেশ গড়তে চাই: এমপি মিলন",
+              "d_en": "Original Bengali-source description: দেশের স্বাধীনতা ও সার্বভৌমত্ব রক্ষায় প্রয়োজনে বীর মুক্তিযোদ্ধাদের অভিজ্ঞতা কাজে লাগিয়ে সামনের সারিতে থেকে লড়াই করার প্রত্যয় ব্যক্ত করেছেন রাজশাহী-৩ আসনের সংসদ সদস্য অ্যাডভোকেট মো. শফিকুল হক মিলন...",
+              "d_bn": "দেশের স্বাধীনতা ও সার্বভৌমত্ব রক্ষায় প্রয়োজনে বীর মুক্তিযোদ্ধাদের অভিজ্ঞতা কাজে লাগিয়ে সামনের সারিতে থেকে লড়াই করার প্রত্যয় ব্যক্ত করেছেন রাজশাহী-৩ আসনের সংসদ সদস্য অ্যাডভোকেট মো. শফিকুল হক মিলন...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:47:11Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/entertainment/news/1191229",
+              "en": "Original Bangla headline: বাংলাদেশের সিনেমায় মুগ্ধ কেরালার মন্ত্রী, নির্মাতাকে বাড়িতে আমন্ত্রণ",
+              "bn": "বাংলাদেশের সিনেমায় মুগ্ধ কেরালার মন্ত্রী, নির্মাতাকে বাড়িতে আমন্ত্রণ",
+              "d_en": "Original Bengali-source description: ভারতের দক্ষিণ-পশ্চিমাঞ্চলে রাজ্য কেরালা আন্তর্জাতিক চলচ্চিত্র উৎসবে (আইএফএফকে) প্রথম আন্তর্জাতিক প্রদর্শনী হলো মাসুদ হাসান উজ্জ্বল....",
+              "d_bn": "ভারতের দক্ষিণ-পশ্চিমাঞ্চলে রাজ্য কেরালা আন্তর্জাতিক চলচ্চিত্র উৎসবে (আইএফএফকে) প্রথম আন্তর্জাতিক প্রদর্শনী হলো মাসুদ হাসান উজ্জ্বল....",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:44:53Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191228",
+              "en": "Original Bangla headline: গোপালগঞ্জে নির্বাচন অফিসে তালা, বিভিন্ন সরঞ্জাম লুট",
+              "bn": "গোপালগঞ্জে নির্বাচন অফিসে তালা, বিভিন্ন সরঞ্জাম লুট",
+              "d_en": "Original Bengali-source description: ইউনিয়ন পরিষদ নির্বাচনকে কেন্দ্র করে গোপালগঞ্জের কাশিয়ানী উপজেলা নির্বাচন অফিসের বিভিন্ন নির্বাচনি নথিপত্র ও সরঞ্জাম লুট করে তালা দিয়েছে দুর্বৃত্তরা...",
+              "d_bn": "ইউনিয়ন পরিষদ নির্বাচনকে কেন্দ্র করে গোপালগঞ্জের কাশিয়ানী উপজেলা নির্বাচন অফিসের বিভিন্ন নির্বাচনি নথিপত্র ও সরঞ্জাম লুট করে তালা দিয়েছে দুর্বৃত্তরা...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:43:01Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/education/news/1191227",
+              "en": "Original Bangla headline: তদবিরে কোনো শিক্ষক বদলি হলে আবার বদলি করে দেবো: শিক্ষামন্ত্রী",
+              "bn": "তদবিরে কোনো শিক্ষক বদলি হলে আবার বদলি করে দেবো: শিক্ষামন্ত্রী",
+              "d_en": "Original Bengali-source description: শিক্ষকদের বদলিতে আর্থিক লেনদেন ও তদবির বন্ধে ব্যবস্থা নেওয়ার কথা জানিয়েছেন শিক্ষা এবং প্রাথমিক ও গণশিক্ষামন্ত্রী ড. আ ন ম এহছানুল হক মিলন...",
+              "d_bn": "শিক্ষকদের বদলিতে আর্থিক লেনদেন ও তদবির বন্ধে ব্যবস্থা নেওয়ার কথা জানিয়েছেন শিক্ষা এবং প্রাথমিক ও গণশিক্ষামন্ত্রী ড. আ ন ম এহছানুল হক মিলন...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:42:57Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/education/news/1191226",
+              "en": "Original Bangla headline: ২৪ ডিসেম্বর সারাদেশে পাঠ্যবই বিতরণ, কোনো প্রতিষ্ঠান বাদ পড়বে না",
+              "bn": "২৪ ডিসেম্বর সারাদেশে পাঠ্যবই বিতরণ, কোনো প্রতিষ্ঠান বাদ পড়বে না",
+              "d_en": "Original Bengali-source description: বই বিতরণ কার্যক্রম থেকে কোনো শিক্ষাপ্রতিষ্ঠান বাদ পড়বে না। একই দিনে বার্ষিক পরীক্ষার ফলাফল ও নতুন শিক্ষাবর্ষের বই নিয়ে বাড়ি ফিরবে শিক্ষার্থীরা...",
+              "d_bn": "বই বিতরণ কার্যক্রম থেকে কোনো শিক্ষাপ্রতিষ্ঠান বাদ পড়বে না। একই দিনে বার্ষিক পরীক্ষার ফলাফল ও নতুন শিক্ষাবর্ষের বই নিয়ে বাড়ি ফিরবে শিক্ষার্থীরা...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:41:09Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/video/international/gdqtjdivn7",
+              "en": "Original Bangla headline: মন্ত্রিত্ব রেখেই ইসরায়েলে পার্লামেন্ট থেকে ৯ সদস্যের পদত্যাগ",
+              "bn": "মন্ত্রিত্ব রেখেই ইসরায়েলে পার্লামেন্ট থেকে ৯ সদস্যের পদত্যাগ",
+              "d_en": "Original Bengali-source description: মন্ত্রিত্ব রেখেই ইসরায়েলে পার্লামেন্ট থেকে ৯ সদস্যের পদত্যাগ",
+              "d_bn": "মন্ত্রিত্ব রেখেই ইসরায়েলে পার্লামেন্ট থেকে ৯ সদস্যের পদত্যাগ",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:40:00Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191225",
+              "en": "Original Bangla headline: ২৫ বছরের পাঠদান শেষে ফুলেল জিপে শিক্ষকের রাজকীয় বিদায়",
+              "bn": "২৫ বছরের পাঠদান শেষে ফুলেল জিপে শিক্ষকের রাজকীয় বিদায়",
+              "d_en": "Original Bengali-source description: একটি বিদায়। অথচ সেখানে ছিল না কোনো বিচ্ছেদের আনুষ্ঠানিকতা। ছিল শুধু ২৫ বছরের স্মৃতি, শিক্ষার্থীদের ভালোবাসা, সহকর্মীদের শ্রদ্ধা আর প্রিয় মানুষটিকে হারানোর বেদনা...",
+              "d_bn": "একটি বিদায়। অথচ সেখানে ছিল না কোনো বিচ্ছেদের আনুষ্ঠানিকতা। ছিল শুধু ২৫ বছরের স্মৃতি, শিক্ষার্থীদের ভালোবাসা, সহকর্মীদের শ্রদ্ধা আর প্রিয় মানুষটিকে হারানোর বেদনা...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:38:56Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/jago-jobs/news/1191224",
+              "en": "Original Bangla headline: ম্যানেজার পদে নিয়োগ দেবে নগদ, আবেদন অনলাইনে",
+              "bn": "ম্যানেজার পদে নিয়োগ দেবে নগদ, আবেদন অনলাইনে",
+              "d_en": "Original Bengali-source description: অর্থ লেনদেনকারী প্রতিষ্ঠান নগদ লিমিটেড ‘অ্যাপ্লিকেশন সিকিউরিটি ইঞ্জিনিয়ার (সিনিয়র ম্যানেজার টু ম্যানেজার)’ পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ করেছে। এরই মধ্যে আবেদন...",
+              "d_bn": "অর্থ লেনদেনকারী প্রতিষ্ঠান নগদ লিমিটেড ‘অ্যাপ্লিকেশন সিকিউরিটি ইঞ্জিনিয়ার (সিনিয়র ম্যানেজার টু ম্যানেজার)’ পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ করেছে। এরই মধ্যে আবেদন...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:38:55Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/district/bj9xx85vf9",
+              "en": "Original Bangla headline: ‘উনি কি বাঁইচা আছেন, কানতে কানতে চোখের পানি শুকাইয়া যাইতাছে’",
+              "bn": "‘উনি কি বাঁইচা আছেন, কানতে কানতে চোখের পানি শুকাইয়া যাইতাছে’",
+              "d_en": "Original Bengali-source description: নিখোঁজ স্বামীকে নিয়ে এ কথা বলেন রওশন আরা বেগম। আজ বৃহস্পতিবার বেলা ১১টার দিকে চাঁদপুরের মতলব দক্ষিণ উপজেলার টিঅ্যান্ডটি এলাকায় ভাড়া করা বাসায় তাঁর সঙ্গে কথা হয়।",
+              "d_bn": "নিখোঁজ স্বামীকে নিয়ে এ কথা বলেন রওশন আরা বেগম। আজ বৃহস্পতিবার বেলা ১১টার দিকে চাঁদপুরের মতলব দক্ষিণ উপজেলার টিঅ্যান্ডটি এলাকায় ভাড়া করা বাসায় তাঁর সঙ্গে কথা হয়।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:38:44Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191222",
+              "en": "Original Bangla headline: বান্দরবানে ৩ ইটভাটাকে ৯ লাখ টাকা জরিমানা",
+              "bn": "বান্দরবানে ৩ ইটভাটাকে ৯ লাখ টাকা জরিমানা",
+              "d_en": "Original Bengali-source description: বান্দরবানের আলীকদমে অবৈধভাবে ইটভাটা পরিচালনার দায়ে তিনটি প্রতিষ্ঠানকে ৯ লাখ টাকা জরিমানা করেছে ভ্রাম্যমাণ আদালত...",
+              "d_bn": "বান্দরবানের আলীকদমে অবৈধভাবে ইটভাটা পরিচালনার দায়ে তিনটি প্রতিষ্ঠানকে ৯ লাখ টাকা জরিমানা করেছে ভ্রাম্যমাণ আদালত...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:35:17Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/education/news/1191221",
+              "en": "Original Bangla headline: অবসর-কল্যাণের টাকার অপেক্ষায় ৪২ হাজার শিক্ষক, পাওনা ২৭৬১ কোটি",
+              "bn": "অবসর-কল্যাণের টাকার অপেক্ষায় ৪২ হাজার শিক্ষক, পাওনা ২৭৬১ কোটি",
+              "d_en": "Original Bengali-source description: অবসরে যাওয়ার পরও প্রাপ্য অবসর ও কল্যাণ সুবিধার টাকা পাননি বেসরকারি শিক্ষাপ্রতিষ্ঠানের হাজারো শিক্ষক-কর্মচারী। বর্তমানে এ সুবিধার টাকা পেতে জমা দেওয়া ৪২ হাজার...",
+              "d_bn": "অবসরে যাওয়ার পরও প্রাপ্য অবসর ও কল্যাণ সুবিধার টাকা পাননি বেসরকারি শিক্ষাপ্রতিষ্ঠানের হাজারো শিক্ষক-কর্মচারী। বর্তমানে এ সুবিধার টাকা পেতে জমা দেওয়া ৪২ হাজার...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:35:06Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/education/news/1191220",
+              "en": "Original Bangla headline: ডাকসু নির্বাচনে ভোট কারচুপির অভিযোগ ছাত্রদল নেতা ইয়ানাথের",
+              "bn": "ডাকসু নির্বাচনে ভোট কারচুপির অভিযোগ ছাত্রদল নেতা ইয়ানাথের",
+              "d_en": "Original Bengali-source description: তার দাবি, একাধিকবার ভোট দেওয়ার অভিযোগে তার দুটি ভোট বাতিল করা হলেও প্রতিপক্ষকে দুই ভোটের ব্যবধানে বিজয়ী ঘোষণা করা হয়। এ বিষয়ে তৎকালীন প্রশাসনের কাছে...",
+              "d_bn": "তার দাবি, একাধিকবার ভোট দেওয়ার অভিযোগে তার দুটি ভোট বাতিল করা হলেও প্রতিপক্ষকে দুই ভোটের ব্যবধানে বিজয়ী ঘোষণা করা হয়। এ বিষয়ে তৎকালীন প্রশাসনের কাছে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:33:53Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.bigganchinta.com/technology/4h768tcnml",
+              "en": "Original Bangla headline: গুগল ম্যাপসে যেভাবে ভ্রমণের পরিকল্পনা করা যায়",
+              "bn": "গুগল ম্যাপসে যেভাবে ভ্রমণের পরিকল্পনা করা যায়",
+              "d_en": "Original Bengali-source description: গুগল ম্যাপসে যেভাবে ভ্রমণের পরিকল্পনা করা যায়",
+              "d_bn": "গুগল ম্যাপসে যেভাবে ভ্রমণের পরিকল্পনা করা যায়",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:29:54Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/zsw8eve4ye",
+              "en": "Original Bangla headline: একই প্রস্তাব, দুই পাঠ",
+              "bn": "একই প্রস্তাব, দুই পাঠ",
+              "d_en": "Original Bengali-source description: একই প্রস্তাব, দুই পাঠ",
+              "d_bn": "একই প্রস্তাব, দুই পাঠ",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:27:23Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/world/india/e2dsjrtu5b",
+              "en": "Original Bangla headline: আসানসোলের কয়লাখনিতে আরও ১৫ মরদেহ উদ্ধার, এখনো নিখোঁজ ২৫ শ্রমিক",
+              "bn": "আসানসোলের কয়লাখনিতে আরও ১৫ মরদেহ উদ্ধার, এখনো নিখোঁজ ২৫ শ্রমিক",
+              "d_en": "Original Bengali-source description: পশ্চিমবঙ্গের চিনাকুড়ি কয়লাখনিতে বিস্ফোরণের চার দিন পরও উদ্ধারকাজ চলছে। আজ আরও ১৫ জনের মরদেহ উদ্ধারের পর নিহতের সংখ্যা বেড়ে দাঁড়িয়েছে ৩৩।",
+              "d_bn": "পশ্চিমবঙ্গের চিনাকুড়ি কয়লাখনিতে বিস্ফোরণের চার দিন পরও উদ্ধারকাজ চলছে। আজ আরও ১৫ জনের মরদেহ উদ্ধারের পর নিহতের সংখ্যা বেড়ে দাঁড়িয়েছে ৩৩।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:25:09Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/education/news/1191219",
+              "en": "Original Bangla headline: নতুন পে-স্কেলে বেতন পেতে এমপিও শিক্ষকদের অপেক্ষা বাড়ছে",
+              "bn": "নতুন পে-স্কেলে বেতন পেতে এমপিও শিক্ষকদের অপেক্ষা বাড়ছে",
+              "d_en": "Original Bengali-source description: নবম পে-স্কেলে অন্তর্ভুক্তির জন্য পৃথক গেজেট জারির অপেক্ষায় রয়েছেন এমপিওভুক্ত শিক্ষক-কর্মচারীরা। শিক্ষা মন্ত্রণালয় থেকে অর্থ বিভাগে চিঠি পাঠানোর প্রায়...",
+              "d_bn": "নবম পে-স্কেলে অন্তর্ভুক্তির জন্য পৃথক গেজেট জারির অপেক্ষায় রয়েছেন এমপিওভুক্ত শিক্ষক-কর্মচারীরা। শিক্ষা মন্ত্রণালয় থেকে অর্থ বিভাগে চিঠি পাঠানোর প্রায়...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:24:43Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://trust.prothomalo.com/activities/alor-school/a02h7dzsz4",
+              "en": "Original Bangla headline: আলোর পাঠশালাগুলোতে মহান বিজয় দিবস উদযাপন",
+              "bn": "আলোর পাঠশালাগুলোতে মহান বিজয় দিবস উদযাপন",
+              "d_en": "Original Bengali-source description: আলোর পাঠশালাগুলোতে মহান বিজয় দিবস উদযাপন",
+              "d_bn": "আলোর পাঠশালাগুলোতে মহান বিজয় দিবস উদযাপন",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:20:00Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/sports/cricket/dcp7kzalo4",
+              "en": "Original Bangla headline: আইপিএলে মোস্তাফিজের মতো ঘটনা নাহিদ রানার সঙ্গে ঘটবে না: বিসিসিআই সচিব",
+              "bn": "আইপিএলে মোস্তাফিজের মতো ঘটনা নাহিদ রানার সঙ্গে ঘটবে না: বিসিসিআই সচিব",
+              "d_en": "Original Bengali-source description: আইপিএলে মোস্তাফিজের মতো ঘটনা নাহিদ রানার সঙ্গে ঘটবে না: বিসিসিআই সচিব",
+              "d_bn": "আইপিএলে মোস্তাফিজের মতো ঘটনা নাহিদ রানার সঙ্গে ঘটবে না: বিসিসিআই সচিব",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:18:29Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1191217",
+              "en": "Original Bangla headline: ঢামেকে ওষুধ চুরির অভিযোগে দুই নারী আটক",
+              "bn": "ঢামেকে ওষুধ চুরির অভিযোগে দুই নারী আটক",
+              "d_en": "Original Bengali-source description: ঢামেকে ওষুধ চুরির অভিযোগে দুই নারী আটক",
+              "d_bn": "ঢামেকে ওষুধ চুরির অভিযোগে দুই নারী আটক",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:17:51Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/business/economics/7cyu3rbp0n",
+              "en": "Original Bangla headline: সঞ্চয়পত্র কিনলে ১০০ টাকা করে ফি দিতে হবে, শিগগিরই প্রজ্ঞাপন",
+              "bn": "সঞ্চয়পত্র কিনলে ১০০ টাকা করে ফি দিতে হবে, শিগগিরই প্রজ্ঞাপন",
+              "d_en": "Original Bengali-source description: সঞ্চয়পত্র কিনলে ১০০ টাকা করে ফি দিতে হবে, শিগগিরই প্রজ্ঞাপন",
+              "d_bn": "সঞ্চয়পত্র কিনলে ১০০ টাকা করে ফি দিতে হবে, শিগগিরই প্রজ্ঞাপন",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:17:26Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1191216",
+              "en": "Original Bangla headline: ১৭ বছরের কাজ ১৭ মাসে সম্ভব নয়, ধৈর্য ধরতে হবে: পানিসম্পদমন্ত্রী",
+              "bn": "১৭ বছরের কাজ ১৭ মাসে সম্ভব নয়, ধৈর্য ধরতে হবে: পানিসম্পদমন্ত্রী",
+              "d_en": "Original Bengali-source description: ১৭ বছরের কাজ ১৭ মাসে সম্ভব নয়, ধৈর্য ধরতে হবে: পানিসম্পদমন্ত্রী",
+              "d_bn": "১৭ বছরের কাজ ১৭ মাসে সম্ভব নয়, ধৈর্য ধরতে হবে: পানিসম্পদমন্ত্রী",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:17:18Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/video/bangladesh/elbdvpp131",
+              "en": "Original Bangla headline: সাবেক ছাত্রদল নেতা পিয়াসকে হত্যার পর লাশ মেঝেতে রেখে তিন দিন একই ফ্ল্যাটে ছিলেন সাজ্জাদ",
+              "bn": "সাবেক ছাত্রদল নেতা পিয়াসকে হত্যার পর লাশ মেঝেতে রেখে তিন দিন একই ফ্ল্যাটে ছিলেন সাজ্জাদ",
+              "d_en": "Original Bengali-source description: সাবেক ছাত্রদল নেতা পিয়াসকে হত্যার পর লাশ মেঝেতে রেখে তিন দিন একই ফ্ল্যাটে ছিলেন সাজ্জাদ",
+              "d_bn": "সাবেক ছাত্রদল নেতা পিয়াসকে হত্যার পর লাশ মেঝেতে রেখে তিন দিন একই ফ্ল্যাটে ছিলেন সাজ্জাদ",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:16:50Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191215",
+              "en": "Original Bangla headline: কারাগারে ইয়াবা সরবরাহের চেষ্টা, কারারক্ষীসহ গ্রেফতার ৩",
+              "bn": "কারাগারে ইয়াবা সরবরাহের চেষ্টা, কারারক্ষীসহ গ্রেফতার ৩",
+              "d_en": "Original Bengali-source description: কারাগারে ইয়াবা সরবরাহের চেষ্টা, কারারক্ষীসহ গ্রেফতার ৩",
+              "d_bn": "কারাগারে ইয়াবা সরবরাহের চেষ্টা, কারারক্ষীসহ গ্রেফতার ৩",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:16:34Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1191214",
+              "en": "Original Bangla headline: সংসদের সাউন্ড সিস্টেম মেরামতে অনিয়ম, ৫ জনের বিরুদ্ধে দুদকের মামলা",
+              "bn": "সংসদের সাউন্ড সিস্টেম মেরামতে অনিয়ম, ৫ জনের বিরুদ্ধে দুদকের মামলা",
+              "d_en": "Original Bengali-source description: সংসদের সাউন্ড সিস্টেম মেরামতে অনিয়ম, ৫ জনের বিরুদ্ধে দুদকের মামলা",
+              "d_bn": "সংসদের সাউন্ড সিস্টেম মেরামতে অনিয়ম, ৫ জনের বিরুদ্ধে দুদকের মামলা",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:16:18Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/lifestyle/fashion/0dlslt2912",
+              "en": "Original Bangla headline: কলকাতায় বাঙালি বাবু সেজে ঘুরলেন দিলজিৎ দোসাঞ্জ",
+              "bn": "কলকাতায় বাঙালি বাবু সেজে ঘুরলেন দিলজিৎ দোসাঞ্জ",
+              "d_en": "Original Bengali-source description: কলকাতায় বাঙালি বাবু সেজে ঘুরলেন দিলজিৎ দোসাঞ্জ",
+              "d_bn": "কলকাতায় বাঙালি বাবু সেজে ঘুরলেন দিলজিৎ দোসাঞ্জ",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:16:14Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191213",
+              "en": "Original Bangla headline: কারাগারে ইয়াবা সরবরাহের চেষ্টা, কারারক্ষীসহ গ্রেফতার ৩",
+              "bn": "কারাগারে ইয়াবা সরবরাহের চেষ্টা, কারারক্ষীসহ গ্রেফতার ৩",
+              "d_en": "Original Bengali-source description: কারাগারে ইয়াবা সরবরাহের চেষ্টা, কারারক্ষীসহ গ্রেফতার ৩",
+              "d_bn": "কারাগারে ইয়াবা সরবরাহের চেষ্টা, কারারক্ষীসহ গ্রেফতার ৩",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:16:13Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/video/bangladesh/5emjjat7kn",
+              "en": "Original Bangla headline: সাবেক ছাত্রদল নেতা পিয়াসকে হত্যার পর লাশ মেঝেতে রেখে তিন দিন একই ফ্ল্যাটে ছিলেন সাজ্জাদ",
+              "bn": "সাবেক ছাত্রদল নেতা পিয়াসকে হত্যার পর লাশ মেঝেতে রেখে তিন দিন একই ফ্ল্যাটে ছিলেন সাজ্জাদ",
+              "d_en": "Original Bengali-source description: সাবেক ছাত্রদল নেতা পিয়াসকে হত্যার পর লাশ মেঝেতে রেখে তিন দিন একই ফ্ল্যাটে ছিলেন সাজ্জাদ",
+              "d_bn": "সাবেক ছাত্রদল নেতা পিয়াসকে হত্যার পর লাশ মেঝেতে রেখে তিন দিন একই ফ্ল্যাটে ছিলেন সাজ্জাদ",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:16:08Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191212",
+              "en": "Original Bangla headline: বীরশ্রেষ্ঠ মুন্সী আব্দুর রউফের সমাধিতে বিজিবির শ্রদ্ধা",
+              "bn": "বীরশ্রেষ্ঠ মুন্সী আব্দুর রউফের সমাধিতে বিজিবির শ্রদ্ধা",
+              "d_en": "Original Bengali-source description: বীরশ্রেষ্ঠ মুন্সী আব্দুর রউফের সমাধিতে বিজিবির শ্রদ্ধা",
+              "d_bn": "বীরশ্রেষ্ঠ মুন্সী আব্দুর রউফের সমাধিতে বিজিবির শ্রদ্ধা",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:12:31Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/entertainment/tollywood/8qd175u56f",
+              "en": "Original Bangla headline: ‘সাঁতার কেটে বাংলাদেশে চলে যাব’, ভিডিওতে কলকাতার অভিনেত্রী অরিত্রিকা",
+              "bn": "‘সাঁতার কেটে বাংলাদেশে চলে যাব’, ভিডিওতে কলকাতার অভিনেত্রী অরিত্রিকা",
+              "d_en": "Original Bengali-source description: ‘সাঁতার কেটে বাংলাদেশে চলে যাব’, ভিডিওতে কলকাতার অভিনেত্রী অরিত্রিকা",
+              "d_bn": "‘সাঁতার কেটে বাংলাদেশে চলে যাব’, ভিডিওতে কলকাতার অভিনেত্রী অরিত্রিকা",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:11:13Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/video/bangladesh/20g044l2m8",
+              "en": "Original Bangla headline: ছাত্রাবাসে আটকে রেখে মারধর ও অর্থ কেড়ে নেওয়ার অভিযোগ ছাত্রদল নেতার বিরুদ্ধে",
+              "bn": "ছাত্রাবাসে আটকে রেখে মারধর ও অর্থ কেড়ে নেওয়ার অভিযোগ ছাত্রদল নেতার বিরুদ্ধে",
+              "d_en": "Original Bengali-source description: ছাত্রাবাসে আটকে রেখে মারধর ও অর্থ কেড়ে নেওয়ার অভিযোগ ছাত্রদল নেতার বিরুদ্ধে",
+              "d_bn": "ছাত্রাবাসে আটকে রেখে মারধর ও অর্থ কেড়ে নেওয়ার অভিযোগ ছাত্রদল নেতার বিরুদ্ধে",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:07:16Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/world/asia/pfvg9ppt2o",
+              "en": "Original Bangla headline: ফিলিপাইনের সাবেক প্রেসিডেন্ট দুতার্তের মেয়ে ভাইস প্রেসিডেন্ট সারার বিরুদ্ধে অভিশংসন প্রস্তাব পাস",
+              "bn": "ফিলিপাইনের সাবেক প্রেসিডেন্ট দুতার্তের মেয়ে ভাইস প্রেসিডেন্ট সারার বিরুদ্ধে অভিশংসন প্রস্তাব পাস",
+              "d_en": "Original Bengali-source description: ফিলিপাইনের সাবেক প্রেসিডেন্ট দুতার্তের মেয়ে ভাইস প্রেসিডেন্ট সারার বিরুদ্ধে অভিশংসন প্রস্তাব পাস",
+              "d_bn": "ফিলিপাইনের সাবেক প্রেসিডেন্ট দুতার্তের মেয়ে ভাইস প্রেসিডেন্ট সারার বিরুদ্ধে অভিশংসন প্রস্তাব পাস",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:03:28Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.haal.fashion/arrangement/event/3i7ttx85h0",
+              "en": "Original Bangla headline: উইন্টার ফিয়েস্তায় বিশেষ ছাড়, কেনাকাটায় মিলবে বিদেশ ভ্রমণ ও পাঁচ তারকা হোটেলে ডিনারের সুযোগ",
+              "bn": "উইন্টার ফিয়েস্তায় বিশেষ ছাড়, কেনাকাটায় মিলবে বিদেশ ভ্রমণ ও পাঁচ তারকা হোটেলে ডিনারের সুযোগ",
+              "d_en": "Original Bengali-source description: শীতের পোশাক, ফ্যাশন অনুষঙ্গ ও লাইফস্টাইল পণ্যের সমাহারের পাশাপাশি মেলায় থাকছে বিভিন্ন ব্র্যান্ডের বিশেষ মূল্যছাড় এবং আকর্ষণীয় পুরস্কার জেতার সুযোগ।",
+              "d_bn": "শীতের পোশাক, ফ্যাশন অনুষঙ্গ ও লাইফস্টাইল পণ্যের সমাহারের পাশাপাশি মেলায় থাকছে বিভিন্ন ব্র্যান্ডের বিশেষ মূল্যছাড় এবং আকর্ষণীয় পুরস্কার জেতার সুযোগ।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T10:59:49Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/business/industry/w2jpkq22h2",
+              "en": "Original Bangla headline: আনোয়ার গ্রুপ দেশে আনল নতুন বৈদ্যুতিক গাড়ি, দাম কত",
+              "bn": "আনোয়ার গ্রুপ দেশে আনল নতুন বৈদ্যুতিক গাড়ি, দাম কত",
+              "d_en": "Original Bengali-source description: আনোয়ার গ্রুপ দেশে আনল নতুন বৈদ্যুতিক গাড়ি, দাম কত",
+              "d_bn": "আনোয়ার গ্রুপ দেশে আনল নতুন বৈদ্যুতিক গাড়ি, দাম কত",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T10:25:10Z",
+              "date": "2026-12-17"
             }
           ]
         },
@@ -56536,6 +57454,30 @@
               "feed": "rss",
               "language": "bn",
               "publishedAt": "2026-12-17T10:00:19Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/sports/cricket/1191233",
+              "en": "Original Bangla headline: ঘরোয়া ক্রিকেটে স্বপ্ন, ডি থ্রিতে অনিয়মের বিরুদ্ধে হুঁশিয়ারি তামিমের",
+              "bn": "ঘরোয়া ক্রিকেটে স্বপ্ন, ডি থ্রিতে অনিয়মের বিরুদ্ধে হুঁশিয়ারি তামিমের",
+              "d_en": "Original Bengali-source description: ঘরোয়া ক্রিকেটের প্রতিযোগিতা বাড়িয়ে সেখান থেকে ভবিষ্যতের জাতীয় দলের ক্রিকেটার তুলে আনতে চায় বাংলাদেশ ক্রিকেট বোর্ড (বিসিবি)। সেই পরিকল্পনার অংশ ডি থ্রি টুর্নামেন্ট...",
+              "d_bn": "ঘরোয়া ক্রিকেটের প্রতিযোগিতা বাড়িয়ে সেখান থেকে ভবিষ্যতের জাতীয় দলের ক্রিকেটার তুলে আনতে চায় বাংলাদেশ ক্রিকেট বোর্ড (বিসিবি)। সেই পরিকল্পনার অংশ ডি থ্রি টুর্নামেন্ট...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:48:24Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/sports/cricket/1191230",
+              "en": "Original Bangla headline: ‘গত বছরের পরিস্থিতি টেনে আনবেন না’ নাহিদ রানাকে নিয়ে বিসিসিআই সচিব",
+              "bn": "‘গত বছরের পরিস্থিতি টেনে আনবেন না’ নাহিদ রানাকে নিয়ে বিসিসিআই সচিব",
+              "d_en": "Original Bengali-source description: ভারত ও বাংলাদেশের ক্রিকেটীয় সম্পর্কে জমে থাকা বরফ কি তবে গলতে শুরু করেছে! আইপিএলের নিলামে বাংলাদেশের পেসার নাহিদ রানার দল পাওয়ার পর দুই দেশের ক্রিকেটীয় সম্পর্ক নিয়ে ইতিবাচক...",
+              "d_bn": "ভারত ও বাংলাদেশের ক্রিকেটীয় সম্পর্কে জমে থাকা বরফ কি তবে গলতে শুরু করেছে! আইপিএলের নিলামে বাংলাদেশের পেসার নাহিদ রানার দল পাওয়ার পর দুই দেশের ক্রিকেটীয় সম্পর্ক নিয়ে ইতিবাচক...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:45:21Z",
               "date": "2026-12-17"
             }
           ]
@@ -62391,6 +63333,72 @@
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "source-language-only"
+            },
+            {
+              "src": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+              "en": "TikTok fined €1.9bn and told to stop 'addictive features'",
+              "bn": "",
+              "d_en": "TikTok has been fined €1.91bn (£1.6bn) and told to remove \"addictive features\" such as infinite scroll on its platform in the European Union (EU). The European Commission said the Chinese-owned company had failed to address risks relating to the harm of users. Henna Virkkunen, the one of the commissioners responsible for technology, said TikTok \"functions like a slot machine, that even minors can access 24/7\". The social media platform said it strongly disagreed with the decision and would be appealing. A TikTok spokesperson told the BBC that the Commission \"chose to disregard\" proposals it had put forward, adding the decision was not based on \"objective evidence\". In a post on its website , external , it called it \"a political decision to walk away without meaningful engagement on our proposals, despite publicly stating they would carefully review them only last week\". The platform, which has 189 million users in the EU, said the fine should not have been imposed. But the Commission said TikTok failed to put in measures mitigating risks related to addictive design. It said features such as autoplay and highly personalised feeds \"reinforce the excessive and compulsive use of its service, making it extremely difficult for many users to disengage\". Virkkunen said the platform \"must now adapt its design and set effective usage boundaries and safeguards\". \"TikTok's tools to curb excessive use, such as its screen-time limits, do not effectively help users manage their time on the platform,\" the Commission said. Under the Digital Services Act, large online platforms have to submit risk assessments of features which could affect physical or mental wellbeing.",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T11:38:23Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T11:38:23Z",
+                "what": "TikTok has been fined €1.91bn (£1.6bn) and told to remove \"addictive features\" such as infinite scroll on its platform in the European Union (EU). The European Commission said the Chinese-owned company had failed to address risks relating to the harm of users. Henna Virkkunen, the one of the commissioners responsible for technology, said TikTok \"functions like a slot machine, that even minors can access 24/7\". The social media platform said it strongly disagreed with the decision and would be appealing. A TikTok spokesperson told the BBC that the Commission \"chose to disregard\" proposals it had put forward, adding the decision was not based on \"objective evidence\". In a post on its website , external , it called it \"a political decision to walk away without meaningful engagement on our proposals, despite publicly stating they would carefully review them only last week\". The platform, which has 189 million users in the EU, said the fine should not have been imposed. But the Commission said TikTok failed to put in measures mitigating risks related to addictive design. It said features such as autoplay and highly personalised feeds \"reinforce the excessive and compulsive use of its service, making it extremely difficult for many users to disengage\". Virkkunen said the platform \"must now adapt its design and set effective usage boundaries and safeguards\". \"TikTok's tools to curb excessive use, such as its screen-time limits, do not effectively help users manage their time on the platform,\" the Commission said. Under the Digital Services Act, large online platforms have to submit risk assessments of features which could affect physical or mental wellbeing."
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
+              "en": "Seven missing after fire breaks out on tanker off Djibouti's coast",
+              "bn": "",
+              "d_en": "The fire began on the tanker near the Bab al-Mandab Strait that separates Djibouti and Yemen Seven people are missing and 19 others have been rescued after a fire broke out on board a Saudi-linked tanker off Djibouti, its finance minister says. Ilyas Dawaleh said the Dominica-flagged oil products carrier Lilac had unloaded its cargo at the port of Djibouti and was sailing through international waters in the Gulf of Aden when the fire started. He added that the cause was unknown. Djibouti's navy and French forces are searching for the missing crew. The UK Maritime Trade Operations centre said it had received a report that a tanker was hit by an unknown projectile 33 nautical miles (61km) north-east of the port on Wednesday, resulting in multiple casualties and the vessel sinking. It gave no further details but advised other vessels to exercise caution in the area, which is not far from the Bab al-Mandab Strait waterway connecting the Gulf of Aden and the Red Sea. An analyst at maritime security firm Vanguard Tech told AFP news agency that the tanker was likely to have been attacked by Yemen's Iran-backed Houthi movement, which is fighting Saudi-backed pro-government forces in the country's civil war and controls territory overlooking Bab al-Mandab. MT Lilac is operated by a Dubai-based company controlled by the Bakri Group, a Saudi family-run energy and shipping conglomerate, according to shipping news outlet Lloyd's List. It was headed to Fujairah in the United Arab Emirates when the fire broke out. The Houthis began attacking commercial shipping in the Red Sea and the Gulf of Aden with missiles, drones and small boats soon after the start of the Gaza war in 2023, saying they were acting in support of the Palestinians. Hundreds of vessels were targeted, four were sunk, and nine crew members were killed before the Houthis paused their attacks last year in response to the Gaza ceasefire. In July, they announced a \"maritime embargo\" on Saudi Arabia and threatened to target Saudi-linked ships in retaliation for what they consider a Saudi blockade of ports and airports in their territory, as well as an air strike on Sanaa airport that they blamed on the kingdom. There was a surge in Houthi attacks on ships in the Red Sea in July and August, when the Egyptian-owned cargo vessel Tihamah and a Yemeni coastguard vessel were struck by missiles in the Bab al-Mandab Strait, killing six people .",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T11:22:57Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T11:22:57Z",
+                "what": "The fire began on the tanker near the Bab al-Mandab Strait that separates Djibouti and Yemen Seven people are missing and 19 others have been rescued after a fire broke out on board a Saudi-linked tanker off Djibouti, its finance minister says. Ilyas Dawaleh said the Dominica-flagged oil products carrier Lilac had unloaded its cargo at the port of Djibouti and was sailing through international waters in the Gulf of Aden when the fire started. He added that the cause was unknown. Djibouti's navy and French forces are searching for the missing crew. The UK Maritime Trade Operations centre said it had received a report that a tanker was hit by an unknown projectile 33 nautical miles (61km) north-east of the port on Wednesday, resulting in multiple casualties and the vessel sinking. It gave no further details but advised other vessels to exercise caution in the area, which is not far from the Bab al-Mandab Strait waterway connecting the Gulf of Aden and the Red Sea. An analyst at maritime security firm Vanguard Tech told AFP news agency that the tanker was likely to have been attacked by Yemen's Iran-backed Houthi movement, which is fighting Saudi-backed pro-government forces in the country's civil war and controls territory overlooking Bab al-Mandab. MT Lilac is operated by a Dubai-based company controlled by the Bakri Group, a Saudi family-run energy and shipping conglomerate, according to shipping news outlet Lloyd's List. It was headed to Fujairah in the United Arab Emirates when the fire broke out. The Houthis began attacking commercial shipping in the Red Sea and the Gulf of Aden with missiles, drones and small boats soon after the start of the Gaza war in 2023, saying they were acting in support of the Palestinians. Hundreds of vessels were targeted, four were sunk, "
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/sports/other-sports/y25wcy8wrm",
+              "en": "Original Bangla headline: ফাহাদকে নিয়ে ইউরোপ অভিযানে নিয়াজ, লক্ষ্য গ্র্যান্ডমাস্টার",
+              "bn": "ফাহাদকে নিয়ে ইউরোপ অভিযানে নিয়াজ, লক্ষ্য গ্র্যান্ডমাস্টার",
+              "d_en": "Original Bengali-source description: ইউরোপে তাঁদের প্রথম গন্তব্য পোল্যান্ড। ১২ ডিসেম্বর দেশ ছেড়েছেন, ফিরবেন ২৩ জানুয়ারি।",
+              "d_bn": "ইউরোপে তাঁদের প্রথম গন্তব্য পোল্যান্ড। ১২ ডিসেম্বর দেশ ছেড়েছেন, ফিরবেন ২৩ জানুয়ারি।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:11:11Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/world/israeli-pm-eisenkot-meet-trump-22-dec-his-office-says-1635946",
+              "en": "Israeli PM Eisenkot to meet Trump on 22 Dec, his office says",
+              "bn": "",
+              "d_en": "Israeli Prime Minister Gadi Eisenkot will meet US President Donald Trump in the United States on 22 December, Eisenkot's office said today (17 December). Eisenkot's office said the meeting would take place at 4pm ET (2100 GMT) and that Eisenkot would return to Israel straight after what it said would be \"a flash visit for the purpose of an introductory work meeting\". A US official said on 13 December that the meeting would take place at Trump's private members' club Mar-a-Lago in Palm Beach, Florida, where he is spending the holidays. Eisenkot's office confirmed the venue. Analysts say Eisenkot's replacement of Netanyahu could mean less public friction with Washington and a greater willingness to turn military gains into diplomatic arrangements. Eisenkot has promised Israel would honour its commitment to implementing Trump's stalled peace plan for the Gaza Strip. Trump this week described Eisenkot as \"a great warrior\" and has previously said the two are \"on the same wavelength\" regarding Iran. Israeli Prime Minister Gadi Eisenkot / Donald Trump / USA / Israel While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T10:20:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T10:20:00Z",
+                "what": "Israeli Prime Minister Gadi Eisenkot will meet US President Donald Trump in the United States on 22 December, Eisenkot's office said today (17 December). Eisenkot's office said the meeting would take place at 4pm ET (2100 GMT) and that Eisenkot would return to Israel straight after what it said would be \"a flash visit for the purpose of an introductory work meeting\". A US official said on 13 December that the meeting would take place at Trump's private members' club Mar-a-Lago in Palm Beach, Florida, where he is spending the holidays. Eisenkot's office confirmed the venue. Analysts say Eisenkot's replacement of Netanyahu could mean less public friction with Washington and a greater willingness to turn military gains into diplomatic arrangements. Eisenkot has promised Israel would honour its commitment to implementing Trump's stalled peace plan for the Gaza Strip. Trump this week described Eisenkot as \"a great warrior\" and has previously said the two are \"on the same wavelength\" regarding Iran. Israeli Prime Minister Gadi Eisenkot / Donald Trump / USA / Israel While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             }
           ]
         },
@@ -64934,6 +65942,42 @@
               "det": {
                 "upd": "2026-12-17T09:15:00Z",
                 "what": "The Asian Development Bank (ADB) and the government of Bangladesh today (17 December) signed four loan agreements worth a combined $795.19 million to improve education outcomes, increase agricultural productivity, expand access to safe water and sanitation, and modernise passenger rail services. With the latest agreements, ADB's sovereign lending commitments to Bangladesh in 2026 have reached $2.69 billion, according to the reports. Md Shahriar Kader Siddiky, secretary of the Economic Relations Division (ERD), and Qingfeng Zhang, ADB country director for Bangladesh, signed the agreements on behalf of the government and ADB, respectively, at the ERD office in Dhaka. \"These investments will make a difference in people's daily lives,\" Zhang said. \"More students will have the chance to learn and succeed, more farmers will be able to earn more from what they grow, and communities will benefit from safer water and more reliable rail travel. Better services and stronger connections will help Bangladesh build a more competitive and inclusive economy.\" A $300 million results-based loan, complemented by a $50 million grant from the Global Partnership for Education, will support the government's NextGen Education Program. The programme covers pre-primary to secondary education across general, madrasa and vocational streams. It is expected to reach more than 21 million students at around 65,000 government primary schools and 31,000 secondary institutions. It will also support skills development for 852,000 teachers, education leaders and managers. A $100 million concessional loan for the High-Value Crop Commercialisation and Productivity Improvement Project will help more than 190,000 farmers increase yields, reduce post-harvest losses and access higher-value markets. An additional"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+              "en": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+              "bn": "",
+              "d_en": "Former President Rodrigo Duterte's daughter had planned to run for president in 2028 The Philippine Senate has voted to oust Vice-President Sara Duterte and ban her from holding public office as it found her guilty of amassing unexplained wealth. The decision of the Senate impeachment court on Thursday deals a serious blow to Duterte's plans to run for president in 2028 , where she is the clear frontrunner. The Philippines is now entering uncharted political waters. Duterte is the first vice-president to be ousted after conviction in an impeachment trial and her case will test how processes in its aftermath are implemented. Duterte's lawyer told reporters he had not yet discussed next steps with the 48-year-old vice-president, who did not attend the verdict hearing. Sara Duterte: The 'alpha' VP who picked a fight with Philippines' president There is no appeal process for an impeachment under Philippine law. A vacancy in the vice-presidency is usually filled by the president, who nominates a replacement from among members of the Senate and the House of Representatives. The nominee must also be confirmed by both chambers of Congress. This has happened before, in 2001, when Joseph Estrada's removal as president on corruption charges led to his vice-president Gloria Arroyo taking over. Arroyo then nominated a senator, Teofisto Guingona, to take over as vice-president. Thursday's nail-biter session saw 15 guilty votes cast, meeting the two-thirds threshold of the 20 senators present that was needed to convict Duterte. Four voted not guilty while one senator entered a \"mistrial\" vote - this was counted as an abstention.",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T11:20:14Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T11:20:14Z",
+                "what": "Former President Rodrigo Duterte's daughter had planned to run for president in 2028 The Philippine Senate has voted to oust Vice-President Sara Duterte and ban her from holding public office as it found her guilty of amassing unexplained wealth. The decision of the Senate impeachment court on Thursday deals a serious blow to Duterte's plans to run for president in 2028 , where she is the clear frontrunner. The Philippines is now entering uncharted political waters. Duterte is the first vice-president to be ousted after conviction in an impeachment trial and her case will test how processes in its aftermath are implemented. Duterte's lawyer told reporters he had not yet discussed next steps with the 48-year-old vice-president, who did not attend the verdict hearing. Sara Duterte: The 'alpha' VP who picked a fight with Philippines' president There is no appeal process for an impeachment under Philippine law. A vacancy in the vice-presidency is usually filled by the president, who nominates a replacement from among members of the Senate and the House of Representatives. The nominee must also be confirmed by both chambers of Congress. This has happened before, in 2001, when Joseph Estrada's removal as president on corruption charges led to his vice-president Gloria Arroyo taking over. Arroyo then nominated a senator, Teofisto Guingona, to take over as vice-president. Thursday's nail-biter session saw 15 guilty votes cast, meeting the two-thirds threshold of the 20 senators present that was needed to convict Duterte. Four voted not guilty while one senator entered a \"mistrial\" vote - this was counted as an abstention."
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro?at_medium=RSS&at_campaign=rss",
+              "en": "What's in the new Epstein bill and why is Trump trying to block it?",
+              "bn": "",
+              "d_en": "Watch: Moment Trump's Epstein files veto comes minutes before deadline The US Congress is in a battle with President Donald Trump as it tries to pass a bill aimed at compelling officials to release more files connected to the late convicted sex offender Jeffrey Epstein. Trump vetoed the bill on Wednesday just before it was due to enter into law. Congress now plans to use its powers to override him. This is what the legislation would set out to do, how it differs from the previous Epstein act and what could happen next in the political saga. The bill vows to empower survivors of Epstein's abuse. Its essential aim is to provide an enforcement mechanism for the first transparency act, which passed in late 2025 with Trump's signature, but did not deliver the results sought by Epstein campaigners. The bill would allow survivors, members of Congress and individual US states to sue the Department of Justice (DOJ) for any perceived failures to comply with the act. If passed into law, it will be known as the Epstein Files Transparency Act II. The legislation has been championed in Congress by figures including Republican Representative Thomas Massie and Democratic Representative Ro Khanna, who have been two of the key campaigners for more government transparency over what US authorities knew about Epstein. The measure cleared both the House of Representatives and the Senate with the overwhelming support of both Democrats and Republicans. Trump's last-minute presidential veto was read out in the House, just minutes before the bill was due to become law when the clock passed midnight. He described the bill as a \"disaster\". The US Department of Justice (DOJ), he said, had \"already released every permissible Epstein document without violating the privacy rights of victims\".",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T10:59:20Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T10:59:20Z",
+                "what": "Watch: Moment Trump's Epstein files veto comes minutes before deadline The US Congress is in a battle with President Donald Trump as it tries to pass a bill aimed at compelling officials to release more files connected to the late convicted sex offender Jeffrey Epstein. Trump vetoed the bill on Wednesday just before it was due to enter into law. Congress now plans to use its powers to override him. This is what the legislation would set out to do, how it differs from the previous Epstein act and what could happen next in the political saga. The bill vows to empower survivors of Epstein's abuse. Its essential aim is to provide an enforcement mechanism for the first transparency act, which passed in late 2025 with Trump's signature, but did not deliver the results sought by Epstein campaigners. The bill would allow survivors, members of Congress and individual US states to sue the Department of Justice (DOJ) for any perceived failures to comply with the act. If passed into law, it will be known as the Epstein Files Transparency Act II. The legislation has been championed in Congress by figures including Republican Representative Thomas Massie and Democratic Representative Ro Khanna, who have been two of the key campaigners for more government transparency over what US authorities knew about Epstein. The measure cleared both the House of Representatives and the Senate with the overwhelming support of both Democrats and Republicans. Trump's last-minute presidential veto was read out in the House, just minutes before the bill was due to become law when the clock passed midnight. He described the bill as a \"disaster\". The US Department of Justice (DOJ), he said, had \"already released every permissible Epstein document without violating the privacy rights of victims\"."
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "source-language-only"
@@ -74452,7 +75496,7 @@
     {
       "date": "2026",
       "source": "researched-archive",
-      "updatedAt": "2026-12-17T11:12:13Z",
+      "updatedAt": "2026-12-17T11:52:14Z",
       "title_en": "Yearly Current Affairs — 2026",
       "title_bn": "বার্ষিক কারেন্ট অ্যাফেয়ার্স — ২০২৬",
       "top": [
@@ -89334,6 +90378,402 @@
               "language": "bn",
               "publishedAt": "2026-12-17T09:00:16Z",
               "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191232",
+              "en": "Original Bangla headline: মুক্তিযোদ্ধাদের অভিজ্ঞতা ও সাহসে দেশ গড়তে চাই: এমপি মিলন",
+              "bn": "মুক্তিযোদ্ধাদের অভিজ্ঞতা ও সাহসে দেশ গড়তে চাই: এমপি মিলন",
+              "d_en": "Original Bengali-source description: দেশের স্বাধীনতা ও সার্বভৌমত্ব রক্ষায় প্রয়োজনে বীর মুক্তিযোদ্ধাদের অভিজ্ঞতা কাজে লাগিয়ে সামনের সারিতে থেকে লড়াই করার প্রত্যয় ব্যক্ত করেছেন রাজশাহী-৩ আসনের সংসদ সদস্য অ্যাডভোকেট মো. শফিকুল হক মিলন...",
+              "d_bn": "দেশের স্বাধীনতা ও সার্বভৌমত্ব রক্ষায় প্রয়োজনে বীর মুক্তিযোদ্ধাদের অভিজ্ঞতা কাজে লাগিয়ে সামনের সারিতে থেকে লড়াই করার প্রত্যয় ব্যক্ত করেছেন রাজশাহী-৩ আসনের সংসদ সদস্য অ্যাডভোকেট মো. শফিকুল হক মিলন...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:47:11Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/entertainment/news/1191229",
+              "en": "Original Bangla headline: বাংলাদেশের সিনেমায় মুগ্ধ কেরালার মন্ত্রী, নির্মাতাকে বাড়িতে আমন্ত্রণ",
+              "bn": "বাংলাদেশের সিনেমায় মুগ্ধ কেরালার মন্ত্রী, নির্মাতাকে বাড়িতে আমন্ত্রণ",
+              "d_en": "Original Bengali-source description: ভারতের দক্ষিণ-পশ্চিমাঞ্চলে রাজ্য কেরালা আন্তর্জাতিক চলচ্চিত্র উৎসবে (আইএফএফকে) প্রথম আন্তর্জাতিক প্রদর্শনী হলো মাসুদ হাসান উজ্জ্বল....",
+              "d_bn": "ভারতের দক্ষিণ-পশ্চিমাঞ্চলে রাজ্য কেরালা আন্তর্জাতিক চলচ্চিত্র উৎসবে (আইএফএফকে) প্রথম আন্তর্জাতিক প্রদর্শনী হলো মাসুদ হাসান উজ্জ্বল....",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:44:53Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191228",
+              "en": "Original Bangla headline: গোপালগঞ্জে নির্বাচন অফিসে তালা, বিভিন্ন সরঞ্জাম লুট",
+              "bn": "গোপালগঞ্জে নির্বাচন অফিসে তালা, বিভিন্ন সরঞ্জাম লুট",
+              "d_en": "Original Bengali-source description: ইউনিয়ন পরিষদ নির্বাচনকে কেন্দ্র করে গোপালগঞ্জের কাশিয়ানী উপজেলা নির্বাচন অফিসের বিভিন্ন নির্বাচনি নথিপত্র ও সরঞ্জাম লুট করে তালা দিয়েছে দুর্বৃত্তরা...",
+              "d_bn": "ইউনিয়ন পরিষদ নির্বাচনকে কেন্দ্র করে গোপালগঞ্জের কাশিয়ানী উপজেলা নির্বাচন অফিসের বিভিন্ন নির্বাচনি নথিপত্র ও সরঞ্জাম লুট করে তালা দিয়েছে দুর্বৃত্তরা...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:43:01Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/education/news/1191227",
+              "en": "Original Bangla headline: তদবিরে কোনো শিক্ষক বদলি হলে আবার বদলি করে দেবো: শিক্ষামন্ত্রী",
+              "bn": "তদবিরে কোনো শিক্ষক বদলি হলে আবার বদলি করে দেবো: শিক্ষামন্ত্রী",
+              "d_en": "Original Bengali-source description: শিক্ষকদের বদলিতে আর্থিক লেনদেন ও তদবির বন্ধে ব্যবস্থা নেওয়ার কথা জানিয়েছেন শিক্ষা এবং প্রাথমিক ও গণশিক্ষামন্ত্রী ড. আ ন ম এহছানুল হক মিলন...",
+              "d_bn": "শিক্ষকদের বদলিতে আর্থিক লেনদেন ও তদবির বন্ধে ব্যবস্থা নেওয়ার কথা জানিয়েছেন শিক্ষা এবং প্রাথমিক ও গণশিক্ষামন্ত্রী ড. আ ন ম এহছানুল হক মিলন...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:42:57Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/education/news/1191226",
+              "en": "Original Bangla headline: ২৪ ডিসেম্বর সারাদেশে পাঠ্যবই বিতরণ, কোনো প্রতিষ্ঠান বাদ পড়বে না",
+              "bn": "২৪ ডিসেম্বর সারাদেশে পাঠ্যবই বিতরণ, কোনো প্রতিষ্ঠান বাদ পড়বে না",
+              "d_en": "Original Bengali-source description: বই বিতরণ কার্যক্রম থেকে কোনো শিক্ষাপ্রতিষ্ঠান বাদ পড়বে না। একই দিনে বার্ষিক পরীক্ষার ফলাফল ও নতুন শিক্ষাবর্ষের বই নিয়ে বাড়ি ফিরবে শিক্ষার্থীরা...",
+              "d_bn": "বই বিতরণ কার্যক্রম থেকে কোনো শিক্ষাপ্রতিষ্ঠান বাদ পড়বে না। একই দিনে বার্ষিক পরীক্ষার ফলাফল ও নতুন শিক্ষাবর্ষের বই নিয়ে বাড়ি ফিরবে শিক্ষার্থীরা...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:41:09Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/video/international/gdqtjdivn7",
+              "en": "Original Bangla headline: মন্ত্রিত্ব রেখেই ইসরায়েলে পার্লামেন্ট থেকে ৯ সদস্যের পদত্যাগ",
+              "bn": "মন্ত্রিত্ব রেখেই ইসরায়েলে পার্লামেন্ট থেকে ৯ সদস্যের পদত্যাগ",
+              "d_en": "Original Bengali-source description: মন্ত্রিত্ব রেখেই ইসরায়েলে পার্লামেন্ট থেকে ৯ সদস্যের পদত্যাগ",
+              "d_bn": "মন্ত্রিত্ব রেখেই ইসরায়েলে পার্লামেন্ট থেকে ৯ সদস্যের পদত্যাগ",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:40:00Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191225",
+              "en": "Original Bangla headline: ২৫ বছরের পাঠদান শেষে ফুলেল জিপে শিক্ষকের রাজকীয় বিদায়",
+              "bn": "২৫ বছরের পাঠদান শেষে ফুলেল জিপে শিক্ষকের রাজকীয় বিদায়",
+              "d_en": "Original Bengali-source description: একটি বিদায়। অথচ সেখানে ছিল না কোনো বিচ্ছেদের আনুষ্ঠানিকতা। ছিল শুধু ২৫ বছরের স্মৃতি, শিক্ষার্থীদের ভালোবাসা, সহকর্মীদের শ্রদ্ধা আর প্রিয় মানুষটিকে হারানোর বেদনা...",
+              "d_bn": "একটি বিদায়। অথচ সেখানে ছিল না কোনো বিচ্ছেদের আনুষ্ঠানিকতা। ছিল শুধু ২৫ বছরের স্মৃতি, শিক্ষার্থীদের ভালোবাসা, সহকর্মীদের শ্রদ্ধা আর প্রিয় মানুষটিকে হারানোর বেদনা...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:38:56Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/jago-jobs/news/1191224",
+              "en": "Original Bangla headline: ম্যানেজার পদে নিয়োগ দেবে নগদ, আবেদন অনলাইনে",
+              "bn": "ম্যানেজার পদে নিয়োগ দেবে নগদ, আবেদন অনলাইনে",
+              "d_en": "Original Bengali-source description: অর্থ লেনদেনকারী প্রতিষ্ঠান নগদ লিমিটেড ‘অ্যাপ্লিকেশন সিকিউরিটি ইঞ্জিনিয়ার (সিনিয়র ম্যানেজার টু ম্যানেজার)’ পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ করেছে। এরই মধ্যে আবেদন...",
+              "d_bn": "অর্থ লেনদেনকারী প্রতিষ্ঠান নগদ লিমিটেড ‘অ্যাপ্লিকেশন সিকিউরিটি ইঞ্জিনিয়ার (সিনিয়র ম্যানেজার টু ম্যানেজার)’ পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ করেছে। এরই মধ্যে আবেদন...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:38:55Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/district/bj9xx85vf9",
+              "en": "Original Bangla headline: ‘উনি কি বাঁইচা আছেন, কানতে কানতে চোখের পানি শুকাইয়া যাইতাছে’",
+              "bn": "‘উনি কি বাঁইচা আছেন, কানতে কানতে চোখের পানি শুকাইয়া যাইতাছে’",
+              "d_en": "Original Bengali-source description: নিখোঁজ স্বামীকে নিয়ে এ কথা বলেন রওশন আরা বেগম। আজ বৃহস্পতিবার বেলা ১১টার দিকে চাঁদপুরের মতলব দক্ষিণ উপজেলার টিঅ্যান্ডটি এলাকায় ভাড়া করা বাসায় তাঁর সঙ্গে কথা হয়।",
+              "d_bn": "নিখোঁজ স্বামীকে নিয়ে এ কথা বলেন রওশন আরা বেগম। আজ বৃহস্পতিবার বেলা ১১টার দিকে চাঁদপুরের মতলব দক্ষিণ উপজেলার টিঅ্যান্ডটি এলাকায় ভাড়া করা বাসায় তাঁর সঙ্গে কথা হয়।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:38:44Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191222",
+              "en": "Original Bangla headline: বান্দরবানে ৩ ইটভাটাকে ৯ লাখ টাকা জরিমানা",
+              "bn": "বান্দরবানে ৩ ইটভাটাকে ৯ লাখ টাকা জরিমানা",
+              "d_en": "Original Bengali-source description: বান্দরবানের আলীকদমে অবৈধভাবে ইটভাটা পরিচালনার দায়ে তিনটি প্রতিষ্ঠানকে ৯ লাখ টাকা জরিমানা করেছে ভ্রাম্যমাণ আদালত...",
+              "d_bn": "বান্দরবানের আলীকদমে অবৈধভাবে ইটভাটা পরিচালনার দায়ে তিনটি প্রতিষ্ঠানকে ৯ লাখ টাকা জরিমানা করেছে ভ্রাম্যমাণ আদালত...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:35:17Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/education/news/1191221",
+              "en": "Original Bangla headline: অবসর-কল্যাণের টাকার অপেক্ষায় ৪২ হাজার শিক্ষক, পাওনা ২৭৬১ কোটি",
+              "bn": "অবসর-কল্যাণের টাকার অপেক্ষায় ৪২ হাজার শিক্ষক, পাওনা ২৭৬১ কোটি",
+              "d_en": "Original Bengali-source description: অবসরে যাওয়ার পরও প্রাপ্য অবসর ও কল্যাণ সুবিধার টাকা পাননি বেসরকারি শিক্ষাপ্রতিষ্ঠানের হাজারো শিক্ষক-কর্মচারী। বর্তমানে এ সুবিধার টাকা পেতে জমা দেওয়া ৪২ হাজার...",
+              "d_bn": "অবসরে যাওয়ার পরও প্রাপ্য অবসর ও কল্যাণ সুবিধার টাকা পাননি বেসরকারি শিক্ষাপ্রতিষ্ঠানের হাজারো শিক্ষক-কর্মচারী। বর্তমানে এ সুবিধার টাকা পেতে জমা দেওয়া ৪২ হাজার...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:35:06Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/education/news/1191220",
+              "en": "Original Bangla headline: ডাকসু নির্বাচনে ভোট কারচুপির অভিযোগ ছাত্রদল নেতা ইয়ানাথের",
+              "bn": "ডাকসু নির্বাচনে ভোট কারচুপির অভিযোগ ছাত্রদল নেতা ইয়ানাথের",
+              "d_en": "Original Bengali-source description: তার দাবি, একাধিকবার ভোট দেওয়ার অভিযোগে তার দুটি ভোট বাতিল করা হলেও প্রতিপক্ষকে দুই ভোটের ব্যবধানে বিজয়ী ঘোষণা করা হয়। এ বিষয়ে তৎকালীন প্রশাসনের কাছে...",
+              "d_bn": "তার দাবি, একাধিকবার ভোট দেওয়ার অভিযোগে তার দুটি ভোট বাতিল করা হলেও প্রতিপক্ষকে দুই ভোটের ব্যবধানে বিজয়ী ঘোষণা করা হয়। এ বিষয়ে তৎকালীন প্রশাসনের কাছে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:33:53Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.bigganchinta.com/technology/4h768tcnml",
+              "en": "Original Bangla headline: গুগল ম্যাপসে যেভাবে ভ্রমণের পরিকল্পনা করা যায়",
+              "bn": "গুগল ম্যাপসে যেভাবে ভ্রমণের পরিকল্পনা করা যায়",
+              "d_en": "Original Bengali-source description: গুগল ম্যাপসে যেভাবে ভ্রমণের পরিকল্পনা করা যায়",
+              "d_bn": "গুগল ম্যাপসে যেভাবে ভ্রমণের পরিকল্পনা করা যায়",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:29:54Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/zsw8eve4ye",
+              "en": "Original Bangla headline: একই প্রস্তাব, দুই পাঠ",
+              "bn": "একই প্রস্তাব, দুই পাঠ",
+              "d_en": "Original Bengali-source description: একই প্রস্তাব, দুই পাঠ",
+              "d_bn": "একই প্রস্তাব, দুই পাঠ",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:27:23Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/world/india/e2dsjrtu5b",
+              "en": "Original Bangla headline: আসানসোলের কয়লাখনিতে আরও ১৫ মরদেহ উদ্ধার, এখনো নিখোঁজ ২৫ শ্রমিক",
+              "bn": "আসানসোলের কয়লাখনিতে আরও ১৫ মরদেহ উদ্ধার, এখনো নিখোঁজ ২৫ শ্রমিক",
+              "d_en": "Original Bengali-source description: পশ্চিমবঙ্গের চিনাকুড়ি কয়লাখনিতে বিস্ফোরণের চার দিন পরও উদ্ধারকাজ চলছে। আজ আরও ১৫ জনের মরদেহ উদ্ধারের পর নিহতের সংখ্যা বেড়ে দাঁড়িয়েছে ৩৩।",
+              "d_bn": "পশ্চিমবঙ্গের চিনাকুড়ি কয়লাখনিতে বিস্ফোরণের চার দিন পরও উদ্ধারকাজ চলছে। আজ আরও ১৫ জনের মরদেহ উদ্ধারের পর নিহতের সংখ্যা বেড়ে দাঁড়িয়েছে ৩৩।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:25:09Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/education/news/1191219",
+              "en": "Original Bangla headline: নতুন পে-স্কেলে বেতন পেতে এমপিও শিক্ষকদের অপেক্ষা বাড়ছে",
+              "bn": "নতুন পে-স্কেলে বেতন পেতে এমপিও শিক্ষকদের অপেক্ষা বাড়ছে",
+              "d_en": "Original Bengali-source description: নবম পে-স্কেলে অন্তর্ভুক্তির জন্য পৃথক গেজেট জারির অপেক্ষায় রয়েছেন এমপিওভুক্ত শিক্ষক-কর্মচারীরা। শিক্ষা মন্ত্রণালয় থেকে অর্থ বিভাগে চিঠি পাঠানোর প্রায়...",
+              "d_bn": "নবম পে-স্কেলে অন্তর্ভুক্তির জন্য পৃথক গেজেট জারির অপেক্ষায় রয়েছেন এমপিওভুক্ত শিক্ষক-কর্মচারীরা। শিক্ষা মন্ত্রণালয় থেকে অর্থ বিভাগে চিঠি পাঠানোর প্রায়...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:24:43Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://trust.prothomalo.com/activities/alor-school/a02h7dzsz4",
+              "en": "Original Bangla headline: আলোর পাঠশালাগুলোতে মহান বিজয় দিবস উদযাপন",
+              "bn": "আলোর পাঠশালাগুলোতে মহান বিজয় দিবস উদযাপন",
+              "d_en": "Original Bengali-source description: আলোর পাঠশালাগুলোতে মহান বিজয় দিবস উদযাপন",
+              "d_bn": "আলোর পাঠশালাগুলোতে মহান বিজয় দিবস উদযাপন",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:20:00Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/sports/cricket/dcp7kzalo4",
+              "en": "Original Bangla headline: আইপিএলে মোস্তাফিজের মতো ঘটনা নাহিদ রানার সঙ্গে ঘটবে না: বিসিসিআই সচিব",
+              "bn": "আইপিএলে মোস্তাফিজের মতো ঘটনা নাহিদ রানার সঙ্গে ঘটবে না: বিসিসিআই সচিব",
+              "d_en": "Original Bengali-source description: আইপিএলে মোস্তাফিজের মতো ঘটনা নাহিদ রানার সঙ্গে ঘটবে না: বিসিসিআই সচিব",
+              "d_bn": "আইপিএলে মোস্তাফিজের মতো ঘটনা নাহিদ রানার সঙ্গে ঘটবে না: বিসিসিআই সচিব",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:18:29Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1191217",
+              "en": "Original Bangla headline: ঢামেকে ওষুধ চুরির অভিযোগে দুই নারী আটক",
+              "bn": "ঢামেকে ওষুধ চুরির অভিযোগে দুই নারী আটক",
+              "d_en": "Original Bengali-source description: ঢামেকে ওষুধ চুরির অভিযোগে দুই নারী আটক",
+              "d_bn": "ঢামেকে ওষুধ চুরির অভিযোগে দুই নারী আটক",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:17:51Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/business/economics/7cyu3rbp0n",
+              "en": "Original Bangla headline: সঞ্চয়পত্র কিনলে ১০০ টাকা করে ফি দিতে হবে, শিগগিরই প্রজ্ঞাপন",
+              "bn": "সঞ্চয়পত্র কিনলে ১০০ টাকা করে ফি দিতে হবে, শিগগিরই প্রজ্ঞাপন",
+              "d_en": "Original Bengali-source description: সঞ্চয়পত্র কিনলে ১০০ টাকা করে ফি দিতে হবে, শিগগিরই প্রজ্ঞাপন",
+              "d_bn": "সঞ্চয়পত্র কিনলে ১০০ টাকা করে ফি দিতে হবে, শিগগিরই প্রজ্ঞাপন",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:17:26Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1191216",
+              "en": "Original Bangla headline: ১৭ বছরের কাজ ১৭ মাসে সম্ভব নয়, ধৈর্য ধরতে হবে: পানিসম্পদমন্ত্রী",
+              "bn": "১৭ বছরের কাজ ১৭ মাসে সম্ভব নয়, ধৈর্য ধরতে হবে: পানিসম্পদমন্ত্রী",
+              "d_en": "Original Bengali-source description: ১৭ বছরের কাজ ১৭ মাসে সম্ভব নয়, ধৈর্য ধরতে হবে: পানিসম্পদমন্ত্রী",
+              "d_bn": "১৭ বছরের কাজ ১৭ মাসে সম্ভব নয়, ধৈর্য ধরতে হবে: পানিসম্পদমন্ত্রী",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:17:18Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/video/bangladesh/elbdvpp131",
+              "en": "Original Bangla headline: সাবেক ছাত্রদল নেতা পিয়াসকে হত্যার পর লাশ মেঝেতে রেখে তিন দিন একই ফ্ল্যাটে ছিলেন সাজ্জাদ",
+              "bn": "সাবেক ছাত্রদল নেতা পিয়াসকে হত্যার পর লাশ মেঝেতে রেখে তিন দিন একই ফ্ল্যাটে ছিলেন সাজ্জাদ",
+              "d_en": "Original Bengali-source description: সাবেক ছাত্রদল নেতা পিয়াসকে হত্যার পর লাশ মেঝেতে রেখে তিন দিন একই ফ্ল্যাটে ছিলেন সাজ্জাদ",
+              "d_bn": "সাবেক ছাত্রদল নেতা পিয়াসকে হত্যার পর লাশ মেঝেতে রেখে তিন দিন একই ফ্ল্যাটে ছিলেন সাজ্জাদ",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:16:50Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191215",
+              "en": "Original Bangla headline: কারাগারে ইয়াবা সরবরাহের চেষ্টা, কারারক্ষীসহ গ্রেফতার ৩",
+              "bn": "কারাগারে ইয়াবা সরবরাহের চেষ্টা, কারারক্ষীসহ গ্রেফতার ৩",
+              "d_en": "Original Bengali-source description: কারাগারে ইয়াবা সরবরাহের চেষ্টা, কারারক্ষীসহ গ্রেফতার ৩",
+              "d_bn": "কারাগারে ইয়াবা সরবরাহের চেষ্টা, কারারক্ষীসহ গ্রেফতার ৩",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:16:34Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1191214",
+              "en": "Original Bangla headline: সংসদের সাউন্ড সিস্টেম মেরামতে অনিয়ম, ৫ জনের বিরুদ্ধে দুদকের মামলা",
+              "bn": "সংসদের সাউন্ড সিস্টেম মেরামতে অনিয়ম, ৫ জনের বিরুদ্ধে দুদকের মামলা",
+              "d_en": "Original Bengali-source description: সংসদের সাউন্ড সিস্টেম মেরামতে অনিয়ম, ৫ জনের বিরুদ্ধে দুদকের মামলা",
+              "d_bn": "সংসদের সাউন্ড সিস্টেম মেরামতে অনিয়ম, ৫ জনের বিরুদ্ধে দুদকের মামলা",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:16:18Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/lifestyle/fashion/0dlslt2912",
+              "en": "Original Bangla headline: কলকাতায় বাঙালি বাবু সেজে ঘুরলেন দিলজিৎ দোসাঞ্জ",
+              "bn": "কলকাতায় বাঙালি বাবু সেজে ঘুরলেন দিলজিৎ দোসাঞ্জ",
+              "d_en": "Original Bengali-source description: কলকাতায় বাঙালি বাবু সেজে ঘুরলেন দিলজিৎ দোসাঞ্জ",
+              "d_bn": "কলকাতায় বাঙালি বাবু সেজে ঘুরলেন দিলজিৎ দোসাঞ্জ",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:16:14Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191213",
+              "en": "Original Bangla headline: কারাগারে ইয়াবা সরবরাহের চেষ্টা, কারারক্ষীসহ গ্রেফতার ৩",
+              "bn": "কারাগারে ইয়াবা সরবরাহের চেষ্টা, কারারক্ষীসহ গ্রেফতার ৩",
+              "d_en": "Original Bengali-source description: কারাগারে ইয়াবা সরবরাহের চেষ্টা, কারারক্ষীসহ গ্রেফতার ৩",
+              "d_bn": "কারাগারে ইয়াবা সরবরাহের চেষ্টা, কারারক্ষীসহ গ্রেফতার ৩",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:16:13Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/video/bangladesh/5emjjat7kn",
+              "en": "Original Bangla headline: সাবেক ছাত্রদল নেতা পিয়াসকে হত্যার পর লাশ মেঝেতে রেখে তিন দিন একই ফ্ল্যাটে ছিলেন সাজ্জাদ",
+              "bn": "সাবেক ছাত্রদল নেতা পিয়াসকে হত্যার পর লাশ মেঝেতে রেখে তিন দিন একই ফ্ল্যাটে ছিলেন সাজ্জাদ",
+              "d_en": "Original Bengali-source description: সাবেক ছাত্রদল নেতা পিয়াসকে হত্যার পর লাশ মেঝেতে রেখে তিন দিন একই ফ্ল্যাটে ছিলেন সাজ্জাদ",
+              "d_bn": "সাবেক ছাত্রদল নেতা পিয়াসকে হত্যার পর লাশ মেঝেতে রেখে তিন দিন একই ফ্ল্যাটে ছিলেন সাজ্জাদ",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:16:08Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191212",
+              "en": "Original Bangla headline: বীরশ্রেষ্ঠ মুন্সী আব্দুর রউফের সমাধিতে বিজিবির শ্রদ্ধা",
+              "bn": "বীরশ্রেষ্ঠ মুন্সী আব্দুর রউফের সমাধিতে বিজিবির শ্রদ্ধা",
+              "d_en": "Original Bengali-source description: বীরশ্রেষ্ঠ মুন্সী আব্দুর রউফের সমাধিতে বিজিবির শ্রদ্ধা",
+              "d_bn": "বীরশ্রেষ্ঠ মুন্সী আব্দুর রউফের সমাধিতে বিজিবির শ্রদ্ধা",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:12:31Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/entertainment/tollywood/8qd175u56f",
+              "en": "Original Bangla headline: ‘সাঁতার কেটে বাংলাদেশে চলে যাব’, ভিডিওতে কলকাতার অভিনেত্রী অরিত্রিকা",
+              "bn": "‘সাঁতার কেটে বাংলাদেশে চলে যাব’, ভিডিওতে কলকাতার অভিনেত্রী অরিত্রিকা",
+              "d_en": "Original Bengali-source description: ‘সাঁতার কেটে বাংলাদেশে চলে যাব’, ভিডিওতে কলকাতার অভিনেত্রী অরিত্রিকা",
+              "d_bn": "‘সাঁতার কেটে বাংলাদেশে চলে যাব’, ভিডিওতে কলকাতার অভিনেত্রী অরিত্রিকা",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:11:13Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/video/bangladesh/20g044l2m8",
+              "en": "Original Bangla headline: ছাত্রাবাসে আটকে রেখে মারধর ও অর্থ কেড়ে নেওয়ার অভিযোগ ছাত্রদল নেতার বিরুদ্ধে",
+              "bn": "ছাত্রাবাসে আটকে রেখে মারধর ও অর্থ কেড়ে নেওয়ার অভিযোগ ছাত্রদল নেতার বিরুদ্ধে",
+              "d_en": "Original Bengali-source description: ছাত্রাবাসে আটকে রেখে মারধর ও অর্থ কেড়ে নেওয়ার অভিযোগ ছাত্রদল নেতার বিরুদ্ধে",
+              "d_bn": "ছাত্রাবাসে আটকে রেখে মারধর ও অর্থ কেড়ে নেওয়ার অভিযোগ ছাত্রদল নেতার বিরুদ্ধে",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:07:16Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/world/asia/pfvg9ppt2o",
+              "en": "Original Bangla headline: ফিলিপাইনের সাবেক প্রেসিডেন্ট দুতার্তের মেয়ে ভাইস প্রেসিডেন্ট সারার বিরুদ্ধে অভিশংসন প্রস্তাব পাস",
+              "bn": "ফিলিপাইনের সাবেক প্রেসিডেন্ট দুতার্তের মেয়ে ভাইস প্রেসিডেন্ট সারার বিরুদ্ধে অভিশংসন প্রস্তাব পাস",
+              "d_en": "Original Bengali-source description: ফিলিপাইনের সাবেক প্রেসিডেন্ট দুতার্তের মেয়ে ভাইস প্রেসিডেন্ট সারার বিরুদ্ধে অভিশংসন প্রস্তাব পাস",
+              "d_bn": "ফিলিপাইনের সাবেক প্রেসিডেন্ট দুতার্তের মেয়ে ভাইস প্রেসিডেন্ট সারার বিরুদ্ধে অভিশংসন প্রস্তাব পাস",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:03:28Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.haal.fashion/arrangement/event/3i7ttx85h0",
+              "en": "Original Bangla headline: উইন্টার ফিয়েস্তায় বিশেষ ছাড়, কেনাকাটায় মিলবে বিদেশ ভ্রমণ ও পাঁচ তারকা হোটেলে ডিনারের সুযোগ",
+              "bn": "উইন্টার ফিয়েস্তায় বিশেষ ছাড়, কেনাকাটায় মিলবে বিদেশ ভ্রমণ ও পাঁচ তারকা হোটেলে ডিনারের সুযোগ",
+              "d_en": "Original Bengali-source description: শীতের পোশাক, ফ্যাশন অনুষঙ্গ ও লাইফস্টাইল পণ্যের সমাহারের পাশাপাশি মেলায় থাকছে বিভিন্ন ব্র্যান্ডের বিশেষ মূল্যছাড় এবং আকর্ষণীয় পুরস্কার জেতার সুযোগ।",
+              "d_bn": "শীতের পোশাক, ফ্যাশন অনুষঙ্গ ও লাইফস্টাইল পণ্যের সমাহারের পাশাপাশি মেলায় থাকছে বিভিন্ন ব্র্যান্ডের বিশেষ মূল্যছাড় এবং আকর্ষণীয় পুরস্কার জেতার সুযোগ।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T10:59:49Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/business/industry/w2jpkq22h2",
+              "en": "Original Bangla headline: আনোয়ার গ্রুপ দেশে আনল নতুন বৈদ্যুতিক গাড়ি, দাম কত",
+              "bn": "আনোয়ার গ্রুপ দেশে আনল নতুন বৈদ্যুতিক গাড়ি, দাম কত",
+              "d_en": "Original Bengali-source description: আনোয়ার গ্রুপ দেশে আনল নতুন বৈদ্যুতিক গাড়ি, দাম কত",
+              "d_bn": "আনোয়ার গ্রুপ দেশে আনল নতুন বৈদ্যুতিক গাড়ি, দাম কত",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T10:25:10Z",
+              "date": "2026-12-17"
             }
           ]
         },
@@ -90800,6 +92240,30 @@
               "feed": "rss",
               "language": "bn",
               "publishedAt": "2026-12-17T10:00:19Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/sports/cricket/1191233",
+              "en": "Original Bangla headline: ঘরোয়া ক্রিকেটে স্বপ্ন, ডি থ্রিতে অনিয়মের বিরুদ্ধে হুঁশিয়ারি তামিমের",
+              "bn": "ঘরোয়া ক্রিকেটে স্বপ্ন, ডি থ্রিতে অনিয়মের বিরুদ্ধে হুঁশিয়ারি তামিমের",
+              "d_en": "Original Bengali-source description: ঘরোয়া ক্রিকেটের প্রতিযোগিতা বাড়িয়ে সেখান থেকে ভবিষ্যতের জাতীয় দলের ক্রিকেটার তুলে আনতে চায় বাংলাদেশ ক্রিকেট বোর্ড (বিসিবি)। সেই পরিকল্পনার অংশ ডি থ্রি টুর্নামেন্ট...",
+              "d_bn": "ঘরোয়া ক্রিকেটের প্রতিযোগিতা বাড়িয়ে সেখান থেকে ভবিষ্যতের জাতীয় দলের ক্রিকেটার তুলে আনতে চায় বাংলাদেশ ক্রিকেট বোর্ড (বিসিবি)। সেই পরিকল্পনার অংশ ডি থ্রি টুর্নামেন্ট...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:48:24Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/sports/cricket/1191230",
+              "en": "Original Bangla headline: ‘গত বছরের পরিস্থিতি টেনে আনবেন না’ নাহিদ রানাকে নিয়ে বিসিসিআই সচিব",
+              "bn": "‘গত বছরের পরিস্থিতি টেনে আনবেন না’ নাহিদ রানাকে নিয়ে বিসিসিআই সচিব",
+              "d_en": "Original Bengali-source description: ভারত ও বাংলাদেশের ক্রিকেটীয় সম্পর্কে জমে থাকা বরফ কি তবে গলতে শুরু করেছে! আইপিএলের নিলামে বাংলাদেশের পেসার নাহিদ রানার দল পাওয়ার পর দুই দেশের ক্রিকেটীয় সম্পর্ক নিয়ে ইতিবাচক...",
+              "d_bn": "ভারত ও বাংলাদেশের ক্রিকেটীয় সম্পর্কে জমে থাকা বরফ কি তবে গলতে শুরু করেছে! আইপিএলের নিলামে বাংলাদেশের পেসার নাহিদ রানার দল পাওয়ার পর দুই দেশের ক্রিকেটীয় সম্পর্ক নিয়ে ইতিবাচক...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:45:21Z",
               "date": "2026-12-17"
             }
           ]
@@ -97207,6 +98671,72 @@
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "source-language-only"
+            },
+            {
+              "src": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+              "en": "TikTok fined €1.9bn and told to stop 'addictive features'",
+              "bn": "",
+              "d_en": "TikTok has been fined €1.91bn (£1.6bn) and told to remove \"addictive features\" such as infinite scroll on its platform in the European Union (EU). The European Commission said the Chinese-owned company had failed to address risks relating to the harm of users. Henna Virkkunen, the one of the commissioners responsible for technology, said TikTok \"functions like a slot machine, that even minors can access 24/7\". The social media platform said it strongly disagreed with the decision and would be appealing. A TikTok spokesperson told the BBC that the Commission \"chose to disregard\" proposals it had put forward, adding the decision was not based on \"objective evidence\". In a post on its website , external , it called it \"a political decision to walk away without meaningful engagement on our proposals, despite publicly stating they would carefully review them only last week\". The platform, which has 189 million users in the EU, said the fine should not have been imposed. But the Commission said TikTok failed to put in measures mitigating risks related to addictive design. It said features such as autoplay and highly personalised feeds \"reinforce the excessive and compulsive use of its service, making it extremely difficult for many users to disengage\". Virkkunen said the platform \"must now adapt its design and set effective usage boundaries and safeguards\". \"TikTok's tools to curb excessive use, such as its screen-time limits, do not effectively help users manage their time on the platform,\" the Commission said. Under the Digital Services Act, large online platforms have to submit risk assessments of features which could affect physical or mental wellbeing.",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T11:38:23Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T11:38:23Z",
+                "what": "TikTok has been fined €1.91bn (£1.6bn) and told to remove \"addictive features\" such as infinite scroll on its platform in the European Union (EU). The European Commission said the Chinese-owned company had failed to address risks relating to the harm of users. Henna Virkkunen, the one of the commissioners responsible for technology, said TikTok \"functions like a slot machine, that even minors can access 24/7\". The social media platform said it strongly disagreed with the decision and would be appealing. A TikTok spokesperson told the BBC that the Commission \"chose to disregard\" proposals it had put forward, adding the decision was not based on \"objective evidence\". In a post on its website , external , it called it \"a political decision to walk away without meaningful engagement on our proposals, despite publicly stating they would carefully review them only last week\". The platform, which has 189 million users in the EU, said the fine should not have been imposed. But the Commission said TikTok failed to put in measures mitigating risks related to addictive design. It said features such as autoplay and highly personalised feeds \"reinforce the excessive and compulsive use of its service, making it extremely difficult for many users to disengage\". Virkkunen said the platform \"must now adapt its design and set effective usage boundaries and safeguards\". \"TikTok's tools to curb excessive use, such as its screen-time limits, do not effectively help users manage their time on the platform,\" the Commission said. Under the Digital Services Act, large online platforms have to submit risk assessments of features which could affect physical or mental wellbeing."
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
+              "en": "Seven missing after fire breaks out on tanker off Djibouti's coast",
+              "bn": "",
+              "d_en": "The fire began on the tanker near the Bab al-Mandab Strait that separates Djibouti and Yemen Seven people are missing and 19 others have been rescued after a fire broke out on board a Saudi-linked tanker off Djibouti, its finance minister says. Ilyas Dawaleh said the Dominica-flagged oil products carrier Lilac had unloaded its cargo at the port of Djibouti and was sailing through international waters in the Gulf of Aden when the fire started. He added that the cause was unknown. Djibouti's navy and French forces are searching for the missing crew. The UK Maritime Trade Operations centre said it had received a report that a tanker was hit by an unknown projectile 33 nautical miles (61km) north-east of the port on Wednesday, resulting in multiple casualties and the vessel sinking. It gave no further details but advised other vessels to exercise caution in the area, which is not far from the Bab al-Mandab Strait waterway connecting the Gulf of Aden and the Red Sea. An analyst at maritime security firm Vanguard Tech told AFP news agency that the tanker was likely to have been attacked by Yemen's Iran-backed Houthi movement, which is fighting Saudi-backed pro-government forces in the country's civil war and controls territory overlooking Bab al-Mandab. MT Lilac is operated by a Dubai-based company controlled by the Bakri Group, a Saudi family-run energy and shipping conglomerate, according to shipping news outlet Lloyd's List. It was headed to Fujairah in the United Arab Emirates when the fire broke out. The Houthis began attacking commercial shipping in the Red Sea and the Gulf of Aden with missiles, drones and small boats soon after the start of the Gaza war in 2023, saying they were acting in support of the Palestinians. Hundreds of vessels were targeted, four were sunk, and nine crew members were killed before the Houthis paused their attacks last year in response to the Gaza ceasefire. In July, they announced a \"maritime embargo\" on Saudi Arabia and threatened to target Saudi-linked ships in retaliation for what they consider a Saudi blockade of ports and airports in their territory, as well as an air strike on Sanaa airport that they blamed on the kingdom. There was a surge in Houthi attacks on ships in the Red Sea in July and August, when the Egyptian-owned cargo vessel Tihamah and a Yemeni coastguard vessel were struck by missiles in the Bab al-Mandab Strait, killing six people .",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T11:22:57Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T11:22:57Z",
+                "what": "The fire began on the tanker near the Bab al-Mandab Strait that separates Djibouti and Yemen Seven people are missing and 19 others have been rescued after a fire broke out on board a Saudi-linked tanker off Djibouti, its finance minister says. Ilyas Dawaleh said the Dominica-flagged oil products carrier Lilac had unloaded its cargo at the port of Djibouti and was sailing through international waters in the Gulf of Aden when the fire started. He added that the cause was unknown. Djibouti's navy and French forces are searching for the missing crew. The UK Maritime Trade Operations centre said it had received a report that a tanker was hit by an unknown projectile 33 nautical miles (61km) north-east of the port on Wednesday, resulting in multiple casualties and the vessel sinking. It gave no further details but advised other vessels to exercise caution in the area, which is not far from the Bab al-Mandab Strait waterway connecting the Gulf of Aden and the Red Sea. An analyst at maritime security firm Vanguard Tech told AFP news agency that the tanker was likely to have been attacked by Yemen's Iran-backed Houthi movement, which is fighting Saudi-backed pro-government forces in the country's civil war and controls territory overlooking Bab al-Mandab. MT Lilac is operated by a Dubai-based company controlled by the Bakri Group, a Saudi family-run energy and shipping conglomerate, according to shipping news outlet Lloyd's List. It was headed to Fujairah in the United Arab Emirates when the fire broke out. The Houthis began attacking commercial shipping in the Red Sea and the Gulf of Aden with missiles, drones and small boats soon after the start of the Gaza war in 2023, saying they were acting in support of the Palestinians. Hundreds of vessels were targeted, four were sunk, "
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/sports/other-sports/y25wcy8wrm",
+              "en": "Original Bangla headline: ফাহাদকে নিয়ে ইউরোপ অভিযানে নিয়াজ, লক্ষ্য গ্র্যান্ডমাস্টার",
+              "bn": "ফাহাদকে নিয়ে ইউরোপ অভিযানে নিয়াজ, লক্ষ্য গ্র্যান্ডমাস্টার",
+              "d_en": "Original Bengali-source description: ইউরোপে তাঁদের প্রথম গন্তব্য পোল্যান্ড। ১২ ডিসেম্বর দেশ ছেড়েছেন, ফিরবেন ২৩ জানুয়ারি।",
+              "d_bn": "ইউরোপে তাঁদের প্রথম গন্তব্য পোল্যান্ড। ১২ ডিসেম্বর দেশ ছেড়েছেন, ফিরবেন ২৩ জানুয়ারি।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T11:11:11Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/world/israeli-pm-eisenkot-meet-trump-22-dec-his-office-says-1635946",
+              "en": "Israeli PM Eisenkot to meet Trump on 22 Dec, his office says",
+              "bn": "",
+              "d_en": "Israeli Prime Minister Gadi Eisenkot will meet US President Donald Trump in the United States on 22 December, Eisenkot's office said today (17 December). Eisenkot's office said the meeting would take place at 4pm ET (2100 GMT) and that Eisenkot would return to Israel straight after what it said would be \"a flash visit for the purpose of an introductory work meeting\". A US official said on 13 December that the meeting would take place at Trump's private members' club Mar-a-Lago in Palm Beach, Florida, where he is spending the holidays. Eisenkot's office confirmed the venue. Analysts say Eisenkot's replacement of Netanyahu could mean less public friction with Washington and a greater willingness to turn military gains into diplomatic arrangements. Eisenkot has promised Israel would honour its commitment to implementing Trump's stalled peace plan for the Gaza Strip. Trump this week described Eisenkot as \"a great warrior\" and has previously said the two are \"on the same wavelength\" regarding Iran. Israeli Prime Minister Gadi Eisenkot / Donald Trump / USA / Israel While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T10:20:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T10:20:00Z",
+                "what": "Israeli Prime Minister Gadi Eisenkot will meet US President Donald Trump in the United States on 22 December, Eisenkot's office said today (17 December). Eisenkot's office said the meeting would take place at 4pm ET (2100 GMT) and that Eisenkot would return to Israel straight after what it said would be \"a flash visit for the purpose of an introductory work meeting\". A US official said on 13 December that the meeting would take place at Trump's private members' club Mar-a-Lago in Palm Beach, Florida, where he is spending the holidays. Eisenkot's office confirmed the venue. Analysts say Eisenkot's replacement of Netanyahu could mean less public friction with Washington and a greater willingness to turn military gains into diplomatic arrangements. Eisenkot has promised Israel would honour its commitment to implementing Trump's stalled peace plan for the Gaza Strip. Trump this week described Eisenkot as \"a great warrior\" and has previously said the two are \"on the same wavelength\" regarding Iran. Israeli Prime Minister Gadi Eisenkot / Donald Trump / USA / Israel While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             }
           ]
         },
@@ -102870,6 +104400,42 @@
               "det": {
                 "upd": "2026-12-17T09:15:00Z",
                 "what": "The Asian Development Bank (ADB) and the government of Bangladesh today (17 December) signed four loan agreements worth a combined $795.19 million to improve education outcomes, increase agricultural productivity, expand access to safe water and sanitation, and modernise passenger rail services. With the latest agreements, ADB's sovereign lending commitments to Bangladesh in 2026 have reached $2.69 billion, according to the reports. Md Shahriar Kader Siddiky, secretary of the Economic Relations Division (ERD), and Qingfeng Zhang, ADB country director for Bangladesh, signed the agreements on behalf of the government and ADB, respectively, at the ERD office in Dhaka. \"These investments will make a difference in people's daily lives,\" Zhang said. \"More students will have the chance to learn and succeed, more farmers will be able to earn more from what they grow, and communities will benefit from safer water and more reliable rail travel. Better services and stronger connections will help Bangladesh build a more competitive and inclusive economy.\" A $300 million results-based loan, complemented by a $50 million grant from the Global Partnership for Education, will support the government's NextGen Education Program. The programme covers pre-primary to secondary education across general, madrasa and vocational streams. It is expected to reach more than 21 million students at around 65,000 government primary schools and 31,000 secondary institutions. It will also support skills development for 852,000 teachers, education leaders and managers. A $100 million concessional loan for the High-Value Crop Commercialisation and Productivity Improvement Project will help more than 190,000 farmers increase yields, reduce post-harvest losses and access higher-value markets. An additional"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+              "en": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+              "bn": "",
+              "d_en": "Former President Rodrigo Duterte's daughter had planned to run for president in 2028 The Philippine Senate has voted to oust Vice-President Sara Duterte and ban her from holding public office as it found her guilty of amassing unexplained wealth. The decision of the Senate impeachment court on Thursday deals a serious blow to Duterte's plans to run for president in 2028 , where she is the clear frontrunner. The Philippines is now entering uncharted political waters. Duterte is the first vice-president to be ousted after conviction in an impeachment trial and her case will test how processes in its aftermath are implemented. Duterte's lawyer told reporters he had not yet discussed next steps with the 48-year-old vice-president, who did not attend the verdict hearing. Sara Duterte: The 'alpha' VP who picked a fight with Philippines' president There is no appeal process for an impeachment under Philippine law. A vacancy in the vice-presidency is usually filled by the president, who nominates a replacement from among members of the Senate and the House of Representatives. The nominee must also be confirmed by both chambers of Congress. This has happened before, in 2001, when Joseph Estrada's removal as president on corruption charges led to his vice-president Gloria Arroyo taking over. Arroyo then nominated a senator, Teofisto Guingona, to take over as vice-president. Thursday's nail-biter session saw 15 guilty votes cast, meeting the two-thirds threshold of the 20 senators present that was needed to convict Duterte. Four voted not guilty while one senator entered a \"mistrial\" vote - this was counted as an abstention.",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T11:20:14Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T11:20:14Z",
+                "what": "Former President Rodrigo Duterte's daughter had planned to run for president in 2028 The Philippine Senate has voted to oust Vice-President Sara Duterte and ban her from holding public office as it found her guilty of amassing unexplained wealth. The decision of the Senate impeachment court on Thursday deals a serious blow to Duterte's plans to run for president in 2028 , where she is the clear frontrunner. The Philippines is now entering uncharted political waters. Duterte is the first vice-president to be ousted after conviction in an impeachment trial and her case will test how processes in its aftermath are implemented. Duterte's lawyer told reporters he had not yet discussed next steps with the 48-year-old vice-president, who did not attend the verdict hearing. Sara Duterte: The 'alpha' VP who picked a fight with Philippines' president There is no appeal process for an impeachment under Philippine law. A vacancy in the vice-presidency is usually filled by the president, who nominates a replacement from among members of the Senate and the House of Representatives. The nominee must also be confirmed by both chambers of Congress. This has happened before, in 2001, when Joseph Estrada's removal as president on corruption charges led to his vice-president Gloria Arroyo taking over. Arroyo then nominated a senator, Teofisto Guingona, to take over as vice-president. Thursday's nail-biter session saw 15 guilty votes cast, meeting the two-thirds threshold of the 20 senators present that was needed to convict Duterte. Four voted not guilty while one senator entered a \"mistrial\" vote - this was counted as an abstention."
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro?at_medium=RSS&at_campaign=rss",
+              "en": "What's in the new Epstein bill and why is Trump trying to block it?",
+              "bn": "",
+              "d_en": "Watch: Moment Trump's Epstein files veto comes minutes before deadline The US Congress is in a battle with President Donald Trump as it tries to pass a bill aimed at compelling officials to release more files connected to the late convicted sex offender Jeffrey Epstein. Trump vetoed the bill on Wednesday just before it was due to enter into law. Congress now plans to use its powers to override him. This is what the legislation would set out to do, how it differs from the previous Epstein act and what could happen next in the political saga. The bill vows to empower survivors of Epstein's abuse. Its essential aim is to provide an enforcement mechanism for the first transparency act, which passed in late 2025 with Trump's signature, but did not deliver the results sought by Epstein campaigners. The bill would allow survivors, members of Congress and individual US states to sue the Department of Justice (DOJ) for any perceived failures to comply with the act. If passed into law, it will be known as the Epstein Files Transparency Act II. The legislation has been championed in Congress by figures including Republican Representative Thomas Massie and Democratic Representative Ro Khanna, who have been two of the key campaigners for more government transparency over what US authorities knew about Epstein. The measure cleared both the House of Representatives and the Senate with the overwhelming support of both Democrats and Republicans. Trump's last-minute presidential veto was read out in the House, just minutes before the bill was due to become law when the clock passed midnight. He described the bill as a \"disaster\". The US Department of Justice (DOJ), he said, had \"already released every permissible Epstein document without violating the privacy rights of victims\".",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T10:59:20Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T10:59:20Z",
+                "what": "Watch: Moment Trump's Epstein files veto comes minutes before deadline The US Congress is in a battle with President Donald Trump as it tries to pass a bill aimed at compelling officials to release more files connected to the late convicted sex offender Jeffrey Epstein. Trump vetoed the bill on Wednesday just before it was due to enter into law. Congress now plans to use its powers to override him. This is what the legislation would set out to do, how it differs from the previous Epstein act and what could happen next in the political saga. The bill vows to empower survivors of Epstein's abuse. Its essential aim is to provide an enforcement mechanism for the first transparency act, which passed in late 2025 with Trump's signature, but did not deliver the results sought by Epstein campaigners. The bill would allow survivors, members of Congress and individual US states to sue the Department of Justice (DOJ) for any perceived failures to comply with the act. If passed into law, it will be known as the Epstein Files Transparency Act II. The legislation has been championed in Congress by figures including Republican Representative Thomas Massie and Democratic Representative Ro Khanna, who have been two of the key campaigners for more government transparency over what US authorities knew about Epstein. The measure cleared both the House of Representatives and the Senate with the overwhelming support of both Democrats and Republicans. Trump's last-minute presidential veto was read out in the House, just minutes before the bill was due to become law when the clock passed midnight. He described the bill as a \"disaster\". The US Department of Justice (DOJ), he said, had \"already released every permissible Epstein document without violating the privacy rights of victims\"."
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "source-language-only"
@@ -109443,7 +111009,7 @@
   "digest": [
     {
       "date": "2026-12-17",
-      "updatedAt": "2026-12-17T11:12:13Z",
+      "updatedAt": "2026-12-17T11:52:14Z",
       "topics": [
         {
           "cat": "intl",
@@ -114228,6 +115794,457 @@
           "url": "https://www.jagonews24.com/entertainment/news/1191151",
           "date": "2026-12-17",
           "publishedAt": "2026-12-17T09:00:16Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "sport",
+          "title_en": "Original Bangla headline: ঘরোয়া ক্রিকেটে স্বপ্ন, ডি থ্রিতে অনিয়মের বিরুদ্ধে হুঁশিয়ারি তামিমের",
+          "title_bn": "ঘরোয়া ক্রিকেটে স্বপ্ন, ডি থ্রিতে অনিয়মের বিরুদ্ধে হুঁশিয়ারি তামিমের",
+          "sum_bn": "ঘরোয়া ক্রিকেটের প্রতিযোগিতা বাড়িয়ে সেখান থেকে ভবিষ্যতের জাতীয় দলের ক্রিকেটার তুলে আনতে চায় বাংলাদেশ ক্রিকেট বোর্ড (বিসিবি)। সেই পরিকল্পনার অংশ ডি থ্রি টুর্নামেন্ট...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/sports/cricket/1191233",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T11:48:24Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: মুক্তিযোদ্ধাদের অভিজ্ঞতা ও সাহসে দেশ গড়তে চাই: এমপি মিলন",
+          "title_bn": "মুক্তিযোদ্ধাদের অভিজ্ঞতা ও সাহসে দেশ গড়তে চাই: এমপি মিলন",
+          "sum_bn": "দেশের স্বাধীনতা ও সার্বভৌমত্ব রক্ষায় প্রয়োজনে বীর মুক্তিযোদ্ধাদের অভিজ্ঞতা কাজে লাগিয়ে সামনের সারিতে থেকে লড়াই করার প্রত্যয় ব্যক্ত করেছেন রাজশাহী-৩ আসনের সংসদ সদস্য অ্যাডভোকেট মো. শফিকুল হক মিলন...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1191232",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T11:47:11Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "sport",
+          "title_en": "Original Bangla headline: ‘গত বছরের পরিস্থিতি টেনে আনবেন না’ নাহিদ রানাকে নিয়ে বিসিসিআই সচিব",
+          "title_bn": "‘গত বছরের পরিস্থিতি টেনে আনবেন না’ নাহিদ রানাকে নিয়ে বিসিসিআই সচিব",
+          "sum_bn": "ভারত ও বাংলাদেশের ক্রিকেটীয় সম্পর্কে জমে থাকা বরফ কি তবে গলতে শুরু করেছে! আইপিএলের নিলামে বাংলাদেশের পেসার নাহিদ রানার দল পাওয়ার পর দুই দেশের ক্রিকেটীয় সম্পর্ক নিয়ে ইতিবাচক...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/sports/cricket/1191230",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T11:45:21Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: বাংলাদেশের সিনেমায় মুগ্ধ কেরালার মন্ত্রী, নির্মাতাকে বাড়িতে আমন্ত্রণ",
+          "title_bn": "বাংলাদেশের সিনেমায় মুগ্ধ কেরালার মন্ত্রী, নির্মাতাকে বাড়িতে আমন্ত্রণ",
+          "sum_bn": "ভারতের দক্ষিণ-পশ্চিমাঞ্চলে রাজ্য কেরালা আন্তর্জাতিক চলচ্চিত্র উৎসবে (আইএফএফকে) প্রথম আন্তর্জাতিক প্রদর্শনী হলো মাসুদ হাসান উজ্জ্বল....",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/entertainment/news/1191229",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T11:44:53Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: গোপালগঞ্জে নির্বাচন অফিসে তালা, বিভিন্ন সরঞ্জাম লুট",
+          "title_bn": "গোপালগঞ্জে নির্বাচন অফিসে তালা, বিভিন্ন সরঞ্জাম লুট",
+          "sum_bn": "ইউনিয়ন পরিষদ নির্বাচনকে কেন্দ্র করে গোপালগঞ্জের কাশিয়ানী উপজেলা নির্বাচন অফিসের বিভিন্ন নির্বাচনি নথিপত্র ও সরঞ্জাম লুট করে তালা দিয়েছে দুর্বৃত্তরা...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1191228",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T11:43:01Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: তদবিরে কোনো শিক্ষক বদলি হলে আবার বদলি করে দেবো: শিক্ষামন্ত্রী",
+          "title_bn": "তদবিরে কোনো শিক্ষক বদলি হলে আবার বদলি করে দেবো: শিক্ষামন্ত্রী",
+          "sum_bn": "শিক্ষকদের বদলিতে আর্থিক লেনদেন ও তদবির বন্ধে ব্যবস্থা নেওয়ার কথা জানিয়েছেন শিক্ষা এবং প্রাথমিক ও গণশিক্ষামন্ত্রী ড. আ ন ম এহছানুল হক মিলন...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/education/news/1191227",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T11:42:57Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: ২৪ ডিসেম্বর সারাদেশে পাঠ্যবই বিতরণ, কোনো প্রতিষ্ঠান বাদ পড়বে না",
+          "title_bn": "২৪ ডিসেম্বর সারাদেশে পাঠ্যবই বিতরণ, কোনো প্রতিষ্ঠান বাদ পড়বে না",
+          "sum_bn": "বই বিতরণ কার্যক্রম থেকে কোনো শিক্ষাপ্রতিষ্ঠান বাদ পড়বে না। একই দিনে বার্ষিক পরীক্ষার ফলাফল ও নতুন শিক্ষাবর্ষের বই নিয়ে বাড়ি ফিরবে শিক্ষার্থীরা...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/education/news/1191226",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T11:41:09Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: মন্ত্রিত্ব রেখেই ইসরায়েলে পার্লামেন্ট থেকে ৯ সদস্যের পদত্যাগ",
+          "title_bn": "মন্ত্রিত্ব রেখেই ইসরায়েলে পার্লামেন্ট থেকে ৯ সদস্যের পদত্যাগ",
+          "sum_bn": "মন্ত্রিত্ব রেখেই ইসরায়েলে পার্লামেন্ট থেকে ৯ সদস্যের পদত্যাগ",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/video/international/gdqtjdivn7",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T11:40:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: ২৫ বছরের পাঠদান শেষে ফুলেল জিপে শিক্ষকের রাজকীয় বিদায়",
+          "title_bn": "২৫ বছরের পাঠদান শেষে ফুলেল জিপে শিক্ষকের রাজকীয় বিদায়",
+          "sum_bn": "একটি বিদায়। অথচ সেখানে ছিল না কোনো বিচ্ছেদের আনুষ্ঠানিকতা। ছিল শুধু ২৫ বছরের স্মৃতি, শিক্ষার্থীদের ভালোবাসা, সহকর্মীদের শ্রদ্ধা আর প্রিয় মানুষটিকে হারানোর বেদনা...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1191225",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T11:38:56Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: ম্যানেজার পদে নিয়োগ দেবে নগদ, আবেদন অনলাইনে",
+          "title_bn": "ম্যানেজার পদে নিয়োগ দেবে নগদ, আবেদন অনলাইনে",
+          "sum_bn": "অর্থ লেনদেনকারী প্রতিষ্ঠান নগদ লিমিটেড ‘অ্যাপ্লিকেশন সিকিউরিটি ইঞ্জিনিয়ার (সিনিয়র ম্যানেজার টু ম্যানেজার)’ পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ করেছে। এরই মধ্যে আবেদন...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/jago-jobs/news/1191224",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T11:38:55Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: ‘উনি কি বাঁইচা আছেন, কানতে কানতে চোখের পানি শুকাইয়া যাইতাছে’",
+          "title_bn": "‘উনি কি বাঁইচা আছেন, কানতে কানতে চোখের পানি শুকাইয়া যাইতাছে’",
+          "sum_bn": "নিখোঁজ স্বামীকে নিয়ে এ কথা বলেন রওশন আরা বেগম। আজ বৃহস্পতিবার বেলা ১১টার দিকে চাঁদপুরের মতলব দক্ষিণ উপজেলার টিঅ্যান্ডটি এলাকায় ভাড়া করা বাসায় তাঁর সঙ্গে কথা হয়।",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/bangladesh/district/bj9xx85vf9",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T11:38:44Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "intl",
+          "title_en": "TikTok fined €1.9bn and told to stop 'addictive features'",
+          "title_bn": "",
+          "sum_bn": "",
+          "src": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T11:38:23Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: বান্দরবানে ৩ ইটভাটাকে ৯ লাখ টাকা জরিমানা",
+          "title_bn": "বান্দরবানে ৩ ইটভাটাকে ৯ লাখ টাকা জরিমানা",
+          "sum_bn": "বান্দরবানের আলীকদমে অবৈধভাবে ইটভাটা পরিচালনার দায়ে তিনটি প্রতিষ্ঠানকে ৯ লাখ টাকা জরিমানা করেছে ভ্রাম্যমাণ আদালত...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1191222",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T11:35:17Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: অবসর-কল্যাণের টাকার অপেক্ষায় ৪২ হাজার শিক্ষক, পাওনা ২৭৬১ কোটি",
+          "title_bn": "অবসর-কল্যাণের টাকার অপেক্ষায় ৪২ হাজার শিক্ষক, পাওনা ২৭৬১ কোটি",
+          "sum_bn": "অবসরে যাওয়ার পরও প্রাপ্য অবসর ও কল্যাণ সুবিধার টাকা পাননি বেসরকারি শিক্ষাপ্রতিষ্ঠানের হাজারো শিক্ষক-কর্মচারী। বর্তমানে এ সুবিধার টাকা পেতে জমা দেওয়া ৪২ হাজার...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/education/news/1191221",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T11:35:06Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: ডাকসু নির্বাচনে ভোট কারচুপির অভিযোগ ছাত্রদল নেতা ইয়ানাথের",
+          "title_bn": "ডাকসু নির্বাচনে ভোট কারচুপির অভিযোগ ছাত্রদল নেতা ইয়ানাথের",
+          "sum_bn": "তার দাবি, একাধিকবার ভোট দেওয়ার অভিযোগে তার দুটি ভোট বাতিল করা হলেও প্রতিপক্ষকে দুই ভোটের ব্যবধানে বিজয়ী ঘোষণা করা হয়। এ বিষয়ে তৎকালীন প্রশাসনের কাছে...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/education/news/1191220",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T11:33:53Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: গুগল ম্যাপসে যেভাবে ভ্রমণের পরিকল্পনা করা যায়",
+          "title_bn": "গুগল ম্যাপসে যেভাবে ভ্রমণের পরিকল্পনা করা যায়",
+          "sum_bn": "গুগল ম্যাপসে যেভাবে ভ্রমণের পরিকল্পনা করা যায়",
+          "src": "Prothom Alo",
+          "url": "https://www.bigganchinta.com/technology/4h768tcnml",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T11:29:54Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: একই প্রস্তাব, দুই পাঠ",
+          "title_bn": "একই প্রস্তাব, দুই পাঠ",
+          "sum_bn": "একই প্রস্তাব, দুই পাঠ",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/bangladesh/zsw8eve4ye",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T11:27:23Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: আসানসোলের কয়লাখনিতে আরও ১৫ মরদেহ উদ্ধার, এখনো নিখোঁজ ২৫ শ্রমিক",
+          "title_bn": "আসানসোলের কয়লাখনিতে আরও ১৫ মরদেহ উদ্ধার, এখনো নিখোঁজ ২৫ শ্রমিক",
+          "sum_bn": "পশ্চিমবঙ্গের চিনাকুড়ি কয়লাখনিতে বিস্ফোরণের চার দিন পরও উদ্ধারকাজ চলছে। আজ আরও ১৫ জনের মরদেহ উদ্ধারের পর নিহতের সংখ্যা বেড়ে দাঁড়িয়েছে ৩৩।",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/world/india/e2dsjrtu5b",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T11:25:09Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: নতুন পে-স্কেলে বেতন পেতে এমপিও শিক্ষকদের অপেক্ষা বাড়ছে",
+          "title_bn": "নতুন পে-স্কেলে বেতন পেতে এমপিও শিক্ষকদের অপেক্ষা বাড়ছে",
+          "sum_bn": "নবম পে-স্কেলে অন্তর্ভুক্তির জন্য পৃথক গেজেট জারির অপেক্ষায় রয়েছেন এমপিওভুক্ত শিক্ষক-কর্মচারীরা। শিক্ষা মন্ত্রণালয় থেকে অর্থ বিভাগে চিঠি পাঠানোর প্রায়...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/education/news/1191219",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T11:24:43Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "intl",
+          "title_en": "Seven missing after fire breaks out on tanker off Djibouti's coast",
+          "title_bn": "",
+          "sum_bn": "",
+          "src": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T11:22:57Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "pol",
+          "title_en": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+          "title_bn": "",
+          "sum_bn": "",
+          "src": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T11:20:14Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: আলোর পাঠশালাগুলোতে মহান বিজয় দিবস উদযাপন",
+          "title_bn": "আলোর পাঠশালাগুলোতে মহান বিজয় দিবস উদযাপন",
+          "sum_bn": "আলোর পাঠশালাগুলোতে মহান বিজয় দিবস উদযাপন",
+          "src": "Prothom Alo",
+          "url": "https://trust.prothomalo.com/activities/alor-school/a02h7dzsz4",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T11:20:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: আইপিএলে মোস্তাফিজের মতো ঘটনা নাহিদ রানার সঙ্গে ঘটবে না: বিসিসিআই সচিব",
+          "title_bn": "আইপিএলে মোস্তাফিজের মতো ঘটনা নাহিদ রানার সঙ্গে ঘটবে না: বিসিসিআই সচিব",
+          "sum_bn": "আইপিএলে মোস্তাফিজের মতো ঘটনা নাহিদ রানার সঙ্গে ঘটবে না: বিসিসিআই সচিব",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/sports/cricket/dcp7kzalo4",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T11:18:29Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: ঢামেকে ওষুধ চুরির অভিযোগে দুই নারী আটক",
+          "title_bn": "ঢামেকে ওষুধ চুরির অভিযোগে দুই নারী আটক",
+          "sum_bn": "ঢামেকে ওষুধ চুরির অভিযোগে দুই নারী আটক",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1191217",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T11:17:51Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: সঞ্চয়পত্র কিনলে ১০০ টাকা করে ফি দিতে হবে, শিগগিরই প্রজ্ঞাপন",
+          "title_bn": "সঞ্চয়পত্র কিনলে ১০০ টাকা করে ফি দিতে হবে, শিগগিরই প্রজ্ঞাপন",
+          "sum_bn": "সঞ্চয়পত্র কিনলে ১০০ টাকা করে ফি দিতে হবে, শিগগিরই প্রজ্ঞাপন",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/business/economics/7cyu3rbp0n",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T11:17:26Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: ১৭ বছরের কাজ ১৭ মাসে সম্ভব নয়, ধৈর্য ধরতে হবে: পানিসম্পদমন্ত্রী",
+          "title_bn": "১৭ বছরের কাজ ১৭ মাসে সম্ভব নয়, ধৈর্য ধরতে হবে: পানিসম্পদমন্ত্রী",
+          "sum_bn": "১৭ বছরের কাজ ১৭ মাসে সম্ভব নয়, ধৈর্য ধরতে হবে: পানিসম্পদমন্ত্রী",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1191216",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T11:17:18Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: সাবেক ছাত্রদল নেতা পিয়াসকে হত্যার পর লাশ মেঝেতে রেখে তিন দিন একই ফ্ল্যাটে ছিলেন সাজ্জাদ",
+          "title_bn": "সাবেক ছাত্রদল নেতা পিয়াসকে হত্যার পর লাশ মেঝেতে রেখে তিন দিন একই ফ্ল্যাটে ছিলেন সাজ্জাদ",
+          "sum_bn": "সাবেক ছাত্রদল নেতা পিয়াসকে হত্যার পর লাশ মেঝেতে রেখে তিন দিন একই ফ্ল্যাটে ছিলেন সাজ্জাদ",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/video/bangladesh/elbdvpp131",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T11:16:50Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: কারাগারে ইয়াবা সরবরাহের চেষ্টা, কারারক্ষীসহ গ্রেফতার ৩",
+          "title_bn": "কারাগারে ইয়াবা সরবরাহের চেষ্টা, কারারক্ষীসহ গ্রেফতার ৩",
+          "sum_bn": "কারাগারে ইয়াবা সরবরাহের চেষ্টা, কারারক্ষীসহ গ্রেফতার ৩",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1191215",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T11:16:34Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: সংসদের সাউন্ড সিস্টেম মেরামতে অনিয়ম, ৫ জনের বিরুদ্ধে দুদকের মামলা",
+          "title_bn": "সংসদের সাউন্ড সিস্টেম মেরামতে অনিয়ম, ৫ জনের বিরুদ্ধে দুদকের মামলা",
+          "sum_bn": "সংসদের সাউন্ড সিস্টেম মেরামতে অনিয়ম, ৫ জনের বিরুদ্ধে দুদকের মামলা",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1191214",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T11:16:18Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: কলকাতায় বাঙালি বাবু সেজে ঘুরলেন দিলজিৎ দোসাঞ্জ",
+          "title_bn": "কলকাতায় বাঙালি বাবু সেজে ঘুরলেন দিলজিৎ দোসাঞ্জ",
+          "sum_bn": "কলকাতায় বাঙালি বাবু সেজে ঘুরলেন দিলজিৎ দোসাঞ্জ",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/lifestyle/fashion/0dlslt2912",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T11:16:14Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: কারাগারে ইয়াবা সরবরাহের চেষ্টা, কারারক্ষীসহ গ্রেফতার ৩",
+          "title_bn": "কারাগারে ইয়াবা সরবরাহের চেষ্টা, কারারক্ষীসহ গ্রেফতার ৩",
+          "sum_bn": "কারাগারে ইয়াবা সরবরাহের চেষ্টা, কারারক্ষীসহ গ্রেফতার ৩",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1191213",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T11:16:13Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: সাবেক ছাত্রদল নেতা পিয়াসকে হত্যার পর লাশ মেঝেতে রেখে তিন দিন একই ফ্ল্যাটে ছিলেন সাজ্জাদ",
+          "title_bn": "সাবেক ছাত্রদল নেতা পিয়াসকে হত্যার পর লাশ মেঝেতে রেখে তিন দিন একই ফ্ল্যাটে ছিলেন সাজ্জাদ",
+          "sum_bn": "সাবেক ছাত্রদল নেতা পিয়াসকে হত্যার পর লাশ মেঝেতে রেখে তিন দিন একই ফ্ল্যাটে ছিলেন সাজ্জাদ",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/video/bangladesh/5emjjat7kn",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T11:16:08Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: বীরশ্রেষ্ঠ মুন্সী আব্দুর রউফের সমাধিতে বিজিবির শ্রদ্ধা",
+          "title_bn": "বীরশ্রেষ্ঠ মুন্সী আব্দুর রউফের সমাধিতে বিজিবির শ্রদ্ধা",
+          "sum_bn": "বীরশ্রেষ্ঠ মুন্সী আব্দুর রউফের সমাধিতে বিজিবির শ্রদ্ধা",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1191212",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T11:12:31Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: ‘সাঁতার কেটে বাংলাদেশে চলে যাব’, ভিডিওতে কলকাতার অভিনেত্রী অরিত্রিকা",
+          "title_bn": "‘সাঁতার কেটে বাংলাদেশে চলে যাব’, ভিডিওতে কলকাতার অভিনেত্রী অরিত্রিকা",
+          "sum_bn": "‘সাঁতার কেটে বাংলাদেশে চলে যাব’, ভিডিওতে কলকাতার অভিনেত্রী অরিত্রিকা",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/entertainment/tollywood/8qd175u56f",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T11:11:13Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "intl",
+          "title_en": "Original Bangla headline: ফাহাদকে নিয়ে ইউরোপ অভিযানে নিয়াজ, লক্ষ্য গ্র্যান্ডমাস্টার",
+          "title_bn": "ফাহাদকে নিয়ে ইউরোপ অভিযানে নিয়াজ, লক্ষ্য গ্র্যান্ডমাস্টার",
+          "sum_bn": "ইউরোপে তাঁদের প্রথম গন্তব্য পোল্যান্ড। ১২ ডিসেম্বর দেশ ছেড়েছেন, ফিরবেন ২৩ জানুয়ারি।",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/sports/other-sports/y25wcy8wrm",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T11:11:11Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: ছাত্রাবাসে আটকে রেখে মারধর ও অর্থ কেড়ে নেওয়ার অভিযোগ ছাত্রদল নেতার বিরুদ্ধে",
+          "title_bn": "ছাত্রাবাসে আটকে রেখে মারধর ও অর্থ কেড়ে নেওয়ার অভিযোগ ছাত্রদল নেতার বিরুদ্ধে",
+          "sum_bn": "ছাত্রাবাসে আটকে রেখে মারধর ও অর্থ কেড়ে নেওয়ার অভিযোগ ছাত্রদল নেতার বিরুদ্ধে",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/video/bangladesh/20g044l2m8",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T11:07:16Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: ফিলিপাইনের সাবেক প্রেসিডেন্ট দুতার্তের মেয়ে ভাইস প্রেসিডেন্ট সারার বিরুদ্ধে অভিশংসন প্রস্তাব পাস",
+          "title_bn": "ফিলিপাইনের সাবেক প্রেসিডেন্ট দুতার্তের মেয়ে ভাইস প্রেসিডেন্ট সারার বিরুদ্ধে অভিশংসন প্রস্তাব পাস",
+          "sum_bn": "ফিলিপাইনের সাবেক প্রেসিডেন্ট দুতার্তের মেয়ে ভাইস প্রেসিডেন্ট সারার বিরুদ্ধে অভিশংসন প্রস্তাব পাস",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/world/asia/pfvg9ppt2o",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T11:03:28Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: উইন্টার ফিয়েস্তায় বিশেষ ছাড়, কেনাকাটায় মিলবে বিদেশ ভ্রমণ ও পাঁচ তারকা হোটেলে ডিনারের সুযোগ",
+          "title_bn": "উইন্টার ফিয়েস্তায় বিশেষ ছাড়, কেনাকাটায় মিলবে বিদেশ ভ্রমণ ও পাঁচ তারকা হোটেলে ডিনারের সুযোগ",
+          "sum_bn": "শীতের পোশাক, ফ্যাশন অনুষঙ্গ ও লাইফস্টাইল পণ্যের সমাহারের পাশাপাশি মেলায় থাকছে বিভিন্ন ব্র্যান্ডের বিশেষ মূল্যছাড় এবং আকর্ষণীয় পুরস্কার জেতার সুযোগ।",
+          "src": "Prothom Alo",
+          "url": "https://www.haal.fashion/arrangement/event/3i7ttx85h0",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T10:59:49Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "pol",
+          "title_en": "What's in the new Epstein bill and why is Trump trying to block it?",
+          "title_bn": "",
+          "sum_bn": "",
+          "src": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T10:59:20Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: আনোয়ার গ্রুপ দেশে আনল নতুন বৈদ্যুতিক গাড়ি, দাম কত",
+          "title_bn": "আনোয়ার গ্রুপ দেশে আনল নতুন বৈদ্যুতিক গাড়ি, দাম কত",
+          "sum_bn": "আনোয়ার গ্রুপ দেশে আনল নতুন বৈদ্যুতিক গাড়ি, দাম কত",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/business/industry/w2jpkq22h2",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T10:25:10Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "intl",
+          "title_en": "Israeli PM Eisenkot to meet Trump on 22 Dec, his office says",
+          "title_bn": "",
+          "sum_bn": "",
+          "src": "The Business Standard",
+          "url": "https://www.tbsnews.net/world/israeli-pm-eisenkot-meet-trump-22-dec-his-office-says-1635946",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T10:20:00Z",
           "feed": "rss"
         }
       ],
@@ -142244,7 +144261,7 @@
     ]
   },
   "collectorStatus": {
-    "checkedAt": "2026-12-17T11:16:22Z",
+    "checkedAt": "2026-12-17T11:55:30Z",
     "intervalMinutes": 15,
     "status": "warning",
     "feeds": [
@@ -142259,7 +144276,7 @@
         "source": "bdnews24",
         "status": "ok",
         "items": 20,
-        "seconds": 0.1
+        "seconds": 0.2
       },
       {
         "source": "The Business Standard",
@@ -142270,14 +144287,14 @@
       {
         "source": "Prothom Alo",
         "status": "ok",
-        "items": 63,
+        "items": 69,
         "seconds": 0.1
       },
       {
         "source": "Jago News 24",
         "status": "ok",
         "items": 80,
-        "seconds": 0.3
+        "seconds": 0.5
       },
       {
         "source": "New Age",
@@ -142289,14 +144306,14 @@
       {
         "source": "BBC World",
         "status": "ok",
-        "items": 26,
-        "seconds": 0.1
+        "items": 28,
+        "seconds": 0.3
       },
       {
         "source": "UN News",
         "status": "warning",
         "items": 0,
-        "seconds": 0.0,
+        "seconds": 0.1,
         "message": "Feed responded, but no recent items could be parsed."
       }
     ],
@@ -142306,7 +144323,7 @@
       "source": "Teletalk official live jobs list",
       "status": "ok",
       "activeJobs": 43,
-      "checkedAt": "2026-12-17T11:16:22Z"
+      "checkedAt": "2026-12-17T11:55:30Z"
     },
     "privateJobs": {
       "status": "error",
@@ -142316,7 +144333,7 @@
       "checkedAt": "2026-12-17"
     },
     "privateJobsChanged": false,
-    "newRssStories": 97,
+    "newRssStories": 41,
     "existingStoriesEnriched": 0,
     "archiveHeadlinesAdded": 0,
     "jobsChanged": false,
