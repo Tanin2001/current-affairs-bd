@@ -189,6 +189,10 @@ def collect():
         time.sleep(0.35)
     if successful_detail_pages == 0:
         raise RuntimeError("No job detail pages could be fetched; keeping the previous set.")
+    if not records:
+        # A successful HTTP response with no parseable postings is not proof
+        # that the source has zero vacancies; preserve the last verified set.
+        raise RuntimeError("Job pages loaded, but no current listings were parseable; keeping the previous set.")
     return records
 
 def main():
@@ -207,8 +211,14 @@ def main():
         start=parse_date(item.get("start"))
         if end and dt.date.fromisoformat(end) < TODAY:
             return True
-        if not end and start:
-            age=(TODAY-dt.date.fromisoformat(start)).days
+        if not end:
+            # For listings without an explicit deadline, use the posting date;
+            # if absent, use the first-seen date. Never keep an undated item
+            # forever merely because its source omitted datePosted.
+            basis=start or parse_date(item.get("added"))
+            if not basis:
+                return True
+            age=(TODAY-dt.date.fromisoformat(basis)).days
             return age > MAX_UNDATED_AGE_DAYS
         return False
 
@@ -244,7 +254,8 @@ def main():
             posted=parse_date(item.get("start"))
             if end and dt.date.fromisoformat(end)<TODAY:
                 continue
-            if not end and posted and (TODAY-dt.date.fromisoformat(posted)).days>MAX_UNDATED_AGE_DAYS:
+            basis=posted or parse_date(item.get("added"))
+            if not end and (not basis or (TODAY-dt.date.fromisoformat(basis)).days>MAX_UNDATED_AGE_DAYS):
                 continue
             safe_items.append(item)
         group["items"]=safe_items
