@@ -39,7 +39,7 @@ jobs:
         run: python scripts/validate_current_affairs.py
       - name: Collect private-sector job listings
         run: python scripts/private_job_collector.py
-      - name: Collect RSS headlines and official Teletalk jobs (retry transient failures)
+      - name: Collect government jobs, RSS headlines and historical archives (retry transient failures)
         run: |
           for attempt in 1 2; do
             if python scripts/live_collector.py; then
@@ -68,11 +68,15 @@ jobs:
           status = data.get("collectorStatus", {})
           feeds = status.get("feeds", [])
           jobs = status.get("jobs", {})
+          affairs = json.loads(Path("data/current_affairs.json").read_text(encoding="utf-8"))
+          private = next((g for g in data.get("jobs", []) if g.get("id") == "private-dhakacareers"), {})
           lines = [
               "## Collector health",
               f"- Last check: {status.get('checkedAt', 'not recorded')}",
               f"- Overall: {status.get('status', 'unknown')}",
               f"- RSS feeds healthy: {status.get('feedSuccess', 0)}/{status.get('feedTotal', len(feeds))}",
+              f"- Curated Current Affairs entries validated first: {len(affairs)}",
+              f"- Private job source: {private.get('status', 'unknown')} ({private.get('activeJobs', 0)} current listings)",
               f"- Official Teletalk source: {jobs.get('status', 'unknown')}",
               f"- New RSS stories: {status.get('newRssStories', 0)}",
               "",
