@@ -7,6 +7,8 @@ on:
       - "scripts/current_affairs_watch.py"
       - "data/current_affairs_watch.json"
       - "scripts/live_collector.py"
+      - "scripts/current_affairs_collector.py"
+      - "data/current_affairs_candidates.json"
       - "scripts/private_job_collector.py"
       - "scripts/validate_current_affairs.py"
       - "data/current_affairs.json"
@@ -112,14 +114,20 @@ No data/store.json was produced.
             echo "Main changed during collection; re-running against the latest shared data."
             git reset --hard origin/main
             python scripts/current_affairs_watch.py
+            python scripts/validate_current_affairs.py
+            python scripts/current_affairs_collector.py
+            python scripts/private_job_collector.py
+            python scripts/current_affairs_collector.py
             python scripts/private_job_collector.py
             python scripts/live_collector.py
             python -m json.tool data/store.json > /dev/null
+            python -m json.tool data/current_affairs_candidates.json > /dev/null
+            python -m json.tool data/current_affairs_candidates.json > /dev/null
             python -m json.tool data/current_affairs_watch.json > /dev/null
           fi
 
           for attempt in 1 2 3; do
-            git add data/store.json data/current_affairs_watch.json
+            git add data/store.json data/current_affairs_candidates.json data/current_affairs_watch.json
             if git diff --cached --quiet; then
               echo "No data changes to publish."
               exit 0
