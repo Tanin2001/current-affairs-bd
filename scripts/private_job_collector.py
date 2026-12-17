@@ -194,12 +194,17 @@ def main():
         if not found:
             raise RuntimeError("No job listings could be parsed from the public source page.")
         old={x.get("id"):x for x in group.get("items",[])}
+        current=[]
         for item in found:
             previous=old.get(item["id"],{})
             item["added"]=previous.get("added",item["added"])
-            old[item["id"]]=item
+            current.append(item)
+        # The source's current listing page is the active set. Do not retain
+        # old IDs that have disappeared from it: that made closed vacancies
+        # remain visible indefinitely. If collection fails or returns no
+        # parseable records, the exception path above preserves the old set.
         before=json.dumps(group.get("items",[]),ensure_ascii=False,sort_keys=True)
-        group["items"]=list(old.values())
+        group["items"]=current
         group["checked"]=TODAY.isoformat()
         group["status"]="ok"
         group["activeJobs"]=sum(1 for x in found if x.get("status")=="open" and (not x.get("end") or x["end"]>=TODAY.isoformat()))
