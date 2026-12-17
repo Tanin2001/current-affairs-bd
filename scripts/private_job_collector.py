@@ -219,10 +219,25 @@ def main():
         store["privateJobStatus"]={"status":"ok","source":"DhakaCareers","activeJobs":group["activeJobs"],"changed":before!=after,"checkedAt":TODAY.isoformat()}
         print(f"Private jobs collector: {len(found)} current listings; {len(group['items'])} retained.")
     except Exception as exc:
+        # On source outages, preserve only listings that are still plausibly
+        # current. A missing deadline must not keep a six-month-old vacancy
+        # visible forever. Records with an explicit future deadline are kept.
+        previous_items=group.get("items",[])
+        safe_items=[]
+        for item in previous_items:
+            end=parse_date(item.get("end"))
+            posted=parse_date(item.get("start"))
+            if end and dt.date.fromisoformat(end)<TODAY:
+                continue
+            if not end and posted and (TODAY-dt.date.fromisoformat(posted)).days>MAX_UNDATED_AGE_DAYS:
+                continue
+            safe_items.append(item)
+        group["items"]=safe_items
         group["status"]="error"
         group["message"]=str(exc)[:240]
-        store["privateJobStatus"]={"status":"error","source":"DhakaCareers","activeJobs":sum(1 for x in group.get("items",[]) if x.get("status")=="open"),"changed":False,"checkedAt":TODAY.isoformat()}
-        print(f"Private jobs source unavailable; previous records retained: {exc}")
+        group["activeJobs"]=sum(1 for x in safe_items if x.get("status")=="open")
+        store["privateJobStatus"]={"status":"error","source":"DhakaCareers","activeJobs":group["activeJobs"],"changed":len(safe_items)!=len(previous_items),"checkedAt":TODAY.isoformat()}
+        print(f"Private jobs source unavailable; stale records pruned and {len(safe_items)} plausible listings retained: {exc}")
     STORE.write_text(json.dumps(store,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
 
 if __name__=="__main__":
