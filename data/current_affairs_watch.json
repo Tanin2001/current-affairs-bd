@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-17T14:10:49+06:00",
+  "checkedAt": "2026-12-17T14:12:49+06:00",
   "status": "warning",
   "feedSuccess": 6,
   "feedTotal": 8,
-  "newItems": 3,
-  "translatedTitles": 8,
+  "newItems": 0,
+  "translatedTitles": 1,
   "feeds": [
     {
       "source": "Bangla News 24",
@@ -31,7 +31,7 @@
     {
       "source": "Jago News 24",
       "status": "ok",
-      "items": 7
+      "items": 6
     },
     {
       "source": "New Age",
@@ -325,19 +325,6 @@
       "recordType": "publisher-headline"
     },
     {
-      "id": "watch-50cfc73c2136a8c7",
-      "category": "bd",
-      "date": "2026-12-17",
-      "title": "স্থানীয় উন্নয়নে এমপিদের অযাচিত নিয়ন্ত্রণ বন্ধের দাবি সুজনের",
-      "title_bn": "",
-      "summary": "স্থানীয় উন্নয়ন ও স্থানীয় সরকার প্রতিষ্ঠানে সংসদ সদস্যদের অযাচিত নিয়ন্ত্রণ বন্ধের দাবি জানিয়েছে সুজন। প্রতিষ্ঠানগুলোকে প্রশাসনিক ও আর্থিক স্বায়ত্তশাসন দেওয়ারও প্রস্তাব দিয়েছে সংগঠনটি...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/national/news/1191119",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
       "id": "watch-e6829edf0b64bc53",
       "category": "bd",
       "date": "2026-12-17",
@@ -359,6 +346,19 @@
       "summary": "আজকের মুদ্রা বিনিময় হার",
       "source": "Jago News 24",
       "url": "https://www.jagonews24.com/economy/news/1191111",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-50cfc73c2136a8c7",
+      "category": "bd",
+      "date": "2026-12-17",
+      "title": "স্থানীয় উন্নয়নে এমপিদের অযাচিত নিয়ন্ত্রণ বন্ধের দাবি সুজনের",
+      "title_bn": "",
+      "summary": "স্থানীয় উন্নয়ন ও স্থানীয় সরকার প্রতিষ্ঠানে সংসদ সদস্যদের অযাচিত নিয়ন্ত্রণ বন্ধের দাবি জানিয়েছে সুজন। প্রতিষ্ঠানগুলোকে প্রশাসনিক ও আর্থিক স্বায়ত্তশাসন দেওয়ারও প্রস্তাব দিয়েছে সংগঠনটি...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/national/news/1191119",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
@@ -680,7 +680,7 @@
       "category": "intl",
       "date": "2026-12-14",
       "title": "Serbia: UN official calls for investigation after deadly blast",
-      "title_bn": "",
+      "title_bn": "সার্বিয়া: মারাত্মক বিস্ফোরণের পর তদন্তের আহ্বান জানিয়েছে জাতিসংঘের কর্মকর্তা",
       "summary": "Senior United Nations officials have expressed solidarity with Serbia in the wake of the deadly blast at a military explosives factory near the capital, Belgrade, this past weekend, offering emergency assistance and calling for a prompt investigation.",
       "source": "UN News",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1168995",
