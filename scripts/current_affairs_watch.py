@@ -113,9 +113,6 @@ def main() -> int:
         except Exception as exc:
             feed_status.append({"source": source, "status": "error", "items": 0, "message": str(exc)[:180]})
 
-        if len(found) >= MAX_ITEMS:
-            break
-
     # Keep a short rolling window when a publisher feed is temporarily unavailable.
     for ident, item in previous.items():
         if ident in found:
