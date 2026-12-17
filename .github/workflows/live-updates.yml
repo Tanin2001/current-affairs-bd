@@ -35,9 +35,11 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Validate curated Current Affairs first (highest-priority content)
+      - name: Refresh Current Affairs source watch first (highest-priority section)
+        run: python scripts/current_affairs_watch.py
+      - name: Validate the curated Current Affairs archive
         run: python scripts/validate_current_affairs.py
-      - name: Collect private-sector job listings
+      - name: Collect private-sector job listings (second priority)
         run: python scripts/private_job_collector.py
       - name: Collect government jobs, RSS headlines and historical archives (retry transient failures)
         run: |
@@ -49,8 +51,10 @@ jobs:
             sleep 8
           done
           exit 1
-      - name: Validate shared database
-        run: python -m json.tool data/store.json > /dev/null
+      - name: Validate shared database and Current Affairs watch
+        run: |
+          python -m json.tool data/store.json > /dev/null
+          python -m json.tool data/current_affairs_watch.json > /dev/null
       - name: Validate curated Current Affairs and linked MCQs
         run: python scripts/validate_current_affairs.py
       - name: Add source health to the run summary
@@ -70,6 +74,7 @@ jobs:
           jobs = status.get("jobs", {})
           affairs = json.loads(Path("data/current_affairs.json").read_text(encoding="utf-8"))
           private = next((g for g in data.get("jobs", []) if g.get("id") == "private-dhakacareers"), {})
+          watch = json.loads(Path("data/current_affairs_watch.json").read_text(encoding="utf-8"))
           watch = json.loads(Path("data/current_affairs_watch.json").read_text(encoding="utf-8"))
           lines = [
               "## Collector health",
@@ -101,9 +106,11 @@ jobs:
           if [ "$(git rev-parse HEAD)" != "$(git rev-parse origin/main)" ]; then
             echo "Main changed during collection; re-running against the latest shared data."
             git reset --hard origin/main
+            python scripts/current_affairs_watch.py
             python scripts/private_job_collector.py
             python scripts/live_collector.py
             python -m json.tool data/store.json > /dev/null
+            python -m json.tool data/current_affairs_watch.json > /dev/null
           fi
 
           for attempt in 1 2 3; do
@@ -121,8 +128,11 @@ jobs:
             echo "Push attempt $attempt was rejected; refreshing main and merging by recollection."
             git fetch origin main
             git reset --hard origin/main
+            python scripts/current_affairs_watch.py
+            python scripts/private_job_collector.py
             python scripts/live_collector.py
             python -m json.tool data/store.json > /dev/null
+            python -m json.tool data/current_affairs_watch.json > /dev/null
             sleep 5
           done
 
