@@ -1,30 +1,30 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T02:21:14Z",
+  "updatedAt": "2026-12-17T03:27:47Z",
   "note": "Historical archives use up to 30 linked newspaper clippings per month from the Bangladesh Parliament Library e-Clipping service for 2025 and 2026; these are selected linked headlines, not full-text newspaper reproductions. Curated exam-focused Current Affairs are maintained separately in data/current_affairs.json, with Bangladesh and International categories and related MCQs in Quiz Center. The live RSS/Teletalk collector runs on an approximate 15-minute GitHub Actions schedule.",
   "editions": [
     {
       "date": "2026-12-17",
       "source": "live-feed",
-      "updatedAt": "2026-12-17T02:19:00Z",
+      "updatedAt": "2026-12-17T03:25:58Z",
       "title_en": "Daily Current Affairs — 2026-12-17",
       "title_bn": "দৈনিক কারেন্ট অ্যাফেয়ার্স — 2026-12-17",
       "top": [
         {
-          "en": "Original Bangla headline: নামাজের সময়সূচি: ১৭ ডিসেম্বর ২০২৬",
-          "bn": "নামাজের সময়সূচি: ১৭ ডিসেম্বর ২০২৬"
+          "en": "Original Bangla headline: আবারও জোড়া গোল, হাজার থেকে আর মাত্র ৯ গোল দূরে রোনালদো",
+          "bn": "আবারও জোড়া গোল, হাজার থেকে আর মাত্র ৯ গোল দূরে রোনালদো"
         },
         {
-          "en": "Original Bangla headline: ফ্রান্সে বামপন্থীদের কেন ‘ইসলামো বামপন্থী’ তকমা দেওয়া হচ্ছে",
-          "bn": "ফ্রান্সে বামপন্থীদের কেন ‘ইসলামো বামপন্থী’ তকমা দেওয়া হচ্ছে"
+          "en": "Original Bangla headline: কুয়াশার ঘনত্ব বৃদ্ধি, শরীয়তপুর-চাঁদপুর পথে ফেরি চলাচল বন্ধ",
+          "bn": "কুয়াশার ঘনত্ব বৃদ্ধি, শরীয়তপুর-চাঁদপুর পথে ফেরি চলাচল বন্ধ"
         },
         {
-          "en": "Original Bangla headline: পরিত্যক্ত বর্জ্যে তৈরি বিশাল ভাস্কর্য, মুগ্ধ দর্শনার্থীরা",
-          "bn": "পরিত্যক্ত বর্জ্যে তৈরি বিশাল ভাস্কর্য, মুগ্ধ দর্শনার্থীরা"
+          "en": "Original Bangla headline: শিক্ষাপ্রতিষ্ঠানে এআই ব্যবহারে কী নীতি থাকা উচিত",
+          "bn": "শিক্ষাপ্রতিষ্ঠানে এআই ব্যবহারে কী নীতি থাকা উচিত"
         },
         {
-          "en": "Original Bangla headline: মহাকাশ থেকেও দেখা যায় এই শাপলার পাতা, সন্ধান মিলল একটি সেলফি থেকে",
-          "bn": "মহাকাশ থেকেও দেখা যায় এই শাপলার পাতা, সন্ধান মিলল একটি সেলফি থেকে"
+          "en": "Original Bangla headline: এআই ব্যবহারে দক্ষতা বাড়লেও কেন মিলছে না চাকরি ও আয়ের নিশ্চয়তা",
+          "bn": "এআই ব্যবহারে দক্ষতা বাড়লেও কেন মিলছে না চাকরি ও আয়ের নিশ্চয়তা"
         }
       ],
       "sections": [
@@ -500,6 +500,18 @@
               "language": "bn",
               "publishedAt": "2026-12-17T00:04:29Z",
               "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/international/news/1191044",
+              "en": "Original Bangla headline: ইসরায়েলের হামলায় জাতিসংঘের ৪ শান্তিরক্ষী নিহত, সবাই নেপালের",
+              "bn": "ইসরায়েলের হামলায় জাতিসংঘের ৪ শান্তিরক্ষী নিহত, সবাই নেপালের",
+              "d_en": "Original Bengali-source description: সিরিয়ার দক্ষিণাঞ্চলে গোলান মালভূমি এলাকায় জাতিসংঘের একটি অবস্থানে ইসরায়েলি কামানের গোলার আঘাতে চার শান্তিরক্ষী নিহত হয়েছেন...",
+              "d_bn": "সিরিয়ার দক্ষিণাঞ্চলে গোলান মালভূমি এলাকায় জাতিসংঘের একটি অবস্থানে ইসরায়েলি কামানের গোলার আঘাতে চার শান্তিরক্ষী নিহত হয়েছেন...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T02:48:46Z",
+              "date": "2026-12-17"
             }
           ]
         },
@@ -759,6 +771,24 @@
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "source-language-only"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/worldbiz/usa/law-requiring-release-epstein-files-takes-effect-midnight-without-trump-action-1635491",
+              "en": "Law requiring release of Epstein files takes effect at midnight without Trump action",
+              "bn": "",
+              "d_en": "A new bill that aims to force the release of more records related to convicted sex offender Jeffrey Epstein is set to become law at midnight on Thursday without action from US President Donald Trump. The measure passed the House of Representatives overwhelmingly, and the Senate approved it unanimously this month, forcing Trump to again confront an issue that has dogged his administration and drawn criticism even from some supporters. It was not immediately clear if Trump would sign the bill, but it is set to go into effect even if he takes no action. Trump, who has repeatedly urged his supporters to move on from their interest in Epstein, could veto the measure, but its widespread support in Congress could allow lawmakers to override any veto. The White House did not respond to requests for comment. The new bill follows a bipartisan measure last year, which Trump signed, requiring the Department of Justice to release nearly all its files on sex trafficking investigations into Epstein and his associate Ghislaine Maxwell. The earlier law followed months of criticism by lawmakers and Epstein's alleged victims over the DOJ's handling of investigative files related to Epstein, a financier who had ties to wealthy and powerful figures and died in jail in 2019 while awaiting trial on sex trafficking charges. Trump and Epstein socialised in the 1990s and early 2000s, but Trump has said the relationship ended decades ago. The new bill would allow state attorneys general, Epstein victims and members of Congress to challenge the DOJ's decisions to withhold certain records. It would give Epstein victims the right to obtain full, unredacted records concerning themselves or the harm they suffered, including certain FBI reports. The measure reflects frustration among lawmakers over redactions in the initial tranche of Epstein records that the DOJ released. The department has said it released more than 3.5 million pages of records and fully complied with the initial law, withholding only records that were either covered by legal privileges or identified victims. The DOJ has criticised the new legislation as deeply flawed and said it would require the department to violate court orders and unredact victims' names.",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T01:55:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T01:55:00Z",
+                "what": "A new bill that aims to force the release of more records related to convicted sex offender Jeffrey Epstein is set to become law at midnight on Thursday without action from US President Donald Trump. The measure passed the House of Representatives overwhelmingly, and the Senate approved it unanimously this month, forcing Trump to again confront an issue that has dogged his administration and drawn criticism even from some supporters. It was not immediately clear if Trump would sign the bill, but it is set to go into effect even if he takes no action. Trump, who has repeatedly urged his supporters to move on from their interest in Epstein, could veto the measure, but its widespread support in Congress could allow lawmakers to override any veto. The White House did not respond to requests for comment. The new bill follows a bipartisan measure last year, which Trump signed, requiring the Department of Justice to release nearly all its files on sex trafficking investigations into Epstein and his associate Ghislaine Maxwell. The earlier law followed months of criticism by lawmakers and Epstein's alleged victims over the DOJ's handling of investigative files related to Epstein, a financier who had ties to wealthy and powerful figures and died in jail in 2019 while awaiting trial on sex trafficking charges. Trump and Epstein socialised in the 1990s and early 2000s, but Trump has said the relationship ended decades ago. The new bill would allow state attorneys general, Epstein victims and members of Congress to challenge the DOJ's decisions to withhold certain records. It would give Epstein victims the right to obtain full, unredacted records concerning themselves or the harm they suffered, including certain FBI reports. The measure reflects frustration among lawmakers over red"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             }
           ]
         },
@@ -796,6 +826,24 @@
               "language": "bn",
               "publishedAt": "2026-12-17T01:00:00Z",
               "date": "2026-12-17"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/worldbiz/usa/google-pay-1b-let-schools-opt-out-ai-mode-ftc-settlement-1635496",
+              "en": "Google to pay $1b, let schools opt out of AI mode in FTC settlement",
+              "bn": "",
+              "d_en": "Alphabet's Google has agreed to pay $1 billion and let parents and schools use its online search engine without AI mode to settle claims by the US Federal Trade Commission, court documents filed on Wednesday showed. Google came under fire this year when it announced it would turn off AI tools by default on school accounts, but provided no way for schools to turn off the AI chatbot interface embedded in its search engine. The settlement, first reported by Reuters, responds to a wave of criticism from parents and schools as the rise of AI has fuelled concerns that it will harm education and has shifted approaches to learning. The settlement, which is the largest to date under the Children's Online Privacy Protection Act, \"highlights the high price companies will pay when they try to take control away from parents about their children's online interactions,\" said Christopher Mufarrige, who leads the FTC's consumer protection enforcement and was named to the commission by President Donald Trump. Google confirmed in a blog post on Wednesday that it will allow K-12 school administrators globally to choose a version of search that does not have AI Overviews, AI mode or Lens. The version would still allow students access to web search, images, videos, news and Google Books. Parents will be able to access the same controls for their children's accounts via Family Link, Google's parental controls app. \"We've heard clearly from educators, parents, and policymakers that schools and families want more control over AI products for students,\" Chris Phillips, an executive who oversees Google's education technology offerings, said in the post. The US Department of Justice settled with TikTok for $400 million in August, the largest previous settlement under the law. Google previously paid $170 million to settle allegations that it unlawfully collected children's data on YouTube. Google did not admit to the allegations as part of the settlement. Google quietly launched Gemini for children under 13, FTC says The settlement filed in California federal court on Wednesday resolves the FTC's claims that Google deceptively rolled out its Gemini chatbot to users under 13 without seeking parental consent and violated the law restricting how companies gather online data on children. In 2024, Google executives decided to roll out a version of Gemini intended for teenagers to users under 13, despite internal recognition that children's accounts would need more safeguards, the FTC said in court documents. Google used its under-18 content policy for the accounts instead of creating a separate policy for younger children, the FTC alleged. Internally, Google employees considered adding features to remind children to take a break or let parents set time limits, but thought executives were focused on maximising usage time and would not agree, according to the FTC.",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T02:25:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T02:25:00Z",
+                "what": "Alphabet's Google has agreed to pay $1 billion and let parents and schools use its online search engine without AI mode to settle claims by the US Federal Trade Commission, court documents filed on Wednesday showed. Google came under fire this year when it announced it would turn off AI tools by default on school accounts, but provided no way for schools to turn off the AI chatbot interface embedded in its search engine. The settlement, first reported by Reuters, responds to a wave of criticism from parents and schools as the rise of AI has fuelled concerns that it will harm education and has shifted approaches to learning. The settlement, which is the largest to date under the Children's Online Privacy Protection Act, \"highlights the high price companies will pay when they try to take control away from parents about their children's online interactions,\" said Christopher Mufarrige, who leads the FTC's consumer protection enforcement and was named to the commission by President Donald Trump. Google confirmed in a blog post on Wednesday that it will allow K-12 school administrators globally to choose a version of search that does not have AI Overviews, AI mode or Lens. The version would still allow students access to web search, images, videos, news and Google Books. Parents will be able to access the same controls for their children's accounts via Family Link, Google's parental controls app. \"We've heard clearly from educators, parents, and policymakers that schools and families want more control over AI products for students,\" Chris Phillips, an executive who oversees Google's education technology offerings, said in the post. The US Department of Justice settled with TikTok for $400 million in August, the largest previous settlement under the law. Google previously pai"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             }
           ]
         },
@@ -1715,6 +1763,186 @@
               "language": "bn",
               "publishedAt": "2026-12-16T23:32:29Z",
               "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/sports/football/1191048",
+              "en": "Original Bangla headline: আবারও জোড়া গোল, হাজার থেকে আর মাত্র ৯ গোল দূরে রোনালদো",
+              "bn": "আবারও জোড়া গোল, হাজার থেকে আর মাত্র ৯ গোল দূরে রোনালদো",
+              "d_en": "Original Bengali-source description: ক্যারিয়ারের এক হাজার গোলের ঐতিহাসিক মাইলফলকের আরও কাছে পৌঁছে গেলেন ক্রিশ্চিয়ানো রোনালদো। সৌদি প্রো লিগে আল ফাইহার বিপক্ষে জোড়া গোল করে নিজের ক্যারিয়ারের গোলসংখ্যা ৯৯১-তে নিয়ে গেছেন পর্তুগিজ মহাতারকা...",
+              "d_bn": "ক্যারিয়ারের এক হাজার গোলের ঐতিহাসিক মাইলফলকের আরও কাছে পৌঁছে গেলেন ক্রিশ্চিয়ানো রোনালদো। সৌদি প্রো লিগে আল ফাইহার বিপক্ষে জোড়া গোল করে নিজের ক্যারিয়ারের গোলসংখ্যা ৯৯১-তে নিয়ে গেছেন পর্তুগিজ মহাতারকা...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T03:15:09Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191046",
+              "en": "Original Bangla headline: কুয়াশার ঘনত্ব বৃদ্ধি, শরীয়তপুর-চাঁদপুর পথে ফেরি চলাচল বন্ধ",
+              "bn": "কুয়াশার ঘনত্ব বৃদ্ধি, শরীয়তপুর-চাঁদপুর পথে ফেরি চলাচল বন্ধ",
+              "d_en": "Original Bengali-source description: কুয়াশার ঘনত্ব বেড়ে যাওয়ায় দুর্ঘটনা এড়াতে শরীয়তপুর-চাঁদপুর নৌপথে ফেরি চলাচল সাময়িকভাবে বন্ধ রাখা হয়েছে...",
+              "d_bn": "কুয়াশার ঘনত্ব বেড়ে যাওয়ায় দুর্ঘটনা এড়াতে শরীয়তপুর-চাঁদপুর নৌপথে ফেরি চলাচল সাময়িকভাবে বন্ধ রাখা হয়েছে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T03:08:53Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/education/higher-education/pnjtts1sf3",
+              "en": "Original Bangla headline: শিক্ষাপ্রতিষ্ঠানে এআই ব্যবহারে কী নীতি থাকা উচিত",
+              "bn": "শিক্ষাপ্রতিষ্ঠানে এআই ব্যবহারে কী নীতি থাকা উচিত",
+              "d_en": "Original Bengali-source description: শিক্ষাপ্রতিষ্ঠানে এআই ব্যবহারে কী নীতি থাকা উচিত",
+              "d_bn": "শিক্ষাপ্রতিষ্ঠানে এআই ব্যবহারে কী নীতি থাকা উচিত",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T03:05:55Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/chakri/employment/m67u7fmgt1",
+              "en": "Original Bangla headline: এআই ব্যবহারে দক্ষতা বাড়লেও কেন মিলছে না চাকরি ও আয়ের নিশ্চয়তা",
+              "bn": "এআই ব্যবহারে দক্ষতা বাড়লেও কেন মিলছে না চাকরি ও আয়ের নিশ্চয়তা",
+              "d_en": "Original Bengali-source description: তরুণেরা এআই ব্যবহারে দক্ষ হলেও চাকরি বা আয় নিশ্চিত হচ্ছে না, দক্ষতাকে বাস্তব অভিজ্ঞতায় রূপান্তর প্রয়োজন।",
+              "d_bn": "তরুণেরা এআই ব্যবহারে দক্ষ হলেও চাকরি বা আয় নিশ্চিত হচ্ছে না, দক্ষতাকে বাস্তব অভিজ্ঞতায় রূপান্তর প্রয়োজন।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T03:04:12Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.bondhushava.com/activities/ludquyo75u",
+              "en": "Original Bangla headline: যশোর বন্ধুসভার বিজয় র‍্যালি ও স্মৃতিসৌধে পুষ্পস্তবক অর্পণ",
+              "bn": "যশোর বন্ধুসভার বিজয় র‍্যালি ও স্মৃতিসৌধে পুষ্পস্তবক অর্পণ",
+              "d_en": "Original Bengali-source description: সকাল ৮টা ৩০ মিনিটে মনিহার স্মৃতিসৌধে পুষ্পস্তবক অর্পণ করে জাতির শ্রেষ্ঠ সন্তান বীর শহীদদের প্রতি শ্রদ্ধা জানান বন্ধুরা। এ সময় শহীদদের স্মরণে এক মিনিট নীরবতা পালনসহ শপথ বাক্য পাঠ করা হয়।",
+              "d_bn": "সকাল ৮টা ৩০ মিনিটে মনিহার স্মৃতিসৌধে পুষ্পস্তবক অর্পণ করে জাতির শ্রেষ্ঠ সন্তান বীর শহীদদের প্রতি শ্রদ্ধা জানান বন্ধুরা। এ সময় শহীদদের স্মরণে এক মিনিট নীরবতা পালনসহ শপথ বাক্য পাঠ করা হয়।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T03:00:00Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1191045",
+              "en": "Original Bangla headline: সন্ধ্যা হলেই লোকালয়ে হাতি, দিশাহারা কৃষক",
+              "bn": "সন্ধ্যা হলেই লোকালয়ে হাতি, দিশাহারা কৃষক",
+              "d_en": "Original Bengali-source description: চট্টগ্রামের বোয়ালখালীতে এক কৃষকের প্রায় ২২ মণ আমন ধান নষ্ট করে দিয়েছে দুই বন্য হাতি। বুধবার (১৬ ডিসেম্বর) ভোরে উপজেলার আমুচিয়া ইউনিয়নের ৩ নম্বর ওয়ার্ডের মাস্টার...",
+              "d_bn": "চট্টগ্রামের বোয়ালখালীতে এক কৃষকের প্রায় ২২ মণ আমন ধান নষ্ট করে দিয়েছে দুই বন্য হাতি। বুধবার (১৬ ডিসেম্বর) ভোরে উপজেলার আমুচিয়া ইউনিয়নের ৩ নম্বর ওয়ার্ডের মাস্টার...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T02:55:16Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/sports/football/7o8p7rf3vs",
+              "en": "Original Bangla headline: রিয়াল মাদ্রিদে কেন ফিরতে চাননি নিকো পাজ",
+              "bn": "রিয়াল মাদ্রিদে কেন ফিরতে চাননি নিকো পাজ",
+              "d_en": "Original Bengali-source description: রিয়ালের আগ্রহটাই বেশি ছিল। পাজ তো আসলে রিয়াল মাদ্রিদের খেলোয়াড়ই ছিলেন। ২০১৬ সালে ১১ বছর বয়সে তেনেরিফ থেকে রিয়ালের যুব একাডেমিতে যোগ দেন।",
+              "d_bn": "রিয়ালের আগ্রহটাই বেশি ছিল। পাজ তো আসলে রিয়াল মাদ্রিদের খেলোয়াড়ই ছিলেন। ২০১৬ সালে ১১ বছর বয়সে তেনেরিফ থেকে রিয়ালের যুব একাডেমিতে যোগ দেন।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T02:45:00Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191042",
+              "en": "Original Bangla headline: নীলফামারী সীমান্তে পরিখা খনন ঘিরে বিজিবি-বিএসএফ উত্তেজনা",
+              "bn": "নীলফামারী সীমান্তে পরিখা খনন ঘিরে বিজিবি-বিএসএফ উত্তেজনা",
+              "d_en": "Original Bengali-source description: নীলফামারীর ডোমারের ভোগডাবুড়ি ইউনিয়নের আদর্শপাড়া সীমান্তে ভারতীয় অংশে পরিখা খননকে কেন্দ্র করে বিজিবি ও বিএসএফের মধ্যে বিরোধ...",
+              "d_bn": "নীলফামারীর ডোমারের ভোগডাবুড়ি ইউনিয়নের আদর্শপাড়া সীমান্তে ভারতীয় অংশে পরিখা খননকে কেন্দ্র করে বিজিবি ও বিএসএফের মধ্যে বিরোধ...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T02:43:51Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/politics/news/1191041",
+              "en": "Original Bangla headline: ‘আমি এমপির প্রতিনিধি, আমিই প্রধান অতিথি’ বলে সালাম নিলেন বিএনপি নেতা",
+              "bn": "‘আমি এমপির প্রতিনিধি, আমিই প্রধান অতিথি’ বলে সালাম নিলেন বিএনপি নেতা",
+              "d_en": "Original Bengali-source description: সংসদ সদস্যের (এমপি) প্রতিনিধি পরিচয়ে চট্টগ্রামের কর্ণফুলীতে মহান বিজয় দিবসের রাষ্ট্রীয় অনুষ্ঠানের সালাম গ্রহণের মঞ্চে উঠে পড়েন বিএনপির এক নেতা। নিজেকে প্রধান অতিথি দাবি করে মঞ্চে অবস্থান নেন তিনি...",
+              "d_bn": "সংসদ সদস্যের (এমপি) প্রতিনিধি পরিচয়ে চট্টগ্রামের কর্ণফুলীতে মহান বিজয় দিবসের রাষ্ট্রীয় অনুষ্ঠানের সালাম গ্রহণের মঞ্চে উঠে পড়েন বিএনপির এক নেতা। নিজেকে প্রধান অতিথি দাবি করে মঞ্চে অবস্থান নেন তিনি...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T02:38:11Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/opinion/editorial/ddk0e7pcjk",
+              "en": "Original Bangla headline: প্রতিরোধযোগ্য মৃত্যু শূন্যে নামাতে হবে",
+              "bn": "প্রতিরোধযোগ্য মৃত্যু শূন্যে নামাতে হবে",
+              "d_en": "Original Bengali-source description: প্রতিরোধযোগ্য মৃত্যু শূন্যে নামাতে হবে",
+              "d_bn": "প্রতিরোধযোগ্য মৃত্যু শূন্যে নামাতে হবে",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T02:35:13Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/opinion/editorial/hgrnmqnrkn",
+              "en": "Original Bangla headline: মাটি কাটা বন্ধে কঠোর ব্যবস্থা নিন",
+              "bn": "মাটি কাটা বন্ধে কঠোর ব্যবস্থা নিন",
+              "d_en": "Original Bengali-source description: মাটি কাটা বন্ধে কঠোর ব্যবস্থা নিন",
+              "d_bn": "মাটি কাটা বন্ধে কঠোর ব্যবস্থা নিন",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T02:31:48Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/business/world-business/s8w3z3oi25",
+              "en": "Original Bangla headline: বিলিয়নিয়ারের সংখ্যা ৩ হাজার ছাড়াল, শীর্ষে ইলন মাস্ক",
+              "bn": "বিলিয়নিয়ারের সংখ্যা ৩ হাজার ছাড়াল, শীর্ষে ইলন মাস্ক",
+              "d_en": "Original Bengali-source description: বিলিয়নিয়ারের সংখ্যা ৩ হাজার ছাড়াল, শীর্ষে ইলন মাস্ক",
+              "d_bn": "বিলিয়নিয়ারের সংখ্যা ৩ হাজার ছাড়াল, শীর্ষে ইলন মাস্ক",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T02:30:00Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/district/b87s3kn43c",
+              "en": "Original Bangla headline: ৭০০ টাকায় শুরু, এখন ঘর বসেই মাসে ১৫ লাখ টাকার পোশাক বিক্রি করেন লাবনী",
+              "bn": "৭০০ টাকায় শুরু, এখন ঘর বসেই মাসে ১৫ লাখ টাকার পোশাক বিক্রি করেন লাবনী",
+              "d_en": "Original Bengali-source description: ব্যবসার পরিধি বাড়ার সঙ্গে সঙ্গে গ্রামের নারীদেরও যুক্ত করেছেন এই উদ্যোগে। নিয়মিত চারজন নারীর পাশাপাশি বিভিন্ন মৌসুমে কাজ করেন আরও অর্ধশতাধিক নারী।",
+              "d_bn": "ব্যবসার পরিধি বাড়ার সঙ্গে সঙ্গে গ্রামের নারীদেরও যুক্ত করেছেন এই উদ্যোগে। নিয়মিত চারজন নারীর পাশাপাশি বিভিন্ন মৌসুমে কাজ করেন আরও অর্ধশতাধিক নারী।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T02:30:00Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/politics/news/1191040",
+              "en": "Original Bangla headline: পটিয়ায় বিএনপির বিজয় কনসার্টে ‘জয় বাংলা’ স্লোগান",
+              "bn": "পটিয়ায় বিএনপির বিজয় কনসার্টে ‘জয় বাংলা’ স্লোগান",
+              "d_en": "Original Bengali-source description: চট্টগ্রামের পটিয়ায় বিএনপির উদ্যোগে আয়োজিত বিজয় কনসার্টে দলীয় স্লোগানের জবাবে দর্শকদের একাংশ ‘জয় বাংলা’ স্লোগান দিয়েছেন বলে জানা গেছে...",
+              "d_bn": "চট্টগ্রামের পটিয়ায় বিএনপির উদ্যোগে আয়োজিত বিজয় কনসার্টে দলীয় স্লোগানের জবাবে দর্শকদের একাংশ ‘জয় বাংলা’ স্লোগান দিয়েছেন বলে জানা গেছে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T02:28:53Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/international/news/1191038",
+              "en": "Original Bangla headline: সৌদি আরবে বিদ্যুৎকেন্দ্রে হুথিদের হামলা",
+              "bn": "সৌদি আরবে বিদ্যুৎকেন্দ্রে হুথিদের হামলা",
+              "d_en": "Original Bengali-source description: সৌদি আরবের দক্ষিণাঞ্চলীয় জাজান প্রদেশের একটি বিদ্যুৎকেন্দ্রে হামলা চালিয়েছে ইয়েমেনের হুথি বিদ্রোহীরা। এতে দেশটির সীমিতসংখ্যক গ্রাহকের বিদ্যুৎ সরবরাহ ব্যাহত হয়েছে। তবে এ ঘটনায় কেউ হতাহত হননি...",
+              "d_bn": "সৌদি আরবের দক্ষিণাঞ্চলীয় জাজান প্রদেশের একটি বিদ্যুৎকেন্দ্রে হামলা চালিয়েছে ইয়েমেনের হুথি বিদ্রোহীরা। এতে দেশটির সীমিতসংখ্যক গ্রাহকের বিদ্যুৎ সরবরাহ ব্যাহত হয়েছে। তবে এ ঘটনায় কেউ হতাহত হননি...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T02:20:45Z",
+              "date": "2026-12-17"
             }
           ]
         },
@@ -1794,6 +2022,18 @@
               "feed": "rss",
               "language": "bn",
               "publishedAt": "2026-12-16T13:12:38Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/sports/news/1191043",
+              "en": "Original Bangla headline: টিভিতে দেখুন আজকের খেলা, ১৭ ডিসেম্বর, ২০২৬",
+              "bn": "টিভিতে দেখুন আজকের খেলা, ১৭ ডিসেম্বর, ২০২৬",
+              "d_en": "Original Bengali-source description: আজ ১৭ ডিসেম্বর, বৃহস্পতিবার: অনুষ্ঠিত হবে বেশ কিছু খেলা। জোহানেসবার্গে ইংল্যান্ডের বিপক্ষে দক্ষিণ আফ্রিকার টেস্ট সিরিজ শুরু আজ। এছাড়া অ্যাডিলেডেও শুরু হয়েছে অস্ট্রেলিয়া-নিউজিল্যান্ড টেস্ট সিরিজের তৃতীয় ম্যাচ।",
+              "d_bn": "আজ ১৭ ডিসেম্বর, বৃহস্পতিবার: অনুষ্ঠিত হবে বেশ কিছু খেলা। জোহানেসবার্গে ইংল্যান্ডের বিপক্ষে দক্ষিণ আফ্রিকার টেস্ট সিরিজ শুরু আজ। এছাড়া অ্যাডিলেডেও শুরু হয়েছে অস্ট্রেলিয়া-নিউজিল্যান্ড টেস্ট সিরিজের তৃতীয় ম্যাচ।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T02:43:57Z",
               "date": "2026-12-17"
             }
           ]
@@ -36531,7 +36771,7 @@
     {
       "date": "2026-12",
       "source": "researched-archive",
-      "updatedAt": "2026-12-17T02:19:00Z",
+      "updatedAt": "2026-12-17T03:25:58Z",
       "title_en": "December 2026 — Monthly Affairs",
       "title_bn": "মাসিক কারেন্ট অ্যাফেয়ার্স — ডিসেম্বর ২০২৬",
       "top": [
@@ -48565,6 +48805,186 @@
               "language": "bn",
               "publishedAt": "2026-12-16T23:32:29Z",
               "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/sports/football/1191048",
+              "en": "Original Bangla headline: আবারও জোড়া গোল, হাজার থেকে আর মাত্র ৯ গোল দূরে রোনালদো",
+              "bn": "আবারও জোড়া গোল, হাজার থেকে আর মাত্র ৯ গোল দূরে রোনালদো",
+              "d_en": "Original Bengali-source description: ক্যারিয়ারের এক হাজার গোলের ঐতিহাসিক মাইলফলকের আরও কাছে পৌঁছে গেলেন ক্রিশ্চিয়ানো রোনালদো। সৌদি প্রো লিগে আল ফাইহার বিপক্ষে জোড়া গোল করে নিজের ক্যারিয়ারের গোলসংখ্যা ৯৯১-তে নিয়ে গেছেন পর্তুগিজ মহাতারকা...",
+              "d_bn": "ক্যারিয়ারের এক হাজার গোলের ঐতিহাসিক মাইলফলকের আরও কাছে পৌঁছে গেলেন ক্রিশ্চিয়ানো রোনালদো। সৌদি প্রো লিগে আল ফাইহার বিপক্ষে জোড়া গোল করে নিজের ক্যারিয়ারের গোলসংখ্যা ৯৯১-তে নিয়ে গেছেন পর্তুগিজ মহাতারকা...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T03:15:09Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191046",
+              "en": "Original Bangla headline: কুয়াশার ঘনত্ব বৃদ্ধি, শরীয়তপুর-চাঁদপুর পথে ফেরি চলাচল বন্ধ",
+              "bn": "কুয়াশার ঘনত্ব বৃদ্ধি, শরীয়তপুর-চাঁদপুর পথে ফেরি চলাচল বন্ধ",
+              "d_en": "Original Bengali-source description: কুয়াশার ঘনত্ব বেড়ে যাওয়ায় দুর্ঘটনা এড়াতে শরীয়তপুর-চাঁদপুর নৌপথে ফেরি চলাচল সাময়িকভাবে বন্ধ রাখা হয়েছে...",
+              "d_bn": "কুয়াশার ঘনত্ব বেড়ে যাওয়ায় দুর্ঘটনা এড়াতে শরীয়তপুর-চাঁদপুর নৌপথে ফেরি চলাচল সাময়িকভাবে বন্ধ রাখা হয়েছে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T03:08:53Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/education/higher-education/pnjtts1sf3",
+              "en": "Original Bangla headline: শিক্ষাপ্রতিষ্ঠানে এআই ব্যবহারে কী নীতি থাকা উচিত",
+              "bn": "শিক্ষাপ্রতিষ্ঠানে এআই ব্যবহারে কী নীতি থাকা উচিত",
+              "d_en": "Original Bengali-source description: শিক্ষাপ্রতিষ্ঠানে এআই ব্যবহারে কী নীতি থাকা উচিত",
+              "d_bn": "শিক্ষাপ্রতিষ্ঠানে এআই ব্যবহারে কী নীতি থাকা উচিত",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T03:05:55Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/chakri/employment/m67u7fmgt1",
+              "en": "Original Bangla headline: এআই ব্যবহারে দক্ষতা বাড়লেও কেন মিলছে না চাকরি ও আয়ের নিশ্চয়তা",
+              "bn": "এআই ব্যবহারে দক্ষতা বাড়লেও কেন মিলছে না চাকরি ও আয়ের নিশ্চয়তা",
+              "d_en": "Original Bengali-source description: তরুণেরা এআই ব্যবহারে দক্ষ হলেও চাকরি বা আয় নিশ্চিত হচ্ছে না, দক্ষতাকে বাস্তব অভিজ্ঞতায় রূপান্তর প্রয়োজন।",
+              "d_bn": "তরুণেরা এআই ব্যবহারে দক্ষ হলেও চাকরি বা আয় নিশ্চিত হচ্ছে না, দক্ষতাকে বাস্তব অভিজ্ঞতায় রূপান্তর প্রয়োজন।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T03:04:12Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.bondhushava.com/activities/ludquyo75u",
+              "en": "Original Bangla headline: যশোর বন্ধুসভার বিজয় র‍্যালি ও স্মৃতিসৌধে পুষ্পস্তবক অর্পণ",
+              "bn": "যশোর বন্ধুসভার বিজয় র‍্যালি ও স্মৃতিসৌধে পুষ্পস্তবক অর্পণ",
+              "d_en": "Original Bengali-source description: সকাল ৮টা ৩০ মিনিটে মনিহার স্মৃতিসৌধে পুষ্পস্তবক অর্পণ করে জাতির শ্রেষ্ঠ সন্তান বীর শহীদদের প্রতি শ্রদ্ধা জানান বন্ধুরা। এ সময় শহীদদের স্মরণে এক মিনিট নীরবতা পালনসহ শপথ বাক্য পাঠ করা হয়।",
+              "d_bn": "সকাল ৮টা ৩০ মিনিটে মনিহার স্মৃতিসৌধে পুষ্পস্তবক অর্পণ করে জাতির শ্রেষ্ঠ সন্তান বীর শহীদদের প্রতি শ্রদ্ধা জানান বন্ধুরা। এ সময় শহীদদের স্মরণে এক মিনিট নীরবতা পালনসহ শপথ বাক্য পাঠ করা হয়।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T03:00:00Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1191045",
+              "en": "Original Bangla headline: সন্ধ্যা হলেই লোকালয়ে হাতি, দিশাহারা কৃষক",
+              "bn": "সন্ধ্যা হলেই লোকালয়ে হাতি, দিশাহারা কৃষক",
+              "d_en": "Original Bengali-source description: চট্টগ্রামের বোয়ালখালীতে এক কৃষকের প্রায় ২২ মণ আমন ধান নষ্ট করে দিয়েছে দুই বন্য হাতি। বুধবার (১৬ ডিসেম্বর) ভোরে উপজেলার আমুচিয়া ইউনিয়নের ৩ নম্বর ওয়ার্ডের মাস্টার...",
+              "d_bn": "চট্টগ্রামের বোয়ালখালীতে এক কৃষকের প্রায় ২২ মণ আমন ধান নষ্ট করে দিয়েছে দুই বন্য হাতি। বুধবার (১৬ ডিসেম্বর) ভোরে উপজেলার আমুচিয়া ইউনিয়নের ৩ নম্বর ওয়ার্ডের মাস্টার...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T02:55:16Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/sports/football/7o8p7rf3vs",
+              "en": "Original Bangla headline: রিয়াল মাদ্রিদে কেন ফিরতে চাননি নিকো পাজ",
+              "bn": "রিয়াল মাদ্রিদে কেন ফিরতে চাননি নিকো পাজ",
+              "d_en": "Original Bengali-source description: রিয়ালের আগ্রহটাই বেশি ছিল। পাজ তো আসলে রিয়াল মাদ্রিদের খেলোয়াড়ই ছিলেন। ২০১৬ সালে ১১ বছর বয়সে তেনেরিফ থেকে রিয়ালের যুব একাডেমিতে যোগ দেন।",
+              "d_bn": "রিয়ালের আগ্রহটাই বেশি ছিল। পাজ তো আসলে রিয়াল মাদ্রিদের খেলোয়াড়ই ছিলেন। ২০১৬ সালে ১১ বছর বয়সে তেনেরিফ থেকে রিয়ালের যুব একাডেমিতে যোগ দেন।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T02:45:00Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191042",
+              "en": "Original Bangla headline: নীলফামারী সীমান্তে পরিখা খনন ঘিরে বিজিবি-বিএসএফ উত্তেজনা",
+              "bn": "নীলফামারী সীমান্তে পরিখা খনন ঘিরে বিজিবি-বিএসএফ উত্তেজনা",
+              "d_en": "Original Bengali-source description: নীলফামারীর ডোমারের ভোগডাবুড়ি ইউনিয়নের আদর্শপাড়া সীমান্তে ভারতীয় অংশে পরিখা খননকে কেন্দ্র করে বিজিবি ও বিএসএফের মধ্যে বিরোধ...",
+              "d_bn": "নীলফামারীর ডোমারের ভোগডাবুড়ি ইউনিয়নের আদর্শপাড়া সীমান্তে ভারতীয় অংশে পরিখা খননকে কেন্দ্র করে বিজিবি ও বিএসএফের মধ্যে বিরোধ...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T02:43:51Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/politics/news/1191041",
+              "en": "Original Bangla headline: ‘আমি এমপির প্রতিনিধি, আমিই প্রধান অতিথি’ বলে সালাম নিলেন বিএনপি নেতা",
+              "bn": "‘আমি এমপির প্রতিনিধি, আমিই প্রধান অতিথি’ বলে সালাম নিলেন বিএনপি নেতা",
+              "d_en": "Original Bengali-source description: সংসদ সদস্যের (এমপি) প্রতিনিধি পরিচয়ে চট্টগ্রামের কর্ণফুলীতে মহান বিজয় দিবসের রাষ্ট্রীয় অনুষ্ঠানের সালাম গ্রহণের মঞ্চে উঠে পড়েন বিএনপির এক নেতা। নিজেকে প্রধান অতিথি দাবি করে মঞ্চে অবস্থান নেন তিনি...",
+              "d_bn": "সংসদ সদস্যের (এমপি) প্রতিনিধি পরিচয়ে চট্টগ্রামের কর্ণফুলীতে মহান বিজয় দিবসের রাষ্ট্রীয় অনুষ্ঠানের সালাম গ্রহণের মঞ্চে উঠে পড়েন বিএনপির এক নেতা। নিজেকে প্রধান অতিথি দাবি করে মঞ্চে অবস্থান নেন তিনি...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T02:38:11Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/opinion/editorial/ddk0e7pcjk",
+              "en": "Original Bangla headline: প্রতিরোধযোগ্য মৃত্যু শূন্যে নামাতে হবে",
+              "bn": "প্রতিরোধযোগ্য মৃত্যু শূন্যে নামাতে হবে",
+              "d_en": "Original Bengali-source description: প্রতিরোধযোগ্য মৃত্যু শূন্যে নামাতে হবে",
+              "d_bn": "প্রতিরোধযোগ্য মৃত্যু শূন্যে নামাতে হবে",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T02:35:13Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/opinion/editorial/hgrnmqnrkn",
+              "en": "Original Bangla headline: মাটি কাটা বন্ধে কঠোর ব্যবস্থা নিন",
+              "bn": "মাটি কাটা বন্ধে কঠোর ব্যবস্থা নিন",
+              "d_en": "Original Bengali-source description: মাটি কাটা বন্ধে কঠোর ব্যবস্থা নিন",
+              "d_bn": "মাটি কাটা বন্ধে কঠোর ব্যবস্থা নিন",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T02:31:48Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/business/world-business/s8w3z3oi25",
+              "en": "Original Bangla headline: বিলিয়নিয়ারের সংখ্যা ৩ হাজার ছাড়াল, শীর্ষে ইলন মাস্ক",
+              "bn": "বিলিয়নিয়ারের সংখ্যা ৩ হাজার ছাড়াল, শীর্ষে ইলন মাস্ক",
+              "d_en": "Original Bengali-source description: বিলিয়নিয়ারের সংখ্যা ৩ হাজার ছাড়াল, শীর্ষে ইলন মাস্ক",
+              "d_bn": "বিলিয়নিয়ারের সংখ্যা ৩ হাজার ছাড়াল, শীর্ষে ইলন মাস্ক",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T02:30:00Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/district/b87s3kn43c",
+              "en": "Original Bangla headline: ৭০০ টাকায় শুরু, এখন ঘর বসেই মাসে ১৫ লাখ টাকার পোশাক বিক্রি করেন লাবনী",
+              "bn": "৭০০ টাকায় শুরু, এখন ঘর বসেই মাসে ১৫ লাখ টাকার পোশাক বিক্রি করেন লাবনী",
+              "d_en": "Original Bengali-source description: ব্যবসার পরিধি বাড়ার সঙ্গে সঙ্গে গ্রামের নারীদেরও যুক্ত করেছেন এই উদ্যোগে। নিয়মিত চারজন নারীর পাশাপাশি বিভিন্ন মৌসুমে কাজ করেন আরও অর্ধশতাধিক নারী।",
+              "d_bn": "ব্যবসার পরিধি বাড়ার সঙ্গে সঙ্গে গ্রামের নারীদেরও যুক্ত করেছেন এই উদ্যোগে। নিয়মিত চারজন নারীর পাশাপাশি বিভিন্ন মৌসুমে কাজ করেন আরও অর্ধশতাধিক নারী।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T02:30:00Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/politics/news/1191040",
+              "en": "Original Bangla headline: পটিয়ায় বিএনপির বিজয় কনসার্টে ‘জয় বাংলা’ স্লোগান",
+              "bn": "পটিয়ায় বিএনপির বিজয় কনসার্টে ‘জয় বাংলা’ স্লোগান",
+              "d_en": "Original Bengali-source description: চট্টগ্রামের পটিয়ায় বিএনপির উদ্যোগে আয়োজিত বিজয় কনসার্টে দলীয় স্লোগানের জবাবে দর্শকদের একাংশ ‘জয় বাংলা’ স্লোগান দিয়েছেন বলে জানা গেছে...",
+              "d_bn": "চট্টগ্রামের পটিয়ায় বিএনপির উদ্যোগে আয়োজিত বিজয় কনসার্টে দলীয় স্লোগানের জবাবে দর্শকদের একাংশ ‘জয় বাংলা’ স্লোগান দিয়েছেন বলে জানা গেছে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T02:28:53Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/international/news/1191038",
+              "en": "Original Bangla headline: সৌদি আরবে বিদ্যুৎকেন্দ্রে হুথিদের হামলা",
+              "bn": "সৌদি আরবে বিদ্যুৎকেন্দ্রে হুথিদের হামলা",
+              "d_en": "Original Bengali-source description: সৌদি আরবের দক্ষিণাঞ্চলীয় জাজান প্রদেশের একটি বিদ্যুৎকেন্দ্রে হামলা চালিয়েছে ইয়েমেনের হুথি বিদ্রোহীরা। এতে দেশটির সীমিতসংখ্যক গ্রাহকের বিদ্যুৎ সরবরাহ ব্যাহত হয়েছে। তবে এ ঘটনায় কেউ হতাহত হননি...",
+              "d_bn": "সৌদি আরবের দক্ষিণাঞ্চলীয় জাজান প্রদেশের একটি বিদ্যুৎকেন্দ্রে হামলা চালিয়েছে ইয়েমেনের হুথি বিদ্রোহীরা। এতে দেশটির সীমিতসংখ্যক গ্রাহকের বিদ্যুৎ সরবরাহ ব্যাহত হয়েছে। তবে এ ঘটনায় কেউ হতাহত হননি...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T02:20:45Z",
+              "date": "2026-12-17"
             }
           ]
         },
@@ -49780,6 +50200,18 @@
               "language": "bn",
               "publishedAt": "2026-12-16T12:01:06Z",
               "date": "2026-12-16"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/sports/news/1191043",
+              "en": "Original Bangla headline: টিভিতে দেখুন আজকের খেলা, ১৭ ডিসেম্বর, ২০২৬",
+              "bn": "টিভিতে দেখুন আজকের খেলা, ১৭ ডিসেম্বর, ২০২৬",
+              "d_en": "Original Bengali-source description: আজ ১৭ ডিসেম্বর, বৃহস্পতিবার: অনুষ্ঠিত হবে বেশ কিছু খেলা। জোহানেসবার্গে ইংল্যান্ডের বিপক্ষে দক্ষিণ আফ্রিকার টেস্ট সিরিজ শুরু আজ। এছাড়া অ্যাডিলেডেও শুরু হয়েছে অস্ট্রেলিয়া-নিউজিল্যান্ড টেস্ট সিরিজের তৃতীয় ম্যাচ।",
+              "d_bn": "আজ ১৭ ডিসেম্বর, বৃহস্পতিবার: অনুষ্ঠিত হবে বেশ কিছু খেলা। জোহানেসবার্গে ইংল্যান্ডের বিপক্ষে দক্ষিণ আফ্রিকার টেস্ট সিরিজ শুরু আজ। এছাড়া অ্যাডিলেডেও শুরু হয়েছে অস্ট্রেলিয়া-নিউজিল্যান্ড টেস্ট সিরিজের তৃতীয় ম্যাচ।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T02:43:57Z",
+              "date": "2026-12-17"
             }
           ]
         },
@@ -54566,6 +54998,18 @@
               "language": "bn",
               "publishedAt": "2026-12-17T00:04:29Z",
               "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/international/news/1191044",
+              "en": "Original Bangla headline: ইসরায়েলের হামলায় জাতিসংঘের ৪ শান্তিরক্ষী নিহত, সবাই নেপালের",
+              "bn": "ইসরায়েলের হামলায় জাতিসংঘের ৪ শান্তিরক্ষী নিহত, সবাই নেপালের",
+              "d_en": "Original Bengali-source description: সিরিয়ার দক্ষিণাঞ্চলে গোলান মালভূমি এলাকায় জাতিসংঘের একটি অবস্থানে ইসরায়েলি কামানের গোলার আঘাতে চার শান্তিরক্ষী নিহত হয়েছেন...",
+              "d_bn": "সিরিয়ার দক্ষিণাঞ্চলে গোলান মালভূমি এলাকায় জাতিসংঘের একটি অবস্থানে ইসরায়েলি কামানের গোলার আঘাতে চার শান্তিরক্ষী নিহত হয়েছেন...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T02:48:46Z",
+              "date": "2026-12-17"
             }
           ]
         },
@@ -54999,6 +55443,24 @@
               "language": "bn",
               "publishedAt": "2026-12-17T01:00:00Z",
               "date": "2026-12-17"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/worldbiz/usa/google-pay-1b-let-schools-opt-out-ai-mode-ftc-settlement-1635496",
+              "en": "Google to pay $1b, let schools opt out of AI mode in FTC settlement",
+              "bn": "",
+              "d_en": "Alphabet's Google has agreed to pay $1 billion and let parents and schools use its online search engine without AI mode to settle claims by the US Federal Trade Commission, court documents filed on Wednesday showed. Google came under fire this year when it announced it would turn off AI tools by default on school accounts, but provided no way for schools to turn off the AI chatbot interface embedded in its search engine. The settlement, first reported by Reuters, responds to a wave of criticism from parents and schools as the rise of AI has fuelled concerns that it will harm education and has shifted approaches to learning. The settlement, which is the largest to date under the Children's Online Privacy Protection Act, \"highlights the high price companies will pay when they try to take control away from parents about their children's online interactions,\" said Christopher Mufarrige, who leads the FTC's consumer protection enforcement and was named to the commission by President Donald Trump. Google confirmed in a blog post on Wednesday that it will allow K-12 school administrators globally to choose a version of search that does not have AI Overviews, AI mode or Lens. The version would still allow students access to web search, images, videos, news and Google Books. Parents will be able to access the same controls for their children's accounts via Family Link, Google's parental controls app. \"We've heard clearly from educators, parents, and policymakers that schools and families want more control over AI products for students,\" Chris Phillips, an executive who oversees Google's education technology offerings, said in the post. The US Department of Justice settled with TikTok for $400 million in August, the largest previous settlement under the law. Google previously paid $170 million to settle allegations that it unlawfully collected children's data on YouTube. Google did not admit to the allegations as part of the settlement. Google quietly launched Gemini for children under 13, FTC says The settlement filed in California federal court on Wednesday resolves the FTC's claims that Google deceptively rolled out its Gemini chatbot to users under 13 without seeking parental consent and violated the law restricting how companies gather online data on children. In 2024, Google executives decided to roll out a version of Gemini intended for teenagers to users under 13, despite internal recognition that children's accounts would need more safeguards, the FTC said in court documents. Google used its under-18 content policy for the accounts instead of creating a separate policy for younger children, the FTC alleged. Internally, Google employees considered adding features to remind children to take a break or let parents set time limits, but thought executives were focused on maximising usage time and would not agree, according to the FTC.",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T02:25:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T02:25:00Z",
+                "what": "Alphabet's Google has agreed to pay $1 billion and let parents and schools use its online search engine without AI mode to settle claims by the US Federal Trade Commission, court documents filed on Wednesday showed. Google came under fire this year when it announced it would turn off AI tools by default on school accounts, but provided no way for schools to turn off the AI chatbot interface embedded in its search engine. The settlement, first reported by Reuters, responds to a wave of criticism from parents and schools as the rise of AI has fuelled concerns that it will harm education and has shifted approaches to learning. The settlement, which is the largest to date under the Children's Online Privacy Protection Act, \"highlights the high price companies will pay when they try to take control away from parents about their children's online interactions,\" said Christopher Mufarrige, who leads the FTC's consumer protection enforcement and was named to the commission by President Donald Trump. Google confirmed in a blog post on Wednesday that it will allow K-12 school administrators globally to choose a version of search that does not have AI Overviews, AI mode or Lens. The version would still allow students access to web search, images, videos, news and Google Books. Parents will be able to access the same controls for their children's accounts via Family Link, Google's parental controls app. \"We've heard clearly from educators, parents, and policymakers that schools and families want more control over AI products for students,\" Chris Phillips, an executive who oversees Google's education technology offerings, said in the post. The US Department of Justice settled with TikTok for $400 million in August, the largest previous settlement under the law. Google previously pai"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             }
           ]
         },
@@ -56683,6 +57145,24 @@
               "det": {
                 "upd": "2026-12-17T00:30:57Z",
                 "what": "Luring soldiers with the prospect of a so-called date is seen as a new type of sabotage by Ukrainian authorities When a Ukrainian soldier named Serhiy was found strangled in a rented flat earlier this year, the murder inquiry led investigators to uncover a macabre campaign involving Russian secret agents grooming vulnerable teenage girls. A girl who was barely 14 was soon arrested and found to have taken orders from a Russian she had met on the Telegram app. Serhiy's poisoning in the western city of Rivne appears to be far from an isolated case. Police say 60 Ukrainian soldiers have died that way this year alone, and a number of the suspects were children at the time. The girl is alleged to have strangled the soldier with a phone-charging cable while on a video call with her Russian handler, who was later identified as a member of Russia's FSB security service. Throughout the call, police say the man had been instructing her what to do. The girl's lawyer later revealed the extent to which he had taken control of her, communicating with her for hours every day and making her feel he was the most important part of her life. \"She received small presents, he was always in touch, showering her with attention and support. She says he was the closest and most important person in the world for her, and she was ready to do absolutely anything for him,\" Yaroslava Orlovska told Ukrainian investigative website Slidstvo Info. Police say recruiting children for poisoning is a recent development In October, a serviceman was reportedly poisoned by a 16-year-old in Kyiv, and in Kharkiv a Colombian national serving with the Ukrainian National Guard was killed by two underage girls. In the Kharkiv case too, a Russian agent is alleged to have overseen the murder via a video call, telling t"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/worldbiz/usa/law-requiring-release-epstein-files-takes-effect-midnight-without-trump-action-1635491",
+              "en": "Law requiring release of Epstein files takes effect at midnight without Trump action",
+              "bn": "",
+              "d_en": "A new bill that aims to force the release of more records related to convicted sex offender Jeffrey Epstein is set to become law at midnight on Thursday without action from US President Donald Trump. The measure passed the House of Representatives overwhelmingly, and the Senate approved it unanimously this month, forcing Trump to again confront an issue that has dogged his administration and drawn criticism even from some supporters. It was not immediately clear if Trump would sign the bill, but it is set to go into effect even if he takes no action. Trump, who has repeatedly urged his supporters to move on from their interest in Epstein, could veto the measure, but its widespread support in Congress could allow lawmakers to override any veto. The White House did not respond to requests for comment. The new bill follows a bipartisan measure last year, which Trump signed, requiring the Department of Justice to release nearly all its files on sex trafficking investigations into Epstein and his associate Ghislaine Maxwell. The earlier law followed months of criticism by lawmakers and Epstein's alleged victims over the DOJ's handling of investigative files related to Epstein, a financier who had ties to wealthy and powerful figures and died in jail in 2019 while awaiting trial on sex trafficking charges. Trump and Epstein socialised in the 1990s and early 2000s, but Trump has said the relationship ended decades ago. The new bill would allow state attorneys general, Epstein victims and members of Congress to challenge the DOJ's decisions to withhold certain records. It would give Epstein victims the right to obtain full, unredacted records concerning themselves or the harm they suffered, including certain FBI reports. The measure reflects frustration among lawmakers over redactions in the initial tranche of Epstein records that the DOJ released. The department has said it released more than 3.5 million pages of records and fully complied with the initial law, withholding only records that were either covered by legal privileges or identified victims. The DOJ has criticised the new legislation as deeply flawed and said it would require the department to violate court orders and unredact victims' names.",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T01:55:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T01:55:00Z",
+                "what": "A new bill that aims to force the release of more records related to convicted sex offender Jeffrey Epstein is set to become law at midnight on Thursday without action from US President Donald Trump. The measure passed the House of Representatives overwhelmingly, and the Senate approved it unanimously this month, forcing Trump to again confront an issue that has dogged his administration and drawn criticism even from some supporters. It was not immediately clear if Trump would sign the bill, but it is set to go into effect even if he takes no action. Trump, who has repeatedly urged his supporters to move on from their interest in Epstein, could veto the measure, but its widespread support in Congress could allow lawmakers to override any veto. The White House did not respond to requests for comment. The new bill follows a bipartisan measure last year, which Trump signed, requiring the Department of Justice to release nearly all its files on sex trafficking investigations into Epstein and his associate Ghislaine Maxwell. The earlier law followed months of criticism by lawmakers and Epstein's alleged victims over the DOJ's handling of investigative files related to Epstein, a financier who had ties to wealthy and powerful figures and died in jail in 2019 while awaiting trial on sex trafficking charges. Trump and Epstein socialised in the 1990s and early 2000s, but Trump has said the relationship ended decades ago. The new bill would allow state attorneys general, Epstein victims and members of Congress to challenge the DOJ's decisions to withhold certain records. It would give Epstein victims the right to obtain full, unredacted records concerning themselves or the harm they suffered, including certain FBI reports. The measure reflects frustration among lawmakers over red"
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "source-language-only"
@@ -66201,7 +66681,7 @@
     {
       "date": "2026",
       "source": "researched-archive",
-      "updatedAt": "2026-12-17T02:19:00Z",
+      "updatedAt": "2026-12-17T03:25:58Z",
       "title_en": "Yearly Current Affairs — 2026",
       "title_bn": "বার্ষিক কারেন্ট অ্যাফেয়ার্স — ২০২৬",
       "top": [
@@ -78683,6 +79163,186 @@
               "language": "bn",
               "publishedAt": "2026-12-16T23:32:29Z",
               "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/sports/football/1191048",
+              "en": "Original Bangla headline: আবারও জোড়া গোল, হাজার থেকে আর মাত্র ৯ গোল দূরে রোনালদো",
+              "bn": "আবারও জোড়া গোল, হাজার থেকে আর মাত্র ৯ গোল দূরে রোনালদো",
+              "d_en": "Original Bengali-source description: ক্যারিয়ারের এক হাজার গোলের ঐতিহাসিক মাইলফলকের আরও কাছে পৌঁছে গেলেন ক্রিশ্চিয়ানো রোনালদো। সৌদি প্রো লিগে আল ফাইহার বিপক্ষে জোড়া গোল করে নিজের ক্যারিয়ারের গোলসংখ্যা ৯৯১-তে নিয়ে গেছেন পর্তুগিজ মহাতারকা...",
+              "d_bn": "ক্যারিয়ারের এক হাজার গোলের ঐতিহাসিক মাইলফলকের আরও কাছে পৌঁছে গেলেন ক্রিশ্চিয়ানো রোনালদো। সৌদি প্রো লিগে আল ফাইহার বিপক্ষে জোড়া গোল করে নিজের ক্যারিয়ারের গোলসংখ্যা ৯৯১-তে নিয়ে গেছেন পর্তুগিজ মহাতারকা...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T03:15:09Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191046",
+              "en": "Original Bangla headline: কুয়াশার ঘনত্ব বৃদ্ধি, শরীয়তপুর-চাঁদপুর পথে ফেরি চলাচল বন্ধ",
+              "bn": "কুয়াশার ঘনত্ব বৃদ্ধি, শরীয়তপুর-চাঁদপুর পথে ফেরি চলাচল বন্ধ",
+              "d_en": "Original Bengali-source description: কুয়াশার ঘনত্ব বেড়ে যাওয়ায় দুর্ঘটনা এড়াতে শরীয়তপুর-চাঁদপুর নৌপথে ফেরি চলাচল সাময়িকভাবে বন্ধ রাখা হয়েছে...",
+              "d_bn": "কুয়াশার ঘনত্ব বেড়ে যাওয়ায় দুর্ঘটনা এড়াতে শরীয়তপুর-চাঁদপুর নৌপথে ফেরি চলাচল সাময়িকভাবে বন্ধ রাখা হয়েছে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T03:08:53Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/education/higher-education/pnjtts1sf3",
+              "en": "Original Bangla headline: শিক্ষাপ্রতিষ্ঠানে এআই ব্যবহারে কী নীতি থাকা উচিত",
+              "bn": "শিক্ষাপ্রতিষ্ঠানে এআই ব্যবহারে কী নীতি থাকা উচিত",
+              "d_en": "Original Bengali-source description: শিক্ষাপ্রতিষ্ঠানে এআই ব্যবহারে কী নীতি থাকা উচিত",
+              "d_bn": "শিক্ষাপ্রতিষ্ঠানে এআই ব্যবহারে কী নীতি থাকা উচিত",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T03:05:55Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/chakri/employment/m67u7fmgt1",
+              "en": "Original Bangla headline: এআই ব্যবহারে দক্ষতা বাড়লেও কেন মিলছে না চাকরি ও আয়ের নিশ্চয়তা",
+              "bn": "এআই ব্যবহারে দক্ষতা বাড়লেও কেন মিলছে না চাকরি ও আয়ের নিশ্চয়তা",
+              "d_en": "Original Bengali-source description: তরুণেরা এআই ব্যবহারে দক্ষ হলেও চাকরি বা আয় নিশ্চিত হচ্ছে না, দক্ষতাকে বাস্তব অভিজ্ঞতায় রূপান্তর প্রয়োজন।",
+              "d_bn": "তরুণেরা এআই ব্যবহারে দক্ষ হলেও চাকরি বা আয় নিশ্চিত হচ্ছে না, দক্ষতাকে বাস্তব অভিজ্ঞতায় রূপান্তর প্রয়োজন।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T03:04:12Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.bondhushava.com/activities/ludquyo75u",
+              "en": "Original Bangla headline: যশোর বন্ধুসভার বিজয় র‍্যালি ও স্মৃতিসৌধে পুষ্পস্তবক অর্পণ",
+              "bn": "যশোর বন্ধুসভার বিজয় র‍্যালি ও স্মৃতিসৌধে পুষ্পস্তবক অর্পণ",
+              "d_en": "Original Bengali-source description: সকাল ৮টা ৩০ মিনিটে মনিহার স্মৃতিসৌধে পুষ্পস্তবক অর্পণ করে জাতির শ্রেষ্ঠ সন্তান বীর শহীদদের প্রতি শ্রদ্ধা জানান বন্ধুরা। এ সময় শহীদদের স্মরণে এক মিনিট নীরবতা পালনসহ শপথ বাক্য পাঠ করা হয়।",
+              "d_bn": "সকাল ৮টা ৩০ মিনিটে মনিহার স্মৃতিসৌধে পুষ্পস্তবক অর্পণ করে জাতির শ্রেষ্ঠ সন্তান বীর শহীদদের প্রতি শ্রদ্ধা জানান বন্ধুরা। এ সময় শহীদদের স্মরণে এক মিনিট নীরবতা পালনসহ শপথ বাক্য পাঠ করা হয়।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T03:00:00Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1191045",
+              "en": "Original Bangla headline: সন্ধ্যা হলেই লোকালয়ে হাতি, দিশাহারা কৃষক",
+              "bn": "সন্ধ্যা হলেই লোকালয়ে হাতি, দিশাহারা কৃষক",
+              "d_en": "Original Bengali-source description: চট্টগ্রামের বোয়ালখালীতে এক কৃষকের প্রায় ২২ মণ আমন ধান নষ্ট করে দিয়েছে দুই বন্য হাতি। বুধবার (১৬ ডিসেম্বর) ভোরে উপজেলার আমুচিয়া ইউনিয়নের ৩ নম্বর ওয়ার্ডের মাস্টার...",
+              "d_bn": "চট্টগ্রামের বোয়ালখালীতে এক কৃষকের প্রায় ২২ মণ আমন ধান নষ্ট করে দিয়েছে দুই বন্য হাতি। বুধবার (১৬ ডিসেম্বর) ভোরে উপজেলার আমুচিয়া ইউনিয়নের ৩ নম্বর ওয়ার্ডের মাস্টার...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T02:55:16Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/sports/football/7o8p7rf3vs",
+              "en": "Original Bangla headline: রিয়াল মাদ্রিদে কেন ফিরতে চাননি নিকো পাজ",
+              "bn": "রিয়াল মাদ্রিদে কেন ফিরতে চাননি নিকো পাজ",
+              "d_en": "Original Bengali-source description: রিয়ালের আগ্রহটাই বেশি ছিল। পাজ তো আসলে রিয়াল মাদ্রিদের খেলোয়াড়ই ছিলেন। ২০১৬ সালে ১১ বছর বয়সে তেনেরিফ থেকে রিয়ালের যুব একাডেমিতে যোগ দেন।",
+              "d_bn": "রিয়ালের আগ্রহটাই বেশি ছিল। পাজ তো আসলে রিয়াল মাদ্রিদের খেলোয়াড়ই ছিলেন। ২০১৬ সালে ১১ বছর বয়সে তেনেরিফ থেকে রিয়ালের যুব একাডেমিতে যোগ দেন।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T02:45:00Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191042",
+              "en": "Original Bangla headline: নীলফামারী সীমান্তে পরিখা খনন ঘিরে বিজিবি-বিএসএফ উত্তেজনা",
+              "bn": "নীলফামারী সীমান্তে পরিখা খনন ঘিরে বিজিবি-বিএসএফ উত্তেজনা",
+              "d_en": "Original Bengali-source description: নীলফামারীর ডোমারের ভোগডাবুড়ি ইউনিয়নের আদর্শপাড়া সীমান্তে ভারতীয় অংশে পরিখা খননকে কেন্দ্র করে বিজিবি ও বিএসএফের মধ্যে বিরোধ...",
+              "d_bn": "নীলফামারীর ডোমারের ভোগডাবুড়ি ইউনিয়নের আদর্শপাড়া সীমান্তে ভারতীয় অংশে পরিখা খননকে কেন্দ্র করে বিজিবি ও বিএসএফের মধ্যে বিরোধ...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T02:43:51Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/politics/news/1191041",
+              "en": "Original Bangla headline: ‘আমি এমপির প্রতিনিধি, আমিই প্রধান অতিথি’ বলে সালাম নিলেন বিএনপি নেতা",
+              "bn": "‘আমি এমপির প্রতিনিধি, আমিই প্রধান অতিথি’ বলে সালাম নিলেন বিএনপি নেতা",
+              "d_en": "Original Bengali-source description: সংসদ সদস্যের (এমপি) প্রতিনিধি পরিচয়ে চট্টগ্রামের কর্ণফুলীতে মহান বিজয় দিবসের রাষ্ট্রীয় অনুষ্ঠানের সালাম গ্রহণের মঞ্চে উঠে পড়েন বিএনপির এক নেতা। নিজেকে প্রধান অতিথি দাবি করে মঞ্চে অবস্থান নেন তিনি...",
+              "d_bn": "সংসদ সদস্যের (এমপি) প্রতিনিধি পরিচয়ে চট্টগ্রামের কর্ণফুলীতে মহান বিজয় দিবসের রাষ্ট্রীয় অনুষ্ঠানের সালাম গ্রহণের মঞ্চে উঠে পড়েন বিএনপির এক নেতা। নিজেকে প্রধান অতিথি দাবি করে মঞ্চে অবস্থান নেন তিনি...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T02:38:11Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/opinion/editorial/ddk0e7pcjk",
+              "en": "Original Bangla headline: প্রতিরোধযোগ্য মৃত্যু শূন্যে নামাতে হবে",
+              "bn": "প্রতিরোধযোগ্য মৃত্যু শূন্যে নামাতে হবে",
+              "d_en": "Original Bengali-source description: প্রতিরোধযোগ্য মৃত্যু শূন্যে নামাতে হবে",
+              "d_bn": "প্রতিরোধযোগ্য মৃত্যু শূন্যে নামাতে হবে",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T02:35:13Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/opinion/editorial/hgrnmqnrkn",
+              "en": "Original Bangla headline: মাটি কাটা বন্ধে কঠোর ব্যবস্থা নিন",
+              "bn": "মাটি কাটা বন্ধে কঠোর ব্যবস্থা নিন",
+              "d_en": "Original Bengali-source description: মাটি কাটা বন্ধে কঠোর ব্যবস্থা নিন",
+              "d_bn": "মাটি কাটা বন্ধে কঠোর ব্যবস্থা নিন",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T02:31:48Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/business/world-business/s8w3z3oi25",
+              "en": "Original Bangla headline: বিলিয়নিয়ারের সংখ্যা ৩ হাজার ছাড়াল, শীর্ষে ইলন মাস্ক",
+              "bn": "বিলিয়নিয়ারের সংখ্যা ৩ হাজার ছাড়াল, শীর্ষে ইলন মাস্ক",
+              "d_en": "Original Bengali-source description: বিলিয়নিয়ারের সংখ্যা ৩ হাজার ছাড়াল, শীর্ষে ইলন মাস্ক",
+              "d_bn": "বিলিয়নিয়ারের সংখ্যা ৩ হাজার ছাড়াল, শীর্ষে ইলন মাস্ক",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T02:30:00Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/district/b87s3kn43c",
+              "en": "Original Bangla headline: ৭০০ টাকায় শুরু, এখন ঘর বসেই মাসে ১৫ লাখ টাকার পোশাক বিক্রি করেন লাবনী",
+              "bn": "৭০০ টাকায় শুরু, এখন ঘর বসেই মাসে ১৫ লাখ টাকার পোশাক বিক্রি করেন লাবনী",
+              "d_en": "Original Bengali-source description: ব্যবসার পরিধি বাড়ার সঙ্গে সঙ্গে গ্রামের নারীদেরও যুক্ত করেছেন এই উদ্যোগে। নিয়মিত চারজন নারীর পাশাপাশি বিভিন্ন মৌসুমে কাজ করেন আরও অর্ধশতাধিক নারী।",
+              "d_bn": "ব্যবসার পরিধি বাড়ার সঙ্গে সঙ্গে গ্রামের নারীদেরও যুক্ত করেছেন এই উদ্যোগে। নিয়মিত চারজন নারীর পাশাপাশি বিভিন্ন মৌসুমে কাজ করেন আরও অর্ধশতাধিক নারী।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T02:30:00Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/politics/news/1191040",
+              "en": "Original Bangla headline: পটিয়ায় বিএনপির বিজয় কনসার্টে ‘জয় বাংলা’ স্লোগান",
+              "bn": "পটিয়ায় বিএনপির বিজয় কনসার্টে ‘জয় বাংলা’ স্লোগান",
+              "d_en": "Original Bengali-source description: চট্টগ্রামের পটিয়ায় বিএনপির উদ্যোগে আয়োজিত বিজয় কনসার্টে দলীয় স্লোগানের জবাবে দর্শকদের একাংশ ‘জয় বাংলা’ স্লোগান দিয়েছেন বলে জানা গেছে...",
+              "d_bn": "চট্টগ্রামের পটিয়ায় বিএনপির উদ্যোগে আয়োজিত বিজয় কনসার্টে দলীয় স্লোগানের জবাবে দর্শকদের একাংশ ‘জয় বাংলা’ স্লোগান দিয়েছেন বলে জানা গেছে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T02:28:53Z",
+              "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/international/news/1191038",
+              "en": "Original Bangla headline: সৌদি আরবে বিদ্যুৎকেন্দ্রে হুথিদের হামলা",
+              "bn": "সৌদি আরবে বিদ্যুৎকেন্দ্রে হুথিদের হামলা",
+              "d_en": "Original Bengali-source description: সৌদি আরবের দক্ষিণাঞ্চলীয় জাজান প্রদেশের একটি বিদ্যুৎকেন্দ্রে হামলা চালিয়েছে ইয়েমেনের হুথি বিদ্রোহীরা। এতে দেশটির সীমিতসংখ্যক গ্রাহকের বিদ্যুৎ সরবরাহ ব্যাহত হয়েছে। তবে এ ঘটনায় কেউ হতাহত হননি...",
+              "d_bn": "সৌদি আরবের দক্ষিণাঞ্চলীয় জাজান প্রদেশের একটি বিদ্যুৎকেন্দ্রে হামলা চালিয়েছে ইয়েমেনের হুথি বিদ্রোহীরা। এতে দেশটির সীমিতসংখ্যক গ্রাহকের বিদ্যুৎ সরবরাহ ব্যাহত হয়েছে। তবে এ ঘটনায় কেউ হতাহত হননি...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T02:20:45Z",
+              "date": "2026-12-17"
             }
           ]
         },
@@ -79922,6 +80582,18 @@
               "language": "bn",
               "publishedAt": "2026-12-16T12:01:06Z",
               "date": "2026-12-16"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/sports/news/1191043",
+              "en": "Original Bangla headline: টিভিতে দেখুন আজকের খেলা, ১৭ ডিসেম্বর, ২০২৬",
+              "bn": "টিভিতে দেখুন আজকের খেলা, ১৭ ডিসেম্বর, ২০২৬",
+              "d_en": "Original Bengali-source description: আজ ১৭ ডিসেম্বর, বৃহস্পতিবার: অনুষ্ঠিত হবে বেশ কিছু খেলা। জোহানেসবার্গে ইংল্যান্ডের বিপক্ষে দক্ষিণ আফ্রিকার টেস্ট সিরিজ শুরু আজ। এছাড়া অ্যাডিলেডেও শুরু হয়েছে অস্ট্রেলিয়া-নিউজিল্যান্ড টেস্ট সিরিজের তৃতীয় ম্যাচ।",
+              "d_bn": "আজ ১৭ ডিসেম্বর, বৃহস্পতিবার: অনুষ্ঠিত হবে বেশ কিছু খেলা। জোহানেসবার্গে ইংল্যান্ডের বিপক্ষে দক্ষিণ আফ্রিকার টেস্ট সিরিজ শুরু আজ। এছাড়া অ্যাডিলেডেও শুরু হয়েছে অস্ট্রেলিয়া-নিউজিল্যান্ড টেস্ট সিরিজের তৃতীয় ম্যাচ।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T02:43:57Z",
+              "date": "2026-12-17"
             }
           ]
         },
@@ -85260,6 +85932,18 @@
               "language": "bn",
               "publishedAt": "2026-12-17T00:04:29Z",
               "date": "2026-12-17"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/international/news/1191044",
+              "en": "Original Bangla headline: ইসরায়েলের হামলায় জাতিসংঘের ৪ শান্তিরক্ষী নিহত, সবাই নেপালের",
+              "bn": "ইসরায়েলের হামলায় জাতিসংঘের ৪ শান্তিরক্ষী নিহত, সবাই নেপালের",
+              "d_en": "Original Bengali-source description: সিরিয়ার দক্ষিণাঞ্চলে গোলান মালভূমি এলাকায় জাতিসংঘের একটি অবস্থানে ইসরায়েলি কামানের গোলার আঘাতে চার শান্তিরক্ষী নিহত হয়েছেন...",
+              "d_bn": "সিরিয়ার দক্ষিণাঞ্চলে গোলান মালভূমি এলাকায় জাতিসংঘের একটি অবস্থানে ইসরায়েলি কামানের গোলার আঘাতে চার শান্তিরক্ষী নিহত হয়েছেন...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-17T02:48:46Z",
+              "date": "2026-12-17"
             }
           ]
         },
@@ -85693,6 +86377,24 @@
               "language": "bn",
               "publishedAt": "2026-12-17T01:00:00Z",
               "date": "2026-12-17"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/worldbiz/usa/google-pay-1b-let-schools-opt-out-ai-mode-ftc-settlement-1635496",
+              "en": "Google to pay $1b, let schools opt out of AI mode in FTC settlement",
+              "bn": "",
+              "d_en": "Alphabet's Google has agreed to pay $1 billion and let parents and schools use its online search engine without AI mode to settle claims by the US Federal Trade Commission, court documents filed on Wednesday showed. Google came under fire this year when it announced it would turn off AI tools by default on school accounts, but provided no way for schools to turn off the AI chatbot interface embedded in its search engine. The settlement, first reported by Reuters, responds to a wave of criticism from parents and schools as the rise of AI has fuelled concerns that it will harm education and has shifted approaches to learning. The settlement, which is the largest to date under the Children's Online Privacy Protection Act, \"highlights the high price companies will pay when they try to take control away from parents about their children's online interactions,\" said Christopher Mufarrige, who leads the FTC's consumer protection enforcement and was named to the commission by President Donald Trump. Google confirmed in a blog post on Wednesday that it will allow K-12 school administrators globally to choose a version of search that does not have AI Overviews, AI mode or Lens. The version would still allow students access to web search, images, videos, news and Google Books. Parents will be able to access the same controls for their children's accounts via Family Link, Google's parental controls app. \"We've heard clearly from educators, parents, and policymakers that schools and families want more control over AI products for students,\" Chris Phillips, an executive who oversees Google's education technology offerings, said in the post. The US Department of Justice settled with TikTok for $400 million in August, the largest previous settlement under the law. Google previously paid $170 million to settle allegations that it unlawfully collected children's data on YouTube. Google did not admit to the allegations as part of the settlement. Google quietly launched Gemini for children under 13, FTC says The settlement filed in California federal court on Wednesday resolves the FTC's claims that Google deceptively rolled out its Gemini chatbot to users under 13 without seeking parental consent and violated the law restricting how companies gather online data on children. In 2024, Google executives decided to roll out a version of Gemini intended for teenagers to users under 13, despite internal recognition that children's accounts would need more safeguards, the FTC said in court documents. Google used its under-18 content policy for the accounts instead of creating a separate policy for younger children, the FTC alleged. Internally, Google employees considered adding features to remind children to take a break or let parents set time limits, but thought executives were focused on maximising usage time and would not agree, according to the FTC.",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T02:25:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T02:25:00Z",
+                "what": "Alphabet's Google has agreed to pay $1 billion and let parents and schools use its online search engine without AI mode to settle claims by the US Federal Trade Commission, court documents filed on Wednesday showed. Google came under fire this year when it announced it would turn off AI tools by default on school accounts, but provided no way for schools to turn off the AI chatbot interface embedded in its search engine. The settlement, first reported by Reuters, responds to a wave of criticism from parents and schools as the rise of AI has fuelled concerns that it will harm education and has shifted approaches to learning. The settlement, which is the largest to date under the Children's Online Privacy Protection Act, \"highlights the high price companies will pay when they try to take control away from parents about their children's online interactions,\" said Christopher Mufarrige, who leads the FTC's consumer protection enforcement and was named to the commission by President Donald Trump. Google confirmed in a blog post on Wednesday that it will allow K-12 school administrators globally to choose a version of search that does not have AI Overviews, AI mode or Lens. The version would still allow students access to web search, images, videos, news and Google Books. Parents will be able to access the same controls for their children's accounts via Family Link, Google's parental controls app. \"We've heard clearly from educators, parents, and policymakers that schools and families want more control over AI products for students,\" Chris Phillips, an executive who oversees Google's education technology offerings, said in the post. The US Department of Justice settled with TikTok for $400 million in August, the largest previous settlement under the law. Google previously pai"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             }
           ]
         },
@@ -90497,6 +91199,24 @@
               "det": {
                 "upd": "2026-12-17T00:30:57Z",
                 "what": "Luring soldiers with the prospect of a so-called date is seen as a new type of sabotage by Ukrainian authorities When a Ukrainian soldier named Serhiy was found strangled in a rented flat earlier this year, the murder inquiry led investigators to uncover a macabre campaign involving Russian secret agents grooming vulnerable teenage girls. A girl who was barely 14 was soon arrested and found to have taken orders from a Russian she had met on the Telegram app. Serhiy's poisoning in the western city of Rivne appears to be far from an isolated case. Police say 60 Ukrainian soldiers have died that way this year alone, and a number of the suspects were children at the time. The girl is alleged to have strangled the soldier with a phone-charging cable while on a video call with her Russian handler, who was later identified as a member of Russia's FSB security service. Throughout the call, police say the man had been instructing her what to do. The girl's lawyer later revealed the extent to which he had taken control of her, communicating with her for hours every day and making her feel he was the most important part of her life. \"She received small presents, he was always in touch, showering her with attention and support. She says he was the closest and most important person in the world for her, and she was ready to do absolutely anything for him,\" Yaroslava Orlovska told Ukrainian investigative website Slidstvo Info. Police say recruiting children for poisoning is a recent development In October, a serviceman was reportedly poisoned by a 16-year-old in Kyiv, and in Kharkiv a Colombian national serving with the Ukrainian National Guard was killed by two underage girls. In the Kharkiv case too, a Russian agent is alleged to have overseen the murder via a video call, telling t"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/worldbiz/usa/law-requiring-release-epstein-files-takes-effect-midnight-without-trump-action-1635491",
+              "en": "Law requiring release of Epstein files takes effect at midnight without Trump action",
+              "bn": "",
+              "d_en": "A new bill that aims to force the release of more records related to convicted sex offender Jeffrey Epstein is set to become law at midnight on Thursday without action from US President Donald Trump. The measure passed the House of Representatives overwhelmingly, and the Senate approved it unanimously this month, forcing Trump to again confront an issue that has dogged his administration and drawn criticism even from some supporters. It was not immediately clear if Trump would sign the bill, but it is set to go into effect even if he takes no action. Trump, who has repeatedly urged his supporters to move on from their interest in Epstein, could veto the measure, but its widespread support in Congress could allow lawmakers to override any veto. The White House did not respond to requests for comment. The new bill follows a bipartisan measure last year, which Trump signed, requiring the Department of Justice to release nearly all its files on sex trafficking investigations into Epstein and his associate Ghislaine Maxwell. The earlier law followed months of criticism by lawmakers and Epstein's alleged victims over the DOJ's handling of investigative files related to Epstein, a financier who had ties to wealthy and powerful figures and died in jail in 2019 while awaiting trial on sex trafficking charges. Trump and Epstein socialised in the 1990s and early 2000s, but Trump has said the relationship ended decades ago. The new bill would allow state attorneys general, Epstein victims and members of Congress to challenge the DOJ's decisions to withhold certain records. It would give Epstein victims the right to obtain full, unredacted records concerning themselves or the harm they suffered, including certain FBI reports. The measure reflects frustration among lawmakers over redactions in the initial tranche of Epstein records that the DOJ released. The department has said it released more than 3.5 million pages of records and fully complied with the initial law, withholding only records that were either covered by legal privileges or identified victims. The DOJ has criticised the new legislation as deeply flawed and said it would require the department to violate court orders and unredact victims' names.",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-17T01:55:00Z",
+              "date": "2026-12-17",
+              "det": {
+                "upd": "2026-12-17T01:55:00Z",
+                "what": "A new bill that aims to force the release of more records related to convicted sex offender Jeffrey Epstein is set to become law at midnight on Thursday without action from US President Donald Trump. The measure passed the House of Representatives overwhelmingly, and the Senate approved it unanimously this month, forcing Trump to again confront an issue that has dogged his administration and drawn criticism even from some supporters. It was not immediately clear if Trump would sign the bill, but it is set to go into effect even if he takes no action. Trump, who has repeatedly urged his supporters to move on from their interest in Epstein, could veto the measure, but its widespread support in Congress could allow lawmakers to override any veto. The White House did not respond to requests for comment. The new bill follows a bipartisan measure last year, which Trump signed, requiring the Department of Justice to release nearly all its files on sex trafficking investigations into Epstein and his associate Ghislaine Maxwell. The earlier law followed months of criticism by lawmakers and Epstein's alleged victims over the DOJ's handling of investigative files related to Epstein, a financier who had ties to wealthy and powerful figures and died in jail in 2019 while awaiting trial on sex trafficking charges. Trump and Epstein socialised in the 1990s and early 2000s, but Trump has said the relationship ended decades ago. The new bill would allow state attorneys general, Epstein victims and members of Congress to challenge the DOJ's decisions to withhold certain records. It would give Epstein victims the right to obtain full, unredacted records concerning themselves or the harm they suffered, including certain FBI reports. The measure reflects frustration among lawmakers over red"
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "source-language-only"
@@ -97070,7 +97790,7 @@
   "digest": [
     {
       "date": "2026-12-17",
-      "updatedAt": "2026-12-17T02:19:00Z",
+      "updatedAt": "2026-12-17T03:25:58Z",
       "topics": [
         {
           "cat": "intl",
@@ -98445,6 +99165,215 @@
           "url": "https://www.jagonews24.com/national/news/1191034",
           "date": "2026-12-17",
           "publishedAt": "2026-12-16T23:32:29Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: আবারও জোড়া গোল, হাজার থেকে আর মাত্র ৯ গোল দূরে রোনালদো",
+          "title_bn": "আবারও জোড়া গোল, হাজার থেকে আর মাত্র ৯ গোল দূরে রোনালদো",
+          "sum_bn": "ক্যারিয়ারের এক হাজার গোলের ঐতিহাসিক মাইলফলকের আরও কাছে পৌঁছে গেলেন ক্রিশ্চিয়ানো রোনালদো। সৌদি প্রো লিগে আল ফাইহার বিপক্ষে জোড়া গোল করে নিজের ক্যারিয়ারের গোলসংখ্যা ৯৯১-তে নিয়ে গেছেন পর্তুগিজ মহাতারকা...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/sports/football/1191048",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T03:15:09Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: কুয়াশার ঘনত্ব বৃদ্ধি, শরীয়তপুর-চাঁদপুর পথে ফেরি চলাচল বন্ধ",
+          "title_bn": "কুয়াশার ঘনত্ব বৃদ্ধি, শরীয়তপুর-চাঁদপুর পথে ফেরি চলাচল বন্ধ",
+          "sum_bn": "কুয়াশার ঘনত্ব বেড়ে যাওয়ায় দুর্ঘটনা এড়াতে শরীয়তপুর-চাঁদপুর নৌপথে ফেরি চলাচল সাময়িকভাবে বন্ধ রাখা হয়েছে...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1191046",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T03:08:53Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: শিক্ষাপ্রতিষ্ঠানে এআই ব্যবহারে কী নীতি থাকা উচিত",
+          "title_bn": "শিক্ষাপ্রতিষ্ঠানে এআই ব্যবহারে কী নীতি থাকা উচিত",
+          "sum_bn": "শিক্ষাপ্রতিষ্ঠানে এআই ব্যবহারে কী নীতি থাকা উচিত",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/education/higher-education/pnjtts1sf3",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T03:05:55Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: এআই ব্যবহারে দক্ষতা বাড়লেও কেন মিলছে না চাকরি ও আয়ের নিশ্চয়তা",
+          "title_bn": "এআই ব্যবহারে দক্ষতা বাড়লেও কেন মিলছে না চাকরি ও আয়ের নিশ্চয়তা",
+          "sum_bn": "তরুণেরা এআই ব্যবহারে দক্ষ হলেও চাকরি বা আয় নিশ্চিত হচ্ছে না, দক্ষতাকে বাস্তব অভিজ্ঞতায় রূপান্তর প্রয়োজন।",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/chakri/employment/m67u7fmgt1",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T03:04:12Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: যশোর বন্ধুসভার বিজয় র‍্যালি ও স্মৃতিসৌধে পুষ্পস্তবক অর্পণ",
+          "title_bn": "যশোর বন্ধুসভার বিজয় র‍্যালি ও স্মৃতিসৌধে পুষ্পস্তবক অর্পণ",
+          "sum_bn": "সকাল ৮টা ৩০ মিনিটে মনিহার স্মৃতিসৌধে পুষ্পস্তবক অর্পণ করে জাতির শ্রেষ্ঠ সন্তান বীর শহীদদের প্রতি শ্রদ্ধা জানান বন্ধুরা। এ সময় শহীদদের স্মরণে এক মিনিট নীরবতা পালনসহ শপথ বাক্য পাঠ করা হয়।",
+          "src": "Prothom Alo",
+          "url": "https://www.bondhushava.com/activities/ludquyo75u",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T03:00:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: সন্ধ্যা হলেই লোকালয়ে হাতি, দিশাহারা কৃষক",
+          "title_bn": "সন্ধ্যা হলেই লোকালয়ে হাতি, দিশাহারা কৃষক",
+          "sum_bn": "চট্টগ্রামের বোয়ালখালীতে এক কৃষকের প্রায় ২২ মণ আমন ধান নষ্ট করে দিয়েছে দুই বন্য হাতি। বুধবার (১৬ ডিসেম্বর) ভোরে উপজেলার আমুচিয়া ইউনিয়নের ৩ নম্বর ওয়ার্ডের মাস্টার...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1191045",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T02:55:16Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "intl",
+          "title_en": "Original Bangla headline: ইসরায়েলের হামলায় জাতিসংঘের ৪ শান্তিরক্ষী নিহত, সবাই নেপালের",
+          "title_bn": "ইসরায়েলের হামলায় জাতিসংঘের ৪ শান্তিরক্ষী নিহত, সবাই নেপালের",
+          "sum_bn": "সিরিয়ার দক্ষিণাঞ্চলে গোলান মালভূমি এলাকায় জাতিসংঘের একটি অবস্থানে ইসরায়েলি কামানের গোলার আঘাতে চার শান্তিরক্ষী নিহত হয়েছেন...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/international/news/1191044",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T02:48:46Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: রিয়াল মাদ্রিদে কেন ফিরতে চাননি নিকো পাজ",
+          "title_bn": "রিয়াল মাদ্রিদে কেন ফিরতে চাননি নিকো পাজ",
+          "sum_bn": "রিয়ালের আগ্রহটাই বেশি ছিল। পাজ তো আসলে রিয়াল মাদ্রিদের খেলোয়াড়ই ছিলেন। ২০১৬ সালে ১১ বছর বয়সে তেনেরিফ থেকে রিয়ালের যুব একাডেমিতে যোগ দেন।",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/sports/football/7o8p7rf3vs",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T02:45:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "sport",
+          "title_en": "Original Bangla headline: টিভিতে দেখুন আজকের খেলা, ১৭ ডিসেম্বর, ২০২৬",
+          "title_bn": "টিভিতে দেখুন আজকের খেলা, ১৭ ডিসেম্বর, ২০২৬",
+          "sum_bn": "আজ ১৭ ডিসেম্বর, বৃহস্পতিবার: অনুষ্ঠিত হবে বেশ কিছু খেলা। জোহানেসবার্গে ইংল্যান্ডের বিপক্ষে দক্ষিণ আফ্রিকার টেস্ট সিরিজ শুরু আজ। এছাড়া অ্যাডিলেডেও শুরু হয়েছে অস্ট্রেলিয়া-নিউজিল্যান্ড টেস্ট সিরিজের তৃতীয় ম্যাচ।",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/sports/news/1191043",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T02:43:57Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: নীলফামারী সীমান্তে পরিখা খনন ঘিরে বিজিবি-বিএসএফ উত্তেজনা",
+          "title_bn": "নীলফামারী সীমান্তে পরিখা খনন ঘিরে বিজিবি-বিএসএফ উত্তেজনা",
+          "sum_bn": "নীলফামারীর ডোমারের ভোগডাবুড়ি ইউনিয়নের আদর্শপাড়া সীমান্তে ভারতীয় অংশে পরিখা খননকে কেন্দ্র করে বিজিবি ও বিএসএফের মধ্যে বিরোধ...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1191042",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T02:43:51Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: ‘আমি এমপির প্রতিনিধি, আমিই প্রধান অতিথি’ বলে সালাম নিলেন বিএনপি নেতা",
+          "title_bn": "‘আমি এমপির প্রতিনিধি, আমিই প্রধান অতিথি’ বলে সালাম নিলেন বিএনপি নেতা",
+          "sum_bn": "সংসদ সদস্যের (এমপি) প্রতিনিধি পরিচয়ে চট্টগ্রামের কর্ণফুলীতে মহান বিজয় দিবসের রাষ্ট্রীয় অনুষ্ঠানের সালাম গ্রহণের মঞ্চে উঠে পড়েন বিএনপির এক নেতা। নিজেকে প্রধান অতিথি দাবি করে মঞ্চে অবস্থান নেন তিনি...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/politics/news/1191041",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T02:38:11Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: প্রতিরোধযোগ্য মৃত্যু শূন্যে নামাতে হবে",
+          "title_bn": "প্রতিরোধযোগ্য মৃত্যু শূন্যে নামাতে হবে",
+          "sum_bn": "প্রতিরোধযোগ্য মৃত্যু শূন্যে নামাতে হবে",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/opinion/editorial/ddk0e7pcjk",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T02:35:13Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: মাটি কাটা বন্ধে কঠোর ব্যবস্থা নিন",
+          "title_bn": "মাটি কাটা বন্ধে কঠোর ব্যবস্থা নিন",
+          "sum_bn": "মাটি কাটা বন্ধে কঠোর ব্যবস্থা নিন",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/opinion/editorial/hgrnmqnrkn",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T02:31:48Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: বিলিয়নিয়ারের সংখ্যা ৩ হাজার ছাড়াল, শীর্ষে ইলন মাস্ক",
+          "title_bn": "বিলিয়নিয়ারের সংখ্যা ৩ হাজার ছাড়াল, শীর্ষে ইলন মাস্ক",
+          "sum_bn": "বিলিয়নিয়ারের সংখ্যা ৩ হাজার ছাড়াল, শীর্ষে ইলন মাস্ক",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/business/world-business/s8w3z3oi25",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T02:30:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: ৭০০ টাকায় শুরু, এখন ঘর বসেই মাসে ১৫ লাখ টাকার পোশাক বিক্রি করেন লাবনী",
+          "title_bn": "৭০০ টাকায় শুরু, এখন ঘর বসেই মাসে ১৫ লাখ টাকার পোশাক বিক্রি করেন লাবনী",
+          "sum_bn": "ব্যবসার পরিধি বাড়ার সঙ্গে সঙ্গে গ্রামের নারীদেরও যুক্ত করেছেন এই উদ্যোগে। নিয়মিত চারজন নারীর পাশাপাশি বিভিন্ন মৌসুমে কাজ করেন আরও অর্ধশতাধিক নারী।",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/bangladesh/district/b87s3kn43c",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T02:30:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: পটিয়ায় বিএনপির বিজয় কনসার্টে ‘জয় বাংলা’ স্লোগান",
+          "title_bn": "পটিয়ায় বিএনপির বিজয় কনসার্টে ‘জয় বাংলা’ স্লোগান",
+          "sum_bn": "চট্টগ্রামের পটিয়ায় বিএনপির উদ্যোগে আয়োজিত বিজয় কনসার্টে দলীয় স্লোগানের জবাবে দর্শকদের একাংশ ‘জয় বাংলা’ স্লোগান দিয়েছেন বলে জানা গেছে...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/politics/news/1191040",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T02:28:53Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "sci",
+          "title_en": "Google to pay $1b, let schools opt out of AI mode in FTC settlement",
+          "title_bn": "",
+          "sum_bn": "",
+          "src": "The Business Standard",
+          "url": "https://www.tbsnews.net/worldbiz/usa/google-pay-1b-let-schools-opt-out-ai-mode-ftc-settlement-1635496",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T02:25:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: সৌদি আরবে বিদ্যুৎকেন্দ্রে হুথিদের হামলা",
+          "title_bn": "সৌদি আরবে বিদ্যুৎকেন্দ্রে হুথিদের হামলা",
+          "sum_bn": "সৌদি আরবের দক্ষিণাঞ্চলীয় জাজান প্রদেশের একটি বিদ্যুৎকেন্দ্রে হামলা চালিয়েছে ইয়েমেনের হুথি বিদ্রোহীরা। এতে দেশটির সীমিতসংখ্যক গ্রাহকের বিদ্যুৎ সরবরাহ ব্যাহত হয়েছে। তবে এ ঘটনায় কেউ হতাহত হননি...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/international/news/1191038",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T02:20:45Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "pol",
+          "title_en": "Law requiring release of Epstein files takes effect at midnight without Trump action",
+          "title_bn": "",
+          "sum_bn": "",
+          "src": "The Business Standard",
+          "url": "https://www.tbsnews.net/worldbiz/usa/law-requiring-release-epstein-files-takes-effect-midnight-without-trump-action-1635491",
+          "date": "2026-12-17",
+          "publishedAt": "2026-12-17T01:55:00Z",
           "feed": "rss"
         }
       ],
@@ -126452,7 +127381,7 @@
     ]
   },
   "collectorStatus": {
-    "checkedAt": "2026-12-17T02:21:14Z",
+    "checkedAt": "2026-12-17T03:27:47Z",
     "intervalMinutes": 15,
     "status": "warning",
     "feeds": [
@@ -126473,38 +127402,38 @@
         "source": "The Business Standard",
         "status": "ok",
         "items": 20,
-        "seconds": 0.1
+        "seconds": 1.2
       },
       {
         "source": "Prothom Alo",
         "status": "ok",
-        "items": 14,
+        "items": 22,
         "seconds": 0.1
       },
       {
         "source": "Jago News 24",
         "status": "ok",
         "items": 80,
-        "seconds": 0.9
+        "seconds": 0.4
       },
       {
         "source": "Dhaka Tribune",
         "status": "error",
         "items": 0,
-        "seconds": 6.1,
+        "seconds": 6.2,
         "message": "Request failed after 3 attempts: HTTP Error 403: Forbidden"
       },
       {
         "source": "BBC World",
         "status": "ok",
         "items": 28,
-        "seconds": 0.2
+        "seconds": 0.1
       },
       {
         "source": "UN News",
         "status": "ok",
         "items": 21,
-        "seconds": 0.0
+        "seconds": 0.1
       }
     ],
     "feedSuccess": 6,
@@ -126514,9 +127443,9 @@
       "status": "error",
       "activeJobs": 0,
       "message": "Teletalk response did not look like the public jobs index",
-      "checkedAt": "2026-12-17T02:21:14Z"
+      "checkedAt": "2026-12-17T03:27:47Z"
     },
-    "newRssStories": 25,
+    "newRssStories": 19,
     "existingStoriesEnriched": 0,
     "archiveHeadlinesAdded": 0,
     "jobsChanged": false,
