@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-19T00:10:09+06:00",
+  "checkedAt": "2026-12-19T03:58:57+06:00",
   "status": "warning",
   "feedSuccess": 6,
   "feedTotal": 8,
-  "newItems": 15,
-  "translatedTitles": 8,
+  "newItems": 4,
+  "translatedTitles": 0,
   "feeds": [
     {
       "source": "Bangla News 24",
@@ -21,17 +21,17 @@
     {
       "source": "The Business Standard",
       "status": "ok",
-      "items": 3
+      "items": 2
     },
     {
       "source": "Prothom Alo",
       "status": "ok",
-      "items": 4
+      "items": 0
     },
     {
       "source": "Jago News 24",
       "status": "ok",
-      "items": 5
+      "items": 6
     },
     {
       "source": "New Age",
@@ -47,10 +47,23 @@
     {
       "source": "UN News",
       "status": "ok",
-      "items": 3
+      "items": 0
     }
   ],
   "items": [
+    {
+      "id": "watch-0123aadc0a48f32f",
+      "category": "bd",
+      "date": "2026-12-18",
+      "title": "Beyond water sharing: The Ganges needs water justice",
+      "title_bn": "",
+      "summary": "The expiry of the 30-year Ganges Water Sharing Treaty has renewed uncertainty over dry-season water sharing between Bangladesh and India. But a successor agreement must go beyond allocation at Farakka to address the river’s wider ecological, economic and social importance",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/features/panorama/beyond-water-sharing-ganges-needs-water-justice-1636891",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
     {
       "id": "watch-98ff55b2ebd1e80c",
       "category": "bd",
@@ -351,6 +364,19 @@
       "recordType": "publisher-headline"
     },
     {
+      "id": "watch-c49cc720c6324213",
+      "category": "bd",
+      "date": "2026-12-18",
+      "title": "গুণীজন সংবর্ধনা পেলেন অধ্যাপক মাহ্‌বুব উল্লাহ্‌-স্যামসন এইচ চৌধুরী",
+      "title_bn": "",
+      "summary": "বণিক বার্তা ও বাংলাদেশ উন্নয়ন গবেষণা প্রতিষ্ঠানের (বিআইডিএস) যৌথ উদ্যোগে অনুষ্ঠিত হয়েছে ‘গুণীজন সংবর্ধনা ২০২৬’। শুক্রবার (১৮ ডিসেম্বর) সন্ধ্যায় রাজধানীর রেডিসন ব্লু হোটেলে এ গুণীজন...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/national/news/1191571",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
       "id": "watch-771cbd21705f5f7a",
       "category": "bd",
       "date": "2026-12-18",
@@ -382,7 +408,7 @@
       "date": "2026-12-18",
       "title": "জরুরি চিকিৎসা ও নিবিড় পরিচর্যা সেবা জোরদারের আহ্বান রাষ্ট্রপতির",
       "title_bn": "",
-      "summary": "সবার জন্য সহজলভ্য, সমতাভিত্তিক ও মানসম্মত স্বাস্থ্যসেবা নিশ্চিত করতে দেশব্যাপী জরুরি চিকিৎসা (অ্যাকিউট মেডিসিন) এবং নিবিড় পরিচর্যা (ক্রিটিক্যাল কেয়ার) সেবা জোরদারের আহ্বান...",
+      "summary": "জরুরি চিকিৎসা ও নিবিড় পরিচর্যা সেবা জোরদারের আহ্বান রাষ্ট্রপতির",
       "source": "Jago News 24",
       "url": "https://www.jagonews24.com/health/news/1191554",
       "language": "bn",
@@ -494,6 +520,19 @@
       "recordType": "publisher-headline"
     },
     {
+      "id": "watch-52bd824d3c89a8b7",
+      "category": "intl",
+      "date": "2026-12-18",
+      "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
+      "title_bn": "",
+      "summary": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
       "id": "watch-ed1af532a82ca473",
       "category": "intl",
       "date": "2026-12-18",
@@ -507,19 +546,6 @@
       "recordType": "publisher-headline"
     },
     {
-      "id": "watch-60f2044f7157238c",
-      "category": "intl",
-      "date": "2026-12-18",
-      "title": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction",
-      "title_bn": "সারা দুতের্তে: প্রাক্তন ফিলিপাইনের ভাইস-প্রেসিডেন্ট বলেছেন যে তিনি অভিশংসনের দোষ স্বীকার করেছেন",
-      "summary": "Duterte's conviction also disqualifies her from running for president in 2028, where she is the frontrunner.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
       "id": "watch-808f45b522c0962c",
       "category": "intl",
       "date": "2026-12-18",
@@ -528,6 +554,19 @@
       "summary": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-60f2044f7157238c",
+      "category": "intl",
+      "date": "2026-12-18",
+      "title": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction",
+      "title_bn": "সারা দুতের্তে: প্রাক্তন ফিলিপাইনের ভাইস-প্রেসিডেন্ট বলেছেন যে তিনি অভিশংসনের দোষ স্বীকার করেছেন",
+      "summary": "Duterte's conviction also disqualifies her from running for president in 2028, where she is the frontrunner.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss",
       "language": "en",
       "verified": false,
       "recordType": "publisher-headline"
@@ -789,45 +828,6 @@
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/worldbiz/europe/eu-and-india-sign-free-trade-agreement-1635566",
       "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-094f9b18f5909e6c",
-      "category": "intl",
-      "date": "2026-12-17",
-      "title": "Philippines VP Duterte faces make-or-break ruling in impeachment trial",
-      "title_bn": "ফিলিপাইনের ভিপি দুতার্তে অভিশংসনের বিচারে মেক-অর-ব্রেক রুলের মুখোমুখি হয়েছেন",
-      "summary": "Much is riding on the verdict, which could reshape the Philippine political landscape, with Duterte currently the leading contender to succeed President Ferdinand Marcos Jr in 2028",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/worldbiz/asia/philippines-vp-duterte-faces-make-or-break-ruling-impeachment-trial-1635561",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-836c382e7507e965",
-      "category": "intl",
-      "date": "2026-12-17",
-      "title": "History&#039;s warning: How (not) to save a democracy",
-      "title_bn": "ইতিহাসের সতর্কবাণী: কিভাবে (না) গণতন্ত্রকে বাঁচানো যায়",
-      "summary": "Without strengthening institutions and ensuring democratic practices within political parties, attempts to prevent ‘fascism’, ‘misrule’, ‘autocracy’, and a ‘one-party state’ merely through constitutional amendment is akin to passing a law against flooding while neglecting the required work of river training",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/analysis/historys-warning-how-not-save-democracy-1635551",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-2ded85334e349e91",
-      "category": "bd",
-      "date": "2026-12-17",
-      "title": "বই নিয়ে তারুণ্যের উৎসব",
-      "title_bn": "",
-      "summary": "রাজধানীর বিভিন্ন বেসরকারি বিশ্ববিদ্যালয় ও কলেজের শিক্ষার্থীদের নিয়ে আনন্দঘন পরিবেশে অনুষ্ঠিত হয়েছে বইমেলার উদ্বোধনী পর্ব।",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/bangladesh/capital/liyoqbx5eq",
-      "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
     }
