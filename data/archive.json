@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T11:58:34Z",
+  "updatedAt": "2026-12-18T17:36:57Z",
   "language": "bn",
   "description": "২০২৪ থেকে ১৪ ডিসেম্বর ২০২৬ পর্যন্ত বাছাই করা, উৎস-সংযুক্ত গুরুত্বপূর্ণ পরিবর্তন। এটি প্রাথমিক সংস্করণ; আরও যাচাই করা ঘটনা ধাপে ধাপে যোগ হবে।",
   "categories": [
@@ -76,6 +76,56 @@
           "text": "রেমিট্যান্স পাঠিয়ে সিআইপি সম্মাননা পেলেন ইকরাম ফরাজী",
           "source": "Jago News 24",
           "url": "https://www.jagonews24.com/economy/news/1191486",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-18",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "No legal avenue for Hasina beyond seeking presidential clemency: Law minister",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/no-legal-avenue-hasina-beyond-seeking-presidential-clemency-law-minister-1636806",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-18",
+          "category": "বাংলাদেশ",
+          "text": "তারেক রহমানের ভারত সফর নিয়ে আবার আলোচনা ও অন্যান্য সংবাদ",
+          "source": "Prothom Alo",
+          "url": "https://www.prothomalo.com/video/bangladesh/my74ngragk",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-18",
+          "category": "বাংলাদেশ",
+          "text": "তারেক রহমানের ভারত সফর নিয়ে আবারও ঢাকা–দিল্লি আলোচনা শুরু: দ্য ইন্ডিয়ান এক্সপ্রেস",
+          "source": "Prothom Alo",
+          "url": "https://www.prothomalo.com/video/bangladesh/rm3cvkm7pp",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-18",
+          "category": "বাংলাদেশ",
+          "text": "তারেক রহমানের ভারত সফর নিয়ে আবারও ঢাকা–দিল্লি আলোচনা শুরু: দ্য ইন্ডিয়ান এক্সপ্রেস",
+          "source": "Prothom Alo",
+          "url": "https://www.prothomalo.com/video/bangladesh/z5ijpfvj45",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-18",
+          "category": "বাংলাদেশ",
+          "text": "জরুরি চিকিৎসা ও নিবিড় পরিচর্যা সেবা জোরদারের আহ্বান রাষ্ট্রপতির",
+          "source": "Jago News 24",
+          "url": "https://www.jagonews24.com/health/news/1191554",
           "verified": false,
           "recordType": "publisher-headline",
           "language": "bn"
@@ -385,6 +435,16 @@
           "text": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction",
           "source": "BBC World",
           "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-18",
+          "category": "আইন ও বিচার",
+          "text": "US man who faced nine execution dates told by judge he can walk free from court",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=RSS&at_campaign=rss",
           "verified": false,
           "recordType": "publisher-headline",
           "language": "en"
@@ -825,10 +885,10 @@
     }
   ],
   "lastAutomaticCheck": {
-    "checkedAt": "2026-12-18T11:58:34Z",
+    "checkedAt": "2026-12-18T17:36:57Z",
     "feedsOk": 6,
     "feedsTotal": 8,
-    "newHeadlines": 8,
+    "newHeadlines": 6,
     "feeds": [
       {
         "source": "Bangla News 24",
@@ -843,12 +903,12 @@
       {
         "source": "The Business Standard",
         "status": "ok",
-        "newItems": 4
+        "newItems": 1
       },
       {
         "source": "Prothom Alo",
         "status": "ok",
-        "newItems": 1
+        "newItems": 3
       },
       {
         "source": "Jago News 24",
@@ -863,7 +923,7 @@
       {
         "source": "BBC World",
         "status": "ok",
-        "newItems": 2
+        "newItems": 1
       },
       {
         "source": "UN News",
