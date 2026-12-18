@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-18T07:00:18+06:00",
+  "checkedAt": "2026-12-18T12:27:49+06:00",
   "status": "warning",
   "feedSuccess": 6,
   "feedTotal": 8,
-  "newItems": 19,
+  "newItems": 22,
   "translatedTitles": 8,
   "feeds": [
     {
@@ -21,17 +21,17 @@
     {
       "source": "The Business Standard",
       "status": "ok",
-      "items": 5
+      "items": 3
     },
     {
       "source": "Prothom Alo",
       "status": "ok",
-      "items": 0
+      "items": 3
     },
     {
       "source": "Jago News 24",
       "status": "ok",
-      "items": 1
+      "items": 0
     },
     {
       "source": "New Age",
@@ -42,7 +42,7 @@
     {
       "source": "BBC World",
       "status": "ok",
-      "items": 11
+      "items": 10
     },
     {
       "source": "UN News",
@@ -51,6 +51,84 @@
     }
   ],
   "items": [
+    {
+      "id": "watch-fbfabbbba4dc6d41",
+      "category": "bd",
+      "date": "2026-12-18",
+      "title": "Dhaka gets 52 times more bank credit per capita than Rajshahi",
+      "title_bn": "রাজশাহীর তুলনায় ঢাকা মাথাপিছু ৫২ গুণ বেশি ব্যাংক ঋণ পায়",
+      "summary": "National average stands at around Tk1.04 lakh per person.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/economy/banking/dhaka-gets-52-times-more-bank-credit-capita-rajshahi-1636456",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-26379c630f132a0f",
+      "category": "intl",
+      "date": "2026-12-18",
+      "title": "Cenbank pushes banks to expand SME and retail loans, asks for time-bound action plan",
+      "title_bn": "সেনব্যাঙ্ক ব্যাংকগুলিকে এসএমই এবং খুচরা ঋণ সম্প্রসারণের জন্য চাপ দেয়, সময়সীমাবদ্ধ কর্ম পরিকল্পনার জন্য বলে",
+      "summary": "Central bank officials are meeting top officials of 20 banks to discuss ways to increase lending",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/economy/banking/cenbank-pushes-banks-expand-sme-and-retail-loans-asks-time-bound-action-plan-1636386",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-9779cf4496b490b2",
+      "category": "intl",
+      "date": "2026-12-18",
+      "title": "Defying Trump, Republican Congress overrides veto, Epstein files bill becomes law",
+      "title_bn": "ট্রাম্পকে অস্বীকার করে, রিপাবলিকান কংগ্রেস ভেটোকে অগ্রাহ্য করে, এপস্টেইন ফাইল বিল আইনে পরিণত হয়",
+      "summary": "Trump, who socialised extensively with Epstein in the 1990s and ​2000s, said he was never friends with the financier and had nothing to hide. \"All I&#039;m doing is protecting the Constitution of the United States,\" he said in a phone call to a business forum.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/worldbiz/usa/defying-trump-republican-congress-quickly-overrides-his-epstein-veto-1636351",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-95e06342aad46bad",
+      "category": "bd",
+      "date": "2026-12-18",
+      "title": "‘প্রধানমন্ত্রীর ভারত সফর নিয়ে আলোচনা চলছে’",
+      "title_bn": "",
+      "summary": "‘প্রধানমন্ত্রীর ভারত সফর নিয়ে আলোচনা চলছে’",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/bangladesh/prdhaanmntriir-bhaart-sphr-niyye-aalocnaa-clche",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-4f21bc954f34bd67",
+      "category": "bd",
+      "date": "2026-12-18",
+      "title": "৫০তম বিসিএসে পুলিশ ক্যাডারে মেধাতালিকায় প্রথম নারী মেহজাবিন বললেন, ‘কনসিসটেন্সি ছাড়া বিসিএসে সফল হওয়া যায় না...’",
+      "title_bn": "",
+      "summary": "মেহজাবিন আফরোজ প্রথম নারী হিসেবে পুলিশ ক্যাডারে বিসিএসে প্রথম। তাঁর ধারাবাহিক প্রচেষ্টা ও পরিবারের সমর্থন গুরুত্বপূর্ণ ভূমিকা রেখেছে।",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/chakri/employment/c18moyt7p9",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-617f168cd6c6e906",
+      "category": "bd",
+      "date": "2026-12-18",
+      "title": "মুক্তিযুদ্ধের মূল্যবোধের অবক্ষয়",
+      "title_bn": "",
+      "summary": "",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/onnoalo/treatise/0t9qb6h51s",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
     {
       "id": "watch-808f45b522c0962c",
       "category": "intl",
@@ -749,84 +827,6 @@
       "summary": "ইউরোপে ১০ মাসে পোশাক রপ্তানি ৯.২৫ শতাংশ কমেছে",
       "source": "Jago News 24",
       "url": "https://www.jagonews24.com/economy/news/1191187",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-d326d00cd5e19eff",
-      "category": "bd",
-      "date": "2026-12-17",
-      "title": "ডব্লিউএইচওর নির্বাচনে প্রার্থীদের ফোরামে সভাপতিত্ব স্বাস্থ্যমন্ত্রীর",
-      "title_bn": "",
-      "summary": "ডব্লিউএইচওর নির্বাচনে প্রার্থীদের ফোরামে সভাপতিত্ব স্বাস্থ্যমন্ত্রীর",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/health/news/1191182",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-e7789a012203909b",
-      "category": "bd",
-      "date": "2026-12-17",
-      "title": "স্বরাষ্ট্রমন্ত্রীর সঙ্গে জাতিসংঘের বিদায়ী আবাসিক সমন্বয়কের সাক্ষাৎ",
-      "title_bn": "",
-      "summary": "স্বরাষ্ট্রমন্ত্রী সালাহউদ্দিন আহমদের সঙ্গে সৌজন্য সাক্ষাৎ করেছেন বাংলাদেশে জাতিসংঘের বিদায়ী আবাসিক সমন্বয়ক ক্যারল ফ্লোর-স্মেরেজনিয়াক...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/national/news/1191145",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-1b1dba2bb339a9da",
-      "category": "bd",
-      "date": "2026-12-17",
-      "title": "সূত্রাপুরের বাসায় ঝুলছিল বিশ্ববিদ্যালয় ছাত্রীর মরদেহ",
-      "title_bn": "",
-      "summary": "রাজধানীর সূত্রাপুরের ডালপট্টি এলাকার একটি বাসা থেকে চন্দ্রা রানী দাস (২২) নামের এক তরুণীর ঝুলন্ত মরদেহ উদ্ধার করা হয়েছে। তিনি রাজধানীর ড্যাফোডিল ইন্টারন্যাশনাল ইউনিভার্সিটির শিক্ষার্থী বলে জানা গেছে...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/national/news/1191136",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-254008f64e9ac1e8",
-      "category": "bd",
-      "date": "2026-12-17",
-      "title": "ইউপি নির্বাচনে দলীয় সমর্থন দেওয়া ব্যক্তিদের প্রার্থিতা বাতিলের দাবি",
-      "title_bn": "",
-      "summary": "ইউপি নির্বাচনে দলীয় সমর্থন দেওয়া ব্যক্তিদের প্রার্থিতা বাতিলের দাবি",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/national/news/1191130",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-4c728ebc3b8b2542",
-      "category": "bd",
-      "date": "2026-12-17",
-      "title": "স্থানীয় নির্বাচনে প্রতীক না থাকলেও দলগুলোর সমর্থনে আইন লঙ্ঘন হচ্ছে",
-      "title_bn": "",
-      "summary": "স্থানীয় নির্বাচনে প্রতীক না থাকলেও দলগুলোর সমর্থনে আইন লঙ্ঘন হচ্ছে",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/national/news/1191126",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-e6829edf0b64bc53",
-      "category": "bd",
-      "date": "2026-12-17",
-      "title": "সর্বোচ্চ রেমিট্যান্স প্রেরণ, দুই প্রবাসীকে পুরস্কার দেবেন রাষ্ট্রপতি",
-      "title_bn": "",
-      "summary": "সর্বোচ্চ রেমিট্যান্স প্রেরণ, দুই প্রবাসীকে পুরস্কার দেবেন রাষ্ট্রপতি",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/economy/news/1191112",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
