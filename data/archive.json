@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T21:47:10Z",
+  "updatedAt": "2026-12-18T03:56:17Z",
   "language": "bn",
   "description": "২০২৪ থেকে ১৪ ডিসেম্বর ২০২৬ পর্যন্ত বাছাই করা, উৎস-সংযুক্ত গুরুত্বপূর্ণ পরিবর্তন। এটি প্রাথমিক সংস্করণ; আরও যাচাই করা ঘটনা ধাপে ধাপে যোগ হবে।",
   "categories": [
@@ -10,6 +10,56 @@
       "subtitle": "রাজনীতি, সরকার, প্রশাসন, কূটনীতি, অর্থনীতি, আইন ও জাতীয় পরিবর্তন",
       "icon": "🇧🇩",
       "events": [
+        {
+          "date": "2026-12-18",
+          "category": "বাংলাদেশ",
+          "text": "সংবিধানের নকশায় রাষ্ট্রের নিয়তি",
+          "source": "Prothom Alo",
+          "url": "https://www.prothomalo.com/onnoalo/books/clseqzy5ci",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-18",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "প্রধানমন্ত্রীর ভারত সফর ও গঙ্গার পানি নিয়ে আলোচনার চলছে",
+          "source": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1191352",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-18",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "২২ ডিসেম্বর রোভার স্কাউটদের সঙ্গে মতবিনিময় করবেন প্রধানমন্ত্রী",
+          "source": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1191348",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-18",
+          "category": "বাংলাদেশ",
+          "text": "ফর্মহীনতায় পাকিস্তান সফরের দলে নেই বালবির্নি",
+          "source": "Jago News 24",
+          "url": "https://www.jagonews24.com/sports/cricket/1191345",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-18",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "রাকসু নির্বাচন না দিলে প্রশাসন ভবনের সামনে লজ্জাজনক কাজ করা হবে",
+          "source": "Jago News 24",
+          "url": "https://www.jagonews24.com/campus/news/1191337",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
         {
           "date": "2026-12-17",
           "category": "বাংলাদেশ",
@@ -360,6 +410,16 @@
           "language": "en"
         },
         {
+          "date": "2026-12-17",
+          "category": "আন্তর্জাতিক",
+          "text": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
           "date": "2026-12-16",
           "category": "আন্তর্জাতিক",
           "text": "Saudi Arabia intercepts cruise missile launched by Yemen&#039;s Houthis towards Riyadh",
@@ -685,10 +745,10 @@
     }
   ],
   "lastAutomaticCheck": {
-    "checkedAt": "2026-12-17T21:47:10Z",
+    "checkedAt": "2026-12-18T03:56:17Z",
     "feedsOk": 6,
     "feedsTotal": 8,
-    "newHeadlines": 8,
+    "newHeadlines": 6,
     "feeds": [
       {
         "source": "Bangla News 24",
@@ -703,7 +763,7 @@
       {
         "source": "The Business Standard",
         "status": "ok",
-        "newItems": 1
+        "newItems": 0
       },
       {
         "source": "Prothom Alo",
@@ -713,7 +773,7 @@
       {
         "source": "Jago News 24",
         "status": "ok",
-        "newItems": 0
+        "newItems": 4
       },
       {
         "source": "New Age",
@@ -728,7 +788,7 @@
       {
         "source": "UN News",
         "status": "ok",
-        "newItems": 5
+        "newItems": 0
       }
     ]
   },
