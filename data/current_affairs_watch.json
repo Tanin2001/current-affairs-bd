@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-18T03:30:48+06:00",
+  "checkedAt": "2026-12-18T07:00:18+06:00",
   "status": "warning",
   "feedSuccess": 6,
   "feedTotal": 8,
-  "newItems": 25,
+  "newItems": 19,
   "translatedTitles": 8,
   "feeds": [
     {
       "source": "Bangla News 24",
       "status": "error",
       "items": 0,
-      "message": "Request failed after 2 attempts: HTTP Error 404: Not Found"
+      "message": "Request failed after 2 attempts: HTTP Error 403: Forbidden"
     },
     {
       "source": "bdnews24",
@@ -26,7 +26,7 @@
     {
       "source": "Prothom Alo",
       "status": "ok",
-      "items": 3
+      "items": 0
     },
     {
       "source": "Jago News 24",
@@ -51,6 +51,19 @@
     }
   ],
   "items": [
+    {
+      "id": "watch-808f45b522c0962c",
+      "category": "intl",
+      "date": "2026-12-18",
+      "title": "Amazon versus Walmart – the race for faster delivery",
+      "title_bn": "অ্যামাজন বনাম ওয়ালমার্ট – দ্রুত ডেলিভারির দৌড়",
+      "summary": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
     {
       "id": "watch-0e5d80d0ac1f6469",
       "category": "intl",
@@ -572,6 +585,19 @@
       "recordType": "publisher-headline"
     },
     {
+      "id": "watch-8e15277c3eb4b9cc",
+      "category": "bd",
+      "date": "2026-12-17",
+      "title": "একদরের দোকানে দরদামে বিক্রি, ১০ হাজার টাকা জরিমানা",
+      "title_bn": "",
+      "summary": "যশোরে একদরের দোকানে দরদাম করে পণ্য বিক্রির অভিযোগে ‘নকশী কাঁথা’ নামের একটি প্রতিষ্ঠানকে ১০ হাজার টাকা জরিমানা করেছে ভোক্তা অধিদপ্তর।",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/country/news/1191326",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
       "id": "watch-bbe3b3af8c989914",
       "category": "bd",
       "date": "2026-12-17",
@@ -801,32 +827,6 @@
       "summary": "সর্বোচ্চ রেমিট্যান্স প্রেরণ, দুই প্রবাসীকে পুরস্কার দেবেন রাষ্ট্রপতি",
       "source": "Jago News 24",
       "url": "https://www.jagonews24.com/economy/news/1191112",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-d17b002179c4bd53",
-      "category": "bd",
-      "date": "2026-12-17",
-      "title": "আজকের মুদ্রা বিনিময় হার",
-      "title_bn": "",
-      "summary": "আজকের মুদ্রা বিনিময় হার",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/economy/news/1191111",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-dade18c0679bc816",
-      "category": "bd",
-      "date": "2026-12-17",
-      "title": "ইসরায়েলি হামলায় চার শান্তিরক্ষী নিহত, পূর্ণাঙ্গ তদন্তের দাবি নেপালের",
-      "title_bn": "",
-      "summary": "সিরিয়ার দক্ষিণাঞ্চলে ইসরায়েলি কামানের গোলার আঘাতে চার শান্তিরক্ষী নিহত হওয়ার ঘটনায় পূর্ণাঙ্গ তদন্তের দাবি জানিয়েছে নেপাল। গোলান মালভূমি এলাকায় জাতিসংঘের...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/international/news/1191128",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
