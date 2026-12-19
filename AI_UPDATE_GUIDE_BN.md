@@ -81,7 +81,7 @@ Prefer primary/official sources, BSS, UNB, Dhaka Tribune, The Daily Star, bdnews
 
 ## One-click ChatGPT research handoff
 
-The Admin page includes an **Open ChatGPT research** link. It opens ChatGPT with a prefilled task for the connected GitHub repository and asks ChatGPT to use web search, inspect the current files, preserve the schema/design, verify original sources, deduplicate, validate, and commit reviewed changes. The link is a user-session handoff, not a server-side model integration:
+The Live News Feed and Admin page include an **Open ChatGPT research** link. It opens ChatGPT with a prefilled task for the connected GitHub repository and asks ChatGPT to use web search, inspect the current files, preserve the schema/design, verify original sources, deduplicate, validate, and commit reviewed changes. The `↻` button reloads the latest published snapshot; `⚡` dispatches the free collector workflow. The ChatGPT link is a user-session handoff, not a server-side model integration:
 - The owner must be signed in to ChatGPT and send/approve the task.
 - GitHub repository access must already be connected and have the required write permission.
 - The handoff uses the ChatGPT web app's prefilled-query URL convention; if the app does not prefill on a device, use the Update guide and paste the task manually.
