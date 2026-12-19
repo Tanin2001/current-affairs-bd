@@ -64,3 +64,26 @@ Additional official portals discovered from the Bangladesh National Portal recru
 - Bangladesh Coast Guard: https://jobs.coastguard.gov.bd/
 
 These links are registered for verification, not automatically scraped. Each portal should be integrated only after its public vacancy index, deadlines, and canonical circular links can be parsed and validated safely.
+
+## 6. Expanded official portal watchlist (reviewed 2026-12-19)
+
+The Bangladesh National Portal's recruitment-services directory lists the following organisation-specific application portals. They are added to the non-invasive health probe; inclusion here does **not** mean a live vacancy is currently open.
+
+| Authority / portal | Official link | Intended coverage | Automation status |
+|---|---|---|---|
+| National Job Portal (beta) | https://sqtc.jobs.gov.bd/ | Central government vacancy discovery | Probe only; verify each employer notice |
+| BPSC Teletalk | https://bpsc.teletalk.com.bd/ | BCS and non-cadre application flow | Application portal; circular details remain on BPSC |
+| PWD Teletalk | https://pwd.teletalk.com.bd/ | Public Works Department recruitment | Probe only; circular is authoritative |
+| PWD HRIS | https://hris.pwd.gov.bd/ | Public Works Department recruitment workflow | Probe only; do not treat login page as a vacancy list |
+| BIWTA | http://jobsbiwta.gov.bd/website/ | Inland water transport authority recruitment | Probe only |
+| BADC Teletalk | http://badc.teletalk.com.bd/ | Agricultural Development Corporation recruitment | Probe only |
+| BJRI Teletalk | http://bjri.teletalk.com.bd/ | Bangladesh Jute Research Institute recruitment | Probe only |
+| Department of Livestock Services | http://job.dls.gov.bd/ | Livestock Services recruitment | Probe only |
+| Bangladesh Shipping Corporation | https://job.bsc.gov.bd/ | Shipping Corporation recruitment | Probe only |
+| Bangladesh Coast Guard | https://jobs.coastguard.gov.bd/ | Coast Guard recruitment | Probe only |
+| Bangladesh Computer Council | https://recruitment.bcc.gov.bd/exam/?lang=en | Government e-recruitment service | Probe only; platform may serve multiple agencies |
+
+The expanded `scripts/job_source_probe.py` checks these alongside BPSC, Bangladesh Bank, DPE, NTRCA, BJSC, BWDB and the private discovery sites. Probes run concurrently with bounded timeouts to avoid making the scheduled workflow wait on slow portals. The probe records reachability and page signals only; it does not create job records or infer that a vacancy is open.
+
+**Next integration rule:** only add a dedicated collector when the portal exposes a stable public vacancy index or official circular feed with parseable dates and canonical links. Login pages, application forms and inaccessible pages remain reference links, not scraped sources. Do not bypass CAPTCHA, login, bot protection or access controls.
+
