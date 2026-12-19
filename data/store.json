@@ -186346,7 +186346,7 @@
     ]
   },
   "collectorStatus": {
-    "checkedAt": "2026-12-19T13:14:08Z",
+    "checkedAt": "2026-12-19T13:16:30Z",
     "intervalMinutes": 15,
     "status": "warning",
     "feeds": [
@@ -186393,13 +186393,13 @@
         "source": "Jago News 24",
         "status": "ok",
         "items": 80,
-        "seconds": 1.3
+        "seconds": 0.5
       },
       {
         "source": "BBC World",
         "status": "ok",
         "items": 22,
-        "seconds": 0.0
+        "seconds": 0.3
       },
       {
         "source": "UN News",
@@ -186416,7 +186416,7 @@
       "status": "ok",
       "activeJobs": 42,
       "circularLinks": 29,
-      "checkedAt": "2026-12-19T13:14:08Z"
+      "checkedAt": "2026-12-19T13:16:30Z"
     },
     "privateJobs": {
       "status": "error",
@@ -186426,11 +186426,11 @@
       "checkedAt": "2026-12-19"
     },
     "privateJobsChanged": false,
-    "newRssStories": 2,
+    "newRssStories": 0,
     "existingStoriesEnriched": 0,
     "archiveHeadlinesAdded": 0,
-    "jobsChanged": true,
-    "result": "published"
+    "jobsChanged": false,
+    "result": "checked-no-new-content"
   },
   "privateJobStatus": {
     "status": "error",
