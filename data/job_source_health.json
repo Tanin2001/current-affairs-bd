@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-19T13:43:27Z",
+  "checkedAt": "2026-12-19T13:46:28Z",
   "purpose": "availability-only; not proof of a current vacancy",
   "sources": [
     {
@@ -95,18 +95,8 @@
       "name": "BJSC",
       "url": "https://bjsc.gov.bd",
       "category": "official-judicial",
-      "status": "ok",
-      "httpStatus": 200,
-      "finalUrl": "https://bjsc.gov.bd",
-      "contentType": "text/html",
-      "bytesRead": 48106,
-      "robotsPolicy": null,
-      "signals": {
-        "jobPostingJsonLd": false,
-        "rssOrAtom": false,
-        "deadlineTerms": false,
-        "jobTerms": false
-      }
+      "status": "error",
+      "message": "<urlopen error timed out>"
     },
     {
       "name": "BWDB Jobs",
@@ -275,22 +265,8 @@
       "name": "DhakaCareers robots policy",
       "url": "https://dhakacareers.com/robots.txt",
       "category": "robots-policy",
-      "status": "ok",
-      "httpStatus": 200,
-      "finalUrl": "https://dhakacareers.com/robots.txt",
-      "contentType": "text/plain; charset=utf-8",
-      "bytesRead": 173,
-      "robotsPolicy": {
-        "collectorAllowed": true,
-        "checkedUrl": "https://dhakacareers.com/jobs/",
-        "note": "Conservative check of all wildcard robots groups; not a vacancy feed."
-      },
-      "signals": {
-        "jobPostingJsonLd": false,
-        "rssOrAtom": false,
-        "deadlineTerms": false,
-        "jobTerms": true
-      }
+      "status": "error",
+      "message": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "name": "The CV Guy robots policy",
@@ -402,7 +378,7 @@
       "url": "https://myjobs.com.bd/robots.txt",
       "category": "robots-policy",
       "status": "error",
-      "message": "The read operation timed out"
+      "message": "<urlopen error timed out>"
     },
     {
       "name": "Niyog robots policy",
@@ -534,7 +510,7 @@
       "url": "https://myjobs.com.bd/posted-jobs",
       "category": "discovery-private",
       "status": "error",
-      "message": "The read operation timed out"
+      "message": "<urlopen error timed out>"
     },
     {
       "name": "Niyog jobs page",
@@ -632,8 +608,8 @@
   ],
   "summary": {
     "total": 41,
-    "reachable": 28,
+    "reachable": 26,
     "httpErrors": 0,
-    "errors": 13
+    "errors": 15
   }
 }
