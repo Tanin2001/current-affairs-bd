@@ -42,6 +42,8 @@ jobs:
         run: python scripts/validate_current_affairs.py
       - name: Probe official and private job source availability
         run: python scripts/job_source_probe.py
+      - name: Collect public private-sector job leads (DhakaCareers; fail safely on source outages)
+        run: python scripts/private_job_collector.py
       - name: Collect official government jobs, RSS news and lower-priority clipping archive
         run: |
           for attempt in 1 2; do
@@ -82,7 +84,7 @@ jobs:
               f"- Curated Current Affairs validated: {len(affairs)}",
               f"- Current Affairs source leads awaiting review: {len(watch.get('items', []))}",
               f"- Current Affairs feeds healthy: {watch.get('feedSuccess', 0)}/{watch.get('feedTotal', 0)}",
-              "- Private-sector automation: discovery links only; Bdjobs crawler disabled because its robots.txt disallows general crawlers.",
+              f"- Private-sector DhakaCareers collector: {store.get('privateJobStatus', {}).get('status', 'unknown')} ({store.get('privateJobStatus', {}).get('activeJobs', 0)} plausibly active listings). Bdjobs remains discovery-only; no robots/access-control bypass.",
               f"- Official Teletalk jobs source: {govt.get('status', 'unknown')} ({govt.get('activeJobs', 0)} active jobs)",
               f"- RSS feeds healthy: {status.get('feedSuccess', 0)}/{status.get('feedTotal', len(feeds))}",
               f"- New RSS stories: {status.get('newRssStories', 0)}",
@@ -108,6 +110,7 @@ jobs:
             python scripts/current_affairs_watch.py
             python scripts/validate_current_affairs.py
             python scripts/job_source_probe.py
+            python scripts/private_job_collector.py
             python scripts/live_collector.py
             python -m json.tool data/store.json > /dev/null
             python -m json.tool data/current_affairs_watch.json > /dev/null
@@ -131,6 +134,7 @@ jobs:
             python scripts/current_affairs_watch.py
             python scripts/validate_current_affairs.py
             python scripts/job_source_probe.py
+            python scripts/private_job_collector.py
             python scripts/live_collector.py
             python -m json.tool data/store.json > /dev/null
             python -m json.tool data/current_affairs_watch.json > /dev/null
