@@ -190,3 +190,13 @@ Reference documentation:
 **Jobbar / Jobbar Bhai** (https://jobbar.ai/ — confirm the live canonical URL before adding a production link) was reported by The Business Standard on 19 December 2026 as a new Dhaka University Mirai Lab job-search platform. The report says its job notices are gathered from BPSC, Teletalk, Bangladesh Bank, NTRCA, Bdjobs, LinkedIn and national newspapers; it sorts by deadline and highlights vacancies closing within 72 hours. It is a promising cross-source discovery tool, but it is not an official government source and no public API/feed or data-reuse licence was established in this review. Use it as a manual lead only and verify each vacancy against the original employer/official circular.
 
 Source: https://www.tbsnews.net/bangladesh/education/du-team-develops-ai-powered-jobbar-bhai-help-jobseekers-1637236
+
+
+### Jobbar live-source verification update
+
+The canonical platform URL is **https://jobbar.labmirai.org/jobs** (not the unverified jobbar.ai guess). On 19 December 2026, its public indexed pages showed 14,987 total notices and 7,678 marked open; a closing-soon filter showed 1,146 notices. These are the platform's own live counters, not independently verified vacancy totals for this project. The page states that listings come from government and private sources and warns applicants to check original circular PDFs because deadlines may change. This makes Jobbar the strongest additional manual discovery portal found in this review. No public API, feed, or reuse licence was found; do not bulk copy its listings into this project's database without permission.
+
+- Jobbar all jobs: https://jobbar.labmirai.org/jobs
+- Jobbar closing soon: https://jobbar.labmirai.org/jobs?status=closing
+- Platform homepage: https://jobbar.labmirai.org/
+- Independent launch coverage: https://www.tbsnews.net/bangladesh/education/du-team-develops-ai-powered-jobbar-bhai-help-jobseekers-1637236
