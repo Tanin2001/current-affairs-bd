@@ -38,6 +38,7 @@ FEEDS = [
     ("The Daily Star", "https://www.thedailystar.net/frontpage/rss.xml", "en"),
     ("Dhaka Tribune", "https://www.dhakatribune.com/feed/", "en"),
     ("Jago News 24", "https://www.jagonews24.com/rss/rss.xml", "bn"),
+    ("BBC News বাংলা", "https://feeds.bbci.co.uk/bengali/rss.xml", "bn"),
     # International sources
     ("BBC World", "https://feeds.bbci.co.uk/news/world/rss.xml", "en"),
     ("UN News", "https://news.un.org/feed/subscribe/en/news/all/rss.xml", "en"),
@@ -203,8 +204,18 @@ class ArticleParagraphs(HTMLParser):
             self.in_p = False
             self.current = []
 
+def _translated_payload(payload) -> str:
+    """Extract text from Google public translation response formats."""
+    if isinstance(payload, list) and payload and isinstance(payload[0], list):
+        return "".join(segment[0] for segment in payload[0] if segment and segment[0])
+    if isinstance(payload, dict):
+        sentences = payload.get("sentences", [])
+        return "".join(x.get("trans", "") for x in sentences if isinstance(x, dict)).strip()
+    return ""
+
+
 def translate_text(text: str, source_lang: str, target_lang: str) -> str:
-    """Use the public web-translation endpoint without an API key; failure is non-fatal."""
+    """Try public no-key Google endpoints; fail transparently when rate-limited."""
     text = (text or "").strip()
     if not text or source_lang == target_lang:
         return text
@@ -219,16 +230,28 @@ def translate_text(text: str, source_lang: str, target_lang: str) -> str:
         text = text[len(part):].lstrip()
     translated = []
     for part in chunks[:4]:
-        url = ("https://translate.googleapis.com/translate_a/single?client=gtx&sl="
-               + source_lang + "&tl=" + target_lang + "&dt=t&q=" + quote(part))
-        try:
-            payload = json.loads(fetch(url, timeout=12, retries=1).decode("utf-8"))
-            translated.append("".join(segment[0] for segment in payload[0] if segment and segment[0]))
-        except Exception as exc:
-            print(f"Translation {source_lang}->{target_lang} unavailable: {exc}", file=sys.stderr)
+        query = urlencode({"client": "gtx", "sl": source_lang, "tl": target_lang, "dt": "t", "q": part})
+        endpoints = [
+            "https://translate.googleapis.com/translate_a/single?" + query,
+            "https://translate.google.com/translate_a/single?" + query,
+            "https://clients5.google.com/translate_a/t?" + urlencode({"client": "dict-chrome-ex", "sl": source_lang, "tl": target_lang, "q": part}),
+        ]
+        result = ""
+        errors = []
+        for endpoint in endpoints:
+            try:
+                payload = json.loads(fetch(endpoint, timeout=10, retries=1).decode("utf-8"))
+                result = _translated_payload(payload)
+                if result:
+                    break
+                errors.append("empty translation response")
+            except Exception as exc:
+                errors.append(str(exc)[:120])
+        if not result:
+            print(f"Translation {source_lang}->{target_lang} unavailable: {"; ".join(errors)}", file=sys.stderr)
             return ""
+        translated.append(result)
     return " ".join(translated).strip()
-
 
 def translate_to_bangla(text: str) -> str:
     return translate_text(text, "en", "bn")
@@ -740,9 +763,9 @@ def main():
         if canonical in seen: continue
         cat=category(x["title"]+" "+x["description"],x["language"])
         if x["language"]=="bn":
-            en="Original Bangla headline: "+x["title"]
+            en=""
             bn=x["title"]
-            de="Original Bengali-source description: "+(x["description"] or x["title"])
+            de=""
             db=x["description"] or x["title"]
         else:
             en=x["title"]
@@ -750,7 +773,7 @@ def main():
             de=x["description"] or x["title"]
             db=""
         item={"src":x["source"],"url":x["url"],"en":en,"bn":bn,"d_en":de,"d_bn":db,
-              "feed":"rss","language":x["language"],"publishedAt":x["publishedAt"],"date":date_id,
+              "feed":"rss","language":x["language"],"sourceLanguage":x["language"],"publishedAt":x["publishedAt"],"date":date_id,
               "verified":False,"sourceVerification":"publisher-feed-lead","translationStatus":"pending"}
         if enriched_this_run < ENRICH_LIMIT_PER_RUN:
             enrich_rss_item(item)
