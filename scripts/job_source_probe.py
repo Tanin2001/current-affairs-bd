@@ -12,6 +12,7 @@ import re
 import urllib.error
 import urllib.request
 import urllib.robotparser
+from urllib.parse import urlsplit
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -87,6 +88,58 @@ def robots_allows_crawler(robots_text: str, target_url: str) -> bool:
     # check is sufficient for the project’s crawler product token.
     return "/" not in wildcard_disallows
 
+
+
+def robots_allows(lines: list[str], user_agent: str, url: str) -> bool:
+    """Conservatively evaluate all matching robots groups, including repeated '*' groups.
+
+    RFC 9309 combines groups for the same product token. urllib.robotparser can
+    ignore a later duplicate wildcard group, which could incorrectly report a
+    disallow-all policy as allowed. This small evaluator merges matching rules.
+    """
+    groups = []
+    agents = []
+    rules = []
+    for raw in lines:
+        line = raw.split("#", 1)[0].strip()
+        if not line or ":" not in line:
+            continue
+        key, value = (part.strip() for part in line.split(":", 1))
+        key = key.lower()
+        if key == "user-agent":
+            if rules:
+                groups.append((agents, rules))
+                agents, rules = [], []
+            agents.append(value.lower())
+        elif key in ("allow", "disallow") and agents:
+            rules.append((key == "allow", value))
+    if agents:
+        groups.append((agents, rules))
+
+    ua = user_agent.lower()
+    matching = []
+    for group_agents, group_rules in groups:
+        if any(token == "*" or token in ua for token in group_agents):
+            matching.extend(group_rules)
+
+    path = urlsplit(url).path or "/"
+    if urlsplit(url).query:
+        path += "?" + urlsplit(url).query
+    matches = []
+    for allow, pattern in matching:
+        if not pattern:
+            continue
+        anchored = pattern.endswith("$")
+        pattern = pattern[:-1] if anchored else pattern
+        regex = "^" + re.escape(pattern).replace(r"\\*", ".*")
+        if anchored:
+            regex += "$"
+        if re.search(regex, path):
+            matches.append((len(pattern.replace("*", "")), allow))
+    if not matches:
+        return True
+    longest = max(length for length, _ in matches)
+    return any(allow for length, allow in matches if length == longest)
 
 def probe(source: tuple[str, str, str]) -> dict:
     name, url, category = source
