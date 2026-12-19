@@ -51,7 +51,8 @@ class CollectorQualityTests(unittest.TestCase):
             "url": "https://example.com/story",
             "publishedAt": "2026-12-19T10:00:00Z",
         }
-        with patch.object(collector, "translate_to_bangla", return_value=""):
+        with patch.object(collector, "fetch", return_value=b"<html></html>"), \
+             patch.object(collector, "translate_to_bangla", return_value=""):
             changed = collector.enrich_rss_item(item)
         self.assertTrue(changed)
         self.assertEqual(item["en"], "A new policy was announced")
