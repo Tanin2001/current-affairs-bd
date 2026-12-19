@@ -79,6 +79,15 @@ Valid category keys: `bd`, `pol`, `eco`, `intl`, `sci`, `sport`, `env`, `days`, 
 ## Source quality
 Prefer primary/official sources, BSS, UNB, Dhaka Tribune, The Daily Star, bdnews24, Reuters, AP, and official institutions. Do not invent URLs, quotes, statistics, dates, or officeholder names. Clearly label forecasts, proposals and allegations. Include both event date and publication date in the explanation when they differ.
 
+## ChatGPT integration and verification boundary
+
+- This repository does not call the ChatGPT model from GitHub Actions or from the public website. A real unattended model call requires an authorised model endpoint and credentials; do not claim that a scheduled RSS run is a ChatGPT/AI run.
+- Under the project's no-paid-API/no-token rule, ChatGPT is used as a human-in-the-loop research and editing assistant through the connected GitHub workflow. It can research current sources, prepare bilingual explanations and MCQs, validate the existing schema, and commit reviewed changes when the repository connection permits.
+- The scheduled collector is a deterministic source collector, not an AI fact-checker. RSS items are publisher-feed leads. Their source URL and publication date are retained, but `verified=false` until the original report or official document is checked. A translation is not evidence that the underlying claim is true.
+- English and Bangla source stories are translated in both directions when the public no-key translation endpoint is available. If translation fails, preserve the original-language text and label the record as source-language-only; never fill missing language fields with invented text.
+- Duplicate detection normalises URL host/path and removes common tracking parameters before comparing feed entries and today's existing items. It does not merge different articles merely because their headlines look similar.
+- On source or translation failure, keep the original source text, mark the source/feed status, and retry on a later scheduled run. Never interpret an unavailable feed as proof that no news or vacancies exist.
+
 ## Important architecture
 This is a static GitHub Pages website. News content is read from `data/store.json`. The browser's Admin backup/import stores imported records only on that device; the shared copy changes only when an assistant commits the JSON file to GitHub. The website has no background AI, paid API, or secret runtime dependency.
 
