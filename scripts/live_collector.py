@@ -26,6 +26,7 @@ NOW = dt.datetime.now(TZ)
 TODAY = NOW.date()
 MONTH_ID = TODAY.strftime("%Y-%m")
 YEAR_ID = TODAY.strftime("%Y")
+ENRICH_LIMIT_PER_RUN = 8  # Bound optional article fetches/translations inside the 15-minute job.
 
 FEEDS = [
     # Bangladesh sources: prefer publisher RSS endpoints with recent third-party
@@ -221,7 +222,7 @@ def translate_text(text: str, source_lang: str, target_lang: str) -> str:
         url = ("https://translate.googleapis.com/translate_a/single?client=gtx&sl="
                + source_lang + "&tl=" + target_lang + "&dt=t&q=" + quote(part))
         try:
-            payload = json.loads(fetch(url, timeout=18, retries=2).decode("utf-8"))
+            payload = json.loads(fetch(url, timeout=12, retries=1).decode("utf-8"))
             translated.append("".join(segment[0] for segment in payload[0] if segment and segment[0]))
         except Exception as exc:
             print(f"Translation {source_lang}->{target_lang} unavailable: {exc}", file=sys.stderr)
@@ -273,7 +274,7 @@ def enrich_rss_item(item: dict) -> bool:
     body = ""
     if needs_source_extract:
         try:
-            raw = fetch(item.get("url", ""), timeout=18, retries=2).decode("utf-8", "replace")
+            raw = fetch(item.get("url", ""), timeout=12, retries=1).decode("utf-8", "replace")
             parser = ArticleParagraphs()
             parser.feed(raw)
             body = " ".join(parser.parts[:12])[:6500]
@@ -733,6 +734,7 @@ def main():
     ed=ensure_edition(store,date_id)
     seen={canonical_url(it.get("url", "")) for section in ed.get("sections",[]) for it in section.get("items",[])}
     added=[]
+    enriched_this_run = 0
     for x in found:
         canonical = canonical_url(x["url"])
         if canonical in seen: continue
@@ -749,8 +751,10 @@ def main():
             db=""
         item={"src":x["source"],"url":x["url"],"en":en,"bn":bn,"d_en":de,"d_bn":db,
               "feed":"rss","language":x["language"],"publishedAt":x["publishedAt"],"date":date_id,
-              "verified":False,"sourceVerification":"publisher-feed-lead"}
-        enrich_rss_item(item)
+              "verified":False,"sourceVerification":"publisher-feed-lead","translationStatus":"pending"}
+        if enriched_this_run < ENRICH_LIMIT_PER_RUN:
+            enrich_rss_item(item)
+            enriched_this_run += 1
         ensure_section(ed,cat)["items"].append(item)
         added.append({"cat":cat,"title_en":item.get("en", en),"title_bn":item.get("bn", bn),"sum_bn":item.get("d_bn", db),"src":x["source"],"url":x["url"],"date":date_id,"publishedAt":x["publishedAt"],"feed":"rss"})
         seen.add(canonical)
@@ -760,9 +764,14 @@ def main():
     enriched_existing = 0
     for section in ed.get("sections", []):
         for existing_item in section.get("items", []):
-            if existing_item.get("feed") == "rss" and existing_item.get("language") == "en":
+            if existing_item.get("feed") == "rss" and existing_item.get("language") in ("bn", "en"):
+                if enriched_this_run >= ENRICH_LIMIT_PER_RUN:
+                    break
                 if enrich_rss_item(existing_item):
                     enriched_existing += 1
+                enriched_this_run += 1
+        if enriched_this_run >= ENRICH_LIMIT_PER_RUN:
+            break
 
     # Only touch news timestamps and archive roll-ups when new stories arrived.
     if added:
