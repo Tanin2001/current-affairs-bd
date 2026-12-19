@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-19T19:49:31+06:00",
+  "checkedAt": "2026-12-19T20:04:49+06:00",
   "status": "warning",
-  "feedSuccess": 7,
-  "feedTotal": 9,
-  "newItems": 3,
+  "feedSuccess": 8,
+  "feedTotal": 10,
+  "newItems": 5,
   "translatedTitles": 0,
   "feeds": [
     {
@@ -16,7 +16,7 @@
     {
       "source": "Prothom Alo",
       "status": "ok",
-      "items": 5
+      "items": 3
     },
     {
       "source": "bdnews24",
@@ -42,7 +42,12 @@
     {
       "source": "Jago News 24",
       "status": "ok",
-      "items": 3
+      "items": 5
+    },
+    {
+      "source": "BBC News বাংলা",
+      "status": "ok",
+      "items": 1
     },
     {
       "source": "BBC World",
@@ -52,7 +57,7 @@
     {
       "source": "UN News",
       "status": "ok",
-      "items": 2
+      "items": 0
     }
   ],
   "items": [
@@ -486,6 +491,32 @@
       "recordType": "publisher-headline"
     },
     {
+      "id": "watch-46d03ad703475ac7",
+      "category": "bd",
+      "date": "2026-12-19",
+      "title": "অভিশপ্ত হাসিনার ডাকে সাড়া দিয়ে গজব ডেকে আনবেন না: রাশেদ খাঁন",
+      "title_bn": "",
+      "summary": "ক্ষমতাচ্যুত প্রধানমন্ত্রী শেখ হাসিনার ডাকে সাড়া দিয়ে গজব না ডেকে আনতে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতাকর্মীদের প্রতি আহ্বান জানিয়েছেন প্রধানমন্ত্রীর...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/politics/news/1191833",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-f05e0da3be468f84",
+      "category": "bd",
+      "date": "2026-12-19",
+      "title": "সাংবিধানিক প্রতিষ্ঠানের মর্যাদা ফিরিয়ে আনতে কাজ করছে সরকার",
+      "title_bn": "",
+      "summary": "রাষ্ট্রের সব সাংবিধানিক প্রতিষ্ঠানের মর্যাদা ফিরিয়ে আনতে সরকার কাজ করছে বলে জানিয়েছেন প্রধানমন্ত্রী তারেক রহমান। তিনি বলেছেন, রাষ্ট্রের তিন বিভাগের মধ্যে সহাবস্থান...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/national/news/1191832",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
       "id": "watch-e1ea131ed5e09871",
       "category": "bd",
       "date": "2026-12-19",
@@ -720,6 +751,19 @@
       "recordType": "publisher-headline"
     },
     {
+      "id": "watch-df8832609139987d",
+      "category": "bd",
+      "date": "2026-12-19",
+      "title": "আগামী এক বছরে ধাপে ধাপে লেবানন ছাড়বে জাতিসংঘের শান্তিরক্ষীরা",
+      "title_bn": "",
+      "summary": "সাম্প্রতিক মাসগুলোতে লেবানন ও ইসরায়েলের সেনাবাহিনীর মধ্যে সংঘাত এড়াতে সমন্বয় প্রক্রিয়ার অংশ হিসেবে কাজ করেছে শান্তিরক্ষীরা। পাশাপাশি দখলকৃত এলাকায় এখনো জনবসতি রয়েছে - এমন কয়েকটি মূলত খ্রিষ্টান অধ্যুষিত গ্রামে মানবিক সহায়তা পৌঁছে দিতে ত্রাণবাহী বহরকে নিরাপত্তা দিয়েছে তারা।",
+      "source": "BBC News বাংলা",
+      "url": "https://www.bbc.com/bengali/articles/cke898282jp1o?at_medium=RSS&at_campaign=rss",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
       "id": "watch-d1188c4fcc127c12",
       "category": "intl",
       "date": "2026-12-18",
@@ -793,45 +837,6 @@
       "summary": "The prime minister says the skills and experience gained through Rover Scouting will help young people become responsible citizens and contribute to disaster response, humanitarian service and social development.",
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/bangladesh/rover-scouts-play-vital-role-building-future-bangladesh-pm-1636741",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-430dad7ab092d5d7",
-      "category": "intl",
-      "date": "2026-12-18",
-      "title": "PM sends wedding gifts to daughter of slain BNP activist",
-      "title_bn": "নিহত বিএনপি কর্মীর মেয়ের বিয়েতে উপহার পাঠালেন প্রধানমন্ত্রী",
-      "summary": "The delegation handed over the gifts on behalf of the Prime Minister and conveyed his greetings and best wishes to the newlyweds.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/bangladesh/pm-sends-wedding-gifts-daughter-slain-bnp-activist-1636691",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-632ee1e859d2150d",
-      "category": "intl",
-      "date": "2026-12-18",
-      "title": "G20 and COP: Summits without substance",
-      "title_bn": "G20 এবং COP: পদার্থ ছাড়াই শীর্ষ সম্মেলন",
-      "summary": "As the G20, climate negotiations and other global forums struggle to reach consensus, powerful countries are increasingly turning to bilateral bargains and selective coalitions to advance their interests. While these arrangements may deliver quicker results, they risk weakening the common rules and collective commitments needed to address global challenges",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/features/big-picture/g20-cop-summits-without-substance-1636631",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-16298f689abaa723",
-      "category": "intl",
-      "date": "2026-12-18",
-      "title": "President urges action to curb middlemen in overseas recruitment",
-      "title_bn": "রাষ্ট্রপতি বিদেশী নিয়োগে মধ্যস্থতাকারীদের রোধে পদক্ষেপের আহ্বান জানিয়েছেন",
-      "summary": "He expresses dissatisfaction with services for expatriates at overseas missions.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/bangladesh/migration/president-urges-action-curb-middlemen-overseas-recruitment-1636621",
       "language": "en",
       "verified": false,
       "recordType": "publisher-headline"

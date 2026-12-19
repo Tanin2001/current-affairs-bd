@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-19T13:49:50Z",
+  "checkedAt": "2026-12-19T14:05:08Z",
   "purpose": "availability-only; not proof of a current vacancy",
   "sources": [
     {
@@ -89,7 +89,7 @@
       "url": "https://ntrca.gov.bd",
       "category": "official-education",
       "status": "error",
-      "message": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
+      "message": "<urlopen error timed out>"
     },
     {
       "name": "BJSC",
@@ -99,7 +99,7 @@
       "httpStatus": 200,
       "finalUrl": "https://bjsc.gov.bd",
       "contentType": "text/html",
-      "bytesRead": 46491,
+      "bytesRead": 43717,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
