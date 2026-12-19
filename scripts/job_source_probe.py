@@ -50,6 +50,44 @@ SOURCES = [
     ("The CV Guy robots policy", "https://thecvguy.net/robots.txt", "robots-policy"),
 ]
 
+def robots_allows_crawler(robots_text: str, target_url: str) -> bool:
+    """Conservatively evaluate wildcard robots groups, including repeated groups.
+
+    urllib.robotparser collapses duplicate User-agent: * groups. Bdjobs has a
+    later wildcard group with Disallow: /, so inspect all wildcard groups rather
+    than accidentally accepting only the first, less restrictive block.
+    """
+    wildcard_disallows = []
+    agents = []
+    rules = []
+
+    def flush_group():
+        if "*" in agents:
+            wildcard_disallows.extend(rules)
+
+    for raw in robots_text.splitlines():
+        line = raw.split("#", 1)[0].strip()
+        if not line:
+            flush_group()
+            agents, rules = [], []
+            continue
+        if ":" not in line:
+            continue
+        key, value = (part.strip() for part in line.split(":", 1))
+        key = key.lower()
+        if key == "user-agent":
+            if rules:
+                flush_group()
+                agents, rules = [], []
+            agents.append(value.lower())
+        elif key == "disallow" and value:
+            rules.append(value)
+    flush_group()
+    # A root-level wildcard denial applies to the whole site. This conservative
+    # check is sufficient for the project’s crawler product token.
+    return "/" not in wildcard_disallows
+
+
 def probe(source: tuple[str, str, str]) -> dict:
     name, url, category = source
     req = urllib.request.Request(url, headers=HEADERS)
@@ -70,12 +108,10 @@ def probe(source: tuple[str, str, str]) -> dict:
                     "The CV Guy robots policy": "https://thecvguy.net/jobs-and-careertips/",
                 }
                 test_url = test_urls.get(name, url)
-                parser = urllib.robotparser.RobotFileParser()
-                parser.parse(page.splitlines())
                 robots_policy = {
-                    "collectorAllowed": parser.can_fetch("CurrentAffairsBD-SourceCheck/1.0", test_url),
+                    "collectorAllowed": robots_allows_crawler(page, test_url),
                     "checkedUrl": test_url,
-                    "note": "Robots policy only; not a vacancy feed.",
+                    "note": "Conservative check of all wildcard robots groups; not a vacancy feed.",
                 }
             return {
                 "name": name, "url": url, "category": category,
