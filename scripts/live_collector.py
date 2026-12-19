@@ -771,6 +771,14 @@ def migrate_legacy_language_placeholders(store: dict) -> int:
                 topic["sourceLanguage"] = "bn"
                 topic["translationStatus"] = "source-language-only"
                 changed += 1
+            if not topic.get("title_en") and topic.get("title_bn"):
+                topic["sourceLanguage"] = "bn"
+                topic["translationStatus"] = "source-language-only"
+                changed += 1
+            elif topic.get("title_en") and not topic.get("title_bn"):
+                topic["sourceLanguage"] = "en"
+                topic["translationStatus"] = "source-language-only"
+                changed += 1
     return changed
 
 
@@ -955,6 +963,8 @@ def main():
                     "cat": section.get("cat", ""),
                     "title_en": item.get("en", ""),
                     "title_bn": item.get("bn", ""),
+                    "sourceLanguage": item.get("sourceLanguage") or item.get("language", ""),
+                    "translationStatus": item.get("translationStatus", "source-language-only"),
                     "sum_bn": item.get("d_bn", ""),
                     "src": item.get("src", ""),
                     "url": item.get("url", ""),
