@@ -756,6 +756,8 @@ def backfill_recent_titles(store: dict, limit: int = 2) -> int:
                     return attempts
                 if item.get("feed") != "rss":
                     continue
+                if item.get("translationAttemptedAt") == TODAY.isoformat():
+                    continue
                 lang = item.get("sourceLanguage") or item.get("language")
                 if lang == "en" and item.get("en") and not item.get("bn"):
                     target = "bn"
@@ -766,6 +768,7 @@ def backfill_recent_titles(store: dict, limit: int = 2) -> int:
                 else:
                     continue
                 attempts += 1
+                item["translationAttemptedAt"] = TODAY.isoformat()
                 if translated:
                     item[target] = translated
                     item["translationStatus"] = "title-translated"
