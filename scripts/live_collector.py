@@ -6,6 +6,7 @@ and explicitly labelled; this script does not pretend to translate or verify art
 """
 from __future__ import annotations
 import datetime as dt
+import concurrent.futures
 import json
 import re
 import sys
@@ -298,6 +299,69 @@ def parse_date(v: str):
     try: return dt.datetime.strptime(v.strip(), "%d-%b-%Y").date().isoformat()
     except Exception: return ""
 
+
+class AnchorLinks(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.links = []
+        self.href = None
+        self.text = []
+
+    def handle_starttag(self, tag, attrs):
+        if tag.lower() == "a":
+            self.href = dict(attrs).get("href", "")
+            self.text = []
+
+    def handle_data(self, data):
+        if self.href is not None:
+            self.text.append(data)
+
+    def handle_endtag(self, tag):
+        if tag.lower() == "a" and self.href is not None:
+            self.links.append((self.href, clean(" ".join(self.text))))
+            self.href = None
+            self.text = []
+
+
+def find_official_circular(app_url: str) -> str:
+    """Find a public advertisement/circular link on an official Teletalk portal."""
+    try:
+        html = fetch(app_url, timeout=8, retries=1).decode("utf-8", "replace")
+        parser = AnchorLinks()
+        parser.feed(html)
+        app_host = (urlparse(app_url).hostname or "").lower()
+        candidates = []
+        for href, label in parser.links:
+            absolute = urljoin(app_url, href)
+            parsed = urlparse(absolute)
+            host = (parsed.hostname or "").lower()
+            if parsed.scheme not in ("http", "https") or not host:
+                continue
+            if host != app_host and not host.endswith(".teletalk.com.bd") and host != "teletalk.com.bd":
+                continue
+            path = parsed.path.lower()
+            text = label.lower()
+            is_pdf = path.endswith(".pdf") or ".pdf?" in absolute.lower()
+            is_advertisement = any(word in text for word in ("advertisement", "circular", "নিয়োগ", "বিজ্ঞপ্তি"))
+            if is_pdf or is_advertisement:
+                candidates.append((0 if is_pdf else 1, absolute))
+        return sorted(candidates)[0][1] if candidates else ""
+    except Exception:
+        return ""
+
+
+def enrich_official_circular_links(items: list[dict]) -> int:
+    """Attach direct official advertisement links without blocking the whole feed."""
+    with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
+        links = list(pool.map(find_official_circular, [item["link"] for item in items]))
+    found = 0
+    for item, circular_url in zip(items, links):
+        if circular_url:
+            item["circularUrl"] = circular_url
+            found += 1
+    return found
+
+
 def collect_jobs():
     global TELETALK_STATUS
     try:
@@ -341,9 +405,18 @@ def collect_jobs():
                 "status":"open",
                 "source":"Teletalk official live jobs list"
             })
+        # Enrich active application pages with their official advertisement PDF
+        # when one is publicly linked. Failures are isolated per portal.
+        circular_links = enrich_official_circular_links(items)
         # Some table variants include a logo cell before organization name; prefer a longer readable name.
         if items:
-            TELETALK_STATUS = {"source": "Teletalk official live jobs list", "status": "ok", "activeJobs": len(items)}
+            TELETALK_STATUS = {
+                "source": "Teletalk official live jobs list",
+                "status": "ok",
+                "activeJobs": len(items),
+                "circularLinks": circular_links,
+            }
+            print(f"Teletalk: {len(items)} active jobs; {circular_links} official circular links found.")
             return items
         TELETALK_STATUS = {"source": "Teletalk official live jobs list", "status": "warning", "activeJobs": 0, "message": "Page loaded, but no active job rows were parsed; the previous list was kept."}
         print("Teletalk page parsed but no live rows were recognized; keeping existing jobs.", file=sys.stderr)
