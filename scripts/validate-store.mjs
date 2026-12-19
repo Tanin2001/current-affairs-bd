@@ -21,7 +21,7 @@ function edition(e,kind,i){
  for(const [si,s] of e.sections.entries()){
   assert.ok(cats.has(s.cat),label+" invalid category "+s.cat);
   assert.ok(s.title_en&&s.title_bn&&Array.isArray(s.items),label+" invalid section "+si);
-  for(const [ii,it] of s.items.entries()){assert.ok((it.en||it.bn)&&it.src&&((it.en&&it.bn)||it.translationStatus==="source-language-only"),label+" invalid item "+si+"/"+ii);url(it.url,label+" item URL");}
+  for(const [ii,it] of s.items.entries()){const hasSourceText=Boolean(it.en||it.bn);const validTranslation=Boolean(it.en&&it.bn)||it.translationStatus==="source-language-only"||(it.translationStatus==="pending"&&((it.language==="bn"&&it.bn)||(it.language==="en"&&it.en)));assert.ok(hasSourceText&&it.src&&validTranslation,label+" invalid item "+si+"/"+ii);url(it.url,label+" item URL");}
  }
  e.mcqs.forEach((q,qi)=>mcq(q,label+" MCQ "+qi));
 }
