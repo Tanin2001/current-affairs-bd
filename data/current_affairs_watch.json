@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-19T09:39:18+06:00",
+  "checkedAt": "2026-12-19T09:50:03+06:00",
   "status": "warning",
   "feedSuccess": 6,
   "feedTotal": 8,
-  "newItems": 8,
+  "newItems": 6,
   "translatedTitles": 0,
   "feeds": [
     {
@@ -21,7 +21,7 @@
     {
       "source": "The Business Standard",
       "status": "ok",
-      "items": 2
+      "items": 3
     },
     {
       "source": "Prothom Alo",
@@ -31,7 +31,7 @@
     {
       "source": "Jago News 24",
       "status": "ok",
-      "items": 3
+      "items": 4
     },
     {
       "source": "New Age",
@@ -47,10 +47,23 @@
     {
       "source": "UN News",
       "status": "ok",
-      "items": 0
+      "items": 4
     }
   ],
   "items": [
+    {
+      "id": "watch-e551a39e9d04a967",
+      "category": "bd",
+      "date": "2026-12-19",
+      "title": "Bangladesh, Haiti sign agreement to facilitate deployment of Gang Suppression Force",
+      "title_bn": "",
+      "summary": "Reaffirming Bangladesh’s respect for Haiti’s sovereignty, independence, territorial integrity and national unity, she stressed that the initiative should also help create an enabling environment for humanitarian assistance, institutional capacity-building and a Haitian-led path towards lasting peace.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/foreign-policy/bangladesh-haiti-sign-agreement-facilitate-deployment-gang-suppression-force-1636946",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
     {
       "id": "watch-a258d34e4c46fbc5",
       "category": "intl",
@@ -104,6 +117,19 @@
       "recordType": "publisher-headline"
     },
     {
+      "id": "watch-c766c96653d55bbe",
+      "category": "bd",
+      "date": "2026-12-19",
+      "title": "১২ দেশের ৪৭ ব্যক্তি-প্রতিষ্ঠানকে কালো তালিকাভুক্ত করল যুক্তরাষ্ট্র",
+      "title_bn": "",
+      "summary": "জাতীয় নিরাপত্তা ও পররাষ্ট্রনীতিসংক্রান্ত উদ্বেগে ১২ দেশের ৪৭ ব্যক্তি ও প্রতিষ্ঠানকে রপ্তানি নিষেধাজ্ঞার কালো তালিকায় যুক্ত করেছে যুক্তরাষ্ট্র....",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/international/news/1191600",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
       "id": "watch-2b1da2a7bdb02173",
       "category": "bd",
       "date": "2026-12-19",
@@ -139,6 +165,19 @@
       "source": "Jago News 24",
       "url": "https://www.jagonews24.com/national/news/1191588",
       "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-d1188c4fcc127c12",
+      "category": "intl",
+      "date": "2026-12-18",
+      "title": "Guterres urges continued UN reform as he presents final UN80 progress report",
+      "title_bn": "",
+      "summary": "As he prepares to leave office, Secretary-General António Guterres urged Member States on Friday to sustain efforts to make the United Nations more effective, warning that the Organization cannot afford to let successive crises dictate its future.",
+      "source": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169031",
+      "language": "en",
       "verified": false,
       "recordType": "publisher-headline"
     },
@@ -788,45 +827,6 @@
       "summary": "Dhaka records the highest per capita bank credit at Tk7.35 lakh, against just Tk14,000 in Rajshahi, highlighting sharp regional disparities in access to financing.",
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/economy/capita-bank-credit-tk104-lakh-nationally-bb-governor-1635976",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-8d8eb13f634a22b0",
-      "category": "intl",
-      "date": "2026-12-17",
-      "title": "Philippines&#039; Sara Duterte convicted by Senate, barred from holding public office for life",
-      "title_bn": "",
-      "summary": "The vice-president was found guilty of amassing unexplained wealth after a months-long impeachment trial, dealing a major blow to her political ambitions ahead of the 2028 presidential election.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/world/philippines-sara-duterte-convicted-senate-barred-holding-public-office-life-1635911",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-3abe85ce64bbf067",
-      "category": "intl",
-      "date": "2026-12-17",
-      "title": "Saudi Arabia intercepts two Houthi ballistic missiles; tanker hit in Strait of Hormuz",
-      "title_bn": "",
-      "summary": "The incident marks the latest security concern in the strategically important waterway between Iran and Oman.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/worldbiz/middle-east/saudi-arabia-intercepts-two-houthi-ballistic-missiles-tanker-hit-strait-hormuz",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-0107a324f7488899",
-      "category": "bd",
-      "date": "2026-12-17",
-      "title": "ADB, Bangladesh sign $795m loan deal to improve education, agriculture, water, rail services",
-      "title_bn": "",
-      "summary": "Md Shahriar Kader Siddiky, secretary of the Economic Relations Division (ERD), and Qingfeng Zhang, ADB country director for Bangladesh, signed the agreements on behalf of the government and ADB, respectively, at the ERD office in Dhaka.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/economy/adb-bangladesh-sign-795m-loans-improve-education-agriculture-water-and-rail-services-1635836",
       "language": "en",
       "verified": false,
       "recordType": "publisher-headline"

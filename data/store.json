@@ -1,30 +1,30 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T03:40:57Z",
+  "updatedAt": "2026-12-19T03:51:20Z",
   "note": "Historical archives use up to 30 linked newspaper clippings per month from the Bangladesh Parliament Library e-Clipping service for 2025 and 2026; these are selected linked headlines, not full-text newspaper reproductions. Curated exam-focused Current Affairs are maintained separately in data/current_affairs.json, with Bangladesh and International categories and related MCQs in Quiz Center. The live RSS/Teletalk collector runs on an approximate 15-minute GitHub Actions schedule.",
   "editions": [
     {
       "date": "2026-12-19",
       "source": "live-feed",
-      "updatedAt": "2026-12-19T03:39:22Z",
+      "updatedAt": "2026-12-19T03:50:06Z",
       "title_en": "Daily Current Affairs — 2026-12-19",
       "title_bn": "দৈনিক কারেন্ট অ্যাফেয়ার্স — 2026-12-19",
       "top": [
         {
-          "en": "Original Bangla headline: নদীতে গতির ঝড় তুলতে পাবনায় তৈরি হচ্ছে ৮৫ হাতের নৌকা",
-          "bn": "নদীতে গতির ঝড় তুলতে পাবনায় তৈরি হচ্ছে ৮৫ হাতের নৌকা"
+          "en": "Original Bangla headline: যুবশক্তির নেতার বাড়িতে দুর্বৃত্তের আগুন, প্রাণে বাঁচলেন মা-বোন",
+          "bn": "যুবশক্তির নেতার বাড়িতে দুর্বৃত্তের আগুন, প্রাণে বাঁচলেন মা-বোন"
         },
         {
-          "en": "Original Bangla headline: বরফকল: হিমাগার থেকে বের হয় ধর্ষণের শিকার যত দেহ—জীবিত বা মৃত!",
-          "bn": "বরফকল: হিমাগার থেকে বের হয় ধর্ষণের শিকার যত দেহ—জীবিত বা মৃত!"
+          "en": "Original Bangla headline: সোনার দাম কমলো",
+          "bn": "সোনার দাম কমলো"
         },
         {
-          "en": "Original Bangla headline: সুপ্তিকাল",
-          "bn": "সুপ্তিকাল"
+          "en": "Original Bangla headline: ১২ দেশের ৪৭ ব্যক্তি-প্রতিষ্ঠানকে কালো তালিকাভুক্ত করল যুক্তরাষ্ট্র",
+          "bn": "১২ দেশের ৪৭ ব্যক্তি-প্রতিষ্ঠানকে কালো তালিকাভুক্ত করল যুক্তরাষ্ট্র"
         },
         {
-          "en": "Original Bangla headline: ২ দিনের ব্যবধানে সৌদির বিদ্যুৎ অবকাঠামোয় ফের হামলা",
-          "bn": "২ দিনের ব্যবধানে সৌদির বিদ্যুৎ অবকাঠামোয় ফের হামলা"
+          "en": "Original Bangla headline: যুক্তরাষ্ট্র-ইরান যুদ্ধের পর হরমুজ প্রণালিতে প্রায় ২০০ জাহাজে হামলা",
+          "bn": "যুক্তরাষ্ট্র-ইরান যুদ্ধের পর হরমুজ প্রণালিতে প্রায় ২০০ জাহাজে হামলা"
         }
       ],
       "sections": [
@@ -2247,6 +2247,66 @@
               "language": "bn",
               "publishedAt": "2026-12-19T01:00:00Z",
               "date": "2026-12-19"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191602",
+              "en": "Original Bangla headline: যুবশক্তির নেতার বাড়িতে দুর্বৃত্তের আগুন, প্রাণে বাঁচলেন মা-বোন",
+              "bn": "যুবশক্তির নেতার বাড়িতে দুর্বৃত্তের আগুন, প্রাণে বাঁচলেন মা-বোন",
+              "d_en": "Original Bengali-source description: ভোলার বিচ্ছিন্ন উপজেলা মনপুরায় জাতীয় যুবশক্তির নেতার বাড়িতে আগুন দিয়েছে দুর্বৃত্তরা। আগুনে বসতঘর পুড়িয়ে দেওয়ার অভিযোগ করা হয়েছে...",
+              "d_bn": "ভোলার বিচ্ছিন্ন উপজেলা মনপুরায় জাতীয় যুবশক্তির নেতার বাড়িতে আগুন দিয়েছে দুর্বৃত্তরা। আগুনে বসতঘর পুড়িয়ে দেওয়ার অভিযোগ করা হয়েছে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T03:49:20Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/economy/news/1191601",
+              "en": "Original Bangla headline: সোনার দাম কমলো",
+              "bn": "সোনার দাম কমলো",
+              "d_en": "Original Bengali-source description: ভ্যাটসহ ভালো মানের এক ভরি সোনার গহনার দাম নির্ধারণ করা হয়েছে ২ লাখ ৩ হাজার ৬৫৩ টাকা...",
+              "d_bn": "ভ্যাটসহ ভালো মানের এক ভরি সোনার গহনার দাম নির্ধারণ করা হয়েছে ২ লাখ ৩ হাজার ৬৫৩ টাকা...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T03:44:52Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/international/news/1191600",
+              "en": "Original Bangla headline: ১২ দেশের ৪৭ ব্যক্তি-প্রতিষ্ঠানকে কালো তালিকাভুক্ত করল যুক্তরাষ্ট্র",
+              "bn": "১২ দেশের ৪৭ ব্যক্তি-প্রতিষ্ঠানকে কালো তালিকাভুক্ত করল যুক্তরাষ্ট্র",
+              "d_en": "Original Bengali-source description: জাতীয় নিরাপত্তা ও পররাষ্ট্রনীতিসংক্রান্ত উদ্বেগে ১২ দেশের ৪৭ ব্যক্তি ও প্রতিষ্ঠানকে রপ্তানি নিষেধাজ্ঞার কালো তালিকায় যুক্ত করেছে যুক্তরাষ্ট্র....",
+              "d_bn": "জাতীয় নিরাপত্তা ও পররাষ্ট্রনীতিসংক্রান্ত উদ্বেগে ১২ দেশের ৪৭ ব্যক্তি ও প্রতিষ্ঠানকে রপ্তানি নিষেধাজ্ঞার কালো তালিকায় যুক্ত করেছে যুক্তরাষ্ট্র....",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T03:42:41Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/international/news/1191599",
+              "en": "Original Bangla headline: যুক্তরাষ্ট্র-ইরান যুদ্ধের পর হরমুজ প্রণালিতে প্রায় ২০০ জাহাজে হামলা",
+              "bn": "যুক্তরাষ্ট্র-ইরান যুদ্ধের পর হরমুজ প্রণালিতে প্রায় ২০০ জাহাজে হামলা",
+              "d_en": "Original Bengali-source description: ইরানের বিরুদ্ধে যুক্তরাষ্ট্র এবং ইসরায়েল যুদ্ধ শুরুর পর থেকে হরমুজ প্রণালিতে অন্তত ২০০ জাহাজে হামলা চালানো হয়েছে। বার্তা সংস্থা এএফপির সংগৃহীত তথ্য অনুযায়ী, ইরানের বিরুদ্ধে যুক্তরাষ্ট্র...",
+              "d_bn": "ইরানের বিরুদ্ধে যুক্তরাষ্ট্র এবং ইসরায়েল যুদ্ধ শুরুর পর থেকে হরমুজ প্রণালিতে অন্তত ২০০ জাহাজে হামলা চালানো হয়েছে। বার্তা সংস্থা এএফপির সংগৃহীত তথ্য অনুযায়ী, ইরানের বিরুদ্ধে যুক্তরাষ্ট্র...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T03:40:41Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/world/middle-east/3wivwvfpvq",
+              "en": "Original Bangla headline: গাজা থেকে ইসরায়েলি সেনাদের সরানো হবে না, তারা দীর্ঘদিন থাকবে: আইজেনকট",
+              "bn": "গাজা থেকে ইসরায়েলি সেনাদের সরানো হবে না, তারা দীর্ঘদিন থাকবে: আইজেনকট",
+              "d_en": "Original Bengali-source description: আইজেনকটের এ বক্তব্য থেকে একটি বিষয় স্পষ্ট, ইসরায়েলে সরকার পরিবর্তন হলেও গাজায় দীর্ঘদিনের যুদ্ধ ও সামরিক অভিযান বন্ধ হওয়ার সম্ভাবনা নেই।",
+              "d_bn": "আইজেনকটের এ বক্তব্য থেকে একটি বিষয় স্পষ্ট, ইসরায়েলে সরকার পরিবর্তন হলেও গাজায় দীর্ঘদিনের যুদ্ধ ও সামরিক অভিযান বন্ধ হওয়ার সম্ভাবনা নেই।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T03:34:44Z",
+              "date": "2026-12-19"
             }
           ]
         },
@@ -2858,6 +2918,24 @@
               "language": "bn",
               "publishedAt": "2026-12-19T02:30:40Z",
               "date": "2026-12-19"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/foreign-policy/bangladesh-haiti-sign-agreement-facilitate-deployment-gang-suppression-force-1636946",
+              "en": "Bangladesh, Haiti sign agreement to facilitate deployment of Gang Suppression Force",
+              "bn": "",
+              "d_en": "Bangladesh and Haiti have signed a Status of Forces Agreement establishing a legal framework to facilitate the deployment and operations of the Gang Suppression Force (GSF) in Haiti, reaffirming their shared commitment to supporting security and stability in the Caribbean nation. The agreement was signed in New York by Ambassador Shanchita Haque, Chargé d'Affaires of the Permanent Mission of Bangladesh to the United Nations, and Ambassador Pierre Ericq Pierre, Haiti's Permanent Representative to the UN, according to a press release issued by the Permanent Mission of Bangladesh to the UN today (19 December). Speaking at the signing ceremony, Ambassador Haque described the agreement as a timely and important milestone in international efforts to address Haiti's security challenges. She said the agreement would facilitate the urgent deployment of the GSF to support the Haitian National Police (HNP) and the Armed Forces of Haiti (FAd'H) in restoring security and stability. Reaffirming Bangladesh's respect for Haiti's sovereignty, independence, territorial integrity and national unity, she stressed that the initiative should also help create an enabling environment for humanitarian assistance, institutional capacity-building and a Haitian-led path towards lasting peace. Haiti's permanent representative expressed deep appreciation to the Government of Bangladesh for its contribution to the GSF. He also reiterated Haiti's commitment to close cooperation and coordination with the relevant Bangladeshi authorities to ensure the effective implementation of the agreement. The agreement defines the legal status, privileges and immunities of GSF personnel, as well as the terms and conditions governing their operations in Haiti. It will facilitate the participation of more than 1,500 personnel from the Bangladesh Armed Forces and Police in GSF operations in Haiti. In 2025, the UN Security Council, through Resolution 2793, authorised the establishment of the GSF and called on member states to contribute personnel to the force to help address escalating gang violence in Haiti. Haiti / Bangladesh / Gang Suppression Force (GSF) While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-19T03:35:00Z",
+              "date": "2026-12-19",
+              "det": {
+                "upd": "2026-12-19T03:35:00Z",
+                "what": "Bangladesh and Haiti have signed a Status of Forces Agreement establishing a legal framework to facilitate the deployment and operations of the Gang Suppression Force (GSF) in Haiti, reaffirming their shared commitment to supporting security and stability in the Caribbean nation. The agreement was signed in New York by Ambassador Shanchita Haque, Chargé d'Affaires of the Permanent Mission of Bangladesh to the United Nations, and Ambassador Pierre Ericq Pierre, Haiti's Permanent Representative to the UN, according to a press release issued by the Permanent Mission of Bangladesh to the UN today (19 December). Speaking at the signing ceremony, Ambassador Haque described the agreement as a timely and important milestone in international efforts to address Haiti's security challenges. She said the agreement would facilitate the urgent deployment of the GSF to support the Haitian National Police (HNP) and the Armed Forces of Haiti (FAd'H) in restoring security and stability. Reaffirming Bangladesh's respect for Haiti's sovereignty, independence, territorial integrity and national unity, she stressed that the initiative should also help create an enabling environment for humanitarian assistance, institutional capacity-building and a Haitian-led path towards lasting peace. Haiti's permanent representative expressed deep appreciation to the Government of Bangladesh for its contribution to the GSF. He also reiterated Haiti's commitment to close cooperation and coordination with the relevant Bangladeshi authorities to ensure the effective implementation of the agreement. The agreement defines the legal status, privileges and immunities of GSF personnel, as well as the terms and conditions governing their operations in Haiti. It will facilitate the participation of more than 1,500 "
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             }
           ]
         },
@@ -49630,7 +49708,7 @@
     {
       "date": "2026-12",
       "source": "researched-archive",
-      "updatedAt": "2026-12-19T03:39:22Z",
+      "updatedAt": "2026-12-19T03:50:06Z",
       "title_en": "December 2026 — Monthly Affairs",
       "title_bn": "মাসিক কারেন্ট অ্যাফেয়ার্স — ডিসেম্বর ২০২৬",
       "top": [
@@ -68924,6 +69002,66 @@
               "language": "bn",
               "publishedAt": "2026-12-19T01:00:00Z",
               "date": "2026-12-19"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191602",
+              "en": "Original Bangla headline: যুবশক্তির নেতার বাড়িতে দুর্বৃত্তের আগুন, প্রাণে বাঁচলেন মা-বোন",
+              "bn": "যুবশক্তির নেতার বাড়িতে দুর্বৃত্তের আগুন, প্রাণে বাঁচলেন মা-বোন",
+              "d_en": "Original Bengali-source description: ভোলার বিচ্ছিন্ন উপজেলা মনপুরায় জাতীয় যুবশক্তির নেতার বাড়িতে আগুন দিয়েছে দুর্বৃত্তরা। আগুনে বসতঘর পুড়িয়ে দেওয়ার অভিযোগ করা হয়েছে...",
+              "d_bn": "ভোলার বিচ্ছিন্ন উপজেলা মনপুরায় জাতীয় যুবশক্তির নেতার বাড়িতে আগুন দিয়েছে দুর্বৃত্তরা। আগুনে বসতঘর পুড়িয়ে দেওয়ার অভিযোগ করা হয়েছে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T03:49:20Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/economy/news/1191601",
+              "en": "Original Bangla headline: সোনার দাম কমলো",
+              "bn": "সোনার দাম কমলো",
+              "d_en": "Original Bengali-source description: ভ্যাটসহ ভালো মানের এক ভরি সোনার গহনার দাম নির্ধারণ করা হয়েছে ২ লাখ ৩ হাজার ৬৫৩ টাকা...",
+              "d_bn": "ভ্যাটসহ ভালো মানের এক ভরি সোনার গহনার দাম নির্ধারণ করা হয়েছে ২ লাখ ৩ হাজার ৬৫৩ টাকা...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T03:44:52Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/international/news/1191600",
+              "en": "Original Bangla headline: ১২ দেশের ৪৭ ব্যক্তি-প্রতিষ্ঠানকে কালো তালিকাভুক্ত করল যুক্তরাষ্ট্র",
+              "bn": "১২ দেশের ৪৭ ব্যক্তি-প্রতিষ্ঠানকে কালো তালিকাভুক্ত করল যুক্তরাষ্ট্র",
+              "d_en": "Original Bengali-source description: জাতীয় নিরাপত্তা ও পররাষ্ট্রনীতিসংক্রান্ত উদ্বেগে ১২ দেশের ৪৭ ব্যক্তি ও প্রতিষ্ঠানকে রপ্তানি নিষেধাজ্ঞার কালো তালিকায় যুক্ত করেছে যুক্তরাষ্ট্র....",
+              "d_bn": "জাতীয় নিরাপত্তা ও পররাষ্ট্রনীতিসংক্রান্ত উদ্বেগে ১২ দেশের ৪৭ ব্যক্তি ও প্রতিষ্ঠানকে রপ্তানি নিষেধাজ্ঞার কালো তালিকায় যুক্ত করেছে যুক্তরাষ্ট্র....",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T03:42:41Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/international/news/1191599",
+              "en": "Original Bangla headline: যুক্তরাষ্ট্র-ইরান যুদ্ধের পর হরমুজ প্রণালিতে প্রায় ২০০ জাহাজে হামলা",
+              "bn": "যুক্তরাষ্ট্র-ইরান যুদ্ধের পর হরমুজ প্রণালিতে প্রায় ২০০ জাহাজে হামলা",
+              "d_en": "Original Bengali-source description: ইরানের বিরুদ্ধে যুক্তরাষ্ট্র এবং ইসরায়েল যুদ্ধ শুরুর পর থেকে হরমুজ প্রণালিতে অন্তত ২০০ জাহাজে হামলা চালানো হয়েছে। বার্তা সংস্থা এএফপির সংগৃহীত তথ্য অনুযায়ী, ইরানের বিরুদ্ধে যুক্তরাষ্ট্র...",
+              "d_bn": "ইরানের বিরুদ্ধে যুক্তরাষ্ট্র এবং ইসরায়েল যুদ্ধ শুরুর পর থেকে হরমুজ প্রণালিতে অন্তত ২০০ জাহাজে হামলা চালানো হয়েছে। বার্তা সংস্থা এএফপির সংগৃহীত তথ্য অনুযায়ী, ইরানের বিরুদ্ধে যুক্তরাষ্ট্র...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T03:40:41Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/world/middle-east/3wivwvfpvq",
+              "en": "Original Bangla headline: গাজা থেকে ইসরায়েলি সেনাদের সরানো হবে না, তারা দীর্ঘদিন থাকবে: আইজেনকট",
+              "bn": "গাজা থেকে ইসরায়েলি সেনাদের সরানো হবে না, তারা দীর্ঘদিন থাকবে: আইজেনকট",
+              "d_en": "Original Bengali-source description: আইজেনকটের এ বক্তব্য থেকে একটি বিষয় স্পষ্ট, ইসরায়েলে সরকার পরিবর্তন হলেও গাজায় দীর্ঘদিনের যুদ্ধ ও সামরিক অভিযান বন্ধ হওয়ার সম্ভাবনা নেই।",
+              "d_bn": "আইজেনকটের এ বক্তব্য থেকে একটি বিষয় স্পষ্ট, ইসরায়েলে সরকার পরিবর্তন হলেও গাজায় দীর্ঘদিনের যুদ্ধ ও সামরিক অভিযান বন্ধ হওয়ার সম্ভাবনা নেই।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T03:34:44Z",
+              "date": "2026-12-19"
             }
           ]
         },
@@ -70054,6 +70192,24 @@
               "language": "bn",
               "publishedAt": "2026-12-19T02:30:40Z",
               "date": "2026-12-19"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/foreign-policy/bangladesh-haiti-sign-agreement-facilitate-deployment-gang-suppression-force-1636946",
+              "en": "Bangladesh, Haiti sign agreement to facilitate deployment of Gang Suppression Force",
+              "bn": "",
+              "d_en": "Bangladesh and Haiti have signed a Status of Forces Agreement establishing a legal framework to facilitate the deployment and operations of the Gang Suppression Force (GSF) in Haiti, reaffirming their shared commitment to supporting security and stability in the Caribbean nation. The agreement was signed in New York by Ambassador Shanchita Haque, Chargé d'Affaires of the Permanent Mission of Bangladesh to the United Nations, and Ambassador Pierre Ericq Pierre, Haiti's Permanent Representative to the UN, according to a press release issued by the Permanent Mission of Bangladesh to the UN today (19 December). Speaking at the signing ceremony, Ambassador Haque described the agreement as a timely and important milestone in international efforts to address Haiti's security challenges. She said the agreement would facilitate the urgent deployment of the GSF to support the Haitian National Police (HNP) and the Armed Forces of Haiti (FAd'H) in restoring security and stability. Reaffirming Bangladesh's respect for Haiti's sovereignty, independence, territorial integrity and national unity, she stressed that the initiative should also help create an enabling environment for humanitarian assistance, institutional capacity-building and a Haitian-led path towards lasting peace. Haiti's permanent representative expressed deep appreciation to the Government of Bangladesh for its contribution to the GSF. He also reiterated Haiti's commitment to close cooperation and coordination with the relevant Bangladeshi authorities to ensure the effective implementation of the agreement. The agreement defines the legal status, privileges and immunities of GSF personnel, as well as the terms and conditions governing their operations in Haiti. It will facilitate the participation of more than 1,500 personnel from the Bangladesh Armed Forces and Police in GSF operations in Haiti. In 2025, the UN Security Council, through Resolution 2793, authorised the establishment of the GSF and called on member states to contribute personnel to the force to help address escalating gang violence in Haiti. Haiti / Bangladesh / Gang Suppression Force (GSF) While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-19T03:35:00Z",
+              "date": "2026-12-19",
+              "det": {
+                "upd": "2026-12-19T03:35:00Z",
+                "what": "Bangladesh and Haiti have signed a Status of Forces Agreement establishing a legal framework to facilitate the deployment and operations of the Gang Suppression Force (GSF) in Haiti, reaffirming their shared commitment to supporting security and stability in the Caribbean nation. The agreement was signed in New York by Ambassador Shanchita Haque, Chargé d'Affaires of the Permanent Mission of Bangladesh to the United Nations, and Ambassador Pierre Ericq Pierre, Haiti's Permanent Representative to the UN, according to a press release issued by the Permanent Mission of Bangladesh to the UN today (19 December). Speaking at the signing ceremony, Ambassador Haque described the agreement as a timely and important milestone in international efforts to address Haiti's security challenges. She said the agreement would facilitate the urgent deployment of the GSF to support the Haitian National Police (HNP) and the Armed Forces of Haiti (FAd'H) in restoring security and stability. Reaffirming Bangladesh's respect for Haiti's sovereignty, independence, territorial integrity and national unity, she stressed that the initiative should also help create an enabling environment for humanitarian assistance, institutional capacity-building and a Haitian-led path towards lasting peace. Haiti's permanent representative expressed deep appreciation to the Government of Bangladesh for its contribution to the GSF. He also reiterated Haiti's commitment to close cooperation and coordination with the relevant Bangladeshi authorities to ensure the effective implementation of the agreement. The agreement defines the legal status, privileges and immunities of GSF personnel, as well as the terms and conditions governing their operations in Haiti. It will facilitate the participation of more than 1,500 "
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             }
           ]
         },
@@ -91318,7 +91474,7 @@
     {
       "date": "2026",
       "source": "researched-archive",
-      "updatedAt": "2026-12-19T03:39:22Z",
+      "updatedAt": "2026-12-19T03:50:06Z",
       "title_en": "Yearly Current Affairs — 2026",
       "title_bn": "বার্ষিক কারেন্ট অ্যাফেয়ার্স — ২০২৬",
       "top": [
@@ -111060,6 +111216,66 @@
               "language": "bn",
               "publishedAt": "2026-12-19T01:00:00Z",
               "date": "2026-12-19"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191602",
+              "en": "Original Bangla headline: যুবশক্তির নেতার বাড়িতে দুর্বৃত্তের আগুন, প্রাণে বাঁচলেন মা-বোন",
+              "bn": "যুবশক্তির নেতার বাড়িতে দুর্বৃত্তের আগুন, প্রাণে বাঁচলেন মা-বোন",
+              "d_en": "Original Bengali-source description: ভোলার বিচ্ছিন্ন উপজেলা মনপুরায় জাতীয় যুবশক্তির নেতার বাড়িতে আগুন দিয়েছে দুর্বৃত্তরা। আগুনে বসতঘর পুড়িয়ে দেওয়ার অভিযোগ করা হয়েছে...",
+              "d_bn": "ভোলার বিচ্ছিন্ন উপজেলা মনপুরায় জাতীয় যুবশক্তির নেতার বাড়িতে আগুন দিয়েছে দুর্বৃত্তরা। আগুনে বসতঘর পুড়িয়ে দেওয়ার অভিযোগ করা হয়েছে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T03:49:20Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/economy/news/1191601",
+              "en": "Original Bangla headline: সোনার দাম কমলো",
+              "bn": "সোনার দাম কমলো",
+              "d_en": "Original Bengali-source description: ভ্যাটসহ ভালো মানের এক ভরি সোনার গহনার দাম নির্ধারণ করা হয়েছে ২ লাখ ৩ হাজার ৬৫৩ টাকা...",
+              "d_bn": "ভ্যাটসহ ভালো মানের এক ভরি সোনার গহনার দাম নির্ধারণ করা হয়েছে ২ লাখ ৩ হাজার ৬৫৩ টাকা...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T03:44:52Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/international/news/1191600",
+              "en": "Original Bangla headline: ১২ দেশের ৪৭ ব্যক্তি-প্রতিষ্ঠানকে কালো তালিকাভুক্ত করল যুক্তরাষ্ট্র",
+              "bn": "১২ দেশের ৪৭ ব্যক্তি-প্রতিষ্ঠানকে কালো তালিকাভুক্ত করল যুক্তরাষ্ট্র",
+              "d_en": "Original Bengali-source description: জাতীয় নিরাপত্তা ও পররাষ্ট্রনীতিসংক্রান্ত উদ্বেগে ১২ দেশের ৪৭ ব্যক্তি ও প্রতিষ্ঠানকে রপ্তানি নিষেধাজ্ঞার কালো তালিকায় যুক্ত করেছে যুক্তরাষ্ট্র....",
+              "d_bn": "জাতীয় নিরাপত্তা ও পররাষ্ট্রনীতিসংক্রান্ত উদ্বেগে ১২ দেশের ৪৭ ব্যক্তি ও প্রতিষ্ঠানকে রপ্তানি নিষেধাজ্ঞার কালো তালিকায় যুক্ত করেছে যুক্তরাষ্ট্র....",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T03:42:41Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/international/news/1191599",
+              "en": "Original Bangla headline: যুক্তরাষ্ট্র-ইরান যুদ্ধের পর হরমুজ প্রণালিতে প্রায় ২০০ জাহাজে হামলা",
+              "bn": "যুক্তরাষ্ট্র-ইরান যুদ্ধের পর হরমুজ প্রণালিতে প্রায় ২০০ জাহাজে হামলা",
+              "d_en": "Original Bengali-source description: ইরানের বিরুদ্ধে যুক্তরাষ্ট্র এবং ইসরায়েল যুদ্ধ শুরুর পর থেকে হরমুজ প্রণালিতে অন্তত ২০০ জাহাজে হামলা চালানো হয়েছে। বার্তা সংস্থা এএফপির সংগৃহীত তথ্য অনুযায়ী, ইরানের বিরুদ্ধে যুক্তরাষ্ট্র...",
+              "d_bn": "ইরানের বিরুদ্ধে যুক্তরাষ্ট্র এবং ইসরায়েল যুদ্ধ শুরুর পর থেকে হরমুজ প্রণালিতে অন্তত ২০০ জাহাজে হামলা চালানো হয়েছে। বার্তা সংস্থা এএফপির সংগৃহীত তথ্য অনুযায়ী, ইরানের বিরুদ্ধে যুক্তরাষ্ট্র...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T03:40:41Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/world/middle-east/3wivwvfpvq",
+              "en": "Original Bangla headline: গাজা থেকে ইসরায়েলি সেনাদের সরানো হবে না, তারা দীর্ঘদিন থাকবে: আইজেনকট",
+              "bn": "গাজা থেকে ইসরায়েলি সেনাদের সরানো হবে না, তারা দীর্ঘদিন থাকবে: আইজেনকট",
+              "d_en": "Original Bengali-source description: আইজেনকটের এ বক্তব্য থেকে একটি বিষয় স্পষ্ট, ইসরায়েলে সরকার পরিবর্তন হলেও গাজায় দীর্ঘদিনের যুদ্ধ ও সামরিক অভিযান বন্ধ হওয়ার সম্ভাবনা নেই।",
+              "d_bn": "আইজেনকটের এ বক্তব্য থেকে একটি বিষয় স্পষ্ট, ইসরায়েলে সরকার পরিবর্তন হলেও গাজায় দীর্ঘদিনের যুদ্ধ ও সামরিক অভিযান বন্ধ হওয়ার সম্ভাবনা নেই।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T03:34:44Z",
+              "date": "2026-12-19"
             }
           ]
         },
@@ -112214,6 +112430,24 @@
               "language": "bn",
               "publishedAt": "2026-12-19T02:30:40Z",
               "date": "2026-12-19"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/foreign-policy/bangladesh-haiti-sign-agreement-facilitate-deployment-gang-suppression-force-1636946",
+              "en": "Bangladesh, Haiti sign agreement to facilitate deployment of Gang Suppression Force",
+              "bn": "",
+              "d_en": "Bangladesh and Haiti have signed a Status of Forces Agreement establishing a legal framework to facilitate the deployment and operations of the Gang Suppression Force (GSF) in Haiti, reaffirming their shared commitment to supporting security and stability in the Caribbean nation. The agreement was signed in New York by Ambassador Shanchita Haque, Chargé d'Affaires of the Permanent Mission of Bangladesh to the United Nations, and Ambassador Pierre Ericq Pierre, Haiti's Permanent Representative to the UN, according to a press release issued by the Permanent Mission of Bangladesh to the UN today (19 December). Speaking at the signing ceremony, Ambassador Haque described the agreement as a timely and important milestone in international efforts to address Haiti's security challenges. She said the agreement would facilitate the urgent deployment of the GSF to support the Haitian National Police (HNP) and the Armed Forces of Haiti (FAd'H) in restoring security and stability. Reaffirming Bangladesh's respect for Haiti's sovereignty, independence, territorial integrity and national unity, she stressed that the initiative should also help create an enabling environment for humanitarian assistance, institutional capacity-building and a Haitian-led path towards lasting peace. Haiti's permanent representative expressed deep appreciation to the Government of Bangladesh for its contribution to the GSF. He also reiterated Haiti's commitment to close cooperation and coordination with the relevant Bangladeshi authorities to ensure the effective implementation of the agreement. The agreement defines the legal status, privileges and immunities of GSF personnel, as well as the terms and conditions governing their operations in Haiti. It will facilitate the participation of more than 1,500 personnel from the Bangladesh Armed Forces and Police in GSF operations in Haiti. In 2025, the UN Security Council, through Resolution 2793, authorised the establishment of the GSF and called on member states to contribute personnel to the force to help address escalating gang violence in Haiti. Haiti / Bangladesh / Gang Suppression Force (GSF) While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-19T03:35:00Z",
+              "date": "2026-12-19",
+              "det": {
+                "upd": "2026-12-19T03:35:00Z",
+                "what": "Bangladesh and Haiti have signed a Status of Forces Agreement establishing a legal framework to facilitate the deployment and operations of the Gang Suppression Force (GSF) in Haiti, reaffirming their shared commitment to supporting security and stability in the Caribbean nation. The agreement was signed in New York by Ambassador Shanchita Haque, Chargé d'Affaires of the Permanent Mission of Bangladesh to the United Nations, and Ambassador Pierre Ericq Pierre, Haiti's Permanent Representative to the UN, according to a press release issued by the Permanent Mission of Bangladesh to the UN today (19 December). Speaking at the signing ceremony, Ambassador Haque described the agreement as a timely and important milestone in international efforts to address Haiti's security challenges. She said the agreement would facilitate the urgent deployment of the GSF to support the Haitian National Police (HNP) and the Armed Forces of Haiti (FAd'H) in restoring security and stability. Reaffirming Bangladesh's respect for Haiti's sovereignty, independence, territorial integrity and national unity, she stressed that the initiative should also help create an enabling environment for humanitarian assistance, institutional capacity-building and a Haitian-led path towards lasting peace. Haiti's permanent representative expressed deep appreciation to the Government of Bangladesh for its contribution to the GSF. He also reiterated Haiti's commitment to close cooperation and coordination with the relevant Bangladeshi authorities to ensure the effective implementation of the agreement. The agreement defines the legal status, privileges and immunities of GSF personnel, as well as the terms and conditions governing their operations in Haiti. It will facilitate the participation of more than 1,500 "
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "source-language-only"
             }
           ]
         },
@@ -134205,7 +134439,7 @@
   "digest": [
     {
       "date": "2026-12-19",
-      "updatedAt": "2026-12-19T03:39:22Z",
+      "updatedAt": "2026-12-19T03:50:06Z",
       "topics": [
         {
           "cat": "intl",
@@ -136504,6 +136738,72 @@
           "url": "https://www.prothomalo.com/entertainment/song/35btpy5zow",
           "date": "2026-12-19",
           "publishedAt": "2026-12-19T01:00:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: যুবশক্তির নেতার বাড়িতে দুর্বৃত্তের আগুন, প্রাণে বাঁচলেন মা-বোন",
+          "title_bn": "যুবশক্তির নেতার বাড়িতে দুর্বৃত্তের আগুন, প্রাণে বাঁচলেন মা-বোন",
+          "sum_bn": "ভোলার বিচ্ছিন্ন উপজেলা মনপুরায় জাতীয় যুবশক্তির নেতার বাড়িতে আগুন দিয়েছে দুর্বৃত্তরা। আগুনে বসতঘর পুড়িয়ে দেওয়ার অভিযোগ করা হয়েছে...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1191602",
+          "date": "2026-12-19",
+          "publishedAt": "2026-12-19T03:49:20Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: সোনার দাম কমলো",
+          "title_bn": "সোনার দাম কমলো",
+          "sum_bn": "ভ্যাটসহ ভালো মানের এক ভরি সোনার গহনার দাম নির্ধারণ করা হয়েছে ২ লাখ ৩ হাজার ৬৫৩ টাকা...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/economy/news/1191601",
+          "date": "2026-12-19",
+          "publishedAt": "2026-12-19T03:44:52Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: ১২ দেশের ৪৭ ব্যক্তি-প্রতিষ্ঠানকে কালো তালিকাভুক্ত করল যুক্তরাষ্ট্র",
+          "title_bn": "১২ দেশের ৪৭ ব্যক্তি-প্রতিষ্ঠানকে কালো তালিকাভুক্ত করল যুক্তরাষ্ট্র",
+          "sum_bn": "জাতীয় নিরাপত্তা ও পররাষ্ট্রনীতিসংক্রান্ত উদ্বেগে ১২ দেশের ৪৭ ব্যক্তি ও প্রতিষ্ঠানকে রপ্তানি নিষেধাজ্ঞার কালো তালিকায় যুক্ত করেছে যুক্তরাষ্ট্র....",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/international/news/1191600",
+          "date": "2026-12-19",
+          "publishedAt": "2026-12-19T03:42:41Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: যুক্তরাষ্ট্র-ইরান যুদ্ধের পর হরমুজ প্রণালিতে প্রায় ২০০ জাহাজে হামলা",
+          "title_bn": "যুক্তরাষ্ট্র-ইরান যুদ্ধের পর হরমুজ প্রণালিতে প্রায় ২০০ জাহাজে হামলা",
+          "sum_bn": "ইরানের বিরুদ্ধে যুক্তরাষ্ট্র এবং ইসরায়েল যুদ্ধ শুরুর পর থেকে হরমুজ প্রণালিতে অন্তত ২০০ জাহাজে হামলা চালানো হয়েছে। বার্তা সংস্থা এএফপির সংগৃহীত তথ্য অনুযায়ী, ইরানের বিরুদ্ধে যুক্তরাষ্ট্র...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/international/news/1191599",
+          "date": "2026-12-19",
+          "publishedAt": "2026-12-19T03:40:41Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "env",
+          "title_en": "Bangladesh, Haiti sign agreement to facilitate deployment of Gang Suppression Force",
+          "title_bn": "",
+          "sum_bn": "",
+          "src": "The Business Standard",
+          "url": "https://www.tbsnews.net/foreign-policy/bangladesh-haiti-sign-agreement-facilitate-deployment-gang-suppression-force-1636946",
+          "date": "2026-12-19",
+          "publishedAt": "2026-12-19T03:35:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: গাজা থেকে ইসরায়েলি সেনাদের সরানো হবে না, তারা দীর্ঘদিন থাকবে: আইজেনকট",
+          "title_bn": "গাজা থেকে ইসরায়েলি সেনাদের সরানো হবে না, তারা দীর্ঘদিন থাকবে: আইজেনকট",
+          "sum_bn": "আইজেনকটের এ বক্তব্য থেকে একটি বিষয় স্পষ্ট, ইসরায়েলে সরকার পরিবর্তন হলেও গাজায় দীর্ঘদিনের যুদ্ধ ও সামরিক অভিযান বন্ধ হওয়ার সম্ভাবনা নেই।",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/world/middle-east/3wivwvfpvq",
+          "date": "2026-12-19",
+          "publishedAt": "2026-12-19T03:34:44Z",
           "feed": "rss"
         }
       ],
@@ -174302,7 +174602,7 @@
     ]
   },
   "collectorStatus": {
-    "checkedAt": "2026-12-19T03:40:57Z",
+    "checkedAt": "2026-12-19T03:51:20Z",
     "intervalMinutes": 15,
     "status": "warning",
     "feeds": [
@@ -174317,7 +174617,7 @@
         "source": "bdnews24",
         "status": "ok",
         "items": 20,
-        "seconds": 0.1
+        "seconds": 0.2
       },
       {
         "source": "The Business Standard",
@@ -174328,14 +174628,14 @@
       {
         "source": "Prothom Alo",
         "status": "ok",
-        "items": 32,
-        "seconds": 0.1
+        "items": 33,
+        "seconds": 0.2
       },
       {
         "source": "Jago News 24",
         "status": "ok",
         "items": 80,
-        "seconds": 1.0
+        "seconds": 0.4
       },
       {
         "source": "New Age",
@@ -174352,19 +174652,18 @@
       },
       {
         "source": "UN News",
-        "status": "warning",
-        "items": 0,
-        "seconds": 0.0,
-        "message": "Feed responded, but no recent items could be parsed."
+        "status": "ok",
+        "items": 15,
+        "seconds": 0.1
       }
     ],
-    "feedSuccess": 5,
+    "feedSuccess": 6,
     "feedTotal": 8,
     "jobs": {
       "source": "Teletalk official live jobs list",
       "status": "ok",
       "activeJobs": 42,
-      "checkedAt": "2026-12-19T03:40:57Z"
+      "checkedAt": "2026-12-19T03:51:20Z"
     },
     "privateJobs": {
       "status": "error",
@@ -174374,7 +174673,7 @@
       "checkedAt": "2026-12-19"
     },
     "privateJobsChanged": false,
-    "newRssStories": 54,
+    "newRssStories": 6,
     "existingStoriesEnriched": 0,
     "archiveHeadlinesAdded": 0,
     "jobsChanged": false,
