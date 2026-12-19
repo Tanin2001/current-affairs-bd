@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-19T14:24:58Z",
+  "checkedAt": "2026-12-19T14:27:46Z",
   "purpose": "availability-only; not proof of a current vacancy",
   "sources": [
     {
@@ -99,7 +99,7 @@
       "httpStatus": 200,
       "finalUrl": "https://bjsc.gov.bd",
       "contentType": "text/html",
-      "bytesRead": 46108,
+      "bytesRead": 45812,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -275,8 +275,22 @@
       "name": "DhakaCareers robots policy",
       "url": "https://dhakacareers.com/robots.txt",
       "category": "robots-policy",
-      "status": "error",
-      "message": "<urlopen error [Errno 101] Network is unreachable>"
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://dhakacareers.com/robots.txt",
+      "contentType": "text/plain; charset=utf-8",
+      "bytesRead": 173,
+      "robotsPolicy": {
+        "collectorAllowed": true,
+        "checkedUrl": "https://dhakacareers.com/jobs/",
+        "note": "Conservative check of all wildcard robots groups; not a vacancy feed."
+      },
+      "signals": {
+        "jobPostingJsonLd": false,
+        "rssOrAtom": false,
+        "deadlineTerms": false,
+        "jobTerms": true
+      }
     },
     {
       "name": "The CV Guy robots policy",
@@ -388,7 +402,7 @@
       "url": "https://myjobs.com.bd/robots.txt",
       "category": "robots-policy",
       "status": "error",
-      "message": "<urlopen error timed out>"
+      "message": "The read operation timed out"
     },
     {
       "name": "Niyog robots policy",
@@ -520,7 +534,7 @@
       "url": "https://myjobs.com.bd/posted-jobs",
       "category": "discovery-private",
       "status": "error",
-      "message": "<urlopen error timed out>"
+      "message": "The read operation timed out"
     },
     {
       "name": "Niyog jobs page",
@@ -604,8 +618,8 @@
   ],
   "summary": {
     "total": 41,
-    "reachable": 26,
+    "reachable": 27,
     "httpErrors": 0,
-    "errors": 15
+    "errors": 14
   }
 }

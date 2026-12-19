@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T14:25:42Z",
+  "updatedAt": "2026-12-19T14:28:31Z",
   "note": "Historical archives use up to 30 linked newspaper clippings per month from the Bangladesh Parliament Library e-Clipping service for 2025 and 2026; these are selected linked headlines, not full-text newspaper reproductions. Curated exam-focused Current Affairs are maintained separately in data/current_affairs.json, with Bangladesh and International categories and related MCQs in Quiz Center. The live RSS/Teletalk collector runs on an approximate 15-minute GitHub Actions schedule.",
   "editions": [
     {
       "date": "2026-12-19",
       "source": "live-feed",
-      "updatedAt": "2026-12-19T14:24:58Z",
+      "updatedAt": "2026-12-19T14:27:46Z",
       "title_en": "Daily Current Affairs — 2026-12-19",
       "title_bn": "দৈনিক কারেন্ট অ্যাফেয়ার্স — 2026-12-19",
       "top": [
@@ -1028,7 +1028,7 @@
               "publishedAt": "2026-12-19T11:32:05Z",
               "date": "2026-12-19",
               "sourceLanguage": "bn",
-              "translationStatus": "title-translated",
+              "translationStatus": "source-language-only",
               "translationAttemptedAt": "2026-12-19",
               "translationEngine": "public-google-translate-endpoint"
             },
@@ -1044,7 +1044,7 @@
               "publishedAt": "2026-12-19T11:22:17Z",
               "date": "2026-12-19",
               "sourceLanguage": "bn",
-              "translationStatus": "title-translated",
+              "translationStatus": "source-language-only",
               "translationAttemptedAt": "2026-12-19",
               "translationEngine": "public-google-translate-endpoint"
             },
@@ -1060,7 +1060,8 @@
               "publishedAt": "2026-12-19T10:57:37Z",
               "date": "2026-12-19",
               "sourceLanguage": "bn",
-              "translationStatus": "source-language-only"
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-19"
             },
             {
               "src": "The Business Standard",
@@ -1093,7 +1094,8 @@
               "publishedAt": "2026-12-19T10:21:15Z",
               "date": "2026-12-19",
               "sourceLanguage": "bn",
-              "translationStatus": "source-language-only"
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-19"
             },
             {
               "src": "The Business Standard",
@@ -7377,6 +7379,28 @@
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
               "translationStatus": "source-language-only"
+            },
+            {
+              "src": "The Daily Star",
+              "url": "https://www.thedailystar.net/news/crime-justice/news/one-year-charge-sheet-yet-be-submitted-dipu-das-murder-case-4364716",
+              "en": "One year on, charge sheet yet to be submitted in Dipu Das murder case",
+              "bn": "",
+              "d_en": "Copyright: Any unauthorized use or reproduction of The Daily Star content for commercial purposes is strictly prohibited and constitutes copyright infringement liable to legal action. A year after garment worker Dipu Chandra Das was beaten to death by a mob in Bhaluka upazila of Mymensingh on December 18 last year, police are yet to submit a charge sheet in the case. Frustrated family members said the charge sheet in such a high-profile case should have been submitted much earlier. They demanded that those involved in the brutal killing be brought to justice and given exemplary punishment. Speaking to The Daily Star, Md Abdullah Al Mamun, additional superintendent of police (administration) in Mymensingh, said the investigation had been completed and all relevant documents were ready. The charge sheet would be submitted soon after obtaining the opinion of senior officials. Police have so far arrested 29 people for their alleged involvement in Dipu's killing. Efforts are underway to arrest the other fugitives, the additional SP said. Of the 29 arrestees, 12 gave confessional statements under Section 164 of the Code of Criminal Procedure (CrPC), while three important witnesses also recorded their statements under the same provision, he said. The statements were recorded as of February 23, 2026. All 29 accused were sent to jail after completion of their remand. Currently, 10 of them are on interim bail granted by the High Court for varying periods. The key accused in the case include Nibir Islam Anik, Arafat Huzur, Ershad Mia, Masum Khalasi, Shamim, and Nazmul. Police seized important evidence related to the case under 11 seizure lists. The items include Dipu's mobile phone, a rope allegedly used to tie around his neck, 20 other mobile phones, voice recordings of the accused, CCTV footage, and video recordings of the incident that went viral. The seized evidence was sent to the Criminal Investigation Department (CID) for forensic examination and expert opinion. The additional SP said preliminary investigations had found that the arrestees were present at the scene and played active roles in inciting the crowd. They also took part in the assault on Dipu and the subsequent abuse of his body, he said. According to the police official, the accused chanted slogans inside the factory, provoked workers, created a volatile situation, and encouraged the crowd to carry out the brutal assault.",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "sourceLanguage": "en",
+              "publishedAt": "2026-12-19T14:22:29Z",
+              "date": "2026-12-19",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-19",
+              "det": {
+                "upd": "2026-12-19T14:22:29Z",
+                "what": "Copyright: Any unauthorized use or reproduction of The Daily Star content for commercial purposes is strictly prohibited and constitutes copyright infringement liable to legal action. A year after garment worker Dipu Chandra Das was beaten to death by a mob in Bhaluka upazila of Mymensingh on December 18 last year, police are yet to submit a charge sheet in the case. Frustrated family members said the charge sheet in such a high-profile case should have been submitted much earlier. They demanded that those involved in the brutal killing be brought to justice and given exemplary punishment. Speaking to The Daily Star, Md Abdullah Al Mamun, additional superintendent of police (administration) in Mymensingh, said the investigation had been completed and all relevant documents were ready. The charge sheet would be submitted soon after obtaining the opinion of senior officials. Police have so far arrested 29 people for their alleged involvement in Dipu's killing. Efforts are underway to arrest the other fugitives, the additional SP said. Of the 29 arrestees, 12 gave confessional statements under Section 164 of the Code of Criminal Procedure (CrPC), while three important witnesses also recorded their statements under the same provision, he said. The statements were recorded as of February 23, 2026. All 29 accused were sent to jail after completion of their remand. Currently, 10 of them are on interim bail granted by the High Court for varying periods. The key accused in the case include Nibir Islam Anik, Arafat Huzur, Ershad Mia, Masum Khalasi, Shamim, and Nazmul. Police seized important evidence related to the case under 11 seizure lists. The items include Dipu's mobile phone, a rope allegedly used to tie around his neck, 20 other mobile phones, voice recordings of the accus"
+              },
+              "detailSource": "Original publisher RSS/article; no independent fact-check performed"
             }
           ]
         },
@@ -60181,7 +60205,7 @@
     {
       "date": "2026-12",
       "source": "researched-archive",
-      "updatedAt": "2026-12-19T14:24:58Z",
+      "updatedAt": "2026-12-19T14:27:46Z",
       "title_en": "December 2026 — Monthly Affairs",
       "title_bn": "মাসিক কারেন্ট অ্যাফেয়ার্স — ডিসেম্বর ২০২৬",
       "top": [
@@ -97124,7 +97148,7 @@
               "publishedAt": "2026-12-19T11:32:05Z",
               "date": "2026-12-19",
               "sourceLanguage": "bn",
-              "translationStatus": "title-translated",
+              "translationStatus": "source-language-only",
               "translationAttemptedAt": "2026-12-19",
               "translationEngine": "public-google-translate-endpoint"
             },
@@ -97140,7 +97164,7 @@
               "publishedAt": "2026-12-19T11:22:17Z",
               "date": "2026-12-19",
               "sourceLanguage": "bn",
-              "translationStatus": "title-translated",
+              "translationStatus": "source-language-only",
               "translationAttemptedAt": "2026-12-19",
               "translationEngine": "public-google-translate-endpoint"
             },
@@ -97156,7 +97180,8 @@
               "publishedAt": "2026-12-19T10:57:37Z",
               "date": "2026-12-19",
               "sourceLanguage": "bn",
-              "translationStatus": "source-language-only"
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-19"
             },
             {
               "src": "The Business Standard",
@@ -97189,7 +97214,8 @@
               "publishedAt": "2026-12-19T10:21:15Z",
               "date": "2026-12-19",
               "sourceLanguage": "bn",
-              "translationStatus": "source-language-only"
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-19"
             },
             {
               "src": "The Business Standard",
@@ -101360,6 +101386,28 @@
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
               "translationStatus": "source-language-only"
+            },
+            {
+              "src": "The Daily Star",
+              "url": "https://www.thedailystar.net/news/crime-justice/news/one-year-charge-sheet-yet-be-submitted-dipu-das-murder-case-4364716",
+              "en": "One year on, charge sheet yet to be submitted in Dipu Das murder case",
+              "bn": "",
+              "d_en": "Copyright: Any unauthorized use or reproduction of The Daily Star content for commercial purposes is strictly prohibited and constitutes copyright infringement liable to legal action. A year after garment worker Dipu Chandra Das was beaten to death by a mob in Bhaluka upazila of Mymensingh on December 18 last year, police are yet to submit a charge sheet in the case. Frustrated family members said the charge sheet in such a high-profile case should have been submitted much earlier. They demanded that those involved in the brutal killing be brought to justice and given exemplary punishment. Speaking to The Daily Star, Md Abdullah Al Mamun, additional superintendent of police (administration) in Mymensingh, said the investigation had been completed and all relevant documents were ready. The charge sheet would be submitted soon after obtaining the opinion of senior officials. Police have so far arrested 29 people for their alleged involvement in Dipu's killing. Efforts are underway to arrest the other fugitives, the additional SP said. Of the 29 arrestees, 12 gave confessional statements under Section 164 of the Code of Criminal Procedure (CrPC), while three important witnesses also recorded their statements under the same provision, he said. The statements were recorded as of February 23, 2026. All 29 accused were sent to jail after completion of their remand. Currently, 10 of them are on interim bail granted by the High Court for varying periods. The key accused in the case include Nibir Islam Anik, Arafat Huzur, Ershad Mia, Masum Khalasi, Shamim, and Nazmul. Police seized important evidence related to the case under 11 seizure lists. The items include Dipu's mobile phone, a rope allegedly used to tie around his neck, 20 other mobile phones, voice recordings of the accused, CCTV footage, and video recordings of the incident that went viral. The seized evidence was sent to the Criminal Investigation Department (CID) for forensic examination and expert opinion. The additional SP said preliminary investigations had found that the arrestees were present at the scene and played active roles in inciting the crowd. They also took part in the assault on Dipu and the subsequent abuse of his body, he said. According to the police official, the accused chanted slogans inside the factory, provoked workers, created a volatile situation, and encouraged the crowd to carry out the brutal assault.",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "sourceLanguage": "en",
+              "publishedAt": "2026-12-19T14:22:29Z",
+              "date": "2026-12-19",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-19",
+              "det": {
+                "upd": "2026-12-19T14:22:29Z",
+                "what": "Copyright: Any unauthorized use or reproduction of The Daily Star content for commercial purposes is strictly prohibited and constitutes copyright infringement liable to legal action. A year after garment worker Dipu Chandra Das was beaten to death by a mob in Bhaluka upazila of Mymensingh on December 18 last year, police are yet to submit a charge sheet in the case. Frustrated family members said the charge sheet in such a high-profile case should have been submitted much earlier. They demanded that those involved in the brutal killing be brought to justice and given exemplary punishment. Speaking to The Daily Star, Md Abdullah Al Mamun, additional superintendent of police (administration) in Mymensingh, said the investigation had been completed and all relevant documents were ready. The charge sheet would be submitted soon after obtaining the opinion of senior officials. Police have so far arrested 29 people for their alleged involvement in Dipu's killing. Efforts are underway to arrest the other fugitives, the additional SP said. Of the 29 arrestees, 12 gave confessional statements under Section 164 of the Code of Criminal Procedure (CrPC), while three important witnesses also recorded their statements under the same provision, he said. The statements were recorded as of February 23, 2026. All 29 accused were sent to jail after completion of their remand. Currently, 10 of them are on interim bail granted by the High Court for varying periods. The key accused in the case include Nibir Islam Anik, Arafat Huzur, Ershad Mia, Masum Khalasi, Shamim, and Nazmul. Police seized important evidence related to the case under 11 seizure lists. The items include Dipu's mobile phone, a rope allegedly used to tie around his neck, 20 other mobile phones, voice recordings of the accus"
+              },
+              "detailSource": "Original publisher RSS/article; no independent fact-check performed"
             }
           ]
         },
@@ -112245,7 +112293,7 @@
     {
       "date": "2026",
       "source": "researched-archive",
-      "updatedAt": "2026-12-19T14:24:58Z",
+      "updatedAt": "2026-12-19T14:27:46Z",
       "title_en": "Yearly Current Affairs — 2026",
       "title_bn": "বার্ষিক কারেন্ট অ্যাফেয়ার্স — ২০২৬",
       "top": [
@@ -150342,7 +150390,7 @@
               "publishedAt": "2026-12-19T11:32:05Z",
               "date": "2026-12-19",
               "sourceLanguage": "bn",
-              "translationStatus": "title-translated",
+              "translationStatus": "source-language-only",
               "translationAttemptedAt": "2026-12-19",
               "translationEngine": "public-google-translate-endpoint"
             },
@@ -150358,7 +150406,7 @@
               "publishedAt": "2026-12-19T11:22:17Z",
               "date": "2026-12-19",
               "sourceLanguage": "bn",
-              "translationStatus": "title-translated",
+              "translationStatus": "source-language-only",
               "translationAttemptedAt": "2026-12-19",
               "translationEngine": "public-google-translate-endpoint"
             },
@@ -150374,7 +150422,8 @@
               "publishedAt": "2026-12-19T10:57:37Z",
               "date": "2026-12-19",
               "sourceLanguage": "bn",
-              "translationStatus": "source-language-only"
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-19"
             },
             {
               "src": "The Business Standard",
@@ -150407,7 +150456,8 @@
               "publishedAt": "2026-12-19T10:21:15Z",
               "date": "2026-12-19",
               "sourceLanguage": "bn",
-              "translationStatus": "source-language-only"
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-19"
             },
             {
               "src": "The Business Standard",
@@ -158218,6 +158268,28 @@
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
               "translationStatus": "source-language-only"
+            },
+            {
+              "src": "The Daily Star",
+              "url": "https://www.thedailystar.net/news/crime-justice/news/one-year-charge-sheet-yet-be-submitted-dipu-das-murder-case-4364716",
+              "en": "One year on, charge sheet yet to be submitted in Dipu Das murder case",
+              "bn": "",
+              "d_en": "Copyright: Any unauthorized use or reproduction of The Daily Star content for commercial purposes is strictly prohibited and constitutes copyright infringement liable to legal action. A year after garment worker Dipu Chandra Das was beaten to death by a mob in Bhaluka upazila of Mymensingh on December 18 last year, police are yet to submit a charge sheet in the case. Frustrated family members said the charge sheet in such a high-profile case should have been submitted much earlier. They demanded that those involved in the brutal killing be brought to justice and given exemplary punishment. Speaking to The Daily Star, Md Abdullah Al Mamun, additional superintendent of police (administration) in Mymensingh, said the investigation had been completed and all relevant documents were ready. The charge sheet would be submitted soon after obtaining the opinion of senior officials. Police have so far arrested 29 people for their alleged involvement in Dipu's killing. Efforts are underway to arrest the other fugitives, the additional SP said. Of the 29 arrestees, 12 gave confessional statements under Section 164 of the Code of Criminal Procedure (CrPC), while three important witnesses also recorded their statements under the same provision, he said. The statements were recorded as of February 23, 2026. All 29 accused were sent to jail after completion of their remand. Currently, 10 of them are on interim bail granted by the High Court for varying periods. The key accused in the case include Nibir Islam Anik, Arafat Huzur, Ershad Mia, Masum Khalasi, Shamim, and Nazmul. Police seized important evidence related to the case under 11 seizure lists. The items include Dipu's mobile phone, a rope allegedly used to tie around his neck, 20 other mobile phones, voice recordings of the accused, CCTV footage, and video recordings of the incident that went viral. The seized evidence was sent to the Criminal Investigation Department (CID) for forensic examination and expert opinion. The additional SP said preliminary investigations had found that the arrestees were present at the scene and played active roles in inciting the crowd. They also took part in the assault on Dipu and the subsequent abuse of his body, he said. According to the police official, the accused chanted slogans inside the factory, provoked workers, created a volatile situation, and encouraged the crowd to carry out the brutal assault.",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "sourceLanguage": "en",
+              "publishedAt": "2026-12-19T14:22:29Z",
+              "date": "2026-12-19",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-19",
+              "det": {
+                "upd": "2026-12-19T14:22:29Z",
+                "what": "Copyright: Any unauthorized use or reproduction of The Daily Star content for commercial purposes is strictly prohibited and constitutes copyright infringement liable to legal action. A year after garment worker Dipu Chandra Das was beaten to death by a mob in Bhaluka upazila of Mymensingh on December 18 last year, police are yet to submit a charge sheet in the case. Frustrated family members said the charge sheet in such a high-profile case should have been submitted much earlier. They demanded that those involved in the brutal killing be brought to justice and given exemplary punishment. Speaking to The Daily Star, Md Abdullah Al Mamun, additional superintendent of police (administration) in Mymensingh, said the investigation had been completed and all relevant documents were ready. The charge sheet would be submitted soon after obtaining the opinion of senior officials. Police have so far arrested 29 people for their alleged involvement in Dipu's killing. Efforts are underway to arrest the other fugitives, the additional SP said. Of the 29 arrestees, 12 gave confessional statements under Section 164 of the Code of Criminal Procedure (CrPC), while three important witnesses also recorded their statements under the same provision, he said. The statements were recorded as of February 23, 2026. All 29 accused were sent to jail after completion of their remand. Currently, 10 of them are on interim bail granted by the High Court for varying periods. The key accused in the case include Nibir Islam Anik, Arafat Huzur, Ershad Mia, Masum Khalasi, Shamim, and Nazmul. Police seized important evidence related to the case under 11 seizure lists. The items include Dipu's mobile phone, a rope allegedly used to tie around his neck, 20 other mobile phones, voice recordings of the accus"
+              },
+              "detailSource": "Original publisher RSS/article; no independent fact-check performed"
             }
           ]
         },
@@ -165504,7 +165576,7 @@
   "digest": [
     {
       "date": "2026-12-19",
-      "updatedAt": "2026-12-19T14:24:58Z",
+      "updatedAt": "2026-12-19T14:27:46Z",
       "topics": [
         {
           "cat": "intl",
@@ -169931,7 +170003,7 @@
           "title_en": "Minister of State for Foreign Affairs assures cooperation to highlight Rabi in the World Darbar",
           "title_bn": "বিশ্বদরবারে রাবিকে তুলে ধরতে সহযোগিতার আশ্বাস পররাষ্ট্র প্রতিমন্ত্রীর",
           "sourceLanguage": "bn",
-          "translationStatus": "title-translated",
+          "translationStatus": "source-language-only",
           "sum_bn": "বিশ্বদরবারে রাবিকে তুলে ধরতে সহযোগিতার আশ্বাস পররাষ্ট্র প্রতিমন্ত্রীর",
           "src": "Jago News 24",
           "url": "https://www.jagonews24.com/campus/news/1191783",
@@ -170048,7 +170120,7 @@
           "title_en": "The silent battlefield, the diplomacy of letters",
           "title_bn": "নীরব রণক্ষেত্র, চিঠির কূটনীতি",
           "sourceLanguage": "bn",
-          "translationStatus": "title-translated",
+          "translationStatus": "source-language-only",
           "sum_bn": "এই শেষ পর্বে সেই চিঠিপত্রের মূল কথা সহজ করে বলা হলো: যুদ্ধের পরের মাসগুলোতে জাতিসংঘ কী করছিল, কাশ্মীরের যুদ্ধবিরতি রেখায় কী ঘটছিল, ত্রাণ ও যুদ্ধবন্দীদের প্রশ্ন কীভাবে উঠল এবং দুই দেশ শেষ পর্যন্ত কোন পথে আলোচনার দিকে এগোল।",
           "src": "Prothom Alo",
           "url": "https://www.prothomalo.com/bangladesh/j979e60xb5",
@@ -172017,6 +172089,19 @@
           "url": "https://www.tbsnews.net/economy/banking/brac-banks-tk1000cr-green-bond-fully-subscribed-25-days-1637556",
           "date": "2026-12-19",
           "publishedAt": "2026-12-19T14:05:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "pol",
+          "title_en": "One year on, charge sheet yet to be submitted in Dipu Das murder case",
+          "title_bn": "",
+          "sourceLanguage": "en",
+          "translationStatus": "source-language-only",
+          "sum_bn": "",
+          "src": "The Daily Star",
+          "url": "https://www.thedailystar.net/news/crime-justice/news/one-year-charge-sheet-yet-be-submitted-dipu-das-murder-case-4364716",
+          "date": "2026-12-19",
+          "publishedAt": "2026-12-19T14:22:29Z",
           "feed": "rss"
         }
       ],
@@ -214898,7 +214983,7 @@
     ]
   },
   "collectorStatus": {
-    "checkedAt": "2026-12-19T14:25:42Z",
+    "checkedAt": "2026-12-19T14:28:31Z",
     "intervalMinutes": 15,
     "status": "warning",
     "feeds": [
@@ -214919,13 +215004,13 @@
         "source": "bdnews24",
         "status": "ok",
         "items": 20,
-        "seconds": 0.2
+        "seconds": 0.1
       },
       {
         "source": "The Business Standard",
         "status": "ok",
         "items": 20,
-        "seconds": 0.1
+        "seconds": 0.0
       },
       {
         "source": "The Daily Star",
@@ -214944,7 +215029,7 @@
         "source": "Jago News 24",
         "status": "ok",
         "items": 80,
-        "seconds": 0.4
+        "seconds": 1.4
       },
       {
         "source": "BBC News বাংলা",
@@ -214962,7 +215047,7 @@
         "source": "UN News",
         "status": "ok",
         "items": 8,
-        "seconds": 0.1
+        "seconds": 0.0
       }
     ],
     "feedSuccess": 8,
@@ -214972,7 +215057,7 @@
       "status": "ok",
       "activeJobs": 42,
       "circularLinks": 29,
-      "checkedAt": "2026-12-19T14:25:42Z"
+      "checkedAt": "2026-12-19T14:28:31Z"
     },
     "privateJobs": {
       "status": "error",
@@ -214984,7 +215069,7 @@
     "privateJobsChanged": false,
     "newRssStories": 1,
     "existingStoriesEnriched": 0,
-    "legacyPlaceholdersRemoved": 824,
+    "legacyPlaceholdersRemoved": 823,
     "titleBackfillAttempts": 2,
     "archiveHeadlinesAdded": 0,
     "jobsChanged": false,

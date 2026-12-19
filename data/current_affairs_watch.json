@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-19T20:24:32+06:00",
+  "checkedAt": "2026-12-19T20:27:27+06:00",
   "status": "warning",
   "feedSuccess": 8,
   "feedTotal": 10,
   "newItems": 3,
-  "translatedTitles": 2,
+  "translatedTitles": 0,
   "feeds": [
     {
       "source": "Bangla News 24",
@@ -26,7 +26,7 @@
     {
       "source": "The Business Standard",
       "status": "ok",
-      "items": 7
+      "items": 6
     },
     {
       "source": "The Daily Star",
