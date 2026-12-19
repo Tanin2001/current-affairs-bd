@@ -27,12 +27,16 @@ MONTH_ID = TODAY.strftime("%Y-%m")
 YEAR_ID = TODAY.strftime("%Y")
 
 FEEDS = [
-    ("Bangla News 24", "https://www.banglanews24.com/rss/rss.xml", "bn"),
+    # Bangladesh sources: prefer publisher RSS endpoints with recent third-party
+    # feed-monitor evidence; source failures are isolated by the watch collector.
+    ("Bangla Tribune", "https://www.banglatribune.com/feed/", "bn"),
+    ("Prothom Alo", "https://www.prothomalo.com/stories.rss", "bn"),
     ("bdnews24", "https://prod-qt-images.s3.amazonaws.com/production/bdnews24-english/feed.xml", "en"),
     ("The Business Standard", "https://www.tbsnews.net/top-news/rss.xml", "en"),
-    ("Prothom Alo", "https://www.prothomalo.com/feed/", "bn"),
+    ("The Daily Star", "https://www.thedailystar.net/frontpage/rss.xml", "en"),
+    ("Dhaka Tribune", "https://www.dhakatribune.com/feed/", "en"),
     ("Jago News 24", "https://www.jagonews24.com/rss/rss.xml", "bn"),
-    ("New Age", "https://www.newagebd.net/feed", "en"),
+    # International sources
     ("BBC World", "https://feeds.bbci.co.uk/news/world/rss.xml", "en"),
     ("UN News", "https://news.un.org/feed/subscribe/en/news/all/rss.xml", "en"),
 ]
