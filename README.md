@@ -9,7 +9,6 @@ https://tanin2001.github.io/current-affairs-bd/
 - `index.html`: website interface and Refresh button.
 - `data/store.json`: shared news, daily editions, newspaper digest, quizzes, job preparation and job circulars.
 - `scripts/live_collector.py`: free RSS headline and official Teletalk job-list collector.
-- `scripts/job_source_probe.py`: non-invasive availability checks for official recruitment portals and the Bdjobs robots policy; see `docs/JOB_SOURCE_REGISTER.md`.
 - `.github/workflows/live-updates.yml`: primary scheduled collector (four times per hour, every 15 minutes).
 - `.github/workflows/live-updates-backup.yml`: manual fallback collector; it has no schedule, so it cannot duplicate the primary schedule.
 - `.github/workflows/validate-content.yml` and `scripts/validate-store.mjs`: data and app validation.
@@ -22,7 +21,7 @@ https://tanin2001.github.io/current-affairs-bd/
 4. The ↻ Refresh button reloads the latest data already published to GitHub Pages; it does not start a new collection run. The ⚡ button sends an authenticated request to the Cloudflare Worker `current-affairs-one-click`, which keeps the private `GITHUB_TOKEN` as a Worker secret and dispatches the GitHub Actions collector. The token is never exposed in `index.html` or the browser. The collector updates RSS headlines, the Parliament Library clipping archive, and official Teletalk jobs. Private-sector portals are currently provided as manual discovery links only. It does **not** write or generate curated affairs/MCQs in `data/current_affairs.json`. Those must be researched, source-checked and committed separately.
 
 ## Reliability and limits
-- Collectors retry transient feed failures and preserve still-valid previously published job records when a source is unavailable or cannot be parsed. Bdjobs robots.txt disallows general crawlers, so automated Bdjobs scraping is disabled. Probdjobs terms prohibit automated bots and bulk scraping without written permission. Official BPSC, Bangladesh Bank, DPE, NTRCA and related portals are currently monitored for reachability, not yet parsed into vacancy records.
+- Collectors retry transient feed failures and preserve still-valid previously published job records when a source is unavailable or cannot be parsed. Bdjobs robots.txt disallows general crawlers, so automated Bdjobs scraping is disabled. Probdjobs terms prohibit automated bots and bulk scraping without written permission. Official BPSC, Bangladesh Bank, DPE, NTRCA and related portals are currently monitored for reachability, not yet parsed into vacancy records. DhakaCareers is retained as a source-register/manual discovery candidate unless a repeatable public listing parser can be verified.
 - Collector status reports feed success counts and the last check time. Some publisher feeds may be unavailable, delayed, incomplete or change format.
 - RSS headlines are kept in their original language. The collector does not provide verified automatic translation or AI-written analysis.
 - GitHub Actions scheduling and GitHub Pages deployment are controlled by GitHub and cannot be guaranteed to run at an exact minute.
