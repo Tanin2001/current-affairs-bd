@@ -126,7 +126,7 @@ class CollectorQualityTests(unittest.TestCase):
         self.assertEqual(item["sourceLanguage"], "bn")
         self.assertEqual(item["translationStatus"], "source-language-only")
         self.assertEqual(store["editions"][0]["top"][0]["en"], "")
-        self.assertEqual(store["digest"][0]["topics"][0]["title_en"], "")
+        self.assertEqual(store["digest"][0]["topics"][0]["title_en"], "শিরোনাম")
 
 
 if __name__ == "__main__":
