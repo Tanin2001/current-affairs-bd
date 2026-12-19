@@ -11,6 +11,7 @@ import json
 import re
 import urllib.error
 import urllib.request
+import urllib.robotparser
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -42,7 +43,7 @@ SOURCES = [
     ("Bangladesh Shipping Corporation", "https://job.bsc.gov.bd/", "official-government"),
     ("Bangladesh Coast Guard", "https://jobs.coastguard.gov.bd/", "official-government"),
     ("Bangladesh Computer Council recruitment", "https://recruitment.bcc.gov.bd/exam/?lang=en", "official-government"),
-    ("Bdjobs public jobs", "https://bdjobs.com/h/jobs/", "private-discovery"),
+    ("Bdjobs robots policy", "https://bdjobs.com/robots.txt", "robots-policy"),
     ("DhakaCareers", "https://dhakacareers.com/jobs/", "private-aggregator"),
     ("The CV Guy", "https://thecvguy.net/jobs-and-careertips/", "private-aggregator"),
 ]
@@ -57,11 +58,21 @@ def probe(source: tuple[str, str, str]) -> dict:
             page = body.decode("utf-8", "replace")
             low = page.lower()
             compact = re.sub(r"\s+", "", low)
+            robots_policy = None
+            if category == "robots-policy":
+                parser = urllib.robotparser.RobotFileParser()
+                parser.parse(page.splitlines())
+                robots_policy = {
+                    "collectorAllowed": parser.can_fetch("CurrentAffairsBD/1.0", "https://bdjobs.com/h/jobs/"),
+                    "checkedPath": "/h/jobs/",
+                    "note": "Robots policy only; not a vacancy feed.",
+                }
             return {
                 "name": name, "url": url, "category": category,
                 "status": "ok", "httpStatus": getattr(response, "status", 200),
                 "finalUrl": response.geturl(), "contentType": content_type,
                 "bytesRead": len(body),
+                "robotsPolicy": robots_policy,
                 "signals": {
                     "jobPostingJsonLd": '"jobposting"' in low or '"@type":"jobposting"' in compact,
                     "rssOrAtom": "rss" in content_type.lower() or "atom" in content_type.lower() or "<rss" in low[:5000],
