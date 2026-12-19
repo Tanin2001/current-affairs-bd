@@ -47,7 +47,7 @@ def probe(name: str, url: str, category: str) -> dict:
                 "finalUrl": response.geturl(), "contentType": content_type,
                 "bytesRead": len(body),
                 "signals": {
-                    "jobPostingJsonLd": '"jobposting"' in low or '"@type":"jobposting"' in re.sub(r"\\s+", "", low),
+                    "jobPostingJsonLd": '"jobposting"' in low or '"@type":"jobposting"' in re.sub(r"\s+", "", low),
                     "rssOrAtom": "rss" in content_type.lower() or "atom" in content_type.lower() or "<rss" in low[:5000],
                     "deadlineTerms": any(x in low for x in ("deadline", "last date", "application ends", "আবেদনের শেষ")),
                     "jobTerms": any(x in low for x in ("career", "vacancy", "job circular", "নিয়োগ", "চাকরি")),
