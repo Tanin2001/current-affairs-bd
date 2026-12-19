@@ -1,6 +1,6 @@
 # Bangladesh Job Circular Source Register
 
-Last reviewed: 2026-12-19
+Last reviewed: 2026-12-19 (expanded private portal research)
 
 This register separates **official recruitment publishers** from **discovery portals**. A third-party listing is a lead only; the original employer circular and application portal remain authoritative.
 
@@ -80,3 +80,30 @@ The expanded `scripts/job_source_probe.py` checks these alongside BPSC, Banglade
 
 **Next integration rule:** only add a dedicated collector when the portal exposes a stable public vacancy index or official circular feed with parseable dates and canonical links. Login pages, application forms and inaccessible pages remain reference links, not scraped sources. Do not bypass CAPTCHA, login, bot protection or access controls.
 
+
+
+## 7. Expanded private-sector discovery research (2026-12-19)
+
+The following public job boards were found during a wider search. They materially improve the manual discovery coverage, but **are not automatically scraped** until their robots rules, terms and a stable public feed/API have been checked. Public search indexing is not permission to crawl or republish listings.
+
+| Source | Public jobs page | What it offers | Current use |
+|---|---|---|---|
+| Job Bangla | https://jobbangla.bd/en/jobs | Bangla/English private, government and NGO listings; filters for location, category, job type and experience; claims pre-publication review | Manual discovery candidate; verify each listing on employer's own page |
+| Worklybd | https://www.worklybd.com/jobs | Large Bangladesh job board including employer postings and company career-page openings; public listing timestamps | Manual discovery candidate; prefer employer's original application link |
+| Chakrie | https://chakrie.com/jobs/jobs-in-bangladesh/ | Live-job search with company, location, deadline and application information | Manual discovery candidate; check employer and deadline |
+| Circular BD (circularbd.net) | https://circularbd.net/ | Bangladesh government/private circular headlines, including dated recent posts | Manual discovery candidate; verify source circular and exact deadline |
+| CircularBD (circularbd.com) | https://www.circularbd.com/alljobs | Government/private/NGO categories and deadline filters | Manual discovery candidate; older records can appear in the list, so enforce date checks |
+| Bikroy Jobs | https://bikroy.com/jobs | Broad classifieds-style job listings across Bangladesh | Low-priority manual lead only; employer identity and legitimacy need strong verification |
+| Careerjet Bangladesh | https://www.careerjet.com.bd/ | Job search aggregator; offers a publisher search API | Not suitable for scheduled storage: its free API terms prohibit storing job links/data and full descriptions; paid Job Data API is outside the no-cost requirement |
+
+### Integration decision
+
+- Do not scrape the new portals merely because search engines can read them. The new probe checks their `robots.txt` policies and records the result in `data/job_source_health.json`.
+- If a portal explicitly permits automated indexing and its terms permit reuse, a future parser may collect only title, employer, location, posting/deadline dates and a canonical link. Re-check the employer's own career page before showing an item as verified.
+- If permission is unclear, blocked, or disallowed, keep the source as a user-clickable discovery link. This avoids bot-block bypasses, account scraping and copyright/terms issues.
+- Do not use Careerjet's free publisher API to cache jobs: its own FAQ says storing job links and job data is not allowed. The paid data API is excluded.
+- Bikroy is a classifieds marketplace, not a curated circular archive. Treat it as a weak lead and never publish unverified posts as formal job circulars.
+
+### Private-sector collection status
+
+There is still no compliant, verified free automated private-sector feed configured. The website should continue to expose a clearly labelled **Private Jobs – Browse Sources** list until an approved feed or employer-authorised integration is available. This is more accurate than showing an empty “live private jobs” count or inventing circulars.
