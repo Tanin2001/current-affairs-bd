@@ -24,6 +24,12 @@ class CollectorQualityTests(unittest.TestCase):
         self.assertEqual(result[0]["title"], "Newest copy")
         self.assertEqual({x["title"] for x in result}, {"Newest copy", "Separate story"})
 
+    def test_active_teletalk_employers_have_bangla_names(self):
+        for code in ("RNPL", "ERLB", "LGED", "BITAC", "DCNOAKHALI",
+                     "BRRI", "DCKUSHTIA", "SBC", "DCSHARIATPUR"):
+            with self.subTest(code=code):
+                self.assertTrue(collector.JOB_BN.get(code))
+
     def test_canonical_url_preserves_meaningful_query(self):
         self.assertEqual(
             collector.canonical_url("https://example.com/job?id=42&utm_medium=email"),
