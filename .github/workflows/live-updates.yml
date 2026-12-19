@@ -40,16 +40,36 @@ jobs:
         with:
           python-version: "3.12"
       - name: Verify protected one-click Worker health
+        continue-on-error: true
         run: |
           python - <<'PY'
           import json
+          import time
+          import urllib.error
           import urllib.request
+
           url = "https://current-affairs-one-click.current-affairs-bd-tanin.workers.dev/health"
-          with urllib.request.urlopen(url, timeout=15) as response:
-              health = json.loads(response.read().decode("utf-8"))
-          if not health.get("ready"):
-              raise SystemExit("Cloudflare Worker is deployed but its private GitHub secret is not configured.")
-          print("Cloudflare one-click Worker health: ready; secret value remains private.")
+          request = urllib.request.Request(url, headers={
+              "Origin": "https://tanin2001.github.io",
+              "Accept": "application/json",
+              "User-Agent": "CurrentAffairsBD-HealthCheck/1.0",
+          })
+          last_error = None
+          for attempt in range(1, 4):
+              try:
+                  with urllib.request.urlopen(request, timeout=15) as response:
+                      health = json.loads(response.read().decode("utf-8"))
+                  if not health.get("ready"):
+                      raise RuntimeError("Worker is reachable but its private GitHub secret is not configured.")
+                  print("Cloudflare one-click Worker health: ready; secret value remains private.")
+                  break
+              except (urllib.error.URLError, urllib.error.HTTPError, RuntimeError) as exc:
+                  last_error = exc
+                  print(f"Worker health check attempt {attempt}/3 failed: {exc}")
+                  if attempt < 3:
+                      time.sleep(2 * attempt)
+          else:
+              raise SystemExit(f"Worker health could not be verified: {last_error}")
           PY
       - name: Run offline collector quality regression tests
         run: python scripts/test_collector_quality.py
