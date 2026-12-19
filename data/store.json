@@ -1,17 +1,21 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T14:22:28Z",
+  "updatedAt": "2026-12-19T14:25:42Z",
   "note": "Historical archives use up to 30 linked newspaper clippings per month from the Bangladesh Parliament Library e-Clipping service for 2025 and 2026; these are selected linked headlines, not full-text newspaper reproductions. Curated exam-focused Current Affairs are maintained separately in data/current_affairs.json, with Bangladesh and International categories and related MCQs in Quiz Center. The live RSS/Teletalk collector runs on an approximate 15-minute GitHub Actions schedule.",
   "editions": [
     {
       "date": "2026-12-19",
       "source": "live-feed",
-      "updatedAt": "2026-12-19T14:21:42Z",
+      "updatedAt": "2026-12-19T14:24:58Z",
       "title_en": "Daily Current Affairs — 2026-12-19",
       "title_bn": "দৈনিক কারেন্ট অ্যাফেয়ার্স — 2026-12-19",
       "top": [
         {
           "en": "D3 Trophy T20 opener shifted from Barishal to Dhaka due to ‘unavoidable circumstances’",
+          "bn": ""
+        },
+        {
+          "en": "BRAC Bank&#039;s Tk1,000cr green bond fully subscribed in 25 days",
           "bn": ""
         },
         {
@@ -21,10 +25,6 @@
         {
           "en": "",
           "bn": "অভিশপ্ত হাসিনার ডাকে সাড়া দিয়ে গজব ডেকে আনবেন না: রাশেদ খাঁন"
-        },
-        {
-          "en": "",
-          "bn": "সাংবিধানিক প্রতিষ্ঠানের মর্যাদা ফিরিয়ে আনতে কাজ করছে সরকার"
         }
       ],
       "sections": [
@@ -977,7 +977,7 @@
               "publishedAt": "2026-12-19T04:15:00Z",
               "date": "2026-12-19",
               "sourceLanguage": "bn",
-              "translationStatus": "title-translated",
+              "translationStatus": "source-language-only",
               "translationAttemptedAt": "2026-12-19",
               "translationEngine": "public-google-translate-endpoint"
             },
@@ -1012,14 +1012,14 @@
               "publishedAt": "2026-12-19T11:43:14Z",
               "date": "2026-12-19",
               "sourceLanguage": "bn",
-              "translationStatus": "title-translated",
+              "translationStatus": "source-language-only",
               "translationAttemptedAt": "2026-12-19",
               "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Jago News 24",
               "url": "https://www.jagonews24.com/campus/news/1191783",
-              "en": "",
+              "en": "Minister of State for Foreign Affairs assures cooperation to highlight Rabi in the World Darbar",
               "bn": "বিশ্বদরবারে রাবিকে তুলে ধরতে সহযোগিতার আশ্বাস পররাষ্ট্র প্রতিমন্ত্রীর",
               "d_en": "",
               "d_bn": "বিশ্বদরবারে রাবিকে তুলে ধরতে সহযোগিতার আশ্বাস পররাষ্ট্র প্রতিমন্ত্রীর",
@@ -1028,12 +1028,14 @@
               "publishedAt": "2026-12-19T11:32:05Z",
               "date": "2026-12-19",
               "sourceLanguage": "bn",
-              "translationStatus": "source-language-only"
+              "translationStatus": "title-translated",
+              "translationAttemptedAt": "2026-12-19",
+              "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Prothom Alo",
               "url": "https://www.prothomalo.com/bangladesh/j979e60xb5",
-              "en": "",
+              "en": "The silent battlefield, the diplomacy of letters",
               "bn": "নীরব রণক্ষেত্র, চিঠির কূটনীতি",
               "d_en": "",
               "d_bn": "এই শেষ পর্বে সেই চিঠিপত্রের মূল কথা সহজ করে বলা হলো: যুদ্ধের পরের মাসগুলোতে জাতিসংঘ কী করছিল, কাশ্মীরের যুদ্ধবিরতি রেখায় কী ঘটছিল, ত্রাণ ও যুদ্ধবন্দীদের প্রশ্ন কীভাবে উঠল এবং দুই দেশ শেষ পর্যন্ত কোন পথে আলোচনার দিকে এগোল।",
@@ -1042,7 +1044,9 @@
               "publishedAt": "2026-12-19T11:22:17Z",
               "date": "2026-12-19",
               "sourceLanguage": "bn",
-              "translationStatus": "source-language-only"
+              "translationStatus": "title-translated",
+              "translationAttemptedAt": "2026-12-19",
+              "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Prothom Alo",
@@ -6756,6 +6760,28 @@
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
               "translationStatus": "source-language-only"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/economy/banking/brac-banks-tk1000cr-green-bond-fully-subscribed-25-days-1637556",
+              "en": "BRAC Bank&#039;s Tk1,000cr green bond fully subscribed in 25 days",
+              "bn": "",
+              "d_en": "BRAC Bank's Tk1,000 crore green bond was fully subscribed within 25 days, signalling investor interest in sustainable financing instruments and Bangladesh's growing debt capital market, the bank said in a press release today (19 December). The subscription opened on 15 November and closed on 9 December 2026. The three-year bond is unsecured, non-convertible and fully redeemable, with a zero-coupon structure. It attracted corporate institutions, high-net-worth individuals, retail investors and eligible provident and gratuity funds. Offered at an annual discount rate of 7.5%, the bond has a face value of Tk10 lakh per unit at maturity. Tareq Refat Ullah Khan, managing director and CEO of BRAC Bank, said the successful subscription reflected investor demand for financial instruments with a compelling value proposition and the collective efforts of the bank. Md Shaheen Iqbal, additional managing director and head of wholesale banking, said the response demonstrated the potential of innovative debt instruments in Bangladesh. He said the bank planned to introduce more thematic bonds to broaden investment opportunities, channel capital towards priority sectors and help develop a deeper and more diversified capital market. Approved by Bangladesh Bank and the Bangladesh Securities and Exchange Commission, the issuance is the country's first green bond under Bangladesh Bank's Policy on Green Bond Financing for Banks and Financial Institutions. It is also aligned with the International Capital Market Association's Green Bond Principles. BRAC Bank's Green Bond Framework received a second party opinion from S&P Global Ratings, the press release said. The proceeds will be used exclusively to finance eligible green projects in Bangladesh, including renewable energy, green buildings and industrial energy-efficiency initiatives. The bank said the investments would help businesses transition to environmentally sustainable operations and contribute to the United Nations Sustainable Development Goals. To ensure transparency and accountability, BRAC Bank will publish annual impact reports detailing the allocation of the bond proceeds.",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "sourceLanguage": "en",
+              "publishedAt": "2026-12-19T14:05:00Z",
+              "date": "2026-12-19",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-19",
+              "det": {
+                "upd": "2026-12-19T14:05:00Z",
+                "what": "BRAC Bank's Tk1,000 crore green bond was fully subscribed within 25 days, signalling investor interest in sustainable financing instruments and Bangladesh's growing debt capital market, the bank said in a press release today (19 December). The subscription opened on 15 November and closed on 9 December 2026. The three-year bond is unsecured, non-convertible and fully redeemable, with a zero-coupon structure. It attracted corporate institutions, high-net-worth individuals, retail investors and eligible provident and gratuity funds. Offered at an annual discount rate of 7.5%, the bond has a face value of Tk10 lakh per unit at maturity. Tareq Refat Ullah Khan, managing director and CEO of BRAC Bank, said the successful subscription reflected investor demand for financial instruments with a compelling value proposition and the collective efforts of the bank. Md Shaheen Iqbal, additional managing director and head of wholesale banking, said the response demonstrated the potential of innovative debt instruments in Bangladesh. He said the bank planned to introduce more thematic bonds to broaden investment opportunities, channel capital towards priority sectors and help develop a deeper and more diversified capital market. Approved by Bangladesh Bank and the Bangladesh Securities and Exchange Commission, the issuance is the country's first green bond under Bangladesh Bank's Policy on Green Bond Financing for Banks and Financial Institutions. It is also aligned with the International Capital Market Association's Green Bond Principles. BRAC Bank's Green Bond Framework received a second party opinion from S&P Global Ratings, the press release said. The proceeds will be used exclusively to finance eligible green projects in Bangladesh, including renewable energy, green buildings an"
+              },
+              "detailSource": "Original publisher RSS/article; no independent fact-check performed"
             }
           ]
         },
@@ -60155,7 +60181,7 @@
     {
       "date": "2026-12",
       "source": "researched-archive",
-      "updatedAt": "2026-12-19T14:21:42Z",
+      "updatedAt": "2026-12-19T14:24:58Z",
       "title_en": "December 2026 — Monthly Affairs",
       "title_bn": "মাসিক কারেন্ট অ্যাফেয়ার্স — ডিসেম্বর ২০২৬",
       "top": [
@@ -90234,6 +90260,28 @@
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
               "translationStatus": "source-language-only"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/economy/banking/brac-banks-tk1000cr-green-bond-fully-subscribed-25-days-1637556",
+              "en": "BRAC Bank&#039;s Tk1,000cr green bond fully subscribed in 25 days",
+              "bn": "",
+              "d_en": "BRAC Bank's Tk1,000 crore green bond was fully subscribed within 25 days, signalling investor interest in sustainable financing instruments and Bangladesh's growing debt capital market, the bank said in a press release today (19 December). The subscription opened on 15 November and closed on 9 December 2026. The three-year bond is unsecured, non-convertible and fully redeemable, with a zero-coupon structure. It attracted corporate institutions, high-net-worth individuals, retail investors and eligible provident and gratuity funds. Offered at an annual discount rate of 7.5%, the bond has a face value of Tk10 lakh per unit at maturity. Tareq Refat Ullah Khan, managing director and CEO of BRAC Bank, said the successful subscription reflected investor demand for financial instruments with a compelling value proposition and the collective efforts of the bank. Md Shaheen Iqbal, additional managing director and head of wholesale banking, said the response demonstrated the potential of innovative debt instruments in Bangladesh. He said the bank planned to introduce more thematic bonds to broaden investment opportunities, channel capital towards priority sectors and help develop a deeper and more diversified capital market. Approved by Bangladesh Bank and the Bangladesh Securities and Exchange Commission, the issuance is the country's first green bond under Bangladesh Bank's Policy on Green Bond Financing for Banks and Financial Institutions. It is also aligned with the International Capital Market Association's Green Bond Principles. BRAC Bank's Green Bond Framework received a second party opinion from S&P Global Ratings, the press release said. The proceeds will be used exclusively to finance eligible green projects in Bangladesh, including renewable energy, green buildings and industrial energy-efficiency initiatives. The bank said the investments would help businesses transition to environmentally sustainable operations and contribute to the United Nations Sustainable Development Goals. To ensure transparency and accountability, BRAC Bank will publish annual impact reports detailing the allocation of the bond proceeds.",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "sourceLanguage": "en",
+              "publishedAt": "2026-12-19T14:05:00Z",
+              "date": "2026-12-19",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-19",
+              "det": {
+                "upd": "2026-12-19T14:05:00Z",
+                "what": "BRAC Bank's Tk1,000 crore green bond was fully subscribed within 25 days, signalling investor interest in sustainable financing instruments and Bangladesh's growing debt capital market, the bank said in a press release today (19 December). The subscription opened on 15 November and closed on 9 December 2026. The three-year bond is unsecured, non-convertible and fully redeemable, with a zero-coupon structure. It attracted corporate institutions, high-net-worth individuals, retail investors and eligible provident and gratuity funds. Offered at an annual discount rate of 7.5%, the bond has a face value of Tk10 lakh per unit at maturity. Tareq Refat Ullah Khan, managing director and CEO of BRAC Bank, said the successful subscription reflected investor demand for financial instruments with a compelling value proposition and the collective efforts of the bank. Md Shaheen Iqbal, additional managing director and head of wholesale banking, said the response demonstrated the potential of innovative debt instruments in Bangladesh. He said the bank planned to introduce more thematic bonds to broaden investment opportunities, channel capital towards priority sectors and help develop a deeper and more diversified capital market. Approved by Bangladesh Bank and the Bangladesh Securities and Exchange Commission, the issuance is the country's first green bond under Bangladesh Bank's Policy on Green Bond Financing for Banks and Financial Institutions. It is also aligned with the International Capital Market Association's Green Bond Principles. BRAC Bank's Green Bond Framework received a second party opinion from S&P Global Ratings, the press release said. The proceeds will be used exclusively to finance eligible green projects in Bangladesh, including renewable energy, green buildings an"
+              },
+              "detailSource": "Original publisher RSS/article; no independent fact-check performed"
             }
           ]
         },
@@ -97025,7 +97073,7 @@
               "publishedAt": "2026-12-19T04:15:00Z",
               "date": "2026-12-19",
               "sourceLanguage": "bn",
-              "translationStatus": "title-translated",
+              "translationStatus": "source-language-only",
               "translationAttemptedAt": "2026-12-19",
               "translationEngine": "public-google-translate-endpoint"
             },
@@ -97060,14 +97108,14 @@
               "publishedAt": "2026-12-19T11:43:14Z",
               "date": "2026-12-19",
               "sourceLanguage": "bn",
-              "translationStatus": "title-translated",
+              "translationStatus": "source-language-only",
               "translationAttemptedAt": "2026-12-19",
               "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Jago News 24",
               "url": "https://www.jagonews24.com/campus/news/1191783",
-              "en": "",
+              "en": "Minister of State for Foreign Affairs assures cooperation to highlight Rabi in the World Darbar",
               "bn": "বিশ্বদরবারে রাবিকে তুলে ধরতে সহযোগিতার আশ্বাস পররাষ্ট্র প্রতিমন্ত্রীর",
               "d_en": "",
               "d_bn": "বিশ্বদরবারে রাবিকে তুলে ধরতে সহযোগিতার আশ্বাস পররাষ্ট্র প্রতিমন্ত্রীর",
@@ -97076,12 +97124,14 @@
               "publishedAt": "2026-12-19T11:32:05Z",
               "date": "2026-12-19",
               "sourceLanguage": "bn",
-              "translationStatus": "source-language-only"
+              "translationStatus": "title-translated",
+              "translationAttemptedAt": "2026-12-19",
+              "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Prothom Alo",
               "url": "https://www.prothomalo.com/bangladesh/j979e60xb5",
-              "en": "",
+              "en": "The silent battlefield, the diplomacy of letters",
               "bn": "নীরব রণক্ষেত্র, চিঠির কূটনীতি",
               "d_en": "",
               "d_bn": "এই শেষ পর্বে সেই চিঠিপত্রের মূল কথা সহজ করে বলা হলো: যুদ্ধের পরের মাসগুলোতে জাতিসংঘ কী করছিল, কাশ্মীরের যুদ্ধবিরতি রেখায় কী ঘটছিল, ত্রাণ ও যুদ্ধবন্দীদের প্রশ্ন কীভাবে উঠল এবং দুই দেশ শেষ পর্যন্ত কোন পথে আলোচনার দিকে এগোল।",
@@ -97090,7 +97140,9 @@
               "publishedAt": "2026-12-19T11:22:17Z",
               "date": "2026-12-19",
               "sourceLanguage": "bn",
-              "translationStatus": "source-language-only"
+              "translationStatus": "title-translated",
+              "translationAttemptedAt": "2026-12-19",
+              "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Prothom Alo",
@@ -112193,7 +112245,7 @@
     {
       "date": "2026",
       "source": "researched-archive",
-      "updatedAt": "2026-12-19T14:21:42Z",
+      "updatedAt": "2026-12-19T14:24:58Z",
       "title_en": "Yearly Current Affairs — 2026",
       "title_bn": "বার্ষিক কারেন্ট অ্যাফেয়ার্স — ২০২৬",
       "top": [
@@ -142796,6 +142848,28 @@
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
               "translationStatus": "source-language-only"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/economy/banking/brac-banks-tk1000cr-green-bond-fully-subscribed-25-days-1637556",
+              "en": "BRAC Bank&#039;s Tk1,000cr green bond fully subscribed in 25 days",
+              "bn": "",
+              "d_en": "BRAC Bank's Tk1,000 crore green bond was fully subscribed within 25 days, signalling investor interest in sustainable financing instruments and Bangladesh's growing debt capital market, the bank said in a press release today (19 December). The subscription opened on 15 November and closed on 9 December 2026. The three-year bond is unsecured, non-convertible and fully redeemable, with a zero-coupon structure. It attracted corporate institutions, high-net-worth individuals, retail investors and eligible provident and gratuity funds. Offered at an annual discount rate of 7.5%, the bond has a face value of Tk10 lakh per unit at maturity. Tareq Refat Ullah Khan, managing director and CEO of BRAC Bank, said the successful subscription reflected investor demand for financial instruments with a compelling value proposition and the collective efforts of the bank. Md Shaheen Iqbal, additional managing director and head of wholesale banking, said the response demonstrated the potential of innovative debt instruments in Bangladesh. He said the bank planned to introduce more thematic bonds to broaden investment opportunities, channel capital towards priority sectors and help develop a deeper and more diversified capital market. Approved by Bangladesh Bank and the Bangladesh Securities and Exchange Commission, the issuance is the country's first green bond under Bangladesh Bank's Policy on Green Bond Financing for Banks and Financial Institutions. It is also aligned with the International Capital Market Association's Green Bond Principles. BRAC Bank's Green Bond Framework received a second party opinion from S&P Global Ratings, the press release said. The proceeds will be used exclusively to finance eligible green projects in Bangladesh, including renewable energy, green buildings and industrial energy-efficiency initiatives. The bank said the investments would help businesses transition to environmentally sustainable operations and contribute to the United Nations Sustainable Development Goals. To ensure transparency and accountability, BRAC Bank will publish annual impact reports detailing the allocation of the bond proceeds.",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "sourceLanguage": "en",
+              "publishedAt": "2026-12-19T14:05:00Z",
+              "date": "2026-12-19",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-19",
+              "det": {
+                "upd": "2026-12-19T14:05:00Z",
+                "what": "BRAC Bank's Tk1,000 crore green bond was fully subscribed within 25 days, signalling investor interest in sustainable financing instruments and Bangladesh's growing debt capital market, the bank said in a press release today (19 December). The subscription opened on 15 November and closed on 9 December 2026. The three-year bond is unsecured, non-convertible and fully redeemable, with a zero-coupon structure. It attracted corporate institutions, high-net-worth individuals, retail investors and eligible provident and gratuity funds. Offered at an annual discount rate of 7.5%, the bond has a face value of Tk10 lakh per unit at maturity. Tareq Refat Ullah Khan, managing director and CEO of BRAC Bank, said the successful subscription reflected investor demand for financial instruments with a compelling value proposition and the collective efforts of the bank. Md Shaheen Iqbal, additional managing director and head of wholesale banking, said the response demonstrated the potential of innovative debt instruments in Bangladesh. He said the bank planned to introduce more thematic bonds to broaden investment opportunities, channel capital towards priority sectors and help develop a deeper and more diversified capital market. Approved by Bangladesh Bank and the Bangladesh Securities and Exchange Commission, the issuance is the country's first green bond under Bangladesh Bank's Policy on Green Bond Financing for Banks and Financial Institutions. It is also aligned with the International Capital Market Association's Green Bond Principles. BRAC Bank's Green Bond Framework received a second party opinion from S&P Global Ratings, the press release said. The proceeds will be used exclusively to finance eligible green projects in Bangladesh, including renewable energy, green buildings an"
+              },
+              "detailSource": "Original publisher RSS/article; no independent fact-check performed"
             }
           ]
         },
@@ -150217,7 +150291,7 @@
               "publishedAt": "2026-12-19T04:15:00Z",
               "date": "2026-12-19",
               "sourceLanguage": "bn",
-              "translationStatus": "title-translated",
+              "translationStatus": "source-language-only",
               "translationAttemptedAt": "2026-12-19",
               "translationEngine": "public-google-translate-endpoint"
             },
@@ -150252,14 +150326,14 @@
               "publishedAt": "2026-12-19T11:43:14Z",
               "date": "2026-12-19",
               "sourceLanguage": "bn",
-              "translationStatus": "title-translated",
+              "translationStatus": "source-language-only",
               "translationAttemptedAt": "2026-12-19",
               "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Jago News 24",
               "url": "https://www.jagonews24.com/campus/news/1191783",
-              "en": "",
+              "en": "Minister of State for Foreign Affairs assures cooperation to highlight Rabi in the World Darbar",
               "bn": "বিশ্বদরবারে রাবিকে তুলে ধরতে সহযোগিতার আশ্বাস পররাষ্ট্র প্রতিমন্ত্রীর",
               "d_en": "",
               "d_bn": "বিশ্বদরবারে রাবিকে তুলে ধরতে সহযোগিতার আশ্বাস পররাষ্ট্র প্রতিমন্ত্রীর",
@@ -150268,12 +150342,14 @@
               "publishedAt": "2026-12-19T11:32:05Z",
               "date": "2026-12-19",
               "sourceLanguage": "bn",
-              "translationStatus": "source-language-only"
+              "translationStatus": "title-translated",
+              "translationAttemptedAt": "2026-12-19",
+              "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Prothom Alo",
               "url": "https://www.prothomalo.com/bangladesh/j979e60xb5",
-              "en": "",
+              "en": "The silent battlefield, the diplomacy of letters",
               "bn": "নীরব রণক্ষেত্র, চিঠির কূটনীতি",
               "d_en": "",
               "d_bn": "এই শেষ পর্বে সেই চিঠিপত্রের মূল কথা সহজ করে বলা হলো: যুদ্ধের পরের মাসগুলোতে জাতিসংঘ কী করছিল, কাশ্মীরের যুদ্ধবিরতি রেখায় কী ঘটছিল, ত্রাণ ও যুদ্ধবন্দীদের প্রশ্ন কীভাবে উঠল এবং দুই দেশ শেষ পর্যন্ত কোন পথে আলোচনার দিকে এগোল।",
@@ -150282,7 +150358,9 @@
               "publishedAt": "2026-12-19T11:22:17Z",
               "date": "2026-12-19",
               "sourceLanguage": "bn",
-              "translationStatus": "source-language-only"
+              "translationStatus": "title-translated",
+              "translationAttemptedAt": "2026-12-19",
+              "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Prothom Alo",
@@ -165426,7 +165504,7 @@
   "digest": [
     {
       "date": "2026-12-19",
-      "updatedAt": "2026-12-19T14:21:42Z",
+      "updatedAt": "2026-12-19T14:24:58Z",
       "topics": [
         {
           "cat": "intl",
@@ -169437,7 +169515,7 @@
           "title_en": "'Avengers: Doomsday' frenzy in Dhaka, clamoring for tickets",
           "title_bn": "ঢাকায় ‘অ্যাভেঞ্জার্স: ডুমসডে’ উন্মাদনা, টিকিটের জন্য হাহাকার",
           "sourceLanguage": "bn",
-          "translationStatus": "title-translated",
+          "translationStatus": "source-language-only",
           "sum_bn": "আজ শুক্রবার বিশ্বব্যাপী মুক্তি পেয়েছে মার্ভেল স্টুডিওসের বহুপ্রতীক্ষিত সিনেমা ‘অ্যাভেঞ্জার্স: ডুমসডে’।",
           "src": "Prothom Alo",
           "url": "https://www.prothomalo.com/entertainment/hollywood/erybcshcw7",
@@ -169697,7 +169775,7 @@
           "title_en": "The business of 93 lakh rupees in one day broke Shakib's record too",
           "title_bn": "এক দিনেই ৯৩ লাখ টাকার ব্যবসা, ভেঙে দিলো শাকিবের রেকর্ডও",
           "sourceLanguage": "bn",
-          "translationStatus": "title-translated",
+          "translationStatus": "source-language-only",
           "sum_bn": "ছবিটি নিয়ে সারা বিশ্বজুড়েই আগ্রহ তুঙ্গে। বাংলাদেশেও দেখা গেল সেই প্রভাব। রীতিমতো ঝড় তুলেছে সিনেমাটি। সিনেপ্লেক্সগুলোতে দেখা গেল দর্শকের...",
           "src": "Jago News 24",
           "url": "https://www.jagonews24.com/entertainment/news/1191790",
@@ -169850,10 +169928,10 @@
         },
         {
           "cat": "intl",
-          "title_en": "",
+          "title_en": "Minister of State for Foreign Affairs assures cooperation to highlight Rabi in the World Darbar",
           "title_bn": "বিশ্বদরবারে রাবিকে তুলে ধরতে সহযোগিতার আশ্বাস পররাষ্ট্র প্রতিমন্ত্রীর",
           "sourceLanguage": "bn",
-          "translationStatus": "source-language-only",
+          "translationStatus": "title-translated",
           "sum_bn": "বিশ্বদরবারে রাবিকে তুলে ধরতে সহযোগিতার আশ্বাস পররাষ্ট্র প্রতিমন্ত্রীর",
           "src": "Jago News 24",
           "url": "https://www.jagonews24.com/campus/news/1191783",
@@ -169967,10 +170045,10 @@
         },
         {
           "cat": "intl",
-          "title_en": "",
+          "title_en": "The silent battlefield, the diplomacy of letters",
           "title_bn": "নীরব রণক্ষেত্র, চিঠির কূটনীতি",
           "sourceLanguage": "bn",
-          "translationStatus": "source-language-only",
+          "translationStatus": "title-translated",
           "sum_bn": "এই শেষ পর্বে সেই চিঠিপত্রের মূল কথা সহজ করে বলা হলো: যুদ্ধের পরের মাসগুলোতে জাতিসংঘ কী করছিল, কাশ্মীরের যুদ্ধবিরতি রেখায় কী ঘটছিল, ত্রাণ ও যুদ্ধবন্দীদের প্রশ্ন কীভাবে উঠল এবং দুই দেশ শেষ পর্যন্ত কোন পথে আলোচনার দিকে এগোল।",
           "src": "Prothom Alo",
           "url": "https://www.prothomalo.com/bangladesh/j979e60xb5",
@@ -171926,6 +172004,19 @@
           "url": "https://www.prothomalo.com/entertainment/hollywood/8q2ljazcre",
           "date": "2026-12-19",
           "publishedAt": "2026-12-19T14:00:24Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "eco",
+          "title_en": "BRAC Bank&#039;s Tk1,000cr green bond fully subscribed in 25 days",
+          "title_bn": "",
+          "sourceLanguage": "en",
+          "translationStatus": "source-language-only",
+          "sum_bn": "",
+          "src": "The Business Standard",
+          "url": "https://www.tbsnews.net/economy/banking/brac-banks-tk1000cr-green-bond-fully-subscribed-25-days-1637556",
+          "date": "2026-12-19",
+          "publishedAt": "2026-12-19T14:05:00Z",
           "feed": "rss"
         }
       ],
@@ -214807,7 +214898,7 @@
     ]
   },
   "collectorStatus": {
-    "checkedAt": "2026-12-19T14:22:28Z",
+    "checkedAt": "2026-12-19T14:25:42Z",
     "intervalMinutes": 15,
     "status": "warning",
     "feeds": [
@@ -214834,13 +214925,13 @@
         "source": "The Business Standard",
         "status": "ok",
         "items": 20,
-        "seconds": 0.0
+        "seconds": 0.1
       },
       {
         "source": "The Daily Star",
         "status": "ok",
         "items": 10,
-        "seconds": 0.1
+        "seconds": 0.0
       },
       {
         "source": "Jugantor",
@@ -214853,7 +214944,7 @@
         "source": "Jago News 24",
         "status": "ok",
         "items": 80,
-        "seconds": 0.6
+        "seconds": 0.4
       },
       {
         "source": "BBC News বাংলা",
@@ -214881,7 +214972,7 @@
       "status": "ok",
       "activeJobs": 42,
       "circularLinks": 29,
-      "checkedAt": "2026-12-19T14:22:28Z"
+      "checkedAt": "2026-12-19T14:25:42Z"
     },
     "privateJobs": {
       "status": "error",
@@ -214891,9 +214982,9 @@
       "checkedAt": "2026-12-19"
     },
     "privateJobsChanged": false,
-    "newRssStories": 4,
+    "newRssStories": 1,
     "existingStoriesEnriched": 0,
-    "legacyPlaceholdersRemoved": 818,
+    "legacyPlaceholdersRemoved": 824,
     "titleBackfillAttempts": 2,
     "archiveHeadlinesAdded": 0,
     "jobsChanged": false,
