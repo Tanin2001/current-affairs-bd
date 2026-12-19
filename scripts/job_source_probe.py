@@ -44,6 +44,8 @@ SOURCES = [
     ("Bangladesh Coast Guard", "https://jobs.coastguard.gov.bd/", "official-government"),
     ("Bangladesh Computer Council recruitment", "https://recruitment.bcc.gov.bd/exam/?lang=en", "official-government"),
     ("Bdjobs robots policy", "https://bdjobs.com/robots.txt", "robots-policy"),
+    ("CV Bazar robots policy", "https://cvbazar.com/robots.txt", "robots-policy"),
+    ("CircularBD robots policy", "https://www.circularbd.com/robots.txt", "robots-policy"),
     ("DhakaCareers", "https://dhakacareers.com/jobs/", "private-aggregator"),
     ("The CV Guy", "https://thecvguy.net/jobs-and-careertips/", "private-aggregator"),
 ]
@@ -62,9 +64,17 @@ def probe(source: tuple[str, str, str]) -> dict:
             if category == "robots-policy":
                 parser = urllib.robotparser.RobotFileParser()
                 parser.parse(page.splitlines())
+                test_urls = {
+                    "Bdjobs robots policy": "https://bdjobs.com/h/jobs/",
+                    "CV Bazar robots policy": "https://cvbazar.com/jobs/",
+                    "CircularBD robots policy": "https://www.circularbd.com/alljobs",
+                }
+                test_url = test_urls.get(name, url)
+                parser = urllib.robotparser.RobotFileParser()
+                parser.parse(page.splitlines())
                 robots_policy = {
-                    "collectorAllowed": parser.can_fetch("CurrentAffairsBD/1.0", "https://bdjobs.com/h/jobs/"),
-                    "checkedPath": "/h/jobs/",
+                    "collectorAllowed": parser.can_fetch("CurrentAffairsBD-SourceCheck/1.0", test_url),
+                    "checkedUrl": test_url,
                     "note": "Robots policy only; not a vacancy feed.",
                 }
             return {
