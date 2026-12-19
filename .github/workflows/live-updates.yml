@@ -7,6 +7,7 @@ on:
       - "scripts/current_affairs_watch.py"
       - "scripts/live_collector.py"
       - "scripts/test_collector_quality.py"
+      - "scripts/validate-store.mjs"
       - "scripts/job_source_probe.py"
       - "docs/JOB_SOURCE_REGISTER.md"
       - "scripts/validate_current_affairs.py"
