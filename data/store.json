@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T13:47:13Z",
+  "updatedAt": "2026-12-19T13:49:06Z",
   "note": "Historical archives use up to 30 linked newspaper clippings per month from the Bangladesh Parliament Library e-Clipping service for 2025 and 2026; these are selected linked headlines, not full-text newspaper reproductions. Curated exam-focused Current Affairs are maintained separately in data/current_affairs.json, with Bangladesh and International categories and related MCQs in Quiz Center. The live RSS/Teletalk collector runs on an approximate 15-minute GitHub Actions schedule.",
   "editions": [
     {
@@ -171,7 +171,15 @@
               "feed": "rss",
               "language": "bn",
               "publishedAt": "2026-12-18T15:45:30Z",
-              "date": "2026-12-19"
+              "date": "2026-12-19",
+              "det": {
+                "upd": "2026-12-18T15:45:30Z",
+                "what": "সিরিয়ায় ইসরায়েলি হামলায় চার নেপালি জাতিসংঘের শান্তিরক্ষী নিহতের প্রতিবাদে কাঠমান্ডুতে ইসরায়েলের দূতাবাসের সামনে বিক্ষোভ করেছেন স্থানীয়রা..."
+              },
+              "detailSource": "Original publisher RSS/article; no independent fact-check performed",
+              "translationStatus": "translated",
+              "sourceVerification": "publisher-feed-lead",
+              "verified": false
             },
             {
               "src": "The Business Standard",
@@ -187490,7 +187498,7 @@
     ]
   },
   "collectorStatus": {
-    "checkedAt": "2026-12-19T13:47:13Z",
+    "checkedAt": "2026-12-19T13:49:06Z",
     "intervalMinutes": 15,
     "status": "warning",
     "feeds": [
@@ -187511,7 +187519,7 @@
         "source": "bdnews24",
         "status": "ok",
         "items": 20,
-        "seconds": 0.1
+        "seconds": 0.3
       },
       {
         "source": "The Business Standard",
@@ -187523,7 +187531,7 @@
         "source": "The Daily Star",
         "status": "warning",
         "items": 0,
-        "seconds": 0.0,
+        "seconds": 0.1,
         "message": "Feed responded, but no recent items could be parsed."
       },
       {
@@ -187537,7 +187545,7 @@
         "source": "Jago News 24",
         "status": "ok",
         "items": 80,
-        "seconds": 2.3
+        "seconds": 0.6
       },
       {
         "source": "BBC World",
@@ -187547,19 +187555,20 @@
       },
       {
         "source": "UN News",
-        "status": "ok",
-        "items": 8,
-        "seconds": 0.1
+        "status": "warning",
+        "items": 0,
+        "seconds": 0.1,
+        "message": "Feed responded, but no recent items could be parsed."
       }
     ],
-    "feedSuccess": 6,
+    "feedSuccess": 5,
     "feedTotal": 9,
     "jobs": {
       "source": "Teletalk official live jobs list",
       "status": "ok",
       "activeJobs": 42,
       "circularLinks": 29,
-      "checkedAt": "2026-12-19T13:47:13Z"
+      "checkedAt": "2026-12-19T13:49:06Z"
     },
     "privateJobs": {
       "status": "error",
@@ -187569,7 +187578,7 @@
       "checkedAt": "2026-12-19"
     },
     "privateJobsChanged": false,
-    "newRssStories": 1,
+    "newRssStories": 0,
     "existingStoriesEnriched": 1,
     "archiveHeadlinesAdded": 0,
     "jobsChanged": false,
