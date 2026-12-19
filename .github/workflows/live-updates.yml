@@ -6,7 +6,6 @@ on:
     paths:
       - "scripts/current_affairs_watch.py"
       - "scripts/live_collector.py"
-      - "scripts/private_job_collector.py"
       - "scripts/job_source_probe.py"
       - "docs/JOB_SOURCE_REGISTER.md"
       - "scripts/validate_current_affairs.py"
