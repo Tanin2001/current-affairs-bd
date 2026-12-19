@@ -72,7 +72,7 @@ jobs:
               raise SystemExit(f"Worker health could not be verified: {last_error}")
           PY
       - name: Verify one-click Worker can dispatch GitHub Actions (one-time test)
-        if: github.event_name == 'push' && contains(github.event.head_commit.message, 'test: verify one-click Worker dispatch')
+        if: ${{ github.event_name == 'push' && contains(github.event.head_commit.message, 'one-click') }}
         continue-on-error: true
         run: |
           python - <<'PY'
