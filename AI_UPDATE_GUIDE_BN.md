@@ -79,6 +79,15 @@ Valid category keys: `bd`, `pol`, `eco`, `intl`, `sci`, `sport`, `env`, `days`, 
 ## Source quality
 Prefer primary/official sources, BSS, UNB, Dhaka Tribune, The Daily Star, bdnews24, Reuters, AP, and official institutions. Do not invent URLs, quotes, statistics, dates, or officeholder names. Clearly label forecasts, proposals and allegations. Include both event date and publication date in the explanation when they differ.
 
+## One-click ChatGPT research handoff
+
+The Admin page includes an **Open ChatGPT research** link. It opens ChatGPT with a prefilled task for the connected GitHub repository and asks ChatGPT to use web search, inspect the current files, preserve the schema/design, verify original sources, deduplicate, validate, and commit reviewed changes. The link is a user-session handoff, not a server-side model integration:
+- The owner must be signed in to ChatGPT and send/approve the task.
+- GitHub repository access must already be connected and have the required write permission.
+- The handoff uses the ChatGPT web app's prefilled-query URL convention; if the app does not prefill on a device, use the Update guide and paste the task manually.
+- It does not expose a GitHub token, OpenAI API key, or any secret in the public website.
+- The ⚡/Refresh control remains a separate deterministic RSS + official-job workflow. It does not invoke ChatGPT.
+
 ## ChatGPT integration and verification boundary
 
 - This repository does not call the ChatGPT model from GitHub Actions or from the public website. A real unattended model call requires an authorised model endpoint and credentials; do not claim that a scheduled RSS run is a ChatGPT/AI run.
