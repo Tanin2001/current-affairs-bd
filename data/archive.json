@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T11:29:22Z",
+  "updatedAt": "2026-12-19T16:31:34Z",
   "language": "bn",
   "description": "২০২৪ থেকে ১৪ ডিসেম্বর ২০২৬ পর্যন্ত বাছাই করা, উৎস-সংযুক্ত গুরুত্বপূর্ণ পরিবর্তন। এটি প্রাথমিক সংস্করণ; আরও যাচাই করা ঘটনা ধাপে ধাপে যোগ হবে।",
   "categories": [
@@ -96,6 +96,46 @@
           "text": "ইউপি নির্বাচনে দলীয় সমর্থন নিয়ে প্রতিবাদ, বিএনপির দুই নেতাকে শোকজ",
           "source": "Jago News 24",
           "url": "https://www.jagonews24.com/country/news/1191767",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-19",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "অসুস্থ হেফাজত আমিরকে দেখতে এভারকেয়ারে গেলেন প্রধানমন্ত্রী তারেক রহমান",
+          "source": "Prothom Alo",
+          "url": "https://www.prothomalo.com/bangladesh/ioplfmmm72",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-19",
+          "category": "বাংলাদেশ",
+          "text": "একাত্তরের চিঠি পাঠসহ নানা আয়োজনে শেষ হলো মুক্তিযুদ্ধ বিজয় বইমেলা",
+          "source": "Prothom Alo",
+          "url": "https://www.prothomalo.com/bangladesh/q5oaa8t32c",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-19",
+          "category": "বাংলাদেশ",
+          "text": "আবার আলোচনায় তারেক রহমানের ভারত সফর",
+          "source": "BBC News বাংলা",
+          "url": "https://www.bbc.com/bengali/articles/cm5y1yp5pyeeo?at_medium=RSS&at_campaign=rss",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-19",
+          "category": "কূটনীতি ও আন্তর্জাতিক সম্পর্ক",
+          "text": "আগামী এক বছরে ধাপে ধাপে লেবানন ছাড়বে জাতিসংঘের শান্তিরক্ষীরা",
+          "source": "BBC News বাংলা",
+          "url": "https://www.bbc.com/bengali/articles/cke898282jp1o?at_medium=RSS&at_campaign=rss",
           "verified": false,
           "recordType": "publisher-headline",
           "language": "bn"
@@ -475,6 +515,26 @@
           "text": "G20 government debt-to-GDP ratios: IMF&#039;s 2026 projections",
           "source": "The Business Standard",
           "url": "https://www.tbsnews.net/infograph/numbers/g20-government-debt-gdp-ratios-imfs-2026-projections-1637356",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-19",
+          "category": "আন্তর্জাতিক",
+          "text": "Govt schools return to admission tests after 7 years, students get 5 choices",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/education/govt-schools-return-admission-tests-after-7-years-students-get-5-choices",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-19",
+          "category": "আন্তর্জাতিক",
+          "text": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
           "verified": false,
           "recordType": "publisher-headline",
           "language": "en"
@@ -985,15 +1045,20 @@
     }
   ],
   "lastAutomaticCheck": {
-    "checkedAt": "2026-12-19T11:29:22Z",
-    "feedsOk": 6,
-    "feedsTotal": 8,
-    "newHeadlines": 5,
+    "checkedAt": "2026-12-19T16:31:34Z",
+    "feedsOk": 8,
+    "feedsTotal": 10,
+    "newHeadlines": 6,
     "feeds": [
       {
         "source": "Bangla News 24",
         "status": "error",
-        "message": "Request failed after 2 attempts: HTTP Error 403: Forbidden"
+        "message": "Request failed after 2 attempts: HTTP Error 404: Not Found"
+      },
+      {
+        "source": "Prothom Alo",
+        "status": "ok",
+        "newItems": 2
       },
       {
         "source": "bdnews24",
@@ -1003,27 +1068,32 @@
       {
         "source": "The Business Standard",
         "status": "ok",
-        "newItems": 3
+        "newItems": 1
       },
       {
-        "source": "Prothom Alo",
+        "source": "The Daily Star",
         "status": "ok",
         "newItems": 0
       },
       {
-        "source": "Jago News 24",
-        "status": "ok",
-        "newItems": 2
-      },
-      {
-        "source": "New Age",
+        "source": "Jugantor",
         "status": "error",
         "message": "Request failed after 2 attempts: HTTP Error 403: Forbidden"
       },
       {
-        "source": "BBC World",
+        "source": "Jago News 24",
         "status": "ok",
         "newItems": 0
+      },
+      {
+        "source": "BBC News বাংলা",
+        "status": "ok",
+        "newItems": 2
+      },
+      {
+        "source": "BBC World",
+        "status": "ok",
+        "newItems": 1
       },
       {
         "source": "UN News",
