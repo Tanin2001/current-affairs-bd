@@ -735,8 +735,12 @@ def migrate_legacy_language_placeholders(store: dict) -> int:
                         changed += 1
                     if lang in ("bn", "en"):
                         item["sourceLanguage"] = lang
-                        if not (item.get("en") and item.get("bn") and item.get("d_en") and item.get("d_bn")):
-                            item["translationStatus"] = "source-language-only"
+                        status = ("translated" if item.get("en") and item.get("bn")
+                                  and item.get("d_en") and item.get("d_bn")
+                                  else "source-language-only")
+                        if item.get("translationStatus") != status:
+                            item["translationStatus"] = status
+                            changed += 1
     for digest in store.get("digest", []):
         for topic in digest.get("topics", []):
             if topic.get("title_en", "").startswith("Original Bangla headline: "):
