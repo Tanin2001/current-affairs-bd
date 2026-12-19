@@ -31,12 +31,12 @@ ENRICH_LIMIT_PER_RUN = 2  # Keep optional translations within public endpoint ra
 FEEDS = [
     # Bangladesh sources: prefer publisher RSS endpoints with recent third-party
     # feed-monitor evidence; source failures are isolated by the watch collector.
-    ("Bangla Tribune", "https://www.banglatribune.com/feed/", "bn"),
+    ("Bangla News 24", "https://www.banglanews24.com/rss/rss.xml", "bn"),
     ("Prothom Alo", "https://www.prothomalo.com/stories.rss", "bn"),
     ("bdnews24", "https://prod-qt-images.s3.amazonaws.com/production/bdnews24-english/feed.xml", "en"),
     ("The Business Standard", "https://www.tbsnews.net/top-news/rss.xml", "en"),
-    ("The Daily Star", "https://www.thedailystar.net/frontpage/rss.xml", "en"),
-    ("Dhaka Tribune", "https://www.dhakatribune.com/feed/", "en"),
+    ("The Daily Star", "https://www.thedailystar.net/taxonomy/term/1/rss.xml", "en"),
+    ("Jugantor", "https://www.jugantor.com/feed/rss.xml", "bn"),
     ("Jago News 24", "https://www.jagonews24.com/rss/rss.xml", "bn"),
     ("BBC News বাংলা", "https://feeds.bbci.co.uk/bengali/rss.xml", "bn"),
     # International sources
