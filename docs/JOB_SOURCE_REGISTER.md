@@ -107,3 +107,37 @@ The following public job boards were found during a wider search. They materiall
 ### Private-sector collection status
 
 There is still no compliant, verified free automated private-sector feed configured. The website should continue to expose a clearly labelled **Private Jobs – Browse Sources** list until an approved feed or employer-authorised integration is available. This is more accurate than showing an empty “live private jobs” count or inventing circulars.
+
+
+## 8. Additional private and NGO job discovery research (2026-12-19)
+
+A wider review identified additional active Bangladesh job portals. These are now exposed in the website's Private Jobs portal list as **manual discovery links**. Their public listings are useful for finding leads, but automated collection is not enabled until each site's robots policy, terms and data-reuse permission are confirmed.
+
+| Source | Public listing page | Observed coverage / useful fields | Integration decision |
+|---|---|---|---|
+| MyJobs | https://myjobs.com.bd/posted-jobs | Public job index with category, division and deadline filters; page advertises thousands of jobs and vacancies | Manual discovery; inspect robots/terms and employer link before considering a parser |
+| Shomvob | https://app.shomvob.co/all-jobs/ | Public listings include employer, location, job type, salary where supplied, experience, vacancies, deadline and posted age | Manual discovery; confirm employer and circular before publication |
+| Chakrie | https://chakrie.com/jobs/jobs-in-bangladesh/ | Public listings include company, location, qualification, experience and deadline; portal says expired jobs are removed | Manual discovery; no automated reuse permission established |
+| Job.com.bd | https://job.com.bd/ | Public private-sector categories include accounting, IT, sales, garments, medical, NGO and education | Manual discovery; no verified public feed/API or reuse permission |
+| Job Bangla | https://jobbangla.bd/en/jobs | Public private, government and NGO job discovery with filters | Manual discovery; verify employer's own application page |
+| Worklybd | https://www.worklybd.com/jobs | Private job listings and company career-page leads | Manual discovery; verify source and permissions |
+| Skill Jobs | https://skill.jobs/ | Skills-based hiring and job discovery across sectors | Manual discovery; verify original employer vacancy |
+| JagoJobs | https://jagojobs.com/ | Bangladesh job circular discovery | Manual discovery; verify each circular |
+| Youth Opportunities | https://www.youthop.com/bd/ | Internships, fellowships, scholarships, competitions and early-career opportunities | Separate opportunity discovery; not a general private-job feed |
+| Circular BD | https://circularbd.net/ | Government and private circular headlines | Manual discovery; verify dates and source circular |
+| LinkedIn Jobs | https://www.linkedin.com/jobs/ | Employer-published vacancies and recruiter listings | User-opened discovery only; no login scraping or automated collection |
+
+### Evidence and constraints
+
+- Bdjobs' current public page advertises thousands of live jobs, but this project must not crawl it while the recorded robots policy disallows general crawlers. The public site remains a manual link.
+- SearchAPI's Bdjobs endpoint requires an API key; Apify's scraper is usage-priced. Both conflict with the project's no-paid-API/no-token requirement.
+- Careerjet's free publisher API is not suitable for this site's cached job database: its FAQ says the free API does not allow storing job links or job data. Its paid Job Data API is outside the project requirement.
+- Public page availability or search-engine indexing is not permission to scrape or republish. Do not bypass login, CAPTCHA, bot checks or access restrictions.
+- When a user discovers a vacancy on any portal, publish it only after checking the employer's own career page or official circular. Store the employer's application/circular URL, the exact deadline and a clear source label.
+- The website's Private Jobs panel now provides a wider set of direct browse links. This is a functional fallback, **not** a claim that private-sector jobs are automatically collected.
+
+### Updated implementation status
+
+- Government jobs: Teletalk official live-list collector remains automated; additional official agency portals remain monitored or linked until a stable official vacancy index can be parsed safely.
+- Private jobs: expanded discovery portal links are available in the website. Automated private collection remains disabled because no compliant, verified free feed has yet been established.
+- Do not label the private sector "live collected" or report an automated private-job count until a permitted feed is implemented and its output is verified.
