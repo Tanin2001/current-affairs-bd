@@ -13,6 +13,17 @@ class CollectorQualityTests(unittest.TestCase):
             "https://example.com/news/story",
         )
 
+    def test_cross_feed_deduplication_keeps_newest_canonical_article(self):
+        entries = [
+            {"url": "https://example.com/story?utm_source=feed-a", "publishedAt": "2026-12-19T08:00:00Z", "title": "Older copy"},
+            {"url": "https://example.com/story?utm_source=feed-b", "publishedAt": "2026-12-19T09:00:00Z", "title": "Newest copy"},
+            {"url": "https://example.com/another?id=2", "publishedAt": "2026-12-19T07:00:00Z", "title": "Separate story"},
+        ]
+        result = collector.deduplicate_feed_entries(entries)
+        self.assertEqual(len(result), 2)
+        self.assertEqual(result[0]["title"], "Newest copy")
+        self.assertEqual({x["title"] for x in result}, {"Newest copy", "Separate story"})
+
     def test_canonical_url_preserves_meaningful_query(self):
         self.assertEqual(
             collector.canonical_url("https://example.com/job?id=42&utm_medium=email"),
