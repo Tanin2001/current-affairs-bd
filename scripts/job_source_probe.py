@@ -49,6 +49,10 @@ SOURCES = [
     ("CircularBD robots policy", "https://www.circularbd.com/robots.txt", "robots-policy"),
     ("DhakaCareers robots policy", "https://dhakacareers.com/robots.txt", "robots-policy"),
     ("The CV Guy robots policy", "https://thecvguy.net/robots.txt", "robots-policy"),
+    ("Job Bangla robots policy", "https://jobbangla.bd/robots.txt", "robots-policy"),
+    ("Worklybd robots policy", "https://www.worklybd.com/robots.txt", "robots-policy"),
+    ("Chakrie robots policy", "https://chakrie.com/robots.txt", "robots-policy"),
+    ("Circular BD net robots policy", "https://circularbd.net/robots.txt", "robots-policy"),
 ]
 
 def robots_allows_crawler(robots_text: str, target_url: str) -> bool:
@@ -106,6 +110,10 @@ def probe(source: tuple[str, str, str]) -> dict:
                     "CircularBD robots policy": "https://www.circularbd.com/alljobs",
                     "DhakaCareers robots policy": "https://dhakacareers.com/jobs/",
                     "The CV Guy robots policy": "https://thecvguy.net/jobs-and-careertips/",
+                    "Job Bangla robots policy": "https://jobbangla.bd/en/jobs",
+                    "Worklybd robots policy": "https://www.worklybd.com/jobs",
+                    "Chakrie robots policy": "https://chakrie.com/jobs/jobs-in-bangladesh/",
+                    "Circular BD net robots policy": "https://circularbd.net/",
                 }
                 test_url = test_urls.get(name, url)
                 robots_policy = {
