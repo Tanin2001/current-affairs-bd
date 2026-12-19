@@ -12,6 +12,7 @@ on:
       - "scripts/update_archive.py"
       - ".github/workflows/archive-updates.yml"
       - "scripts/live_collector.py"
+      - "scripts/test_collector_quality.py"
       - "scripts/job_source_probe.py"
       - "scripts/current_affairs_watch.py"
       - "data/current_affairs_watch.json"
@@ -48,6 +49,8 @@ jobs:
         run: node --check sw.js
       - name: Validate curated Current Affairs and linked MCQs
         run: python scripts/validate_current_affairs.py
+      - name: Run offline collector quality regression tests
+        run: python scripts/test_collector_quality.py
       - name: Validate live collector and archive updater Python syntax
         run: python -m py_compile scripts/live_collector.py scripts/job_source_probe.py scripts/current_affairs_watch.py scripts/update_archive.py scripts/validate_current_affairs.py
       - name: Validate archive JSON
