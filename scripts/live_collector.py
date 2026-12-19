@@ -81,6 +81,15 @@ JOB_BN = {
     "DCSIRAJGANJ": "জেলা প্রশাসকের কার্যালয়, সিরাজগঞ্জ",
     "DCCTG": "জেলা প্রশাসকের কার্যালয়, চট্টগ্রাম",
     "TAX15": "কর অঞ্চল-১৫, ঢাকা",
+    "RNPL": "আরপিসিএল-নরিনকো ইন্টারন্যাশনাল পাওয়ার লিমিটেড",
+    "ERLB": "ইস্টার্ন রিফাইনারি পিএলসি",
+    "LGED": "স্থানীয় সরকার প্রকৌশল অধিদপ্তর",
+    "BITAC": "বাংলাদেশ শিল্প কারিগরি সহায়তা কেন্দ্র",
+    "DCNOAKHALI": "জেলা প্রশাসকের কার্যালয়, নোয়াখালী",
+    "BRRI": "বাংলাদেশ ধান গবেষণা ইনস্টিটিউট",
+    "DCKUSHTIA": "জেলা প্রশাসকের কার্যালয়, কুষ্টিয়া",
+    "SBC": "সাধারণ বীমা করপোরেশন",
+    "DCSHARIATPUR": "জেলা প্রশাসকের কার্যালয়, শরীয়তপুর",
 }
 HEADERS = {"User-Agent": "CurrentAffairsBD/1.0 (+https://tanin2001.github.io/current-affairs-bd/)"}
 TELETALK_STATUS = {"source": "Teletalk official live jobs list", "status": "unknown", "activeJobs": 0}
