@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-19T19:15:37+06:00",
+  "checkedAt": "2026-12-19T19:29:18+06:00",
   "status": "warning",
   "feedSuccess": 7,
   "feedTotal": 9,
-  "newItems": 2,
-  "translatedTitles": 2,
+  "newItems": 4,
+  "translatedTitles": 0,
   "feeds": [
     {
       "source": "Bangla Tribune",
@@ -16,7 +16,7 @@
     {
       "source": "Prothom Alo",
       "status": "ok",
-      "items": 3
+      "items": 4
     },
     {
       "source": "bdnews24",
@@ -252,6 +252,19 @@
       "recordType": "publisher-headline"
     },
     {
+      "id": "watch-f39ed67772e14ff9",
+      "category": "bd",
+      "date": "2026-12-19",
+      "title": "মুক্তিযোদ্ধাদের সম্মানী ও উৎসব ভাতা বাড়ানোর উদ্যোগ নেওয়া হবে: মুক্তিযুদ্ধবিষয়ক মন্ত্রী",
+      "title_bn": "",
+      "summary": "",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/bangladesh/capital/nxst585l1h",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
       "id": "watch-7f4500b30dcb29b4",
       "category": "bd",
       "date": "2026-12-19",
@@ -442,6 +455,19 @@
       "summary": "চুক্তি নিয়ে দর–কষাকষি। জাতীয় দলের কেন্দ্রীয় চুক্তি থেকে শুরু করে ঘরোয়া ক্রিকেট, বিদেশি লিগ কিংবা ব্যক্তিগত স্পনসরশিপ, সব ক্ষেত্রেই ক্রিকেটারের স্বার্থ রক্ষার চেষ্টা করেন এজেন্ট।",
       "source": "Prothom Alo",
       "url": "https://www.prothomalo.com/sports/cricket/oh0te8t1k7",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-887ff620f48a07d7",
+      "category": "bd",
+      "date": "2026-12-19",
+      "title": "সেন্ট মার্টিনে আইন ভাঙলে বন্ধ হবে হোটেল-রিসোর্ট: প্রতিমন্ত্রী",
+      "title_bn": "",
+      "summary": "পরিবেশবিধি লঙ্ঘন করলে জরিমানার পাশাপাশি প্রতিষ্ঠান বন্ধের মতো কঠোর ব্যবস্থা নেয়া হবে...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/country/news/1191820",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
@@ -806,32 +832,6 @@
       "summary": "The 19-km (12-mile) bridge is a flagship project inaugurated by Russian President Putin in 2018.",
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/world/ukraine-attacks-crimean-bridge-moscow-installed-official-says-1636536",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-fbfabbbba4dc6d41",
-      "category": "bd",
-      "date": "2026-12-18",
-      "title": "Dhaka gets 52 times more bank credit per capita than Rajshahi",
-      "title_bn": "রাজশাহীর তুলনায় ঢাকা মাথাপিছু ৫২ গুণ বেশি ব্যাংক ঋণ পায়",
-      "summary": "National average stands at around Tk1.04 lakh per person.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/economy/banking/dhaka-gets-52-times-more-bank-credit-capita-rajshahi-1636456",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-26379c630f132a0f",
-      "category": "intl",
-      "date": "2026-12-18",
-      "title": "Cenbank pushes banks to expand SME and retail loans, asks for time-bound action plan",
-      "title_bn": "সেনব্যাঙ্ক ব্যাংকগুলিকে এসএমই এবং খুচরা ঋণ সম্প্রসারণের জন্য চাপ দেয়, সময়সীমাবদ্ধ কর্ম পরিকল্পনার জন্য বলে",
-      "summary": "Central bank officials are meeting top officials of 20 banks to discuss ways to increase lending",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/economy/banking/cenbank-pushes-banks-expand-sme-and-retail-loans-asks-time-bound-action-plan-1636386",
       "language": "en",
       "verified": false,
       "recordType": "publisher-headline"

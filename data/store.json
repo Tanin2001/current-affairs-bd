@@ -1,30 +1,30 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T13:14:08Z",
+  "updatedAt": "2026-12-19T13:30:11Z",
   "note": "Historical archives use up to 30 linked newspaper clippings per month from the Bangladesh Parliament Library e-Clipping service for 2025 and 2026; these are selected linked headlines, not full-text newspaper reproductions. Curated exam-focused Current Affairs are maintained separately in data/current_affairs.json, with Bangladesh and International categories and related MCQs in Quiz Center. The live RSS/Teletalk collector runs on an approximate 15-minute GitHub Actions schedule.",
   "editions": [
     {
       "date": "2026-12-19",
       "source": "live-feed",
-      "updatedAt": "2026-12-19T13:13:36Z",
+      "updatedAt": "2026-12-19T13:29:35Z",
       "title_en": "Daily Current Affairs — 2026-12-19",
       "title_bn": "দৈনিক কারেন্ট অ্যাফেয়ার্স — 2026-12-19",
       "top": [
         {
-          "en": "Original Bangla headline: দীঘিনালায় ৪ শতাধিক পাহাড়ি পরিবারকে শীতবস্ত্র-চিকিৎসাসেবা দিলো বিজিবি",
-          "bn": "দীঘিনালায় ৪ শতাধিক পাহাড়ি পরিবারকে শীতবস্ত্র-চিকিৎসাসেবা দিলো বিজিবি"
+          "en": "Original Bangla headline: সেন্ট মার্টিনে আইন ভাঙলে বন্ধ হবে হোটেল-রিসোর্ট: প্রতিমন্ত্রী",
+          "bn": "সেন্ট মার্টিনে আইন ভাঙলে বন্ধ হবে হোটেল-রিসোর্ট: প্রতিমন্ত্রী"
         },
         {
-          "en": "Original Bangla headline: শাহজালাল বিমানবন্দরে ৫৬৪ কার্টন সিগারেটসহ ৪৬ লাখ টাকার পণ্য আটক",
-          "bn": "শাহজালাল বিমানবন্দরে ৫৬৪ কার্টন সিগারেটসহ ৪৬ লাখ টাকার পণ্য আটক"
+          "en": "Original Bangla headline: রুটকে ১৪৮-এ রেখে ইনিংস ঘোষণা, জিততে বিশ্বরেকর্ড গড়তে হবে প্রোটিয়াদের",
+          "bn": "রুটকে ১৪৮-এ রেখে ইনিংস ঘোষণা, জিততে বিশ্বরেকর্ড গড়তে হবে প্রোটিয়াদের"
         },
         {
-          "en": "Original Bangla headline: স্ত্রীকে আত্মহত্যায় প্ররোচনা: অভিনেতা জাহের আলভীর বিরুদ্ধে চার্জশিট",
-          "bn": "স্ত্রীকে আত্মহত্যায় প্ররোচনা: অভিনেতা জাহের আলভীর বিরুদ্ধে চার্জশিট"
+          "en": "Original Bangla headline: মুক্তিযোদ্ধাদের সম্মানী ও উৎসব ভাতা বাড়ানোর উদ্যোগ নেওয়া হবে: মুক্তিযুদ্ধবিষয়ক মন্ত্রী",
+          "bn": "মুক্তিযোদ্ধাদের সম্মানী ও উৎসব ভাতা বাড়ানোর উদ্যোগ নেওয়া হবে: মুক্তিযুদ্ধবিষয়ক মন্ত্রী"
         },
         {
-          "en": "Original Bangla headline: স্বাস্থ্য অধিদপ্তরের নিয়োগ বিজ্ঞপ্তি, আবেদন ফি ছাড়াই চাকরির সুযোগ",
-          "bn": "স্বাস্থ্য অধিদপ্তরের নিয়োগ বিজ্ঞপ্তি, আবেদন ফি ছাড়াই চাকরির সুযোগ"
+          "en": "Original Bangla headline: গুড় খাঁটি নাকি ভেজাল—চিনবেন কীভাবে, জানাল বিএসটিআই",
+          "bn": "গুড় খাঁটি নাকি ভেজাল—চিনবেন কীভাবে, জানাল বিএসটিআই"
         }
       ],
       "sections": [
@@ -1033,6 +1033,18 @@
               "feed": "rss",
               "language": "bn",
               "publishedAt": "2026-12-19T12:54:04Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/sports/cricket/1191819",
+              "en": "Original Bangla headline: রুটকে ১৪৮-এ রেখে ইনিংস ঘোষণা, জিততে বিশ্বরেকর্ড গড়তে হবে প্রোটিয়াদের",
+              "bn": "রুটকে ১৪৮-এ রেখে ইনিংস ঘোষণা, জিততে বিশ্বরেকর্ড গড়তে হবে প্রোটিয়াদের",
+              "d_en": "Original Bengali-source description: জো রুটকে ১৪৮ রানে রেখেই ইনিংস ঘোষণা করেছে ইংল্যান্ড। টেস্ট ম্যাচটি জিততে হলে এবার বিশ্বরেকর্ড গড়ে বিশাল লক্ষ্য তাড়া করতে হবে দক্ষিণ আফ্রিকার।",
+              "d_bn": "জো রুটকে ১৪৮ রানে রেখেই ইনিংস ঘোষণা করেছে ইংল্যান্ড। টেস্ট ম্যাচটি জিততে হলে এবার বিশ্বরেকর্ড গড়ে বিশাল লক্ষ্য তাড়া করতে হবে দক্ষিণ আফ্রিকার।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T13:22:00Z",
               "date": "2026-12-19"
             }
           ]
@@ -4749,6 +4761,66 @@
               "language": "bn",
               "publishedAt": "2026-12-19T13:12:13Z",
               "date": "2026-12-19"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191820",
+              "en": "Original Bangla headline: সেন্ট মার্টিনে আইন ভাঙলে বন্ধ হবে হোটেল-রিসোর্ট: প্রতিমন্ত্রী",
+              "bn": "সেন্ট মার্টিনে আইন ভাঙলে বন্ধ হবে হোটেল-রিসোর্ট: প্রতিমন্ত্রী",
+              "d_en": "Original Bengali-source description: পরিবেশবিধি লঙ্ঘন করলে জরিমানার পাশাপাশি প্রতিষ্ঠান বন্ধের মতো কঠোর ব্যবস্থা নেয়া হবে...",
+              "d_bn": "পরিবেশবিধি লঙ্ঘন করলে জরিমানার পাশাপাশি প্রতিষ্ঠান বন্ধের মতো কঠোর ব্যবস্থা নেয়া হবে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T13:28:07Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/capital/nxst585l1h",
+              "en": "Original Bangla headline: মুক্তিযোদ্ধাদের সম্মানী ও উৎসব ভাতা বাড়ানোর উদ্যোগ নেওয়া হবে: মুক্তিযুদ্ধবিষয়ক মন্ত্রী",
+              "bn": "মুক্তিযোদ্ধাদের সম্মানী ও উৎসব ভাতা বাড়ানোর উদ্যোগ নেওয়া হবে: মুক্তিযুদ্ধবিষয়ক মন্ত্রী",
+              "d_en": "Original Bengali-source description: মুক্তিযোদ্ধাদের সম্মানী ও উৎসব ভাতা বাড়ানোর উদ্যোগ নেওয়া হবে: মুক্তিযুদ্ধবিষয়ক মন্ত্রী",
+              "d_bn": "মুক্তিযোদ্ধাদের সম্মানী ও উৎসব ভাতা বাড়ানোর উদ্যোগ নেওয়া হবে: মুক্তিযুদ্ধবিষয়ক মন্ত্রী",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T13:18:20Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/business/economics/rlhwj8qvem",
+              "en": "Original Bangla headline: গুড় খাঁটি নাকি ভেজাল—চিনবেন কীভাবে, জানাল বিএসটিআই",
+              "bn": "গুড় খাঁটি নাকি ভেজাল—চিনবেন কীভাবে, জানাল বিএসটিআই",
+              "d_en": "Original Bengali-source description: গুড় খাঁটি নাকি ভেজাল—চিনবেন কীভাবে, জানাল বিএসটিআই",
+              "d_bn": "গুড় খাঁটি নাকি ভেজাল—চিনবেন কীভাবে, জানাল বিএসটিআই",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T13:15:28Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/video/bangladesh/sxbws70w3m",
+              "en": "Original Bangla headline: চট্টগ্রাম এলিভেটেড এক্সপ্রেসওয়েতে টোল না দিয়ে চলেছে সাড়ে ৩ লাখ গাড়ি",
+              "bn": "চট্টগ্রাম এলিভেটেড এক্সপ্রেসওয়েতে টোল না দিয়ে চলেছে সাড়ে ৩ লাখ গাড়ি",
+              "d_en": "Original Bengali-source description: চট্টগ্রাম এলিভেটেড এক্সপ্রেসওয়েতে টোল না দিয়ে চলেছে সাড়ে ৩ লাখ গাড়ি",
+              "d_bn": "চট্টগ্রাম এলিভেটেড এক্সপ্রেসওয়েতে টোল না দিয়ে চলেছে সাড়ে ৩ লাখ গাড়ি",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T13:12:51Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/hzq0zdtl23",
+              "en": "Original Bangla headline: শান্তিশৃঙ্খলা বজায় রাখতে যা কিছু দরকার করা হবে : স্বরাষ্ট্রমন্ত্রী",
+              "bn": "শান্তিশৃঙ্খলা বজায় রাখতে যা কিছু দরকার করা হবে : স্বরাষ্ট্রমন্ত্রী",
+              "d_en": "Original Bengali-source description: শান্তিশৃঙ্খলা বজায় রাখতে যা কিছু দরকার করা হবে : স্বরাষ্ট্রমন্ত্রী",
+              "d_bn": "শান্তিশৃঙ্খলা বজায় রাখতে যা কিছু দরকার করা হবে : স্বরাষ্ট্রমন্ত্রী",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T13:04:54Z",
+              "date": "2026-12-19"
             }
           ]
         },
@@ -4959,6 +5031,18 @@
               "feed": "rss",
               "language": "bn",
               "publishedAt": "2026-12-19T12:51:12Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/video/sports/p1vhbt417n",
+              "en": "Original Bangla headline: ‘সাকিবকে এনওসি দেয়া না দেওয়ার বিষয়টি ক্রিকেট বোর্ডের সিদ্ধান্ত, সরকারের নয়’",
+              "bn": "‘সাকিবকে এনওসি দেয়া না দেওয়ার বিষয়টি ক্রিকেট বোর্ডের সিদ্ধান্ত, সরকারের নয়’",
+              "d_en": "Original Bengali-source description: ‘সাকিবকে এনওসি দেয়া না দেওয়ার বিষয়টি ক্রিকেট বোর্ডের সিদ্ধান্ত, সরকারের নয়’",
+              "d_bn": "‘সাকিবকে এনওসি দেয়া না দেওয়ার বিষয়টি ক্রিকেট বোর্ডের সিদ্ধান্ত, সরকারের নয়’",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T13:15:00Z",
               "date": "2026-12-19"
             }
           ]
@@ -52744,7 +52828,7 @@
     {
       "date": "2026-12",
       "source": "researched-archive",
-      "updatedAt": "2026-12-19T13:13:36Z",
+      "updatedAt": "2026-12-19T13:29:35Z",
       "title_en": "December 2026 — Monthly Affairs",
       "title_bn": "মাসিক কারেন্ট অ্যাফেয়ার্স — ডিসেম্বর ২০২৬",
       "top": [
@@ -74138,6 +74222,66 @@
               "language": "bn",
               "publishedAt": "2026-12-19T13:12:13Z",
               "date": "2026-12-19"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191820",
+              "en": "Original Bangla headline: সেন্ট মার্টিনে আইন ভাঙলে বন্ধ হবে হোটেল-রিসোর্ট: প্রতিমন্ত্রী",
+              "bn": "সেন্ট মার্টিনে আইন ভাঙলে বন্ধ হবে হোটেল-রিসোর্ট: প্রতিমন্ত্রী",
+              "d_en": "Original Bengali-source description: পরিবেশবিধি লঙ্ঘন করলে জরিমানার পাশাপাশি প্রতিষ্ঠান বন্ধের মতো কঠোর ব্যবস্থা নেয়া হবে...",
+              "d_bn": "পরিবেশবিধি লঙ্ঘন করলে জরিমানার পাশাপাশি প্রতিষ্ঠান বন্ধের মতো কঠোর ব্যবস্থা নেয়া হবে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T13:28:07Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/capital/nxst585l1h",
+              "en": "Original Bangla headline: মুক্তিযোদ্ধাদের সম্মানী ও উৎসব ভাতা বাড়ানোর উদ্যোগ নেওয়া হবে: মুক্তিযুদ্ধবিষয়ক মন্ত্রী",
+              "bn": "মুক্তিযোদ্ধাদের সম্মানী ও উৎসব ভাতা বাড়ানোর উদ্যোগ নেওয়া হবে: মুক্তিযুদ্ধবিষয়ক মন্ত্রী",
+              "d_en": "Original Bengali-source description: মুক্তিযোদ্ধাদের সম্মানী ও উৎসব ভাতা বাড়ানোর উদ্যোগ নেওয়া হবে: মুক্তিযুদ্ধবিষয়ক মন্ত্রী",
+              "d_bn": "মুক্তিযোদ্ধাদের সম্মানী ও উৎসব ভাতা বাড়ানোর উদ্যোগ নেওয়া হবে: মুক্তিযুদ্ধবিষয়ক মন্ত্রী",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T13:18:20Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/business/economics/rlhwj8qvem",
+              "en": "Original Bangla headline: গুড় খাঁটি নাকি ভেজাল—চিনবেন কীভাবে, জানাল বিএসটিআই",
+              "bn": "গুড় খাঁটি নাকি ভেজাল—চিনবেন কীভাবে, জানাল বিএসটিআই",
+              "d_en": "Original Bengali-source description: গুড় খাঁটি নাকি ভেজাল—চিনবেন কীভাবে, জানাল বিএসটিআই",
+              "d_bn": "গুড় খাঁটি নাকি ভেজাল—চিনবেন কীভাবে, জানাল বিএসটিআই",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T13:15:28Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/video/bangladesh/sxbws70w3m",
+              "en": "Original Bangla headline: চট্টগ্রাম এলিভেটেড এক্সপ্রেসওয়েতে টোল না দিয়ে চলেছে সাড়ে ৩ লাখ গাড়ি",
+              "bn": "চট্টগ্রাম এলিভেটেড এক্সপ্রেসওয়েতে টোল না দিয়ে চলেছে সাড়ে ৩ লাখ গাড়ি",
+              "d_en": "Original Bengali-source description: চট্টগ্রাম এলিভেটেড এক্সপ্রেসওয়েতে টোল না দিয়ে চলেছে সাড়ে ৩ লাখ গাড়ি",
+              "d_bn": "চট্টগ্রাম এলিভেটেড এক্সপ্রেসওয়েতে টোল না দিয়ে চলেছে সাড়ে ৩ লাখ গাড়ি",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T13:12:51Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/hzq0zdtl23",
+              "en": "Original Bangla headline: শান্তিশৃঙ্খলা বজায় রাখতে যা কিছু দরকার করা হবে : স্বরাষ্ট্রমন্ত্রী",
+              "bn": "শান্তিশৃঙ্খলা বজায় রাখতে যা কিছু দরকার করা হবে : স্বরাষ্ট্রমন্ত্রী",
+              "d_en": "Original Bengali-source description: শান্তিশৃঙ্খলা বজায় রাখতে যা কিছু দরকার করা হবে : স্বরাষ্ট্রমন্ত্রী",
+              "d_bn": "শান্তিশৃঙ্খলা বজায় রাখতে যা কিছু দরকার করা হবে : স্বরাষ্ট্রমন্ত্রী",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T13:04:54Z",
+              "date": "2026-12-19"
             }
           ]
         },
@@ -76432,6 +76576,18 @@
               "feed": "rss",
               "language": "bn",
               "publishedAt": "2026-12-19T12:51:12Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/video/sports/p1vhbt417n",
+              "en": "Original Bangla headline: ‘সাকিবকে এনওসি দেয়া না দেওয়ার বিষয়টি ক্রিকেট বোর্ডের সিদ্ধান্ত, সরকারের নয়’",
+              "bn": "‘সাকিবকে এনওসি দেয়া না দেওয়ার বিষয়টি ক্রিকেট বোর্ডের সিদ্ধান্ত, সরকারের নয়’",
+              "d_en": "Original Bengali-source description: ‘সাকিবকে এনওসি দেয়া না দেওয়ার বিষয়টি ক্রিকেট বোর্ডের সিদ্ধান্ত, সরকারের নয়’",
+              "d_bn": "‘সাকিবকে এনওসি দেয়া না দেওয়ার বিষয়টি ক্রিকেট বোর্ডের সিদ্ধান্ত, সরকারের নয়’",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T13:15:00Z",
               "date": "2026-12-19"
             }
           ]
@@ -84440,6 +84596,18 @@
               "feed": "rss",
               "language": "bn",
               "publishedAt": "2026-12-19T12:54:04Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/sports/cricket/1191819",
+              "en": "Original Bangla headline: রুটকে ১৪৮-এ রেখে ইনিংস ঘোষণা, জিততে বিশ্বরেকর্ড গড়তে হবে প্রোটিয়াদের",
+              "bn": "রুটকে ১৪৮-এ রেখে ইনিংস ঘোষণা, জিততে বিশ্বরেকর্ড গড়তে হবে প্রোটিয়াদের",
+              "d_en": "Original Bengali-source description: জো রুটকে ১৪৮ রানে রেখেই ইনিংস ঘোষণা করেছে ইংল্যান্ড। টেস্ট ম্যাচটি জিততে হলে এবার বিশ্বরেকর্ড গড়ে বিশাল লক্ষ্য তাড়া করতে হবে দক্ষিণ আফ্রিকার।",
+              "d_bn": "জো রুটকে ১৪৮ রানে রেখেই ইনিংস ঘোষণা করেছে ইংল্যান্ড। টেস্ট ম্যাচটি জিততে হলে এবার বিশ্বরেকর্ড গড়ে বিশাল লক্ষ্য তাড়া করতে হবে দক্ষিণ আফ্রিকার।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T13:22:00Z",
               "date": "2026-12-19"
             }
           ]
@@ -97546,7 +97714,7 @@
     {
       "date": "2026",
       "source": "researched-archive",
-      "updatedAt": "2026-12-19T13:13:36Z",
+      "updatedAt": "2026-12-19T13:29:35Z",
       "title_en": "Yearly Current Affairs — 2026",
       "title_bn": "বার্ষিক কারেন্ট অ্যাফেয়ার্স — ২০২৬",
       "top": [
@@ -119388,6 +119556,66 @@
               "language": "bn",
               "publishedAt": "2026-12-19T13:12:13Z",
               "date": "2026-12-19"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191820",
+              "en": "Original Bangla headline: সেন্ট মার্টিনে আইন ভাঙলে বন্ধ হবে হোটেল-রিসোর্ট: প্রতিমন্ত্রী",
+              "bn": "সেন্ট মার্টিনে আইন ভাঙলে বন্ধ হবে হোটেল-রিসোর্ট: প্রতিমন্ত্রী",
+              "d_en": "Original Bengali-source description: পরিবেশবিধি লঙ্ঘন করলে জরিমানার পাশাপাশি প্রতিষ্ঠান বন্ধের মতো কঠোর ব্যবস্থা নেয়া হবে...",
+              "d_bn": "পরিবেশবিধি লঙ্ঘন করলে জরিমানার পাশাপাশি প্রতিষ্ঠান বন্ধের মতো কঠোর ব্যবস্থা নেয়া হবে...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T13:28:07Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/capital/nxst585l1h",
+              "en": "Original Bangla headline: মুক্তিযোদ্ধাদের সম্মানী ও উৎসব ভাতা বাড়ানোর উদ্যোগ নেওয়া হবে: মুক্তিযুদ্ধবিষয়ক মন্ত্রী",
+              "bn": "মুক্তিযোদ্ধাদের সম্মানী ও উৎসব ভাতা বাড়ানোর উদ্যোগ নেওয়া হবে: মুক্তিযুদ্ধবিষয়ক মন্ত্রী",
+              "d_en": "Original Bengali-source description: মুক্তিযোদ্ধাদের সম্মানী ও উৎসব ভাতা বাড়ানোর উদ্যোগ নেওয়া হবে: মুক্তিযুদ্ধবিষয়ক মন্ত্রী",
+              "d_bn": "মুক্তিযোদ্ধাদের সম্মানী ও উৎসব ভাতা বাড়ানোর উদ্যোগ নেওয়া হবে: মুক্তিযুদ্ধবিষয়ক মন্ত্রী",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T13:18:20Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/business/economics/rlhwj8qvem",
+              "en": "Original Bangla headline: গুড় খাঁটি নাকি ভেজাল—চিনবেন কীভাবে, জানাল বিএসটিআই",
+              "bn": "গুড় খাঁটি নাকি ভেজাল—চিনবেন কীভাবে, জানাল বিএসটিআই",
+              "d_en": "Original Bengali-source description: গুড় খাঁটি নাকি ভেজাল—চিনবেন কীভাবে, জানাল বিএসটিআই",
+              "d_bn": "গুড় খাঁটি নাকি ভেজাল—চিনবেন কীভাবে, জানাল বিএসটিআই",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T13:15:28Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/video/bangladesh/sxbws70w3m",
+              "en": "Original Bangla headline: চট্টগ্রাম এলিভেটেড এক্সপ্রেসওয়েতে টোল না দিয়ে চলেছে সাড়ে ৩ লাখ গাড়ি",
+              "bn": "চট্টগ্রাম এলিভেটেড এক্সপ্রেসওয়েতে টোল না দিয়ে চলেছে সাড়ে ৩ লাখ গাড়ি",
+              "d_en": "Original Bengali-source description: চট্টগ্রাম এলিভেটেড এক্সপ্রেসওয়েতে টোল না দিয়ে চলেছে সাড়ে ৩ লাখ গাড়ি",
+              "d_bn": "চট্টগ্রাম এলিভেটেড এক্সপ্রেসওয়েতে টোল না দিয়ে চলেছে সাড়ে ৩ লাখ গাড়ি",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T13:12:51Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/hzq0zdtl23",
+              "en": "Original Bangla headline: শান্তিশৃঙ্খলা বজায় রাখতে যা কিছু দরকার করা হবে : স্বরাষ্ট্রমন্ত্রী",
+              "bn": "শান্তিশৃঙ্খলা বজায় রাখতে যা কিছু দরকার করা হবে : স্বরাষ্ট্রমন্ত্রী",
+              "d_en": "Original Bengali-source description: শান্তিশৃঙ্খলা বজায় রাখতে যা কিছু দরকার করা হবে : স্বরাষ্ট্রমন্ত্রী",
+              "d_bn": "শান্তিশৃঙ্খলা বজায় রাখতে যা কিছু দরকার করা হবে : স্বরাষ্ট্রমন্ত্রী",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T13:04:54Z",
+              "date": "2026-12-19"
             }
           ]
         },
@@ -121706,6 +121934,18 @@
               "feed": "rss",
               "language": "bn",
               "publishedAt": "2026-12-19T12:51:12Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/video/sports/p1vhbt417n",
+              "en": "Original Bangla headline: ‘সাকিবকে এনওসি দেয়া না দেওয়ার বিষয়টি ক্রিকেট বোর্ডের সিদ্ধান্ত, সরকারের নয়’",
+              "bn": "‘সাকিবকে এনওসি দেয়া না দেওয়ার বিষয়টি ক্রিকেট বোর্ডের সিদ্ধান্ত, সরকারের নয়’",
+              "d_en": "Original Bengali-source description: ‘সাকিবকে এনওসি দেয়া না দেওয়ার বিষয়টি ক্রিকেট বোর্ডের সিদ্ধান্ত, সরকারের নয়’",
+              "d_bn": "‘সাকিবকে এনওসি দেয়া না দেওয়ার বিষয়টি ক্রিকেট বোর্ডের সিদ্ধান্ত, সরকারের নয়’",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T13:15:00Z",
               "date": "2026-12-19"
             }
           ]
@@ -130266,6 +130506,18 @@
               "feed": "rss",
               "language": "bn",
               "publishedAt": "2026-12-19T12:54:04Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/sports/cricket/1191819",
+              "en": "Original Bangla headline: রুটকে ১৪৮-এ রেখে ইনিংস ঘোষণা, জিততে বিশ্বরেকর্ড গড়তে হবে প্রোটিয়াদের",
+              "bn": "রুটকে ১৪৮-এ রেখে ইনিংস ঘোষণা, জিততে বিশ্বরেকর্ড গড়তে হবে প্রোটিয়াদের",
+              "d_en": "Original Bengali-source description: জো রুটকে ১৪৮ রানে রেখেই ইনিংস ঘোষণা করেছে ইংল্যান্ড। টেস্ট ম্যাচটি জিততে হলে এবার বিশ্বরেকর্ড গড়ে বিশাল লক্ষ্য তাড়া করতে হবে দক্ষিণ আফ্রিকার।",
+              "d_bn": "জো রুটকে ১৪৮ রানে রেখেই ইনিংস ঘোষণা করেছে ইংল্যান্ড। টেস্ট ম্যাচটি জিততে হলে এবার বিশ্বরেকর্ড গড়ে বিশাল লক্ষ্য তাড়া করতে হবে দক্ষিণ আফ্রিকার।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T13:22:00Z",
               "date": "2026-12-19"
             }
           ]
@@ -143547,7 +143799,7 @@
   "digest": [
     {
       "date": "2026-12-19",
-      "updatedAt": "2026-12-19T13:13:36Z",
+      "updatedAt": "2026-12-19T13:29:35Z",
       "topics": [
         {
           "cat": "intl",
@@ -148519,6 +148771,83 @@
           "url": "https://www.tbsnews.net/bangladesh/crime/mother-two-daughters-found-dead-home-chattogram-1637511",
           "date": "2026-12-19",
           "publishedAt": "2026-12-19T13:00:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: সেন্ট মার্টিনে আইন ভাঙলে বন্ধ হবে হোটেল-রিসোর্ট: প্রতিমন্ত্রী",
+          "title_bn": "সেন্ট মার্টিনে আইন ভাঙলে বন্ধ হবে হোটেল-রিসোর্ট: প্রতিমন্ত্রী",
+          "sum_bn": "পরিবেশবিধি লঙ্ঘন করলে জরিমানার পাশাপাশি প্রতিষ্ঠান বন্ধের মতো কঠোর ব্যবস্থা নেয়া হবে...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1191820",
+          "date": "2026-12-19",
+          "publishedAt": "2026-12-19T13:28:07Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "intl",
+          "title_en": "Original Bangla headline: রুটকে ১৪৮-এ রেখে ইনিংস ঘোষণা, জিততে বিশ্বরেকর্ড গড়তে হবে প্রোটিয়াদের",
+          "title_bn": "রুটকে ১৪৮-এ রেখে ইনিংস ঘোষণা, জিততে বিশ্বরেকর্ড গড়তে হবে প্রোটিয়াদের",
+          "sum_bn": "জো রুটকে ১৪৮ রানে রেখেই ইনিংস ঘোষণা করেছে ইংল্যান্ড। টেস্ট ম্যাচটি জিততে হলে এবার বিশ্বরেকর্ড গড়ে বিশাল লক্ষ্য তাড়া করতে হবে দক্ষিণ আফ্রিকার।",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/sports/cricket/1191819",
+          "date": "2026-12-19",
+          "publishedAt": "2026-12-19T13:22:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: মুক্তিযোদ্ধাদের সম্মানী ও উৎসব ভাতা বাড়ানোর উদ্যোগ নেওয়া হবে: মুক্তিযুদ্ধবিষয়ক মন্ত্রী",
+          "title_bn": "মুক্তিযোদ্ধাদের সম্মানী ও উৎসব ভাতা বাড়ানোর উদ্যোগ নেওয়া হবে: মুক্তিযুদ্ধবিষয়ক মন্ত্রী",
+          "sum_bn": "মুক্তিযোদ্ধাদের সম্মানী ও উৎসব ভাতা বাড়ানোর উদ্যোগ নেওয়া হবে: মুক্তিযুদ্ধবিষয়ক মন্ত্রী",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/bangladesh/capital/nxst585l1h",
+          "date": "2026-12-19",
+          "publishedAt": "2026-12-19T13:18:20Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: গুড় খাঁটি নাকি ভেজাল—চিনবেন কীভাবে, জানাল বিএসটিআই",
+          "title_bn": "গুড় খাঁটি নাকি ভেজাল—চিনবেন কীভাবে, জানাল বিএসটিআই",
+          "sum_bn": "গুড় খাঁটি নাকি ভেজাল—চিনবেন কীভাবে, জানাল বিএসটিআই",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/business/economics/rlhwj8qvem",
+          "date": "2026-12-19",
+          "publishedAt": "2026-12-19T13:15:28Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "sport",
+          "title_en": "Original Bangla headline: ‘সাকিবকে এনওসি দেয়া না দেওয়ার বিষয়টি ক্রিকেট বোর্ডের সিদ্ধান্ত, সরকারের নয়’",
+          "title_bn": "‘সাকিবকে এনওসি দেয়া না দেওয়ার বিষয়টি ক্রিকেট বোর্ডের সিদ্ধান্ত, সরকারের নয়’",
+          "sum_bn": "‘সাকিবকে এনওসি দেয়া না দেওয়ার বিষয়টি ক্রিকেট বোর্ডের সিদ্ধান্ত, সরকারের নয়’",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/video/sports/p1vhbt417n",
+          "date": "2026-12-19",
+          "publishedAt": "2026-12-19T13:15:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: চট্টগ্রাম এলিভেটেড এক্সপ্রেসওয়েতে টোল না দিয়ে চলেছে সাড়ে ৩ লাখ গাড়ি",
+          "title_bn": "চট্টগ্রাম এলিভেটেড এক্সপ্রেসওয়েতে টোল না দিয়ে চলেছে সাড়ে ৩ লাখ গাড়ি",
+          "sum_bn": "চট্টগ্রাম এলিভেটেড এক্সপ্রেসওয়েতে টোল না দিয়ে চলেছে সাড়ে ৩ লাখ গাড়ি",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/video/bangladesh/sxbws70w3m",
+          "date": "2026-12-19",
+          "publishedAt": "2026-12-19T13:12:51Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: শান্তিশৃঙ্খলা বজায় রাখতে যা কিছু দরকার করা হবে : স্বরাষ্ট্রমন্ত্রী",
+          "title_bn": "শান্তিশৃঙ্খলা বজায় রাখতে যা কিছু দরকার করা হবে : স্বরাষ্ট্রমন্ত্রী",
+          "sum_bn": "শান্তিশৃঙ্খলা বজায় রাখতে যা কিছু দরকার করা হবে : স্বরাষ্ট্রমন্ত্রী",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/bangladesh/hzq0zdtl23",
+          "date": "2026-12-19",
+          "publishedAt": "2026-12-19T13:04:54Z",
           "feed": "rss"
         }
       ],
@@ -186346,7 +186675,7 @@
     ]
   },
   "collectorStatus": {
-    "checkedAt": "2026-12-19T13:16:30Z",
+    "checkedAt": "2026-12-19T13:30:11Z",
     "intervalMinutes": 15,
     "status": "warning",
     "feeds": [
@@ -186367,7 +186696,7 @@
         "source": "bdnews24",
         "status": "ok",
         "items": 20,
-        "seconds": 0.2
+        "seconds": 0.1
       },
       {
         "source": "The Business Standard",
@@ -186393,19 +186722,19 @@
         "source": "Jago News 24",
         "status": "ok",
         "items": 80,
-        "seconds": 0.5
+        "seconds": 0.3
       },
       {
         "source": "BBC World",
         "status": "ok",
         "items": 22,
-        "seconds": 0.3
+        "seconds": 0.0
       },
       {
         "source": "UN News",
         "status": "warning",
         "items": 0,
-        "seconds": 0.1,
+        "seconds": 0.0,
         "message": "Feed responded, but no recent items could be parsed."
       }
     ],
@@ -186416,7 +186745,7 @@
       "status": "ok",
       "activeJobs": 42,
       "circularLinks": 29,
-      "checkedAt": "2026-12-19T13:16:30Z"
+      "checkedAt": "2026-12-19T13:30:11Z"
     },
     "privateJobs": {
       "status": "error",
@@ -186426,11 +186755,11 @@
       "checkedAt": "2026-12-19"
     },
     "privateJobsChanged": false,
-    "newRssStories": 0,
+    "newRssStories": 7,
     "existingStoriesEnriched": 0,
     "archiveHeadlinesAdded": 0,
     "jobsChanged": false,
-    "result": "checked-no-new-content"
+    "result": "published"
   },
   "privateJobStatus": {
     "status": "error",

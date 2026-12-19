@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-19T13:15:52Z",
+  "checkedAt": "2026-12-19T13:29:35Z",
   "purpose": "availability-only; not proof of a current vacancy",
   "sources": [
     {
@@ -44,7 +44,7 @@
       "httpStatus": 200,
       "finalUrl": "https://bpsc.gov.bd",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 92403,
+      "bytesRead": 92408,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -99,7 +99,7 @@
       "httpStatus": 200,
       "finalUrl": "https://bjsc.gov.bd",
       "contentType": "text/html",
-      "bytesRead": 43860,
+      "bytesRead": 46582,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -233,8 +233,22 @@
       "name": "CV Bazar robots policy",
       "url": "https://cvbazar.com/robots.txt",
       "category": "robots-policy",
-      "status": "error",
-      "message": "The read operation timed out"
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://cvbazar.com/robots.txt",
+      "contentType": "text/plain",
+      "bytesRead": 129,
+      "robotsPolicy": {
+        "collectorAllowed": true,
+        "checkedUrl": "https://cvbazar.com/jobs/",
+        "note": "Conservative check of all wildcard robots groups; not a vacancy feed."
+      },
+      "signals": {
+        "jobPostingJsonLd": false,
+        "rssOrAtom": false,
+        "deadlineTerms": false,
+        "jobTerms": false
+      }
     },
     {
       "name": "CircularBD robots policy",
@@ -298,12 +312,328 @@
         "deadlineTerms": false,
         "jobTerms": false
       }
+    },
+    {
+      "name": "Job Bangla robots policy",
+      "url": "https://jobbangla.bd/robots.txt",
+      "category": "robots-policy",
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://jobbangla.bd/robots.txt",
+      "contentType": "text/plain",
+      "bytesRead": 3234,
+      "robotsPolicy": {
+        "collectorAllowed": true,
+        "checkedUrl": "https://jobbangla.bd/en/jobs",
+        "note": "Conservative check of all wildcard robots groups; not a vacancy feed."
+      },
+      "signals": {
+        "jobPostingJsonLd": false,
+        "rssOrAtom": false,
+        "deadlineTerms": false,
+        "jobTerms": false
+      }
+    },
+    {
+      "name": "Worklybd robots policy",
+      "url": "https://www.worklybd.com/robots.txt",
+      "category": "robots-policy",
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.worklybd.com/robots.txt",
+      "contentType": "text/plain; charset=utf-8",
+      "bytesRead": 933,
+      "robotsPolicy": {
+        "collectorAllowed": true,
+        "checkedUrl": "https://www.worklybd.com/jobs",
+        "note": "Conservative check of all wildcard robots groups; not a vacancy feed."
+      },
+      "signals": {
+        "jobPostingJsonLd": false,
+        "rssOrAtom": false,
+        "deadlineTerms": false,
+        "jobTerms": false
+      }
+    },
+    {
+      "name": "Chakrie robots policy",
+      "url": "https://chakrie.com/robots.txt",
+      "category": "robots-policy",
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://chakrie.com/robots.txt",
+      "contentType": "text/plain; charset=utf-8",
+      "bytesRead": 3293,
+      "robotsPolicy": {
+        "collectorAllowed": true,
+        "checkedUrl": "https://chakrie.com/jobs/jobs-in-bangladesh/",
+        "note": "Conservative check of all wildcard robots groups; not a vacancy feed."
+      },
+      "signals": {
+        "jobPostingJsonLd": false,
+        "rssOrAtom": false,
+        "deadlineTerms": false,
+        "jobTerms": false
+      }
+    },
+    {
+      "name": "Circular BD net robots policy",
+      "url": "https://circularbd.net/robots.txt",
+      "category": "robots-policy",
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://circularbd.net/robots.txt",
+      "contentType": "text/plain",
+      "bytesRead": 100,
+      "robotsPolicy": {
+        "collectorAllowed": true,
+        "checkedUrl": "https://circularbd.net/",
+        "note": "Conservative check of all wildcard robots groups; not a vacancy feed."
+      },
+      "signals": {
+        "jobPostingJsonLd": false,
+        "rssOrAtom": false,
+        "deadlineTerms": false,
+        "jobTerms": false
+      }
+    },
+    {
+      "name": "MyJobs robots policy",
+      "url": "https://myjobs.com.bd/robots.txt",
+      "category": "robots-policy",
+      "status": "error",
+      "message": "The read operation timed out"
+    },
+    {
+      "name": "Niyog robots policy",
+      "url": "https://jobs.niyog.co/robots.txt",
+      "category": "robots-policy",
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://jobs.niyog.co/robots.txt",
+      "contentType": "text/plain; charset=utf-8",
+      "bytesRead": 24,
+      "robotsPolicy": {
+        "collectorAllowed": true,
+        "checkedUrl": "https://jobs.niyog.co/",
+        "note": "Conservative check of all wildcard robots groups; not a vacancy feed."
+      },
+      "signals": {
+        "jobPostingJsonLd": false,
+        "rssOrAtom": false,
+        "deadlineTerms": false,
+        "jobTerms": false
+      }
+    },
+    {
+      "name": "JagoJobs robots policy",
+      "url": "https://jagojobs.com/robots.txt",
+      "category": "robots-policy",
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://jagojobs.com/robots.txt",
+      "contentType": "text/plain",
+      "bytesRead": 24,
+      "robotsPolicy": {
+        "collectorAllowed": true,
+        "checkedUrl": "https://jagojobs.com/",
+        "note": "Conservative check of all wildcard robots groups; not a vacancy feed."
+      },
+      "signals": {
+        "jobPostingJsonLd": false,
+        "rssOrAtom": false,
+        "deadlineTerms": false,
+        "jobTerms": false
+      }
+    },
+    {
+      "name": "Skill Jobs robots policy",
+      "url": "https://skill.jobs/robots.txt",
+      "category": "robots-policy",
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://skill.jobs/robots.txt",
+      "contentType": "text/plain",
+      "bytesRead": 349,
+      "robotsPolicy": {
+        "collectorAllowed": true,
+        "checkedUrl": "https://skill.jobs/",
+        "note": "Conservative check of all wildcard robots groups; not a vacancy feed."
+      },
+      "signals": {
+        "jobPostingJsonLd": false,
+        "rssOrAtom": false,
+        "deadlineTerms": false,
+        "jobTerms": true
+      }
+    },
+    {
+      "name": "Job.com.bd robots policy",
+      "url": "https://www.job.com.bd/robots.txt",
+      "category": "robots-policy",
+      "status": "error",
+      "message": "<urlopen error timed out>"
+    },
+    {
+      "name": "JobShathi robots policy",
+      "url": "https://jobshathi.com/robots.txt",
+      "category": "robots-policy",
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://jobshathi.com/robots.txt",
+      "contentType": "text/plain",
+      "bytesRead": 202,
+      "robotsPolicy": {
+        "collectorAllowed": true,
+        "checkedUrl": "https://jobshathi.com/sources",
+        "note": "Conservative check of all wildcard robots groups; not a vacancy feed."
+      },
+      "signals": {
+        "jobPostingJsonLd": false,
+        "rssOrAtom": false,
+        "deadlineTerms": false,
+        "jobTerms": false
+      }
+    },
+    {
+      "name": "Job Bangla jobs page",
+      "url": "https://jobbangla.bd/en/jobs",
+      "category": "discovery-private",
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://jobbangla.bd/en/jobs",
+      "contentType": "text/html",
+      "bytesRead": 31911,
+      "robotsPolicy": null,
+      "signals": {
+        "jobPostingJsonLd": false,
+        "rssOrAtom": false,
+        "deadlineTerms": false,
+        "jobTerms": true
+      }
+    },
+    {
+      "name": "Worklybd jobs page",
+      "url": "https://www.worklybd.com/jobs",
+      "category": "discovery-private",
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.worklybd.com/jobs",
+      "contentType": "text/html; charset=utf-8",
+      "bytesRead": 194251,
+      "robotsPolicy": null,
+      "signals": {
+        "jobPostingJsonLd": false,
+        "rssOrAtom": false,
+        "deadlineTerms": false,
+        "jobTerms": true
+      }
+    },
+    {
+      "name": "MyJobs listings page",
+      "url": "https://myjobs.com.bd/posted-jobs",
+      "category": "discovery-private",
+      "status": "error",
+      "message": "The read operation timed out"
+    },
+    {
+      "name": "Niyog jobs page",
+      "url": "https://jobs.niyog.co/",
+      "category": "discovery-private",
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://jobs.niyog.co/",
+      "contentType": "text/html;charset=utf-8",
+      "bytesRead": 32139,
+      "robotsPolicy": null,
+      "signals": {
+        "jobPostingJsonLd": false,
+        "rssOrAtom": false,
+        "deadlineTerms": false,
+        "jobTerms": true
+      }
+    },
+    {
+      "name": "JagoJobs listings page",
+      "url": "https://jagojobs.com/",
+      "category": "discovery-private",
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://jagojobs.com/",
+      "contentType": "text/html; charset=UTF-8",
+      "bytesRead": 377955,
+      "robotsPolicy": null,
+      "signals": {
+        "jobPostingJsonLd": false,
+        "rssOrAtom": false,
+        "deadlineTerms": true,
+        "jobTerms": true
+      }
+    },
+    {
+      "name": "JobShathi sources page",
+      "url": "https://jobshathi.com/sources",
+      "category": "discovery-government",
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://jobshathi.com/sources",
+      "contentType": "text/html; charset=utf-8",
+      "bytesRead": 445798,
+      "robotsPolicy": null,
+      "signals": {
+        "jobPostingJsonLd": false,
+        "rssOrAtom": false,
+        "deadlineTerms": false,
+        "jobTerms": true
+      }
+    },
+    {
+      "name": "Shomvob robots policy",
+      "url": "https://app.shomvob.co/robots.txt",
+      "category": "robots-policy",
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://app.shomvob.co/robots.txt",
+      "contentType": "text/plain",
+      "bytesRead": 241,
+      "robotsPolicy": {
+        "collectorAllowed": true,
+        "checkedUrl": "https://app.shomvob.co/robots.txt",
+        "note": "Conservative check of all wildcard robots groups; not a vacancy feed."
+      },
+      "signals": {
+        "jobPostingJsonLd": false,
+        "rssOrAtom": false,
+        "deadlineTerms": false,
+        "jobTerms": false
+      }
+    },
+    {
+      "name": "Youth Opportunities robots policy",
+      "url": "https://www.youthop.com/robots.txt",
+      "category": "robots-policy",
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.youthop.com/robots.txt",
+      "contentType": "text/plain; charset=utf-8",
+      "bytesRead": 67,
+      "robotsPolicy": {
+        "collectorAllowed": true,
+        "checkedUrl": "https://www.youthop.com/robots.txt",
+        "note": "Conservative check of all wildcard robots groups; not a vacancy feed."
+      },
+      "signals": {
+        "jobPostingJsonLd": false,
+        "rssOrAtom": false,
+        "deadlineTerms": false,
+        "jobTerms": false
+      }
     }
   ],
   "summary": {
-    "total": 23,
-    "reachable": 12,
+    "total": 41,
+    "reachable": 28,
     "httpErrors": 0,
-    "errors": 11
+    "errors": 13
   }
 }
