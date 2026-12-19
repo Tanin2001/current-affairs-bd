@@ -5,6 +5,7 @@ This diagnostic does not scrape or publish job records. It records HTTP access,
 page size and basic structured-data/feed signals for source evaluation.
 """
 from __future__ import annotations
+import concurrent.futures
 import datetime as dt
 import json
 import re
@@ -20,38 +21,52 @@ HEADERS = {
     "User-Agent": "Mozilla/5.0 (compatible; CurrentAffairsBD-SourceCheck/1.0; +https://tanin2001.github.io/current-affairs-bd/)",
     "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
 }
+# Official sources are authoritative for their own vacancies. Discovery portals
+# are leads only and must link back to the employer's circular/application page.
 SOURCES = [
     ("Teletalk Alljobs", "https://alljobs.teletalk.com.bd/en", "official-government"),
-    ("BPSC", "https://bpsc.gov.bd", "official-government"),
+    ("National Job Portal beta", "https://sqtc.jobs.gov.bd/", "official-government"),
+    ("BPSC notices", "https://bpsc.gov.bd", "official-government"),
+    ("BPSC Teletalk applications", "https://bpsc.teletalk.com.bd/", "official-government"),
     ("Bangladesh Bank e-Recruitment", "https://erecruitment.bb.org.bd", "official-bank"),
     ("DPE", "https://dpe.gov.bd", "official-education"),
     ("NTRCA", "https://ntrca.gov.bd", "official-education"),
     ("BJSC", "https://bjsc.gov.bd", "official-judicial"),
     ("BWDB Jobs", "https://jobs.bwdb.gov.bd", "official-government"),
+    ("PWD Teletalk", "https://pwd.teletalk.com.bd/", "official-government"),
+    ("PWD HRIS", "https://hris.pwd.gov.bd/", "official-government"),
+    ("BIWTA Jobs", "http://jobsbiwta.gov.bd/website/", "official-government"),
+    ("BADC Teletalk", "http://badc.teletalk.com.bd/", "official-government"),
+    ("BJRI Teletalk", "http://bjri.teletalk.com.bd/", "official-government"),
+    ("Department of Livestock Services", "http://job.dls.gov.bd/", "official-government"),
+    ("Bangladesh Shipping Corporation", "https://job.bsc.gov.bd/", "official-government"),
+    ("Bangladesh Coast Guard", "https://jobs.coastguard.gov.bd/", "official-government"),
+    ("Bangladesh Computer Council recruitment", "https://recruitment.bcc.gov.bd/exam/?lang=en", "official-government"),
     ("Bdjobs public jobs", "https://bdjobs.com/h/jobs/", "private-discovery"),
-    ("Alljobs private jobs", "https://alljobs.teletalk.com.bd/jobs/private", "private-discovery"),
     ("DhakaCareers", "https://dhakacareers.com/jobs/", "private-aggregator"),
     ("The CV Guy", "https://thecvguy.net/jobs-and-careertips/", "private-aggregator"),
 ]
 
-def probe(name: str, url: str, category: str) -> dict:
+def probe(source: tuple[str, str, str]) -> dict:
+    name, url, category = source
     req = urllib.request.Request(url, headers=HEADERS)
     try:
-        with urllib.request.urlopen(req, timeout=18) as response:
-            body = response.read(1_500_000)
+        with urllib.request.urlopen(req, timeout=12) as response:
+            body = response.read(1_000_000)
             content_type = response.headers.get("Content-Type", "")
-            text = body.decode("utf-8", "replace")
-            low = text.lower()
+            page = body.decode("utf-8", "replace")
+            low = page.lower()
+            compact = re.sub(r"\s+", "", low)
             return {
                 "name": name, "url": url, "category": category,
                 "status": "ok", "httpStatus": getattr(response, "status", 200),
                 "finalUrl": response.geturl(), "contentType": content_type,
                 "bytesRead": len(body),
                 "signals": {
-                    "jobPostingJsonLd": '"jobposting"' in low or '"@type":"jobposting"' in re.sub(r"\s+", "", low),
+                    "jobPostingJsonLd": '"jobposting"' in low or '"@type":"jobposting"' in compact,
                     "rssOrAtom": "rss" in content_type.lower() or "atom" in content_type.lower() or "<rss" in low[:5000],
                     "deadlineTerms": any(x in low for x in ("deadline", "last date", "application ends", "আবেদনের শেষ")),
-                    "jobTerms": any(x in low for x in ("career", "vacancy", "job circular", "নিয়োগ", "চাকরি")),
+                    "jobTerms": any(x in low for x in ("career", "vacancy", "job circular", "open jobs", "নিয়োগ", "চাকরি")),
                 },
             }
     except urllib.error.HTTPError as exc:
@@ -60,7 +75,10 @@ def probe(name: str, url: str, category: str) -> dict:
         return {"name": name, "url": url, "category": category, "status": "error", "message": str(exc)[:180]}
 
 def main() -> None:
-    results = [probe(*source) for source in SOURCES]
+    # Parallel, bounded probes keep the 15-minute workflow comfortably below
+    # its timeout even when one government portal is slow or temporarily down.
+    with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
+        results = list(pool.map(probe, SOURCES))
     report = {
         "checkedAt": dt.datetime.now(TZ).astimezone(dt.timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z"),
         "purpose": "availability-only; not proof of a current vacancy",
