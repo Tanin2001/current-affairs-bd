@@ -171,3 +171,15 @@ A further public-web review identified several additional sources with current j
 ### Remaining blocker
 
 As of this review, the repository has a working official Teletalk collection path, but no compliant, verified, free, no-token automated feed for broad private-sector jobs has been established. This is a genuine source-permission/data-access limitation, not a parser bug. Keep private-sector source links visible and do not fabricate an automated count. Part 3 is not complete until an authorised feed or employer-approved source integration is available and end-to-end publication is verified.
+
+
+## 9. Humanitarian and development-sector job source
+
+**ReliefWeb Jobs** (https://reliefweb.int/jobs) is added as a separate NGO / humanitarian job discovery link. ReliefWeb also provides a documented read/search API at https://api.reliefweb.int/v2/jobs. Its records can include Bangladesh as a country, job title, source organisation, creation and closing dates, application instructions and canonical listing URL.
+
+API integration is technically promising but not yet enabled: every request now requires a pre-approved, unique `appname`, which must be requested from ReliefWeb and approved. The API terms also require compliance with reuse limits and the rights of the original posting organisations. Do not hard-code an unapproved appname or treat the endpoint as unrestricted public-domain content. Once an approved appname exists, a Bangladesh-country query can be evaluated for a no-token read-only collector; each posting must still be checked against its publisher's conditions and deadline.
+
+Reference documentation:
+- https://apidoc.reliefweb.int/
+- https://apidoc.reliefweb.int/read/resources/jobs/
+- https://response.reliefweb.int/terms
