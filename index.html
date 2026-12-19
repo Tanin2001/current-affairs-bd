@@ -89,7 +89,7 @@ a.src{text-decoration:none;color:var(--g1);background:#e7f6f0;margin-left:6px;fo
 </head>
 <body>
 <div class="top"><div class="logo">📘 কারেন্ট অ্যাফেয়ার্স<small>Current Affairs • Bangladesh & World</small></div>
-<div class="row" style="flex-wrap:nowrap;align-items:center"><div class="seg"><button id="l-en">EN</button><button id="l-bn">বাং</button><button id="l-both" class="on">দুটোই</button></div><button class="ib" id="srch">🔍</button><button class="ib" id="inst" style="display:none">⬇</button><button class="ib" id="ref" title="Run priority collector: Current Affairs, Government & Private Jobs, then news and archives">↻</button><button class="ib" id="ai-update" title="Run priority update: Current Affairs, Private & Government Jobs, then news and archives">⚡</button></div></div>
+<div class="row" style="flex-wrap:nowrap;align-items:center"><div class="seg"><button id="l-en">EN</button><button id="l-bn">বাং</button><button id="l-both" class="on">দুটোই</button></div><button class="ib" id="srch">🔍</button><button class="ib" id="inst" style="display:none">⬇</button><button class="ib" id="ref" title="Reload latest published data">↻</button><button class="ib" id="ai-update" title="Run priority update: Current Affairs, Private & Government Jobs, then news and archives">⚡</button></div></div>
 <main id="app"></main>
 <nav><button data-t="home"><i>🏠</i>হোম</button><button data-t="affairs"><i>📚</i>কারেন্ট অ্যাফেয়ার্স</button><button data-t="newsToday"><i>📰</i>আজকের খবর</button><button data-t="jobs"><i>💼</i>চাকরি</button><button data-t="quiz"><i>🎯</i>কুইজ</button><button data-t="more"><i>☰</i>আরও</button></nav>
 <div id="toast"></div>
@@ -347,7 +347,7 @@ function rLive(a){
   c.appendChild(h('h2','','⚡ '+(L==='en'?'Live News Feed':'লাইভ নিউজ ফিড')));
   c.appendChild(h('p','',L==='en'?'Latest headlines collected from publisher RSS feeds. Publisher wording stays in its original language; translations are not automatically verified. New items are published to the shared database on the scheduled collector run.':'সংবাদমাধ্যমের RSS feed থেকে সংগৃহীত সর্বশেষ শিরোনাম। প্রকাশকের লেখা মূল ভাষায় রাখা হয়; স্বয়ংক্রিয় অনুবাদ যাচাই করা হয় না। Collector নির্ধারিত সময়ে shared database-এ নতুন খবর প্রকাশ করে।'));
   c.appendChild(h('div','src',L==='en'?'Collector schedule: every 15 minutes • Publisher timestamps are shown where supplied.':'প্রতি ১৫ মিনিটে মূল collector চালানোর সময়সূচি • সংবাদমাধ্যমের দেওয়া প্রকাশ-সময় থাকলে তা দেখানো হয়।'));
-  c.appendChild(h('p','',L==='en'?'↻ Refresh reloads the latest published data. ⚡ Update runs the free RSS and official-job collector. For AI-assisted research, bilingual explanations and reviewed GitHub updates, use the ChatGPT handoff below; it opens your own ChatGPT session and requires you to send/approve the task.':'Refresh বিনামূল্যের RSS ও সরকারি চাকরির collector চালায়। AI দিয়ে research, বাংলা-ইংরেজি ব্যাখ্যা এবং GitHub-এ review করা update করতে নিচের ChatGPT বাটন ব্যবহার করুন; এটি আপনার ChatGPT session খুলবে এবং task পাঠানো/অনুমোদন করা লাগবে।'));
+  c.appendChild(h('p','',L==='en'?'↻ Refresh reloads the latest published data. ⚡ Update runs the free RSS and official-job collector. For AI-assisted research, bilingual explanations and reviewed GitHub updates, use the ChatGPT handoff below; it opens your own ChatGPT session and requires you to send/approve the task.':'↻ Refresh সর্বশেষ প্রকাশিত তথ্য reload করে। ⚡ Update বিনামূল্যের RSS ও সরকারি চাকরির collector চালায়। AI দিয়ে research, বাংলা-ইংরেজি ব্যাখ্যা এবং GitHub-এ review করা update করতে নিচের ChatGPT বাটন ব্যবহার করুন; এটি আপনার ChatGPT session খুলবে এবং task পাঠানো/অনুমোদন করা লাগবে।'));
   var aiActions=h('div','row');aiActions.style.marginTop='10px';aiActions.appendChild(chatResearchLink('btn','🤖 '+(L==='en'?'Open ChatGPT research':'ChatGPT দিয়ে Research করুন')));c.appendChild(aiActions);
   a.appendChild(c);
   var rows=[];
@@ -573,7 +573,7 @@ async function runFullUpdate(btn){
     window.CA_AI_BUSY=false;btn.textContent=btn.id==='ref'?'↻':'⚡';btn.disabled=false;render();
   }
 }
-$('#l-en').onclick=function(){setLang('en')};$('#l-bn').onclick=function(){setLang('bn')};$('#l-both').onclick=function(){setLang('both')};$('#ref').onclick=function(){runFullUpdate($('#ref'))};$('#ai-update').onclick=function(){runFullUpdate($('#ai-update'))};$('#srch').onclick=function(){goTab('search')};
+$('#l-en').onclick=function(){setLang('en')};$('#l-bn').onclick=function(){setLang('bn')};$('#l-both').onclick=function(){setLang('both')};$('#ref').onclick=function(){refresh()};$('#ai-update').onclick=function(){runFullUpdate($('#ai-update'))};$('#srch').onclick=function(){goTab('search')};
 document.querySelectorAll('nav button').forEach(function(b){b.onclick=function(){goTab(b.dataset.t)}});
 window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();defer=e;$('#inst').style.display='inline-block'});$('#inst').onclick=function(){if(defer){defer.prompt();defer=null}};
 try{BM=JSON.parse(ls('ca3-bm')||'{}')||{}}catch(e){BM={}}try{HI=JSON.parse(ls('ca4-hist')||'[]')||[];WR=JSON.parse(ls('ca4-wr')||'[]')||[];MB=JSON.parse(ls('ca4-mb')||'[]')||[]}catch(e){}var sl=ls('ca3-l');if(sl)setLang(sl);else render();
