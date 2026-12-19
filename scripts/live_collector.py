@@ -26,7 +26,7 @@ NOW = dt.datetime.now(TZ)
 TODAY = NOW.date()
 MONTH_ID = TODAY.strftime("%Y-%m")
 YEAR_ID = TODAY.strftime("%Y")
-ENRICH_LIMIT_PER_RUN = 8  # Bound optional article fetches/translations inside the 15-minute job.
+ENRICH_LIMIT_PER_RUN = 2  # Keep optional translations within public endpoint rate limits.
 
 FEEDS = [
     # Bangladesh sources: prefer publisher RSS endpoints with recent third-party
@@ -877,7 +877,11 @@ def main():
                 if it.get("feed")=="rss": all_items.append(it)
         all_items.sort(key=lambda it:it.get("publishedAt",""),reverse=True)
         if all_items:
-            ed["top"]=[{"en":x.get("en",""),"bn":x.get("bn","")} for x in all_items[:4]]
+            from update_archive import exam_relevance
+            priority_items = [x for x in all_items
+                              if exam_relevance(x.get("en") or x.get("bn", ""),
+                                                x.get("d_en") or x.get("d_bn", ""))]
+            ed["top"]=[{"en":x.get("en",""),"bn":x.get("bn","")} for x in priority_items[:4]]
 
         def rollup(collection, key, title_en, title_bn):
             record=next((x for x in collection if x.get("date")==key),None)
@@ -894,8 +898,12 @@ def main():
                         dest={"cat":section["cat"],"title_en":section["title_en"],"title_bn":section["title_bn"],"items":[]}
                         record["sections"].append(dest); bycat[section["cat"]]=dest
                     item_key = canonical_url(item.get("url", ""))
-                    if not any(canonical_url(x.get("url", "")) == item_key for x in dest.get("items", [])):
+                    existing_index = next((i for i, old in enumerate(dest.get("items", []))
+                                            if canonical_url(old.get("url", "")) == item_key), None)
+                    if existing_index is None:
                         dest["items"].append(item); changed=True
+                    elif dest["items"][existing_index] != item:
+                        dest["items"][existing_index] = item; changed=True
             if changed or record.get("updatedAt") is None:
                 record["updatedAt"]=ed["updatedAt"]
 
@@ -906,12 +914,28 @@ def main():
         if not dig:
             dig={"date":date_id,"updatedAt":ed["updatedAt"],"topics":[],"mcqs":[]}
             store["digest"].append(dig)
-        existing_urls={canonical_url(x.get("url", "")) for x in dig.get("topics",[])}
-        for topic in added:
-            topic_key = canonical_url(topic.get("url", ""))
-            if topic_key not in existing_urls:
-                dig["topics"].append(topic)
-                existing_urls.add(topic_key)
+        existing_topics={canonical_url(x.get("url", "")):i for i,x in enumerate(dig.get("topics",[]))}
+        for section in ed.get("sections", []):
+            for item in section.get("items", []):
+                if item.get("feed") != "rss":
+                    continue
+                topic = {
+                    "cat": section.get("cat", ""),
+                    "title_en": item.get("en", ""),
+                    "title_bn": item.get("bn", ""),
+                    "sum_bn": item.get("d_bn", ""),
+                    "src": item.get("src", ""),
+                    "url": item.get("url", ""),
+                    "date": item.get("date", date_id),
+                    "publishedAt": item.get("publishedAt", ""),
+                    "feed": "rss",
+                }
+                topic_key = canonical_url(topic["url"])
+                if topic_key in existing_topics:
+                    dig["topics"][existing_topics[topic_key]] = topic
+                else:
+                    dig["topics"].append(topic)
+                    existing_topics[topic_key] = len(dig["topics"]) - 1
         dig["updatedAt"]=ed["updatedAt"]
 
     # Lower-priority historical clipping backfill runs after current affairs checks and both job collectors.
