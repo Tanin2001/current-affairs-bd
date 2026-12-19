@@ -9,7 +9,6 @@ https://tanin2001.github.io/current-affairs-bd/
 - `index.html`: website interface and Refresh button.
 - `data/store.json`: shared news, daily editions, newspaper digest, quizzes, job preparation and job circulars.
 - `scripts/live_collector.py`: free RSS headline and official Teletalk job-list collector.
-- `scripts/bdjobs_collector.py`: public Bdjobs private-sector listing collector.
 - `scripts/job_source_probe.py`: non-invasive availability checks for official recruitment portals and the Bdjobs robots policy; see `docs/JOB_SOURCE_REGISTER.md`.
 - `.github/workflows/live-updates.yml`: primary scheduled collector (four times per hour, every 15 minutes).
 - `.github/workflows/live-updates-backup.yml`: manual fallback collector; it has no schedule, so it cannot duplicate the primary schedule.
