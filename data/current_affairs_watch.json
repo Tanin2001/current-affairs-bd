@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-19T20:12:57+06:00",
+  "checkedAt": "2026-12-19T20:18:25+06:00",
   "status": "warning",
   "feedSuccess": 8,
   "feedTotal": 10,
@@ -26,7 +26,7 @@
     {
       "source": "The Business Standard",
       "status": "ok",
-      "items": 8
+      "items": 7
     },
     {
       "source": "The Daily Star",

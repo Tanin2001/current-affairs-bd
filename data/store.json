@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T14:13:57Z",
+  "updatedAt": "2026-12-19T14:19:29Z",
   "note": "Historical archives use up to 30 linked newspaper clippings per month from the Bangladesh Parliament Library e-Clipping service for 2025 and 2026; these are selected linked headlines, not full-text newspaper reproductions. Curated exam-focused Current Affairs are maintained separately in data/current_affairs.json, with Bangladesh and International categories and related MCQs in Quiz Center. The live RSS/Teletalk collector runs on an approximate 15-minute GitHub Actions schedule.",
   "editions": [
     {
       "date": "2026-12-19",
       "source": "live-feed",
-      "updatedAt": "2026-12-19T14:13:13Z",
+      "updatedAt": "2026-12-19T14:18:41Z",
       "title_en": "Daily Current Affairs — 2026-12-19",
       "title_bn": "দৈনিক কারেন্ট অ্যাফেয়ার্স — 2026-12-19",
       "top": [
@@ -795,7 +795,8 @@
               "publishedAt": "2026-12-19T05:42:09Z",
               "date": "2026-12-19",
               "sourceLanguage": "bn",
-              "translationStatus": "source-language-only"
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-19"
             },
             {
               "src": "The Business Standard",
@@ -942,7 +943,8 @@
               "publishedAt": "2026-12-19T04:21:13Z",
               "date": "2026-12-19",
               "sourceLanguage": "bn",
-              "translationStatus": "source-language-only"
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-19"
             },
             {
               "src": "The Business Standard",
@@ -6048,6 +6050,28 @@
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
               "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191837",
+              "en": "",
+              "bn": "কিশোরগঞ্জের নির্বাচনে কারসাজি হলে আইনশৃঙ্খলা পরিস্থিতির অবনতি হতে পারে",
+              "d_en": "",
+              "d_bn": "জাগোনিউজ২৪ বাংলাদেশের শীর্ষস্থানীয় অনলাইন নিউজ পোর্টাল। রাজনীতি, অর্থনীতি, খেলাধুলা ও বিনোদনসহ দেশ-বিদেশের সর্বশেষ ব্রেকিং নিউজ ও নির্ভরযোগ্য সংবাদের জন্য সাথেই থাকুন জাগোনিউজ২৪-এর। কিশোরগঞ্জ-৩ (করিমগঞ্জ-তাড়াইল) আসনের উপনির্বাচনে কোনো ধরনের কারসাজি বা ‘ইঞ্জিনিয়ারিং’ হলে আইনশৃঙ্খলা পরিস্থিতির অবনতি হতে পারে বলে আশঙ্কা প্রকাশ করেছেন জামায়াতে ইসলামীর প্রার্থী প্রফেসর কর্নেল (অব.) ডা. জেহাদ খান। শনিবার (১৯ ডিসেম্বর) বিকেলে করিমগঞ্জ উপজেলার সমিতিবাজার এলাকায় নির্বাচনি প্রচারের সময় সাংবাদিকদের সঙ্গে আলাপকালে এ কথা বলেন তিনি। জেহাদ খান বলেন, ‘ভোটাররা আমাকে বলছেন, আগের মতো যদি আবার নির্বাচনে উল্টাপাল্টা করা হয়, এবার কিন্তু আমরা ছাড়ব না। প্রয়োজনে খুন-খারাবি করব, জ্বালাও-পোড়াও করব। আমি সাধারণত আগ্রাসী মনোভাবে বিশ্বাসী নই। আমি শান্তিপূর্ণ নির্বাচনের পক্ষপাতী। আমার দলের নেতাকর্মীদের নিয়ন্ত্রণ করতে পারলেও অন্য দলের নেতাকর্মীদের ওপর আমার নিয়ন্ত্রণ নেই। সরকারি সংস্থাগুলো সঠিক দায়িত্ব পালনে ব্যর্থ হলে এর প্রতিক্রিয়ায় মানুষ আইন নিজের হাতে তুলে নিতে পারে বলে আমার আশঙ্কা।’ ভোটারদের নির্ভয়ে ভোটকেন্দ্রে যাওয়ার আহ্বান জানিয়ে তিনি বলেন, ‘নানাভাবে ভোটারদের হুমকি-ধমকি দেওয়া হচ্ছে, যাতে তারা ভোট দিতে না যান। আমার সমর্থকদেরও হয়রানি করা হচ্ছে। এসব হুমকিতে ভয় পেলে চলবে না। আমি একমাত্র আল্লাহকে ভয় করি। আপনারাও আল্লাহকে ভয় করবেন, কারও হুমকিতে ভীত হবেন না।’ তিনি আরও বলেন, ‘কেউ আমাকে ভোট দিতে গিয়ে আহত হলে তার চিকিৎসার দায়িত্ব আমি নেব। কেউ নিহত হলে সেই পরিবারের দায়িত্বও ইনশাআল্লাহ আমি নেব। ভোটারদের হতাশ হওয়ার কিছু নেই। সাহসের সঙ্গে ভোট দিতে যাবেন। কারও রক্তচক্ষুকে ভয় পাবেন না।’ আগের নির্বাচনের প্রসঙ্গ টেনে জেহাদ খান বলেন, ‘গত নির্বাচনে আমি ১ লাখ ২ হাজার ভোট পেয়েছিলাম। সেখানে ইঞ্জিনিয়ারিংয়ের বিষয়টি সর্বজনস্বীকৃত। প্রকৃত ভোটের হিসাব করা হলে আমার ভোট আরও বেশি হওয়ার কথা ছিল। পরাজয় মেনে নিয়েও আমি মাঠ ছাড়িনি। গত ৯-১০ মাসে এলাকায় অনেক মেডিকেল ক্যাম্প করেছি, মানুষের পাশে থেকেছি। এভাবে তাদের হৃদয়ের কাছে পৌঁছেছি।’ নির্বাচনকে সরকারের ভাবমূর্তির জন্য গুরুত্বপূর্ণ পরীক্ষা উল্লেখ করে তিনি বলেন, ‘সরকারও এখানে একটি স্বচ্ছ নির্বাচন চায় বলে আমার মনে হয়। এই নির্বাচনে সরকারি দলের প্রার্থী হারলেও সরকারের পতন হবে না বা কোনো ক্ষতি হবে না। বরং সরকারের অধীনে সুষ্ঠু নির্বাচন সম্ভব, সেই বার্তা যাবে। কিন্তু সরকারি হস্তক্ষেপ বা ইঞ্জিনিয়ারিং হলে সরকারের ভাবমূর্তি সংকটে পড়বে। এর সুদূরপ্রসারী প্রভাব পড়তে পারে এবং ভবিষ্যতে সরকার পতনের আন্দোলনের ইস্যু হয়ে উঠতে পারে।’ নির্বাচনে আইনশৃঙ্খলা রক্ষার প্রস্তুতি নিয়েও প্রশ্ন তোলেন জামায়াতের এই প্রার্থী। তিনি বলেন, ‘আইনশৃঙ্খলা বাহিনী এখনো সেভাবে প্রস্তুত বলে মনে হচ্ছে না। গত নির্বাচনে সেনাবাহিনী ছিল। তাদের উপস্থিতিতেও আচরণবিধি লঙ্ঘনের ঘটনা ঘটেছিল, যা তারা শক্ত হাতে দমন করেছিল। এবার সেনাবাহিনী না থাকলে আইনশৃঙ্খলা পরিস্থিতি কীভাবে নিয়ন্ত্রণ করা হবে, তা নিয়ে প্রশ্ন রয়েছে। আমি রিটার্নিং কর্মকর্তাকেও এ বিষয়ে প্রশ্ন করেছি। কিন্তু কারা দায়িত্ব পালন করবে, সে বিষয়ে এখনো স্পষ্ট ধারণা পাইনি।’ নিজের জনপ্রিয়তার কথা তুলে ধরে জেহাদ খান বলেন, ‘গত নির্বাচনে পাওয়া ১ লাখ ২ হাজার ভোট শুধু জামায়াতের ভোট নয়, এটি আমার ব্যক্তিগত গ্রহণযোগ্যতার প্রতিফলন। আমি একজন অধ্যাপক, অবসরপ্রাপ্ত কর্নেল ও হৃদরোগ বিশেষজ্ঞ। করিমগঞ্জ-তাড়াইলের এমন খুব কম গ্রাম আছে, যেখানকার রোগীদের আমি চিকিৎসা করিনি। আমাদের পরিবারের উদ্যোগে একটি মেডিকেল কলেজ প্রতিষ্ঠা করা হয়েছে, যেখানে প্রতিদিন মানুষ চিকিৎসাসেবা পাচ্ছেন।’ উল্লেখ্য, গত ১৮ ডিসেম্বর প্রতীক বরাদ্দের পর কিশোরগঞ্জ-৩ আসনে নির্বাচনী প্রচার শুরু করেন প্রার্থীরা। আগামী ১০ জানুয়ারি এ আসনে ভোটগ্রহণ অনুষ্ঠিত হবে। এ আসনে জামায়াতে ইসলামীর প্রার্থী প্রফেসর কর্নেল (অব.) ডা. জেহাদ খান দাঁড়িপাল্লা প্রতীকে প্রতিদ্বন্দ্বিতা করছেন। এ ছাড়া বিএনপি মনোনীত প্রার্থী সাইফুল ইসলাম সুমন ধানের শীষ, ইসলামী আন্দোলন বাংলাদেশের প্রার্থী আলমগীর হোসেন হাতপাখা এবং বাংলাদেশ খেলাফত মজলিসের প্রার্থী মাওলানা ফজলুর রহমান রিকশা প্রতীক নিয়ে নির্বাচনে অংশ নিচ্ছেন।",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-19T14:17:54Z",
+              "date": "2026-12-19",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-19",
+              "det": {
+                "upd": "2026-12-19T14:17:54Z",
+                "what": "জাগোনিউজ২৪ বাংলাদেশের শীর্ষস্থানীয় অনলাইন নিউজ পোর্টাল। রাজনীতি, অর্থনীতি, খেলাধুলা ও বিনোদনসহ দেশ-বিদেশের সর্বশেষ ব্রেকিং নিউজ ও নির্ভরযোগ্য সংবাদের জন্য সাথেই থাকুন জাগোনিউজ২৪-এর। কিশোরগঞ্জ-৩ (করিমগঞ্জ-তাড়াইল) আসনের উপনির্বাচনে কোনো ধরনের কারসাজি বা ‘ইঞ্জিনিয়ারিং’ হলে আইনশৃঙ্খলা পরিস্থিতির অবনতি হতে পারে বলে আশঙ্কা প্রকাশ করেছেন জামায়াতে ইসলামীর প্রার্থী প্রফেসর কর্নেল (অব.) ডা. জেহাদ খান। শনিবার (১৯ ডিসেম্বর) বিকেলে করিমগঞ্জ উপজেলার সমিতিবাজার এলাকায় নির্বাচনি প্রচারের সময় সাংবাদিকদের সঙ্গে আলাপকালে এ কথা বলেন তিনি। জেহাদ খান বলেন, ‘ভোটাররা আমাকে বলছেন, আগের মতো যদি আবার নির্বাচনে উল্টাপাল্টা করা হয়, এবার কিন্তু আমরা ছাড়ব না। প্রয়োজনে খুন-খারাবি করব, জ্বালাও-পোড়াও করব। আমি সাধারণত আগ্রাসী মনোভাবে বিশ্বাসী নই। আমি শান্তিপূর্ণ নির্বাচনের পক্ষপাতী। আমার দলের নেতাকর্মীদের নিয়ন্ত্রণ করতে পারলেও অন্য দলের নেতাকর্মীদের ওপর আমার নিয়ন্ত্রণ নেই। সরকারি সংস্থাগুলো সঠিক দায়িত্ব পালনে ব্যর্থ হলে এর প্রতিক্রিয়ায় মানুষ আইন নিজের হাতে তুলে নিতে পারে বলে আমার আশঙ্কা।’ ভোটারদের নির্ভয়ে ভোটকেন্দ্রে যাওয়ার আহ্বান জানিয়ে তিনি বলেন, ‘নানাভাবে ভোটারদের হুমকি-ধমকি দেওয়া হচ্ছে, যাতে তারা ভোট দিতে না যান। আমার সমর্থকদেরও হয়রানি করা হচ্ছে। এসব হুমকিতে ভয় পেলে চলবে না। আমি একমাত্র আল্লাহকে ভয় করি। আপনারাও আল্লাহকে ভয় করবেন, কারও হুমকিতে ভীত হবেন না।’ তিনি আরও বলেন, ‘কেউ আমাকে ভোট দিতে গিয়ে আহত হলে তার চিকিৎসার দায়িত্ব আমি নেব। কেউ নিহত হলে সেই পরিবারের দায়িত্বও ইনশাআল্লাহ আমি নেব। ভোটারদের হতাশ হওয়ার কিছু নেই। সাহসের সঙ্গে ভোট দিতে যাবেন। কারও রক্তচক্ষুকে ভয় পাবেন না।’ আগের নির্বাচনের প্রসঙ্গ টেনে জেহাদ খান বলেন, ‘গত নির্বাচনে আমি ১ লাখ ২ হাজার ভোট পেয়েছিলাম। সেখানে ইঞ্জিনিয়ারিংয়ের বিষয়টি সর্বজনস্বীকৃত। প্রকৃত ভোটের হিসাব করা হলে আমার ভোট আরও বেশি হওয়ার কথা ছিল। পরাজয় মেনে নিয়েও আমি মাঠ ছাড়িনি। গত ৯-১০ মাসে এলাকায় অনেক মেডিকেল ক্যাম্প করেছি, মানুষের পাশে থেকেছি। এভাবে তাদের হৃদয়ের কাছে পৌঁছেছি"
+              },
+              "detailSource": "Original publisher RSS/article; no independent fact-check performed"
             }
           ]
         },
@@ -7421,6 +7445,28 @@
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "translated",
               "sourceLanguage": "en"
+            },
+            {
+              "src": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
+              "en": "Sydney to host William's environmental Earthshot Prize in 2027",
+              "bn": "",
+              "d_en": "Watch: Earthshot released this video announcing Australia as its next host The Australian city of Sydney has been picked to host next year's Earthshot Prize, the Prince of Wales's award for environmental innovations. It will be the first time the prize, which was founded by Prince William in 2020 and gives a million pounds to five projects each year, will be hosted in the Pacific region. The prince said he was \"delighted\" by the choice of host, adding: \"The region is on the frontline of so many of the challenges our planet faces, yet from Indigenous rangers protecting ancient deserts to communities reviving entire ocean ecosystems, people are rising to meet them.\" This year's prize-giving ceremony was hosted by Mumbai, India in November. Among this year's winners was a project protecting marine wildlife in the waters around the small Pacific island nation of Niue. Prince William announced next year's host city in a short film featuring a number of well-known Australians. \"I am utterly thrilled that you are coming to my home country,\" singer Kylie Minogue can be seen telling the prince. She previously performed at the Earthshot Prize Award Ceremony in Rio de Janeiro in 2025. \"There have been so many amazing climate solutions and innovations coming out of Australia, we are world leaders,\" said actress Cate Blanchett. \"How wonderful the prize is coming home.\" News that Earthshot Prize was heading next to Australia was perhaps one of the worst-kept royal secrets after Prince William was heard telling guests in Mumbai: \"Big year next year, Australia!\" There is speculation that his attendance at the award ceremony, likely to be towards the end of next year, could form part of an official trip to Australia. The Prince and Princess of Wales last visited Australia in 2014 with their eldest son, Prince George, who was then eight months old. The royal couple have not yet taken all three of their children on an overseas royal tour.",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "sourceLanguage": "en",
+              "publishedAt": "2026-12-19T13:01:23Z",
+              "date": "2026-12-19",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-19",
+              "det": {
+                "upd": "2026-12-19T13:01:23Z",
+                "what": "Watch: Earthshot released this video announcing Australia as its next host The Australian city of Sydney has been picked to host next year's Earthshot Prize, the Prince of Wales's award for environmental innovations. It will be the first time the prize, which was founded by Prince William in 2020 and gives a million pounds to five projects each year, will be hosted in the Pacific region. The prince said he was \"delighted\" by the choice of host, adding: \"The region is on the frontline of so many of the challenges our planet faces, yet from Indigenous rangers protecting ancient deserts to communities reviving entire ocean ecosystems, people are rising to meet them.\" This year's prize-giving ceremony was hosted by Mumbai, India in November. Among this year's winners was a project protecting marine wildlife in the waters around the small Pacific island nation of Niue. Prince William announced next year's host city in a short film featuring a number of well-known Australians. \"I am utterly thrilled that you are coming to my home country,\" singer Kylie Minogue can be seen telling the prince. She previously performed at the Earthshot Prize Award Ceremony in Rio de Janeiro in 2025. \"There have been so many amazing climate solutions and innovations coming out of Australia, we are world leaders,\" said actress Cate Blanchett. \"How wonderful the prize is coming home.\" News that Earthshot Prize was heading next to Australia was perhaps one of the worst-kept royal secrets after Prince William was heard telling guests in Mumbai: \"Big year next year, Australia!\" There is speculation that his attendance at the award ceremony, likely to be towards the end of next year, could form part of an official trip to Australia. The Prince and Princess of Wales last visited Australia in 2014 with t"
+              },
+              "detailSource": "Original publisher RSS/article; no independent fact-check performed"
             }
           ]
         },
@@ -60029,7 +60075,7 @@
     {
       "date": "2026-12",
       "source": "researched-archive",
-      "updatedAt": "2026-12-19T14:13:13Z",
+      "updatedAt": "2026-12-19T14:18:41Z",
       "title_en": "December 2026 — Monthly Affairs",
       "title_bn": "মাসিক কারেন্ট অ্যাফেয়ার্স — ডিসেম্বর ২০২৬",
       "top": [
@@ -85439,6 +85485,28 @@
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
               "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191837",
+              "en": "",
+              "bn": "কিশোরগঞ্জের নির্বাচনে কারসাজি হলে আইনশৃঙ্খলা পরিস্থিতির অবনতি হতে পারে",
+              "d_en": "",
+              "d_bn": "জাগোনিউজ২৪ বাংলাদেশের শীর্ষস্থানীয় অনলাইন নিউজ পোর্টাল। রাজনীতি, অর্থনীতি, খেলাধুলা ও বিনোদনসহ দেশ-বিদেশের সর্বশেষ ব্রেকিং নিউজ ও নির্ভরযোগ্য সংবাদের জন্য সাথেই থাকুন জাগোনিউজ২৪-এর। কিশোরগঞ্জ-৩ (করিমগঞ্জ-তাড়াইল) আসনের উপনির্বাচনে কোনো ধরনের কারসাজি বা ‘ইঞ্জিনিয়ারিং’ হলে আইনশৃঙ্খলা পরিস্থিতির অবনতি হতে পারে বলে আশঙ্কা প্রকাশ করেছেন জামায়াতে ইসলামীর প্রার্থী প্রফেসর কর্নেল (অব.) ডা. জেহাদ খান। শনিবার (১৯ ডিসেম্বর) বিকেলে করিমগঞ্জ উপজেলার সমিতিবাজার এলাকায় নির্বাচনি প্রচারের সময় সাংবাদিকদের সঙ্গে আলাপকালে এ কথা বলেন তিনি। জেহাদ খান বলেন, ‘ভোটাররা আমাকে বলছেন, আগের মতো যদি আবার নির্বাচনে উল্টাপাল্টা করা হয়, এবার কিন্তু আমরা ছাড়ব না। প্রয়োজনে খুন-খারাবি করব, জ্বালাও-পোড়াও করব। আমি সাধারণত আগ্রাসী মনোভাবে বিশ্বাসী নই। আমি শান্তিপূর্ণ নির্বাচনের পক্ষপাতী। আমার দলের নেতাকর্মীদের নিয়ন্ত্রণ করতে পারলেও অন্য দলের নেতাকর্মীদের ওপর আমার নিয়ন্ত্রণ নেই। সরকারি সংস্থাগুলো সঠিক দায়িত্ব পালনে ব্যর্থ হলে এর প্রতিক্রিয়ায় মানুষ আইন নিজের হাতে তুলে নিতে পারে বলে আমার আশঙ্কা।’ ভোটারদের নির্ভয়ে ভোটকেন্দ্রে যাওয়ার আহ্বান জানিয়ে তিনি বলেন, ‘নানাভাবে ভোটারদের হুমকি-ধমকি দেওয়া হচ্ছে, যাতে তারা ভোট দিতে না যান। আমার সমর্থকদেরও হয়রানি করা হচ্ছে। এসব হুমকিতে ভয় পেলে চলবে না। আমি একমাত্র আল্লাহকে ভয় করি। আপনারাও আল্লাহকে ভয় করবেন, কারও হুমকিতে ভীত হবেন না।’ তিনি আরও বলেন, ‘কেউ আমাকে ভোট দিতে গিয়ে আহত হলে তার চিকিৎসার দায়িত্ব আমি নেব। কেউ নিহত হলে সেই পরিবারের দায়িত্বও ইনশাআল্লাহ আমি নেব। ভোটারদের হতাশ হওয়ার কিছু নেই। সাহসের সঙ্গে ভোট দিতে যাবেন। কারও রক্তচক্ষুকে ভয় পাবেন না।’ আগের নির্বাচনের প্রসঙ্গ টেনে জেহাদ খান বলেন, ‘গত নির্বাচনে আমি ১ লাখ ২ হাজার ভোট পেয়েছিলাম। সেখানে ইঞ্জিনিয়ারিংয়ের বিষয়টি সর্বজনস্বীকৃত। প্রকৃত ভোটের হিসাব করা হলে আমার ভোট আরও বেশি হওয়ার কথা ছিল। পরাজয় মেনে নিয়েও আমি মাঠ ছাড়িনি। গত ৯-১০ মাসে এলাকায় অনেক মেডিকেল ক্যাম্প করেছি, মানুষের পাশে থেকেছি। এভাবে তাদের হৃদয়ের কাছে পৌঁছেছি।’ নির্বাচনকে সরকারের ভাবমূর্তির জন্য গুরুত্বপূর্ণ পরীক্ষা উল্লেখ করে তিনি বলেন, ‘সরকারও এখানে একটি স্বচ্ছ নির্বাচন চায় বলে আমার মনে হয়। এই নির্বাচনে সরকারি দলের প্রার্থী হারলেও সরকারের পতন হবে না বা কোনো ক্ষতি হবে না। বরং সরকারের অধীনে সুষ্ঠু নির্বাচন সম্ভব, সেই বার্তা যাবে। কিন্তু সরকারি হস্তক্ষেপ বা ইঞ্জিনিয়ারিং হলে সরকারের ভাবমূর্তি সংকটে পড়বে। এর সুদূরপ্রসারী প্রভাব পড়তে পারে এবং ভবিষ্যতে সরকার পতনের আন্দোলনের ইস্যু হয়ে উঠতে পারে।’ নির্বাচনে আইনশৃঙ্খলা রক্ষার প্রস্তুতি নিয়েও প্রশ্ন তোলেন জামায়াতের এই প্রার্থী। তিনি বলেন, ‘আইনশৃঙ্খলা বাহিনী এখনো সেভাবে প্রস্তুত বলে মনে হচ্ছে না। গত নির্বাচনে সেনাবাহিনী ছিল। তাদের উপস্থিতিতেও আচরণবিধি লঙ্ঘনের ঘটনা ঘটেছিল, যা তারা শক্ত হাতে দমন করেছিল। এবার সেনাবাহিনী না থাকলে আইনশৃঙ্খলা পরিস্থিতি কীভাবে নিয়ন্ত্রণ করা হবে, তা নিয়ে প্রশ্ন রয়েছে। আমি রিটার্নিং কর্মকর্তাকেও এ বিষয়ে প্রশ্ন করেছি। কিন্তু কারা দায়িত্ব পালন করবে, সে বিষয়ে এখনো স্পষ্ট ধারণা পাইনি।’ নিজের জনপ্রিয়তার কথা তুলে ধরে জেহাদ খান বলেন, ‘গত নির্বাচনে পাওয়া ১ লাখ ২ হাজার ভোট শুধু জামায়াতের ভোট নয়, এটি আমার ব্যক্তিগত গ্রহণযোগ্যতার প্রতিফলন। আমি একজন অধ্যাপক, অবসরপ্রাপ্ত কর্নেল ও হৃদরোগ বিশেষজ্ঞ। করিমগঞ্জ-তাড়াইলের এমন খুব কম গ্রাম আছে, যেখানকার রোগীদের আমি চিকিৎসা করিনি। আমাদের পরিবারের উদ্যোগে একটি মেডিকেল কলেজ প্রতিষ্ঠা করা হয়েছে, যেখানে প্রতিদিন মানুষ চিকিৎসাসেবা পাচ্ছেন।’ উল্লেখ্য, গত ১৮ ডিসেম্বর প্রতীক বরাদ্দের পর কিশোরগঞ্জ-৩ আসনে নির্বাচনী প্রচার শুরু করেন প্রার্থীরা। আগামী ১০ জানুয়ারি এ আসনে ভোটগ্রহণ অনুষ্ঠিত হবে। এ আসনে জামায়াতে ইসলামীর প্রার্থী প্রফেসর কর্নেল (অব.) ডা. জেহাদ খান দাঁড়িপাল্লা প্রতীকে প্রতিদ্বন্দ্বিতা করছেন। এ ছাড়া বিএনপি মনোনীত প্রার্থী সাইফুল ইসলাম সুমন ধানের শীষ, ইসলামী আন্দোলন বাংলাদেশের প্রার্থী আলমগীর হোসেন হাতপাখা এবং বাংলাদেশ খেলাফত মজলিসের প্রার্থী মাওলানা ফজলুর রহমান রিকশা প্রতীক নিয়ে নির্বাচনে অংশ নিচ্ছেন।",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-19T14:17:54Z",
+              "date": "2026-12-19",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-19",
+              "det": {
+                "upd": "2026-12-19T14:17:54Z",
+                "what": "জাগোনিউজ২৪ বাংলাদেশের শীর্ষস্থানীয় অনলাইন নিউজ পোর্টাল। রাজনীতি, অর্থনীতি, খেলাধুলা ও বিনোদনসহ দেশ-বিদেশের সর্বশেষ ব্রেকিং নিউজ ও নির্ভরযোগ্য সংবাদের জন্য সাথেই থাকুন জাগোনিউজ২৪-এর। কিশোরগঞ্জ-৩ (করিমগঞ্জ-তাড়াইল) আসনের উপনির্বাচনে কোনো ধরনের কারসাজি বা ‘ইঞ্জিনিয়ারিং’ হলে আইনশৃঙ্খলা পরিস্থিতির অবনতি হতে পারে বলে আশঙ্কা প্রকাশ করেছেন জামায়াতে ইসলামীর প্রার্থী প্রফেসর কর্নেল (অব.) ডা. জেহাদ খান। শনিবার (১৯ ডিসেম্বর) বিকেলে করিমগঞ্জ উপজেলার সমিতিবাজার এলাকায় নির্বাচনি প্রচারের সময় সাংবাদিকদের সঙ্গে আলাপকালে এ কথা বলেন তিনি। জেহাদ খান বলেন, ‘ভোটাররা আমাকে বলছেন, আগের মতো যদি আবার নির্বাচনে উল্টাপাল্টা করা হয়, এবার কিন্তু আমরা ছাড়ব না। প্রয়োজনে খুন-খারাবি করব, জ্বালাও-পোড়াও করব। আমি সাধারণত আগ্রাসী মনোভাবে বিশ্বাসী নই। আমি শান্তিপূর্ণ নির্বাচনের পক্ষপাতী। আমার দলের নেতাকর্মীদের নিয়ন্ত্রণ করতে পারলেও অন্য দলের নেতাকর্মীদের ওপর আমার নিয়ন্ত্রণ নেই। সরকারি সংস্থাগুলো সঠিক দায়িত্ব পালনে ব্যর্থ হলে এর প্রতিক্রিয়ায় মানুষ আইন নিজের হাতে তুলে নিতে পারে বলে আমার আশঙ্কা।’ ভোটারদের নির্ভয়ে ভোটকেন্দ্রে যাওয়ার আহ্বান জানিয়ে তিনি বলেন, ‘নানাভাবে ভোটারদের হুমকি-ধমকি দেওয়া হচ্ছে, যাতে তারা ভোট দিতে না যান। আমার সমর্থকদেরও হয়রানি করা হচ্ছে। এসব হুমকিতে ভয় পেলে চলবে না। আমি একমাত্র আল্লাহকে ভয় করি। আপনারাও আল্লাহকে ভয় করবেন, কারও হুমকিতে ভীত হবেন না।’ তিনি আরও বলেন, ‘কেউ আমাকে ভোট দিতে গিয়ে আহত হলে তার চিকিৎসার দায়িত্ব আমি নেব। কেউ নিহত হলে সেই পরিবারের দায়িত্বও ইনশাআল্লাহ আমি নেব। ভোটারদের হতাশ হওয়ার কিছু নেই। সাহসের সঙ্গে ভোট দিতে যাবেন। কারও রক্তচক্ষুকে ভয় পাবেন না।’ আগের নির্বাচনের প্রসঙ্গ টেনে জেহাদ খান বলেন, ‘গত নির্বাচনে আমি ১ লাখ ২ হাজার ভোট পেয়েছিলাম। সেখানে ইঞ্জিনিয়ারিংয়ের বিষয়টি সর্বজনস্বীকৃত। প্রকৃত ভোটের হিসাব করা হলে আমার ভোট আরও বেশি হওয়ার কথা ছিল। পরাজয় মেনে নিয়েও আমি মাঠ ছাড়িনি। গত ৯-১০ মাসে এলাকায় অনেক মেডিকেল ক্যাম্প করেছি, মানুষের পাশে থেকেছি। এভাবে তাদের হৃদয়ের কাছে পৌঁছেছি"
+              },
+              "detailSource": "Original publisher RSS/article; no independent fact-check performed"
             }
           ]
         },
@@ -86932,6 +87000,28 @@
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "translated",
               "sourceLanguage": "en"
+            },
+            {
+              "src": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
+              "en": "Sydney to host William's environmental Earthshot Prize in 2027",
+              "bn": "",
+              "d_en": "Watch: Earthshot released this video announcing Australia as its next host The Australian city of Sydney has been picked to host next year's Earthshot Prize, the Prince of Wales's award for environmental innovations. It will be the first time the prize, which was founded by Prince William in 2020 and gives a million pounds to five projects each year, will be hosted in the Pacific region. The prince said he was \"delighted\" by the choice of host, adding: \"The region is on the frontline of so many of the challenges our planet faces, yet from Indigenous rangers protecting ancient deserts to communities reviving entire ocean ecosystems, people are rising to meet them.\" This year's prize-giving ceremony was hosted by Mumbai, India in November. Among this year's winners was a project protecting marine wildlife in the waters around the small Pacific island nation of Niue. Prince William announced next year's host city in a short film featuring a number of well-known Australians. \"I am utterly thrilled that you are coming to my home country,\" singer Kylie Minogue can be seen telling the prince. She previously performed at the Earthshot Prize Award Ceremony in Rio de Janeiro in 2025. \"There have been so many amazing climate solutions and innovations coming out of Australia, we are world leaders,\" said actress Cate Blanchett. \"How wonderful the prize is coming home.\" News that Earthshot Prize was heading next to Australia was perhaps one of the worst-kept royal secrets after Prince William was heard telling guests in Mumbai: \"Big year next year, Australia!\" There is speculation that his attendance at the award ceremony, likely to be towards the end of next year, could form part of an official trip to Australia. The Prince and Princess of Wales last visited Australia in 2014 with their eldest son, Prince George, who was then eight months old. The royal couple have not yet taken all three of their children on an overseas royal tour.",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "sourceLanguage": "en",
+              "publishedAt": "2026-12-19T13:01:23Z",
+              "date": "2026-12-19",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-19",
+              "det": {
+                "upd": "2026-12-19T13:01:23Z",
+                "what": "Watch: Earthshot released this video announcing Australia as its next host The Australian city of Sydney has been picked to host next year's Earthshot Prize, the Prince of Wales's award for environmental innovations. It will be the first time the prize, which was founded by Prince William in 2020 and gives a million pounds to five projects each year, will be hosted in the Pacific region. The prince said he was \"delighted\" by the choice of host, adding: \"The region is on the frontline of so many of the challenges our planet faces, yet from Indigenous rangers protecting ancient deserts to communities reviving entire ocean ecosystems, people are rising to meet them.\" This year's prize-giving ceremony was hosted by Mumbai, India in November. Among this year's winners was a project protecting marine wildlife in the waters around the small Pacific island nation of Niue. Prince William announced next year's host city in a short film featuring a number of well-known Australians. \"I am utterly thrilled that you are coming to my home country,\" singer Kylie Minogue can be seen telling the prince. She previously performed at the Earthshot Prize Award Ceremony in Rio de Janeiro in 2025. \"There have been so many amazing climate solutions and innovations coming out of Australia, we are world leaders,\" said actress Cate Blanchett. \"How wonderful the prize is coming home.\" News that Earthshot Prize was heading next to Australia was perhaps one of the worst-kept royal secrets after Prince William was heard telling guests in Mumbai: \"Big year next year, Australia!\" There is speculation that his attendance at the award ceremony, likely to be towards the end of next year, could form part of an official trip to Australia. The Prince and Princess of Wales last visited Australia in 2014 with t"
+              },
+              "detailSource": "Original publisher RSS/article; no independent fact-check performed"
             }
           ]
         },
@@ -96635,7 +96725,8 @@
               "publishedAt": "2026-12-19T05:42:09Z",
               "date": "2026-12-19",
               "sourceLanguage": "bn",
-              "translationStatus": "source-language-only"
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-19"
             },
             {
               "src": "The Business Standard",
@@ -96782,7 +96873,8 @@
               "publishedAt": "2026-12-19T04:21:13Z",
               "date": "2026-12-19",
               "sourceLanguage": "bn",
-              "translationStatus": "source-language-only"
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-19"
             },
             {
               "src": "The Business Standard",
@@ -111941,7 +112033,7 @@
     {
       "date": "2026",
       "source": "researched-archive",
-      "updatedAt": "2026-12-19T14:13:13Z",
+      "updatedAt": "2026-12-19T14:18:41Z",
       "title_en": "Yearly Current Affairs — 2026",
       "title_bn": "বার্ষিক কারেন্ট অ্যাফেয়ার্স — ২০২৬",
       "top": [
@@ -137833,6 +137925,28 @@
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
               "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191837",
+              "en": "",
+              "bn": "কিশোরগঞ্জের নির্বাচনে কারসাজি হলে আইনশৃঙ্খলা পরিস্থিতির অবনতি হতে পারে",
+              "d_en": "",
+              "d_bn": "জাগোনিউজ২৪ বাংলাদেশের শীর্ষস্থানীয় অনলাইন নিউজ পোর্টাল। রাজনীতি, অর্থনীতি, খেলাধুলা ও বিনোদনসহ দেশ-বিদেশের সর্বশেষ ব্রেকিং নিউজ ও নির্ভরযোগ্য সংবাদের জন্য সাথেই থাকুন জাগোনিউজ২৪-এর। কিশোরগঞ্জ-৩ (করিমগঞ্জ-তাড়াইল) আসনের উপনির্বাচনে কোনো ধরনের কারসাজি বা ‘ইঞ্জিনিয়ারিং’ হলে আইনশৃঙ্খলা পরিস্থিতির অবনতি হতে পারে বলে আশঙ্কা প্রকাশ করেছেন জামায়াতে ইসলামীর প্রার্থী প্রফেসর কর্নেল (অব.) ডা. জেহাদ খান। শনিবার (১৯ ডিসেম্বর) বিকেলে করিমগঞ্জ উপজেলার সমিতিবাজার এলাকায় নির্বাচনি প্রচারের সময় সাংবাদিকদের সঙ্গে আলাপকালে এ কথা বলেন তিনি। জেহাদ খান বলেন, ‘ভোটাররা আমাকে বলছেন, আগের মতো যদি আবার নির্বাচনে উল্টাপাল্টা করা হয়, এবার কিন্তু আমরা ছাড়ব না। প্রয়োজনে খুন-খারাবি করব, জ্বালাও-পোড়াও করব। আমি সাধারণত আগ্রাসী মনোভাবে বিশ্বাসী নই। আমি শান্তিপূর্ণ নির্বাচনের পক্ষপাতী। আমার দলের নেতাকর্মীদের নিয়ন্ত্রণ করতে পারলেও অন্য দলের নেতাকর্মীদের ওপর আমার নিয়ন্ত্রণ নেই। সরকারি সংস্থাগুলো সঠিক দায়িত্ব পালনে ব্যর্থ হলে এর প্রতিক্রিয়ায় মানুষ আইন নিজের হাতে তুলে নিতে পারে বলে আমার আশঙ্কা।’ ভোটারদের নির্ভয়ে ভোটকেন্দ্রে যাওয়ার আহ্বান জানিয়ে তিনি বলেন, ‘নানাভাবে ভোটারদের হুমকি-ধমকি দেওয়া হচ্ছে, যাতে তারা ভোট দিতে না যান। আমার সমর্থকদেরও হয়রানি করা হচ্ছে। এসব হুমকিতে ভয় পেলে চলবে না। আমি একমাত্র আল্লাহকে ভয় করি। আপনারাও আল্লাহকে ভয় করবেন, কারও হুমকিতে ভীত হবেন না।’ তিনি আরও বলেন, ‘কেউ আমাকে ভোট দিতে গিয়ে আহত হলে তার চিকিৎসার দায়িত্ব আমি নেব। কেউ নিহত হলে সেই পরিবারের দায়িত্বও ইনশাআল্লাহ আমি নেব। ভোটারদের হতাশ হওয়ার কিছু নেই। সাহসের সঙ্গে ভোট দিতে যাবেন। কারও রক্তচক্ষুকে ভয় পাবেন না।’ আগের নির্বাচনের প্রসঙ্গ টেনে জেহাদ খান বলেন, ‘গত নির্বাচনে আমি ১ লাখ ২ হাজার ভোট পেয়েছিলাম। সেখানে ইঞ্জিনিয়ারিংয়ের বিষয়টি সর্বজনস্বীকৃত। প্রকৃত ভোটের হিসাব করা হলে আমার ভোট আরও বেশি হওয়ার কথা ছিল। পরাজয় মেনে নিয়েও আমি মাঠ ছাড়িনি। গত ৯-১০ মাসে এলাকায় অনেক মেডিকেল ক্যাম্প করেছি, মানুষের পাশে থেকেছি। এভাবে তাদের হৃদয়ের কাছে পৌঁছেছি।’ নির্বাচনকে সরকারের ভাবমূর্তির জন্য গুরুত্বপূর্ণ পরীক্ষা উল্লেখ করে তিনি বলেন, ‘সরকারও এখানে একটি স্বচ্ছ নির্বাচন চায় বলে আমার মনে হয়। এই নির্বাচনে সরকারি দলের প্রার্থী হারলেও সরকারের পতন হবে না বা কোনো ক্ষতি হবে না। বরং সরকারের অধীনে সুষ্ঠু নির্বাচন সম্ভব, সেই বার্তা যাবে। কিন্তু সরকারি হস্তক্ষেপ বা ইঞ্জিনিয়ারিং হলে সরকারের ভাবমূর্তি সংকটে পড়বে। এর সুদূরপ্রসারী প্রভাব পড়তে পারে এবং ভবিষ্যতে সরকার পতনের আন্দোলনের ইস্যু হয়ে উঠতে পারে।’ নির্বাচনে আইনশৃঙ্খলা রক্ষার প্রস্তুতি নিয়েও প্রশ্ন তোলেন জামায়াতের এই প্রার্থী। তিনি বলেন, ‘আইনশৃঙ্খলা বাহিনী এখনো সেভাবে প্রস্তুত বলে মনে হচ্ছে না। গত নির্বাচনে সেনাবাহিনী ছিল। তাদের উপস্থিতিতেও আচরণবিধি লঙ্ঘনের ঘটনা ঘটেছিল, যা তারা শক্ত হাতে দমন করেছিল। এবার সেনাবাহিনী না থাকলে আইনশৃঙ্খলা পরিস্থিতি কীভাবে নিয়ন্ত্রণ করা হবে, তা নিয়ে প্রশ্ন রয়েছে। আমি রিটার্নিং কর্মকর্তাকেও এ বিষয়ে প্রশ্ন করেছি। কিন্তু কারা দায়িত্ব পালন করবে, সে বিষয়ে এখনো স্পষ্ট ধারণা পাইনি।’ নিজের জনপ্রিয়তার কথা তুলে ধরে জেহাদ খান বলেন, ‘গত নির্বাচনে পাওয়া ১ লাখ ২ হাজার ভোট শুধু জামায়াতের ভোট নয়, এটি আমার ব্যক্তিগত গ্রহণযোগ্যতার প্রতিফলন। আমি একজন অধ্যাপক, অবসরপ্রাপ্ত কর্নেল ও হৃদরোগ বিশেষজ্ঞ। করিমগঞ্জ-তাড়াইলের এমন খুব কম গ্রাম আছে, যেখানকার রোগীদের আমি চিকিৎসা করিনি। আমাদের পরিবারের উদ্যোগে একটি মেডিকেল কলেজ প্রতিষ্ঠা করা হয়েছে, যেখানে প্রতিদিন মানুষ চিকিৎসাসেবা পাচ্ছেন।’ উল্লেখ্য, গত ১৮ ডিসেম্বর প্রতীক বরাদ্দের পর কিশোরগঞ্জ-৩ আসনে নির্বাচনী প্রচার শুরু করেন প্রার্থীরা। আগামী ১০ জানুয়ারি এ আসনে ভোটগ্রহণ অনুষ্ঠিত হবে। এ আসনে জামায়াতে ইসলামীর প্রার্থী প্রফেসর কর্নেল (অব.) ডা. জেহাদ খান দাঁড়িপাল্লা প্রতীকে প্রতিদ্বন্দ্বিতা করছেন। এ ছাড়া বিএনপি মনোনীত প্রার্থী সাইফুল ইসলাম সুমন ধানের শীষ, ইসলামী আন্দোলন বাংলাদেশের প্রার্থী আলমগীর হোসেন হাতপাখা এবং বাংলাদেশ খেলাফত মজলিসের প্রার্থী মাওলানা ফজলুর রহমান রিকশা প্রতীক নিয়ে নির্বাচনে অংশ নিচ্ছেন।",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-19T14:17:54Z",
+              "date": "2026-12-19",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-19",
+              "det": {
+                "upd": "2026-12-19T14:17:54Z",
+                "what": "জাগোনিউজ২৪ বাংলাদেশের শীর্ষস্থানীয় অনলাইন নিউজ পোর্টাল। রাজনীতি, অর্থনীতি, খেলাধুলা ও বিনোদনসহ দেশ-বিদেশের সর্বশেষ ব্রেকিং নিউজ ও নির্ভরযোগ্য সংবাদের জন্য সাথেই থাকুন জাগোনিউজ২৪-এর। কিশোরগঞ্জ-৩ (করিমগঞ্জ-তাড়াইল) আসনের উপনির্বাচনে কোনো ধরনের কারসাজি বা ‘ইঞ্জিনিয়ারিং’ হলে আইনশৃঙ্খলা পরিস্থিতির অবনতি হতে পারে বলে আশঙ্কা প্রকাশ করেছেন জামায়াতে ইসলামীর প্রার্থী প্রফেসর কর্নেল (অব.) ডা. জেহাদ খান। শনিবার (১৯ ডিসেম্বর) বিকেলে করিমগঞ্জ উপজেলার সমিতিবাজার এলাকায় নির্বাচনি প্রচারের সময় সাংবাদিকদের সঙ্গে আলাপকালে এ কথা বলেন তিনি। জেহাদ খান বলেন, ‘ভোটাররা আমাকে বলছেন, আগের মতো যদি আবার নির্বাচনে উল্টাপাল্টা করা হয়, এবার কিন্তু আমরা ছাড়ব না। প্রয়োজনে খুন-খারাবি করব, জ্বালাও-পোড়াও করব। আমি সাধারণত আগ্রাসী মনোভাবে বিশ্বাসী নই। আমি শান্তিপূর্ণ নির্বাচনের পক্ষপাতী। আমার দলের নেতাকর্মীদের নিয়ন্ত্রণ করতে পারলেও অন্য দলের নেতাকর্মীদের ওপর আমার নিয়ন্ত্রণ নেই। সরকারি সংস্থাগুলো সঠিক দায়িত্ব পালনে ব্যর্থ হলে এর প্রতিক্রিয়ায় মানুষ আইন নিজের হাতে তুলে নিতে পারে বলে আমার আশঙ্কা।’ ভোটারদের নির্ভয়ে ভোটকেন্দ্রে যাওয়ার আহ্বান জানিয়ে তিনি বলেন, ‘নানাভাবে ভোটারদের হুমকি-ধমকি দেওয়া হচ্ছে, যাতে তারা ভোট দিতে না যান। আমার সমর্থকদেরও হয়রানি করা হচ্ছে। এসব হুমকিতে ভয় পেলে চলবে না। আমি একমাত্র আল্লাহকে ভয় করি। আপনারাও আল্লাহকে ভয় করবেন, কারও হুমকিতে ভীত হবেন না।’ তিনি আরও বলেন, ‘কেউ আমাকে ভোট দিতে গিয়ে আহত হলে তার চিকিৎসার দায়িত্ব আমি নেব। কেউ নিহত হলে সেই পরিবারের দায়িত্বও ইনশাআল্লাহ আমি নেব। ভোটারদের হতাশ হওয়ার কিছু নেই। সাহসের সঙ্গে ভোট দিতে যাবেন। কারও রক্তচক্ষুকে ভয় পাবেন না।’ আগের নির্বাচনের প্রসঙ্গ টেনে জেহাদ খান বলেন, ‘গত নির্বাচনে আমি ১ লাখ ২ হাজার ভোট পেয়েছিলাম। সেখানে ইঞ্জিনিয়ারিংয়ের বিষয়টি সর্বজনস্বীকৃত। প্রকৃত ভোটের হিসাব করা হলে আমার ভোট আরও বেশি হওয়ার কথা ছিল। পরাজয় মেনে নিয়েও আমি মাঠ ছাড়িনি। গত ৯-১০ মাসে এলাকায় অনেক মেডিকেল ক্যাম্প করেছি, মানুষের পাশে থেকেছি। এভাবে তাদের হৃদয়ের কাছে পৌঁছেছি"
+              },
+              "detailSource": "Original publisher RSS/article; no independent fact-check performed"
             }
           ]
         },
@@ -139354,6 +139468,28 @@
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "translated",
               "sourceLanguage": "en"
+            },
+            {
+              "src": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
+              "en": "Sydney to host William's environmental Earthshot Prize in 2027",
+              "bn": "",
+              "d_en": "Watch: Earthshot released this video announcing Australia as its next host The Australian city of Sydney has been picked to host next year's Earthshot Prize, the Prince of Wales's award for environmental innovations. It will be the first time the prize, which was founded by Prince William in 2020 and gives a million pounds to five projects each year, will be hosted in the Pacific region. The prince said he was \"delighted\" by the choice of host, adding: \"The region is on the frontline of so many of the challenges our planet faces, yet from Indigenous rangers protecting ancient deserts to communities reviving entire ocean ecosystems, people are rising to meet them.\" This year's prize-giving ceremony was hosted by Mumbai, India in November. Among this year's winners was a project protecting marine wildlife in the waters around the small Pacific island nation of Niue. Prince William announced next year's host city in a short film featuring a number of well-known Australians. \"I am utterly thrilled that you are coming to my home country,\" singer Kylie Minogue can be seen telling the prince. She previously performed at the Earthshot Prize Award Ceremony in Rio de Janeiro in 2025. \"There have been so many amazing climate solutions and innovations coming out of Australia, we are world leaders,\" said actress Cate Blanchett. \"How wonderful the prize is coming home.\" News that Earthshot Prize was heading next to Australia was perhaps one of the worst-kept royal secrets after Prince William was heard telling guests in Mumbai: \"Big year next year, Australia!\" There is speculation that his attendance at the award ceremony, likely to be towards the end of next year, could form part of an official trip to Australia. The Prince and Princess of Wales last visited Australia in 2014 with their eldest son, Prince George, who was then eight months old. The royal couple have not yet taken all three of their children on an overseas royal tour.",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "sourceLanguage": "en",
+              "publishedAt": "2026-12-19T13:01:23Z",
+              "date": "2026-12-19",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-19",
+              "det": {
+                "upd": "2026-12-19T13:01:23Z",
+                "what": "Watch: Earthshot released this video announcing Australia as its next host The Australian city of Sydney has been picked to host next year's Earthshot Prize, the Prince of Wales's award for environmental innovations. It will be the first time the prize, which was founded by Prince William in 2020 and gives a million pounds to five projects each year, will be hosted in the Pacific region. The prince said he was \"delighted\" by the choice of host, adding: \"The region is on the frontline of so many of the challenges our planet faces, yet from Indigenous rangers protecting ancient deserts to communities reviving entire ocean ecosystems, people are rising to meet them.\" This year's prize-giving ceremony was hosted by Mumbai, India in November. Among this year's winners was a project protecting marine wildlife in the waters around the small Pacific island nation of Niue. Prince William announced next year's host city in a short film featuring a number of well-known Australians. \"I am utterly thrilled that you are coming to my home country,\" singer Kylie Minogue can be seen telling the prince. She previously performed at the Earthshot Prize Award Ceremony in Rio de Janeiro in 2025. \"There have been so many amazing climate solutions and innovations coming out of Australia, we are world leaders,\" said actress Cate Blanchett. \"How wonderful the prize is coming home.\" News that Earthshot Prize was heading next to Australia was perhaps one of the worst-kept royal secrets after Prince William was heard telling guests in Mumbai: \"Big year next year, Australia!\" There is speculation that his attendance at the award ceremony, likely to be towards the end of next year, could form part of an official trip to Australia. The Prince and Princess of Wales last visited Australia in 2014 with t"
+              },
+              "detailSource": "Original publisher RSS/article; no independent fact-check performed"
             }
           ]
         },
@@ -149701,7 +149837,8 @@
               "publishedAt": "2026-12-19T05:42:09Z",
               "date": "2026-12-19",
               "sourceLanguage": "bn",
-              "translationStatus": "source-language-only"
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-19"
             },
             {
               "src": "The Business Standard",
@@ -149848,7 +149985,8 @@
               "publishedAt": "2026-12-19T04:21:13Z",
               "date": "2026-12-19",
               "sourceLanguage": "bn",
-              "translationStatus": "source-language-only"
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-19"
             },
             {
               "src": "The Business Standard",
@@ -165048,7 +165186,7 @@
   "digest": [
     {
       "date": "2026-12-19",
-      "updatedAt": "2026-12-19T14:13:13Z",
+      "updatedAt": "2026-12-19T14:18:41Z",
       "topics": [
         {
           "cat": "intl",
@@ -171470,6 +171608,32 @@
           "url": "https://www.thedailystar.net/news/news/suspected-spies-face-legal-action-home-minister-4364676",
           "date": "2026-12-19",
           "publishedAt": "2026-12-19T13:15:23Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "",
+          "title_bn": "কিশোরগঞ্জের নির্বাচনে কারসাজি হলে আইনশৃঙ্খলা পরিস্থিতির অবনতি হতে পারে",
+          "sourceLanguage": "bn",
+          "translationStatus": "source-language-only",
+          "sum_bn": "জাগোনিউজ২৪ বাংলাদেশের শীর্ষস্থানীয় অনলাইন নিউজ পোর্টাল। রাজনীতি, অর্থনীতি, খেলাধুলা ও বিনোদনসহ দেশ-বিদেশের সর্বশেষ ব্রেকিং নিউজ ও নির্ভরযোগ্য সংবাদের জন্য সাথেই থাকুন জাগোনিউজ২৪-এর। কিশোরগঞ্জ-৩ (করিমগঞ্জ-তাড়াইল) আসনের উপনির্বাচনে কোনো ধরনের কারসাজি বা ‘ইঞ্জিনিয়ারিং’ হলে আইনশৃঙ্খলা পরিস্থিতির অবনতি হতে পারে বলে আশঙ্কা প্রকাশ করেছেন জামায়াতে ইসলামীর প্রার্থী প্রফেসর কর্নেল (অব.) ডা. জেহাদ খান। শনিবার (১৯ ডিসেম্বর) বিকেলে করিমগঞ্জ উপজেলার সমিতিবাজার এলাকায় নির্বাচনি প্রচারের সময় সাংবাদিকদের সঙ্গে আলাপকালে এ কথা বলেন তিনি। জেহাদ খান বলেন, ‘ভোটাররা আমাকে বলছেন, আগের মতো যদি আবার নির্বাচনে উল্টাপাল্টা করা হয়, এবার কিন্তু আমরা ছাড়ব না। প্রয়োজনে খুন-খারাবি করব, জ্বালাও-পোড়াও করব। আমি সাধারণত আগ্রাসী মনোভাবে বিশ্বাসী নই। আমি শান্তিপূর্ণ নির্বাচনের পক্ষপাতী। আমার দলের নেতাকর্মীদের নিয়ন্ত্রণ করতে পারলেও অন্য দলের নেতাকর্মীদের ওপর আমার নিয়ন্ত্রণ নেই। সরকারি সংস্থাগুলো সঠিক দায়িত্ব পালনে ব্যর্থ হলে এর প্রতিক্রিয়ায় মানুষ আইন নিজের হাতে তুলে নিতে পারে বলে আমার আশঙ্কা।’ ভোটারদের নির্ভয়ে ভোটকেন্দ্রে যাওয়ার আহ্বান জানিয়ে তিনি বলেন, ‘নানাভাবে ভোটারদের হুমকি-ধমকি দেওয়া হচ্ছে, যাতে তারা ভোট দিতে না যান। আমার সমর্থকদেরও হয়রানি করা হচ্ছে। এসব হুমকিতে ভয় পেলে চলবে না। আমি একমাত্র আল্লাহকে ভয় করি। আপনারাও আল্লাহকে ভয় করবেন, কারও হুমকিতে ভীত হবেন না।’ তিনি আরও বলেন, ‘কেউ আমাকে ভোট দিতে গিয়ে আহত হলে তার চিকিৎসার দায়িত্ব আমি নেব। কেউ নিহত হলে সেই পরিবারের দায়িত্বও ইনশাআল্লাহ আমি নেব। ভোটারদের হতাশ হওয়ার কিছু নেই। সাহসের সঙ্গে ভোট দিতে যাবেন। কারও রক্তচক্ষুকে ভয় পাবেন না।’ আগের নির্বাচনের প্রসঙ্গ টেনে জেহাদ খান বলেন, ‘গত নির্বাচনে আমি ১ লাখ ২ হাজার ভোট পেয়েছিলাম। সেখানে ইঞ্জিনিয়ারিংয়ের বিষয়টি সর্বজনস্বীকৃত। প্রকৃত ভোটের হিসাব করা হলে আমার ভোট আরও বেশি হওয়ার কথা ছিল। পরাজয় মেনে নিয়েও আমি মাঠ ছাড়িনি। গত ৯-১০ মাসে এলাকায় অনেক মেডিকেল ক্যাম্প করেছি, মানুষের পাশে থেকেছি। এভাবে তাদের হৃদয়ের কাছে পৌঁছেছি।’ নির্বাচনকে সরকারের ভাবমূর্তির জন্য গুরুত্বপূর্ণ পরীক্ষা উল্লেখ করে তিনি বলেন, ‘সরকারও এখানে একটি স্বচ্ছ নির্বাচন চায় বলে আমার মনে হয়। এই নির্বাচনে সরকারি দলের প্রার্থী হারলেও সরকারের পতন হবে না বা কোনো ক্ষতি হবে না। বরং সরকারের অধীনে সুষ্ঠু নির্বাচন সম্ভব, সেই বার্তা যাবে। কিন্তু সরকারি হস্তক্ষেপ বা ইঞ্জিনিয়ারিং হলে সরকারের ভাবমূর্তি সংকটে পড়বে। এর সুদূরপ্রসারী প্রভাব পড়তে পারে এবং ভবিষ্যতে সরকার পতনের আন্দোলনের ইস্যু হয়ে উঠতে পারে।’ নির্বাচনে আইনশৃঙ্খলা রক্ষার প্রস্তুতি নিয়েও প্রশ্ন তোলেন জামায়াতের এই প্রার্থী। তিনি বলেন, ‘আইনশৃঙ্খলা বাহিনী এখনো সেভাবে প্রস্তুত বলে মনে হচ্ছে না। গত নির্বাচনে সেনাবাহিনী ছিল। তাদের উপস্থিতিতেও আচরণবিধি লঙ্ঘনের ঘটনা ঘটেছিল, যা তারা শক্ত হাতে দমন করেছিল। এবার সেনাবাহিনী না থাকলে আইনশৃঙ্খলা পরিস্থিতি কীভাবে নিয়ন্ত্রণ করা হবে, তা নিয়ে প্রশ্ন রয়েছে। আমি রিটার্নিং কর্মকর্তাকেও এ বিষয়ে প্রশ্ন করেছি। কিন্তু কারা দায়িত্ব পালন করবে, সে বিষয়ে এখনো স্পষ্ট ধারণা পাইনি।’ নিজের জনপ্রিয়তার কথা তুলে ধরে জেহাদ খান বলেন, ‘গত নির্বাচনে পাওয়া ১ লাখ ২ হাজার ভোট শুধু জামায়াতের ভোট নয়, এটি আমার ব্যক্তিগত গ্রহণযোগ্যতার প্রতিফলন। আমি একজন অধ্যাপক, অবসরপ্রাপ্ত কর্নেল ও হৃদরোগ বিশেষজ্ঞ। করিমগঞ্জ-তাড়াইলের এমন খুব কম গ্রাম আছে, যেখানকার রোগীদের আমি চিকিৎসা করিনি। আমাদের পরিবারের উদ্যোগে একটি মেডিকেল কলেজ প্রতিষ্ঠা করা হয়েছে, যেখানে প্রতিদিন মানুষ চিকিৎসাসেবা পাচ্ছেন।’ উল্লেখ্য, গত ১৮ ডিসেম্বর প্রতীক বরাদ্দের পর কিশোরগঞ্জ-৩ আসনে নির্বাচনী প্রচার শুরু করেন প্রার্থীরা। আগামী ১০ জানুয়ারি এ আসনে ভোটগ্রহণ অনুষ্ঠিত হবে। এ আসনে জামায়াতে ইসলামীর প্রার্থী প্রফেসর কর্নেল (অব.) ডা. জেহাদ খান দাঁড়িপাল্লা প্রতীকে প্রতিদ্বন্দ্বিতা করছেন। এ ছাড়া বিএনপি মনোনীত প্রার্থী সাইফুল ইসলাম সুমন ধানের শীষ, ইসলামী আন্দোলন বাংলাদেশের প্রার্থী আলমগীর হোসেন হাতপাখা এবং বাংলাদেশ খেলাফত মজলিসের প্রার্থী মাওলানা ফজলুর রহমান রিকশা প্রতীক নিয়ে নির্বাচনে অংশ নিচ্ছেন।",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1191837",
+          "date": "2026-12-19",
+          "publishedAt": "2026-12-19T14:17:54Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "env",
+          "title_en": "Sydney to host William's environmental Earthshot Prize in 2027",
+          "title_bn": "",
+          "sourceLanguage": "en",
+          "translationStatus": "source-language-only",
+          "sum_bn": "",
+          "src": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-19",
+          "publishedAt": "2026-12-19T13:01:23Z",
           "feed": "rss"
         }
       ],
@@ -214351,7 +214515,7 @@
     ]
   },
   "collectorStatus": {
-    "checkedAt": "2026-12-19T14:13:57Z",
+    "checkedAt": "2026-12-19T14:19:29Z",
     "intervalMinutes": 15,
     "status": "warning",
     "feeds": [
@@ -214372,13 +214536,13 @@
         "source": "bdnews24",
         "status": "ok",
         "items": 20,
-        "seconds": 0.2
+        "seconds": 0.1
       },
       {
         "source": "The Business Standard",
         "status": "ok",
         "items": 20,
-        "seconds": 0.9
+        "seconds": 0.1
       },
       {
         "source": "The Daily Star",
@@ -214397,7 +214561,7 @@
         "source": "Jago News 24",
         "status": "ok",
         "items": 80,
-        "seconds": 1.3
+        "seconds": 0.9
       },
       {
         "source": "BBC News বাংলা",
@@ -214408,8 +214572,8 @@
       {
         "source": "BBC World",
         "status": "ok",
-        "items": 22,
-        "seconds": 0.0
+        "items": 24,
+        "seconds": 0.1
       },
       {
         "source": "UN News",
@@ -214425,7 +214589,7 @@
       "status": "ok",
       "activeJobs": 42,
       "circularLinks": 29,
-      "checkedAt": "2026-12-19T14:13:57Z"
+      "checkedAt": "2026-12-19T14:19:29Z"
     },
     "privateJobs": {
       "status": "error",
@@ -214435,12 +214599,12 @@
       "checkedAt": "2026-12-19"
     },
     "privateJobsChanged": false,
-    "newRssStories": 7,
+    "newRssStories": 2,
     "existingStoriesEnriched": 0,
-    "legacyPlaceholdersRemoved": 809,
+    "legacyPlaceholdersRemoved": 816,
     "titleBackfillAttempts": 2,
     "archiveHeadlinesAdded": 0,
-    "jobsChanged": true,
+    "jobsChanged": false,
     "result": "published"
   },
   "privateJobStatus": {
