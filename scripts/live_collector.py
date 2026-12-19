@@ -127,6 +127,19 @@ def canonical_url(url: str) -> str:
         return (url or "").strip()
 
 
+def deduplicate_feed_entries(entries: list[dict], limit: int = 100) -> list[dict]:
+    """Keep the newest entry per canonical article URL across all publisher feeds."""
+    unique: dict[str, dict] = {}
+    for item in entries:
+        key = canonical_url(item.get("url", ""))
+        if not key:
+            continue
+        current = unique.get(key)
+        if current is None or item.get("publishedAt", "") > current.get("publishedAt", ""):
+            unique[key] = item
+    return sorted(unique.values(), key=lambda item: item.get("publishedAt", ""), reverse=True)[:limit]
+
+
 def clean(s: str) -> str:
     s = re.sub(r"<[^>]+>", " ", s or "")
     s = re.sub(r"<!\[CDATA\[(.*?)\]\]>", r"\1", s, flags=re.S)
@@ -830,12 +843,7 @@ def main():
                                 "message": str(e)[:240]})
             print(f"Feed skipped ({source}): {e}",file=sys.stderr)
     # Deduplicate RSS entries by canonical article URL, newest first.
-    unique={}
-    for x in found:
-        key = canonical_url(x["url"])
-        if key not in unique or x.get("publishedAt", "") > unique[key].get("publishedAt", ""):
-            unique[key] = x
-    found=sorted(unique.values(),key=lambda x:x.get("publishedAt",""),reverse=True)[:100]
+    found = deduplicate_feed_entries(found, limit=100)
     date_id=TODAY.isoformat()
     had_edition=any(x.get("date")==date_id for x in store["editions"])
     ed=ensure_edition(store,date_id)
