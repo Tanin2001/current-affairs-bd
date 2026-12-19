@@ -4,6 +4,7 @@ import unittest
 from unittest.mock import patch
 
 import live_collector as collector
+import current_affairs_watch as watch
 
 
 class CollectorQualityTests(unittest.TestCase):
@@ -135,6 +136,16 @@ class CollectorQualityTests(unittest.TestCase):
         self.assertEqual(item["translationStatus"], "source-language-only")
         self.assertEqual(store["editions"][0]["top"][0]["en"], "")
         self.assertEqual(store["digest"][0]["topics"][0]["title_en"], "শিরোনাম")
+
+    def test_bangla_feed_classifies_international_story_as_international(self):
+        self.assertEqual(
+            watch.category_for("BBC News বাংলা", "bn", "ইরানে নতুন সিদ্ধান্ত", ""),
+            "intl",
+        )
+        self.assertEqual(
+            watch.category_for("BBC News বাংলা", "bn", "বাংলাদেশে নতুন সিদ্ধান্ত", ""),
+            "bd",
+        )
 
 
 if __name__ == "__main__":
