@@ -41,10 +41,12 @@ This register separates **official recruitment publishers** from **discovery por
 
 ## 4. Current implementation status
 
-- Government: the existing Teletalk live-jobs collector is working in the latest verified run (42 active listings reported on 2026-12-19).
-- Private: the existing DhakaCareers collector failed to parse current listings in the latest run and currently reports an error/zero active records.
-- Bdjobs has no official public API identified in this review. Paid third-party API/scraper services are not suitable for the project's no-cost requirement.
-- The next implementation step is to probe public source accessibility and structured job data from GitHub Actions, then add only sources that pass repeatable tests.
+- Government: the existing Teletalk live-jobs collector remains the automated vacancy feed. The source probe also checks the official portals listed above, but a reachable website is not the same as an automatically parsed vacancy feed.
+- Private: `scripts/bdjobs_collector.py` is wired into the scheduled GitHub Actions workflow. It stores only public structured listing metadata (title, employer, location, posting/deadline dates and source URL); it does not copy full job descriptions.
+- Bdjobs has no public official API identified for this free project. The collector uses public pages only and fails safely if structured vacancy data is unavailable; it does not bypass login or bot controls.
+- DhakaCareers remains a registered secondary discovery link. Its legacy parser is not treated as a verified live feed unless a run successfully parses current listings.
+- `scripts/job_source_probe.py` records reachability and basic page signals for official and private portals in `data/job_source_health.json`. This is a source-health report, not proof that a vacancy is open or that every circular has been collected.
+- The workflow validates job records and JSON before publishing. A successful workflow run confirms code execution and validation; the Bdjobs health status and non-zero active listing count must be checked separately before describing private collection as operational.
 
 
 ## 5. Bdjobs integration added (2026-12-19)
