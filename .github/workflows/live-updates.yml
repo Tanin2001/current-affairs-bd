@@ -35,6 +35,8 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Run offline collector quality regression tests
+        run: python scripts/test_collector_quality.py
       - name: Refresh exam-focused Current Affairs source watch first
         run: python scripts/current_affairs_watch.py
       - name: Validate curated Current Affairs and linked MCQs
