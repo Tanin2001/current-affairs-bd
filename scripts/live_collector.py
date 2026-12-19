@@ -283,6 +283,8 @@ def enrich_rss_item(item: dict) -> bool:
                           target_detail.startswith("ইংরেজি সূত্রের মূল বিবরণ:"))
     needs_source_extract = len(source_detail) < 700 and detail_placeholder
 
+    if item.get("translationAttemptedAt") == TODAY.isoformat() and item.get("translationStatus") == "source-language-only":
+        return False
     if not (title_placeholder or detail_placeholder or not item.get("det", {}).get("what")):
         return False
 
@@ -292,7 +294,10 @@ def enrich_rss_item(item: dict) -> bool:
         translated_title = translate(source_title)
         if translated_title:
             item[target_title_key] = translated_title
-            changed = True
+        else:
+            # Never publish a fake "Original Bangla headline" as if it were English.
+            item[target_title_key] = ""
+        changed = True
 
     body = ""
     if needs_source_extract:
@@ -311,10 +316,10 @@ def enrich_rss_item(item: dict) -> bool:
         changed = True
     if detail_placeholder:
         translated_detail = translate(full_source)
-        if translated_detail:
-            item[target_detail_key] = translated_detail
-            changed = True
+        item[target_detail_key] = translated_detail or ""
+        changed = True
 
+    item["translationAttemptedAt"] = TODAY.isoformat()
     published = item.get("publishedAt") or item.get("date") or ""
     det = item.setdefault("det", {})
     if published and not det.get("upd"):
@@ -846,7 +851,7 @@ def main():
             db=""
         item={"src":x["source"],"url":x["url"],"en":en,"bn":bn,"d_en":de,"d_bn":db,
               "feed":"rss","language":x["language"],"sourceLanguage":x["language"],"publishedAt":x["publishedAt"],"date":date_id,
-              "verified":False,"sourceVerification":"publisher-feed-lead","translationStatus":"pending"}
+              "verified":False,"sourceVerification":"publisher-feed-lead","translationStatus":"source-language-only"}
         if enriched_this_run < ENRICH_LIMIT_PER_RUN:
             enrich_rss_item(item)
             enriched_this_run += 1
