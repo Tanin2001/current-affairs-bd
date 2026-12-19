@@ -17,7 +17,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 from email.utils import parsedate_to_datetime
 from zoneinfo import ZoneInfo
-from urllib.parse import urlparse, urljoin, quote
+from urllib.parse import urlparse, urljoin, quote, urlsplit, urlunsplit, parse_qsl, urlencode
 
 ROOT = Path(__file__).resolve().parents[1]
 STORE = ROOT / "data" / "store.json"
@@ -106,6 +106,25 @@ def fetch(url: str, timeout: int = 20, retries: int = 3) -> bytes:
             time.sleep(delay)
     raise RuntimeError(f"Request failed after {retries} attempts: {last_error}") from last_error
 
+def canonical_url(url: str) -> str:
+    """Normalize tracking-only URL differences for reliable cross-feed deduplication."""
+    try:
+        parts = urlsplit((url or "").strip())
+        if parts.scheme.lower() not in ("http", "https") or not parts.netloc:
+            return (url or "").strip()
+        host = parts.netloc.lower()
+        path = re.sub(r"/{2,}", "/", parts.path or "/").rstrip("/")
+        if not path:
+            path = "/"
+        ignored = {"fbclid", "gclid", "mc_cid", "mc_eid", "ref", "ref_src"}
+        query = [(k, v) for k, v in parse_qsl(parts.query, keep_blank_values=True)
+                 if not k.lower().startswith("utm_") and k.lower() not in ignored]
+        query.sort()
+        return urlunsplit((parts.scheme.lower(), host, path, urlencode(query, doseq=True), ""))
+    except Exception:
+        return (url or "").strip()
+
+
 def clean(s: str) -> str:
     s = re.sub(r"<[^>]+>", " ", s or "")
     s = re.sub(r"<!\[CDATA\[(.*?)\]\]>", r"\1", s, flags=re.S)
@@ -183,57 +202,74 @@ class ArticleParagraphs(HTMLParser):
             self.in_p = False
             self.current = []
 
-def translate_to_bangla(text: str) -> str:
-    """Use Google's publicly accessible web-translation endpoint; no API key."""
+def translate_text(text: str, source_lang: str, target_lang: str) -> str:
+    """Use the public web-translation endpoint without an API key; failure is non-fatal."""
     text = (text or "").strip()
-    if not text:
-        return ""
+    if not text or source_lang == target_lang:
+        return text
     chunks = []
-    # Keep requests bounded; split at sentence boundaries where possible.
     while text:
         part = text[:3000]
         if len(text) > 3000:
-            cut = max(part.rfind(". "), part.rfind("? "), part.rfind("! "))
+            cut = max(part.rfind(". "), part.rfind("? "), part.rfind("! "), part.rfind("। "))
             if cut > 1200:
                 part = part[:cut + 1]
         chunks.append(part)
         text = text[len(part):].lstrip()
     translated = []
     for part in chunks[:4]:
-        url = "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=bn&dt=t&q=" + quote(part)
+        url = ("https://translate.googleapis.com/translate_a/single?client=gtx&sl="
+               + source_lang + "&tl=" + target_lang + "&dt=t&q=" + quote(part))
         try:
             payload = json.loads(fetch(url, timeout=18, retries=2).decode("utf-8"))
             translated.append("".join(segment[0] for segment in payload[0] if segment and segment[0]))
         except Exception as exc:
-            print(f"Bangla translation unavailable: {exc}", file=sys.stderr)
+            print(f"Translation {source_lang}->{target_lang} unavailable: {exc}", file=sys.stderr)
             return ""
     return " ".join(translated).strip()
 
+
+def translate_to_bangla(text: str) -> str:
+    return translate_text(text, "en", "bn")
+
+
+def translate_to_english(text: str) -> str:
+    return translate_text(text, "bn", "en")
+
+
 def enrich_rss_item(item: dict) -> bool:
-    """Translate and enrich only when a field is missing; avoid re-fetching complete stories."""
-    if item.get("language") == "bn":
+    """Create a bilingual rendering where possible; retain source text on translation failure."""
+    language = item.get("language", "en")
+    if language not in ("bn", "en"):
         return False
 
-    title = item.get("en") or ""
-    description = item.get("d_en") or title
-    needs_title_bn = not item.get("bn") or item.get("bn", "").startswith("মূল ইংরেজি শিরোনাম:")
-    needs_detail_bn = not item.get("d_bn") or item.get("d_bn", "").startswith("ইংরেজি সূত্রের মূল বিবরণ:")
-    needs_detail_en = not item.get("d_en") or len(item.get("d_en", "")) < 220
-    needs_source_extract = needs_detail_bn and len(description) < 700
+    source_title = item.get("bn") if language == "bn" else item.get("en")
+    source_detail = item.get("d_bn") if language == "bn" else item.get("d_en")
+    source_title = source_title or ""
+    source_detail = source_detail or source_title
+    target_title_key = "en" if language == "bn" else "bn"
+    target_detail_key = "d_en" if language == "bn" else "d_bn"
+    target_title = item.get(target_title_key) or ""
+    target_detail = item.get(target_detail_key) or ""
+    title_placeholder = (not target_title or
+                         target_title.startswith("Original Bangla headline:") or
+                         target_title.startswith("মূল ইংরেজি শিরোনাম:"))
+    detail_placeholder = (not target_detail or
+                          target_detail.startswith("Original Bengali-source description:") or
+                          target_detail.startswith("ইংরেজি সূত্রের মূল বিবরণ:"))
+    needs_source_extract = len(source_detail) < 700 and detail_placeholder
 
-    if not (needs_title_bn or needs_detail_bn or needs_detail_en or not item.get("det", {}).get("what")):
+    if not (title_placeholder or detail_placeholder or not item.get("det", {}).get("what")):
         return False
 
     changed = False
-    if needs_title_bn:
-        translated = translate_to_bangla(title)
-        if translated:
-            item["bn"] = translated
+    translate = translate_to_english if language == "bn" else translate_to_bangla
+    if title_placeholder:
+        translated_title = translate(source_title)
+        if translated_title:
+            item[target_title_key] = translated_title
             changed = True
 
-    # Only fetch the article page when the RSS description is too short to
-    # support a useful Bangla explanation. Existing complete stories are not
-    # fetched again on every 15-minute collector run.
     body = ""
     if needs_source_extract:
         try:
@@ -244,14 +280,15 @@ def enrich_rss_item(item: dict) -> bool:
         except Exception as exc:
             print(f"Article detail fetch skipped ({item.get('url','')}): {exc}", file=sys.stderr)
 
-    source_text = body or description or title
-    if body and (not item.get("d_en") or len(item.get("d_en", "")) < len(body)):
-        item["d_en"] = body
+    full_source = body or source_detail or source_title
+    if body and (not source_detail or len(source_detail) < len(body)):
+        item["d_bn" if language == "bn" else "d_en"] = body
+        source_detail = body
         changed = True
-    if needs_detail_bn:
-        translated_detail = translate_to_bangla(source_text)
+    if detail_placeholder:
+        translated_detail = translate(full_source)
         if translated_detail:
-            item["d_bn"] = translated_detail
+            item[target_detail_key] = translated_detail
             changed = True
 
     published = item.get("publishedAt") or item.get("date") or ""
@@ -259,12 +296,16 @@ def enrich_rss_item(item: dict) -> bool:
     if published and not det.get("upd"):
         det["upd"] = published
         changed = True
-    if source_text and not det.get("what"):
-        det["what"] = source_text[:1800]
+    if full_source and not det.get("what"):
+        det["what"] = full_source[:1800]
         changed = True
     if changed:
-        item["detailSource"] = "Original linked report / RSS source"
-        item["translationStatus"] = "translated" if item.get("bn") and not item.get("bn", "").startswith("মূল ইংরেজি") else "source-language-only"
+        item["detailSource"] = "Original publisher RSS/article; no independent fact-check performed"
+        has_bilingual_title = bool(item.get("en") and item.get("bn"))
+        has_bilingual_detail = bool(item.get("d_en") and item.get("d_bn"))
+        item["translationStatus"] = "translated" if has_bilingual_title and has_bilingual_detail else "source-language-only"
+        item["sourceVerification"] = "publisher-feed-lead"
+        item["verified"] = False
     return changed
 
 def category(text: str, source_lang: str) -> str:
@@ -680,18 +721,21 @@ def main():
                                 "seconds": round(time.monotonic() - started, 1),
                                 "message": str(e)[:240]})
             print(f"Feed skipped ({source}): {e}",file=sys.stderr)
-    # Deduplicate RSS entries by article URL, newest first.
+    # Deduplicate RSS entries by canonical article URL, newest first.
     unique={}
     for x in found:
-        unique[x["url"]]=x
+        key = canonical_url(x["url"])
+        if key not in unique or x.get("publishedAt", "") > unique[key].get("publishedAt", ""):
+            unique[key] = x
     found=sorted(unique.values(),key=lambda x:x.get("publishedAt",""),reverse=True)[:100]
     date_id=TODAY.isoformat()
     had_edition=any(x.get("date")==date_id for x in store["editions"])
     ed=ensure_edition(store,date_id)
-    seen={it.get("url") for section in ed.get("sections",[]) for it in section.get("items",[])}
+    seen={canonical_url(it.get("url", "")) for section in ed.get("sections",[]) for it in section.get("items",[])}
     added=[]
     for x in found:
-        if x["url"] in seen: continue
+        canonical = canonical_url(x["url"])
+        if canonical in seen: continue
         cat=category(x["title"]+" "+x["description"],x["language"])
         if x["language"]=="bn":
             en="Original Bangla headline: "+x["title"]
@@ -704,12 +748,12 @@ def main():
             de=x["description"] or x["title"]
             db=""
         item={"src":x["source"],"url":x["url"],"en":en,"bn":bn,"d_en":de,"d_bn":db,
-              "feed":"rss","language":x["language"],"publishedAt":x["publishedAt"],"date":date_id}
-        if x["language"] == "en":
-            enrich_rss_item(item)
+              "feed":"rss","language":x["language"],"publishedAt":x["publishedAt"],"date":date_id,
+              "verified":False,"sourceVerification":"publisher-feed-lead"}
+        enrich_rss_item(item)
         ensure_section(ed,cat)["items"].append(item)
         added.append({"cat":cat,"title_en":en,"title_bn":bn,"sum_bn":db,"src":x["source"],"url":x["url"],"date":date_id,"publishedAt":x["publishedAt"],"feed":"rss"})
-        seen.add(x["url"])
+        seen.add(canonical)
 
     # Backfill English RSS stories already in today's edition so the language/detail
     # fix also applies to existing entries, not only future headlines.
