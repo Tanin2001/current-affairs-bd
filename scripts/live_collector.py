@@ -248,7 +248,7 @@ def translate_text(text: str, source_lang: str, target_lang: str) -> str:
             except Exception as exc:
                 errors.append(str(exc)[:120])
         if not result:
-            print(f"Translation {source_lang}->{target_lang} unavailable: {"; ".join(errors)}", file=sys.stderr)
+            print("Translation " + source_lang + "->" + target_lang + " unavailable: " + "; ".join(errors), file=sys.stderr)
             return ""
         translated.append(result)
     return " ".join(translated).strip()
@@ -697,11 +697,83 @@ def collect_parliament_clippings(store):
     return added_total
 
 
+def migrate_legacy_language_placeholders(store: dict) -> int:
+    """Remove fake pseudo-translations from all editions and roll-ups."""
+    changed = 0
+    for collection_name in ("editions", "months", "years"):
+        for record in store.get(collection_name, []):
+            for top in record.get("top", []):
+                if top.get("en", "").startswith("Original Bangla headline: "):
+                    top["en"] = ""
+                    changed += 1
+                if top.get("bn", "").startswith("মূল ইংরেজি শিরোনাম: "):
+                    top["bn"] = ""
+                    changed += 1
+            for section in record.get("sections", []):
+                for item in section.get("items", []):
+                    lang = item.get("sourceLanguage") or item.get("language")
+                    if item.get("en", "").startswith("Original Bangla headline: "):
+                        item["en"] = ""
+                        lang = "bn"
+                        changed += 1
+                    if item.get("d_en", "").startswith("Original Bengali-source description: "):
+                        item["d_en"] = ""
+                        lang = "bn"
+                        changed += 1
+                    if item.get("bn", "").startswith("মূল ইংরেজি শিরোনাম: "):
+                        item["bn"] = ""
+                        lang = "en"
+                        changed += 1
+                    if item.get("d_bn", "").startswith("ইংরেজি সূত্রের মূল বিবরণ: "):
+                        item["d_bn"] = ""
+                        lang = "en"
+                        changed += 1
+                    if lang in ("bn", "en"):
+                        item["sourceLanguage"] = lang
+                        if not (item.get("en") and item.get("bn") and item.get("d_en") and item.get("d_bn")):
+                            item["translationStatus"] = "source-language-only"
+    for digest in store.get("digest", []):
+        for topic in digest.get("topics", []):
+            if topic.get("title_en", "").startswith("Original Bangla headline: "):
+                topic["title_en"] = ""
+                changed += 1
+    return changed
+
+
+def backfill_recent_titles(store: dict, limit: int = 2) -> int:
+    """Try a small number of missing headline translations each run."""
+    attempts = 0
+    editions = sorted(store.get("editions", []), key=lambda x: x.get("date", ""), reverse=True)
+    for edition in editions:
+        for section in edition.get("sections", []):
+            for item in section.get("items", []):
+                if attempts >= limit:
+                    return attempts
+                if item.get("feed") != "rss":
+                    continue
+                lang = item.get("sourceLanguage") or item.get("language")
+                if lang == "en" and item.get("en") and not item.get("bn"):
+                    target = "bn"
+                    translated = translate_to_bangla(item["en"])
+                elif lang == "bn" and item.get("bn") and not item.get("en"):
+                    target = "en"
+                    translated = translate_to_english(item["bn"])
+                else:
+                    continue
+                attempts += 1
+                if translated:
+                    item[target] = translated
+                    item["translationStatus"] = "title-translated"
+                    item["translationEngine"] = "public-google-translate-endpoint"
+    return attempts
+
 def main():
     store=json.loads(STORE.read_text(encoding="utf-8"))
     for k in ("editions","months","years","digest","prep","jobs"):
         store.setdefault(k,[])
     archive_added=0
+    migrated_placeholders = migrate_legacy_language_placeholders(store)
+    title_backfill_attempts = backfill_recent_titles(store, limit=2)
     date_id=TODAY.isoformat()
     # Refresh government circulars from the official Teletalk live list.
     jobs=collect_jobs()
@@ -797,7 +869,7 @@ def main():
             break
 
     # Only touch news timestamps and archive roll-ups when new stories arrived.
-    if added:
+    if added or migrated_placeholders or title_backfill_attempts or enriched_existing:
         ed["updatedAt"]=NOW.astimezone(dt.timezone.utc).isoformat(timespec="seconds").replace("+00:00","Z")
         all_items=[]
         for section in ed.get("sections",[]):
@@ -850,7 +922,7 @@ def main():
         store["editions"]=[x for x in store["editions"] if x.get("date")!=date_id]
     private_job_status=store.get("privateJobStatus", {})
     private_job_changed=bool(private_job_status.get("changed"))
-    changed=bool(added) or job_changed or bool(archive_added) or private_job_changed or bool(enriched_existing)
+    changed=bool(added) or job_changed or bool(archive_added) or private_job_changed or bool(enriched_existing) or bool(migrated_placeholders) or bool(title_backfill_attempts)
     checked_at=dt.datetime.now(TZ).astimezone(dt.timezone.utc).isoformat(timespec="seconds").replace("+00:00","Z")
     job_status["checkedAt"]=checked_at
     successful_feeds=sum(1 for x in feed_status if x["status"]=="ok")
@@ -866,6 +938,8 @@ def main():
         "privateJobsChanged": private_job_changed,
         "newRssStories": len(added),
         "existingStoriesEnriched": enriched_existing,
+        "legacyPlaceholdersRemoved": migrated_placeholders,
+        "titleBackfillAttempts": title_backfill_attempts,
         "archiveHeadlinesAdded": archive_added,
         "jobsChanged": job_changed,
         "result": "published" if changed else "checked-no-new-content"
