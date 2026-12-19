@@ -43,9 +43,8 @@ jobs:
         run: python scripts/validate_current_affairs.py
       - name: Probe official and private job source availability
         run: python scripts/job_source_probe.py
-      - name: Collect private-sector job listings second
+      - name: Collect Bdjobs private-sector listings second
         run: |
-          python scripts/private_job_collector.py
           python scripts/bdjobs_collector.py
       - name: Collect official government jobs, RSS news and lower-priority clipping archive
         run: |
@@ -82,14 +81,12 @@ jobs:
           status = store.get("collectorStatus", {})
           feeds = status.get("feeds", [])
           govt = status.get("jobs", {})
-          private = next((g for g in store.get("jobs", []) if g.get("id") == "private-dhakacareers"), {})
           bdjobs = store.get("bdjobsStatus", {})
           lines = [
               "## Priority collector health",
               f"- Curated Current Affairs validated: {len(affairs)}",
               f"- Current Affairs source leads awaiting review: {len(watch.get('items', []))}",
               f"- Current Affairs feeds healthy: {watch.get('feedSuccess', 0)}/{watch.get('feedTotal', 0)}",
-              f"- Legacy private aggregator: {private.get('status', 'unknown')} ({private.get('activeJobs', 0)} current listings)",
               f"- Bdjobs private listings: {bdjobs.get('status', 'unknown')} ({bdjobs.get('activeJobs', 0)} current listings)",
               f"- Official Teletalk jobs source: {govt.get('status', 'unknown')} ({govt.get('activeJobs', 0)} active jobs)",
               f"- RSS feeds healthy: {status.get('feedSuccess', 0)}/{status.get('feedTotal', len(feeds))}",
@@ -115,8 +112,7 @@ jobs:
             git reset --hard origin/main
             python scripts/current_affairs_watch.py
             python scripts/validate_current_affairs.py
-            python scripts/private_job_collector.py
-            python scripts/bdjobs_collector.py
+              python scripts/bdjobs_collector.py
             python scripts/live_collector.py
             python -m json.tool data/store.json > /dev/null
             python -m json.tool data/current_affairs_watch.json > /dev/null
@@ -138,8 +134,7 @@ jobs:
             git reset --hard origin/main
             python scripts/current_affairs_watch.py
             python scripts/validate_current_affairs.py
-            python scripts/private_job_collector.py
-            python scripts/live_collector.py
+              python scripts/live_collector.py
             python -m json.tool data/store.json > /dev/null
             python -m json.tool data/current_affairs_watch.json > /dev/null
             sleep 5
