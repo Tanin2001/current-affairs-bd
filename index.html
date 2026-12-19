@@ -148,7 +148,7 @@ window.StaticDB={
       if(!group)return;
       if(Array.isArray(group.items))group.items.forEach(function(j){if(j&&j.id)J[j.id]=j});
       else if(group.id)J[group.id]=group;
-      if(group.checked&&group.id!=="private-dhakacareers")JCHK=group.checked;
+      if(group.checked&&group.id!=="private-dhakacareers"&&group.id!=="private-bdjobs")JCHK=group.checked;
     });
     ['daily','monthly','yearly'].forEach(function(m){if(!C[m]||!S[m][C[m]])C[m]=keys(m)[0]||null});
     var digestKeys=Object.keys(D).sort().reverse();
