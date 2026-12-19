@@ -11,7 +11,6 @@ on:
       - "scripts/job_source_probe.py"
       - "docs/JOB_SOURCE_REGISTER.md"
       - "scripts/validate_current_affairs.py"
-      - "scripts/validate-store.mjs"
       - "data/current_affairs.json"
       - ".github/workflows/live-updates.yml"
   schedule:
