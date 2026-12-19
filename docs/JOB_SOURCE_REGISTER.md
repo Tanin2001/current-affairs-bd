@@ -1,0 +1,47 @@
+# Bangladesh Job Circular Source Register
+
+Last reviewed: 2026-12-19
+
+This register separates **official recruitment publishers** from **discovery portals**. A third-party listing is a lead only; the original employer circular and application portal remain authoritative.
+
+## 1. Official government and public-sector sources
+
+| Source | URL | Scope | Collector policy |
+|---|---|---|---|
+| Alljobs by Teletalk | https://alljobs.teletalk.com.bd/en | Central listing for many government, semi-government and autonomous bodies | Primary discovery source; current live Teletalk collector remains active |
+| Bangladesh Public Service Commission | https://bpsc.gov.bd | BCS, non-cadre and commission recruitment notices | Check official notice and linked PDF; do not infer application deadline from search snippets |
+| Bangladesh Bank e-Recruitment | https://erecruitment.bb.org.bd | Bankers' Selection Committee and participating bank recruitment | Official notice/application source; verify job ID, participating banks and deadline |
+| Directorate of Primary Education | https://dpe.gov.bd | Primary teacher recruitment and notices | Official notice source; apply only through the circular's named portal |
+| NTRCA | https://ntrca.gov.bd | Teacher registration and recruitment notices | Official notice source; distinguish registration exam from institution-level recruitment |
+| Bangladesh Judicial Service Commission | https://bjsc.gov.bd | BJS / Assistant Judge recruitment | Official notice and PDF source |
+| Bangladesh National Portal | https://bangladesh.gov.bd | Government ministry and department directory | Discovery only; follow through to the recruiting organisation |
+| Bangladesh Water Development Board jobs | https://jobs.bwdb.gov.bd | BWDB recruitment | Official recruitment portal; validate circular PDF and deadline |
+
+## 2. Private-sector discovery sources
+
+| Source | URL | Scope | Collector policy |
+|---|---|---|---|
+| Bdjobs | https://www.bdjobs.com/ | Broad private-sector, NGO, bank, fresher and internship listings | Highest-priority private discovery target. No public official API was identified in this review; do not depend on paid scraping/API services or bypass access controls |
+| DhakaCareers | https://dhakacareers.com/jobs/ | Aggregated private listings | Existing parser is currently unreliable: recent workflow returned no parseable current listings. Keep old data only if it passes expiry rules; do not report source healthy |
+| The CV Guy | https://thecvguy.net/jobs-and-careertips/ | Curated MNC, bank, NGO and corporate roles | Secondary discovery candidate only. Check each employer's own career page and verify deadline before publishing; page freshness/automated access needs runtime testing |
+| LinkedIn Jobs | https://www.linkedin.com/jobs/ | Employer and recruiter listings | Manual/discovery link only; no login scraping or automated collection in this free collector |
+
+## 3. Rules before a job is published
+
+1. Prefer the employer's official recruitment page or signed circular PDF.
+2. Third-party aggregators may identify a vacancy, but the record must retain both the discovery URL and the employer/application URL when available.
+3. Never invent a deadline, salary, vacancy count, qualification, location or apply URL.
+4. Reject expired jobs. If the deadline is absent, require a reliable posting date and expire after a bounded age; never keep undated jobs indefinitely.
+5. Deduplicate by employer + source job ID or canonical URL, not just title.
+6. Keep the original circular link visible. Label aggregator-sourced records clearly.
+7. Do not collect personal recruiter contact details, scrape behind logins, defeat bot checks, or use paid API/scraper services.
+8. A source outage is not proof that there are no vacancies. Preserve only plausibly current prior records and mark the source as unavailable.
+9. Separate Government, Bank, Education, Private, NGO/Development, Internship and Overseas categories where the existing site schema supports them.
+10. A job is not verified merely because an aggregator marks it “open”; verify the employer page and closing date.
+
+## 4. Current implementation status
+
+- Government: the existing Teletalk live-jobs collector is working in the latest verified run (42 active listings reported on 2026-12-19).
+- Private: the existing DhakaCareers collector failed to parse current listings in the latest run and currently reports an error/zero active records.
+- Bdjobs has no official public API identified in this review. Paid third-party API/scraper services are not suitable for the project's no-cost requirement.
+- The next implementation step is to probe public source accessibility and structured job data from GitHub Actions, then add only sources that pass repeatable tests.
