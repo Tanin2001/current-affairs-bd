@@ -141,3 +141,33 @@ A wider review identified additional active Bangladesh job portals. These are no
 - Government jobs: Teletalk official live-list collector remains automated; additional official agency portals remain monitored or linked until a stable official vacancy index can be parsed safely.
 - Private jobs: expanded discovery portal links are available in the website. Automated private collection remains disabled because no compliant, verified free feed has yet been established.
 - Do not label the private sector "live collected" or report an automated private-job count until a permitted feed is implemented and its output is verified.
+
+
+## 8. Additional private-sector and government discovery research (2026-12-19)
+
+A further public-web review identified several additional sources with current job listings. Search-engine visibility and public HTML do not by themselves grant permission to bulk scrape or republish. These sources are added as discovery references, not enabled vacancy collectors.
+
+| Source | Public page | Observed value | Integration decision |
+|---|---|---|---|
+| Job Bangla | https://jobbangla.bd/en/jobs | Searchable private, NGO and government listings; page advertises 2,500+ jobs, filters and reviewed listings | Strong manual discovery candidate. No documented public feed/API or verified reuse permission established in this review; do not scrape yet |
+| Worklybd | https://www.worklybd.com/jobs | Large searchable Bangladesh listing page with posting timestamps, employer, location and job type | Strong manual discovery candidate. Verify employer/source URL and terms/robots before automation |
+| MyJobs.com.bd | https://myjobs.com.bd/posted-jobs | Searchable job listings, categories, location, posting and deadline filters | Manual discovery candidate; no documented open feed/API verified |
+| Niyog | https://jobs.niyog.co/ | Aggregates jobs from portals, social media, direct company websites and newspapers; provides original source links | Useful lead-discovery page; verify every item at original source; no permitted public bulk feed verified |
+| JagoJobs | https://www.jagojobs.com/ | Government, bank, NGO, female and other categories | Manual discovery candidate; confirm employer and deadline at original circular |
+| JobShathi | https://jobshathi.com/sources | Tracks 254 government offices; says it checks official sources nightly and links each circular to the original PDF/source | High-value government discovery/reference source. Not an official government service and no public data API/feed or reuse permission established; use as a human lead, verify original official PDF |
+| Chakri.site | https://www.chakri.site/about | Free job search site; says it normalizes/deduplicates company ATS postings and exposes CLI/HTTP API | Potential technical reference, but API requires an API key; not a no-token integration for this project |
+| CircularBD | https://www.circularbd.com/alljobs | Government/private/NGO list and deadline filters | Page currently identifies itself as under construction; do not rely on as a live automated source |
+| Careerjet Bangladesh | https://www.careerjet.com.bd/partners/api/terms-and-conditions | Free publisher search API exists | Not suitable for this project's independent stored job database: its terms prohibit bulk collection and maintaining an independent job index; paid data API excluded |
+
+### Research conclusions
+
+- The most useful additional private-sector lead sources are Job Bangla, Worklybd, MyJobs and Niyog. They improve manual discovery but are not yet approved automated feeds.
+- JobShathi materially expands government-office coverage (254 tracked authorities according to its own source page), but it is a private service. Treat its entries as leads and confirm against the original agency notice/PDF.
+- Chakri.site's advertised API is not anonymous/no-token; its own documentation says API access requires an API key. Do not build a token-dependent integration against the user's stated requirement.
+- Careerjet's free publisher API is contractually unsuitable for storing listings in this project's own database. Do not use it as a workaround.
+- Do not scrape Bdjobs while its robots policy disallows general crawlers, and do not automate other third-party portals until their robots rules, terms and reuse permissions have been checked.
+- The website should distinguish **Live verified jobs** (only records checked against the employer/official source and a current deadline) from **Browse job sources** (external discovery links). This avoids presenting a source's advertised total as the project's own verified live-job count.
+
+### Remaining blocker
+
+As of this review, the repository has a working official Teletalk collection path, but no compliant, verified, free, no-token automated feed for broad private-sector jobs has been established. This is a genuine source-permission/data-access limitation, not a parser bug. Keep private-sector source links visible and do not fabricate an automated count. Part 3 is not complete until an authorised feed or employer-approved source integration is available and end-to-end publication is verified.
