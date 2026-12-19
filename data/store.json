@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T14:05:56Z",
+  "updatedAt": "2026-12-19T14:08:46Z",
   "note": "Historical archives use up to 30 linked newspaper clippings per month from the Bangladesh Parliament Library e-Clipping service for 2025 and 2026; these are selected linked headlines, not full-text newspaper reproductions. Curated exam-focused Current Affairs are maintained separately in data/current_affairs.json, with Bangladesh and International categories and related MCQs in Quiz Center. The live RSS/Teletalk collector runs on an approximate 15-minute GitHub Actions schedule.",
   "editions": [
     {
       "date": "2026-12-19",
       "source": "live-feed",
-      "updatedAt": "2026-12-19T14:05:08Z",
+      "updatedAt": "2026-12-19T14:08:01Z",
       "title_en": "Daily Current Affairs — 2026-12-19",
       "title_bn": "দৈনিক কারেন্ট অ্যাফেয়ার্স — 2026-12-19",
       "top": [
@@ -279,7 +279,8 @@
               "publishedAt": "2026-12-18T15:04:28Z",
               "date": "2026-12-19",
               "sourceLanguage": "bn",
-              "translationStatus": "source-language-only"
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-19"
             },
             {
               "src": "The Business Standard",
@@ -521,7 +522,8 @@
               "publishedAt": "2026-12-18T12:51:18Z",
               "date": "2026-12-19",
               "sourceLanguage": "bn",
-              "translationStatus": "source-language-only"
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-19"
             },
             {
               "src": "BBC World",
@@ -6271,6 +6273,28 @@
               },
               "detailSource": "Original publisher RSS/article; no independent fact-check performed",
               "sourceLanguage": "bn"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/sports/cricket/1191835",
+              "en": "",
+              "bn": "বরিশালে হবে না ডি থ্রি টি-টোয়েন্টির খেলা, সব ম্যাচ ঢাকায়",
+              "d_en": "",
+              "d_bn": "বরিশালে হওয়ার কথা ছিল ডি থ্রি ট্রফি টি-টোয়েন্টি টুর্নামেন্টের উদ্বোধনী অনুষ্ঠান ও প্রথম ম্যাচ। তবে অনিবার্য কারণে ভেন্যু পরিবর্তন করেছে বাংলাদেশ ক্রিকেট বোর্ড (বিসিবি)। নতুন সূচিতে আগামী ২৩ ডিসেম্বর মিরপুর শেরেবাংলা জাতীয় ক্রিকেট স্টেডিয়ামে হবে টুর্নামেন্টের উদ্বোধন...",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-19T14:06:13Z",
+              "date": "2026-12-19",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-19",
+              "det": {
+                "upd": "2026-12-19T14:06:13Z",
+                "what": "বরিশালে হওয়ার কথা ছিল ডি থ্রি ট্রফি টি-টোয়েন্টি টুর্নামেন্টের উদ্বোধনী অনুষ্ঠান ও প্রথম ম্যাচ। তবে অনিবার্য কারণে ভেন্যু পরিবর্তন করেছে বাংলাদেশ ক্রিকেট বোর্ড (বিসিবি)। নতুন সূচিতে আগামী ২৩ ডিসেম্বর মিরপুর শেরেবাংলা জাতীয় ক্রিকেট স্টেডিয়ামে হবে টুর্নামেন্টের উদ্বোধন..."
+              },
+              "detailSource": "Original publisher RSS/article; no independent fact-check performed"
             }
           ]
         },
@@ -59879,7 +59903,7 @@
     {
       "date": "2026-12",
       "source": "researched-archive",
-      "updatedAt": "2026-12-19T14:05:08Z",
+      "updatedAt": "2026-12-19T14:08:01Z",
       "title_en": "December 2026 — Monthly Affairs",
       "title_bn": "মাসিক কারেন্ট অ্যাফেয়ার্স — ডিসেম্বর ২০২৬",
       "top": [
@@ -87903,6 +87927,28 @@
               },
               "detailSource": "Original publisher RSS/article; no independent fact-check performed",
               "sourceLanguage": "bn"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/sports/cricket/1191835",
+              "en": "",
+              "bn": "বরিশালে হবে না ডি থ্রি টি-টোয়েন্টির খেলা, সব ম্যাচ ঢাকায়",
+              "d_en": "",
+              "d_bn": "বরিশালে হওয়ার কথা ছিল ডি থ্রি ট্রফি টি-টোয়েন্টি টুর্নামেন্টের উদ্বোধনী অনুষ্ঠান ও প্রথম ম্যাচ। তবে অনিবার্য কারণে ভেন্যু পরিবর্তন করেছে বাংলাদেশ ক্রিকেট বোর্ড (বিসিবি)। নতুন সূচিতে আগামী ২৩ ডিসেম্বর মিরপুর শেরেবাংলা জাতীয় ক্রিকেট স্টেডিয়ামে হবে টুর্নামেন্টের উদ্বোধন...",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-19T14:06:13Z",
+              "date": "2026-12-19",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-19",
+              "det": {
+                "upd": "2026-12-19T14:06:13Z",
+                "what": "বরিশালে হওয়ার কথা ছিল ডি থ্রি ট্রফি টি-টোয়েন্টি টুর্নামেন্টের উদ্বোধনী অনুষ্ঠান ও প্রথম ম্যাচ। তবে অনিবার্য কারণে ভেন্যু পরিবর্তন করেছে বাংলাদেশ ক্রিকেট বোর্ড (বিসিবি)। নতুন সূচিতে আগামী ২৩ ডিসেম্বর মিরপুর শেরেবাংলা জাতীয় ক্রিকেট স্টেডিয়ামে হবে টুর্নামেন্টের উদ্বোধন..."
+              },
+              "detailSource": "Original publisher RSS/article; no independent fact-check performed"
             }
           ]
         },
@@ -95557,7 +95603,8 @@
               "publishedAt": "2026-12-18T12:51:18Z",
               "date": "2026-12-19",
               "sourceLanguage": "bn",
-              "translationStatus": "source-language-only"
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-19"
             },
             {
               "src": "Jago News 24",
@@ -95899,7 +95946,8 @@
               "publishedAt": "2026-12-18T15:04:28Z",
               "date": "2026-12-19",
               "sourceLanguage": "bn",
-              "translationStatus": "source-language-only"
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-19"
             },
             {
               "src": "The Business Standard",
@@ -111641,7 +111689,7 @@
     {
       "date": "2026",
       "source": "researched-archive",
-      "updatedAt": "2026-12-19T14:05:08Z",
+      "updatedAt": "2026-12-19T14:08:01Z",
       "title_en": "Yearly Current Affairs — 2026",
       "title_bn": "বার্ষিক কারেন্ট অ্যাফেয়ার্স — ২০২৬",
       "top": [
@@ -140175,6 +140223,28 @@
               },
               "detailSource": "Original publisher RSS/article; no independent fact-check performed",
               "sourceLanguage": "bn"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/sports/cricket/1191835",
+              "en": "",
+              "bn": "বরিশালে হবে না ডি থ্রি টি-টোয়েন্টির খেলা, সব ম্যাচ ঢাকায়",
+              "d_en": "",
+              "d_bn": "বরিশালে হওয়ার কথা ছিল ডি থ্রি ট্রফি টি-টোয়েন্টি টুর্নামেন্টের উদ্বোধনী অনুষ্ঠান ও প্রথম ম্যাচ। তবে অনিবার্য কারণে ভেন্যু পরিবর্তন করেছে বাংলাদেশ ক্রিকেট বোর্ড (বিসিবি)। নতুন সূচিতে আগামী ২৩ ডিসেম্বর মিরপুর শেরেবাংলা জাতীয় ক্রিকেট স্টেডিয়ামে হবে টুর্নামেন্টের উদ্বোধন...",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-19T14:06:13Z",
+              "date": "2026-12-19",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-19",
+              "det": {
+                "upd": "2026-12-19T14:06:13Z",
+                "what": "বরিশালে হওয়ার কথা ছিল ডি থ্রি ট্রফি টি-টোয়েন্টি টুর্নামেন্টের উদ্বোধনী অনুষ্ঠান ও প্রথম ম্যাচ। তবে অনিবার্য কারণে ভেন্যু পরিবর্তন করেছে বাংলাদেশ ক্রিকেট বোর্ড (বিসিবি)। নতুন সূচিতে আগামী ২৩ ডিসেম্বর মিরপুর শেরেবাংলা জাতীয় ক্রিকেট স্টেডিয়ামে হবে টুর্নামেন্টের উদ্বোধন..."
+              },
+              "detailSource": "Original publisher RSS/article; no independent fact-check performed"
             }
           ]
         },
@@ -148473,7 +148543,8 @@
               "publishedAt": "2026-12-18T12:51:18Z",
               "date": "2026-12-19",
               "sourceLanguage": "bn",
-              "translationStatus": "source-language-only"
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-19"
             },
             {
               "src": "Jago News 24",
@@ -148815,7 +148886,8 @@
               "publishedAt": "2026-12-18T15:04:28Z",
               "date": "2026-12-19",
               "sourceLanguage": "bn",
-              "translationStatus": "source-language-only"
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-19"
             },
             {
               "src": "The Business Standard",
@@ -164598,7 +164670,7 @@
   "digest": [
     {
       "date": "2026-12-19",
-      "updatedAt": "2026-12-19T14:05:08Z",
+      "updatedAt": "2026-12-19T14:08:01Z",
       "topics": [
         {
           "cat": "intl",
@@ -169944,6 +170016,17 @@
           "url": "https://www.prothomalo.com/bangladesh/district/fuojhvb0cs",
           "date": "2026-12-19",
           "publishedAt": "2026-12-19T13:48:29Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "sport",
+          "title_en": "",
+          "title_bn": "বরিশালে হবে না ডি থ্রি টি-টোয়েন্টির খেলা, সব ম্যাচ ঢাকায়",
+          "sum_bn": "বরিশালে হওয়ার কথা ছিল ডি থ্রি ট্রফি টি-টোয়েন্টি টুর্নামেন্টের উদ্বোধনী অনুষ্ঠান ও প্রথম ম্যাচ। তবে অনিবার্য কারণে ভেন্যু পরিবর্তন করেছে বাংলাদেশ ক্রিকেট বোর্ড (বিসিবি)। নতুন সূচিতে আগামী ২৩ ডিসেম্বর মিরপুর শেরেবাংলা জাতীয় ক্রিকেট স্টেডিয়ামে হবে টুর্নামেন্টের উদ্বোধন...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/sports/cricket/1191835",
+          "date": "2026-12-19",
+          "publishedAt": "2026-12-19T14:06:13Z",
           "feed": "rss"
         }
       ],
@@ -212013,7 +212096,7 @@
     ]
   },
   "collectorStatus": {
-    "checkedAt": "2026-12-19T14:05:56Z",
+    "checkedAt": "2026-12-19T14:08:46Z",
     "intervalMinutes": 15,
     "status": "warning",
     "feeds": [
@@ -212060,7 +212143,7 @@
         "source": "Jago News 24",
         "status": "ok",
         "items": 80,
-        "seconds": 0.9
+        "seconds": 1.4
       },
       {
         "source": "BBC News বাংলা",
@@ -212089,7 +212172,7 @@
       "status": "ok",
       "activeJobs": 42,
       "circularLinks": 29,
-      "checkedAt": "2026-12-19T14:05:56Z"
+      "checkedAt": "2026-12-19T14:08:46Z"
     },
     "privateJobs": {
       "status": "error",
@@ -212099,9 +212182,9 @@
       "checkedAt": "2026-12-19"
     },
     "privateJobsChanged": false,
-    "newRssStories": 11,
+    "newRssStories": 1,
     "existingStoriesEnriched": 0,
-    "legacyPlaceholdersRemoved": 27400,
+    "legacyPlaceholdersRemoved": 0,
     "titleBackfillAttempts": 2,
     "archiveHeadlinesAdded": 0,
     "jobsChanged": false,

@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-19T20:04:49+06:00",
+  "checkedAt": "2026-12-19T20:07:43+06:00",
   "status": "warning",
   "feedSuccess": 8,
   "feedTotal": 10,
-  "newItems": 5,
+  "newItems": 3,
   "translatedTitles": 0,
   "feeds": [
     {
@@ -491,6 +491,19 @@
       "recordType": "publisher-headline"
     },
     {
+      "id": "watch-f9253b39197f7628",
+      "category": "bd",
+      "date": "2026-12-19",
+      "title": "ইসরায়েলি হামলায় চার শান্তিরক্ষী নিহত: বিচারের দাবি নেপাল ও সিরিয়ার",
+      "title_bn": "",
+      "summary": "সিরিয়ায় ইসরায়েলি হামলায় জাতিসংঘের চার নেপালি শান্তিরক্ষী নিহত হওয়ার ঘটনায় দায়ীদের বিচারের আওতায় আনার দাবি জানিয়েছে নেপাল ও সিরিয়া...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/international/news/1191834",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
       "id": "watch-46d03ad703475ac7",
       "category": "bd",
       "date": "2026-12-19",
@@ -530,19 +543,6 @@
       "recordType": "publisher-headline"
     },
     {
-      "id": "watch-887ff620f48a07d7",
-      "category": "bd",
-      "date": "2026-12-19",
-      "title": "সেন্ট মার্টিনে আইন ভাঙলে বন্ধ হবে হোটেল-রিসোর্ট: প্রতিমন্ত্রী",
-      "title_bn": "",
-      "summary": "পরিবেশবিধি লঙ্ঘন করলে জরিমানার পাশাপাশি প্রতিষ্ঠান বন্ধের মতো কঠোর ব্যবস্থা নেয়া হবে...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/country/news/1191820",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
       "id": "watch-1d61f0391aa3a29d",
       "category": "bd",
       "date": "2026-12-19",
@@ -551,6 +551,19 @@
       "summary": "প্রযুক্তির ব্যবহারকারী নয়, উৎপাদন ও রপ্তানিকারক হতে হবে বাংলাদেশ",
       "source": "Jago News 24",
       "url": "https://www.jagonews24.com/country/news/1191801",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-887ff620f48a07d7",
+      "category": "bd",
+      "date": "2026-12-19",
+      "title": "সেন্ট মার্টিনে আইন ভাঙলে বন্ধ হবে হোটেল-রিসোর্ট: প্রতিমন্ত্রী",
+      "title_bn": "",
+      "summary": "পরিবেশবিধি লঙ্ঘন করলে জরিমানার পাশাপাশি প্রতিষ্ঠান বন্ধের মতো কঠোর ব্যবস্থা নেয়া হবে...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/country/news/1191820",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
@@ -824,19 +837,6 @@
       "summary": "The speaker says stronger heavy industries, skilled professionals and institutions meeting international standards are essential to sustainable economic growth and attracting foreign investment.",
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/bangladesh/parliament-working-enact-timely-laws-boost-industrialisation-trade-investment-speaker",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-88ccb15c8e181931",
-      "category": "bd",
-      "date": "2026-12-18",
-      "title": "Rover Scouts to play vital role in building future Bangladesh: PM",
-      "title_bn": "ভবিষ্যৎ বাংলাদেশ গঠনে রোভার স্কাউটস গুরুত্বপূর্ণ ভূমিকা পালন করবে: প্রধানমন্ত্রী",
-      "summary": "The prime minister says the skills and experience gained through Rover Scouting will help young people become responsible citizens and contribute to disaster response, humanitarian service and social development.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/bangladesh/rover-scouts-play-vital-role-building-future-bangladesh-pm-1636741",
       "language": "en",
       "verified": false,
       "recordType": "publisher-headline"
