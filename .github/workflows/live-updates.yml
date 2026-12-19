@@ -7,6 +7,8 @@ on:
       - "scripts/current_affairs_watch.py"
       - "scripts/live_collector.py"
       - "scripts/private_job_collector.py"
+      - "scripts/job_source_probe.py"
+      - "docs/JOB_SOURCE_REGISTER.md"
       - "scripts/validate_current_affairs.py"
       - "data/current_affairs.json"
       - ".github/workflows/live-updates.yml"
@@ -38,6 +40,8 @@ jobs:
         run: python scripts/current_affairs_watch.py
       - name: Validate curated Current Affairs and linked MCQs
         run: python scripts/validate_current_affairs.py
+      - name: Probe official and private job source availability
+        run: python scripts/job_source_probe.py
       - name: Collect private-sector job listings second
         run: python scripts/private_job_collector.py
       - name: Collect official government jobs, RSS news and lower-priority clipping archive
@@ -54,6 +58,7 @@ jobs:
         run: |
           python -m json.tool data/store.json > /dev/null
           python -m json.tool data/current_affairs_watch.json > /dev/null
+          python -m json.tool data/job_source_health.json > /dev/null
           python scripts/validate_current_affairs.py
       - name: Add source health to the run summary
         if: always()
@@ -112,7 +117,7 @@ jobs:
           fi
 
           for attempt in 1 2 3; do
-            git add data/store.json data/current_affairs_watch.json
+            git add data/store.json data/current_affairs_watch.json data/job_source_health.json
             if git diff --cached --quiet; then
               echo "No data changes to publish."
               exit 0
