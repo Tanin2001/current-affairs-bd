@@ -827,7 +827,7 @@ def main():
         store["editions"]=[x for x in store["editions"] if x.get("date")!=date_id]
     private_job_status=store.get("privateJobStatus", {})
     private_job_changed=bool(private_job_status.get("changed"))
-    changed=bool(added) or job_changed or bool(archive_added) or private_job_changed
+    changed=bool(added) or job_changed or bool(archive_added) or private_job_changed or bool(enriched_existing)
     checked_at=dt.datetime.now(TZ).astimezone(dt.timezone.utc).isoformat(timespec="seconds").replace("+00:00","Z")
     job_status["checkedAt"]=checked_at
     successful_feeds=sum(1 for x in feed_status if x["status"]=="ok")
