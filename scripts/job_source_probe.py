@@ -52,19 +52,18 @@ SOURCES = [
 ]
 
 def robots_allows_crawler(robots_text: str, target_url: str) -> bool:
-    """Conservatively evaluate wildcard robots groups, including repeated groups.
+    """Evaluate every wildcard robots group using the standard path matcher.
 
-    urllib.robotparser collapses duplicate User-agent: * groups. Bdjobs has a
-    later wildcard group with Disallow: /, so inspect all wildcard groups rather
-    than accidentally accepting only the first, less restrictive block.
+    Repeated User-agent: * groups are merged so a later Disallow rule cannot
+    be lost. urllib.robotparser then applies path specificity and Allow rules.
     """
-    wildcard_disallows = []
+    wildcard_rules = []
     agents = []
     rules = []
 
     def flush_group():
         if "*" in agents:
-            wildcard_disallows.extend(rules)
+            wildcard_rules.extend(rules)
 
     for raw in robots_text.splitlines():
         line = raw.split("#", 1)[0].strip()
@@ -81,65 +80,13 @@ def robots_allows_crawler(robots_text: str, target_url: str) -> bool:
                 flush_group()
                 agents, rules = [], []
             agents.append(value.lower())
-        elif key == "disallow" and value:
-            rules.append(value)
+        elif key in ("allow", "disallow") and value:
+            rules.append(f"{key}: {value}")
+
     flush_group()
-    # A root-level wildcard denial applies to the whole site. This conservative
-    # check is sufficient for the project’s crawler product token.
-    return "/" not in wildcard_disallows
-
-
-
-def robots_allows(lines: list[str], user_agent: str, url: str) -> bool:
-    """Conservatively evaluate all matching robots groups, including repeated '*' groups.
-
-    RFC 9309 combines groups for the same product token. urllib.robotparser can
-    ignore a later duplicate wildcard group, which could incorrectly report a
-    disallow-all policy as allowed. This small evaluator merges matching rules.
-    """
-    groups = []
-    agents = []
-    rules = []
-    for raw in lines:
-        line = raw.split("#", 1)[0].strip()
-        if not line or ":" not in line:
-            continue
-        key, value = (part.strip() for part in line.split(":", 1))
-        key = key.lower()
-        if key == "user-agent":
-            if rules:
-                groups.append((agents, rules))
-                agents, rules = [], []
-            agents.append(value.lower())
-        elif key in ("allow", "disallow") and agents:
-            rules.append((key == "allow", value))
-    if agents:
-        groups.append((agents, rules))
-
-    ua = user_agent.lower()
-    matching = []
-    for group_agents, group_rules in groups:
-        if any(token == "*" or token in ua for token in group_agents):
-            matching.extend(group_rules)
-
-    path = urlsplit(url).path or "/"
-    if urlsplit(url).query:
-        path += "?" + urlsplit(url).query
-    matches = []
-    for allow, pattern in matching:
-        if not pattern:
-            continue
-        anchored = pattern.endswith("$")
-        pattern = pattern[:-1] if anchored else pattern
-        regex = "^" + re.escape(pattern).replace(r"\\*", ".*")
-        if anchored:
-            regex += "$"
-        if re.search(regex, path):
-            matches.append((len(pattern.replace("*", "")), allow))
-    if not matches:
-        return True
-    longest = max(length for length, _ in matches)
-    return any(allow for length, allow in matches if length == longest)
+    parser = urllib.robotparser.RobotFileParser()
+    parser.parse(["User-agent: *", *wildcard_rules])
+    return parser.can_fetch("CurrentAffairsBD-SourceCheck/1.0", target_url)
 
 def probe(source: tuple[str, str, str]) -> dict:
     name, url, category = source
