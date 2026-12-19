@@ -53,6 +53,14 @@ SOURCES = [
     ("Worklybd robots policy", "https://www.worklybd.com/robots.txt", "robots-policy"),
     ("Chakrie robots policy", "https://chakrie.com/robots.txt", "robots-policy"),
     ("Circular BD net robots policy", "https://circularbd.net/robots.txt", "robots-policy"),
+    ("Chakrie robots policy", "https://chakrie.com/robots.txt", "robots-policy"),
+    ("MyJobs robots policy", "https://myjobs.com.bd/robots.txt", "robots-policy"),
+    ("Worklybd robots policy", "https://www.worklybd.com/robots.txt", "robots-policy"),
+    ("Niyog robots policy", "https://jobs.niyog.co/robots.txt", "robots-policy"),
+    ("JagoJobs robots policy", "https://jagojobs.com/robots.txt", "robots-policy"),
+    ("Skill Jobs robots policy", "https://skill.jobs/robots.txt", "robots-policy"),
+    ("Job.com.bd robots policy", "https://www.job.com.bd/robots.txt", "robots-policy"),
+    ("JobShathi robots policy", "https://jobshathi.com/robots.txt", "robots-policy"),
 ]
 
 def robots_allows_crawler(robots_text: str, target_url: str) -> bool:
@@ -114,6 +122,14 @@ def probe(source: tuple[str, str, str]) -> dict:
                     "Worklybd robots policy": "https://www.worklybd.com/jobs",
                     "Chakrie robots policy": "https://chakrie.com/jobs/jobs-in-bangladesh/",
                     "Circular BD net robots policy": "https://circularbd.net/",
+                    "Chakrie robots policy": "https://chakrie.com/jobs/jobs-in-bangladesh/",
+                    "MyJobs robots policy": "https://myjobs.com.bd/posted-jobs",
+                    "Worklybd robots policy": "https://www.worklybd.com/jobs",
+                    "Niyog robots policy": "https://jobs.niyog.co/",
+                    "JagoJobs robots policy": "https://jagojobs.com/all-jobs",
+                    "Skill Jobs robots policy": "https://skill.jobs/",
+                    "Job.com.bd robots policy": "https://www.job.com.bd/",
+                    "JobShathi robots policy": "https://jobshathi.com/sources",
                 }
                 test_url = test_urls.get(name, url)
                 robots_policy = {
