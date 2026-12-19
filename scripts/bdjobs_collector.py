@@ -99,7 +99,7 @@ def collect():
         absolute=urljoin(listing_url,href)
         host=(urlparse(absolute).hostname or "").lower()
         path=urlparse(absolute).path.lower()
-        if host.endswith("bdjobs.com") and ("/jobdetails/" in path or "/jobdetails" in path or "/jobs/" in path or "jobdetails" in path):
+        if host.endswith("bdjobs.com") and ("/h/details/" in path or "/jobdetails/" in path or "/jobdetails" in path or "/jobs/" in path or "jobdetails" in path):
             if absolute not in detail_urls: detail_urls.append(absolute)
     # Some pages expose JobPosting JSON-LD directly; keep those as a valid path.
     direct_posts=[post for doc in parser.docs for post in walk(doc)]
