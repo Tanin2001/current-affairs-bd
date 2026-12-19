@@ -62,7 +62,7 @@ class CollectorQualityTests(unittest.TestCase):
             "url": "https://example.com/story",
             "publishedAt": "2026-12-19T10:00:00Z",
         }
-        with patch.object(collector, "fetch", return_value=b"<html></html>"), \\
+        with patch.object(collector, "fetch", return_value=b"<html></html>"), \
              patch.object(collector, "translate_to_english", return_value=""):
             changed = collector.enrich_rss_item(item)
         self.assertTrue(changed)
