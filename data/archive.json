@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T16:31:34Z",
+  "updatedAt": "2026-12-19T20:53:06Z",
   "language": "bn",
   "description": "২০২৪ থেকে ১৪ ডিসেম্বর ২০২৬ পর্যন্ত বাছাই করা, উৎস-সংযুক্ত গুরুত্বপূর্ণ পরিবর্তন। এটি প্রাথমিক সংস্করণ; আরও যাচাই করা ঘটনা ধাপে ধাপে যোগ হবে।",
   "categories": [
@@ -139,6 +139,16 @@
           "verified": false,
           "recordType": "publisher-headline",
           "language": "bn"
+        },
+        {
+          "date": "2026-12-19",
+          "category": "আন্তর্জাতিক",
+          "text": "Bangladesh retains top spot in EU denim market despite export decline",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/economy/rmg/bangladesh-retains-top-spot-eu-denim-market-despite-export-decline-1637766",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
         },
         {
           "date": "2026-12-18",
@@ -1045,20 +1055,20 @@
     }
   ],
   "lastAutomaticCheck": {
-    "checkedAt": "2026-12-19T16:31:34Z",
+    "checkedAt": "2026-12-19T20:53:06Z",
     "feedsOk": 8,
     "feedsTotal": 10,
-    "newHeadlines": 6,
+    "newHeadlines": 1,
     "feeds": [
       {
         "source": "Bangla News 24",
         "status": "error",
-        "message": "Request failed after 2 attempts: HTTP Error 404: Not Found"
+        "message": "Request failed after 2 attempts: HTTP Error 403: Forbidden"
       },
       {
         "source": "Prothom Alo",
         "status": "ok",
-        "newItems": 2
+        "newItems": 0
       },
       {
         "source": "bdnews24",
@@ -1088,12 +1098,12 @@
       {
         "source": "BBC News বাংলা",
         "status": "ok",
-        "newItems": 2
+        "newItems": 0
       },
       {
         "source": "BBC World",
         "status": "ok",
-        "newItems": 1
+        "newItems": 0
       },
       {
         "source": "UN News",
