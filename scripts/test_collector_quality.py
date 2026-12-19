@@ -41,6 +41,26 @@ class CollectorQualityTests(unittest.TestCase):
         self.assertEqual(item["translationStatus"], "translated")
         self.assertFalse(item["verified"])
 
+    def test_bangla_story_does_not_publish_placeholder_as_english_when_translation_fails(self):
+        item = {
+            "language": "bn",
+            "bn": "বাংলাদেশে নতুন নীতি ঘোষণা",
+            "en": "Original Bangla headline: বাংলাদেশে নতুন নীতি ঘোষণা",
+            "d_bn": "সরকার আজ নতুন নীতি ঘোষণা করেছে।",
+            "d_en": "Original Bengali-source description: সরকার আজ নতুন নীতি ঘোষণা করেছে।",
+            "url": "https://example.com/story",
+            "publishedAt": "2026-12-19T10:00:00Z",
+        }
+        with patch.object(collector, "fetch", return_value=b"<html></html>"), \\
+             patch.object(collector, "translate_to_english", return_value=""):
+            changed = collector.enrich_rss_item(item)
+        self.assertTrue(changed)
+        self.assertEqual(item["en"], "")
+        self.assertEqual(item["d_en"], "")
+        self.assertEqual(item["translationStatus"], "source-language-only")
+        self.assertEqual(item["translationAttemptedAt"], collector.TODAY.isoformat())
+        self.assertFalse(item["verified"])
+
     def test_english_story_keeps_original_when_translation_unavailable(self):
         item = {
             "language": "en",
