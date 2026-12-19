@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-19T20:07:43+06:00",
+  "checkedAt": "2026-12-19T20:12:57+06:00",
   "status": "warning",
   "feedSuccess": 8,
   "feedTotal": 10,
@@ -8,7 +8,7 @@
   "translatedTitles": 0,
   "feeds": [
     {
-      "source": "Bangla Tribune",
+      "source": "Bangla News 24",
       "status": "error",
       "items": 0,
       "message": "Request failed after 2 attempts: HTTP Error 403: Forbidden"
@@ -34,7 +34,7 @@
       "items": 0
     },
     {
-      "source": "Dhaka Tribune",
+      "source": "Jugantor",
       "status": "error",
       "items": 0,
       "message": "Request failed after 2 attempts: HTTP Error 403: Forbidden"
@@ -42,7 +42,7 @@
     {
       "source": "Jago News 24",
       "status": "ok",
-      "items": 5
+      "items": 4
     },
     {
       "source": "BBC News বাংলা",
@@ -57,13 +57,13 @@
     {
       "source": "UN News",
       "status": "ok",
-      "items": 0
+      "items": 2
     }
   ],
   "items": [
     {
       "id": "watch-be38a2a5bd4720a6",
-      "category": "intl",
+      "category": "bd",
       "date": "2026-12-19",
       "title": "Criminals cannot hide behind political identities: IGP",
       "title_bn": "",
@@ -115,7 +115,7 @@
     },
     {
       "id": "watch-0522f9c1e77dc395",
-      "category": "intl",
+      "category": "bd",
       "date": "2026-12-19",
       "title": "G20 government debt-to-GDP ratios: IMF&#039;s 2026 projections",
       "title_bn": "G20 সরকারের ঋণ থেকে GDP অনুপাত: IMF এর 2026 অনুমান",
@@ -297,7 +297,7 @@
     },
     {
       "id": "watch-7f4500b30dcb29b4",
-      "category": "bd",
+      "category": "intl",
       "date": "2026-12-19",
       "title": "প্রধানমন্ত্রী তারেক রহমানের ভারত সফর নিয়ে আবার আলোচনা",
       "title_bn": "",
@@ -492,7 +492,7 @@
     },
     {
       "id": "watch-f9253b39197f7628",
-      "category": "bd",
+      "category": "intl",
       "date": "2026-12-19",
       "title": "ইসরায়েলি হামলায় চার শান্তিরক্ষী নিহত: বিচারের দাবি নেপাল ও সিরিয়ার",
       "title_bn": "",
@@ -531,7 +531,7 @@
     },
     {
       "id": "watch-e1ea131ed5e09871",
-      "category": "bd",
+      "category": "intl",
       "date": "2026-12-19",
       "title": "সেন্ট্রাল উইমেন কলেজ কেন্দ্রে নকল, ১৮ এলএলবি পরীক্ষার্থী বহিষ্কার",
       "title_bn": "",
@@ -765,7 +765,7 @@
     },
     {
       "id": "watch-df8832609139987d",
-      "category": "bd",
+      "category": "intl",
       "date": "2026-12-19",
       "title": "আগামী এক বছরে ধাপে ধাপে লেবানন ছাড়বে জাতিসংঘের শান্তিরক্ষীরা",
       "title_bn": "",
