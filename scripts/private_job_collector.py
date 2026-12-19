@@ -1,8 +1,7 @@
 #!/usr/bin/env python3
 """Collect public private-sector job listings from Bdjobs into data/store.json.
 
-DhakaCareers is an aggregator, not the employer. Each record links to its source
-listing; applicants must verify the original employer/application page.
+Bdjobs is a job board, not the employer. Each record links to its listing; applicants must verify the employer and application instructions.
 """
 from __future__ import annotations
 import datetime as dt
