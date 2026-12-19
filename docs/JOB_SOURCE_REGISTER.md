@@ -41,12 +41,10 @@ This register separates **official recruitment publishers** from **discovery por
 
 ## 4. Current implementation status
 
-- Government: the existing Teletalk live-jobs collector remains the automated vacancy feed. The source probe also checks the official portals listed above, but a reachable website is not the same as an automatically parsed vacancy feed.
-- Private: `scripts/bdjobs_collector.py` is wired into the scheduled GitHub Actions workflow. It stores only public structured listing metadata (title, employer, location, posting/deadline dates and source URL); it does not copy full job descriptions.
-- Bdjobs has no public official API identified for this free project. The collector uses public pages only and fails safely if structured vacancy data is unavailable; it does not bypass login or bot controls.
-- DhakaCareers remains a registered secondary discovery link. Its legacy parser is not treated as a verified live feed unless a run successfully parses current listings.
+- Government: the Teletalk live-jobs list is the only automated vacancy collector currently enabled. The probe monitors additional official portals, but reachability alone does not mean their vacancies are parsed or published.
+- Private: no third-party private-job scraper is currently enabled. Bdjobs automation is disabled because its `robots.txt` disallows general crawlers. DhakaCareers, CV Bazar, Chakrie, CircularBD, Probdjobs and The CV Guy remain discovery links only until their access terms and automation permissions are verified.
 - `scripts/job_source_probe.py` records reachability and basic page signals for official and private portals in `data/job_source_health.json`. This is a source-health report, not proof that a vacancy is open or that every circular has been collected.
-- The workflow validates job records and JSON before publishing. A successful workflow run confirms code execution and validation; the Bdjobs health status and non-zero active listing count must be checked separately before describing private collection as operational.
+- The workflow validates JSON and curated Current Affairs before publishing. A successful workflow run confirms code execution and validation; it does not mean every listed job portal has been automated.
 
 
 ## 5. Robots and permission review (2026-12-19)
