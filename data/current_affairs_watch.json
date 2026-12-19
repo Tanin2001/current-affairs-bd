@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-19T07:07:26+06:00",
+  "checkedAt": "2026-12-19T09:39:18+06:00",
   "status": "warning",
   "feedSuccess": 6,
   "feedTotal": 8,
-  "newItems": 3,
-  "translatedTitles": 8,
+  "newItems": 8,
+  "translatedTitles": 0,
   "feeds": [
     {
       "source": "Bangla News 24",
@@ -26,12 +26,12 @@
     {
       "source": "Prothom Alo",
       "status": "ok",
-      "items": 0
+      "items": 3
     },
     {
       "source": "Jago News 24",
       "status": "ok",
-      "items": 6
+      "items": 3
     },
     {
       "source": "New Age",
@@ -51,6 +51,97 @@
     }
   ],
   "items": [
+    {
+      "id": "watch-a258d34e4c46fbc5",
+      "category": "intl",
+      "date": "2026-12-19",
+      "title": "&#039;Offered a job, not a war&#039;: Southeast Asians duped into Russia&#039;s fight",
+      "title_bn": "",
+      "summary": "As Europe&#039;s biggest land war since the Second World War nears its fifth anniversary, Moscow is increasingly relying on foreigners to bolster its depleted ranks. The Kremlin&#039;s recruitment forays into South Asia and Africa have been previously documented, but as policymakers there clamp down on such efforts",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/worldbiz/europe/offered-job-not-war-southeast-asians-duped-russias-fight-1636936",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-440b38efec15377b",
+      "category": "bd",
+      "date": "2026-12-19",
+      "title": "প্রধান ও সহকারী প্রধান নিয়োগের মৌখিক পরীক্ষার ফল শিগগিরই, পদায়নের সিদ্ধান্ত হয়নি",
+      "title_bn": "",
+      "summary": "বেসরকারি শিক্ষাপ্রতিষ্ঠানের প্রধান ও সহকারী প্রধান নিয়োগের মৌখিক পরীক্ষার ফল শিগগিরই প্রকাশ, তবে পদায়নের সিদ্ধান্ত হয়নি।",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/chakri/employment/7zryrl9141",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-2cdc723a331b4264",
+      "category": "bd",
+      "date": "2026-12-19",
+      "title": "আবার দিল্লি গেলেন দীনেশ ত্রিবেদী, আলোচনায় প্রধানমন্ত্রীর ভারত সফর",
+      "title_bn": "",
+      "summary": "দীনেশ ত্রিবেদীর দিল্লি অবস্থানের সময় ভারতের প্রধানমন্ত্রী নরেন্দ্র মোদি, জাতীয় নিরাপত্তা উপদেষ্টা অজিত দোভালের সঙ্গে দেখা-সাক্ষাতের কথা রয়েছে।",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/bangladesh/ow3skszgrs",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-1baa5381a8ac22a8",
+      "category": "bd",
+      "date": "2026-12-19",
+      "title": "ক্রিকেটারদের কোটি টাকার চুক্তির পেছনে থাকেন যাঁরা, তাঁরা আসলে কতটা ক্ষমতাবান",
+      "title_bn": "",
+      "summary": "চুক্তি নিয়ে দর–কষাকষি। জাতীয় দলের কেন্দ্রীয় চুক্তি থেকে শুরু করে ঘরোয়া ক্রিকেট, বিদেশি লিগ কিংবা ব্যক্তিগত স্পনসরশিপ, সব ক্ষেত্রেই ক্রিকেটারের স্বার্থ রক্ষার চেষ্টা করেন এজেন্ট।",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/sports/cricket/oh0te8t1k7",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-2b1da2a7bdb02173",
+      "category": "bd",
+      "date": "2026-12-19",
+      "title": "কক্সবাজারে ডিসি কার্যালয় ও নির্বাচন অফিসের সামনে ককটেল বিস্ফোরণ",
+      "title_bn": "",
+      "summary": "কক্সবাজার জেলা প্রশাসকের (ডিসি) কার্যালয় ও জেলা নির্বাচন অফিসের সামনে পরপর দুটি ককটেল বিস্ফোরণের ঘটনা ঘটেছে। শুক্রবার (১৮ ডিসেম্বর) রাত ১১টার দিকে এ ঘটনা ঘটে...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/country/news/1191593",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-4537b40dc16f5ee7",
+      "category": "bd",
+      "date": "2026-12-19",
+      "title": "পচেত্তিনোর হাত ধরে ম্যানইউর কোচিং স্টাফে প্রথম নারী সদস্যের যোগদান",
+      "title_bn": "",
+      "summary": "ধুঁকতে থাকা ম্যানচেস্টার ইউনাইটেডের কোচিং প্যানেলে যোগ হয়েছে সুন্দর নাম। আনুষ্ঠানিকভাবে মাউরিসিও পচেত্তিনোর কোচিং স্টাফে যোগ দিয়েছেন সিলিভিয়া তুয়া ভিনাস...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/sports/football/1191592",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-7eda751535cd5dd3",
+      "category": "bd",
+      "date": "2026-12-19",
+      "title": "স্কাউটিংয়ের উন্নয়নে সরকারের সর্বোচ্চ সহযোগিতা অব্যাহত থাকবে",
+      "title_bn": "",
+      "summary": "স্কাউটিংয়ের উন্নয়ন ও সম্প্রসারণে সরকারের সর্বোচ্চ সহযোগিতা অব্যাহত থাকবে বলে জানিয়েছেন প্রধানমন্ত্রী তারেক রহমান...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/national/news/1191588",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
     {
       "id": "watch-0123aadc0a48f32f",
       "category": "bd",
@@ -736,97 +827,6 @@
       "summary": "Md Shahriar Kader Siddiky, secretary of the Economic Relations Division (ERD), and Qingfeng Zhang, ADB country director for Bangladesh, signed the agreements on behalf of the government and ADB, respectively, at the ERD office in Dhaka.",
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/economy/adb-bangladesh-sign-795m-loans-improve-education-agriculture-water-and-rail-services-1635836",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-e9dabd513b83a431",
-      "category": "bd",
-      "date": "2026-12-17",
-      "title": "Dhaka, Delhi discussing PM&#039;s India visit, Ganges water-sharing treaty: State minister",
-      "title_bn": "",
-      "summary": "Dhaka has urged New Delhi to prevent Awami League activists from using Indian territory for provocative activities, while dismissing former minister Obaidul Quader&#039;s remarks about the Indian Army.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/foreign-policy/pms-india-visit-ganges-water-sharing-deal-dhaka-delhi-agenda-foreign-state-minister",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-797ea2f5d8d3a08f",
-      "category": "bd",
-      "date": "2026-12-17",
-      "title": "Snapshot of Bangladesh&#039;s Q1 FY27 budgetary spending and earnings",
-      "title_bn": "বাংলাদেশের অর্থবছর 27-এর প্রথম প্রান্তিকের বাজেটের ব্যয় এবং উপার্জনের স্ন্যাপশট",
-      "summary": "",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/infograph/numbers/snapshot-bangladeshs-q1-fy27-budgetary-spending-and-earnings-1635751",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-c33251e991c41626",
-      "category": "bd",
-      "date": "2026-12-17",
-      "title": "Bangladesh Mission in New York observes Victory Day",
-      "title_bn": "নিউইয়র্কে বাংলাদেশ মিশন বিজয় দিবস পালন করেছে",
-      "summary": "She recalled the declaration of independence by Shaheed President Ziaur Rahman Bir Uttam and his leadership during the Liberation War.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/bangladesh/bangladesh-mission-new-york-observes-victory-day-1635716",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-91727fd5e8e51c6c",
-      "category": "bd",
-      "date": "2026-12-17",
-      "title": "Bangladesh, Morocco discuss boosting bilateral trade and connectivity",
-      "title_bn": "বাংলাদেশ ও মরক্কো দ্বিপাক্ষিক বাণিজ্য ও যোগাযোগ বাড়াতে আলোচনা করেছে",
-      "summary": "The meeting reaffirmed the longstanding friendly relations between the two countries, according to a press release.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/bangladesh/bangladesh-morocco-discuss-boosting-bilateral-trade-and-connectivity-1635701",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-9498e0e394669c06",
-      "category": "intl",
-      "date": "2026-12-17",
-      "title": "Trump explains why he vetoed Epstein files act in final minutes",
-      "title_bn": "ট্রাম্প ব্যাখ্যা করেছেন কেন তিনি শেষ মিনিটে এপস্টাইন ফাইল অ্যাক্টে ভেটো দিয়েছেন",
-      "summary": "US President Donald Trump vetoed the Epstein Files Transparency Act II just before midnight on 16 December, citing victim privacy, witness protection and constitutional concerns.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/worldbiz/usa/trump-explains-why-he-vetoed-epstein-files-act-final-minutes-1635691",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-aea491bf730750d7",
-      "category": "intl",
-      "date": "2026-12-17",
-      "title": "Security Council continues to be deadlocked over next UN chief",
-      "title_bn": "জাতিসংঘের পরবর্তী প্রধানকে নিয়ে নিরাপত্তা পরিষদে অচলাবস্থা রয়েছে",
-      "summary": "The UN Security Council has failed to agree on a candidate to lead the United Nations for an 11th time. The clock is ticking for Council members to prevent a leadership vacuum as Secretary-General Antonio Guterres leaves office in two weeks.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/world/security-council-continues-be-deadlocked-over-next-un-chief-1635681",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-86778598f3e42123",
-      "category": "intl",
-      "date": "2026-12-17",
-      "title": "South Korean President seek progress on nuclear submarines, wartime control as Trump eyes investment",
-      "title_bn": "দক্ষিণ কোরিয়ার প্রেসিডেন্ট পারমাণবিক সাবমেরিন, যুদ্ধকালীন নিয়ন্ত্রণে অগ্রগতি চান কারণ ট্রাম্প বিনিয়োগের দিকে নজর দিয়েছেন",
-      "summary": "The two leaders are scheduled to meet at Trump&#039;s Mar-a-Lago Club in Florida on Friday.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/world/south-korean-president-seek-progress-nuclear-submarines-wartime-control-trump-eyes-investment",
       "language": "en",
       "verified": false,
       "recordType": "publisher-headline"
