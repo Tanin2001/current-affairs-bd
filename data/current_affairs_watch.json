@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-20T00:40:31+06:00",
+  "checkedAt": "2026-12-20T03:42:11+06:00",
   "status": "warning",
   "feedSuccess": 8,
   "feedTotal": 10,
-  "newItems": 5,
-  "translatedTitles": 0,
+  "newItems": 8,
+  "translatedTitles": 2,
   "feeds": [
     {
       "source": "Bangla News 24",
       "status": "error",
       "items": 0,
-      "message": "Request failed after 2 attempts: HTTP Error 404: Not Found"
+      "message": "Request failed after 2 attempts: HTTP Error 403: Forbidden"
     },
     {
       "source": "Prothom Alo",
       "status": "ok",
-      "items": 2
+      "items": 1
     },
     {
       "source": "bdnews24",
@@ -42,7 +42,7 @@
     {
       "source": "Jago News 24",
       "status": "ok",
-      "items": 1
+      "items": 5
     },
     {
       "source": "BBC News বাংলা",
@@ -52,7 +52,7 @@
     {
       "source": "BBC World",
       "status": "ok",
-      "items": 3
+      "items": 2
     },
     {
       "source": "UN News",
@@ -61,6 +61,19 @@
     }
   ],
   "items": [
+    {
+      "id": "watch-e2103a97819bdec5",
+      "category": "intl",
+      "date": "2026-12-19",
+      "title": "Trump administration moves to send Israel nearly $7b in arms, officials say",
+      "title_bn": "কর্মকর্তারা বলছেন, ট্রাম্প প্রশাসন ইসরাইলকে প্রায় ৭ বিলিয়ন ডলারের অস্ত্র পাঠাতে চলেছে",
+      "summary": "Package includes heavy bombs and $1bn in interceptor missiles.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/world/trump-administration-moves-send-israel-nearly-7b-arms-officials-say-1637801",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
     {
       "id": "watch-8e166fcd1dd6172a",
       "category": "bd",
@@ -556,6 +569,58 @@
       "recordType": "publisher-headline"
     },
     {
+      "id": "watch-11d6ce9cffe3019a",
+      "category": "bd",
+      "date": "2026-12-19",
+      "title": "১ জানুয়ারি থেকে আরও ২৩ রুটে চালু হচ্ছে কোম্পানিভিত্তিক বাস সেবা",
+      "title_bn": "",
+      "summary": "ঢাকা মহানগরীর গণপরিবহনে শৃঙ্খলা প্রতিষ্ঠা ও যাত্রীসেবার মান উন্নয়নের লক্ষ্যে ‘এক রুট, এক কোম্পানি’ পদ্ধতিতে বাস পরিচালনা কার্যক্রমের আওতায় আগামী...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/national/news/1191882",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-2e55dcfd78c34f98",
+      "category": "intl",
+      "date": "2026-12-19",
+      "title": "এলএলবি পরীক্ষায় নকল, ভিসির পরিদর্শনে এবার বহিষ্কার ১৮",
+      "title_bn": "",
+      "summary": "জাতীয় বিশ্ববিদ্যালয়ের অধীনে অনুষ্ঠিত এলএলবি প্রথম বর্ষের পরীক্ষায় ফের নকল ও অব্যবস্থাপনা ধরা পড়েছে। এবার রাজধানীর সেন্ট্রাল উইমেন কলেজ কেন্দ্রে...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/education/news/1191880",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-46c15a2afd575a89",
+      "category": "bd",
+      "date": "2026-12-19",
+      "title": "বিচার বিভাগের পৃথক সচিবালয় চান বিচারকরা",
+      "title_bn": "",
+      "summary": "বিচার বিভাগের প্রকৃত স্বাধীনতা নিশ্চিত করতে পৃথক সচিবালয় প্রতিষ্ঠার দাবি জানিয়েছেন বাংলাদেশ জুডিশিয়াল সার্ভিস অ্যাসোসিয়েশনের মহাসচিব...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/national/news/1191879",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-b50ae1431d1590d1",
+      "category": "bd",
+      "date": "2026-12-19",
+      "title": "হাতিরঝিলে দোকানে ঢুকে তরুণকে গুলি",
+      "title_bn": "",
+      "summary": "রাজধানীর হাতিরঝিল থানাধীন রামপুরা ওয়াপদা রোড এলাকায় একটি ব্যবসা প্রতিষ্ঠানে ঢুকে মো. ইমন সর্দার (১৯) নামে এক তরুণকে গুলি করেছে দুর্বৃত্তরা। এ ঘটনায়...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/national/news/1191878",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
       "id": "watch-0ea50b886b8a3bb8",
       "category": "bd",
       "date": "2026-12-19",
@@ -772,71 +837,6 @@
       "summary": "রাজধানীসহ বড় শহরগুলোতে বাড়ছে লাইভ বেকারির সংখ্যা। ক্রেতার সামনে তৈরি হচ্ছে পাউরুটি, কেক ও ফাস্টফুড। টাটকা খাবারের আশায় ভিড়ও করছেন মানুষ। কিন্তু আড়ালে অনেক...",
       "source": "Jago News 24",
       "url": "https://www.jagonews24.com/economy/news/1191655",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-65ce246a5ee0d176",
-      "category": "bd",
-      "date": "2026-12-19",
-      "title": "থিম্পুতে বাংলাদেশ দূতাবাসে মহান বিজয় দিবস উদযাপন",
-      "title_bn": "",
-      "summary": "ভুটানের রাজধানী থিম্পুতে বাংলাদেশ দূতাবাসে যথাযোগ্য মর্যাদা ও ভাবগাম্ভীর্যের মধ্য দিয়ে মহান বিজয় দিবস উদযাপন করা হয়েছে...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/probash/news/1191650",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-4db6fce848ef3d46",
-      "category": "bd",
-      "date": "2026-12-19",
-      "title": "বিচারকদের সম্মেলন শুরু, যোগ দিলেন প্রধানমন্ত্রী তারেক রহমান",
-      "title_bn": "",
-      "summary": "বিচারকদের সম্মেলন শুরু, যোগ দিলেন প্রধানমন্ত্রী তারেক রহমান",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/law-courts/news/1191631",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-c766c96653d55bbe",
-      "category": "bd",
-      "date": "2026-12-19",
-      "title": "১২ দেশের ৪৭ ব্যক্তি-প্রতিষ্ঠানকে কালো তালিকাভুক্ত করল যুক্তরাষ্ট্র",
-      "title_bn": "",
-      "summary": "জাতীয় নিরাপত্তা ও পররাষ্ট্রনীতিসংক্রান্ত উদ্বেগে ১২ দেশের ৪৭ ব্যক্তি ও প্রতিষ্ঠানকে রপ্তানি নিষেধাজ্ঞার কালো তালিকায় যুক্ত করেছে যুক্তরাষ্ট্র....",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/international/news/1191600",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-2b1da2a7bdb02173",
-      "category": "bd",
-      "date": "2026-12-19",
-      "title": "কক্সবাজারে ডিসি কার্যালয় ও নির্বাচন অফিসের সামনে ককটেল বিস্ফোরণ",
-      "title_bn": "",
-      "summary": "কক্সবাজার জেলা প্রশাসকের (ডিসি) কার্যালয় ও জেলা নির্বাচন অফিসের সামনে পরপর দুটি ককটেল বিস্ফোরণের ঘটনা ঘটেছে। শুক্রবার (১৮ ডিসেম্বর) রাত ১১টার দিকে এ ঘটনা ঘটে...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/country/news/1191593",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-4537b40dc16f5ee7",
-      "category": "bd",
-      "date": "2026-12-19",
-      "title": "পচেত্তিনোর হাত ধরে ম্যানইউর কোচিং স্টাফে প্রথম নারী সদস্যের যোগদান",
-      "title_bn": "",
-      "summary": "ধুঁকতে থাকা ম্যানচেস্টার ইউনাইটেডের কোচিং প্যানেলে যোগ হয়েছে সুন্দর নাম। আনুষ্ঠানিকভাবে মাউরিসিও পচেত্তিনোর কোচিং স্টাফে যোগ দিয়েছেন সিলিভিয়া তুয়া ভিনাস...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/sports/football/1191592",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"

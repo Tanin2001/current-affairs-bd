@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-19T18:40:49Z",
+  "checkedAt": "2026-12-19T21:42:30Z",
   "purpose": "availability-only; not proof of a current vacancy",
   "sources": [
     {
@@ -44,7 +44,7 @@
       "httpStatus": 200,
       "finalUrl": "https://bpsc.gov.bd",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 92408,
+      "bytesRead": 92406,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -95,8 +95,18 @@
       "name": "BJSC",
       "url": "https://bjsc.gov.bd",
       "category": "official-judicial",
-      "status": "error",
-      "message": "<urlopen error timed out>"
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://bjsc.gov.bd",
+      "contentType": "text/html",
+      "bytesRead": 43049,
+      "robotsPolicy": null,
+      "signals": {
+        "jobPostingJsonLd": false,
+        "rssOrAtom": false,
+        "deadlineTerms": false,
+        "jobTerms": false
+      }
     },
     {
       "name": "BWDB Jobs",
@@ -461,22 +471,8 @@
       "name": "Job.com.bd robots policy",
       "url": "https://www.job.com.bd/robots.txt",
       "category": "robots-policy",
-      "status": "ok",
-      "httpStatus": 200,
-      "finalUrl": "https://www.job.com.bd/robots.txt",
-      "contentType": "text/plain",
-      "bytesRead": 70,
-      "robotsPolicy": {
-        "collectorAllowed": true,
-        "checkedUrl": "https://www.job.com.bd/",
-        "note": "Conservative check of all wildcard robots groups; not a vacancy feed."
-      },
-      "signals": {
-        "jobPostingJsonLd": false,
-        "rssOrAtom": false,
-        "deadlineTerms": false,
-        "jobTerms": false
-      }
+      "status": "error",
+      "message": "<urlopen error timed out>"
     },
     {
       "name": "JobShathi robots policy",
@@ -524,7 +520,7 @@
       "httpStatus": 200,
       "finalUrl": "https://www.worklybd.com/jobs",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 194220,
+      "bytesRead": 193884,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -582,7 +578,7 @@
       "httpStatus": 200,
       "finalUrl": "https://jobshathi.com/sources",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 445798,
+      "bytesRead": 445957,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
