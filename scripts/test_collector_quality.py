@@ -92,7 +92,7 @@ class CollectorQualityTests(unittest.TestCase):
         self.assertFalse(item["verified"])
 
     def test_translation_falls_back_to_alternate_public_endpoint(self):
-        payload = b'{"sentences":[{"trans":"বাংলাদেশে নতুন নীতি"}],"src":"en"}'
+        payload = '{"sentences":[{"trans":"বাংলাদেশে নতুন নীতি"}],"src":"en"}'.encode("utf-8")
         with patch.object(collector, "fetch", side_effect=[
             RuntimeError("HTTP Error 429"),
             RuntimeError("HTTP Error 429"),
