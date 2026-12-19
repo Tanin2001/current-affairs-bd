@@ -23,9 +23,9 @@ class CollectorQualityTests(unittest.TestCase):
         item = {
             "language": "bn",
             "bn": "বাংলাদেশে নতুন নীতি ঘোষণা",
-            "en": "Original Bangla headline: বাংলাদেশে নতুন নীতি ঘোষণা",
+            "en": "",
             "d_bn": "সরকার আজ নতুন নীতি ঘোষণা করেছে।",
-            "d_en": "Original Bengali-source description: সরকার আজ নতুন নীতি ঘোষণা করেছে।",
+            "d_en": "",
             "url": "https://example.com/story",
             "publishedAt": "2026-12-19T10:00:00Z",
         }
@@ -59,6 +59,43 @@ class CollectorQualityTests(unittest.TestCase):
         self.assertEqual(item["bn"], "")
         self.assertEqual(item["translationStatus"], "source-language-only")
         self.assertFalse(item["verified"])
+
+    def test_translation_falls_back_to_alternate_public_endpoint(self):
+        payload = b'{"sentences":[{"trans":"বাংলাদেশে নতুন নীতি"}],"src":"en"}'
+        with patch.object(collector, "fetch", side_effect=[
+            RuntimeError("HTTP Error 429"),
+            RuntimeError("HTTP Error 429"),
+            payload,
+        ]) as mocked:
+            translated = collector.translate_text("A new policy in Bangladesh", "en", "bn")
+        self.assertEqual(translated, "বাংলাদেশে নতুন নীতি")
+        self.assertEqual(mocked.call_count, 3)
+
+    def test_legacy_placeholder_migration_removes_fake_translations(self):
+        store = {
+            "editions": [{
+                "top": [{"en": "Original Bangla headline: শিরোনাম", "bn": "শিরোনাম"}],
+                "sections": [{"items": [{
+                    "language": "bn",
+                    "en": "Original Bangla headline: শিরোনাম",
+                    "bn": "শিরোনাম",
+                    "d_en": "Original Bengali-source description: বিবরণ",
+                    "d_bn": "বিবরণ",
+                }]}],
+            }],
+            "months": [],
+            "years": [],
+            "digest": [{"topics": [{"title_en": "Original Bangla headline: শিরোনাম", "title_bn": "শিরোনাম"}]}],
+        }
+        changed = collector.migrate_legacy_language_placeholders(store)
+        item = store["editions"][0]["sections"][0]["items"][0]
+        self.assertGreaterEqual(changed, 4)
+        self.assertEqual(item["en"], "")
+        self.assertEqual(item["d_en"], "")
+        self.assertEqual(item["sourceLanguage"], "bn")
+        self.assertEqual(item["translationStatus"], "source-language-only")
+        self.assertEqual(store["editions"][0]["top"][0]["en"], "")
+        self.assertEqual(store["digest"][0]["topics"][0]["title_en"], "")
 
 
 if __name__ == "__main__":
