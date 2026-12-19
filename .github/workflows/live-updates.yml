@@ -150,6 +150,7 @@ jobs:
             python -m json.tool data/store.json > /dev/null
             python -m json.tool data/current_affairs_watch.json > /dev/null
             python -m json.tool data/job_source_health.json > /dev/null
+            node scripts/validate-store.mjs
           fi
 
           for attempt in 1 2 3; do
@@ -173,6 +174,7 @@ jobs:
             python -m json.tool data/store.json > /dev/null
             python -m json.tool data/current_affairs_watch.json > /dev/null
             python -m json.tool data/job_source_health.json > /dev/null
+            node scripts/validate-store.mjs
             sleep 5
           done
 
