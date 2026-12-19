@@ -61,6 +61,10 @@ SOURCES = [
     ("Skill Jobs robots policy", "https://skill.jobs/robots.txt", "robots-policy"),
     ("Job.com.bd robots policy", "https://www.job.com.bd/robots.txt", "robots-policy"),
     ("JobShathi robots policy", "https://jobshathi.com/robots.txt", "robots-policy"),
+    ("MyJobs robots policy", "https://myjobs.com.bd/robots.txt", "robots-policy"),
+    ("Niyog robots policy", "https://jobs.niyog.co/robots.txt", "robots-policy"),
+    ("JagoJobs robots policy", "https://jagojobs.com/robots.txt", "robots-policy"),
+    ("JobShathi robots policy", "https://jobshathi.com/robots.txt", "robots-policy"),
     ("Shomvob robots policy", "https://app.shomvob.co/robots.txt", "robots-policy"),
     ("Youth Opportunities robots policy", "https://www.youthop.com/robots.txt", "robots-policy"),
 ]
@@ -132,6 +136,9 @@ def probe(source: tuple[str, str, str]) -> dict:
                     "Skill Jobs robots policy": "https://skill.jobs/",
                     "Job.com.bd robots policy": "https://www.job.com.bd/",
                     "JobShathi robots policy": "https://jobshathi.com/sources",
+                    "MyJobs robots policy": "https://myjobs.com.bd/posted-jobs",
+                    "Niyog robots policy": "https://jobs.niyog.co/",
+                    "JagoJobs robots policy": "https://jagojobs.com/",
                 }
                 test_url = test_urls.get(name, url)
                 robots_policy = {
