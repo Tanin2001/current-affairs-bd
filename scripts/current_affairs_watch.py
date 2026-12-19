@@ -30,8 +30,7 @@ import update_archive as archive_rules
 
 
 def canonical(url: str) -> str:
-    parts = urlsplit((url or "").strip())
-    return urlunsplit((parts.scheme.lower(), parts.netloc.lower(), parts.path.rstrip("/"), parts.query, ""))
+    return collector.canonical_url(url)
 
 
 def category_for(source: str, language: str, title: str, summary: str) -> str:
