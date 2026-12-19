@@ -62,8 +62,6 @@ def probe(source: tuple[str, str, str]) -> dict:
             compact = re.sub(r"\s+", "", low)
             robots_policy = None
             if category == "robots-policy":
-                parser = urllib.robotparser.RobotFileParser()
-                parser.parse(page.splitlines())
                 test_urls = {
                     "Bdjobs robots policy": "https://bdjobs.com/h/jobs/",
                     "CV Bazar robots policy": "https://cvbazar.com/jobs/",
@@ -115,7 +113,10 @@ def main() -> None:
     OUT.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(report["summary"], ensure_ascii=False))
     for item in results:
-        print(f'{item["name"]}: {item["status"]} {item.get("httpStatus", "")} {item.get("bytesRead", "")}')
+        line = f'{item["name"]}: {item["status"]} {item.get("httpStatus", "")} {item.get("bytesRead", "")}'
+        if item.get("robotsPolicy") is not None:
+            line += f' robotsAllowed={item["robotsPolicy"].get("collectorAllowed")}'
+        print(line)
 
 if __name__ == "__main__":
     main()
