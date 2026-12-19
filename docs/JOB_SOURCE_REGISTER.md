@@ -45,3 +45,22 @@ This register separates **official recruitment publishers** from **discovery por
 - Private: the existing DhakaCareers collector failed to parse current listings in the latest run and currently reports an error/zero active records.
 - Bdjobs has no official public API identified in this review. Paid third-party API/scraper services are not suitable for the project's no-cost requirement.
 - The next implementation step is to probe public source accessibility and structured job data from GitHub Actions, then add only sources that pass repeatable tests.
+
+
+## 5. Bdjobs integration added (2026-12-19)
+
+A public-listing collector is available at `scripts/bdjobs_collector.py`. It attempts the public Bdjobs jobs index and stores only structured JobPosting metadata when exposed (title, employer, location, posting/deadline dates, and original listing URL). It does not store full job descriptions or use a paid third-party API. If the public markup does not expose reliable structured listings or access is blocked, it reports an error and preserves only plausibly current previous records.
+
+The scheduled workflow now probes Bdjobs and Alljobs private listing availability and runs the Bdjobs collector alongside the legacy DhakaCareers collector. A successful code run is not by itself proof that Bdjobs returned live vacancies; the workflow health report must show successful source status and a non-zero count before the source is described as operational.
+
+Additional official portals discovered from the Bangladesh National Portal recruitment-services directory:
+- BIWTA: http://jobsbiwta.gov.bd/website/
+- BADC: http://badc.teletalk.com.bd/
+- BWDB: https://jobs.bwdb.gov.bd/login
+- BJRI: http://bjri.teletalk.com.bd/
+- Department of Livestock Services: http://job.dls.gov.bd/
+- Department of Public Works HRIS: https://hris.pwd.gov.bd/
+- Bangladesh Shipping Corporation: https://job.bsc.gov.bd/
+- Bangladesh Coast Guard: https://jobs.coastguard.gov.bd/
+
+These links are registered for verification, not automatically scraped. Each portal should be integrated only after its public vacancy index, deadlines, and canonical circular links can be parsed and validated safely.
