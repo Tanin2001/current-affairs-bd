@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-19T20:18:25+06:00",
+  "checkedAt": "2026-12-19T20:21:23+06:00",
   "status": "warning",
   "feedSuccess": 8,
   "feedTotal": 10,
-  "newItems": 3,
-  "translatedTitles": 0,
+  "newItems": 5,
+  "translatedTitles": 2,
   "feeds": [
     {
       "source": "Bangla News 24",
@@ -16,7 +16,7 @@
     {
       "source": "Prothom Alo",
       "status": "ok",
-      "items": 3
+      "items": 4
     },
     {
       "source": "bdnews24",
@@ -42,7 +42,7 @@
     {
       "source": "Jago News 24",
       "status": "ok",
-      "items": 4
+      "items": 5
     },
     {
       "source": "BBC News বাংলা",
@@ -66,7 +66,7 @@
       "category": "bd",
       "date": "2026-12-19",
       "title": "Criminals cannot hide behind political identities: IGP",
-      "title_bn": "",
+      "title_bn": "রাজনৈতিক পরিচয়ে অপরাধীরা লুকিয়ে থাকতে পারে না: আইজিপি",
       "summary": "Police are working to restore professionalism and accountability, Ali Hossain Fakir says, warning of action against those involved in sabotage and violence.",
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/bangladesh/criminals-cannot-hide-behind-political-identities-igp-1637546",
@@ -266,6 +266,19 @@
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/worldbiz/europe/offered-job-not-war-southeast-asians-duped-russias-fight-1636936",
       "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-3c3156e85b3d3370",
+      "category": "intl",
+      "date": "2026-12-19",
+      "title": "নতুন বছরের শুরুতে ভারত সফরে যেতে পারেন তারেক রহমান: এএনআই",
+      "title_bn": "",
+      "summary": "",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/video/bangladesh/3v6p1krvvi",
+      "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
     },
@@ -486,6 +499,19 @@
       "summary": "চুক্তি নিয়ে দর–কষাকষি। জাতীয় দলের কেন্দ্রীয় চুক্তি থেকে শুরু করে ঘরোয়া ক্রিকেট, বিদেশি লিগ কিংবা ব্যক্তিগত স্পনসরশিপ, সব ক্ষেত্রেই ক্রিকেটারের স্বার্থ রক্ষার চেষ্টা করেন এজেন্ট।",
       "source": "Prothom Alo",
       "url": "https://www.prothomalo.com/sports/cricket/oh0te8t1k7",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-a7077b61df38cff0",
+      "category": "bd",
+      "date": "2026-12-19",
+      "title": "কিশোরগঞ্জের নির্বাচনে কারসাজি হলে আইনশৃঙ্খলা পরিস্থিতির অবনতি হতে পারে",
+      "title_bn": "",
+      "summary": "কিশোরগঞ্জ-৩ (করিমগঞ্জ-তাড়াইল) আসনের উপনির্বাচনে কোনো ধরনের কারসাজি বা ‘ইঞ্জিনিয়ারিং’ হলে আইনশৃঙ্খলা পরিস্থিতির অবনতি হতে পারে বলে আশঙ্কা প্রকাশ করেছেন জামায়াতে ইসলামীর প্রার্থী প্রফেসর কর্নেল (অব.) ডা. জেহাদ খান....",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/country/news/1191837",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
@@ -811,32 +837,6 @@
       "summary": "He said the United Nations had no authority to alter a death sentence handed down by a Bangladeshi tribunal.",
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/bangladesh/no-legal-avenue-hasina-beyond-seeking-presidential-clemency-law-minister-1636806",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-872eabbc2716f199",
-      "category": "intl",
-      "date": "2026-12-18",
-      "title": "Police cannot maintain law and order without people&#039;s cooperation: IGP",
-      "title_bn": "জনগণের সহযোগিতা ছাড়া পুলিশ আইনশৃঙ্খলা রক্ষা করতে পারে না: আইজিপি",
-      "summary": "He called for stronger community policing, with teachers, students and representatives of religious institutions involved in maintaining law and order.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/bangladesh/police-cannot-maintain-law-and-order-without-peoples-cooperation-igp-1636781",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-bafb61378683ce12",
-      "category": "intl",
-      "date": "2026-12-18",
-      "title": "Parliament working to enact timely laws to boost industrialisation, trade, investment: Speaker",
-      "title_bn": "শিল্পায়ন, বাণিজ্য, বিনিয়োগ বাড়াতে সময়োপযোগী আইন প্রণয়নের জন্য সংসদ কাজ করছে: স্পিকার",
-      "summary": "The speaker says stronger heavy industries, skilled professionals and institutions meeting international standards are essential to sustainable economic growth and attracting foreign investment.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/bangladesh/parliament-working-enact-timely-laws-boost-industrialisation-trade-investment-speaker",
       "language": "en",
       "verified": false,
       "recordType": "publisher-headline"

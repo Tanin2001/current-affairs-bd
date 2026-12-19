@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T14:19:29Z",
+  "updatedAt": "2026-12-19T14:22:28Z",
   "note": "Historical archives use up to 30 linked newspaper clippings per month from the Bangladesh Parliament Library e-Clipping service for 2025 and 2026; these are selected linked headlines, not full-text newspaper reproductions. Curated exam-focused Current Affairs are maintained separately in data/current_affairs.json, with Bangladesh and International categories and related MCQs in Quiz Center. The live RSS/Teletalk collector runs on an approximate 15-minute GitHub Actions schedule.",
   "editions": [
     {
       "date": "2026-12-19",
       "source": "live-feed",
-      "updatedAt": "2026-12-19T14:18:41Z",
+      "updatedAt": "2026-12-19T14:21:42Z",
       "title_en": "Daily Current Affairs — 2026-12-19",
       "title_bn": "দৈনিক কারেন্ট অ্যাফেয়ার্স — 2026-12-19",
       "top": [
@@ -968,7 +968,7 @@
             {
               "src": "Prothom Alo",
               "url": "https://www.prothomalo.com/entertainment/hollywood/erybcshcw7",
-              "en": "",
+              "en": "'Avengers: Doomsday' frenzy in Dhaka, clamoring for tickets",
               "bn": "ঢাকায় ‘অ্যাভেঞ্জার্স: ডুমসডে’ উন্মাদনা, টিকিটের জন্য হাহাকার",
               "d_en": "",
               "d_bn": "আজ শুক্রবার বিশ্বব্যাপী মুক্তি পেয়েছে মার্ভেল স্টুডিওসের বহুপ্রতীক্ষিত সিনেমা ‘অ্যাভেঞ্জার্স: ডুমসডে’।",
@@ -977,7 +977,9 @@
               "publishedAt": "2026-12-19T04:15:00Z",
               "date": "2026-12-19",
               "sourceLanguage": "bn",
-              "translationStatus": "source-language-only"
+              "translationStatus": "title-translated",
+              "translationAttemptedAt": "2026-12-19",
+              "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "BBC World",
@@ -1001,7 +1003,7 @@
             {
               "src": "Jago News 24",
               "url": "https://www.jagonews24.com/entertainment/news/1191790",
-              "en": "",
+              "en": "The business of 93 lakh rupees in one day broke Shakib's record too",
               "bn": "এক দিনেই ৯৩ লাখ টাকার ব্যবসা, ভেঙে দিলো শাকিবের রেকর্ডও",
               "d_en": "",
               "d_bn": "ছবিটি নিয়ে সারা বিশ্বজুড়েই আগ্রহ তুঙ্গে। বাংলাদেশেও দেখা গেল সেই প্রভাব। রীতিমতো ঝড় তুলেছে সিনেমাটি। সিনেপ্লেক্সগুলোতে দেখা গেল দর্শকের...",
@@ -1010,7 +1012,9 @@
               "publishedAt": "2026-12-19T11:43:14Z",
               "date": "2026-12-19",
               "sourceLanguage": "bn",
-              "translationStatus": "source-language-only"
+              "translationStatus": "title-translated",
+              "translationAttemptedAt": "2026-12-19",
+              "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Jago News 24",
@@ -1259,6 +1263,28 @@
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
               "translationStatus": "source-language-only"
+            },
+            {
+              "src": "The Daily Star",
+              "url": "https://www.thedailystar.net/news/politics/news/eyes-will-be-gouged-out-if-anyone-casts-evil-eye-bangladeshs-map-shafiqur-4364711",
+              "en": "‘Eyes will be gouged out if anyone casts evil eye on Bangladesh’s map’: Shafiqur",
+              "bn": "‘বাংলাদেশের মানচিত্রে কেউ কুদৃষ্টি রাখলে চোখ তুলে দেওয়া হবে’: শফিকুর",
+              "d_en": "Copyright: Any unauthorized use or reproduction of The Daily Star content for commercial purposes is strictly prohibited and constitutes copyright infringement liable to legal action. Opposition Leader and Jamaat-e-Islami Ameer Shafiqur Rahman today warned that anyone casting an evil eye on Bangladesh’s map would have their eyes gouged out. “People across Bangladesh love their country. We do too. If any vulture flies into this beloved country and tries to peck at it, its beak must be smashed to pieces. Anyone casting an evil eye on our map will have their eyes gouged out,” he said. He made the remarks at a rally in Dhaka’s Purana Paltan in the afternoon, organised by Jamaat’s Dhaka north and south city units protesting against the “hegemonic conspiracies and the destructive activities of fascism”, and demanding the implementation of the referendum verdict. At the rally, Shafiqur accused top leaders of the activity-banned Awami League, who are currently outside the country, of instigating party activists in Bangladesh while staying in luxury hotels in a neighbouring country. Addressing AL activists in the country, he said, “Where are those who incited you and provoked you into taking to the streets? Where are their children? Are they even in this country? They are sitting in luxury hotels in a neighbouring country, instigating you and putting your lives at risk.” “They have pitted you against the people and turned you into enemies in your own homes. Whether someone dies at your hands or you lose your lives while law enforcement agencies try to contain your activities -- it makes no difference to them,” he added. Describing Awami League leaders as “misguided, fugitive, and cowardly”, the Jamaat chief accused them of looting public resources, oppressing people and siphoning off huge amounts of money abroad. He warned that the “fascists” would not be allowed to return to Bangladesh. “If they want to return, they must be given the opportunity to atone for their sins, and nothing less,” he said. Vowing to continue the fight against hegemony and fascism, Shafiqur said, “We are not afraid of anyone’s threats or intimidation. We fear only Allah. Bangladesh will move towards its cherished destination by confronting all forms of hegemony and fascism.” Urging young people to remain alert, he described them as the driving force, shield, and vanguard of society, saying they had repeatedly proved their strength in the past. He called upon them to continue resisting all evil forces. Calling on the government to take appropriate action to suppress militant groups, he warned that people would not forgive the government if it failed to fulfil its responsibility.",
+              "d_bn": "কপিরাইট: বাণিজ্যিক উদ্দেশ্যে ডেইলি স্টার কন্টেন্টের যেকোনো অননুমোদিত ব্যবহার বা পুনরুত্পাদন কঠোরভাবে নিষিদ্ধ এবং কপিরাইট লঙ্ঘন আইনী পদক্ষেপের জন্য দায়ী। বিরোধীদলীয় নেতা ও জামায়াতে ইসলামীর আমীর শফিকুর রহমান আজ হুঁশিয়ারি উচ্চারণ করে বলেছেন, বাংলাদেশের মানচিত্রে যে কেউ কুদৃষ্টি রাখলে তাদের চোখ খুলে দেওয়া হবে। তিনি বলেন, \"বাংলাদেশের মানুষ তাদের দেশকে ভালোবাসে। আমরাও করি। যদি কোনো শকুন এই প্রিয় দেশে উড়ে এসে ঠোঁটকাটা করার চেষ্টা করে, তবে তার ঠোঁট ভেঙ্গে টুকরো টুকরো করে দিতে হবে। আমাদের মানচিত্রে যে কেউ খারাপ দৃষ্টি নিক্ষেপ করবে তাদের চোখ উপড়ে ফেলা হবে।\" বিকেলে ঢাকার পুরানা পল্টনে জামায়াতের ঢাকা উত্তর ও দক্ষিণ সিটি ইউনিট আয়োজিত ‘আধিপত্যবাদী ষড়যন্ত্র ও ফ্যাসিবাদের ধ্বংসাত্মক কর্মকাণ্ডের’ প্রতিবাদে এবং গণভোটের রায় বাস্তবায়নের দাবিতে আয়োজিত এক সমাবেশে তিনি এ মন্তব্য করেন। সমাবেশে, শফিকুর কর্মকাণ্ড-নিষিদ্ধ আওয়ামী লীগের শীর্ষ নেতাদের অভিযুক্ত করেন, যারা বর্তমানে দেশের বাইরে রয়েছেন, প্রতিবেশী দেশে বিলাসবহুল হোটেলে থাকার সময় বাংলাদেশে দলীয় কর্মীদের উস্কানি দিচ্ছেন। দেশে আ.লীগের নেতাকর্মীদের উদ্দেশে তিনি বলেন, \"যারা আপনাদেরকে রাস্তায় নামাতে উসকানি দিয়েছে, তারা কোথায়? তাদের সন্তানরা কোথায়? তারাও কি এই দেশে? তারা পাশের দেশে বিলাসবহুল হোটেলে বসে আপনাদের উস্কানি দিচ্ছে, আপনাদের জীবন ঝুঁকিতে ফেলছে।\" \"তারা আপনাকে জনগণের বিরুদ্ধে দাঁড় করিয়েছে এবং আপনার নিজের বাড়িতেই আপনাকে শত্রুতে পরিণত করেছে। আপনার হাতে কেউ মারা যান বা আইন প্রয়োগকারী সংস্থাগুলি আপনার কার্যকলাপকে নিয়ন্ত্রণ করার চেষ্টা করার সময় আপনি আপনার প্রাণ হারান -- এতে তাদের কোন পার্থক্য নেই,\" তিনি যোগ করেন। আওয়ামী লীগ নেতাদের “বিপথগামী, পলাতক এবং কাপুরুষ” হিসেবে আখ্যায়িত করে জামায়াত প্রধান তাদের বিরুদ্ধে জনসম্পদ লুটপাট, জনগণকে নিপীড়ন এবং বিপুল পরিমাণ অর্থ বিদেশে পাচারের অভিযোগ তোলেন। তিনি হুঁশিয়ারি উচ্চারণ করে বলেন, ‘ফ্যাসিস্টদের’ বাংলাদেশে ফিরতে দেওয়া হবে না। \"যদি তারা ফিরে যেতে চায়, তাদের অবশ্যই তাদের পাপের প্রায়শ্চিত্ত করার সুযোগ দিতে হবে, এবং এর চেয়ে কম কিছু নয়,\" তিনি বলেছিলেন। আধিপত্য ও ফ্যাসিবাদের বিরুদ্ধে লড়াই চালিয়ে যাওয়ার অঙ্গীকার ব্যক্ত করে শফিকুর বলেন, \"আমরা কারো হুমকি বা ভয়ভীতিতে ভীত নই, আমরা একমাত্র আল্লাহকে ভয় করি। সব ধরনের আধিপত্য ও ফ্যাসিবাদকে মোকাবেলা করে বাংলাদেশ তার লালিত গন্তব্যের দিকে এগিয়ে যাবে।\" তরুণদের সতর্ক থাকার আহ্বান জানিয়ে তিনি তাদের সমাজের চালিকা শক্তি, ঢাল এবং অগ্রগামী হিসেবে বর্ণনা করে বলেন, অতীতে তারা বারবার তাদের শক্তি প্রমাণ করেছে। তিনি সকল অপশক্তিকে প্রতিহত করার আহ্বান জানান। সরকারকে জঙ্গি গোষ্ঠী দমনে যথাযথ ব্যবস্থা নেওয়ার আহ্বান জানিয়ে তিনি হুঁশিয়ারি উচ্চারণ করে বলেন, সরকার দায়িত্ব পালনে ব্যর্থ হলে জনগণ তাকে ক্ষমা করবে না।",
+              "feed": "rss",
+              "language": "en",
+              "sourceLanguage": "en",
+              "publishedAt": "2026-12-19T14:15:04Z",
+              "date": "2026-12-19",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "translated",
+              "translationAttemptedAt": "2026-12-19",
+              "det": {
+                "upd": "2026-12-19T14:15:04Z",
+                "what": "Copyright: Any unauthorized use or reproduction of The Daily Star content for commercial purposes is strictly prohibited and constitutes copyright infringement liable to legal action. Opposition Leader and Jamaat-e-Islami Ameer Shafiqur Rahman today warned that anyone casting an evil eye on Bangladesh’s map would have their eyes gouged out. “People across Bangladesh love their country. We do too. If any vulture flies into this beloved country and tries to peck at it, its beak must be smashed to pieces. Anyone casting an evil eye on our map will have their eyes gouged out,” he said. He made the remarks at a rally in Dhaka’s Purana Paltan in the afternoon, organised by Jamaat’s Dhaka north and south city units protesting against the “hegemonic conspiracies and the destructive activities of fascism”, and demanding the implementation of the referendum verdict. At the rally, Shafiqur accused top leaders of the activity-banned Awami League, who are currently outside the country, of instigating party activists in Bangladesh while staying in luxury hotels in a neighbouring country. Addressing AL activists in the country, he said, “Where are those who incited you and provoked you into taking to the streets? Where are their children? Are they even in this country? They are sitting in luxury hotels in a neighbouring country, instigating you and putting your lives at risk.” “They have pitted you against the people and turned you into enemies in your own homes. Whether someone dies at your hands or you lose your lives while law enforcement agencies try to contain your activities -- it makes no difference to them,” he added. Describing Awami League leaders as “misguided, fugitive, and cowardly”, the Jamaat chief accused them of looting public resources, oppressing people and siphonin"
+              },
+              "detailSource": "Original publisher RSS/article; no independent fact-check performed"
             }
           ]
         },
@@ -6072,6 +6098,44 @@
                 "what": "জাগোনিউজ২৪ বাংলাদেশের শীর্ষস্থানীয় অনলাইন নিউজ পোর্টাল। রাজনীতি, অর্থনীতি, খেলাধুলা ও বিনোদনসহ দেশ-বিদেশের সর্বশেষ ব্রেকিং নিউজ ও নির্ভরযোগ্য সংবাদের জন্য সাথেই থাকুন জাগোনিউজ২৪-এর। কিশোরগঞ্জ-৩ (করিমগঞ্জ-তাড়াইল) আসনের উপনির্বাচনে কোনো ধরনের কারসাজি বা ‘ইঞ্জিনিয়ারিং’ হলে আইনশৃঙ্খলা পরিস্থিতির অবনতি হতে পারে বলে আশঙ্কা প্রকাশ করেছেন জামায়াতে ইসলামীর প্রার্থী প্রফেসর কর্নেল (অব.) ডা. জেহাদ খান। শনিবার (১৯ ডিসেম্বর) বিকেলে করিমগঞ্জ উপজেলার সমিতিবাজার এলাকায় নির্বাচনি প্রচারের সময় সাংবাদিকদের সঙ্গে আলাপকালে এ কথা বলেন তিনি। জেহাদ খান বলেন, ‘ভোটাররা আমাকে বলছেন, আগের মতো যদি আবার নির্বাচনে উল্টাপাল্টা করা হয়, এবার কিন্তু আমরা ছাড়ব না। প্রয়োজনে খুন-খারাবি করব, জ্বালাও-পোড়াও করব। আমি সাধারণত আগ্রাসী মনোভাবে বিশ্বাসী নই। আমি শান্তিপূর্ণ নির্বাচনের পক্ষপাতী। আমার দলের নেতাকর্মীদের নিয়ন্ত্রণ করতে পারলেও অন্য দলের নেতাকর্মীদের ওপর আমার নিয়ন্ত্রণ নেই। সরকারি সংস্থাগুলো সঠিক দায়িত্ব পালনে ব্যর্থ হলে এর প্রতিক্রিয়ায় মানুষ আইন নিজের হাতে তুলে নিতে পারে বলে আমার আশঙ্কা।’ ভোটারদের নির্ভয়ে ভোটকেন্দ্রে যাওয়ার আহ্বান জানিয়ে তিনি বলেন, ‘নানাভাবে ভোটারদের হুমকি-ধমকি দেওয়া হচ্ছে, যাতে তারা ভোট দিতে না যান। আমার সমর্থকদেরও হয়রানি করা হচ্ছে। এসব হুমকিতে ভয় পেলে চলবে না। আমি একমাত্র আল্লাহকে ভয় করি। আপনারাও আল্লাহকে ভয় করবেন, কারও হুমকিতে ভীত হবেন না।’ তিনি আরও বলেন, ‘কেউ আমাকে ভোট দিতে গিয়ে আহত হলে তার চিকিৎসার দায়িত্ব আমি নেব। কেউ নিহত হলে সেই পরিবারের দায়িত্বও ইনশাআল্লাহ আমি নেব। ভোটারদের হতাশ হওয়ার কিছু নেই। সাহসের সঙ্গে ভোট দিতে যাবেন। কারও রক্তচক্ষুকে ভয় পাবেন না।’ আগের নির্বাচনের প্রসঙ্গ টেনে জেহাদ খান বলেন, ‘গত নির্বাচনে আমি ১ লাখ ২ হাজার ভোট পেয়েছিলাম। সেখানে ইঞ্জিনিয়ারিংয়ের বিষয়টি সর্বজনস্বীকৃত। প্রকৃত ভোটের হিসাব করা হলে আমার ভোট আরও বেশি হওয়ার কথা ছিল। পরাজয় মেনে নিয়েও আমি মাঠ ছাড়িনি। গত ৯-১০ মাসে এলাকায় অনেক মেডিকেল ক্যাম্প করেছি, মানুষের পাশে থেকেছি। এভাবে তাদের হৃদয়ের কাছে পৌঁছেছি"
               },
               "detailSource": "Original publisher RSS/article; no independent fact-check performed"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/politics/news/1191838",
+              "en": "2 BNP leaders detained in case of Awami League leader, anger in Fatikchari",
+              "bn": "আওয়ামী লীগ নেতার মামলায় বিএনপির ২ নেতা আটক, ফটিকছড়িতে ক্ষোভ",
+              "d_en": "The arrest of two BNP leaders in a case filed by an Awami League leader, which banned activities in Chittagong's Fatikchari, has created tension and anger in the local political arena...",
+              "d_bn": "চট্টগ্রামের ফটিকছড়িতে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের এক নেতার করা মামলায় বিএনপির দুই নেতাকে আটকের ঘটনায় স্থানীয় রাজনৈতিক অঙ্গনে উত্তেজনা ও ক্ষোভের সৃষ্টি হয়েছে...",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-19T14:20:20Z",
+              "date": "2026-12-19",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "translated",
+              "translationAttemptedAt": "2026-12-19",
+              "det": {
+                "upd": "2026-12-19T14:20:20Z",
+                "what": "চট্টগ্রামের ফটিকছড়িতে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের এক নেতার করা মামলায় বিএনপির দুই নেতাকে আটকের ঘটনায় স্থানীয় রাজনৈতিক অঙ্গনে উত্তেজনা ও ক্ষোভের সৃষ্টি হয়েছে..."
+              },
+              "detailSource": "Original publisher RSS/article; no independent fact-check performed"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/video/bangladesh/3v6p1krvvi",
+              "en": "",
+              "bn": "নতুন বছরের শুরুতে ভারত সফরে যেতে পারেন তারেক রহমান: এএনআই",
+              "d_en": "",
+              "d_bn": "নতুন বছরের শুরুতে ভারত সফরে যেতে পারেন তারেক রহমান: এএনআই",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-19T14:00:00Z",
+              "date": "2026-12-19",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
             }
           ]
         },
@@ -7648,6 +7712,22 @@
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "translated",
               "sourceLanguage": "en"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/entertainment/hollywood/8q2ljazcre",
+              "en": "",
+              "bn": "‘টাইটানিক’–এ রোজের সঙ্গে জ্যাকও কি বাঁচতে পারতেন, কী বলছে বিজ্ঞান",
+              "d_en": "",
+              "d_bn": "‘টাইটানিক’–এ রোজের সঙ্গে জ্যাকও কি বাঁচতে পারতেন, কী বলছে বিজ্ঞান",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-19T14:00:24Z",
+              "date": "2026-12-19",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
             }
           ]
         }
@@ -60075,7 +60155,7 @@
     {
       "date": "2026-12",
       "source": "researched-archive",
-      "updatedAt": "2026-12-19T14:18:41Z",
+      "updatedAt": "2026-12-19T14:21:42Z",
       "title_en": "December 2026 — Monthly Affairs",
       "title_bn": "মাসিক কারেন্ট অ্যাফেয়ার্স — ডিসেম্বর ২০২৬",
       "top": [
@@ -85507,6 +85587,44 @@
                 "what": "জাগোনিউজ২৪ বাংলাদেশের শীর্ষস্থানীয় অনলাইন নিউজ পোর্টাল। রাজনীতি, অর্থনীতি, খেলাধুলা ও বিনোদনসহ দেশ-বিদেশের সর্বশেষ ব্রেকিং নিউজ ও নির্ভরযোগ্য সংবাদের জন্য সাথেই থাকুন জাগোনিউজ২৪-এর। কিশোরগঞ্জ-৩ (করিমগঞ্জ-তাড়াইল) আসনের উপনির্বাচনে কোনো ধরনের কারসাজি বা ‘ইঞ্জিনিয়ারিং’ হলে আইনশৃঙ্খলা পরিস্থিতির অবনতি হতে পারে বলে আশঙ্কা প্রকাশ করেছেন জামায়াতে ইসলামীর প্রার্থী প্রফেসর কর্নেল (অব.) ডা. জেহাদ খান। শনিবার (১৯ ডিসেম্বর) বিকেলে করিমগঞ্জ উপজেলার সমিতিবাজার এলাকায় নির্বাচনি প্রচারের সময় সাংবাদিকদের সঙ্গে আলাপকালে এ কথা বলেন তিনি। জেহাদ খান বলেন, ‘ভোটাররা আমাকে বলছেন, আগের মতো যদি আবার নির্বাচনে উল্টাপাল্টা করা হয়, এবার কিন্তু আমরা ছাড়ব না। প্রয়োজনে খুন-খারাবি করব, জ্বালাও-পোড়াও করব। আমি সাধারণত আগ্রাসী মনোভাবে বিশ্বাসী নই। আমি শান্তিপূর্ণ নির্বাচনের পক্ষপাতী। আমার দলের নেতাকর্মীদের নিয়ন্ত্রণ করতে পারলেও অন্য দলের নেতাকর্মীদের ওপর আমার নিয়ন্ত্রণ নেই। সরকারি সংস্থাগুলো সঠিক দায়িত্ব পালনে ব্যর্থ হলে এর প্রতিক্রিয়ায় মানুষ আইন নিজের হাতে তুলে নিতে পারে বলে আমার আশঙ্কা।’ ভোটারদের নির্ভয়ে ভোটকেন্দ্রে যাওয়ার আহ্বান জানিয়ে তিনি বলেন, ‘নানাভাবে ভোটারদের হুমকি-ধমকি দেওয়া হচ্ছে, যাতে তারা ভোট দিতে না যান। আমার সমর্থকদেরও হয়রানি করা হচ্ছে। এসব হুমকিতে ভয় পেলে চলবে না। আমি একমাত্র আল্লাহকে ভয় করি। আপনারাও আল্লাহকে ভয় করবেন, কারও হুমকিতে ভীত হবেন না।’ তিনি আরও বলেন, ‘কেউ আমাকে ভোট দিতে গিয়ে আহত হলে তার চিকিৎসার দায়িত্ব আমি নেব। কেউ নিহত হলে সেই পরিবারের দায়িত্বও ইনশাআল্লাহ আমি নেব। ভোটারদের হতাশ হওয়ার কিছু নেই। সাহসের সঙ্গে ভোট দিতে যাবেন। কারও রক্তচক্ষুকে ভয় পাবেন না।’ আগের নির্বাচনের প্রসঙ্গ টেনে জেহাদ খান বলেন, ‘গত নির্বাচনে আমি ১ লাখ ২ হাজার ভোট পেয়েছিলাম। সেখানে ইঞ্জিনিয়ারিংয়ের বিষয়টি সর্বজনস্বীকৃত। প্রকৃত ভোটের হিসাব করা হলে আমার ভোট আরও বেশি হওয়ার কথা ছিল। পরাজয় মেনে নিয়েও আমি মাঠ ছাড়িনি। গত ৯-১০ মাসে এলাকায় অনেক মেডিকেল ক্যাম্প করেছি, মানুষের পাশে থেকেছি। এভাবে তাদের হৃদয়ের কাছে পৌঁছেছি"
               },
               "detailSource": "Original publisher RSS/article; no independent fact-check performed"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/politics/news/1191838",
+              "en": "2 BNP leaders detained in case of Awami League leader, anger in Fatikchari",
+              "bn": "আওয়ামী লীগ নেতার মামলায় বিএনপির ২ নেতা আটক, ফটিকছড়িতে ক্ষোভ",
+              "d_en": "The arrest of two BNP leaders in a case filed by an Awami League leader, which banned activities in Chittagong's Fatikchari, has created tension and anger in the local political arena...",
+              "d_bn": "চট্টগ্রামের ফটিকছড়িতে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের এক নেতার করা মামলায় বিএনপির দুই নেতাকে আটকের ঘটনায় স্থানীয় রাজনৈতিক অঙ্গনে উত্তেজনা ও ক্ষোভের সৃষ্টি হয়েছে...",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-19T14:20:20Z",
+              "date": "2026-12-19",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "translated",
+              "translationAttemptedAt": "2026-12-19",
+              "det": {
+                "upd": "2026-12-19T14:20:20Z",
+                "what": "চট্টগ্রামের ফটিকছড়িতে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের এক নেতার করা মামলায় বিএনপির দুই নেতাকে আটকের ঘটনায় স্থানীয় রাজনৈতিক অঙ্গনে উত্তেজনা ও ক্ষোভের সৃষ্টি হয়েছে..."
+              },
+              "detailSource": "Original publisher RSS/article; no independent fact-check performed"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/video/bangladesh/3v6p1krvvi",
+              "en": "",
+              "bn": "নতুন বছরের শুরুতে ভারত সফরে যেতে পারেন তারেক রহমান: এএনআই",
+              "d_en": "",
+              "d_bn": "নতুন বছরের শুরুতে ভারত সফরে যেতে পারেন তারেক রহমান: এএনআই",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-19T14:00:00Z",
+              "date": "2026-12-19",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
             }
           ]
         },
@@ -96898,7 +97016,7 @@
             {
               "src": "Prothom Alo",
               "url": "https://www.prothomalo.com/entertainment/hollywood/erybcshcw7",
-              "en": "",
+              "en": "'Avengers: Doomsday' frenzy in Dhaka, clamoring for tickets",
               "bn": "ঢাকায় ‘অ্যাভেঞ্জার্স: ডুমসডে’ উন্মাদনা, টিকিটের জন্য হাহাকার",
               "d_en": "",
               "d_bn": "আজ শুক্রবার বিশ্বব্যাপী মুক্তি পেয়েছে মার্ভেল স্টুডিওসের বহুপ্রতীক্ষিত সিনেমা ‘অ্যাভেঞ্জার্স: ডুমসডে’।",
@@ -96907,7 +97025,9 @@
               "publishedAt": "2026-12-19T04:15:00Z",
               "date": "2026-12-19",
               "sourceLanguage": "bn",
-              "translationStatus": "source-language-only"
+              "translationStatus": "title-translated",
+              "translationAttemptedAt": "2026-12-19",
+              "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "BBC World",
@@ -96931,7 +97051,7 @@
             {
               "src": "Jago News 24",
               "url": "https://www.jagonews24.com/entertainment/news/1191790",
-              "en": "",
+              "en": "The business of 93 lakh rupees in one day broke Shakib's record too",
               "bn": "এক দিনেই ৯৩ লাখ টাকার ব্যবসা, ভেঙে দিলো শাকিবের রেকর্ডও",
               "d_en": "",
               "d_bn": "ছবিটি নিয়ে সারা বিশ্বজুড়েই আগ্রহ তুঙ্গে। বাংলাদেশেও দেখা গেল সেই প্রভাব। রীতিমতো ঝড় তুলেছে সিনেমাটি। সিনেপ্লেক্সগুলোতে দেখা গেল দর্শকের...",
@@ -96940,7 +97060,9 @@
               "publishedAt": "2026-12-19T11:43:14Z",
               "date": "2026-12-19",
               "sourceLanguage": "bn",
-              "translationStatus": "source-language-only"
+              "translationStatus": "title-translated",
+              "translationAttemptedAt": "2026-12-19",
+              "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Jago News 24",
@@ -97189,6 +97311,28 @@
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
               "translationStatus": "source-language-only"
+            },
+            {
+              "src": "The Daily Star",
+              "url": "https://www.thedailystar.net/news/politics/news/eyes-will-be-gouged-out-if-anyone-casts-evil-eye-bangladeshs-map-shafiqur-4364711",
+              "en": "‘Eyes will be gouged out if anyone casts evil eye on Bangladesh’s map’: Shafiqur",
+              "bn": "‘বাংলাদেশের মানচিত্রে কেউ কুদৃষ্টি রাখলে চোখ তুলে দেওয়া হবে’: শফিকুর",
+              "d_en": "Copyright: Any unauthorized use or reproduction of The Daily Star content for commercial purposes is strictly prohibited and constitutes copyright infringement liable to legal action. Opposition Leader and Jamaat-e-Islami Ameer Shafiqur Rahman today warned that anyone casting an evil eye on Bangladesh’s map would have their eyes gouged out. “People across Bangladesh love their country. We do too. If any vulture flies into this beloved country and tries to peck at it, its beak must be smashed to pieces. Anyone casting an evil eye on our map will have their eyes gouged out,” he said. He made the remarks at a rally in Dhaka’s Purana Paltan in the afternoon, organised by Jamaat’s Dhaka north and south city units protesting against the “hegemonic conspiracies and the destructive activities of fascism”, and demanding the implementation of the referendum verdict. At the rally, Shafiqur accused top leaders of the activity-banned Awami League, who are currently outside the country, of instigating party activists in Bangladesh while staying in luxury hotels in a neighbouring country. Addressing AL activists in the country, he said, “Where are those who incited you and provoked you into taking to the streets? Where are their children? Are they even in this country? They are sitting in luxury hotels in a neighbouring country, instigating you and putting your lives at risk.” “They have pitted you against the people and turned you into enemies in your own homes. Whether someone dies at your hands or you lose your lives while law enforcement agencies try to contain your activities -- it makes no difference to them,” he added. Describing Awami League leaders as “misguided, fugitive, and cowardly”, the Jamaat chief accused them of looting public resources, oppressing people and siphoning off huge amounts of money abroad. He warned that the “fascists” would not be allowed to return to Bangladesh. “If they want to return, they must be given the opportunity to atone for their sins, and nothing less,” he said. Vowing to continue the fight against hegemony and fascism, Shafiqur said, “We are not afraid of anyone’s threats or intimidation. We fear only Allah. Bangladesh will move towards its cherished destination by confronting all forms of hegemony and fascism.” Urging young people to remain alert, he described them as the driving force, shield, and vanguard of society, saying they had repeatedly proved their strength in the past. He called upon them to continue resisting all evil forces. Calling on the government to take appropriate action to suppress militant groups, he warned that people would not forgive the government if it failed to fulfil its responsibility.",
+              "d_bn": "কপিরাইট: বাণিজ্যিক উদ্দেশ্যে ডেইলি স্টার কন্টেন্টের যেকোনো অননুমোদিত ব্যবহার বা পুনরুত্পাদন কঠোরভাবে নিষিদ্ধ এবং কপিরাইট লঙ্ঘন আইনী পদক্ষেপের জন্য দায়ী। বিরোধীদলীয় নেতা ও জামায়াতে ইসলামীর আমীর শফিকুর রহমান আজ হুঁশিয়ারি উচ্চারণ করে বলেছেন, বাংলাদেশের মানচিত্রে যে কেউ কুদৃষ্টি রাখলে তাদের চোখ খুলে দেওয়া হবে। তিনি বলেন, \"বাংলাদেশের মানুষ তাদের দেশকে ভালোবাসে। আমরাও করি। যদি কোনো শকুন এই প্রিয় দেশে উড়ে এসে ঠোঁটকাটা করার চেষ্টা করে, তবে তার ঠোঁট ভেঙ্গে টুকরো টুকরো করে দিতে হবে। আমাদের মানচিত্রে যে কেউ খারাপ দৃষ্টি নিক্ষেপ করবে তাদের চোখ উপড়ে ফেলা হবে।\" বিকেলে ঢাকার পুরানা পল্টনে জামায়াতের ঢাকা উত্তর ও দক্ষিণ সিটি ইউনিট আয়োজিত ‘আধিপত্যবাদী ষড়যন্ত্র ও ফ্যাসিবাদের ধ্বংসাত্মক কর্মকাণ্ডের’ প্রতিবাদে এবং গণভোটের রায় বাস্তবায়নের দাবিতে আয়োজিত এক সমাবেশে তিনি এ মন্তব্য করেন। সমাবেশে, শফিকুর কর্মকাণ্ড-নিষিদ্ধ আওয়ামী লীগের শীর্ষ নেতাদের অভিযুক্ত করেন, যারা বর্তমানে দেশের বাইরে রয়েছেন, প্রতিবেশী দেশে বিলাসবহুল হোটেলে থাকার সময় বাংলাদেশে দলীয় কর্মীদের উস্কানি দিচ্ছেন। দেশে আ.লীগের নেতাকর্মীদের উদ্দেশে তিনি বলেন, \"যারা আপনাদেরকে রাস্তায় নামাতে উসকানি দিয়েছে, তারা কোথায়? তাদের সন্তানরা কোথায়? তারাও কি এই দেশে? তারা পাশের দেশে বিলাসবহুল হোটেলে বসে আপনাদের উস্কানি দিচ্ছে, আপনাদের জীবন ঝুঁকিতে ফেলছে।\" \"তারা আপনাকে জনগণের বিরুদ্ধে দাঁড় করিয়েছে এবং আপনার নিজের বাড়িতেই আপনাকে শত্রুতে পরিণত করেছে। আপনার হাতে কেউ মারা যান বা আইন প্রয়োগকারী সংস্থাগুলি আপনার কার্যকলাপকে নিয়ন্ত্রণ করার চেষ্টা করার সময় আপনি আপনার প্রাণ হারান -- এতে তাদের কোন পার্থক্য নেই,\" তিনি যোগ করেন। আওয়ামী লীগ নেতাদের “বিপথগামী, পলাতক এবং কাপুরুষ” হিসেবে আখ্যায়িত করে জামায়াত প্রধান তাদের বিরুদ্ধে জনসম্পদ লুটপাট, জনগণকে নিপীড়ন এবং বিপুল পরিমাণ অর্থ বিদেশে পাচারের অভিযোগ তোলেন। তিনি হুঁশিয়ারি উচ্চারণ করে বলেন, ‘ফ্যাসিস্টদের’ বাংলাদেশে ফিরতে দেওয়া হবে না। \"যদি তারা ফিরে যেতে চায়, তাদের অবশ্যই তাদের পাপের প্রায়শ্চিত্ত করার সুযোগ দিতে হবে, এবং এর চেয়ে কম কিছু নয়,\" তিনি বলেছিলেন। আধিপত্য ও ফ্যাসিবাদের বিরুদ্ধে লড়াই চালিয়ে যাওয়ার অঙ্গীকার ব্যক্ত করে শফিকুর বলেন, \"আমরা কারো হুমকি বা ভয়ভীতিতে ভীত নই, আমরা একমাত্র আল্লাহকে ভয় করি। সব ধরনের আধিপত্য ও ফ্যাসিবাদকে মোকাবেলা করে বাংলাদেশ তার লালিত গন্তব্যের দিকে এগিয়ে যাবে।\" তরুণদের সতর্ক থাকার আহ্বান জানিয়ে তিনি তাদের সমাজের চালিকা শক্তি, ঢাল এবং অগ্রগামী হিসেবে বর্ণনা করে বলেন, অতীতে তারা বারবার তাদের শক্তি প্রমাণ করেছে। তিনি সকল অপশক্তিকে প্রতিহত করার আহ্বান জানান। সরকারকে জঙ্গি গোষ্ঠী দমনে যথাযথ ব্যবস্থা নেওয়ার আহ্বান জানিয়ে তিনি হুঁশিয়ারি উচ্চারণ করে বলেন, সরকার দায়িত্ব পালনে ব্যর্থ হলে জনগণ তাকে ক্ষমা করবে না।",
+              "feed": "rss",
+              "language": "en",
+              "sourceLanguage": "en",
+              "publishedAt": "2026-12-19T14:15:04Z",
+              "date": "2026-12-19",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "translated",
+              "translationAttemptedAt": "2026-12-19",
+              "det": {
+                "upd": "2026-12-19T14:15:04Z",
+                "what": "Copyright: Any unauthorized use or reproduction of The Daily Star content for commercial purposes is strictly prohibited and constitutes copyright infringement liable to legal action. Opposition Leader and Jamaat-e-Islami Ameer Shafiqur Rahman today warned that anyone casting an evil eye on Bangladesh’s map would have their eyes gouged out. “People across Bangladesh love their country. We do too. If any vulture flies into this beloved country and tries to peck at it, its beak must be smashed to pieces. Anyone casting an evil eye on our map will have their eyes gouged out,” he said. He made the remarks at a rally in Dhaka’s Purana Paltan in the afternoon, organised by Jamaat’s Dhaka north and south city units protesting against the “hegemonic conspiracies and the destructive activities of fascism”, and demanding the implementation of the referendum verdict. At the rally, Shafiqur accused top leaders of the activity-banned Awami League, who are currently outside the country, of instigating party activists in Bangladesh while staying in luxury hotels in a neighbouring country. Addressing AL activists in the country, he said, “Where are those who incited you and provoked you into taking to the streets? Where are their children? Are they even in this country? They are sitting in luxury hotels in a neighbouring country, instigating you and putting your lives at risk.” “They have pitted you against the people and turned you into enemies in your own homes. Whether someone dies at your hands or you lose your lives while law enforcement agencies try to contain your activities -- it makes no difference to them,” he added. Describing Awami League leaders as “misguided, fugitive, and cowardly”, the Jamaat chief accused them of looting public resources, oppressing people and siphonin"
+              },
+              "detailSource": "Original publisher RSS/article; no independent fact-check performed"
             }
           ]
         },
@@ -98089,6 +98233,22 @@
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "translated",
               "sourceLanguage": "en"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/entertainment/hollywood/8q2ljazcre",
+              "en": "",
+              "bn": "‘টাইটানিক’–এ রোজের সঙ্গে জ্যাকও কি বাঁচতে পারতেন, কী বলছে বিজ্ঞান",
+              "d_en": "",
+              "d_bn": "‘টাইটানিক’–এ রোজের সঙ্গে জ্যাকও কি বাঁচতে পারতেন, কী বলছে বিজ্ঞান",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-19T14:00:24Z",
+              "date": "2026-12-19",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
             }
           ]
         },
@@ -112033,7 +112193,7 @@
     {
       "date": "2026",
       "source": "researched-archive",
-      "updatedAt": "2026-12-19T14:18:41Z",
+      "updatedAt": "2026-12-19T14:21:42Z",
       "title_en": "Yearly Current Affairs — 2026",
       "title_bn": "বার্ষিক কারেন্ট অ্যাফেয়ার্স — ২০২৬",
       "top": [
@@ -137947,6 +138107,44 @@
                 "what": "জাগোনিউজ২৪ বাংলাদেশের শীর্ষস্থানীয় অনলাইন নিউজ পোর্টাল। রাজনীতি, অর্থনীতি, খেলাধুলা ও বিনোদনসহ দেশ-বিদেশের সর্বশেষ ব্রেকিং নিউজ ও নির্ভরযোগ্য সংবাদের জন্য সাথেই থাকুন জাগোনিউজ২৪-এর। কিশোরগঞ্জ-৩ (করিমগঞ্জ-তাড়াইল) আসনের উপনির্বাচনে কোনো ধরনের কারসাজি বা ‘ইঞ্জিনিয়ারিং’ হলে আইনশৃঙ্খলা পরিস্থিতির অবনতি হতে পারে বলে আশঙ্কা প্রকাশ করেছেন জামায়াতে ইসলামীর প্রার্থী প্রফেসর কর্নেল (অব.) ডা. জেহাদ খান। শনিবার (১৯ ডিসেম্বর) বিকেলে করিমগঞ্জ উপজেলার সমিতিবাজার এলাকায় নির্বাচনি প্রচারের সময় সাংবাদিকদের সঙ্গে আলাপকালে এ কথা বলেন তিনি। জেহাদ খান বলেন, ‘ভোটাররা আমাকে বলছেন, আগের মতো যদি আবার নির্বাচনে উল্টাপাল্টা করা হয়, এবার কিন্তু আমরা ছাড়ব না। প্রয়োজনে খুন-খারাবি করব, জ্বালাও-পোড়াও করব। আমি সাধারণত আগ্রাসী মনোভাবে বিশ্বাসী নই। আমি শান্তিপূর্ণ নির্বাচনের পক্ষপাতী। আমার দলের নেতাকর্মীদের নিয়ন্ত্রণ করতে পারলেও অন্য দলের নেতাকর্মীদের ওপর আমার নিয়ন্ত্রণ নেই। সরকারি সংস্থাগুলো সঠিক দায়িত্ব পালনে ব্যর্থ হলে এর প্রতিক্রিয়ায় মানুষ আইন নিজের হাতে তুলে নিতে পারে বলে আমার আশঙ্কা।’ ভোটারদের নির্ভয়ে ভোটকেন্দ্রে যাওয়ার আহ্বান জানিয়ে তিনি বলেন, ‘নানাভাবে ভোটারদের হুমকি-ধমকি দেওয়া হচ্ছে, যাতে তারা ভোট দিতে না যান। আমার সমর্থকদেরও হয়রানি করা হচ্ছে। এসব হুমকিতে ভয় পেলে চলবে না। আমি একমাত্র আল্লাহকে ভয় করি। আপনারাও আল্লাহকে ভয় করবেন, কারও হুমকিতে ভীত হবেন না।’ তিনি আরও বলেন, ‘কেউ আমাকে ভোট দিতে গিয়ে আহত হলে তার চিকিৎসার দায়িত্ব আমি নেব। কেউ নিহত হলে সেই পরিবারের দায়িত্বও ইনশাআল্লাহ আমি নেব। ভোটারদের হতাশ হওয়ার কিছু নেই। সাহসের সঙ্গে ভোট দিতে যাবেন। কারও রক্তচক্ষুকে ভয় পাবেন না।’ আগের নির্বাচনের প্রসঙ্গ টেনে জেহাদ খান বলেন, ‘গত নির্বাচনে আমি ১ লাখ ২ হাজার ভোট পেয়েছিলাম। সেখানে ইঞ্জিনিয়ারিংয়ের বিষয়টি সর্বজনস্বীকৃত। প্রকৃত ভোটের হিসাব করা হলে আমার ভোট আরও বেশি হওয়ার কথা ছিল। পরাজয় মেনে নিয়েও আমি মাঠ ছাড়িনি। গত ৯-১০ মাসে এলাকায় অনেক মেডিকেল ক্যাম্প করেছি, মানুষের পাশে থেকেছি। এভাবে তাদের হৃদয়ের কাছে পৌঁছেছি"
               },
               "detailSource": "Original publisher RSS/article; no independent fact-check performed"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/politics/news/1191838",
+              "en": "2 BNP leaders detained in case of Awami League leader, anger in Fatikchari",
+              "bn": "আওয়ামী লীগ নেতার মামলায় বিএনপির ২ নেতা আটক, ফটিকছড়িতে ক্ষোভ",
+              "d_en": "The arrest of two BNP leaders in a case filed by an Awami League leader, which banned activities in Chittagong's Fatikchari, has created tension and anger in the local political arena...",
+              "d_bn": "চট্টগ্রামের ফটিকছড়িতে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের এক নেতার করা মামলায় বিএনপির দুই নেতাকে আটকের ঘটনায় স্থানীয় রাজনৈতিক অঙ্গনে উত্তেজনা ও ক্ষোভের সৃষ্টি হয়েছে...",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-19T14:20:20Z",
+              "date": "2026-12-19",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "translated",
+              "translationAttemptedAt": "2026-12-19",
+              "det": {
+                "upd": "2026-12-19T14:20:20Z",
+                "what": "চট্টগ্রামের ফটিকছড়িতে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের এক নেতার করা মামলায় বিএনপির দুই নেতাকে আটকের ঘটনায় স্থানীয় রাজনৈতিক অঙ্গনে উত্তেজনা ও ক্ষোভের সৃষ্টি হয়েছে..."
+              },
+              "detailSource": "Original publisher RSS/article; no independent fact-check performed"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/video/bangladesh/3v6p1krvvi",
+              "en": "",
+              "bn": "নতুন বছরের শুরুতে ভারত সফরে যেতে পারেন তারেক রহমান: এএনআই",
+              "d_en": "",
+              "d_bn": "নতুন বছরের শুরুতে ভারত সফরে যেতে পারেন তারেক রহমান: এএনআই",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-19T14:00:00Z",
+              "date": "2026-12-19",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
             }
           ]
         },
@@ -150010,7 +150208,7 @@
             {
               "src": "Prothom Alo",
               "url": "https://www.prothomalo.com/entertainment/hollywood/erybcshcw7",
-              "en": "",
+              "en": "'Avengers: Doomsday' frenzy in Dhaka, clamoring for tickets",
               "bn": "ঢাকায় ‘অ্যাভেঞ্জার্স: ডুমসডে’ উন্মাদনা, টিকিটের জন্য হাহাকার",
               "d_en": "",
               "d_bn": "আজ শুক্রবার বিশ্বব্যাপী মুক্তি পেয়েছে মার্ভেল স্টুডিওসের বহুপ্রতীক্ষিত সিনেমা ‘অ্যাভেঞ্জার্স: ডুমসডে’।",
@@ -150019,7 +150217,9 @@
               "publishedAt": "2026-12-19T04:15:00Z",
               "date": "2026-12-19",
               "sourceLanguage": "bn",
-              "translationStatus": "source-language-only"
+              "translationStatus": "title-translated",
+              "translationAttemptedAt": "2026-12-19",
+              "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "BBC World",
@@ -150043,7 +150243,7 @@
             {
               "src": "Jago News 24",
               "url": "https://www.jagonews24.com/entertainment/news/1191790",
-              "en": "",
+              "en": "The business of 93 lakh rupees in one day broke Shakib's record too",
               "bn": "এক দিনেই ৯৩ লাখ টাকার ব্যবসা, ভেঙে দিলো শাকিবের রেকর্ডও",
               "d_en": "",
               "d_bn": "ছবিটি নিয়ে সারা বিশ্বজুড়েই আগ্রহ তুঙ্গে। বাংলাদেশেও দেখা গেল সেই প্রভাব। রীতিমতো ঝড় তুলেছে সিনেমাটি। সিনেপ্লেক্সগুলোতে দেখা গেল দর্শকের...",
@@ -150052,7 +150252,9 @@
               "publishedAt": "2026-12-19T11:43:14Z",
               "date": "2026-12-19",
               "sourceLanguage": "bn",
-              "translationStatus": "source-language-only"
+              "translationStatus": "title-translated",
+              "translationAttemptedAt": "2026-12-19",
+              "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Jago News 24",
@@ -150301,6 +150503,28 @@
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
               "translationStatus": "source-language-only"
+            },
+            {
+              "src": "The Daily Star",
+              "url": "https://www.thedailystar.net/news/politics/news/eyes-will-be-gouged-out-if-anyone-casts-evil-eye-bangladeshs-map-shafiqur-4364711",
+              "en": "‘Eyes will be gouged out if anyone casts evil eye on Bangladesh’s map’: Shafiqur",
+              "bn": "‘বাংলাদেশের মানচিত্রে কেউ কুদৃষ্টি রাখলে চোখ তুলে দেওয়া হবে’: শফিকুর",
+              "d_en": "Copyright: Any unauthorized use or reproduction of The Daily Star content for commercial purposes is strictly prohibited and constitutes copyright infringement liable to legal action. Opposition Leader and Jamaat-e-Islami Ameer Shafiqur Rahman today warned that anyone casting an evil eye on Bangladesh’s map would have their eyes gouged out. “People across Bangladesh love their country. We do too. If any vulture flies into this beloved country and tries to peck at it, its beak must be smashed to pieces. Anyone casting an evil eye on our map will have their eyes gouged out,” he said. He made the remarks at a rally in Dhaka’s Purana Paltan in the afternoon, organised by Jamaat’s Dhaka north and south city units protesting against the “hegemonic conspiracies and the destructive activities of fascism”, and demanding the implementation of the referendum verdict. At the rally, Shafiqur accused top leaders of the activity-banned Awami League, who are currently outside the country, of instigating party activists in Bangladesh while staying in luxury hotels in a neighbouring country. Addressing AL activists in the country, he said, “Where are those who incited you and provoked you into taking to the streets? Where are their children? Are they even in this country? They are sitting in luxury hotels in a neighbouring country, instigating you and putting your lives at risk.” “They have pitted you against the people and turned you into enemies in your own homes. Whether someone dies at your hands or you lose your lives while law enforcement agencies try to contain your activities -- it makes no difference to them,” he added. Describing Awami League leaders as “misguided, fugitive, and cowardly”, the Jamaat chief accused them of looting public resources, oppressing people and siphoning off huge amounts of money abroad. He warned that the “fascists” would not be allowed to return to Bangladesh. “If they want to return, they must be given the opportunity to atone for their sins, and nothing less,” he said. Vowing to continue the fight against hegemony and fascism, Shafiqur said, “We are not afraid of anyone’s threats or intimidation. We fear only Allah. Bangladesh will move towards its cherished destination by confronting all forms of hegemony and fascism.” Urging young people to remain alert, he described them as the driving force, shield, and vanguard of society, saying they had repeatedly proved their strength in the past. He called upon them to continue resisting all evil forces. Calling on the government to take appropriate action to suppress militant groups, he warned that people would not forgive the government if it failed to fulfil its responsibility.",
+              "d_bn": "কপিরাইট: বাণিজ্যিক উদ্দেশ্যে ডেইলি স্টার কন্টেন্টের যেকোনো অননুমোদিত ব্যবহার বা পুনরুত্পাদন কঠোরভাবে নিষিদ্ধ এবং কপিরাইট লঙ্ঘন আইনী পদক্ষেপের জন্য দায়ী। বিরোধীদলীয় নেতা ও জামায়াতে ইসলামীর আমীর শফিকুর রহমান আজ হুঁশিয়ারি উচ্চারণ করে বলেছেন, বাংলাদেশের মানচিত্রে যে কেউ কুদৃষ্টি রাখলে তাদের চোখ খুলে দেওয়া হবে। তিনি বলেন, \"বাংলাদেশের মানুষ তাদের দেশকে ভালোবাসে। আমরাও করি। যদি কোনো শকুন এই প্রিয় দেশে উড়ে এসে ঠোঁটকাটা করার চেষ্টা করে, তবে তার ঠোঁট ভেঙ্গে টুকরো টুকরো করে দিতে হবে। আমাদের মানচিত্রে যে কেউ খারাপ দৃষ্টি নিক্ষেপ করবে তাদের চোখ উপড়ে ফেলা হবে।\" বিকেলে ঢাকার পুরানা পল্টনে জামায়াতের ঢাকা উত্তর ও দক্ষিণ সিটি ইউনিট আয়োজিত ‘আধিপত্যবাদী ষড়যন্ত্র ও ফ্যাসিবাদের ধ্বংসাত্মক কর্মকাণ্ডের’ প্রতিবাদে এবং গণভোটের রায় বাস্তবায়নের দাবিতে আয়োজিত এক সমাবেশে তিনি এ মন্তব্য করেন। সমাবেশে, শফিকুর কর্মকাণ্ড-নিষিদ্ধ আওয়ামী লীগের শীর্ষ নেতাদের অভিযুক্ত করেন, যারা বর্তমানে দেশের বাইরে রয়েছেন, প্রতিবেশী দেশে বিলাসবহুল হোটেলে থাকার সময় বাংলাদেশে দলীয় কর্মীদের উস্কানি দিচ্ছেন। দেশে আ.লীগের নেতাকর্মীদের উদ্দেশে তিনি বলেন, \"যারা আপনাদেরকে রাস্তায় নামাতে উসকানি দিয়েছে, তারা কোথায়? তাদের সন্তানরা কোথায়? তারাও কি এই দেশে? তারা পাশের দেশে বিলাসবহুল হোটেলে বসে আপনাদের উস্কানি দিচ্ছে, আপনাদের জীবন ঝুঁকিতে ফেলছে।\" \"তারা আপনাকে জনগণের বিরুদ্ধে দাঁড় করিয়েছে এবং আপনার নিজের বাড়িতেই আপনাকে শত্রুতে পরিণত করেছে। আপনার হাতে কেউ মারা যান বা আইন প্রয়োগকারী সংস্থাগুলি আপনার কার্যকলাপকে নিয়ন্ত্রণ করার চেষ্টা করার সময় আপনি আপনার প্রাণ হারান -- এতে তাদের কোন পার্থক্য নেই,\" তিনি যোগ করেন। আওয়ামী লীগ নেতাদের “বিপথগামী, পলাতক এবং কাপুরুষ” হিসেবে আখ্যায়িত করে জামায়াত প্রধান তাদের বিরুদ্ধে জনসম্পদ লুটপাট, জনগণকে নিপীড়ন এবং বিপুল পরিমাণ অর্থ বিদেশে পাচারের অভিযোগ তোলেন। তিনি হুঁশিয়ারি উচ্চারণ করে বলেন, ‘ফ্যাসিস্টদের’ বাংলাদেশে ফিরতে দেওয়া হবে না। \"যদি তারা ফিরে যেতে চায়, তাদের অবশ্যই তাদের পাপের প্রায়শ্চিত্ত করার সুযোগ দিতে হবে, এবং এর চেয়ে কম কিছু নয়,\" তিনি বলেছিলেন। আধিপত্য ও ফ্যাসিবাদের বিরুদ্ধে লড়াই চালিয়ে যাওয়ার অঙ্গীকার ব্যক্ত করে শফিকুর বলেন, \"আমরা কারো হুমকি বা ভয়ভীতিতে ভীত নই, আমরা একমাত্র আল্লাহকে ভয় করি। সব ধরনের আধিপত্য ও ফ্যাসিবাদকে মোকাবেলা করে বাংলাদেশ তার লালিত গন্তব্যের দিকে এগিয়ে যাবে।\" তরুণদের সতর্ক থাকার আহ্বান জানিয়ে তিনি তাদের সমাজের চালিকা শক্তি, ঢাল এবং অগ্রগামী হিসেবে বর্ণনা করে বলেন, অতীতে তারা বারবার তাদের শক্তি প্রমাণ করেছে। তিনি সকল অপশক্তিকে প্রতিহত করার আহ্বান জানান। সরকারকে জঙ্গি গোষ্ঠী দমনে যথাযথ ব্যবস্থা নেওয়ার আহ্বান জানিয়ে তিনি হুঁশিয়ারি উচ্চারণ করে বলেন, সরকার দায়িত্ব পালনে ব্যর্থ হলে জনগণ তাকে ক্ষমা করবে না।",
+              "feed": "rss",
+              "language": "en",
+              "sourceLanguage": "en",
+              "publishedAt": "2026-12-19T14:15:04Z",
+              "date": "2026-12-19",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "translated",
+              "translationAttemptedAt": "2026-12-19",
+              "det": {
+                "upd": "2026-12-19T14:15:04Z",
+                "what": "Copyright: Any unauthorized use or reproduction of The Daily Star content for commercial purposes is strictly prohibited and constitutes copyright infringement liable to legal action. Opposition Leader and Jamaat-e-Islami Ameer Shafiqur Rahman today warned that anyone casting an evil eye on Bangladesh’s map would have their eyes gouged out. “People across Bangladesh love their country. We do too. If any vulture flies into this beloved country and tries to peck at it, its beak must be smashed to pieces. Anyone casting an evil eye on our map will have their eyes gouged out,” he said. He made the remarks at a rally in Dhaka’s Purana Paltan in the afternoon, organised by Jamaat’s Dhaka north and south city units protesting against the “hegemonic conspiracies and the destructive activities of fascism”, and demanding the implementation of the referendum verdict. At the rally, Shafiqur accused top leaders of the activity-banned Awami League, who are currently outside the country, of instigating party activists in Bangladesh while staying in luxury hotels in a neighbouring country. Addressing AL activists in the country, he said, “Where are those who incited you and provoked you into taking to the streets? Where are their children? Are they even in this country? They are sitting in luxury hotels in a neighbouring country, instigating you and putting your lives at risk.” “They have pitted you against the people and turned you into enemies in your own homes. Whether someone dies at your hands or you lose your lives while law enforcement agencies try to contain your activities -- it makes no difference to them,” he added. Describing Awami League leaders as “misguided, fugitive, and cowardly”, the Jamaat chief accused them of looting public resources, oppressing people and siphonin"
+              },
+              "detailSource": "Original publisher RSS/article; no independent fact-check performed"
             }
           ]
         },
@@ -151201,6 +151425,22 @@
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "translated",
               "sourceLanguage": "en"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/entertainment/hollywood/8q2ljazcre",
+              "en": "",
+              "bn": "‘টাইটানিক’–এ রোজের সঙ্গে জ্যাকও কি বাঁচতে পারতেন, কী বলছে বিজ্ঞান",
+              "d_en": "",
+              "d_bn": "‘টাইটানিক’–এ রোজের সঙ্গে জ্যাকও কি বাঁচতে পারতেন, কী বলছে বিজ্ঞান",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-19T14:00:24Z",
+              "date": "2026-12-19",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
             }
           ]
         },
@@ -165186,7 +165426,7 @@
   "digest": [
     {
       "date": "2026-12-19",
-      "updatedAt": "2026-12-19T14:18:41Z",
+      "updatedAt": "2026-12-19T14:21:42Z",
       "topics": [
         {
           "cat": "intl",
@@ -169194,10 +169434,10 @@
         },
         {
           "cat": "intl",
-          "title_en": "",
+          "title_en": "'Avengers: Doomsday' frenzy in Dhaka, clamoring for tickets",
           "title_bn": "ঢাকায় ‘অ্যাভেঞ্জার্স: ডুমসডে’ উন্মাদনা, টিকিটের জন্য হাহাকার",
           "sourceLanguage": "bn",
-          "translationStatus": "source-language-only",
+          "translationStatus": "title-translated",
           "sum_bn": "আজ শুক্রবার বিশ্বব্যাপী মুক্তি পেয়েছে মার্ভেল স্টুডিওসের বহুপ্রতীক্ষিত সিনেমা ‘অ্যাভেঞ্জার্স: ডুমসডে’।",
           "src": "Prothom Alo",
           "url": "https://www.prothomalo.com/entertainment/hollywood/erybcshcw7",
@@ -169454,10 +169694,10 @@
         },
         {
           "cat": "intl",
-          "title_en": "",
+          "title_en": "The business of 93 lakh rupees in one day broke Shakib's record too",
           "title_bn": "এক দিনেই ৯৩ লাখ টাকার ব্যবসা, ভেঙে দিলো শাকিবের রেকর্ডও",
           "sourceLanguage": "bn",
-          "translationStatus": "source-language-only",
+          "translationStatus": "title-translated",
           "sum_bn": "ছবিটি নিয়ে সারা বিশ্বজুড়েই আগ্রহ তুঙ্গে। বাংলাদেশেও দেখা গেল সেই প্রভাব। রীতিমতো ঝড় তুলেছে সিনেমাটি। সিনেপ্লেক্সগুলোতে দেখা গেল দর্শকের...",
           "src": "Jago News 24",
           "url": "https://www.jagonews24.com/entertainment/news/1191790",
@@ -171634,6 +171874,58 @@
           "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
           "date": "2026-12-19",
           "publishedAt": "2026-12-19T13:01:23Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "intl",
+          "title_en": "‘Eyes will be gouged out if anyone casts evil eye on Bangladesh’s map’: Shafiqur",
+          "title_bn": "‘বাংলাদেশের মানচিত্রে কেউ কুদৃষ্টি রাখলে চোখ তুলে দেওয়া হবে’: শফিকুর",
+          "sourceLanguage": "en",
+          "translationStatus": "translated",
+          "sum_bn": "কপিরাইট: বাণিজ্যিক উদ্দেশ্যে ডেইলি স্টার কন্টেন্টের যেকোনো অননুমোদিত ব্যবহার বা পুনরুত্পাদন কঠোরভাবে নিষিদ্ধ এবং কপিরাইট লঙ্ঘন আইনী পদক্ষেপের জন্য দায়ী। বিরোধীদলীয় নেতা ও জামায়াতে ইসলামীর আমীর শফিকুর রহমান আজ হুঁশিয়ারি উচ্চারণ করে বলেছেন, বাংলাদেশের মানচিত্রে যে কেউ কুদৃষ্টি রাখলে তাদের চোখ খুলে দেওয়া হবে। তিনি বলেন, \"বাংলাদেশের মানুষ তাদের দেশকে ভালোবাসে। আমরাও করি। যদি কোনো শকুন এই প্রিয় দেশে উড়ে এসে ঠোঁটকাটা করার চেষ্টা করে, তবে তার ঠোঁট ভেঙ্গে টুকরো টুকরো করে দিতে হবে। আমাদের মানচিত্রে যে কেউ খারাপ দৃষ্টি নিক্ষেপ করবে তাদের চোখ উপড়ে ফেলা হবে।\" বিকেলে ঢাকার পুরানা পল্টনে জামায়াতের ঢাকা উত্তর ও দক্ষিণ সিটি ইউনিট আয়োজিত ‘আধিপত্যবাদী ষড়যন্ত্র ও ফ্যাসিবাদের ধ্বংসাত্মক কর্মকাণ্ডের’ প্রতিবাদে এবং গণভোটের রায় বাস্তবায়নের দাবিতে আয়োজিত এক সমাবেশে তিনি এ মন্তব্য করেন। সমাবেশে, শফিকুর কর্মকাণ্ড-নিষিদ্ধ আওয়ামী লীগের শীর্ষ নেতাদের অভিযুক্ত করেন, যারা বর্তমানে দেশের বাইরে রয়েছেন, প্রতিবেশী দেশে বিলাসবহুল হোটেলে থাকার সময় বাংলাদেশে দলীয় কর্মীদের উস্কানি দিচ্ছেন। দেশে আ.লীগের নেতাকর্মীদের উদ্দেশে তিনি বলেন, \"যারা আপনাদেরকে রাস্তায় নামাতে উসকানি দিয়েছে, তারা কোথায়? তাদের সন্তানরা কোথায়? তারাও কি এই দেশে? তারা পাশের দেশে বিলাসবহুল হোটেলে বসে আপনাদের উস্কানি দিচ্ছে, আপনাদের জীবন ঝুঁকিতে ফেলছে।\" \"তারা আপনাকে জনগণের বিরুদ্ধে দাঁড় করিয়েছে এবং আপনার নিজের বাড়িতেই আপনাকে শত্রুতে পরিণত করেছে। আপনার হাতে কেউ মারা যান বা আইন প্রয়োগকারী সংস্থাগুলি আপনার কার্যকলাপকে নিয়ন্ত্রণ করার চেষ্টা করার সময় আপনি আপনার প্রাণ হারান -- এতে তাদের কোন পার্থক্য নেই,\" তিনি যোগ করেন। আওয়ামী লীগ নেতাদের “বিপথগামী, পলাতক এবং কাপুরুষ” হিসেবে আখ্যায়িত করে জামায়াত প্রধান তাদের বিরুদ্ধে জনসম্পদ লুটপাট, জনগণকে নিপীড়ন এবং বিপুল পরিমাণ অর্থ বিদেশে পাচারের অভিযোগ তোলেন। তিনি হুঁশিয়ারি উচ্চারণ করে বলেন, ‘ফ্যাসিস্টদের’ বাংলাদেশে ফিরতে দেওয়া হবে না। \"যদি তারা ফিরে যেতে চায়, তাদের অবশ্যই তাদের পাপের প্রায়শ্চিত্ত করার সুযোগ দিতে হবে, এবং এর চেয়ে কম কিছু নয়,\" তিনি বলেছিলেন। আধিপত্য ও ফ্যাসিবাদের বিরুদ্ধে লড়াই চালিয়ে যাওয়ার অঙ্গীকার ব্যক্ত করে শফিকুর বলেন, \"আমরা কারো হুমকি বা ভয়ভীতিতে ভীত নই, আমরা একমাত্র আল্লাহকে ভয় করি। সব ধরনের আধিপত্য ও ফ্যাসিবাদকে মোকাবেলা করে বাংলাদেশ তার লালিত গন্তব্যের দিকে এগিয়ে যাবে।\" তরুণদের সতর্ক থাকার আহ্বান জানিয়ে তিনি তাদের সমাজের চালিকা শক্তি, ঢাল এবং অগ্রগামী হিসেবে বর্ণনা করে বলেন, অতীতে তারা বারবার তাদের শক্তি প্রমাণ করেছে। তিনি সকল অপশক্তিকে প্রতিহত করার আহ্বান জানান। সরকারকে জঙ্গি গোষ্ঠী দমনে যথাযথ ব্যবস্থা নেওয়ার আহ্বান জানিয়ে তিনি হুঁশিয়ারি উচ্চারণ করে বলেন, সরকার দায়িত্ব পালনে ব্যর্থ হলে জনগণ তাকে ক্ষমা করবে না।",
+          "src": "The Daily Star",
+          "url": "https://www.thedailystar.net/news/politics/news/eyes-will-be-gouged-out-if-anyone-casts-evil-eye-bangladeshs-map-shafiqur-4364711",
+          "date": "2026-12-19",
+          "publishedAt": "2026-12-19T14:15:04Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "2 BNP leaders detained in case of Awami League leader, anger in Fatikchari",
+          "title_bn": "আওয়ামী লীগ নেতার মামলায় বিএনপির ২ নেতা আটক, ফটিকছড়িতে ক্ষোভ",
+          "sourceLanguage": "bn",
+          "translationStatus": "translated",
+          "sum_bn": "চট্টগ্রামের ফটিকছড়িতে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের এক নেতার করা মামলায় বিএনপির দুই নেতাকে আটকের ঘটনায় স্থানীয় রাজনৈতিক অঙ্গনে উত্তেজনা ও ক্ষোভের সৃষ্টি হয়েছে...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/politics/news/1191838",
+          "date": "2026-12-19",
+          "publishedAt": "2026-12-19T14:20:20Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "",
+          "title_bn": "নতুন বছরের শুরুতে ভারত সফরে যেতে পারেন তারেক রহমান: এএনআই",
+          "sourceLanguage": "bn",
+          "translationStatus": "source-language-only",
+          "sum_bn": "নতুন বছরের শুরুতে ভারত সফরে যেতে পারেন তারেক রহমান: এএনআই",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/video/bangladesh/3v6p1krvvi",
+          "date": "2026-12-19",
+          "publishedAt": "2026-12-19T14:00:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "sci",
+          "title_en": "",
+          "title_bn": "‘টাইটানিক’–এ রোজের সঙ্গে জ্যাকও কি বাঁচতে পারতেন, কী বলছে বিজ্ঞান",
+          "sourceLanguage": "bn",
+          "translationStatus": "source-language-only",
+          "sum_bn": "‘টাইটানিক’–এ রোজের সঙ্গে জ্যাকও কি বাঁচতে পারতেন, কী বলছে বিজ্ঞান",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/entertainment/hollywood/8q2ljazcre",
+          "date": "2026-12-19",
+          "publishedAt": "2026-12-19T14:00:24Z",
           "feed": "rss"
         }
       ],
@@ -214515,7 +214807,7 @@
     ]
   },
   "collectorStatus": {
-    "checkedAt": "2026-12-19T14:19:29Z",
+    "checkedAt": "2026-12-19T14:22:28Z",
     "intervalMinutes": 15,
     "status": "warning",
     "feeds": [
@@ -214536,19 +214828,19 @@
         "source": "bdnews24",
         "status": "ok",
         "items": 20,
-        "seconds": 0.1
+        "seconds": 0.2
       },
       {
         "source": "The Business Standard",
         "status": "ok",
         "items": 20,
-        "seconds": 0.1
+        "seconds": 0.0
       },
       {
         "source": "The Daily Star",
         "status": "ok",
         "items": 10,
-        "seconds": 0.0
+        "seconds": 0.1
       },
       {
         "source": "Jugantor",
@@ -214561,13 +214853,13 @@
         "source": "Jago News 24",
         "status": "ok",
         "items": 80,
-        "seconds": 0.9
+        "seconds": 0.6
       },
       {
         "source": "BBC News বাংলা",
         "status": "ok",
         "items": 10,
-        "seconds": 0.2
+        "seconds": 0.3
       },
       {
         "source": "BBC World",
@@ -214589,7 +214881,7 @@
       "status": "ok",
       "activeJobs": 42,
       "circularLinks": 29,
-      "checkedAt": "2026-12-19T14:19:29Z"
+      "checkedAt": "2026-12-19T14:22:28Z"
     },
     "privateJobs": {
       "status": "error",
@@ -214599,9 +214891,9 @@
       "checkedAt": "2026-12-19"
     },
     "privateJobsChanged": false,
-    "newRssStories": 2,
+    "newRssStories": 4,
     "existingStoriesEnriched": 0,
-    "legacyPlaceholdersRemoved": 816,
+    "legacyPlaceholdersRemoved": 818,
     "titleBackfillAttempts": 2,
     "archiveHeadlinesAdded": 0,
     "jobsChanged": false,
