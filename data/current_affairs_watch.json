@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-19T19:29:18+06:00",
+  "checkedAt": "2026-12-19T19:43:10+06:00",
   "status": "warning",
   "feedSuccess": 7,
   "feedTotal": 9,
-  "newItems": 4,
+  "newItems": 6,
   "translatedTitles": 0,
   "feeds": [
     {
@@ -16,7 +16,7 @@
     {
       "source": "Prothom Alo",
       "status": "ok",
-      "items": 4
+      "items": 5
     },
     {
       "source": "bdnews24",
@@ -42,7 +42,7 @@
     {
       "source": "Jago News 24",
       "status": "ok",
-      "items": 5
+      "items": 3
     },
     {
       "source": "BBC World",
@@ -52,10 +52,23 @@
     {
       "source": "UN News",
       "status": "ok",
-      "items": 0
+      "items": 2
     }
   ],
   "items": [
+    {
+      "id": "watch-be38a2a5bd4720a6",
+      "category": "intl",
+      "date": "2026-12-19",
+      "title": "Criminals cannot hide behind political identities: IGP",
+      "title_bn": "",
+      "summary": "Police are working to restore professionalism and accountability, Ali Hossain Fakir says, warning of action against those involved in sabotage and violence.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/bangladesh/criminals-cannot-hide-behind-political-identities-igp-1637546",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
     {
       "id": "watch-1de2508541884f35",
       "category": "intl",
@@ -248,6 +261,19 @@
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/worldbiz/europe/offered-job-not-war-southeast-asians-duped-russias-fight-1636936",
       "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-cc8fc40c92a70b68",
+      "category": "bd",
+      "date": "2026-12-19",
+      "title": "জাতীয় স্বেচ্ছাসেবী পুরস্কারে রংপুর বিভাগে বিজয়ী মেহেদী হাসান",
+      "title_bn": "",
+      "summary": "বিজয়ী হয়েছেন তরুণ সংগঠক ও গাইবান্ধা বন্ধুসভার সভাপতি মো. মেহেদী হাসান। স্বেচ্ছাসেবামূলক কর্মকাণ্ড, সামাজিক উন্নয়ন, মানবিক উদ্যোগ ও তরুণদের জনকল্যাণমূলক কাজে সম্পৃক্ত করার স্বীকৃতি হিসেবে তিনি এ পুরস্কার পেয়েছেন। মেহেদী হাসান সৃজনশীল গাইবান্ধা ফাউন্ডেশনের প্রতিষ্ঠাতা ও সভাপতি।",
+      "source": "Prothom Alo",
+      "url": "https://www.bondhushava.com/feature/dziez298em",
+      "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
     },
@@ -460,6 +486,19 @@
       "recordType": "publisher-headline"
     },
     {
+      "id": "watch-e1ea131ed5e09871",
+      "category": "bd",
+      "date": "2026-12-19",
+      "title": "সেন্ট্রাল উইমেন কলেজ কেন্দ্রে নকল, ১৮ এলএলবি পরীক্ষার্থী বহিষ্কার",
+      "title_bn": "",
+      "summary": "রাজধানীর সেন্ট্রাল উইমেন কলেজে জাতীয় বিশ্ববিদ্যালয়ের অধীনে অনুষ্ঠিত এলএলবি প্রথম বর্ষের পরীক্ষার কেন্দ্র আকস্মিক...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/education/news/1191827",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
       "id": "watch-887ff620f48a07d7",
       "category": "bd",
       "date": "2026-12-19",
@@ -468,6 +507,19 @@
       "summary": "পরিবেশবিধি লঙ্ঘন করলে জরিমানার পাশাপাশি প্রতিষ্ঠান বন্ধের মতো কঠোর ব্যবস্থা নেয়া হবে...",
       "source": "Jago News 24",
       "url": "https://www.jagonews24.com/country/news/1191820",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-1d61f0391aa3a29d",
+      "category": "bd",
+      "date": "2026-12-19",
+      "title": "প্রযুক্তির ব্যবহারকারী নয়, উৎপাদন ও রপ্তানিকারক হতে হবে বাংলাদেশ",
+      "title_bn": "",
+      "summary": "প্রযুক্তির ব্যবহারকারী নয়, উৎপাদন ও রপ্তানিকারক হতে হবে বাংলাদেশ",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/country/news/1191801",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
@@ -494,19 +546,6 @@
       "summary": "অমর একুশে বইমেলা ২০২৭ উপলক্ষে প্রকাশিত হয়েছে কবি অনন্য কাওছারের কবিতার বই ‘নিষিদ্ধ রেলিংয়ে সন্ন্যাস’। বইটি প্রকাশ করেছে প্রকাশনা প্রতিষ্ঠান বুনন...",
       "source": "Jago News 24",
       "url": "https://www.jagonews24.com/ekushey-book-fair/news/1191807",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-1d61f0391aa3a29d",
-      "category": "bd",
-      "date": "2026-12-19",
-      "title": "প্রযুক্তির ব্যবহারকারী নয়, উৎপাদন ও রপ্তানিকারক হতে হবে বাংলাদেশ",
-      "title_bn": "",
-      "summary": "প্রযুক্তির ব্যবহারকারী নয়, উৎপাদন ও রপ্তানিকারক হতে হবে বাংলাদেশ",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/country/news/1191801",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
@@ -793,45 +832,6 @@
       "summary": "He expresses dissatisfaction with services for expatriates at overseas missions.",
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/bangladesh/migration/president-urges-action-curb-middlemen-overseas-recruitment-1636621",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-d870df01214f4a10",
-      "category": "intl",
-      "date": "2026-12-18",
-      "title": "Hadi martyrdom anniversary: People throng Shahbagh to join &#039;Shaheedi Rally&#039;",
-      "title_bn": "হাদীর শাহাদাতবার্ষিকী: শাহবাগে ‘শহীদী সমাবেশে’ মানুষের ঢল",
-      "summary": "People from different walks of life gathered at Hadi Chattar in Shahbagh, chanting slogans demanding justice for Hadi.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/bangladesh/hadi-martyrdom-anniversary-people-throng-shahbagh-join-shaheedi-rally-1636586",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-5e7ec628c8493127",
-      "category": "intl",
-      "date": "2026-12-18",
-      "title": "Congress overrode Trump&#039;s veto of Epstein transparency bill. Now what?",
-      "title_bn": "কংগ্রেস এপস্টাইন স্বচ্ছতা বিলের ট্রাম্পের ভেটোকে অগ্রাহ্য করেছে। এখন কি?",
-      "summary": "Justice Department policies have historically shielded such records from public view because they include hearsay and unverified claims that can damage the reputations of victims and third parties who are never accused of wrongdoing.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/worldbiz/usa/congress-overrode-trumps-veto-epstein-transparency-bill-now-what-1636581",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-b3e2737a2ecb4044",
-      "category": "intl",
-      "date": "2026-12-18",
-      "title": "Ukraine attacks Crimean Bridge, Moscow-installed official says",
-      "title_bn": "ইউক্রেন ক্রিমিয়ান সেতু আক্রমণ করেছে, মস্কো-স্থাপিত কর্মকর্তা বলেছেন",
-      "summary": "The 19-km (12-mile) bridge is a flagship project inaugurated by Russian President Putin in 2018.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/world/ukraine-attacks-crimean-bridge-moscow-installed-official-says-1636536",
       "language": "en",
       "verified": false,
       "recordType": "publisher-headline"
