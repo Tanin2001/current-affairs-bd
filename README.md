@@ -9,6 +9,7 @@ https://tanin2001.github.io/current-affairs-bd/
 - `index.html`: website interface and Refresh button.
 - `data/store.json`: shared news, daily editions, newspaper digest, quizzes, job preparation and job circulars.
 - `scripts/live_collector.py`: free RSS headline and official Teletalk job-list collector.
+- `scripts/private_job_collector.py`: public Bdjobs private-sector listing collector; source limitations are recorded in `docs/JOB_SOURCE_REGISTER.md`.
 - `.github/workflows/live-updates.yml`: primary scheduled collector (four times per hour, every 15 minutes).
 - `.github/workflows/live-updates-backup.yml`: manual fallback collector; it has no schedule, so it cannot duplicate the primary schedule.
 - `.github/workflows/validate-content.yml` and `scripts/validate-store.mjs`: data and app validation.
@@ -16,12 +17,12 @@ https://tanin2001.github.io/current-affairs-bd/
 
 ## How updates work
 1. GitHub Actions runs the collector on the primary workflow's 15-minute UTC schedule. GitHub may delay or skip scheduled jobs, so this is an approximate interval, not a guaranteed exact start time.
-2. The collector reads eight public RSS feeds and the official Teletalk live-jobs page. It preserves publisher-language headlines, deduplicates article URLs, checks job circulars and writes a collector heartbeat/status to `data/store.json`.
+2. The collector reads public RSS feeds and the official Teletalk live-jobs page. The separate private-job collector reads public Bdjobs listing/detail pages where accessible. It preserves publisher-language headlines, deduplicates article URLs, checks job circulars and writes a collector heartbeat/status to `data/store.json`.
 3. The website loads the shared JSON at startup, when the Refresh button is pressed, every five minutes while open, and when the tab becomes visible again. The service worker requests fresh content and keeps an offline copy.
 4. The ↻ Refresh button reloads the latest data already published to GitHub Pages; it does not start a new collection run. The ⚡ button sends an authenticated request to the Cloudflare Worker `current-affairs-one-click`, which keeps the private `GITHUB_TOKEN` as a Worker secret and dispatches the GitHub Actions collector. The token is never exposed in `index.html` or the browser. The collector updates RSS headlines, the Parliament Library clipping archive, and official Teletalk jobs; it does **not** write or generate curated affairs/MCQs in `data/current_affairs.json`. Those must be researched, source-checked and committed separately.
 
 ## Reliability and limits
-- The collector retries transient feed failures and keeps previously published job records if the Teletalk page cannot be parsed.
+- Collectors retry transient feed failures and preserve still-valid previously published job records when a source is unavailable or cannot be parsed. Bdjobs access/parsing is checked on each run; a successful workflow does not guarantee that new private listings were found.
 - Collector status reports feed success counts and the last check time. Some publisher feeds may be unavailable, delayed, incomplete or change format.
 - RSS headlines are kept in their original language. The collector does not provide verified automatic translation or AI-written analysis.
 - GitHub Actions scheduling and GitHub Pages deployment are controlled by GitHub and cannot be guaranteed to run at an exact minute.
