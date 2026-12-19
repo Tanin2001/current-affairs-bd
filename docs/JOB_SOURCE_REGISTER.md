@@ -183,3 +183,10 @@ Reference documentation:
 - https://apidoc.reliefweb.int/
 - https://apidoc.reliefweb.int/read/resources/jobs/
 - https://response.reliefweb.int/terms
+
+
+## 10. Jobbar discovery (2026-12-19)
+
+**Jobbar / Jobbar Bhai** (https://jobbar.ai/ — confirm the live canonical URL before adding a production link) was reported by The Business Standard on 19 December 2026 as a new Dhaka University Mirai Lab job-search platform. The report says its job notices are gathered from BPSC, Teletalk, Bangladesh Bank, NTRCA, Bdjobs, LinkedIn and national newspapers; it sorts by deadline and highlights vacancies closing within 72 hours. It is a promising cross-source discovery tool, but it is not an official government source and no public API/feed or data-reuse licence was established in this review. Use it as a manual lead only and verify each vacancy against the original employer/official circular.
+
+Source: https://www.tbsnews.net/bangladesh/education/du-team-develops-ai-powered-jobbar-bhai-help-jobseekers-1637236
