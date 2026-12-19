@@ -306,7 +306,7 @@ function rSearch(a){searchBar(a);dateRow(a);
   if(!hits.length&&!jh.length)hc.appendChild(h('p','',L==='en'?'Nothing in the editions yet – try Google or News above.':'সংস্করণগুলোতে কিছু নেই – উপরে Google বা News ব্যবহার করুন।'));
   hits.slice(0,sd&&!sq?120:40).forEach(function(x){point(hc,x.it,hc.querySelectorAll('.it').length,x.s,'s|'+x.tag+'|'+(x.it.en||'').slice(0,40));hc.lastChild.appendChild(h('span','src','🗓 '+x.tag))});a.appendChild(hc);
   jh.forEach(function(j){jobCard(a,j)})}
-function dleft(j){if(j.status&&j.status!=='open'&&j.status!=='live')return -1;if(!j.end)return 999;return Math.ceil((new Date(j.end+'T23:59:59')-new Date())/864e5)}
+function dleft(j){if(j.status&&j.status!=='open'&&j.status!=='live')return -1;if(!j.end){if(j.sector==='private'){var basis=j.start||j.added;if(!basis)return -1;var age=(Date.now()-new Date(basis+'T00:00:00'))/864e5;if(age>45)return -1;}return 999;}return Math.ceil((new Date(j.end+'T23:59:59')-new Date())/864e5)}
 function fd(d){if(!d)return '—';var p=d.split('-'),dt=new Date(+p[0],+p[1]-1,+p[2]);return dt.toLocaleDateString(L==='en'?'en-GB':'bn-BD',{day:'numeric',month:L==='en'?'short':'long',year:'numeric'})}
 function jobCard(par,j){var d=dleft(j),c=h('div','card job'),hd=h('div','jh'),t=h('div','');
   var isPrivate=j.sector==='private';
