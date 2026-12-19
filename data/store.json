@@ -1,15 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T13:10:37Z",
+  "updatedAt": "2026-12-19T13:14:08Z",
   "note": "Historical archives use up to 30 linked newspaper clippings per month from the Bangladesh Parliament Library e-Clipping service for 2025 and 2026; these are selected linked headlines, not full-text newspaper reproductions. Curated exam-focused Current Affairs are maintained separately in data/current_affairs.json, with Bangladesh and International categories and related MCQs in Quiz Center. The live RSS/Teletalk collector runs on an approximate 15-minute GitHub Actions schedule.",
   "editions": [
     {
       "date": "2026-12-19",
       "source": "live-feed",
-      "updatedAt": "2026-12-19T13:10:04Z",
+      "updatedAt": "2026-12-19T13:13:36Z",
       "title_en": "Daily Current Affairs — 2026-12-19",
       "title_bn": "দৈনিক কারেন্ট অ্যাফেয়ার্স — 2026-12-19",
       "top": [
+        {
+          "en": "Original Bangla headline: দীঘিনালায় ৪ শতাধিক পাহাড়ি পরিবারকে শীতবস্ত্র-চিকিৎসাসেবা দিলো বিজিবি",
+          "bn": "দীঘিনালায় ৪ শতাধিক পাহাড়ি পরিবারকে শীতবস্ত্র-চিকিৎসাসেবা দিলো বিজিবি"
+        },
         {
           "en": "Original Bangla headline: শাহজালাল বিমানবন্দরে ৫৬৪ কার্টন সিগারেটসহ ৪৬ লাখ টাকার পণ্য আটক",
           "bn": "শাহজালাল বিমানবন্দরে ৫৬৪ কার্টন সিগারেটসহ ৪৬ লাখ টাকার পণ্য আটক"
@@ -21,10 +25,6 @@
         {
           "en": "Original Bangla headline: স্বাস্থ্য অধিদপ্তরের নিয়োগ বিজ্ঞপ্তি, আবেদন ফি ছাড়াই চাকরির সুযোগ",
           "bn": "স্বাস্থ্য অধিদপ্তরের নিয়োগ বিজ্ঞপ্তি, আবেদন ফি ছাড়াই চাকরির সুযোগ"
-        },
-        {
-          "en": "Original Bangla headline: আইন আছে, তবু অপরাধ কমছে না কেন: ইসলামের প্রস্তাব কী",
-          "bn": "আইন আছে, তবু অপরাধ কমছে না কেন: ইসলামের প্রস্তাব কী"
         }
       ],
       "sections": [
@@ -4737,6 +4737,18 @@
               "language": "bn",
               "publishedAt": "2026-12-19T13:00:00Z",
               "date": "2026-12-19"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191818",
+              "en": "Original Bangla headline: দীঘিনালায় ৪ শতাধিক পাহাড়ি পরিবারকে শীতবস্ত্র-চিকিৎসাসেবা দিলো বিজিবি",
+              "bn": "দীঘিনালায় ৪ শতাধিক পাহাড়ি পরিবারকে শীতবস্ত্র-চিকিৎসাসেবা দিলো বিজিবি",
+              "d_en": "Original Bengali-source description: খাগড়াছড়ির দীঘিনালায় ২০০টি কম্বল বিতরণ এবং চার শতাধিক পাহাড়ি জনগোষ্ঠীর মানুষকে বিনামূল্যে চিকিৎসাসেবা দিয়েছে বর্ডার গার্ড বাংলাদেশ (বিজিবি)....",
+              "d_bn": "খাগড়াছড়ির দীঘিনালায় ২০০টি কম্বল বিতরণ এবং চার শতাধিক পাহাড়ি জনগোষ্ঠীর মানুষকে বিনামূল্যে চিকিৎসাসেবা দিয়েছে বর্ডার গার্ড বাংলাদেশ (বিজিবি)....",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T13:12:13Z",
+              "date": "2026-12-19"
             }
           ]
         },
@@ -5668,6 +5680,24 @@
               "det": {
                 "upd": "2026-12-19T12:50:00Z",
                 "what": "Minister for Labour and Employment Ariful Haque Chowdhury has said the government is giving special emphasis on the development of road connectivity, bridges, healthcare and tourism in three upazilas of the district. The initiatives have been taken to integrate the remote areas of Jaintiapur, Gowainghat and Companiganj upazilas into the mainstream of development by improving communication systems, expanding electricity access, developing a skilled workforce and enhancing tourism facilities, he said. The minister made the remarks while responding to questions from journalists after the inaugurating construction of an earthen road from Chhatarkhai to Trigang Bailey Bridge under Jaintiapur upazila here today (19 December). He noted that priority is being given to the construction of roads and bridges to resolve long-standing connectivity issues faced by residents in the remote areas of these three upazilas. Efforts are underway to establish a seamless communication network connecting villages, unions, upazilas and districts. Construction work on a road from Companiganj, passing through Istakandi and extending to Jaflong, has already commenced, he added. The minister hoped that the project would be completed by next February. Additionally, approval has been granted for the construction of 11 bridges in the three upazilas. Depending on the location, the length of these bridges will be from 100 to 350 metres. The minister further stated that construction of three stadiums in the upazilas is nearing completion; only some work remains for the stadium in Gowainghat. Initiatives have also been taken to operationalise 100-bed hospitals in the three upazilas. Recently, three ambulances were provided to the health complexes in the upazilas as the local residents can access emergency"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "translated"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/crime/mother-two-daughters-found-dead-home-chattogram-1637511",
+              "en": "Mother, two daughters found dead at home in Chattogram",
+              "bn": "চট্টগ্রামে বাড়িতে মা ও দুই মেয়ের মৃতদেহ পাওয়া গেছে",
+              "d_en": "The bodies of a woman and her two young daughters have been recovered from their home in Chattogram's Satkania upazila, with police suspecting that the mother killed the children before taking her own life. The incident occurred this afternoon (19 December) in the Hindu Para area of Uttar Dhemsha village under Ward No 9 of Dhemsha union. The deceased were identified as Subarna Das, 30, and her daughters Arpita Das, 6, and Ankita Das, 2. Subarna's husband is Shibu Das. According to local residents, Subarna had an argument with her husband over family matters in the morning. After Shibu left home for work, the two children were playing in the courtyard while their grandmother, Sita Das, was sitting there. At one point, Subarna called her daughters inside, saying she would feed them. She then locked the door and played music through a sound system. When repeated calls went unanswered for a prolonged period, neighbours became concerned. They eventually broke open the rear door and found the bodies of the woman and her two daughters in three separate rooms. Mohammad Abdul Alim, officer-in-charge of Satkania Police Station, said Subarna had been having disagreements with her husband over his mother's illness and medical treatment for the past few days. \"There was another argument between them this morning. The husband then left for work, after which the incident took place,\" he said. \"Initially, we suspect that the mother strangled her two daughters before taking her own life. However, nothing can be confirmed before an investigation,\" the OC added. Mohammad Ariful Islam Siddiqui, additional superintendent of police of Satkania Circle, Chattogram District Police, also said preliminary findings suggested that the incident was linked to a family dispute. The bodies were recovered and sent to Chattogram Medical College Hospital for post-mortem examinations, he added. While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments.",
+              "d_bn": "চট্টগ্রামের সাতকানিয়া উপজেলায় নিজ বাড়ি থেকে এক নারী ও তার দুই তরুণীর মরদেহ উদ্ধার করা হয়েছে, পুলিশের সন্দেহ, মা আত্মহত্যার আগে শিশুদের হত্যা করেছে। আজ (১৯ ডিসেম্বর) বিকেলে ধেমশা ইউনিয়নের ৯ নম্বর ওয়ার্ডের উত্তর ধেমশা গ্রামের হিন্দু পাড়া এলাকায় এ ঘটনা ঘটে। নিহতরা হলেন সুবর্ণা দাস (30) এবং তার মেয়ে অর্পিতা দাস (6) এবং অঙ্কিতা দাস (2)। সুবর্ণার স্বামী শিবু দাস। স্থানীয় বাসিন্দাদের অভিযোগ, সকালে পারিবারিক বিষয় নিয়ে স্বামীর সঙ্গে সুবর্ণার ঝগড়া হয়। শিবু কাজের জন্য বাড়ি থেকে বের হওয়ার পর শিশু দুটি উঠানে খেলছিল এবং তাদের দাদি সীতা দাস সেখানে বসে ছিলেন। একপর্যায়ে সুবর্ণা তার মেয়েদের খাওয়ানোর কথা বলে ভেতরে ডেকে নেন। তারপর দরজায় তালা লাগিয়ে সাউন্ড সিস্টেমের মাধ্যমে গান বাজালেন। দীর্ঘ সময় ধরে বারবার কলের উত্তর না পেলে প্রতিবেশীরা উদ্বিগ্ন হয়ে পড়ে। তারা শেষ পর্যন্ত পিছনের দরজা ভেঙে তিনটি আলাদা ঘরে মহিলা ও তার দুই মেয়ের লাশ দেখতে পান। সাতকানিয়া থানার ভারপ্রাপ্ত কর্মকর্তা (ওসি) মোহাম্মদ আবদুল আলীম জানান, গত কয়েকদিন ধরে মায়ের অসুস্থতা ও চিকিৎসা নিয়ে স্বামীর সঙ্গে সুবর্ণার বিরোধ চলছিল। তিনি বলেন, \"আজ সকালে তাদের মধ্যে আরেকটি ঝগড়া হয়। স্বামী তখন কাজে চলে যায়, তার পর ঘটনাটি ঘটে।\" ওসি আরও বলেন, \"প্রাথমিকভাবে আমরা সন্দেহ করছি যে মা তার দুই মেয়েকে আত্মহত্যা করার আগে শ্বাসরোধ করে হত্যা করেছে। তবে তদন্তের আগে কিছুই নিশ্চিত হওয়া যাবে না।\" চট্টগ্রাম জেলা পুলিশের সাতকানিয়া সার্কেলের অতিরিক্ত পুলিশ সুপার মোহাম্মদ আরিফুল ইসলাম সিদ্দিকীও বলেন, প্রাথমিক অনুসন্ধানে পারিবারিক কলহের কারণে ঘটনাটি ঘটেছে বলে ধারণা করা হচ্ছে। মরদেহ উদ্ধার করে ময়নাতদন্তের জন্য চট্টগ্রাম মেডিকেল কলেজ হাসপাতালে পাঠানো হয়েছে বলেও জানান তিনি। যদিও বেশিরভাগ মন্তব্য পোস্ট করা হবে যদি সেগুলি বিষয়ভিত্তিক হয় এবং আপত্তিজনক না হয়, তবে সংযম সিদ্ধান্তগুলি বিষয়ভিত্তিক হয়৷ প্রকাশিত মন্তব্য পাঠকদের নিজস্ব মতামত এবং বিজনেস স্ট্যান্ডার্ড পাঠকদের কোনো মন্তব্যকে সমর্থন করে না।",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-19T13:00:00Z",
+              "date": "2026-12-19",
+              "det": {
+                "upd": "2026-12-19T13:00:00Z",
+                "what": "The bodies of a woman and her two young daughters have been recovered from their home in Chattogram's Satkania upazila, with police suspecting that the mother killed the children before taking her own life. The incident occurred this afternoon (19 December) in the Hindu Para area of Uttar Dhemsha village under Ward No 9 of Dhemsha union. The deceased were identified as Subarna Das, 30, and her daughters Arpita Das, 6, and Ankita Das, 2. Subarna's husband is Shibu Das. According to local residents, Subarna had an argument with her husband over family matters in the morning. After Shibu left home for work, the two children were playing in the courtyard while their grandmother, Sita Das, was sitting there. At one point, Subarna called her daughters inside, saying she would feed them. She then locked the door and played music through a sound system. When repeated calls went unanswered for a prolonged period, neighbours became concerned. They eventually broke open the rear door and found the bodies of the woman and her two daughters in three separate rooms. Mohammad Abdul Alim, officer-in-charge of Satkania Police Station, said Subarna had been having disagreements with her husband over his mother's illness and medical treatment for the past few days. \"There was another argument between them this morning. The husband then left for work, after which the incident took place,\" he said. \"Initially, we suspect that the mother strangled her two daughters before taking her own life. However, nothing can be confirmed before an investigation,\" the OC added. Mohammad Ariful Islam Siddiqui, additional superintendent of police of Satkania Circle, Chattogram District Police, also said preliminary findings suggested that the incident was linked to a family dispute. The bodies were recover"
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "translated"
@@ -52714,7 +52744,7 @@
     {
       "date": "2026-12",
       "source": "researched-archive",
-      "updatedAt": "2026-12-19T13:10:04Z",
+      "updatedAt": "2026-12-19T13:13:36Z",
       "title_en": "December 2026 — Monthly Affairs",
       "title_bn": "মাসিক কারেন্ট অ্যাফেয়ার্স — ডিসেম্বর ২০২৬",
       "top": [
@@ -74096,6 +74126,18 @@
               "language": "bn",
               "publishedAt": "2026-12-19T13:00:00Z",
               "date": "2026-12-19"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191818",
+              "en": "Original Bangla headline: দীঘিনালায় ৪ শতাধিক পাহাড়ি পরিবারকে শীতবস্ত্র-চিকিৎসাসেবা দিলো বিজিবি",
+              "bn": "দীঘিনালায় ৪ শতাধিক পাহাড়ি পরিবারকে শীতবস্ত্র-চিকিৎসাসেবা দিলো বিজিবি",
+              "d_en": "Original Bengali-source description: খাগড়াছড়ির দীঘিনালায় ২০০টি কম্বল বিতরণ এবং চার শতাধিক পাহাড়ি জনগোষ্ঠীর মানুষকে বিনামূল্যে চিকিৎসাসেবা দিয়েছে বর্ডার গার্ড বাংলাদেশ (বিজিবি)....",
+              "d_bn": "খাগড়াছড়ির দীঘিনালায় ২০০টি কম্বল বিতরণ এবং চার শতাধিক পাহাড়ি জনগোষ্ঠীর মানুষকে বিনামূল্যে চিকিৎসাসেবা দিয়েছে বর্ডার গার্ড বাংলাদেশ (বিজিবি)....",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T13:12:13Z",
+              "date": "2026-12-19"
             }
           ]
         },
@@ -87971,6 +88013,24 @@
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "translated"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/crime/mother-two-daughters-found-dead-home-chattogram-1637511",
+              "en": "Mother, two daughters found dead at home in Chattogram",
+              "bn": "চট্টগ্রামে বাড়িতে মা ও দুই মেয়ের মৃতদেহ পাওয়া গেছে",
+              "d_en": "The bodies of a woman and her two young daughters have been recovered from their home in Chattogram's Satkania upazila, with police suspecting that the mother killed the children before taking her own life. The incident occurred this afternoon (19 December) in the Hindu Para area of Uttar Dhemsha village under Ward No 9 of Dhemsha union. The deceased were identified as Subarna Das, 30, and her daughters Arpita Das, 6, and Ankita Das, 2. Subarna's husband is Shibu Das. According to local residents, Subarna had an argument with her husband over family matters in the morning. After Shibu left home for work, the two children were playing in the courtyard while their grandmother, Sita Das, was sitting there. At one point, Subarna called her daughters inside, saying she would feed them. She then locked the door and played music through a sound system. When repeated calls went unanswered for a prolonged period, neighbours became concerned. They eventually broke open the rear door and found the bodies of the woman and her two daughters in three separate rooms. Mohammad Abdul Alim, officer-in-charge of Satkania Police Station, said Subarna had been having disagreements with her husband over his mother's illness and medical treatment for the past few days. \"There was another argument between them this morning. The husband then left for work, after which the incident took place,\" he said. \"Initially, we suspect that the mother strangled her two daughters before taking her own life. However, nothing can be confirmed before an investigation,\" the OC added. Mohammad Ariful Islam Siddiqui, additional superintendent of police of Satkania Circle, Chattogram District Police, also said preliminary findings suggested that the incident was linked to a family dispute. The bodies were recovered and sent to Chattogram Medical College Hospital for post-mortem examinations, he added. While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments.",
+              "d_bn": "চট্টগ্রামের সাতকানিয়া উপজেলায় নিজ বাড়ি থেকে এক নারী ও তার দুই তরুণীর মরদেহ উদ্ধার করা হয়েছে, পুলিশের সন্দেহ, মা আত্মহত্যার আগে শিশুদের হত্যা করেছে। আজ (১৯ ডিসেম্বর) বিকেলে ধেমশা ইউনিয়নের ৯ নম্বর ওয়ার্ডের উত্তর ধেমশা গ্রামের হিন্দু পাড়া এলাকায় এ ঘটনা ঘটে। নিহতরা হলেন সুবর্ণা দাস (30) এবং তার মেয়ে অর্পিতা দাস (6) এবং অঙ্কিতা দাস (2)। সুবর্ণার স্বামী শিবু দাস। স্থানীয় বাসিন্দাদের অভিযোগ, সকালে পারিবারিক বিষয় নিয়ে স্বামীর সঙ্গে সুবর্ণার ঝগড়া হয়। শিবু কাজের জন্য বাড়ি থেকে বের হওয়ার পর শিশু দুটি উঠানে খেলছিল এবং তাদের দাদি সীতা দাস সেখানে বসে ছিলেন। একপর্যায়ে সুবর্ণা তার মেয়েদের খাওয়ানোর কথা বলে ভেতরে ডেকে নেন। তারপর দরজায় তালা লাগিয়ে সাউন্ড সিস্টেমের মাধ্যমে গান বাজালেন। দীর্ঘ সময় ধরে বারবার কলের উত্তর না পেলে প্রতিবেশীরা উদ্বিগ্ন হয়ে পড়ে। তারা শেষ পর্যন্ত পিছনের দরজা ভেঙে তিনটি আলাদা ঘরে মহিলা ও তার দুই মেয়ের লাশ দেখতে পান। সাতকানিয়া থানার ভারপ্রাপ্ত কর্মকর্তা (ওসি) মোহাম্মদ আবদুল আলীম জানান, গত কয়েকদিন ধরে মায়ের অসুস্থতা ও চিকিৎসা নিয়ে স্বামীর সঙ্গে সুবর্ণার বিরোধ চলছিল। তিনি বলেন, \"আজ সকালে তাদের মধ্যে আরেকটি ঝগড়া হয়। স্বামী তখন কাজে চলে যায়, তার পর ঘটনাটি ঘটে।\" ওসি আরও বলেন, \"প্রাথমিকভাবে আমরা সন্দেহ করছি যে মা তার দুই মেয়েকে আত্মহত্যা করার আগে শ্বাসরোধ করে হত্যা করেছে। তবে তদন্তের আগে কিছুই নিশ্চিত হওয়া যাবে না।\" চট্টগ্রাম জেলা পুলিশের সাতকানিয়া সার্কেলের অতিরিক্ত পুলিশ সুপার মোহাম্মদ আরিফুল ইসলাম সিদ্দিকীও বলেন, প্রাথমিক অনুসন্ধানে পারিবারিক কলহের কারণে ঘটনাটি ঘটেছে বলে ধারণা করা হচ্ছে। মরদেহ উদ্ধার করে ময়নাতদন্তের জন্য চট্টগ্রাম মেডিকেল কলেজ হাসপাতালে পাঠানো হয়েছে বলেও জানান তিনি। যদিও বেশিরভাগ মন্তব্য পোস্ট করা হবে যদি সেগুলি বিষয়ভিত্তিক হয় এবং আপত্তিজনক না হয়, তবে সংযম সিদ্ধান্তগুলি বিষয়ভিত্তিক হয়৷ প্রকাশিত মন্তব্য পাঠকদের নিজস্ব মতামত এবং বিজনেস স্ট্যান্ডার্ড পাঠকদের কোনো মন্তব্যকে সমর্থন করে না।",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-19T13:00:00Z",
+              "date": "2026-12-19",
+              "det": {
+                "upd": "2026-12-19T13:00:00Z",
+                "what": "The bodies of a woman and her two young daughters have been recovered from their home in Chattogram's Satkania upazila, with police suspecting that the mother killed the children before taking her own life. The incident occurred this afternoon (19 December) in the Hindu Para area of Uttar Dhemsha village under Ward No 9 of Dhemsha union. The deceased were identified as Subarna Das, 30, and her daughters Arpita Das, 6, and Ankita Das, 2. Subarna's husband is Shibu Das. According to local residents, Subarna had an argument with her husband over family matters in the morning. After Shibu left home for work, the two children were playing in the courtyard while their grandmother, Sita Das, was sitting there. At one point, Subarna called her daughters inside, saying she would feed them. She then locked the door and played music through a sound system. When repeated calls went unanswered for a prolonged period, neighbours became concerned. They eventually broke open the rear door and found the bodies of the woman and her two daughters in three separate rooms. Mohammad Abdul Alim, officer-in-charge of Satkania Police Station, said Subarna had been having disagreements with her husband over his mother's illness and medical treatment for the past few days. \"There was another argument between them this morning. The husband then left for work, after which the incident took place,\" he said. \"Initially, we suspect that the mother strangled her two daughters before taking her own life. However, nothing can be confirmed before an investigation,\" the OC added. Mohammad Ariful Islam Siddiqui, additional superintendent of police of Satkania Circle, Chattogram District Police, also said preliminary findings suggested that the incident was linked to a family dispute. The bodies were recover"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "translated"
             }
           ]
         },
@@ -97486,7 +97546,7 @@
     {
       "date": "2026",
       "source": "researched-archive",
-      "updatedAt": "2026-12-19T13:10:04Z",
+      "updatedAt": "2026-12-19T13:13:36Z",
       "title_en": "Yearly Current Affairs — 2026",
       "title_bn": "বার্ষিক কারেন্ট অ্যাফেয়ার্স — ২০২৬",
       "top": [
@@ -119316,6 +119376,18 @@
               "language": "bn",
               "publishedAt": "2026-12-19T13:00:00Z",
               "date": "2026-12-19"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191818",
+              "en": "Original Bangla headline: দীঘিনালায় ৪ শতাধিক পাহাড়ি পরিবারকে শীতবস্ত্র-চিকিৎসাসেবা দিলো বিজিবি",
+              "bn": "দীঘিনালায় ৪ শতাধিক পাহাড়ি পরিবারকে শীতবস্ত্র-চিকিৎসাসেবা দিলো বিজিবি",
+              "d_en": "Original Bengali-source description: খাগড়াছড়ির দীঘিনালায় ২০০টি কম্বল বিতরণ এবং চার শতাধিক পাহাড়ি জনগোষ্ঠীর মানুষকে বিনামূল্যে চিকিৎসাসেবা দিয়েছে বর্ডার গার্ড বাংলাদেশ (বিজিবি)....",
+              "d_bn": "খাগড়াছড়ির দীঘিনালায় ২০০টি কম্বল বিতরণ এবং চার শতাধিক পাহাড়ি জনগোষ্ঠীর মানুষকে বিনামূল্যে চিকিৎসাসেবা দিয়েছে বর্ডার গার্ড বাংলাদেশ (বিজিবি)....",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T13:12:13Z",
+              "date": "2026-12-19"
             }
           ]
         },
@@ -136887,6 +136959,24 @@
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "translated"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/crime/mother-two-daughters-found-dead-home-chattogram-1637511",
+              "en": "Mother, two daughters found dead at home in Chattogram",
+              "bn": "চট্টগ্রামে বাড়িতে মা ও দুই মেয়ের মৃতদেহ পাওয়া গেছে",
+              "d_en": "The bodies of a woman and her two young daughters have been recovered from their home in Chattogram's Satkania upazila, with police suspecting that the mother killed the children before taking her own life. The incident occurred this afternoon (19 December) in the Hindu Para area of Uttar Dhemsha village under Ward No 9 of Dhemsha union. The deceased were identified as Subarna Das, 30, and her daughters Arpita Das, 6, and Ankita Das, 2. Subarna's husband is Shibu Das. According to local residents, Subarna had an argument with her husband over family matters in the morning. After Shibu left home for work, the two children were playing in the courtyard while their grandmother, Sita Das, was sitting there. At one point, Subarna called her daughters inside, saying she would feed them. She then locked the door and played music through a sound system. When repeated calls went unanswered for a prolonged period, neighbours became concerned. They eventually broke open the rear door and found the bodies of the woman and her two daughters in three separate rooms. Mohammad Abdul Alim, officer-in-charge of Satkania Police Station, said Subarna had been having disagreements with her husband over his mother's illness and medical treatment for the past few days. \"There was another argument between them this morning. The husband then left for work, after which the incident took place,\" he said. \"Initially, we suspect that the mother strangled her two daughters before taking her own life. However, nothing can be confirmed before an investigation,\" the OC added. Mohammad Ariful Islam Siddiqui, additional superintendent of police of Satkania Circle, Chattogram District Police, also said preliminary findings suggested that the incident was linked to a family dispute. The bodies were recovered and sent to Chattogram Medical College Hospital for post-mortem examinations, he added. While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments.",
+              "d_bn": "চট্টগ্রামের সাতকানিয়া উপজেলায় নিজ বাড়ি থেকে এক নারী ও তার দুই তরুণীর মরদেহ উদ্ধার করা হয়েছে, পুলিশের সন্দেহ, মা আত্মহত্যার আগে শিশুদের হত্যা করেছে। আজ (১৯ ডিসেম্বর) বিকেলে ধেমশা ইউনিয়নের ৯ নম্বর ওয়ার্ডের উত্তর ধেমশা গ্রামের হিন্দু পাড়া এলাকায় এ ঘটনা ঘটে। নিহতরা হলেন সুবর্ণা দাস (30) এবং তার মেয়ে অর্পিতা দাস (6) এবং অঙ্কিতা দাস (2)। সুবর্ণার স্বামী শিবু দাস। স্থানীয় বাসিন্দাদের অভিযোগ, সকালে পারিবারিক বিষয় নিয়ে স্বামীর সঙ্গে সুবর্ণার ঝগড়া হয়। শিবু কাজের জন্য বাড়ি থেকে বের হওয়ার পর শিশু দুটি উঠানে খেলছিল এবং তাদের দাদি সীতা দাস সেখানে বসে ছিলেন। একপর্যায়ে সুবর্ণা তার মেয়েদের খাওয়ানোর কথা বলে ভেতরে ডেকে নেন। তারপর দরজায় তালা লাগিয়ে সাউন্ড সিস্টেমের মাধ্যমে গান বাজালেন। দীর্ঘ সময় ধরে বারবার কলের উত্তর না পেলে প্রতিবেশীরা উদ্বিগ্ন হয়ে পড়ে। তারা শেষ পর্যন্ত পিছনের দরজা ভেঙে তিনটি আলাদা ঘরে মহিলা ও তার দুই মেয়ের লাশ দেখতে পান। সাতকানিয়া থানার ভারপ্রাপ্ত কর্মকর্তা (ওসি) মোহাম্মদ আবদুল আলীম জানান, গত কয়েকদিন ধরে মায়ের অসুস্থতা ও চিকিৎসা নিয়ে স্বামীর সঙ্গে সুবর্ণার বিরোধ চলছিল। তিনি বলেন, \"আজ সকালে তাদের মধ্যে আরেকটি ঝগড়া হয়। স্বামী তখন কাজে চলে যায়, তার পর ঘটনাটি ঘটে।\" ওসি আরও বলেন, \"প্রাথমিকভাবে আমরা সন্দেহ করছি যে মা তার দুই মেয়েকে আত্মহত্যা করার আগে শ্বাসরোধ করে হত্যা করেছে। তবে তদন্তের আগে কিছুই নিশ্চিত হওয়া যাবে না।\" চট্টগ্রাম জেলা পুলিশের সাতকানিয়া সার্কেলের অতিরিক্ত পুলিশ সুপার মোহাম্মদ আরিফুল ইসলাম সিদ্দিকীও বলেন, প্রাথমিক অনুসন্ধানে পারিবারিক কলহের কারণে ঘটনাটি ঘটেছে বলে ধারণা করা হচ্ছে। মরদেহ উদ্ধার করে ময়নাতদন্তের জন্য চট্টগ্রাম মেডিকেল কলেজ হাসপাতালে পাঠানো হয়েছে বলেও জানান তিনি। যদিও বেশিরভাগ মন্তব্য পোস্ট করা হবে যদি সেগুলি বিষয়ভিত্তিক হয় এবং আপত্তিজনক না হয়, তবে সংযম সিদ্ধান্তগুলি বিষয়ভিত্তিক হয়৷ প্রকাশিত মন্তব্য পাঠকদের নিজস্ব মতামত এবং বিজনেস স্ট্যান্ডার্ড পাঠকদের কোনো মন্তব্যকে সমর্থন করে না।",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-19T13:00:00Z",
+              "date": "2026-12-19",
+              "det": {
+                "upd": "2026-12-19T13:00:00Z",
+                "what": "The bodies of a woman and her two young daughters have been recovered from their home in Chattogram's Satkania upazila, with police suspecting that the mother killed the children before taking her own life. The incident occurred this afternoon (19 December) in the Hindu Para area of Uttar Dhemsha village under Ward No 9 of Dhemsha union. The deceased were identified as Subarna Das, 30, and her daughters Arpita Das, 6, and Ankita Das, 2. Subarna's husband is Shibu Das. According to local residents, Subarna had an argument with her husband over family matters in the morning. After Shibu left home for work, the two children were playing in the courtyard while their grandmother, Sita Das, was sitting there. At one point, Subarna called her daughters inside, saying she would feed them. She then locked the door and played music through a sound system. When repeated calls went unanswered for a prolonged period, neighbours became concerned. They eventually broke open the rear door and found the bodies of the woman and her two daughters in three separate rooms. Mohammad Abdul Alim, officer-in-charge of Satkania Police Station, said Subarna had been having disagreements with her husband over his mother's illness and medical treatment for the past few days. \"There was another argument between them this morning. The husband then left for work, after which the incident took place,\" he said. \"Initially, we suspect that the mother strangled her two daughters before taking her own life. However, nothing can be confirmed before an investigation,\" the OC added. Mohammad Ariful Islam Siddiqui, additional superintendent of police of Satkania Circle, Chattogram District Police, also said preliminary findings suggested that the incident was linked to a family dispute. The bodies were recover"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "translated"
             }
           ]
         },
@@ -143457,7 +143547,7 @@
   "digest": [
     {
       "date": "2026-12-19",
-      "updatedAt": "2026-12-19T13:10:04Z",
+      "updatedAt": "2026-12-19T13:13:36Z",
       "topics": [
         {
           "cat": "intl",
@@ -148407,6 +148497,28 @@
           "url": "https://www.tbsnews.net/bangladesh/special-priority-given-communication-tourism-ariful-1637506",
           "date": "2026-12-19",
           "publishedAt": "2026-12-19T12:50:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: দীঘিনালায় ৪ শতাধিক পাহাড়ি পরিবারকে শীতবস্ত্র-চিকিৎসাসেবা দিলো বিজিবি",
+          "title_bn": "দীঘিনালায় ৪ শতাধিক পাহাড়ি পরিবারকে শীতবস্ত্র-চিকিৎসাসেবা দিলো বিজিবি",
+          "sum_bn": "খাগড়াছড়ির দীঘিনালায় ২০০টি কম্বল বিতরণ এবং চার শতাধিক পাহাড়ি জনগোষ্ঠীর মানুষকে বিনামূল্যে চিকিৎসাসেবা দিয়েছে বর্ডার গার্ড বাংলাদেশ (বিজিবি)....",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1191818",
+          "date": "2026-12-19",
+          "publishedAt": "2026-12-19T13:12:13Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "pol",
+          "title_en": "Mother, two daughters found dead at home in Chattogram",
+          "title_bn": "",
+          "sum_bn": "",
+          "src": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/crime/mother-two-daughters-found-dead-home-chattogram-1637511",
+          "date": "2026-12-19",
+          "publishedAt": "2026-12-19T13:00:00Z",
           "feed": "rss"
         }
       ],
@@ -185459,7 +185571,8 @@
           "link": "http://dcfeni.teletalk.com.bd/",
           "added": "2026-12-14",
           "status": "open",
-          "source": "Teletalk official live jobs list"
+          "source": "Teletalk official live jobs list",
+          "circularUrl": "http://dcfeni.teletalk.com.bd/dcfeni202608"
         },
         {
           "id": "teletalk-dphe-2027-01-12",
@@ -185474,7 +185587,8 @@
           "link": "https://dphe.teletalk.com.bd/",
           "added": "2026-12-14",
           "status": "open",
-          "source": "Teletalk official live jobs list"
+          "source": "Teletalk official live jobs list",
+          "circularUrl": "https://dphe.teletalk.com.bd/docs/DPHE_final.pdf"
         },
         {
           "id": "teletalk-dcnarail-2027-01-08",
@@ -185504,7 +185618,8 @@
           "link": "https://digctg.teletalk.com.bd/",
           "added": "2026-12-14",
           "status": "open",
-          "source": "Teletalk official live jobs list"
+          "source": "Teletalk official live jobs list",
+          "circularUrl": "https://digctg.teletalk.com.bd/docs/20261206.pdf"
         },
         {
           "id": "teletalk-baccp-2027-01-08",
@@ -185549,7 +185664,8 @@
           "link": "http://dckc.teletalk.com.bd/dckc_2024_2026/",
           "added": "2026-12-14",
           "status": "open",
-          "source": "Teletalk official live jobs list"
+          "source": "Teletalk official live jobs list",
+          "circularUrl": "http://dckc.teletalk.com.bd/dckc_2024_2026/docs/circular_243.pdf"
         },
         {
           "id": "teletalk-dcjashore-2026-12-31",
@@ -185579,7 +185695,8 @@
           "link": "https://dcrajshahi.teletalk.com.bd/dcrajshahi202612/",
           "added": "2026-12-14",
           "status": "open",
-          "source": "Teletalk official live jobs list"
+          "source": "Teletalk official live jobs list",
+          "circularUrl": "https://dcrajshahi.teletalk.com.bd/dcrajshahi202612/docs/20261206.pdf"
         },
         {
           "id": "teletalk-acc-2026-12-31",
@@ -185594,7 +185711,8 @@
           "link": "https://acc.teletalk.com.bd/",
           "added": "2026-12-14",
           "status": "open",
-          "source": "Teletalk official live jobs list"
+          "source": "Teletalk official live jobs list",
+          "circularUrl": "https://acc.teletalk.com.bd/acc_2026/"
         },
         {
           "id": "teletalk-hed-2026-12-31",
@@ -185609,7 +185727,8 @@
           "link": "https://hed.teletalk.com.bd/",
           "added": "2026-12-14",
           "status": "open",
-          "source": "Teletalk official live jobs list"
+          "source": "Teletalk official live jobs list",
+          "circularUrl": "https://hed.teletalk.com.bd/hed2026/"
         },
         {
           "id": "teletalk-dme-2026-12-31",
@@ -185639,7 +185758,8 @@
           "link": "https://pmgcc.teletalk.com.bd/",
           "added": "2026-12-14",
           "status": "open",
-          "source": "Teletalk official live jobs list"
+          "source": "Teletalk official live jobs list",
+          "circularUrl": "https://pmgcc.teletalk.com.bd/docs/PMGCC_final_14-16.pdf"
         },
         {
           "id": "teletalk-tax8-2026-12-30",
@@ -185654,7 +185774,8 @@
           "link": "https://tax8.teletalk.com.bd/",
           "added": "2026-12-14",
           "status": "open",
-          "source": "Teletalk official live jobs list"
+          "source": "Teletalk official live jobs list",
+          "circularUrl": "https://tax8.teletalk.com.bd/docs/TAX820261207.pdf"
         },
         {
           "id": "teletalk-sylvat-2026-12-28",
@@ -185669,7 +185790,8 @@
           "link": "https://sylvat.teletalk.com.bd/",
           "added": "2026-12-14",
           "status": "open",
-          "source": "Teletalk official live jobs list"
+          "source": "Teletalk official live jobs list",
+          "circularUrl": "https://sylvat.teletalk.com.bd/docs/SYLVAT202612.pdf"
         },
         {
           "id": "teletalk-cssylhet-2026-12-25",
@@ -185699,7 +185821,8 @@
           "link": "https://bepza.teletalk.com.bd/",
           "added": "2026-12-14",
           "status": "open",
-          "source": "Teletalk official live jobs list"
+          "source": "Teletalk official live jobs list",
+          "circularUrl": "https://bepza.teletalk.com.bd/bepza202601/"
         },
         {
           "id": "teletalk-biwtc-2026-12-24",
@@ -185714,7 +185837,8 @@
           "link": "https://biwtc.teletalk.com.bd/",
           "added": "2026-12-14",
           "status": "open",
-          "source": "Teletalk official live jobs list"
+          "source": "Teletalk official live jobs list",
+          "circularUrl": "https://biwtc.teletalk.com.bd/docs/BIWTC_final.pdf"
         },
         {
           "id": "teletalk-divcombsl-2026-12-24",
@@ -185729,7 +185853,8 @@
           "link": "http://divcombsl.teletalk.com.bd/",
           "added": "2026-12-14",
           "status": "open",
-          "source": "Teletalk official live jobs list"
+          "source": "Teletalk official live jobs list",
+          "circularUrl": "http://divcombsl.teletalk.com.bd/docs/20261125.pdf"
         },
         {
           "id": "teletalk-biam-2026-12-24",
@@ -185759,7 +185884,8 @@
           "link": "https://tax23.teletalk.com.bd/",
           "added": "2026-12-14",
           "status": "open",
-          "source": "Teletalk official live jobs list"
+          "source": "Teletalk official live jobs list",
+          "circularUrl": "https://tax23.teletalk.com.bd/tax23_2024/"
         },
         {
           "id": "teletalk-ndr-2026-12-23",
@@ -185774,7 +185900,8 @@
           "link": "https://ndr.teletalk.com.bd/",
           "added": "2026-12-14",
           "status": "open",
-          "source": "Teletalk official live jobs list"
+          "source": "Teletalk official live jobs list",
+          "circularUrl": "https://ndr.teletalk.com.bd/docs/NDR20261127.pdf"
         },
         {
           "id": "teletalk-syltax-2026-12-22",
@@ -185804,7 +185931,8 @@
           "link": "https://ccb.teletalk.com.bd/",
           "added": "2026-12-14",
           "status": "open",
-          "source": "Teletalk official live jobs list"
+          "source": "Teletalk official live jobs list",
+          "circularUrl": "https://ccb.teletalk.com.bd/docs/CCB20261116.pdf"
         },
         {
           "id": "teletalk-tax10-2026-12-21",
@@ -185849,7 +185977,8 @@
           "link": "https://dgi.teletalk.com.bd/",
           "added": "2026-12-14",
           "status": "open",
-          "source": "Teletalk official live jobs list"
+          "source": "Teletalk official live jobs list",
+          "circularUrl": "https://dgi.teletalk.com.bd/docs/DGI20261129.pdf"
         },
         {
           "id": "teletalk-tax9-2026-12-20",
@@ -185894,7 +186023,8 @@
           "link": "https://katax.teletalk.com.bd/",
           "added": "2026-12-14",
           "status": "open",
-          "source": "Teletalk official live jobs list"
+          "source": "Teletalk official live jobs list",
+          "circularUrl": "https://katax.teletalk.com.bd/docs/20261124.pdf"
         },
         {
           "id": "teletalk-rda-2026-12-20",
@@ -185924,7 +186054,8 @@
           "link": "https://bpc.teletalk.com.bd/",
           "added": "2026-12-14",
           "status": "open",
-          "source": "Teletalk official live jobs list"
+          "source": "Teletalk official live jobs list",
+          "circularUrl": "https://bpc.teletalk.com.bd/bpc/"
         },
         {
           "id": "teletalk-dcjashore2-2026-12-17",
@@ -186025,7 +186156,8 @@
           "link": "https://rnpl.teletalk.com.bd/",
           "added": "2026-12-14",
           "status": "open",
-          "source": "Teletalk official live jobs list"
+          "source": "Teletalk official live jobs list",
+          "circularUrl": "http://admit.rnpl.teletalk.com.bd/"
         },
         {
           "id": "teletalk-ccb-2027-01-05",
@@ -186040,7 +186172,8 @@
           "link": "https://ccb.teletalk.com.bd/",
           "added": "2026-12-14",
           "status": "open",
-          "source": "Teletalk official live jobs list"
+          "source": "Teletalk official live jobs list",
+          "circularUrl": "https://ccb.teletalk.com.bd/docs/CCB20261116.pdf"
         },
         {
           "id": "teletalk-erlb-2027-01-14",
@@ -186055,7 +186188,8 @@
           "link": "https://erlb.teletalk.com.bd/",
           "added": "2026-12-15",
           "status": "open",
-          "source": "Teletalk official live jobs list"
+          "source": "Teletalk official live jobs list",
+          "circularUrl": "https://erlb.teletalk.com.bd/docs/20261215.pdf"
         },
         {
           "id": "teletalk-lged-2027-01-14",
@@ -186070,7 +186204,8 @@
           "link": "http://lged.teletalk.com.bd/",
           "added": "2026-12-15",
           "status": "open",
-          "source": "Teletalk official live jobs list"
+          "source": "Teletalk official live jobs list",
+          "circularUrl": "http://lged.teletalk.com.bd/docs/LGED_CIRCULAR_2026.pdf"
         },
         {
           "id": "teletalk-bitac-2027-01-14",
@@ -186085,7 +186220,8 @@
           "link": "https://bitac.teletalk.com.bd/bitac2026/",
           "added": "2026-12-15",
           "status": "open",
-          "source": "Teletalk official live jobs list"
+          "source": "Teletalk official live jobs list",
+          "circularUrl": "https://bitac.teletalk.com.bd/bitac2026/docs/20261213.pdf"
         },
         {
           "id": "teletalk-dcnoakhali-2027-01-14",
@@ -186100,7 +186236,8 @@
           "link": "http://dcnoakhali.teletalk.com.bd/",
           "added": "2026-12-15",
           "status": "open",
-          "source": "Teletalk official live jobs list"
+          "source": "Teletalk official live jobs list",
+          "circularUrl": "http://dcnoakhali.teletalk.com.bd/dcnoakhali202609/"
         },
         {
           "id": "teletalk-brri-2027-01-11",
@@ -186115,7 +186252,8 @@
           "link": "http://brri.teletalk.com.bd/",
           "added": "2026-12-15",
           "status": "open",
-          "source": "Teletalk official live jobs list"
+          "source": "Teletalk official live jobs list",
+          "circularUrl": "http://brri.teletalk.com.bd/docs/BRRI_Advertisement_1_2026.pdf"
         },
         {
           "id": "teletalk-dckushtia-2027-01-10",
@@ -186130,7 +186268,8 @@
           "link": "https://dckushtia.teletalk.com.bd/dckushtia2026/",
           "added": "2026-12-15",
           "status": "open",
-          "source": "Teletalk official live jobs list"
+          "source": "Teletalk official live jobs list",
+          "circularUrl": "https://dckushtia.teletalk.com.bd/dckushtia2026/docs/20261210.pdf"
         },
         {
           "id": "teletalk-sbc-2027-01-05",
@@ -186145,7 +186284,8 @@
           "link": "https://sbc.teletalk.com.bd/",
           "added": "2026-12-15",
           "status": "open",
-          "source": "Teletalk official live jobs list"
+          "source": "Teletalk official live jobs list",
+          "circularUrl": "https://sbc.teletalk.com.bd/sbc2026/"
         },
         {
           "id": "teletalk-dcshariatpur-2027-01-04",
@@ -186160,7 +186300,8 @@
           "link": "https://dcshariatpur.teletalk.com.bd/",
           "added": "2026-12-15",
           "status": "open",
-          "source": "Teletalk official live jobs list"
+          "source": "Teletalk official live jobs list",
+          "circularUrl": "https://admit.dcshariatpur.teletalk.com.bd/"
         }
       ]
     },
@@ -186205,7 +186346,7 @@
     ]
   },
   "collectorStatus": {
-    "checkedAt": "2026-12-19T13:10:37Z",
+    "checkedAt": "2026-12-19T13:14:08Z",
     "intervalMinutes": 15,
     "status": "warning",
     "feeds": [
@@ -186226,7 +186367,7 @@
         "source": "bdnews24",
         "status": "ok",
         "items": 20,
-        "seconds": 0.1
+        "seconds": 0.2
       },
       {
         "source": "The Business Standard",
@@ -186252,19 +186393,19 @@
         "source": "Jago News 24",
         "status": "ok",
         "items": 80,
-        "seconds": 1.0
+        "seconds": 1.3
       },
       {
         "source": "BBC World",
         "status": "ok",
         "items": 22,
-        "seconds": 0.1
+        "seconds": 0.0
       },
       {
         "source": "UN News",
         "status": "warning",
         "items": 0,
-        "seconds": 0.2,
+        "seconds": 0.1,
         "message": "Feed responded, but no recent items could be parsed."
       }
     ],
@@ -186274,7 +186415,8 @@
       "source": "Teletalk official live jobs list",
       "status": "ok",
       "activeJobs": 42,
-      "checkedAt": "2026-12-19T13:10:37Z"
+      "circularLinks": 29,
+      "checkedAt": "2026-12-19T13:14:08Z"
     },
     "privateJobs": {
       "status": "error",
@@ -186284,10 +186426,10 @@
       "checkedAt": "2026-12-19"
     },
     "privateJobsChanged": false,
-    "newRssStories": 9,
+    "newRssStories": 2,
     "existingStoriesEnriched": 0,
     "archiveHeadlinesAdded": 0,
-    "jobsChanged": false,
+    "jobsChanged": true,
     "result": "published"
   },
   "privateJobStatus": {
