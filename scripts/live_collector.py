@@ -752,7 +752,7 @@ def main():
               "verified":False,"sourceVerification":"publisher-feed-lead"}
         enrich_rss_item(item)
         ensure_section(ed,cat)["items"].append(item)
-        added.append({"cat":cat,"title_en":en,"title_bn":bn,"sum_bn":db,"src":x["source"],"url":x["url"],"date":date_id,"publishedAt":x["publishedAt"],"feed":"rss"})
+        added.append({"cat":cat,"title_en":item.get("en", en),"title_bn":item.get("bn", bn),"sum_bn":item.get("d_bn", db),"src":x["source"],"url":x["url"],"date":date_id,"publishedAt":x["publishedAt"],"feed":"rss"})
         seen.add(canonical)
 
     # Backfill English RSS stories already in today's edition so the language/detail
