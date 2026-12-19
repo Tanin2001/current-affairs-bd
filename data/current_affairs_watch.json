@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-19T03:58:57+06:00",
+  "checkedAt": "2026-12-19T07:07:26+06:00",
   "status": "warning",
   "feedSuccess": 6,
   "feedTotal": 8,
-  "newItems": 4,
-  "translatedTitles": 0,
+  "newItems": 3,
+  "translatedTitles": 8,
   "feeds": [
     {
       "source": "Bangla News 24",
@@ -42,7 +42,7 @@
     {
       "source": "BBC World",
       "status": "ok",
-      "items": 4
+      "items": 3
     },
     {
       "source": "UN News",
@@ -56,7 +56,7 @@
       "category": "bd",
       "date": "2026-12-18",
       "title": "Beyond water sharing: The Ganges needs water justice",
-      "title_bn": "",
+      "title_bn": "জল বণ্টনের বাইরে: গঙ্গার জলের ন্যায়বিচার দরকার",
       "summary": "The expiry of the 30-year Ganges Water Sharing Treaty has renewed uncertainty over dry-season water sharing between Bangladesh and India. But a successor agreement must go beyond allocation at Farakka to address the river’s wider ecological, economic and social importance",
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/features/panorama/beyond-water-sharing-ganges-needs-water-justice-1636891",
@@ -147,7 +147,7 @@
       "category": "intl",
       "date": "2026-12-18",
       "title": "President urges action to curb middlemen in overseas recruitment",
-      "title_bn": "",
+      "title_bn": "রাষ্ট্রপতি বিদেশী নিয়োগে মধ্যস্থতাকারীদের রোধে পদক্ষেপের আহ্বান জানিয়েছেন",
       "summary": "He expresses dissatisfaction with services for expatriates at overseas missions.",
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/bangladesh/migration/president-urges-action-curb-middlemen-overseas-recruitment-1636621",
@@ -160,7 +160,7 @@
       "category": "intl",
       "date": "2026-12-18",
       "title": "Hadi martyrdom anniversary: People throng Shahbagh to join &#039;Shaheedi Rally&#039;",
-      "title_bn": "",
+      "title_bn": "হাদীর শাহাদাতবার্ষিকী: শাহবাগে ‘শহীদী সমাবেশে’ মানুষের ঢল",
       "summary": "People from different walks of life gathered at Hadi Chattar in Shahbagh, chanting slogans demanding justice for Hadi.",
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/bangladesh/hadi-martyrdom-anniversary-people-throng-shahbagh-join-shaheedi-rally-1636586",
@@ -173,7 +173,7 @@
       "category": "intl",
       "date": "2026-12-18",
       "title": "Congress overrode Trump&#039;s veto of Epstein transparency bill. Now what?",
-      "title_bn": "",
+      "title_bn": "কংগ্রেস এপস্টাইন স্বচ্ছতা বিলের ট্রাম্পের ভেটোকে অগ্রাহ্য করেছে। এখন কি?",
       "summary": "Justice Department policies have historically shielded such records from public view because they include hearsay and unverified claims that can damage the reputations of victims and third parties who are never accused of wrongdoing.",
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/worldbiz/usa/congress-overrode-trumps-veto-epstein-transparency-bill-now-what-1636581",
@@ -186,7 +186,7 @@
       "category": "intl",
       "date": "2026-12-18",
       "title": "Ukraine attacks Crimean Bridge, Moscow-installed official says",
-      "title_bn": "",
+      "title_bn": "ইউক্রেন ক্রিমিয়ান সেতু আক্রমণ করেছে, মস্কো-স্থাপিত কর্মকর্তা বলেছেন",
       "summary": "The 19-km (12-mile) bridge is a flagship project inaugurated by Russian President Putin in 2018.",
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/world/ukraine-attacks-crimean-bridge-moscow-installed-official-says-1636536",
@@ -364,6 +364,32 @@
       "recordType": "publisher-headline"
     },
     {
+      "id": "watch-3a291112438ca9b2",
+      "category": "bd",
+      "date": "2026-12-18",
+      "title": "ইনসাফভিত্তিক বাংলাদেশ বিনির্মাণের জন্য দক্ষ নেতৃত্ব প্রয়োজন",
+      "title_bn": "",
+      "summary": "ঢাকা বিশ্ববিদ্যালয় কেন্দ্রীয় ছাত্র সংসদের (ডাকসু) সাবেক ভিপি সাদিক কায়েম বলেছেন, বাংলাদেশের মানুষ মুক্তি চায়। এ দেশের অপার সম্ভাবনা আছে। কিন্তু...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/country/news/1191576",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-141e520109bdbc36",
+      "category": "bd",
+      "date": "2026-12-18",
+      "title": "মুখোশ পরে হাতিরঝিলে ইন্টারনেট অফিসে ঢুকে গুলি",
+      "title_bn": "",
+      "summary": "রাজধানীর হাতিরঝিলে মুখোশ পরে একটি ইন্টারনেট সার্ভিস প্রোভাইডারের (আইএসপি) অফিসে ঢুকে কয়েক রাউন্ড গুলির ঘটনা ঘটেছে। তবে ...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/national/news/1191574",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
       "id": "watch-c49cc720c6324213",
       "category": "bd",
       "date": "2026-12-18",
@@ -390,19 +416,6 @@
       "recordType": "publisher-headline"
     },
     {
-      "id": "watch-0f5876efd6e97c73",
-      "category": "bd",
-      "date": "2026-12-18",
-      "title": "ভিকারুননিসায় ভর্তি পরীক্ষা রোববার, মানতে হবে ৬ নির্দেশনা",
-      "title_bn": "",
-      "summary": "রাজধানীর ভিকারুননিসা নূন স্কুল অ্যান্ড কলেজের বিভিন্ন শাখায় ২০২৭ শিক্ষাবর্ষে দ্বিতীয় থেকে নবম শ্রেণির শূন্য আসনে ভর্তি পরীক্ষা অনুষ্ঠিত হবে...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/education/news/1191562",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
       "id": "watch-7dbec99b3cc72e52",
       "category": "bd",
       "date": "2026-12-18",
@@ -424,6 +437,19 @@
       "summary": "স্থানীয় নির্বাচনের কোনো কলঙ্ক সরকার নেবে না: শাহে আলম",
       "source": "Jago News 24",
       "url": "https://www.jagonews24.com/country/news/1191550",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-0f5876efd6e97c73",
+      "category": "bd",
+      "date": "2026-12-18",
+      "title": "ভিকারুননিসায় ভর্তি পরীক্ষা রোববার, মানতে হবে ৬ নির্দেশনা",
+      "title_bn": "",
+      "summary": "রাজধানীর ভিকারুননিসা নূন স্কুল অ্যান্ড কলেজের বিভিন্ন শাখায় ২০২৭ শিক্ষাবর্ষে দ্বিতীয় থেকে নবম শ্রেণির শূন্য আসনে ভর্তি পরীক্ষা অনুষ্ঠিত হবে...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/education/news/1191562",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
@@ -524,7 +550,7 @@
       "category": "intl",
       "date": "2026-12-18",
       "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
-      "title_bn": "",
+      "title_bn": "জাতিসংঘ শান্তিরক্ষীরা আগামী বছরের মধ্যে লেবানন থেকে প্রত্যাহার করে নেবে",
       "summary": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
@@ -576,7 +602,7 @@
       "category": "intl",
       "date": "2026-12-17",
       "title": "South Sudan: UN peacekeeping chief presses for aid access as $1.9 billion appeal launches",
-      "title_bn": "",
+      "title_bn": "দক্ষিণ সুদান: জাতিসংঘ শান্তিরক্ষা প্রধান $1.9 বিলিয়ন আপীল শুরু হওয়ায় সহায়তা অ্যাক্সেসের জন্য চাপ দিচ্ছেন৷",
       "summary": "The UN’s top peacekeeping official has urged South Sudan’s leaders to let humanitarian aid reach people safely and unimpeded, as the UN and partners launched a $1.9 billion appeal for 2027 and new figures showed a sharp rise in violence against civilians.",
       "source": "UN News",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169023",
@@ -801,32 +827,6 @@
       "summary": "The two leaders are scheduled to meet at Trump&#039;s Mar-a-Lago Club in Florida on Friday.",
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/world/south-korean-president-seek-progress-nuclear-submarines-wartime-control-trump-eyes-investment",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-13c241de969a6d5e",
-      "category": "intl",
-      "date": "2026-12-17",
-      "title": "Soft-shell crab farming offers new hope for coastal livelihoods in Maheshkhali",
-      "title_bn": "কোমল কাঁকড়া চাষ মহেশখালীতে উপকূলীয় জীবিকার জন্য নতুন আশার সঞ্চার করেছে",
-      "summary": "Soft-shell crab farming is creating new income opportunities for coastal families in Maheshkhali Island, diversifying livelihoods and boosting export potential. But its long-term growth will depend on better training and technical support",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/features/panorama/soft-shell-crab-farming-offers-new-hope-coastal-livelihoods-maheshkhali-1635641",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-844b7b7ac1616776",
-      "category": "bd",
-      "date": "2026-12-17",
-      "title": "What the India-EU trade deal means for Bangladesh",
-      "title_bn": "ইইউ এবং ভারত মুক্ত বাণিজ্য চুক্তি স্বাক্ষর করেছে",
-      "summary": "The pact brings together India and the European Union&#039;s 27 member states, representing nearly two billion people and approximately 25% of global gross domestic product, with a combined market worth more than $25 trillion.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/worldbiz/europe/eu-and-india-sign-free-trade-agreement-1635566",
       "language": "en",
       "verified": false,
       "recordType": "publisher-headline"
