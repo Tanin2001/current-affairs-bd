@@ -1,30 +1,30 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T12:43:03Z",
+  "updatedAt": "2026-12-19T12:59:42Z",
   "note": "Historical archives use up to 30 linked newspaper clippings per month from the Bangladesh Parliament Library e-Clipping service for 2025 and 2026; these are selected linked headlines, not full-text newspaper reproductions. Curated exam-focused Current Affairs are maintained separately in data/current_affairs.json, with Bangladesh and International categories and related MCQs in Quiz Center. The live RSS/Teletalk collector runs on an approximate 15-minute GitHub Actions schedule.",
   "editions": [
     {
       "date": "2026-12-19",
       "source": "live-feed",
-      "updatedAt": "2026-12-19T12:42:35Z",
+      "updatedAt": "2026-12-19T12:59:15Z",
       "title_en": "Daily Current Affairs — 2026-12-19",
       "title_bn": "দৈনিক কারেন্ট অ্যাফেয়ার্স — 2026-12-19",
       "top": [
         {
-          "en": "Original Bangla headline: প্রকাশিত হলো অনন্য কাওছারের ‘নিষিদ্ধ রেলিংয়ে সন্ন্যাস’",
-          "bn": "প্রকাশিত হলো অনন্য কাওছারের ‘নিষিদ্ধ রেলিংয়ে সন্ন্যাস’"
+          "en": "Original Bangla headline: চুমুকাণ্ডে বিপাকে ক্যামব্রিজ বিশ্ববিদ্যালয়ের চ্যান্সেলর",
+          "bn": "চুমুকাণ্ডে বিপাকে ক্যামব্রিজ বিশ্ববিদ্যালয়ের চ্যান্সেলর"
         },
         {
-          "en": "Original Bangla headline: কাজ করার সময় এখনই, এখন না হলে আর কখনই নয়: প্রধান বিচারপতি",
-          "bn": "কাজ করার সময় এখনই, এখন না হলে আর কখনই নয়: প্রধান বিচারপতি"
+          "en": "Original Bangla headline: দুইবার এগিয়ে গিয়েও মোহামেডানের বিপক্ষে ড্র আবাহনীর",
+          "bn": "দুইবার এগিয়ে গিয়েও মোহামেডানের বিপক্ষে ড্র আবাহনীর"
         },
         {
-          "en": "Original Bangla headline: সোনারগাঁয়ে গরু ব্যবসায়ীর ওপর হামলা, ৫ লাখ টাকা ছিনতাইয়ের অভিযোগ",
-          "bn": "সোনারগাঁয়ে গরু ব্যবসায়ীর ওপর হামলা, ৫ লাখ টাকা ছিনতাইয়ের অভিযোগ"
+          "en": "Original Bangla headline: শেরপুর সীমান্তে ভারতে অনুপ্রবেশের সময় নারীসহ আটক ৩",
+          "bn": "শেরপুর সীমান্তে ভারতে অনুপ্রবেশের সময় নারীসহ আটক ৩"
         },
         {
-          "en": "Original Bangla headline: সন্ধ্যায় সারা দিনের খবর",
-          "bn": "সন্ধ্যায় সারা দিনের খবর"
+          "en": "Original Bangla headline: স্বামী রাফসানের ফিটনেসে মুগ্ধ জেফার, ভালোবাসা জানিয়ে যা লিখলেন",
+          "bn": "স্বামী রাফসানের ফিটনেসে মুগ্ধ জেফার, ভালোবাসা জানিয়ে যা লিখলেন"
         }
       ],
       "sections": [
@@ -1021,6 +1021,18 @@
               "feed": "rss",
               "language": "bn",
               "publishedAt": "2026-12-19T12:18:06Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/international/news/1191813",
+              "en": "Original Bangla headline: চুমুকাণ্ডে বিপাকে ক্যামব্রিজ বিশ্ববিদ্যালয়ের চ্যান্সেলর",
+              "bn": "চুমুকাণ্ডে বিপাকে ক্যামব্রিজ বিশ্ববিদ্যালয়ের চ্যান্সেলর",
+              "d_en": "Original Bengali-source description: গুরুতর অসদাচরণের অভিযোগ ওঠার পর ক্যামব্রিজ বিশ্ববিদ্যালয়ের চ্যান্সেলর ক্রিস স্মিথ সাময়িকভাবে তার কিছু আনুষ্ঠানিক দায়িত্ব থেকে সরে দাঁড়িয়েছেন...",
+              "d_bn": "গুরুতর অসদাচরণের অভিযোগ ওঠার পর ক্যামব্রিজ বিশ্ববিদ্যালয়ের চ্যান্সেলর ক্রিস স্মিথ সাময়িকভাবে তার কিছু আনুষ্ঠানিক দায়িত্ব থেকে সরে দাঁড়িয়েছেন...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T12:54:04Z",
               "date": "2026-12-19"
             }
           ]
@@ -4545,6 +4557,102 @@
               "language": "bn",
               "publishedAt": "2026-12-19T12:02:50Z",
               "date": "2026-12-19"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191811",
+              "en": "Original Bangla headline: শেরপুর সীমান্তে ভারতে অনুপ্রবেশের সময় নারীসহ আটক ৩",
+              "bn": "শেরপুর সীমান্তে ভারতে অনুপ্রবেশের সময় নারীসহ আটক ৩",
+              "d_en": "Original Bengali-source description: আটক ব্যক্তিরা বৈধ পাসপোর্ট ছাড়াই ভারতে অনুপ্রবেশের চেষ্টা করছিলেন...",
+              "d_bn": "আটক ব্যক্তিরা বৈধ পাসপোর্ট ছাড়াই ভারতে অনুপ্রবেশের চেষ্টা করছিলেন...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T12:50:08Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/entertainment/news/1191810",
+              "en": "Original Bangla headline: স্বামী রাফসানের ফিটনেসে মুগ্ধ জেফার, ভালোবাসা জানিয়ে যা লিখলেন",
+              "bn": "স্বামী রাফসানের ফিটনেসে মুগ্ধ জেফার, ভালোবাসা জানিয়ে যা লিখলেন",
+              "d_en": "Original Bengali-source description: স্বামী রাফসান সাবাবের ফিটনেস ও শারীরিক পরিবর্তনে মুগ্ধ সংগীতশিল্পী জেফার রহমান। এক বছরের বেশি সময়ের নিয়মিত শরীরচর্চা ও কঠোর.....",
+              "d_bn": "স্বামী রাফসান সাবাবের ফিটনেস ও শারীরিক পরিবর্তনে মুগ্ধ সংগীতশিল্পী জেফার রহমান। এক বছরের বেশি সময়ের নিয়মিত শরীরচর্চা ও কঠোর.....",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T12:49:42Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191809",
+              "en": "Original Bangla headline: ‘দেশে ফিরতে সীমান্তে সুড়ঙ্গ খুঁজছেন বিতাড়িত ফ্যাসিস্টরা’",
+              "bn": "‘দেশে ফিরতে সীমান্তে সুড়ঙ্গ খুঁজছেন বিতাড়িত ফ্যাসিস্টরা’",
+              "d_en": "Original Bengali-source description: দেশে ফিরতে বিতাড়িত ফ্যাসিস্টরা সীমান্তের ওপারে সুড়ঙ্গ খুঁজছেন বলে মন্তব্য করেছেন জামায়াতে ইসলামীর কেন্দ্রীয় নায়েবে আমির ও সংসদ সদস্য অধ্যাপক মুজিবুর রহমান....",
+              "d_bn": "দেশে ফিরতে বিতাড়িত ফ্যাসিস্টরা সীমান্তের ওপারে সুড়ঙ্গ খুঁজছেন বলে মন্তব্য করেছেন জামায়াতে ইসলামীর কেন্দ্রীয় নায়েবে আমির ও সংসদ সদস্য অধ্যাপক মুজিবুর রহমান....",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T12:49:36Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/district/p8jbvg0ig9",
+              "en": "Original Bangla headline: চৌদ্দগ্রামে রাতে আবার ঢাকা–চট্টগ্রাম মহাসড়ক অবরোধের চেষ্টা, আটক ৬",
+              "bn": "চৌদ্দগ্রামে রাতে আবার ঢাকা–চট্টগ্রাম মহাসড়ক অবরোধের চেষ্টা, আটক ৬",
+              "d_en": "Original Bengali-source description: চৌদ্দগ্রামে রাতে আবার ঢাকা–চট্টগ্রাম মহাসড়ক অবরোধের চেষ্টা, আটক ৬",
+              "d_bn": "চৌদ্দগ্রামে রাতে আবার ঢাকা–চট্টগ্রাম মহাসড়ক অবরোধের চেষ্টা, আটক ৬",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T12:49:26Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/sports/cricket/1191808",
+              "en": "Original Bangla headline: তিন ম্যাচে দ্বিতীয় সেঞ্চুরি মেন্ডিসের, সিরিজ জিততে ভারতের দরকার ৩১২",
+              "bn": "তিন ম্যাচে দ্বিতীয় সেঞ্চুরি মেন্ডিসের, সিরিজ জিততে ভারতের দরকার ৩১২",
+              "d_en": "Original Bengali-source description: ভারতের বিপক্ষে তিন ম্যাচের ওয়ানডে সিরিজে দ্বিতীয় সেঞ্চুরি হাঁকালেন কুশল মেন্ডিস। তার সেঞ্চুরিতে ভর করে সিরিজ নির্ধারণী ম্যাচে ৫ উইকেটে ৩১১ রান তুলেছে শ্রীলঙ্কা। অর্থাৎ জিততে হলে ভারতের করতে হবে ৩১২...",
+              "d_bn": "ভারতের বিপক্ষে তিন ম্যাচের ওয়ানডে সিরিজে দ্বিতীয় সেঞ্চুরি হাঁকালেন কুশল মেন্ডিস। তার সেঞ্চুরিতে ভর করে সিরিজ নির্ধারণী ম্যাচে ৫ উইকেটে ৩১১ রান তুলেছে শ্রীলঙ্কা। অর্থাৎ জিততে হলে ভারতের করতে হবে ৩১২...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T12:48:29Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/politics/9b9ry3w6be",
+              "en": "Original Bangla headline: বাংলাদেশের মানচিত্রের দিকে লাল চোখে তাকালে চোখ উপড়ে ফেলতে হবে: জামায়াত আমির",
+              "bn": "বাংলাদেশের মানচিত্রের দিকে লাল চোখে তাকালে চোখ উপড়ে ফেলতে হবে: জামায়াত আমির",
+              "d_en": "Original Bengali-source description: বাংলাদেশের মানচিত্রের দিকে লাল চোখে তাকালে চোখ উপড়ে ফেলতে হবে: জামায়াত আমির",
+              "d_bn": "বাংলাদেশের মানচিত্রের দিকে লাল চোখে তাকালে চোখ উপড়ে ফেলতে হবে: জামায়াত আমির",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T12:44:36Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/dytkegiykx",
+              "en": "Original Bangla headline: ‘সেই রাতের দুঃসহ স্মৃতি ভুলে যাওয়ার মতো নয়’",
+              "bn": "‘সেই রাতের দুঃসহ স্মৃতি ভুলে যাওয়ার মতো নয়’",
+              "d_en": "Original Bengali-source description: ‘সেই রাতের দুঃসহ স্মৃতি ভুলে যাওয়ার মতো নয়’",
+              "d_bn": "‘সেই রাতের দুঃসহ স্মৃতি ভুলে যাওয়ার মতো নয়’",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T12:44:32Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/onnoalo/poem/71yp5xy73c",
+              "en": "Original Bangla headline: সাক্ষাৎ: সহযোদ্ধার সঙ্গে",
+              "bn": "সাক্ষাৎ: সহযোদ্ধার সঙ্গে",
+              "d_en": "Original Bengali-source description: সাক্ষাৎ: সহযোদ্ধার সঙ্গে",
+              "d_bn": "সাক্ষাৎ: সহযোদ্ধার সঙ্গে",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T12:40:37Z",
+              "date": "2026-12-19"
             }
           ]
         },
@@ -4743,6 +4851,18 @@
               "feed": "rss",
               "language": "bn",
               "publishedAt": "2026-12-19T12:08:21Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/sports/football/1191812",
+              "en": "Original Bangla headline: দুইবার এগিয়ে গিয়েও মোহামেডানের বিপক্ষে ড্র আবাহনীর",
+              "bn": "দুইবার এগিয়ে গিয়েও মোহামেডানের বিপক্ষে ড্র আবাহনীর",
+              "d_en": "Original Bengali-source description: চিরপ্রতিদ্বন্দ্বী মোহামেডানের বিপক্ষে দুইবার লিড নিয়েও জয় তুলে নিতে পারেনি আবাহনী। বাংলাদেশ ফুটবল লিগের (বিএফএল) বহুল প্রতীক্ষিত লড়াইয়ে শেষ পর্যন্ত ২-২ গোলে ড্র করেছে দুই দল...",
+              "d_bn": "চিরপ্রতিদ্বন্দ্বী মোহামেডানের বিপক্ষে দুইবার লিড নিয়েও জয় তুলে নিতে পারেনি আবাহনী। বাংলাদেশ ফুটবল লিগের (বিএফএল) বহুল প্রতীক্ষিত লড়াইয়ে শেষ পর্যন্ত ২-২ গোলে ড্র করেছে দুই দল...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T12:51:12Z",
               "date": "2026-12-19"
             }
           ]
@@ -52480,7 +52600,7 @@
     {
       "date": "2026-12",
       "source": "researched-archive",
-      "updatedAt": "2026-12-19T12:42:35Z",
+      "updatedAt": "2026-12-19T12:59:15Z",
       "title_en": "December 2026 — Monthly Affairs",
       "title_bn": "মাসিক কারেন্ট অ্যাফেয়ার্স — ডিসেম্বর ২০২৬",
       "top": [
@@ -73682,6 +73802,102 @@
               "language": "bn",
               "publishedAt": "2026-12-19T12:02:50Z",
               "date": "2026-12-19"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191811",
+              "en": "Original Bangla headline: শেরপুর সীমান্তে ভারতে অনুপ্রবেশের সময় নারীসহ আটক ৩",
+              "bn": "শেরপুর সীমান্তে ভারতে অনুপ্রবেশের সময় নারীসহ আটক ৩",
+              "d_en": "Original Bengali-source description: আটক ব্যক্তিরা বৈধ পাসপোর্ট ছাড়াই ভারতে অনুপ্রবেশের চেষ্টা করছিলেন...",
+              "d_bn": "আটক ব্যক্তিরা বৈধ পাসপোর্ট ছাড়াই ভারতে অনুপ্রবেশের চেষ্টা করছিলেন...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T12:50:08Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/entertainment/news/1191810",
+              "en": "Original Bangla headline: স্বামী রাফসানের ফিটনেসে মুগ্ধ জেফার, ভালোবাসা জানিয়ে যা লিখলেন",
+              "bn": "স্বামী রাফসানের ফিটনেসে মুগ্ধ জেফার, ভালোবাসা জানিয়ে যা লিখলেন",
+              "d_en": "Original Bengali-source description: স্বামী রাফসান সাবাবের ফিটনেস ও শারীরিক পরিবর্তনে মুগ্ধ সংগীতশিল্পী জেফার রহমান। এক বছরের বেশি সময়ের নিয়মিত শরীরচর্চা ও কঠোর.....",
+              "d_bn": "স্বামী রাফসান সাবাবের ফিটনেস ও শারীরিক পরিবর্তনে মুগ্ধ সংগীতশিল্পী জেফার রহমান। এক বছরের বেশি সময়ের নিয়মিত শরীরচর্চা ও কঠোর.....",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T12:49:42Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191809",
+              "en": "Original Bangla headline: ‘দেশে ফিরতে সীমান্তে সুড়ঙ্গ খুঁজছেন বিতাড়িত ফ্যাসিস্টরা’",
+              "bn": "‘দেশে ফিরতে সীমান্তে সুড়ঙ্গ খুঁজছেন বিতাড়িত ফ্যাসিস্টরা’",
+              "d_en": "Original Bengali-source description: দেশে ফিরতে বিতাড়িত ফ্যাসিস্টরা সীমান্তের ওপারে সুড়ঙ্গ খুঁজছেন বলে মন্তব্য করেছেন জামায়াতে ইসলামীর কেন্দ্রীয় নায়েবে আমির ও সংসদ সদস্য অধ্যাপক মুজিবুর রহমান....",
+              "d_bn": "দেশে ফিরতে বিতাড়িত ফ্যাসিস্টরা সীমান্তের ওপারে সুড়ঙ্গ খুঁজছেন বলে মন্তব্য করেছেন জামায়াতে ইসলামীর কেন্দ্রীয় নায়েবে আমির ও সংসদ সদস্য অধ্যাপক মুজিবুর রহমান....",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T12:49:36Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/district/p8jbvg0ig9",
+              "en": "Original Bangla headline: চৌদ্দগ্রামে রাতে আবার ঢাকা–চট্টগ্রাম মহাসড়ক অবরোধের চেষ্টা, আটক ৬",
+              "bn": "চৌদ্দগ্রামে রাতে আবার ঢাকা–চট্টগ্রাম মহাসড়ক অবরোধের চেষ্টা, আটক ৬",
+              "d_en": "Original Bengali-source description: চৌদ্দগ্রামে রাতে আবার ঢাকা–চট্টগ্রাম মহাসড়ক অবরোধের চেষ্টা, আটক ৬",
+              "d_bn": "চৌদ্দগ্রামে রাতে আবার ঢাকা–চট্টগ্রাম মহাসড়ক অবরোধের চেষ্টা, আটক ৬",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T12:49:26Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/sports/cricket/1191808",
+              "en": "Original Bangla headline: তিন ম্যাচে দ্বিতীয় সেঞ্চুরি মেন্ডিসের, সিরিজ জিততে ভারতের দরকার ৩১২",
+              "bn": "তিন ম্যাচে দ্বিতীয় সেঞ্চুরি মেন্ডিসের, সিরিজ জিততে ভারতের দরকার ৩১২",
+              "d_en": "Original Bengali-source description: ভারতের বিপক্ষে তিন ম্যাচের ওয়ানডে সিরিজে দ্বিতীয় সেঞ্চুরি হাঁকালেন কুশল মেন্ডিস। তার সেঞ্চুরিতে ভর করে সিরিজ নির্ধারণী ম্যাচে ৫ উইকেটে ৩১১ রান তুলেছে শ্রীলঙ্কা। অর্থাৎ জিততে হলে ভারতের করতে হবে ৩১২...",
+              "d_bn": "ভারতের বিপক্ষে তিন ম্যাচের ওয়ানডে সিরিজে দ্বিতীয় সেঞ্চুরি হাঁকালেন কুশল মেন্ডিস। তার সেঞ্চুরিতে ভর করে সিরিজ নির্ধারণী ম্যাচে ৫ উইকেটে ৩১১ রান তুলেছে শ্রীলঙ্কা। অর্থাৎ জিততে হলে ভারতের করতে হবে ৩১২...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T12:48:29Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/politics/9b9ry3w6be",
+              "en": "Original Bangla headline: বাংলাদেশের মানচিত্রের দিকে লাল চোখে তাকালে চোখ উপড়ে ফেলতে হবে: জামায়াত আমির",
+              "bn": "বাংলাদেশের মানচিত্রের দিকে লাল চোখে তাকালে চোখ উপড়ে ফেলতে হবে: জামায়াত আমির",
+              "d_en": "Original Bengali-source description: বাংলাদেশের মানচিত্রের দিকে লাল চোখে তাকালে চোখ উপড়ে ফেলতে হবে: জামায়াত আমির",
+              "d_bn": "বাংলাদেশের মানচিত্রের দিকে লাল চোখে তাকালে চোখ উপড়ে ফেলতে হবে: জামায়াত আমির",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T12:44:36Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/dytkegiykx",
+              "en": "Original Bangla headline: ‘সেই রাতের দুঃসহ স্মৃতি ভুলে যাওয়ার মতো নয়’",
+              "bn": "‘সেই রাতের দুঃসহ স্মৃতি ভুলে যাওয়ার মতো নয়’",
+              "d_en": "Original Bengali-source description: ‘সেই রাতের দুঃসহ স্মৃতি ভুলে যাওয়ার মতো নয়’",
+              "d_bn": "‘সেই রাতের দুঃসহ স্মৃতি ভুলে যাওয়ার মতো নয়’",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T12:44:32Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/onnoalo/poem/71yp5xy73c",
+              "en": "Original Bangla headline: সাক্ষাৎ: সহযোদ্ধার সঙ্গে",
+              "bn": "সাক্ষাৎ: সহযোদ্ধার সঙ্গে",
+              "d_en": "Original Bengali-source description: সাক্ষাৎ: সহযোদ্ধার সঙ্গে",
+              "d_bn": "সাক্ষাৎ: সহযোদ্ধার সঙ্গে",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T12:40:37Z",
+              "date": "2026-12-19"
             }
           ]
         },
@@ -75952,6 +76168,18 @@
               "feed": "rss",
               "language": "bn",
               "publishedAt": "2026-12-19T12:08:21Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/sports/football/1191812",
+              "en": "Original Bangla headline: দুইবার এগিয়ে গিয়েও মোহামেডানের বিপক্ষে ড্র আবাহনীর",
+              "bn": "দুইবার এগিয়ে গিয়েও মোহামেডানের বিপক্ষে ড্র আবাহনীর",
+              "d_en": "Original Bengali-source description: চিরপ্রতিদ্বন্দ্বী মোহামেডানের বিপক্ষে দুইবার লিড নিয়েও জয় তুলে নিতে পারেনি আবাহনী। বাংলাদেশ ফুটবল লিগের (বিএফএল) বহুল প্রতীক্ষিত লড়াইয়ে শেষ পর্যন্ত ২-২ গোলে ড্র করেছে দুই দল...",
+              "d_bn": "চিরপ্রতিদ্বন্দ্বী মোহামেডানের বিপক্ষে দুইবার লিড নিয়েও জয় তুলে নিতে পারেনি আবাহনী। বাংলাদেশ ফুটবল লিগের (বিএফএল) বহুল প্রতীক্ষিত লড়াইয়ে শেষ পর্যন্ত ২-২ গোলে ড্র করেছে দুই দল...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T12:51:12Z",
               "date": "2026-12-19"
             }
           ]
@@ -83948,6 +84176,18 @@
               "feed": "rss",
               "language": "bn",
               "publishedAt": "2026-12-19T12:18:06Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/international/news/1191813",
+              "en": "Original Bangla headline: চুমুকাণ্ডে বিপাকে ক্যামব্রিজ বিশ্ববিদ্যালয়ের চ্যান্সেলর",
+              "bn": "চুমুকাণ্ডে বিপাকে ক্যামব্রিজ বিশ্ববিদ্যালয়ের চ্যান্সেলর",
+              "d_en": "Original Bengali-source description: গুরুতর অসদাচরণের অভিযোগ ওঠার পর ক্যামব্রিজ বিশ্ববিদ্যালয়ের চ্যান্সেলর ক্রিস স্মিথ সাময়িকভাবে তার কিছু আনুষ্ঠানিক দায়িত্ব থেকে সরে দাঁড়িয়েছেন...",
+              "d_bn": "গুরুতর অসদাচরণের অভিযোগ ওঠার পর ক্যামব্রিজ বিশ্ববিদ্যালয়ের চ্যান্সেলর ক্রিস স্মিথ সাময়িকভাবে তার কিছু আনুষ্ঠানিক দায়িত্ব থেকে সরে দাঁড়িয়েছেন...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T12:54:04Z",
               "date": "2026-12-19"
             }
           ]
@@ -97018,7 +97258,7 @@
     {
       "date": "2026",
       "source": "researched-archive",
-      "updatedAt": "2026-12-19T12:42:35Z",
+      "updatedAt": "2026-12-19T12:59:15Z",
       "title_en": "Yearly Current Affairs — 2026",
       "title_bn": "বার্ষিক কারেন্ট অ্যাফেয়ার্স — ২০২৬",
       "top": [
@@ -118668,6 +118908,102 @@
               "language": "bn",
               "publishedAt": "2026-12-19T12:02:50Z",
               "date": "2026-12-19"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191811",
+              "en": "Original Bangla headline: শেরপুর সীমান্তে ভারতে অনুপ্রবেশের সময় নারীসহ আটক ৩",
+              "bn": "শেরপুর সীমান্তে ভারতে অনুপ্রবেশের সময় নারীসহ আটক ৩",
+              "d_en": "Original Bengali-source description: আটক ব্যক্তিরা বৈধ পাসপোর্ট ছাড়াই ভারতে অনুপ্রবেশের চেষ্টা করছিলেন...",
+              "d_bn": "আটক ব্যক্তিরা বৈধ পাসপোর্ট ছাড়াই ভারতে অনুপ্রবেশের চেষ্টা করছিলেন...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T12:50:08Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/entertainment/news/1191810",
+              "en": "Original Bangla headline: স্বামী রাফসানের ফিটনেসে মুগ্ধ জেফার, ভালোবাসা জানিয়ে যা লিখলেন",
+              "bn": "স্বামী রাফসানের ফিটনেসে মুগ্ধ জেফার, ভালোবাসা জানিয়ে যা লিখলেন",
+              "d_en": "Original Bengali-source description: স্বামী রাফসান সাবাবের ফিটনেস ও শারীরিক পরিবর্তনে মুগ্ধ সংগীতশিল্পী জেফার রহমান। এক বছরের বেশি সময়ের নিয়মিত শরীরচর্চা ও কঠোর.....",
+              "d_bn": "স্বামী রাফসান সাবাবের ফিটনেস ও শারীরিক পরিবর্তনে মুগ্ধ সংগীতশিল্পী জেফার রহমান। এক বছরের বেশি সময়ের নিয়মিত শরীরচর্চা ও কঠোর.....",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T12:49:42Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191809",
+              "en": "Original Bangla headline: ‘দেশে ফিরতে সীমান্তে সুড়ঙ্গ খুঁজছেন বিতাড়িত ফ্যাসিস্টরা’",
+              "bn": "‘দেশে ফিরতে সীমান্তে সুড়ঙ্গ খুঁজছেন বিতাড়িত ফ্যাসিস্টরা’",
+              "d_en": "Original Bengali-source description: দেশে ফিরতে বিতাড়িত ফ্যাসিস্টরা সীমান্তের ওপারে সুড়ঙ্গ খুঁজছেন বলে মন্তব্য করেছেন জামায়াতে ইসলামীর কেন্দ্রীয় নায়েবে আমির ও সংসদ সদস্য অধ্যাপক মুজিবুর রহমান....",
+              "d_bn": "দেশে ফিরতে বিতাড়িত ফ্যাসিস্টরা সীমান্তের ওপারে সুড়ঙ্গ খুঁজছেন বলে মন্তব্য করেছেন জামায়াতে ইসলামীর কেন্দ্রীয় নায়েবে আমির ও সংসদ সদস্য অধ্যাপক মুজিবুর রহমান....",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T12:49:36Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/district/p8jbvg0ig9",
+              "en": "Original Bangla headline: চৌদ্দগ্রামে রাতে আবার ঢাকা–চট্টগ্রাম মহাসড়ক অবরোধের চেষ্টা, আটক ৬",
+              "bn": "চৌদ্দগ্রামে রাতে আবার ঢাকা–চট্টগ্রাম মহাসড়ক অবরোধের চেষ্টা, আটক ৬",
+              "d_en": "Original Bengali-source description: চৌদ্দগ্রামে রাতে আবার ঢাকা–চট্টগ্রাম মহাসড়ক অবরোধের চেষ্টা, আটক ৬",
+              "d_bn": "চৌদ্দগ্রামে রাতে আবার ঢাকা–চট্টগ্রাম মহাসড়ক অবরোধের চেষ্টা, আটক ৬",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T12:49:26Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/sports/cricket/1191808",
+              "en": "Original Bangla headline: তিন ম্যাচে দ্বিতীয় সেঞ্চুরি মেন্ডিসের, সিরিজ জিততে ভারতের দরকার ৩১২",
+              "bn": "তিন ম্যাচে দ্বিতীয় সেঞ্চুরি মেন্ডিসের, সিরিজ জিততে ভারতের দরকার ৩১২",
+              "d_en": "Original Bengali-source description: ভারতের বিপক্ষে তিন ম্যাচের ওয়ানডে সিরিজে দ্বিতীয় সেঞ্চুরি হাঁকালেন কুশল মেন্ডিস। তার সেঞ্চুরিতে ভর করে সিরিজ নির্ধারণী ম্যাচে ৫ উইকেটে ৩১১ রান তুলেছে শ্রীলঙ্কা। অর্থাৎ জিততে হলে ভারতের করতে হবে ৩১২...",
+              "d_bn": "ভারতের বিপক্ষে তিন ম্যাচের ওয়ানডে সিরিজে দ্বিতীয় সেঞ্চুরি হাঁকালেন কুশল মেন্ডিস। তার সেঞ্চুরিতে ভর করে সিরিজ নির্ধারণী ম্যাচে ৫ উইকেটে ৩১১ রান তুলেছে শ্রীলঙ্কা। অর্থাৎ জিততে হলে ভারতের করতে হবে ৩১২...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T12:48:29Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/politics/9b9ry3w6be",
+              "en": "Original Bangla headline: বাংলাদেশের মানচিত্রের দিকে লাল চোখে তাকালে চোখ উপড়ে ফেলতে হবে: জামায়াত আমির",
+              "bn": "বাংলাদেশের মানচিত্রের দিকে লাল চোখে তাকালে চোখ উপড়ে ফেলতে হবে: জামায়াত আমির",
+              "d_en": "Original Bengali-source description: বাংলাদেশের মানচিত্রের দিকে লাল চোখে তাকালে চোখ উপড়ে ফেলতে হবে: জামায়াত আমির",
+              "d_bn": "বাংলাদেশের মানচিত্রের দিকে লাল চোখে তাকালে চোখ উপড়ে ফেলতে হবে: জামায়াত আমির",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T12:44:36Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/dytkegiykx",
+              "en": "Original Bangla headline: ‘সেই রাতের দুঃসহ স্মৃতি ভুলে যাওয়ার মতো নয়’",
+              "bn": "‘সেই রাতের দুঃসহ স্মৃতি ভুলে যাওয়ার মতো নয়’",
+              "d_en": "Original Bengali-source description: ‘সেই রাতের দুঃসহ স্মৃতি ভুলে যাওয়ার মতো নয়’",
+              "d_bn": "‘সেই রাতের দুঃসহ স্মৃতি ভুলে যাওয়ার মতো নয়’",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T12:44:32Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/onnoalo/poem/71yp5xy73c",
+              "en": "Original Bangla headline: সাক্ষাৎ: সহযোদ্ধার সঙ্গে",
+              "bn": "সাক্ষাৎ: সহযোদ্ধার সঙ্গে",
+              "d_en": "Original Bengali-source description: সাক্ষাৎ: সহযোদ্ধার সঙ্গে",
+              "d_bn": "সাক্ষাৎ: সহযোদ্ধার সঙ্গে",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T12:40:37Z",
+              "date": "2026-12-19"
             }
           ]
         },
@@ -120962,6 +121298,18 @@
               "feed": "rss",
               "language": "bn",
               "publishedAt": "2026-12-19T12:08:21Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/sports/football/1191812",
+              "en": "Original Bangla headline: দুইবার এগিয়ে গিয়েও মোহামেডানের বিপক্ষে ড্র আবাহনীর",
+              "bn": "দুইবার এগিয়ে গিয়েও মোহামেডানের বিপক্ষে ড্র আবাহনীর",
+              "d_en": "Original Bengali-source description: চিরপ্রতিদ্বন্দ্বী মোহামেডানের বিপক্ষে দুইবার লিড নিয়েও জয় তুলে নিতে পারেনি আবাহনী। বাংলাদেশ ফুটবল লিগের (বিএফএল) বহুল প্রতীক্ষিত লড়াইয়ে শেষ পর্যন্ত ২-২ গোলে ড্র করেছে দুই দল...",
+              "d_bn": "চিরপ্রতিদ্বন্দ্বী মোহামেডানের বিপক্ষে দুইবার লিড নিয়েও জয় তুলে নিতে পারেনি আবাহনী। বাংলাদেশ ফুটবল লিগের (বিএফএল) বহুল প্রতীক্ষিত লড়াইয়ে শেষ পর্যন্ত ২-২ গোলে ড্র করেছে দুই দল...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T12:51:12Z",
               "date": "2026-12-19"
             }
           ]
@@ -129510,6 +129858,18 @@
               "feed": "rss",
               "language": "bn",
               "publishedAt": "2026-12-19T12:18:06Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/international/news/1191813",
+              "en": "Original Bangla headline: চুমুকাণ্ডে বিপাকে ক্যামব্রিজ বিশ্ববিদ্যালয়ের চ্যান্সেলর",
+              "bn": "চুমুকাণ্ডে বিপাকে ক্যামব্রিজ বিশ্ববিদ্যালয়ের চ্যান্সেলর",
+              "d_en": "Original Bengali-source description: গুরুতর অসদাচরণের অভিযোগ ওঠার পর ক্যামব্রিজ বিশ্ববিদ্যালয়ের চ্যান্সেলর ক্রিস স্মিথ সাময়িকভাবে তার কিছু আনুষ্ঠানিক দায়িত্ব থেকে সরে দাঁড়িয়েছেন...",
+              "d_bn": "গুরুতর অসদাচরণের অভিযোগ ওঠার পর ক্যামব্রিজ বিশ্ববিদ্যালয়ের চ্যান্সেলর ক্রিস স্মিথ সাময়িকভাবে তার কিছু আনুষ্ঠানিক দায়িত্ব থেকে সরে দাঁড়িয়েছেন...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T12:54:04Z",
               "date": "2026-12-19"
             }
           ]
@@ -142755,7 +143115,7 @@
   "digest": [
     {
       "date": "2026-12-19",
-      "updatedAt": "2026-12-19T12:42:35Z",
+      "updatedAt": "2026-12-19T12:59:15Z",
       "topics": [
         {
           "cat": "intl",
@@ -147496,6 +147856,116 @@
           "url": "https://www.bigganchinta.com/physics/8wse19kpma",
           "date": "2026-12-19",
           "publishedAt": "2026-12-19T12:02:50Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "intl",
+          "title_en": "Original Bangla headline: চুমুকাণ্ডে বিপাকে ক্যামব্রিজ বিশ্ববিদ্যালয়ের চ্যান্সেলর",
+          "title_bn": "চুমুকাণ্ডে বিপাকে ক্যামব্রিজ বিশ্ববিদ্যালয়ের চ্যান্সেলর",
+          "sum_bn": "গুরুতর অসদাচরণের অভিযোগ ওঠার পর ক্যামব্রিজ বিশ্ববিদ্যালয়ের চ্যান্সেলর ক্রিস স্মিথ সাময়িকভাবে তার কিছু আনুষ্ঠানিক দায়িত্ব থেকে সরে দাঁড়িয়েছেন...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/international/news/1191813",
+          "date": "2026-12-19",
+          "publishedAt": "2026-12-19T12:54:04Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "sport",
+          "title_en": "Original Bangla headline: দুইবার এগিয়ে গিয়েও মোহামেডানের বিপক্ষে ড্র আবাহনীর",
+          "title_bn": "দুইবার এগিয়ে গিয়েও মোহামেডানের বিপক্ষে ড্র আবাহনীর",
+          "sum_bn": "চিরপ্রতিদ্বন্দ্বী মোহামেডানের বিপক্ষে দুইবার লিড নিয়েও জয় তুলে নিতে পারেনি আবাহনী। বাংলাদেশ ফুটবল লিগের (বিএফএল) বহুল প্রতীক্ষিত লড়াইয়ে শেষ পর্যন্ত ২-২ গোলে ড্র করেছে দুই দল...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/sports/football/1191812",
+          "date": "2026-12-19",
+          "publishedAt": "2026-12-19T12:51:12Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: শেরপুর সীমান্তে ভারতে অনুপ্রবেশের সময় নারীসহ আটক ৩",
+          "title_bn": "শেরপুর সীমান্তে ভারতে অনুপ্রবেশের সময় নারীসহ আটক ৩",
+          "sum_bn": "আটক ব্যক্তিরা বৈধ পাসপোর্ট ছাড়াই ভারতে অনুপ্রবেশের চেষ্টা করছিলেন...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1191811",
+          "date": "2026-12-19",
+          "publishedAt": "2026-12-19T12:50:08Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: স্বামী রাফসানের ফিটনেসে মুগ্ধ জেফার, ভালোবাসা জানিয়ে যা লিখলেন",
+          "title_bn": "স্বামী রাফসানের ফিটনেসে মুগ্ধ জেফার, ভালোবাসা জানিয়ে যা লিখলেন",
+          "sum_bn": "স্বামী রাফসান সাবাবের ফিটনেস ও শারীরিক পরিবর্তনে মুগ্ধ সংগীতশিল্পী জেফার রহমান। এক বছরের বেশি সময়ের নিয়মিত শরীরচর্চা ও কঠোর.....",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/entertainment/news/1191810",
+          "date": "2026-12-19",
+          "publishedAt": "2026-12-19T12:49:42Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: ‘দেশে ফিরতে সীমান্তে সুড়ঙ্গ খুঁজছেন বিতাড়িত ফ্যাসিস্টরা’",
+          "title_bn": "‘দেশে ফিরতে সীমান্তে সুড়ঙ্গ খুঁজছেন বিতাড়িত ফ্যাসিস্টরা’",
+          "sum_bn": "দেশে ফিরতে বিতাড়িত ফ্যাসিস্টরা সীমান্তের ওপারে সুড়ঙ্গ খুঁজছেন বলে মন্তব্য করেছেন জামায়াতে ইসলামীর কেন্দ্রীয় নায়েবে আমির ও সংসদ সদস্য অধ্যাপক মুজিবুর রহমান....",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1191809",
+          "date": "2026-12-19",
+          "publishedAt": "2026-12-19T12:49:36Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: চৌদ্দগ্রামে রাতে আবার ঢাকা–চট্টগ্রাম মহাসড়ক অবরোধের চেষ্টা, আটক ৬",
+          "title_bn": "চৌদ্দগ্রামে রাতে আবার ঢাকা–চট্টগ্রাম মহাসড়ক অবরোধের চেষ্টা, আটক ৬",
+          "sum_bn": "চৌদ্দগ্রামে রাতে আবার ঢাকা–চট্টগ্রাম মহাসড়ক অবরোধের চেষ্টা, আটক ৬",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/bangladesh/district/p8jbvg0ig9",
+          "date": "2026-12-19",
+          "publishedAt": "2026-12-19T12:49:26Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: তিন ম্যাচে দ্বিতীয় সেঞ্চুরি মেন্ডিসের, সিরিজ জিততে ভারতের দরকার ৩১২",
+          "title_bn": "তিন ম্যাচে দ্বিতীয় সেঞ্চুরি মেন্ডিসের, সিরিজ জিততে ভারতের দরকার ৩১২",
+          "sum_bn": "ভারতের বিপক্ষে তিন ম্যাচের ওয়ানডে সিরিজে দ্বিতীয় সেঞ্চুরি হাঁকালেন কুশল মেন্ডিস। তার সেঞ্চুরিতে ভর করে সিরিজ নির্ধারণী ম্যাচে ৫ উইকেটে ৩১১ রান তুলেছে শ্রীলঙ্কা। অর্থাৎ জিততে হলে ভারতের করতে হবে ৩১২...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/sports/cricket/1191808",
+          "date": "2026-12-19",
+          "publishedAt": "2026-12-19T12:48:29Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: বাংলাদেশের মানচিত্রের দিকে লাল চোখে তাকালে চোখ উপড়ে ফেলতে হবে: জামায়াত আমির",
+          "title_bn": "বাংলাদেশের মানচিত্রের দিকে লাল চোখে তাকালে চোখ উপড়ে ফেলতে হবে: জামায়াত আমির",
+          "sum_bn": "বাংলাদেশের মানচিত্রের দিকে লাল চোখে তাকালে চোখ উপড়ে ফেলতে হবে: জামায়াত আমির",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/politics/9b9ry3w6be",
+          "date": "2026-12-19",
+          "publishedAt": "2026-12-19T12:44:36Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: ‘সেই রাতের দুঃসহ স্মৃতি ভুলে যাওয়ার মতো নয়’",
+          "title_bn": "‘সেই রাতের দুঃসহ স্মৃতি ভুলে যাওয়ার মতো নয়’",
+          "sum_bn": "‘সেই রাতের দুঃসহ স্মৃতি ভুলে যাওয়ার মতো নয়’",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/bangladesh/dytkegiykx",
+          "date": "2026-12-19",
+          "publishedAt": "2026-12-19T12:44:32Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: সাক্ষাৎ: সহযোদ্ধার সঙ্গে",
+          "title_bn": "সাক্ষাৎ: সহযোদ্ধার সঙ্গে",
+          "sum_bn": "সাক্ষাৎ: সহযোদ্ধার সঙ্গে",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/onnoalo/poem/71yp5xy73c",
+          "date": "2026-12-19",
+          "publishedAt": "2026-12-19T12:40:37Z",
           "feed": "rss"
         }
       ],
@@ -185260,7 +185730,7 @@
       "items": [],
       "status": "error",
       "activeJobs": 0,
-      "message": "<urlopen error [Errno 101] Network is unreachable>"
+      "message": "Job pages loaded, but no current listings were parseable; keeping the previous set."
     }
   ],
   "archiveMeta": {
@@ -185294,16 +185764,22 @@
     ]
   },
   "collectorStatus": {
-    "checkedAt": "2026-12-19T12:48:57Z",
+    "checkedAt": "2026-12-19T12:59:42Z",
     "intervalMinutes": 15,
     "status": "warning",
     "feeds": [
       {
-        "source": "Bangla News 24",
+        "source": "Bangla Tribune",
         "status": "error",
         "items": 0,
-        "seconds": 6.8,
-        "message": "Request failed after 3 attempts: HTTP Error 404: Not Found"
+        "seconds": 6.1,
+        "message": "Request failed after 3 attempts: HTTP Error 403: Forbidden"
+      },
+      {
+        "source": "Prothom Alo",
+        "status": "ok",
+        "items": 79,
+        "seconds": 0.0
       },
       {
         "source": "bdnews24",
@@ -185315,32 +185791,33 @@
         "source": "The Business Standard",
         "status": "ok",
         "items": 20,
-        "seconds": 1.1
+        "seconds": 0.0
       },
       {
-        "source": "Prothom Alo",
-        "status": "ok",
-        "items": 79,
-        "seconds": 0.1
+        "source": "The Daily Star",
+        "status": "warning",
+        "items": 0,
+        "seconds": 0.1,
+        "message": "Feed responded, but no recent items could be parsed."
       },
       {
-        "source": "Jago News 24",
-        "status": "ok",
-        "items": 80,
-        "seconds": 0.7
-      },
-      {
-        "source": "New Age",
+        "source": "Dhaka Tribune",
         "status": "error",
         "items": 0,
         "seconds": 6.1,
         "message": "Request failed after 3 attempts: HTTP Error 403: Forbidden"
       },
       {
+        "source": "Jago News 24",
+        "status": "ok",
+        "items": 80,
+        "seconds": 1.6
+      },
+      {
         "source": "BBC World",
         "status": "ok",
         "items": 22,
-        "seconds": 0.0
+        "seconds": 0.1
       },
       {
         "source": "UN News",
@@ -185351,12 +185828,12 @@
       }
     ],
     "feedSuccess": 5,
-    "feedTotal": 8,
+    "feedTotal": 9,
     "jobs": {
       "source": "Teletalk official live jobs list",
       "status": "ok",
       "activeJobs": 42,
-      "checkedAt": "2026-12-19T12:48:57Z"
+      "checkedAt": "2026-12-19T12:59:42Z"
     },
     "privateJobs": {
       "status": "error",
@@ -185366,11 +185843,11 @@
       "checkedAt": "2026-12-19"
     },
     "privateJobsChanged": false,
-    "newRssStories": 0,
+    "newRssStories": 10,
     "existingStoriesEnriched": 0,
     "archiveHeadlinesAdded": 0,
     "jobsChanged": false,
-    "result": "checked-no-new-content"
+    "result": "published"
   },
   "privateJobStatus": {
     "status": "error",

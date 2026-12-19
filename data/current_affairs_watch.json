@@ -1,17 +1,22 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-19T18:47:59+06:00",
+  "checkedAt": "2026-12-19T18:59:10+06:00",
   "status": "warning",
-  "feedSuccess": 6,
-  "feedTotal": 8,
-  "newItems": 2,
-  "translatedTitles": 0,
+  "feedSuccess": 7,
+  "feedTotal": 9,
+  "newItems": 3,
+  "translatedTitles": 2,
   "feeds": [
     {
-      "source": "Bangla News 24",
+      "source": "Bangla Tribune",
       "status": "error",
       "items": 0,
-      "message": "Request failed after 2 attempts: HTTP Error 404: Not Found"
+      "message": "Request failed after 2 attempts: HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Prothom Alo",
+      "status": "ok",
+      "items": 3
     },
     {
       "source": "bdnews24",
@@ -24,20 +29,20 @@
       "items": 8
     },
     {
-      "source": "Prothom Alo",
+      "source": "The Daily Star",
       "status": "ok",
-      "items": 4
+      "items": 0
+    },
+    {
+      "source": "Dhaka Tribune",
+      "status": "error",
+      "items": 0,
+      "message": "Request failed after 2 attempts: HTTP Error 403: Forbidden"
     },
     {
       "source": "Jago News 24",
       "status": "ok",
-      "items": 5
-    },
-    {
-      "source": "New Age",
-      "status": "error",
-      "items": 0,
-      "message": "Request failed after 2 attempts: HTTP Error 403: Forbidden"
+      "items": 6
     },
     {
       "source": "BBC World",
@@ -429,6 +434,19 @@
       "recordType": "publisher-headline"
     },
     {
+      "id": "watch-877988555474b0cc",
+      "category": "bd",
+      "date": "2026-12-19",
+      "title": "‘দেশে ফিরতে সীমান্তে সুড়ঙ্গ খুঁজছেন বিতাড়িত ফ্যাসিস্টরা’",
+      "title_bn": "",
+      "summary": "দেশে ফিরতে বিতাড়িত ফ্যাসিস্টরা সীমান্তের ওপারে সুড়ঙ্গ খুঁজছেন বলে মন্তব্য করেছেন জামায়াতে ইসলামীর কেন্দ্রীয় নায়েবে আমির ও সংসদ সদস্য অধ্যাপক মুজিবুর রহমান....",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/country/news/1191809",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
       "id": "watch-cfaa512c93eae6d2",
       "category": "bd",
       "date": "2026-12-19",
@@ -815,19 +833,6 @@
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/worldbiz/usa/defying-trump-republican-congress-quickly-overrides-his-epstein-veto-1636351",
       "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-84d5b1fb0632dc47",
-      "category": "bd",
-      "date": "2026-12-18",
-      "title": "তারেক রহমানের ভারত সফর নিয়ে আবার আলোচনা ও অন্যান্য সংবাদ",
-      "title_bn": "",
-      "summary": "",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/video/bangladesh/my74ngragk",
-      "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
     }
