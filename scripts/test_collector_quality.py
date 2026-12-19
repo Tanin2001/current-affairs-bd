@@ -125,7 +125,10 @@ class CollectorQualityTests(unittest.TestCase):
             }],
             "months": [],
             "years": [],
-            "digest": [{"topics": [{"title_en": "Original Bangla headline: শিরোনাম", "title_bn": "শিরোনাম"}]}],
+            "digest": [{"topics": [
+                {"title_en": "Original Bangla headline: শিরোনাম", "title_bn": "শিরোনাম"},
+                {"title_en": "", "title_bn": "শুধু বাংলা শিরোনাম"},
+            ]}],
         }
         changed = collector.migrate_legacy_language_placeholders(store)
         item = store["editions"][0]["sections"][0]["items"][0]
@@ -136,6 +139,9 @@ class CollectorQualityTests(unittest.TestCase):
         self.assertEqual(item["translationStatus"], "source-language-only")
         self.assertEqual(store["editions"][0]["top"][0]["en"], "")
         self.assertEqual(store["digest"][0]["topics"][0]["title_en"], "শিরোনাম")
+        source_only_topic = store["digest"][0]["topics"][1]
+        self.assertEqual(source_only_topic["sourceLanguage"], "bn")
+        self.assertEqual(source_only_topic["translationStatus"], "source-language-only")
 
     def test_bangla_feed_classifies_international_story_as_international(self):
         self.assertEqual(
