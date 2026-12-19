@@ -21,8 +21,8 @@ This register separates **official recruitment publishers** from **discovery por
 
 | Source | URL | Scope | Collector policy |
 |---|---|---|---|
-| Bdjobs | https://www.bdjobs.com/ | Broad private-sector, NGO, bank, fresher and internship listings | Highest-priority private discovery target. No public official API was identified in this review; do not depend on paid scraping/API services or bypass access controls |
-| DhakaCareers | https://dhakacareers.com/jobs/ | Aggregated private listings | Existing parser is currently unreliable: recent workflow returned no parseable current listings. Keep old data only if it passes expiry rules; do not report source healthy |
+| Bdjobs | https://www.bdjobs.com/ | Broad private-sector, NGO, bank, fresher and internship listings | Manual discovery link only. Its published `robots.txt` disallows general crawlers from the site; do not run an automated collector without explicit permission or an approved API/feed |
+| CV Bazar | https://cvbazar.com/jobs/ | Private, NGO, bank, fresher and district-filtered listings | Manual discovery candidate; do not automate until its robots policy and permission for reuse are confirmed |\n| CircularBD | https://www.circularbd.com/alljobs | Government, private and NGO circular discovery | Manual discovery candidate only; its public page currently flags the site as under construction |\n| Probdjobs | https://probdjobs.com/ | Government and private job circular discovery | Manual link only; its Terms prohibit bulk scraping and automated bots without prior written permission |\n| DhakaCareers | https://dhakacareers.com/jobs/ | Aggregated private listings | Secondary manual discovery link; no reliable automated parser is currently enabled |
 | The CV Guy | https://thecvguy.net/jobs-and-careertips/ | Curated MNC, bank, NGO and corporate roles | Secondary discovery candidate only. Check each employer's own career page and verify deadline before publishing; page freshness/automated access needs runtime testing |
 | LinkedIn Jobs | https://www.linkedin.com/jobs/ | Employer and recruiter listings | Manual/discovery link only; no login scraping or automated collection in this free collector |
 
@@ -49,23 +49,13 @@ This register separates **official recruitment publishers** from **discovery por
 - The workflow validates job records and JSON before publishing. A successful workflow run confirms code execution and validation; the Bdjobs health status and non-zero active listing count must be checked separately before describing private collection as operational.
 
 
-## 5. Bdjobs integration added (2026-12-19)
+## 5. Robots and permission review (2026-12-19)
 
-A public-listing collector is available at `scripts/bdjobs_collector.py`. It attempts the public Bdjobs jobs index and stores only structured JobPosting metadata when exposed (title, employer, location, posting/deadline dates, and original listing URL). It does not store full job descriptions or use a paid third-party API. If the public markup does not expose reliable structured listings or access is blocked, it reports an error and preserves only plausibly current previous records.
+The Bdjobs `robots.txt` includes a wildcard rule disallowing general crawlers from its site. The automated Bdjobs collector has therefore been removed from the scheduled workflow. Bdjobs remains linked in the website for people to browse manually. An official public API or written permission would be required before automated collection is reconsidered.
 
-The scheduled workflow now probes Bdjobs and Alljobs private listing availability and runs the Bdjobs collector alongside the legacy DhakaCareers collector. A successful code run is not by itself proof that Bdjobs returned live vacancies; the workflow health report must show successful source status and a non-zero count before the source is described as operational.
+Probdjobs' published Terms and Conditions prohibit bulk scraping and automated bots/spiders without prior written permission. CV Bazar and CircularBD are useful public discovery candidates, but their automation permissions have not been established. They remain manual links only. Never infer permission from the fact that a page can be opened in a browser or indexed by a search engine.
 
-Additional official portals discovered from the Bangladesh National Portal recruitment-services directory:
-- BIWTA: http://jobsbiwta.gov.bd/website/
-- BADC: http://badc.teletalk.com.bd/
-- BWDB: https://jobs.bwdb.gov.bd/login
-- BJRI: http://bjri.teletalk.com.bd/
-- Department of Livestock Services: http://job.dls.gov.bd/
-- Department of Public Works HRIS: https://hris.pwd.gov.bd/
-- Bangladesh Shipping Corporation: https://job.bsc.gov.bd/
-- Bangladesh Coast Guard: https://jobs.coastguard.gov.bd/
-
-These links are registered for verification, not automatically scraped. Each portal should be integrated only after its public vacancy index, deadlines, and canonical circular links can be parsed and validated safely.
+The project should prefer official employer/agency vacancy pages, official RSS feeds, and documented APIs. If a third-party aggregator is considered later, first review its robots policy and terms, request permission if needed, and store only the minimum metadata plus the original employer application/circular URL.
 
 ## 6. Expanded official portal watchlist (reviewed 2026-12-19)
 
