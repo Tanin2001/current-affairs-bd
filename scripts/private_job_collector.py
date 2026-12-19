@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Collect public private-sector job listings from DhakaCareers into data/store.json.
+"""Collect public private-sector job listings from Bdjobs into data/store.json.
 
 DhakaCareers is an aggregator, not the employer. Each record links to its source
 listing; applicants must verify the original employer/application page.
@@ -17,8 +17,8 @@ from urllib.parse import urljoin, urlparse
 
 ROOT = Path(__file__).resolve().parents[1]
 STORE = ROOT / "data" / "store.json"
-BASE = "https://dhakacareers.com"
-LIST_URL = BASE + "/jobs/"
+BASE = "https://bdjobs.com"
+LIST_URL = BASE + "/h/jobs"
 HEADERS = {"User-Agent": "CurrentAffairsBD/1.0 (+https://tanin2001.github.io/current-affairs-bd/)"}
 TODAY = dt.datetime.now(dt.timezone(dt.timedelta(hours=6))).date()
 MAX_UNDATED_AGE_DAYS = 60
@@ -92,8 +92,8 @@ def collect():
     for href,label in lp.links:
         absolute=urljoin(BASE,href)
         p=urlparse(absolute)
-        if p.netloc.lower() not in ("dhakacareers.com","www.dhakacareers.com"): continue
-        if not p.path.startswith("/jobs/") or p.path.rstrip("/")=="/jobs": continue
+        if p.netloc.lower() not in ("bdjobs.com","www.bdjobs.com"): continue
+        if not p.path.startswith("/h/details/"): continue
         if "/page/" in p.path: continue
         if absolute not in detail_urls: detail_urls.append(absolute)
     records=[]
@@ -122,17 +122,17 @@ def collect():
                         for href,label in lp.links:
                             absolute=urljoin(detail_url,href)
                             host=(urlparse(absolute).hostname or "").lower()
-                            if host and host not in ("dhakacareers.com","www.dhakacareers.com") and ("apply" in label.lower() or "linkedin.com/jobs" in absolute.lower()):
+                            if host and host not in ("bdjobs.com","www.bdjobs.com") and ("apply" in label.lower() or "linkedin.com/jobs" in absolute.lower()):
                                 apply_url=absolute;break
-                        ident="private-dhakacareers-"+hashlib.sha1(detail_url.encode()).hexdigest()[:14]
+                        ident="private-bdjobs-"+hashlib.sha1(detail_url.encode()).hexdigest()[:14]
                         vacancy=""
                         vm=re.search(r"(?:vacancy|vacancies)\s*[:\-]?\s*(\d{1,4})",visible,re.I)
                         if vm: vacancy=vm.group(1)
                         records.append({
                             "id":ident,"sector":"private","org_en":company,"org_bn":company,
                             "title_en":title,"title_bn":title,"cat":"other","start":"","end":valid,
-                            "vac":vacancy,"note":"Private-sector listing • Source: DhakaCareers aggregator. Verify the employer original circular before applying.",
-                            "link":apply_url or detail_url,"source":"DhakaCareers public listing","sourceUrl":detail_url,
+                            "vac":vacancy,"note":"Private-sector listing • Source: Bdjobs listing. Verify the employer original circular before applying.",
+                            "link":apply_url or detail_url,"source":"Bdjobs public listing","sourceUrl":detail_url,
                             "added":TODAY.isoformat(),"status":"open"
                         })
                 time.sleep(0.35); continue
@@ -165,7 +165,7 @@ def collect():
             for href,label in links.links:
                 absolute=urljoin(detail_url,href)
                 host=(urlparse(absolute).hostname or "").lower()
-                if host and host not in ("dhakacareers.com","www.dhakacareers.com") and ("apply" in label.lower() or "linkedin.com/jobs" in absolute.lower()):
+                if host and host not in ("bdjobs.com","www.bdjobs.com") and ("apply" in label.lower() or "linkedin.com/jobs" in absolute.lower()):
                     apply_url=absolute; break
             category="other"
             txt=(title+" "+company+" "+description).lower()
@@ -173,15 +173,15 @@ def collect():
             elif any(k in txt for k in ("teacher","lecturer","school","university","education")): category="edu"
             elif any(k in txt for k in ("doctor","nurse","medical","health","hospital")): category="health"
             elif any(k in txt for k in ("engineer","software","developer","it ")) : category="other"
-            ident="private-dhakacareers-"+hashlib.sha1(detail_url.encode()).hexdigest()[:14]
+            ident="private-bdjobs-"+hashlib.sha1(detail_url.encode()).hexdigest()[:14]
             note="Private-sector listing • "+(location or "Location in source")+((" • "+employment) if employment else "")
             if salary: note+=" • Salary: "+salary
             if description: note+=" • "+description[:360]
-            note+=" • Source: DhakaCareers aggregator; verify details with the employer before applying."
+            note+=" • Source: Bdjobs listing; verify details with the employer before applying."
             records.append({
                 "id":ident,"sector":"private","org_en":company,"title_en":title+" — "+company,
                 "org_bn":"","title_bn":"","cat":category,"start":posted,"end":valid,
-                "note":note,"link":apply_url or detail_url,"source":"DhakaCareers public listing",
+                "note":note,"link":apply_url or detail_url,"source":"Bdjobs public listing",
                 "sourceUrl":detail_url,"added":TODAY.isoformat(),"status":"open"
             })
         except Exception as exc:
@@ -200,7 +200,7 @@ def main():
     jobs=store.setdefault("jobs",[])
     group=next((g for g in jobs if g.get("id")=="private-dhakacareers"),None)
     if group is None:
-        group={"id":"private-dhakacareers","source":"DhakaCareers public listing","checked":TODAY.isoformat(),"items":[]}
+        group={"id":"private-dhakacareers","source":"Bdjobs public listing","checked":TODAY.isoformat(),"items":[]}
         jobs.append(group)
 
     # Expire undated/over-age vacancies even when the upstream aggregator is
@@ -241,7 +241,7 @@ def main():
         group["status"]="ok"
         group["activeJobs"]=sum(1 for x in found if x.get("status")=="open" and (not x.get("end") or x["end"]>=TODAY.isoformat()))
         after=json.dumps(group["items"],ensure_ascii=False,sort_keys=True)
-        store["privateJobStatus"]={"status":"ok","source":"DhakaCareers","activeJobs":group["activeJobs"],"changed":before!=after,"checkedAt":TODAY.isoformat()}
+        store["privateJobStatus"]={"status":"ok","source":"Bdjobs","activeJobs":group["activeJobs"],"changed":before!=after,"checkedAt":TODAY.isoformat()}
         print(f"Private jobs collector: {len(found)} current listings; {len(group['items'])} retained.")
     except Exception as exc:
         # On source outages, preserve only listings that are still plausibly
@@ -262,7 +262,7 @@ def main():
         group["status"]="error"
         group["message"]=str(exc)[:240]
         group["activeJobs"]=sum(1 for x in safe_items if x.get("status")=="open")
-        store["privateJobStatus"]={"status":"error","source":"DhakaCareers","activeJobs":group["activeJobs"],"changed":len(safe_items)!=len(previous_items),"checkedAt":TODAY.isoformat()}
+        store["privateJobStatus"]={"status":"error","source":"Bdjobs","activeJobs":group["activeJobs"],"changed":len(safe_items)!=len(previous_items),"checkedAt":TODAY.isoformat()}
         print(f"Private jobs source unavailable; stale records pruned and {len(safe_items)} plausible listings retained: {exc}")
     STORE.write_text(json.dumps(store,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
 
