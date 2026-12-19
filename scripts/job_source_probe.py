@@ -28,7 +28,8 @@ SOURCES = [
     ("NTRCA", "https://ntrca.gov.bd", "official-education"),
     ("BJSC", "https://bjsc.gov.bd", "official-judicial"),
     ("BWDB Jobs", "https://jobs.bwdb.gov.bd", "official-government"),
-    ("Bdjobs", "https://www.bdjobs.com/m/", "private-discovery"),
+    ("Bdjobs public jobs", "https://bdjobs.com/h/jobs/", "private-discovery"),
+    ("Alljobs private jobs", "https://alljobs.teletalk.com.bd/jobs/private", "private-discovery"),
     ("DhakaCareers", "https://dhakacareers.com/jobs/", "private-aggregator"),
     ("The CV Guy", "https://thecvguy.net/jobs-and-careertips/", "private-aggregator"),
 ]
