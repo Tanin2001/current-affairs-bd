@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-19T14:29:46Z",
+  "checkedAt": "2026-12-19T18:24:54Z",
   "purpose": "availability-only; not proof of a current vacancy",
   "sources": [
     {
@@ -44,7 +44,7 @@
       "httpStatus": 200,
       "finalUrl": "https://bpsc.gov.bd",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 92408,
+      "bytesRead": 92405,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -89,7 +89,7 @@
       "url": "https://ntrca.gov.bd",
       "category": "official-education",
       "status": "error",
-      "message": "<urlopen error timed out>"
+      "message": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
     },
     {
       "name": "BJSC",
@@ -99,7 +99,7 @@
       "httpStatus": 200,
       "finalUrl": "https://bjsc.gov.bd",
       "contentType": "text/html",
-      "bytesRead": 47831,
+      "bytesRead": 46099,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -520,7 +520,7 @@
       "httpStatus": 200,
       "finalUrl": "https://www.worklybd.com/jobs",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 194357,
+      "bytesRead": 194370,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -561,7 +561,7 @@
       "httpStatus": 200,
       "finalUrl": "https://jagojobs.com/",
       "contentType": "text/html; charset=UTF-8",
-      "bytesRead": 377955,
+      "bytesRead": 370012,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -612,14 +612,28 @@
       "name": "Youth Opportunities robots policy",
       "url": "https://www.youthop.com/robots.txt",
       "category": "robots-policy",
-      "status": "error",
-      "message": "The read operation timed out"
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.youthop.com/robots.txt",
+      "contentType": "text/plain; charset=utf-8",
+      "bytesRead": 67,
+      "robotsPolicy": {
+        "collectorAllowed": true,
+        "checkedUrl": "https://www.youthop.com/robots.txt",
+        "note": "Conservative check of all wildcard robots groups; not a vacancy feed."
+      },
+      "signals": {
+        "jobPostingJsonLd": false,
+        "rssOrAtom": false,
+        "deadlineTerms": false,
+        "jobTerms": false
+      }
     }
   ],
   "summary": {
     "total": 41,
-    "reachable": 27,
+    "reachable": 28,
     "httpErrors": 0,
-    "errors": 14
+    "errors": 13
   }
 }

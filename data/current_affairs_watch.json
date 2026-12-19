@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-19T20:29:23+06:00",
+  "checkedAt": "2026-12-20T00:24:36+06:00",
   "status": "warning",
   "feedSuccess": 8,
   "feedTotal": 10,
-  "newItems": 3,
-  "translatedTitles": 0,
+  "newItems": 7,
+  "translatedTitles": 2,
   "feeds": [
     {
       "source": "Bangla News 24",
@@ -16,7 +16,7 @@
     {
       "source": "Prothom Alo",
       "status": "ok",
-      "items": 4
+      "items": 1
     },
     {
       "source": "bdnews24",
@@ -26,7 +26,7 @@
     {
       "source": "The Business Standard",
       "status": "ok",
-      "items": 6
+      "items": 3
     },
     {
       "source": "The Daily Star",
@@ -42,7 +42,7 @@
     {
       "source": "Jago News 24",
       "status": "ok",
-      "items": 5
+      "items": 1
     },
     {
       "source": "BBC News বাংলা",
@@ -52,15 +52,41 @@
     {
       "source": "BBC World",
       "status": "ok",
-      "items": 2
+      "items": 3
     },
     {
       "source": "UN News",
       "status": "ok",
-      "items": 2
+      "items": 0
     }
   ],
   "items": [
+    {
+      "id": "watch-8e166fcd1dd6172a",
+      "category": "bd",
+      "date": "2026-12-19",
+      "title": "Bangladesh retains top spot in EU denim market despite export decline",
+      "title_bn": "রপ্তানি কমলেও ইইউ ডেনিমের বাজারে শীর্ষস্থান ধরে রেখেছে বাংলাদেশ",
+      "summary": "Shipments fall 2.02%, but October exports rebound sharply.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/economy/rmg/bangladesh-retains-top-spot-eu-denim-market-despite-export-decline-1637766",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-24d38d23eb8386b1",
+      "category": "bd",
+      "date": "2026-12-19",
+      "title": "Govt schools return to admission tests after 7 years, students get 5 choices",
+      "title_bn": "সরকারি স্কুলগুলো ৭ বছর পর ভর্তি পরীক্ষায় ফিরছে, শিক্ষার্থীরা পায় ৫টি পছন্দ",
+      "summary": "The unified system replaces the previous cluster-based process, allowing candidates to sit one exam per class and rank five preferred schools for admission.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/bangladesh/education/govt-schools-return-admission-tests-after-7-years-students-get-5-choices",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
     {
       "id": "watch-be38a2a5bd4720a6",
       "category": "bd",
@@ -266,6 +292,19 @@
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/worldbiz/europe/offered-job-not-war-southeast-asians-duped-russias-fight-1636936",
       "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-8c95f5290dfdc80b",
+      "category": "bd",
+      "date": "2026-12-19",
+      "title": "ন্যায়বিচার প্রতিষ্ঠাই রাষ্ট্রের অঙ্গীকার: প্রধানমন্ত্রী",
+      "title_bn": "",
+      "summary": "",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/bangladesh/vh2m3jj3ea",
+      "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
     },
@@ -499,6 +538,19 @@
       "summary": "চুক্তি নিয়ে দর–কষাকষি। জাতীয় দলের কেন্দ্রীয় চুক্তি থেকে শুরু করে ঘরোয়া ক্রিকেট, বিদেশি লিগ কিংবা ব্যক্তিগত স্পনসরশিপ, সব ক্ষেত্রেই ক্রিকেটারের স্বার্থ রক্ষার চেষ্টা করেন এজেন্ট।",
       "source": "Prothom Alo",
       "url": "https://www.prothomalo.com/sports/cricket/oh0te8t1k7",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-0ea50b886b8a3bb8",
+      "category": "bd",
+      "date": "2026-12-19",
+      "title": "মণিপুর স্কুলে সেশন চার্জের নামে ৮-১০ হাজার টাকা আদায়, বিক্ষোভ",
+      "title_bn": "",
+      "summary": "রাজধানীর মণিপুর উচ্চ বিদ্যালয় ও কলেজে সেশন চার্জের নামে আট থেকে ১০ হাজার টাকা আদায়ের ঘোষণায় বিক্ষোভ করেছেন অভিভাবকরা। তাদের অভিযোগ...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/education/news/1191874",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
@@ -786,58 +838,6 @@
       "source": "Jago News 24",
       "url": "https://www.jagonews24.com/national/news/1191588",
       "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-df8832609139987d",
-      "category": "intl",
-      "date": "2026-12-19",
-      "title": "আগামী এক বছরে ধাপে ধাপে লেবানন ছাড়বে জাতিসংঘের শান্তিরক্ষীরা",
-      "title_bn": "",
-      "summary": "সাম্প্রতিক মাসগুলোতে লেবানন ও ইসরায়েলের সেনাবাহিনীর মধ্যে সংঘাত এড়াতে সমন্বয় প্রক্রিয়ার অংশ হিসেবে কাজ করেছে শান্তিরক্ষীরা। পাশাপাশি দখলকৃত এলাকায় এখনো জনবসতি রয়েছে - এমন কয়েকটি মূলত খ্রিষ্টান অধ্যুষিত গ্রামে মানবিক সহায়তা পৌঁছে দিতে ত্রাণবাহী বহরকে নিরাপত্তা দিয়েছে তারা।",
-      "source": "BBC News বাংলা",
-      "url": "https://www.bbc.com/bengali/articles/cke898282jp1o?at_medium=RSS&at_campaign=rss",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-d1188c4fcc127c12",
-      "category": "intl",
-      "date": "2026-12-18",
-      "title": "Guterres urges continued UN reform as he presents final UN80 progress report",
-      "title_bn": "গুতেরেস UN80-এর চূড়ান্ত অগ্রগতি প্রতিবেদন উপস্থাপনের সাথে সাথে জাতিসংঘের সংস্কার অব্যাহত রাখার আহ্বান জানিয়েছেন",
-      "summary": "As he prepares to leave office, Secretary-General António Guterres urged Member States on Friday to sustain efforts to make the United Nations more effective, warning that the Organization cannot afford to let successive crises dictate its future.",
-      "source": "UN News",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169031",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-0123aadc0a48f32f",
-      "category": "bd",
-      "date": "2026-12-18",
-      "title": "Beyond water sharing: The Ganges needs water justice",
-      "title_bn": "জল বণ্টনের বাইরে: গঙ্গার জলের ন্যায়বিচার দরকার",
-      "summary": "The expiry of the 30-year Ganges Water Sharing Treaty has renewed uncertainty over dry-season water sharing between Bangladesh and India. But a successor agreement must go beyond allocation at Farakka to address the river’s wider ecological, economic and social importance",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/features/panorama/beyond-water-sharing-ganges-needs-water-justice-1636891",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-98ff55b2ebd1e80c",
-      "category": "bd",
-      "date": "2026-12-18",
-      "title": "No legal avenue for Hasina beyond seeking presidential clemency: Law minister",
-      "title_bn": "রাষ্ট্রপতির ক্ষমা চাওয়ার বাইরে হাসিনার জন্য কোনো আইনি পথ নেই: আইনমন্ত্রী",
-      "summary": "He said the United Nations had no authority to alter a death sentence handed down by a Bangladeshi tribunal.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/bangladesh/no-legal-avenue-hasina-beyond-seeking-presidential-clemency-law-minister-1636806",
-      "language": "en",
       "verified": false,
       "recordType": "publisher-headline"
     }
