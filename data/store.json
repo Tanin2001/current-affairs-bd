@@ -1,30 +1,30 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T12:10:15Z",
+  "updatedAt": "2026-12-19T12:43:03Z",
   "note": "Historical archives use up to 30 linked newspaper clippings per month from the Bangladesh Parliament Library e-Clipping service for 2025 and 2026; these are selected linked headlines, not full-text newspaper reproductions. Curated exam-focused Current Affairs are maintained separately in data/current_affairs.json, with Bangladesh and International categories and related MCQs in Quiz Center. The live RSS/Teletalk collector runs on an approximate 15-minute GitHub Actions schedule.",
   "editions": [
     {
       "date": "2026-12-19",
       "source": "live-feed",
-      "updatedAt": "2026-12-19T12:09:38Z",
+      "updatedAt": "2026-12-19T12:42:35Z",
       "title_en": "Daily Current Affairs — 2026-12-19",
       "title_bn": "দৈনিক কারেন্ট অ্যাফেয়ার্স — 2026-12-19",
       "top": [
         {
-          "en": "Original Bangla headline: প্রযুক্তির ব্যবহারকারী নয়, উৎপাদন ও রপ্তানিকারক হতে হবে বাংলাদেশ",
-          "bn": "প্রযুক্তির ব্যবহারকারী নয়, উৎপাদন ও রপ্তানিকারক হতে হবে বাংলাদেশ"
+          "en": "Original Bangla headline: প্রকাশিত হলো অনন্য কাওছারের ‘নিষিদ্ধ রেলিংয়ে সন্ন্যাস’",
+          "bn": "প্রকাশিত হলো অনন্য কাওছারের ‘নিষিদ্ধ রেলিংয়ে সন্ন্যাস’"
         },
         {
-          "en": "Original Bangla headline: বিএসএফের গুলিতে বেসামরিক নাগরিক নিহত, যা বললো পাকিস্তান",
-          "bn": "বিএসএফের গুলিতে বেসামরিক নাগরিক নিহত, যা বললো পাকিস্তান"
+          "en": "Original Bangla headline: কাজ করার সময় এখনই, এখন না হলে আর কখনই নয়: প্রধান বিচারপতি",
+          "bn": "কাজ করার সময় এখনই, এখন না হলে আর কখনই নয়: প্রধান বিচারপতি"
         },
         {
-          "en": "Original Bangla headline: গোপালগঞ্জে আ’লীগের নেতাকর্মীদের সঙ্গে যৌথবাহিনীর সংঘর্ষে নিহত বেড়ে ৩",
-          "bn": "গোপালগঞ্জে আ’লীগের নেতাকর্মীদের সঙ্গে যৌথবাহিনীর সংঘর্ষে নিহত বেড়ে ৩"
+          "en": "Original Bangla headline: সোনারগাঁয়ে গরু ব্যবসায়ীর ওপর হামলা, ৫ লাখ টাকা ছিনতাইয়ের অভিযোগ",
+          "bn": "সোনারগাঁয়ে গরু ব্যবসায়ীর ওপর হামলা, ৫ লাখ টাকা ছিনতাইয়ের অভিযোগ"
         },
         {
-          "en": "Original Bangla headline: সাকিবের বিষয়ে আগে নমনীয় ছিল সরকার, এনওসি নিয়ে সিদ্ধান্ত বিসিবির",
-          "bn": "সাকিবের বিষয়ে আগে নমনীয় ছিল সরকার, এনওসি নিয়ে সিদ্ধান্ত বিসিবির"
+          "en": "Original Bangla headline: সন্ধ্যায় সারা দিনের খবর",
+          "bn": "সন্ধ্যায় সারা দিনের খবর"
         }
       ],
       "sections": [
@@ -1010,6 +1010,18 @@
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "translated"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.bigganchinta.com/books/dbdpfbb0nb",
+              "en": "Original Bangla headline: অসনভি খিমি : মৌলের মাঝে ঐকতান ও মহাবিশ্বের সুর",
+              "bn": "অসনভি খিমি : মৌলের মাঝে ঐকতান ও মহাবিশ্বের সুর",
+              "d_en": "Original Bengali-source description: অসনভি খিমি : মৌলের মাঝে ঐকতান ও মহাবিশ্বের সুর",
+              "d_bn": "অসনভি খিমি : মৌলের মাঝে ঐকতান ও মহাবিশ্বের সুর",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T12:18:06Z",
+              "date": "2026-12-19"
             }
           ]
         },
@@ -4377,6 +4389,162 @@
               "language": "bn",
               "publishedAt": "2026-12-19T09:51:46Z",
               "date": "2026-12-19"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/ekushey-book-fair/news/1191807",
+              "en": "Original Bangla headline: প্রকাশিত হলো অনন্য কাওছারের ‘নিষিদ্ধ রেলিংয়ে সন্ন্যাস’",
+              "bn": "প্রকাশিত হলো অনন্য কাওছারের ‘নিষিদ্ধ রেলিংয়ে সন্ন্যাস’",
+              "d_en": "Original Bengali-source description: অমর একুশে বইমেলা ২০২৭ উপলক্ষে প্রকাশিত হয়েছে কবি অনন্য কাওছারের কবিতার বই ‘নিষিদ্ধ রেলিংয়ে সন্ন্যাস’। বইটি প্রকাশ করেছে প্রকাশনা প্রতিষ্ঠান বুনন...",
+              "d_bn": "অমর একুশে বইমেলা ২০২৭ উপলক্ষে প্রকাশিত হয়েছে কবি অনন্য কাওছারের কবিতার বই ‘নিষিদ্ধ রেলিংয়ে সন্ন্যাস’। বইটি প্রকাশ করেছে প্রকাশনা প্রতিষ্ঠান বুনন...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T12:38:18Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/law-courts/news/1191805",
+              "en": "Original Bangla headline: কাজ করার সময় এখনই, এখন না হলে আর কখনই নয়: প্রধান বিচারপতি",
+              "bn": "কাজ করার সময় এখনই, এখন না হলে আর কখনই নয়: প্রধান বিচারপতি",
+              "d_en": "Original Bengali-source description: বর্তমান সরকারের মেয়াদেই বিচার বিভাগের যৌক্তিক দাবিগুলো বাস্তবায়িত হবে বলে আশাবাদ ব্যক্ত করেছেন প্রধান বিচারপতি জুবায়ের রহমান চৌধুরী। বিচার বিভাগের স্বাধীনতা...",
+              "d_bn": "বর্তমান সরকারের মেয়াদেই বিচার বিভাগের যৌক্তিক দাবিগুলো বাস্তবায়িত হবে বলে আশাবাদ ব্যক্ত করেছেন প্রধান বিচারপতি জুবায়ের রহমান চৌধুরী। বিচার বিভাগের স্বাধীনতা...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T12:33:17Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/8w1woy2nwh",
+              "en": "Original Bangla headline: সন্ধ্যায় সারা দিনের খবর",
+              "bn": "সন্ধ্যায় সারা দিনের খবর",
+              "d_en": "Original Bengali-source description: সন্ধ্যায় সারা দিনের খবর",
+              "d_bn": "সন্ধ্যায় সারা দিনের খবর",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T12:29:22Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191803",
+              "en": "Original Bangla headline: স্বাভাবিক প্রসব করাতে গিয়ে নবজাতকের শরীর থেকে মাথা বিচ্ছিন্ন",
+              "bn": "স্বাভাবিক প্রসব করাতে গিয়ে নবজাতকের শরীর থেকে মাথা বিচ্ছিন্ন",
+              "d_en": "Original Bengali-source description: নরসিংদীর মা ও শিশু কল্যাণ কেন্দ্রে স্বাভাবিক প্রসব করানোর সময় নবজাতকের শরীর থেকে মাথা বিচ্ছিন্ন হয়ে যাওয়ার অভিযোগ উঠেছে.....",
+              "d_bn": "নরসিংদীর মা ও শিশু কল্যাণ কেন্দ্রে স্বাভাবিক প্রসব করানোর সময় নবজাতকের শরীর থেকে মাথা বিচ্ছিন্ন হয়ে যাওয়ার অভিযোগ উঠেছে.....",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T12:28:21Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/video/bangladesh/teu0dwanmu",
+              "en": "Original Bangla headline: গোপালগঞ্জে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সঙ্গে পুলিশ–বিজিবির সংঘর্ষ, তিনজন নিহত",
+              "bn": "গোপালগঞ্জে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সঙ্গে পুলিশ–বিজিবির সংঘর্ষ, তিনজন নিহত",
+              "d_en": "Original Bengali-source description: গোপালগঞ্জে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সঙ্গে পুলিশ–বিজিবির সংঘর্ষ, তিনজন নিহত",
+              "d_bn": "গোপালগঞ্জে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সঙ্গে পুলিশ–বিজিবির সংঘর্ষ, তিনজন নিহত",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T12:27:41Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/4hyeh4vr1c",
+              "en": "Original Bangla headline: করপোরেট স্বার্থ ও ধর্মীয় উগ্রবাদের সমন্বয়ে দেশ পরিচালিত হচ্ছে: অধ্যাপক আনু মুহাম্মদ",
+              "bn": "করপোরেট স্বার্থ ও ধর্মীয় উগ্রবাদের সমন্বয়ে দেশ পরিচালিত হচ্ছে: অধ্যাপক আনু মুহাম্মদ",
+              "d_en": "Original Bengali-source description: আনু মুহাম্মদ বলেন, সরকারের ‘সবার আগে বাংলাদেশ’, ‘আই হ্যাভ প্ল্যান’—এ ধরনের বক্তব্যে মানুষ আশাবাদী হয়েছিল। ১০ মাস পর সেই আশা ধরে রাখা কঠিন হয়ে পড়েছে।",
+              "d_bn": "আনু মুহাম্মদ বলেন, সরকারের ‘সবার আগে বাংলাদেশ’, ‘আই হ্যাভ প্ল্যান’—এ ধরনের বক্তব্যে মানুষ আশাবাদী হয়েছিল। ১০ মাস পর সেই আশা ধরে রাখা কঠিন হয়ে পড়েছে।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T12:25:01Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/district/uie9fzsqst",
+              "en": "Original Bangla headline: মাদারীপুরে সংঘর্ষের পর পুলিশ বক্সে আগুন, ৮ ঘণ্টা ধরে ঢাকা-বরিশাল মহাসড়কে যান চলাচল বন্ধ",
+              "bn": "মাদারীপুরে সংঘর্ষের পর পুলিশ বক্সে আগুন, ৮ ঘণ্টা ধরে ঢাকা-বরিশাল মহাসড়কে যান চলাচল বন্ধ",
+              "d_en": "Original Bengali-source description: মাদারীপুরের রাজৈরে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতা-কর্মীদের সঙ্গে আইনশৃঙ্খলা রক্ষাকারী বাহিনীর সংঘর্ষের পর টেকেরহাট বাসস্ট্যান্ডে ট্রাফিক পুলিশ বক্সে ভাঙচুর ও অগ্নিসংযোগ। ভাঙচুর করা হয়েছে বাস কাউন্টারও।",
+              "d_bn": "মাদারীপুরের রাজৈরে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতা-কর্মীদের সঙ্গে আইনশৃঙ্খলা রক্ষাকারী বাহিনীর সংঘর্ষের পর টেকেরহাট বাসস্ট্যান্ডে ট্রাফিক পুলিশ বক্সে ভাঙচুর ও অগ্নিসংযোগ। ভাঙচুর করা হয়েছে বাস কাউন্টারও।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T12:24:59Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/video/bangladesh/wf5to9mi8r",
+              "en": "Original Bangla headline: গোপালগঞ্জে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সঙ্গে পুলিশ–বিজিবির সংঘর্ষ, তিনজন নিহত",
+              "bn": "গোপালগঞ্জে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সঙ্গে পুলিশ–বিজিবির সংঘর্ষ, তিনজন নিহত",
+              "d_en": "Original Bengali-source description: গোপালগঞ্জে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সঙ্গে পুলিশ–বিজিবির সংঘর্ষ, তিনজন নিহত",
+              "d_bn": "গোপালগঞ্জে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সঙ্গে পুলিশ–বিজিবির সংঘর্ষ, তিনজন নিহত",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T12:23:14Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/district/56yjz33mev",
+              "en": "Original Bangla headline: সেন্ট মার্টিনে আইন ভাঙলে বন্ধ হবে হোটেল-রিসোর্ট: বন প্রতিমন্ত্রী",
+              "bn": "সেন্ট মার্টিনে আইন ভাঙলে বন্ধ হবে হোটেল-রিসোর্ট: বন প্রতিমন্ত্রী",
+              "d_en": "Original Bengali-source description: সেন্ট মার্টিনে আইন ভাঙলে বন্ধ হবে হোটেল-রিসোর্ট: বন প্রতিমন্ত্রী",
+              "d_bn": "সেন্ট মার্টিনে আইন ভাঙলে বন্ধ হবে হোটেল-রিসোর্ট: বন প্রতিমন্ত্রী",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T12:10:34Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/video/bangladesh/icxfxrglew",
+              "en": "Original Bangla headline: তারেক রহমানের ভারত সফর নিয়ে ঢাকা-দিল্লিতে নতুন তৎপরতা",
+              "bn": "তারেক রহমানের ভারত সফর নিয়ে ঢাকা-দিল্লিতে নতুন তৎপরতা",
+              "d_en": "Original Bengali-source description: তারেক রহমানের ভারত সফর নিয়ে ঢাকা-দিল্লিতে নতুন তৎপরতা",
+              "d_bn": "তারেক রহমানের ভারত সফর নিয়ে ঢাকা-দিল্লিতে নতুন তৎপরতা",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T12:05:00Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/video/bangladesh/4keggfax49",
+              "en": "Original Bangla headline: তারেক রহমানের ভারত সফর নিয়ে ঢাকা-দিল্লিতে নতুন তৎপরতা",
+              "bn": "তারেক রহমানের ভারত সফর নিয়ে ঢাকা-দিল্লিতে নতুন তৎপরতা",
+              "d_en": "Original Bengali-source description: তারেক রহমানের ভারত সফর নিয়ে ঢাকা-দিল্লিতে নতুন তৎপরতা",
+              "d_bn": "তারেক রহমানের ভারত সফর নিয়ে ঢাকা-দিল্লিতে নতুন তৎপরতা",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T12:05:00Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/lifestyle/fashion/s83qzd323b",
+              "en": "Original Bangla headline: উজ্জ্বল হলুদ শিফনের শাড়িতে উষ্ণতা ছড়ালেন ঊষসী রায়",
+              "bn": "উজ্জ্বল হলুদ শিফনের শাড়িতে উষ্ণতা ছড়ালেন ঊষসী রায়",
+              "d_en": "Original Bengali-source description: উজ্জ্বল হলুদ শিফনের শাড়িতে উষ্ণতা ছড়ালেন ঊষসী রায়",
+              "d_bn": "উজ্জ্বল হলুদ শিফনের শাড়িতে উষ্ণতা ছড়ালেন ঊষসী রায়",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T12:04:53Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.bigganchinta.com/physics/8wse19kpma",
+              "en": "Original Bangla headline: জিম্যান ইফেক্ট : আলো, চুম্বক ও পরমাণুর রহস্য",
+              "bn": "জিম্যান ইফেক্ট : আলো, চুম্বক ও পরমাণুর রহস্য",
+              "d_en": "Original Bengali-source description: জিম্যান ইফেক্ট : আলো, চুম্বক ও পরমাণুর রহস্য",
+              "d_bn": "জিম্যান ইফেক্ট : আলো, চুম্বক ও পরমাণুর রহস্য",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T12:02:50Z",
+              "date": "2026-12-19"
             }
           ]
         },
@@ -4563,6 +4731,18 @@
               "feed": "rss",
               "language": "bn",
               "publishedAt": "2026-12-19T10:30:44Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/sports/cricket/ve1l02ng14",
+              "en": "Original Bangla headline: মোস্তাফিজকে বাদ দেওয়ার ১১ মাস পর কীভাবে আইপিএলে ফিরল বাংলাদেশ",
+              "bn": "মোস্তাফিজকে বাদ দেওয়ার ১১ মাস পর কীভাবে আইপিএলে ফিরল বাংলাদেশ",
+              "d_en": "Original Bengali-source description: মোস্তাফিজকে ছেড়ে দেওয়ার পর বাংলাদেশের ক্রিকেটারদের আইপিএলে অংশগ্রহণ নিয়ে যে অনিশ্চয়তা তৈরি হয়েছিল, ১১ মাস পর তার অবসান ঘটল কীভাবে?",
+              "d_bn": "মোস্তাফিজকে ছেড়ে দেওয়ার পর বাংলাদেশের ক্রিকেটারদের আইপিএলে অংশগ্রহণ নিয়ে যে অনিশ্চয়তা তৈরি হয়েছিল, ১১ মাস পর তার অবসান ঘটল কীভাবে?",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T12:08:21Z",
               "date": "2026-12-19"
             }
           ]
@@ -4932,6 +5112,36 @@
               "language": "bn",
               "publishedAt": "2026-12-19T11:41:43Z",
               "date": "2026-12-19"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191804",
+              "en": "Original Bangla headline: সোনারগাঁয়ে গরু ব্যবসায়ীর ওপর হামলা, ৫ লাখ টাকা ছিনতাইয়ের অভিযোগ",
+              "bn": "সোনারগাঁয়ে গরু ব্যবসায়ীর ওপর হামলা, ৫ লাখ টাকা ছিনতাইয়ের অভিযোগ",
+              "d_en": "Original Bengali-source description: প্রাথমিক চিকিৎসা শেষে অবস্থার অবনতি হলে চিকিৎসক তাকে ঢাকা মেডিকেল কলেজ হাসপাতালে পাঠান...",
+              "d_bn": "প্রাথমিক চিকিৎসা শেষে অবস্থার অবনতি হলে চিকিৎসক তাকে ঢাকা মেডিকেল কলেজ হাসপাতালে পাঠান...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T12:29:35Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/health/3-more-children-die-measles-symptoms-1637496",
+              "en": "3 more children die with measles symptoms",
+              "bn": "হামের উপসর্গ নিয়ে মারা গেছে আরও ৩ শিশু",
+              "d_en": "Three more children died with measles symptoms in the last 24 hours, ending at 8am today (19 December). Besides, 770 suspected and confirmed measles cases were reported during the period, said a press release issued by the Directorate General of Health Services (DGHS) here today. With the latest fatalities, the total number of deaths from the suspected measles reached 1,366 since March 15, 2026, the release said. No one died from confirmed measles in the last 24 hours, it said, adding that a total of 107 children have died from confirmed measles since March 15. The total number of fatalities from confirmed measles and measles-like symptoms has, so far, reached 1,473 since March 15. According to the release, 750 suspected measles cases were reported in the last 24 hours, while the number of suspected cases stood at 286,425 from March 15 to December 19. The number of confirmed measles cases was 20 in the last 24 hours, bringing the total number of confirmed cases to 27,989 since March 15. A total of 257,712 patients with suspected measles were admitted to different hospitals across the country from March 15 to December 19. During the period, a total of 248,712 patients were discharged from the hospitals, the release added. While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000",
+              "d_bn": "আজ (১৯ ডিসেম্বর) সকাল ৮টায় শেষ হওয়া গত ২৪ ঘণ্টায় হামের উপসর্গ নিয়ে আরও তিন শিশুর মৃত্যু হয়েছে। এছাড়াও, এই সময়ের মধ্যে 770 টি সন্দেহভাজন এবং নিশ্চিত হামের কেস রিপোর্ট করা হয়েছে, আজ এখানে হেলথ সার্ভিসেস ডিরেক্টরেট জেনারেল (DGHS) দ্বারা জারি করা এক প্রেস বিজ্ঞপ্তিতে বলা হয়েছে। সর্বশেষ মৃত্যুর সাথে, 15 মার্চ, 2026 সাল থেকে সন্দেহভাজন হামের মোট মৃত্যুর সংখ্যা 1,366 এ পৌঁছেছে, রিলিজ বলেছে। গত 24 ঘন্টায় নিশ্চিত হামে কেউ মারা যায়নি, এতে বলা হয়েছে, 15 মার্চ থেকে নিশ্চিত হওয়া হামে মোট 107 শিশু মারা গেছে। 15 মার্চ থেকে এ পর্যন্ত নিশ্চিত হওয়া হাম এবং হামের মতো উপসর্গের কারণে মোট মৃত্যুর সংখ্যা 1,473 তে পৌঁছেছে। রিলিজ অনুসারে, 750 সন্দেহভাজন মামলা হয়েছে এবং 4 ঘন্টা সন্দেহজনক হামের ঘটনা ঘটেছে। 15 মার্চ থেকে 19 ডিসেম্বর পর্যন্ত 286,425 জন। গত 24 ঘন্টায় নিশ্চিত হওয়া হামের সংখ্যা 20 ছিল, যা 15 মার্চ থেকে মোট নিশ্চিত হওয়া মামলার সংখ্যা 27,989 এ নিয়ে এসেছে। 15.12 ডিসেম্বর থেকে 15.12 ডিসেম্বর পর্যন্ত মোট 257,712 সন্দেহভাজন রোগী সারা দেশের বিভিন্ন হাসপাতালে ভর্তি হয়েছেন। হাসপাতাল থেকে ছেড়ে দেওয়া হয়েছে, বিজ্ঞপ্তিতে যোগ করা হয়েছে। যদিও বেশিরভাগ মন্তব্য পোস্ট করা হবে যদি সেগুলি বিষয়ভিত্তিক হয় এবং আপত্তিজনক না হয়, তবে সংযম সিদ্ধান্তগুলি বিষয়ভিত্তিক হয়৷ প্রকাশিত মন্তব্য পাঠকদের নিজস্ব মতামত এবং বিজনেস স্ট্যান্ডার্ড পাঠকদের কোনো মন্তব্যকে সমর্থন করে না। প্রধান কার্যালয়-৪/এ, ইস্কাটন গার্ডেন, ঢাকা- ১০০০",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-19T12:15:00Z",
+              "date": "2026-12-19",
+              "det": {
+                "upd": "2026-12-19T12:15:00Z",
+                "what": "Three more children died with measles symptoms in the last 24 hours, ending at 8am today (19 December). Besides, 770 suspected and confirmed measles cases were reported during the period, said a press release issued by the Directorate General of Health Services (DGHS) here today. With the latest fatalities, the total number of deaths from the suspected measles reached 1,366 since March 15, 2026, the release said. No one died from confirmed measles in the last 24 hours, it said, adding that a total of 107 children have died from confirmed measles since March 15. The total number of fatalities from confirmed measles and measles-like symptoms has, so far, reached 1,473 since March 15. According to the release, 750 suspected measles cases were reported in the last 24 hours, while the number of suspected cases stood at 286,425 from March 15 to December 19. The number of confirmed measles cases was 20 in the last 24 hours, bringing the total number of confirmed cases to 27,989 since March 15. A total of 257,712 patients with suspected measles were admitted to different hospitals across the country from March 15 to December 19. During the period, a total of 248,712 patients were discharged from the hospitals, the release added. While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "translated"
             }
           ]
         },
@@ -52270,7 +52480,7 @@
     {
       "date": "2026-12",
       "source": "researched-archive",
-      "updatedAt": "2026-12-19T12:09:38Z",
+      "updatedAt": "2026-12-19T12:42:35Z",
       "title_en": "December 2026 — Monthly Affairs",
       "title_bn": "মাসিক কারেন্ট অ্যাফেয়ার্স — ডিসেম্বর ২০২৬",
       "top": [
@@ -73316,6 +73526,162 @@
               "language": "bn",
               "publishedAt": "2026-12-19T09:51:46Z",
               "date": "2026-12-19"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/ekushey-book-fair/news/1191807",
+              "en": "Original Bangla headline: প্রকাশিত হলো অনন্য কাওছারের ‘নিষিদ্ধ রেলিংয়ে সন্ন্যাস’",
+              "bn": "প্রকাশিত হলো অনন্য কাওছারের ‘নিষিদ্ধ রেলিংয়ে সন্ন্যাস’",
+              "d_en": "Original Bengali-source description: অমর একুশে বইমেলা ২০২৭ উপলক্ষে প্রকাশিত হয়েছে কবি অনন্য কাওছারের কবিতার বই ‘নিষিদ্ধ রেলিংয়ে সন্ন্যাস’। বইটি প্রকাশ করেছে প্রকাশনা প্রতিষ্ঠান বুনন...",
+              "d_bn": "অমর একুশে বইমেলা ২০২৭ উপলক্ষে প্রকাশিত হয়েছে কবি অনন্য কাওছারের কবিতার বই ‘নিষিদ্ধ রেলিংয়ে সন্ন্যাস’। বইটি প্রকাশ করেছে প্রকাশনা প্রতিষ্ঠান বুনন...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T12:38:18Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/law-courts/news/1191805",
+              "en": "Original Bangla headline: কাজ করার সময় এখনই, এখন না হলে আর কখনই নয়: প্রধান বিচারপতি",
+              "bn": "কাজ করার সময় এখনই, এখন না হলে আর কখনই নয়: প্রধান বিচারপতি",
+              "d_en": "Original Bengali-source description: বর্তমান সরকারের মেয়াদেই বিচার বিভাগের যৌক্তিক দাবিগুলো বাস্তবায়িত হবে বলে আশাবাদ ব্যক্ত করেছেন প্রধান বিচারপতি জুবায়ের রহমান চৌধুরী। বিচার বিভাগের স্বাধীনতা...",
+              "d_bn": "বর্তমান সরকারের মেয়াদেই বিচার বিভাগের যৌক্তিক দাবিগুলো বাস্তবায়িত হবে বলে আশাবাদ ব্যক্ত করেছেন প্রধান বিচারপতি জুবায়ের রহমান চৌধুরী। বিচার বিভাগের স্বাধীনতা...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T12:33:17Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/8w1woy2nwh",
+              "en": "Original Bangla headline: সন্ধ্যায় সারা দিনের খবর",
+              "bn": "সন্ধ্যায় সারা দিনের খবর",
+              "d_en": "Original Bengali-source description: সন্ধ্যায় সারা দিনের খবর",
+              "d_bn": "সন্ধ্যায় সারা দিনের খবর",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T12:29:22Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191803",
+              "en": "Original Bangla headline: স্বাভাবিক প্রসব করাতে গিয়ে নবজাতকের শরীর থেকে মাথা বিচ্ছিন্ন",
+              "bn": "স্বাভাবিক প্রসব করাতে গিয়ে নবজাতকের শরীর থেকে মাথা বিচ্ছিন্ন",
+              "d_en": "Original Bengali-source description: নরসিংদীর মা ও শিশু কল্যাণ কেন্দ্রে স্বাভাবিক প্রসব করানোর সময় নবজাতকের শরীর থেকে মাথা বিচ্ছিন্ন হয়ে যাওয়ার অভিযোগ উঠেছে.....",
+              "d_bn": "নরসিংদীর মা ও শিশু কল্যাণ কেন্দ্রে স্বাভাবিক প্রসব করানোর সময় নবজাতকের শরীর থেকে মাথা বিচ্ছিন্ন হয়ে যাওয়ার অভিযোগ উঠেছে.....",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T12:28:21Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/video/bangladesh/teu0dwanmu",
+              "en": "Original Bangla headline: গোপালগঞ্জে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সঙ্গে পুলিশ–বিজিবির সংঘর্ষ, তিনজন নিহত",
+              "bn": "গোপালগঞ্জে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সঙ্গে পুলিশ–বিজিবির সংঘর্ষ, তিনজন নিহত",
+              "d_en": "Original Bengali-source description: গোপালগঞ্জে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সঙ্গে পুলিশ–বিজিবির সংঘর্ষ, তিনজন নিহত",
+              "d_bn": "গোপালগঞ্জে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সঙ্গে পুলিশ–বিজিবির সংঘর্ষ, তিনজন নিহত",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T12:27:41Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/4hyeh4vr1c",
+              "en": "Original Bangla headline: করপোরেট স্বার্থ ও ধর্মীয় উগ্রবাদের সমন্বয়ে দেশ পরিচালিত হচ্ছে: অধ্যাপক আনু মুহাম্মদ",
+              "bn": "করপোরেট স্বার্থ ও ধর্মীয় উগ্রবাদের সমন্বয়ে দেশ পরিচালিত হচ্ছে: অধ্যাপক আনু মুহাম্মদ",
+              "d_en": "Original Bengali-source description: আনু মুহাম্মদ বলেন, সরকারের ‘সবার আগে বাংলাদেশ’, ‘আই হ্যাভ প্ল্যান’—এ ধরনের বক্তব্যে মানুষ আশাবাদী হয়েছিল। ১০ মাস পর সেই আশা ধরে রাখা কঠিন হয়ে পড়েছে।",
+              "d_bn": "আনু মুহাম্মদ বলেন, সরকারের ‘সবার আগে বাংলাদেশ’, ‘আই হ্যাভ প্ল্যান’—এ ধরনের বক্তব্যে মানুষ আশাবাদী হয়েছিল। ১০ মাস পর সেই আশা ধরে রাখা কঠিন হয়ে পড়েছে।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T12:25:01Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/district/uie9fzsqst",
+              "en": "Original Bangla headline: মাদারীপুরে সংঘর্ষের পর পুলিশ বক্সে আগুন, ৮ ঘণ্টা ধরে ঢাকা-বরিশাল মহাসড়কে যান চলাচল বন্ধ",
+              "bn": "মাদারীপুরে সংঘর্ষের পর পুলিশ বক্সে আগুন, ৮ ঘণ্টা ধরে ঢাকা-বরিশাল মহাসড়কে যান চলাচল বন্ধ",
+              "d_en": "Original Bengali-source description: মাদারীপুরের রাজৈরে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতা-কর্মীদের সঙ্গে আইনশৃঙ্খলা রক্ষাকারী বাহিনীর সংঘর্ষের পর টেকেরহাট বাসস্ট্যান্ডে ট্রাফিক পুলিশ বক্সে ভাঙচুর ও অগ্নিসংযোগ। ভাঙচুর করা হয়েছে বাস কাউন্টারও।",
+              "d_bn": "মাদারীপুরের রাজৈরে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতা-কর্মীদের সঙ্গে আইনশৃঙ্খলা রক্ষাকারী বাহিনীর সংঘর্ষের পর টেকেরহাট বাসস্ট্যান্ডে ট্রাফিক পুলিশ বক্সে ভাঙচুর ও অগ্নিসংযোগ। ভাঙচুর করা হয়েছে বাস কাউন্টারও।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T12:24:59Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/video/bangladesh/wf5to9mi8r",
+              "en": "Original Bangla headline: গোপালগঞ্জে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সঙ্গে পুলিশ–বিজিবির সংঘর্ষ, তিনজন নিহত",
+              "bn": "গোপালগঞ্জে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সঙ্গে পুলিশ–বিজিবির সংঘর্ষ, তিনজন নিহত",
+              "d_en": "Original Bengali-source description: গোপালগঞ্জে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সঙ্গে পুলিশ–বিজিবির সংঘর্ষ, তিনজন নিহত",
+              "d_bn": "গোপালগঞ্জে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সঙ্গে পুলিশ–বিজিবির সংঘর্ষ, তিনজন নিহত",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T12:23:14Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/district/56yjz33mev",
+              "en": "Original Bangla headline: সেন্ট মার্টিনে আইন ভাঙলে বন্ধ হবে হোটেল-রিসোর্ট: বন প্রতিমন্ত্রী",
+              "bn": "সেন্ট মার্টিনে আইন ভাঙলে বন্ধ হবে হোটেল-রিসোর্ট: বন প্রতিমন্ত্রী",
+              "d_en": "Original Bengali-source description: সেন্ট মার্টিনে আইন ভাঙলে বন্ধ হবে হোটেল-রিসোর্ট: বন প্রতিমন্ত্রী",
+              "d_bn": "সেন্ট মার্টিনে আইন ভাঙলে বন্ধ হবে হোটেল-রিসোর্ট: বন প্রতিমন্ত্রী",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T12:10:34Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/video/bangladesh/icxfxrglew",
+              "en": "Original Bangla headline: তারেক রহমানের ভারত সফর নিয়ে ঢাকা-দিল্লিতে নতুন তৎপরতা",
+              "bn": "তারেক রহমানের ভারত সফর নিয়ে ঢাকা-দিল্লিতে নতুন তৎপরতা",
+              "d_en": "Original Bengali-source description: তারেক রহমানের ভারত সফর নিয়ে ঢাকা-দিল্লিতে নতুন তৎপরতা",
+              "d_bn": "তারেক রহমানের ভারত সফর নিয়ে ঢাকা-দিল্লিতে নতুন তৎপরতা",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T12:05:00Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/video/bangladesh/4keggfax49",
+              "en": "Original Bangla headline: তারেক রহমানের ভারত সফর নিয়ে ঢাকা-দিল্লিতে নতুন তৎপরতা",
+              "bn": "তারেক রহমানের ভারত সফর নিয়ে ঢাকা-দিল্লিতে নতুন তৎপরতা",
+              "d_en": "Original Bengali-source description: তারেক রহমানের ভারত সফর নিয়ে ঢাকা-দিল্লিতে নতুন তৎপরতা",
+              "d_bn": "তারেক রহমানের ভারত সফর নিয়ে ঢাকা-দিল্লিতে নতুন তৎপরতা",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T12:05:00Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/lifestyle/fashion/s83qzd323b",
+              "en": "Original Bangla headline: উজ্জ্বল হলুদ শিফনের শাড়িতে উষ্ণতা ছড়ালেন ঊষসী রায়",
+              "bn": "উজ্জ্বল হলুদ শিফনের শাড়িতে উষ্ণতা ছড়ালেন ঊষসী রায়",
+              "d_en": "Original Bengali-source description: উজ্জ্বল হলুদ শিফনের শাড়িতে উষ্ণতা ছড়ালেন ঊষসী রায়",
+              "d_bn": "উজ্জ্বল হলুদ শিফনের শাড়িতে উষ্ণতা ছড়ালেন ঊষসী রায়",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T12:04:53Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.bigganchinta.com/physics/8wse19kpma",
+              "en": "Original Bangla headline: জিম্যান ইফেক্ট : আলো, চুম্বক ও পরমাণুর রহস্য",
+              "bn": "জিম্যান ইফেক্ট : আলো, চুম্বক ও পরমাণুর রহস্য",
+              "d_en": "Original Bengali-source description: জিম্যান ইফেক্ট : আলো, চুম্বক ও পরমাণুর রহস্য",
+              "d_bn": "জিম্যান ইফেক্ট : আলো, চুম্বক ও পরমাণুর রহস্য",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T12:02:50Z",
+              "date": "2026-12-19"
             }
           ]
         },
@@ -74199,6 +74565,36 @@
               "language": "bn",
               "publishedAt": "2026-12-19T11:41:43Z",
               "date": "2026-12-19"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191804",
+              "en": "Original Bangla headline: সোনারগাঁয়ে গরু ব্যবসায়ীর ওপর হামলা, ৫ লাখ টাকা ছিনতাইয়ের অভিযোগ",
+              "bn": "সোনারগাঁয়ে গরু ব্যবসায়ীর ওপর হামলা, ৫ লাখ টাকা ছিনতাইয়ের অভিযোগ",
+              "d_en": "Original Bengali-source description: প্রাথমিক চিকিৎসা শেষে অবস্থার অবনতি হলে চিকিৎসক তাকে ঢাকা মেডিকেল কলেজ হাসপাতালে পাঠান...",
+              "d_bn": "প্রাথমিক চিকিৎসা শেষে অবস্থার অবনতি হলে চিকিৎসক তাকে ঢাকা মেডিকেল কলেজ হাসপাতালে পাঠান...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T12:29:35Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/health/3-more-children-die-measles-symptoms-1637496",
+              "en": "3 more children die with measles symptoms",
+              "bn": "হামের উপসর্গ নিয়ে মারা গেছে আরও ৩ শিশু",
+              "d_en": "Three more children died with measles symptoms in the last 24 hours, ending at 8am today (19 December). Besides, 770 suspected and confirmed measles cases were reported during the period, said a press release issued by the Directorate General of Health Services (DGHS) here today. With the latest fatalities, the total number of deaths from the suspected measles reached 1,366 since March 15, 2026, the release said. No one died from confirmed measles in the last 24 hours, it said, adding that a total of 107 children have died from confirmed measles since March 15. The total number of fatalities from confirmed measles and measles-like symptoms has, so far, reached 1,473 since March 15. According to the release, 750 suspected measles cases were reported in the last 24 hours, while the number of suspected cases stood at 286,425 from March 15 to December 19. The number of confirmed measles cases was 20 in the last 24 hours, bringing the total number of confirmed cases to 27,989 since March 15. A total of 257,712 patients with suspected measles were admitted to different hospitals across the country from March 15 to December 19. During the period, a total of 248,712 patients were discharged from the hospitals, the release added. While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000",
+              "d_bn": "আজ (১৯ ডিসেম্বর) সকাল ৮টায় শেষ হওয়া গত ২৪ ঘণ্টায় হামের উপসর্গ নিয়ে আরও তিন শিশুর মৃত্যু হয়েছে। এছাড়াও, এই সময়ের মধ্যে 770 টি সন্দেহভাজন এবং নিশ্চিত হামের কেস রিপোর্ট করা হয়েছে, আজ এখানে হেলথ সার্ভিসেস ডিরেক্টরেট জেনারেল (DGHS) দ্বারা জারি করা এক প্রেস বিজ্ঞপ্তিতে বলা হয়েছে। সর্বশেষ মৃত্যুর সাথে, 15 মার্চ, 2026 সাল থেকে সন্দেহভাজন হামের মোট মৃত্যুর সংখ্যা 1,366 এ পৌঁছেছে, রিলিজ বলেছে। গত 24 ঘন্টায় নিশ্চিত হামে কেউ মারা যায়নি, এতে বলা হয়েছে, 15 মার্চ থেকে নিশ্চিত হওয়া হামে মোট 107 শিশু মারা গেছে। 15 মার্চ থেকে এ পর্যন্ত নিশ্চিত হওয়া হাম এবং হামের মতো উপসর্গের কারণে মোট মৃত্যুর সংখ্যা 1,473 তে পৌঁছেছে। রিলিজ অনুসারে, 750 সন্দেহভাজন মামলা হয়েছে এবং 4 ঘন্টা সন্দেহজনক হামের ঘটনা ঘটেছে। 15 মার্চ থেকে 19 ডিসেম্বর পর্যন্ত 286,425 জন। গত 24 ঘন্টায় নিশ্চিত হওয়া হামের সংখ্যা 20 ছিল, যা 15 মার্চ থেকে মোট নিশ্চিত হওয়া মামলার সংখ্যা 27,989 এ নিয়ে এসেছে। 15.12 ডিসেম্বর থেকে 15.12 ডিসেম্বর পর্যন্ত মোট 257,712 সন্দেহভাজন রোগী সারা দেশের বিভিন্ন হাসপাতালে ভর্তি হয়েছেন। হাসপাতাল থেকে ছেড়ে দেওয়া হয়েছে, বিজ্ঞপ্তিতে যোগ করা হয়েছে। যদিও বেশিরভাগ মন্তব্য পোস্ট করা হবে যদি সেগুলি বিষয়ভিত্তিক হয় এবং আপত্তিজনক না হয়, তবে সংযম সিদ্ধান্তগুলি বিষয়ভিত্তিক হয়৷ প্রকাশিত মন্তব্য পাঠকদের নিজস্ব মতামত এবং বিজনেস স্ট্যান্ডার্ড পাঠকদের কোনো মন্তব্যকে সমর্থন করে না। প্রধান কার্যালয়-৪/এ, ইস্কাটন গার্ডেন, ঢাকা- ১০০০",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-19T12:15:00Z",
+              "date": "2026-12-19",
+              "det": {
+                "upd": "2026-12-19T12:15:00Z",
+                "what": "Three more children died with measles symptoms in the last 24 hours, ending at 8am today (19 December). Besides, 770 suspected and confirmed measles cases were reported during the period, said a press release issued by the Directorate General of Health Services (DGHS) here today. With the latest fatalities, the total number of deaths from the suspected measles reached 1,366 since March 15, 2026, the release said. No one died from confirmed measles in the last 24 hours, it said, adding that a total of 107 children have died from confirmed measles since March 15. The total number of fatalities from confirmed measles and measles-like symptoms has, so far, reached 1,473 since March 15. According to the release, 750 suspected measles cases were reported in the last 24 hours, while the number of suspected cases stood at 286,425 from March 15 to December 19. The number of confirmed measles cases was 20 in the last 24 hours, bringing the total number of confirmed cases to 27,989 since March 15. A total of 257,712 patients with suspected measles were admitted to different hospitals across the country from March 15 to December 19. During the period, a total of 248,712 patients were discharged from the hospitals, the release added. While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "translated"
             }
           ]
         },
@@ -75544,6 +75940,18 @@
               "feed": "rss",
               "language": "bn",
               "publishedAt": "2026-12-19T10:30:44Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/sports/cricket/ve1l02ng14",
+              "en": "Original Bangla headline: মোস্তাফিজকে বাদ দেওয়ার ১১ মাস পর কীভাবে আইপিএলে ফিরল বাংলাদেশ",
+              "bn": "মোস্তাফিজকে বাদ দেওয়ার ১১ মাস পর কীভাবে আইপিএলে ফিরল বাংলাদেশ",
+              "d_en": "Original Bengali-source description: মোস্তাফিজকে ছেড়ে দেওয়ার পর বাংলাদেশের ক্রিকেটারদের আইপিএলে অংশগ্রহণ নিয়ে যে অনিশ্চয়তা তৈরি হয়েছিল, ১১ মাস পর তার অবসান ঘটল কীভাবে?",
+              "d_bn": "মোস্তাফিজকে ছেড়ে দেওয়ার পর বাংলাদেশের ক্রিকেটারদের আইপিএলে অংশগ্রহণ নিয়ে যে অনিশ্চয়তা তৈরি হয়েছিল, ১১ মাস পর তার অবসান ঘটল কীভাবে?",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T12:08:21Z",
               "date": "2026-12-19"
             }
           ]
@@ -83529,6 +83937,18 @@
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "translated"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.bigganchinta.com/books/dbdpfbb0nb",
+              "en": "Original Bangla headline: অসনভি খিমি : মৌলের মাঝে ঐকতান ও মহাবিশ্বের সুর",
+              "bn": "অসনভি খিমি : মৌলের মাঝে ঐকতান ও মহাবিশ্বের সুর",
+              "d_en": "Original Bengali-source description: অসনভি খিমি : মৌলের মাঝে ঐকতান ও মহাবিশ্বের সুর",
+              "d_bn": "অসনভি খিমি : মৌলের মাঝে ঐকতান ও মহাবিশ্বের সুর",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T12:18:06Z",
+              "date": "2026-12-19"
             }
           ]
         },
@@ -96598,7 +97018,7 @@
     {
       "date": "2026",
       "source": "researched-archive",
-      "updatedAt": "2026-12-19T12:09:38Z",
+      "updatedAt": "2026-12-19T12:42:35Z",
       "title_en": "Yearly Current Affairs — 2026",
       "title_bn": "বার্ষিক কারেন্ট অ্যাফেয়ার্স — ২০২৬",
       "top": [
@@ -118092,6 +118512,162 @@
               "language": "bn",
               "publishedAt": "2026-12-19T09:51:46Z",
               "date": "2026-12-19"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/ekushey-book-fair/news/1191807",
+              "en": "Original Bangla headline: প্রকাশিত হলো অনন্য কাওছারের ‘নিষিদ্ধ রেলিংয়ে সন্ন্যাস’",
+              "bn": "প্রকাশিত হলো অনন্য কাওছারের ‘নিষিদ্ধ রেলিংয়ে সন্ন্যাস’",
+              "d_en": "Original Bengali-source description: অমর একুশে বইমেলা ২০২৭ উপলক্ষে প্রকাশিত হয়েছে কবি অনন্য কাওছারের কবিতার বই ‘নিষিদ্ধ রেলিংয়ে সন্ন্যাস’। বইটি প্রকাশ করেছে প্রকাশনা প্রতিষ্ঠান বুনন...",
+              "d_bn": "অমর একুশে বইমেলা ২০২৭ উপলক্ষে প্রকাশিত হয়েছে কবি অনন্য কাওছারের কবিতার বই ‘নিষিদ্ধ রেলিংয়ে সন্ন্যাস’। বইটি প্রকাশ করেছে প্রকাশনা প্রতিষ্ঠান বুনন...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T12:38:18Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/law-courts/news/1191805",
+              "en": "Original Bangla headline: কাজ করার সময় এখনই, এখন না হলে আর কখনই নয়: প্রধান বিচারপতি",
+              "bn": "কাজ করার সময় এখনই, এখন না হলে আর কখনই নয়: প্রধান বিচারপতি",
+              "d_en": "Original Bengali-source description: বর্তমান সরকারের মেয়াদেই বিচার বিভাগের যৌক্তিক দাবিগুলো বাস্তবায়িত হবে বলে আশাবাদ ব্যক্ত করেছেন প্রধান বিচারপতি জুবায়ের রহমান চৌধুরী। বিচার বিভাগের স্বাধীনতা...",
+              "d_bn": "বর্তমান সরকারের মেয়াদেই বিচার বিভাগের যৌক্তিক দাবিগুলো বাস্তবায়িত হবে বলে আশাবাদ ব্যক্ত করেছেন প্রধান বিচারপতি জুবায়ের রহমান চৌধুরী। বিচার বিভাগের স্বাধীনতা...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T12:33:17Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/8w1woy2nwh",
+              "en": "Original Bangla headline: সন্ধ্যায় সারা দিনের খবর",
+              "bn": "সন্ধ্যায় সারা দিনের খবর",
+              "d_en": "Original Bengali-source description: সন্ধ্যায় সারা দিনের খবর",
+              "d_bn": "সন্ধ্যায় সারা দিনের খবর",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T12:29:22Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191803",
+              "en": "Original Bangla headline: স্বাভাবিক প্রসব করাতে গিয়ে নবজাতকের শরীর থেকে মাথা বিচ্ছিন্ন",
+              "bn": "স্বাভাবিক প্রসব করাতে গিয়ে নবজাতকের শরীর থেকে মাথা বিচ্ছিন্ন",
+              "d_en": "Original Bengali-source description: নরসিংদীর মা ও শিশু কল্যাণ কেন্দ্রে স্বাভাবিক প্রসব করানোর সময় নবজাতকের শরীর থেকে মাথা বিচ্ছিন্ন হয়ে যাওয়ার অভিযোগ উঠেছে.....",
+              "d_bn": "নরসিংদীর মা ও শিশু কল্যাণ কেন্দ্রে স্বাভাবিক প্রসব করানোর সময় নবজাতকের শরীর থেকে মাথা বিচ্ছিন্ন হয়ে যাওয়ার অভিযোগ উঠেছে.....",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T12:28:21Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/video/bangladesh/teu0dwanmu",
+              "en": "Original Bangla headline: গোপালগঞ্জে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সঙ্গে পুলিশ–বিজিবির সংঘর্ষ, তিনজন নিহত",
+              "bn": "গোপালগঞ্জে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সঙ্গে পুলিশ–বিজিবির সংঘর্ষ, তিনজন নিহত",
+              "d_en": "Original Bengali-source description: গোপালগঞ্জে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সঙ্গে পুলিশ–বিজিবির সংঘর্ষ, তিনজন নিহত",
+              "d_bn": "গোপালগঞ্জে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সঙ্গে পুলিশ–বিজিবির সংঘর্ষ, তিনজন নিহত",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T12:27:41Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/4hyeh4vr1c",
+              "en": "Original Bangla headline: করপোরেট স্বার্থ ও ধর্মীয় উগ্রবাদের সমন্বয়ে দেশ পরিচালিত হচ্ছে: অধ্যাপক আনু মুহাম্মদ",
+              "bn": "করপোরেট স্বার্থ ও ধর্মীয় উগ্রবাদের সমন্বয়ে দেশ পরিচালিত হচ্ছে: অধ্যাপক আনু মুহাম্মদ",
+              "d_en": "Original Bengali-source description: আনু মুহাম্মদ বলেন, সরকারের ‘সবার আগে বাংলাদেশ’, ‘আই হ্যাভ প্ল্যান’—এ ধরনের বক্তব্যে মানুষ আশাবাদী হয়েছিল। ১০ মাস পর সেই আশা ধরে রাখা কঠিন হয়ে পড়েছে।",
+              "d_bn": "আনু মুহাম্মদ বলেন, সরকারের ‘সবার আগে বাংলাদেশ’, ‘আই হ্যাভ প্ল্যান’—এ ধরনের বক্তব্যে মানুষ আশাবাদী হয়েছিল। ১০ মাস পর সেই আশা ধরে রাখা কঠিন হয়ে পড়েছে।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T12:25:01Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/district/uie9fzsqst",
+              "en": "Original Bangla headline: মাদারীপুরে সংঘর্ষের পর পুলিশ বক্সে আগুন, ৮ ঘণ্টা ধরে ঢাকা-বরিশাল মহাসড়কে যান চলাচল বন্ধ",
+              "bn": "মাদারীপুরে সংঘর্ষের পর পুলিশ বক্সে আগুন, ৮ ঘণ্টা ধরে ঢাকা-বরিশাল মহাসড়কে যান চলাচল বন্ধ",
+              "d_en": "Original Bengali-source description: মাদারীপুরের রাজৈরে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতা-কর্মীদের সঙ্গে আইনশৃঙ্খলা রক্ষাকারী বাহিনীর সংঘর্ষের পর টেকেরহাট বাসস্ট্যান্ডে ট্রাফিক পুলিশ বক্সে ভাঙচুর ও অগ্নিসংযোগ। ভাঙচুর করা হয়েছে বাস কাউন্টারও।",
+              "d_bn": "মাদারীপুরের রাজৈরে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতা-কর্মীদের সঙ্গে আইনশৃঙ্খলা রক্ষাকারী বাহিনীর সংঘর্ষের পর টেকেরহাট বাসস্ট্যান্ডে ট্রাফিক পুলিশ বক্সে ভাঙচুর ও অগ্নিসংযোগ। ভাঙচুর করা হয়েছে বাস কাউন্টারও।",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T12:24:59Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/video/bangladesh/wf5to9mi8r",
+              "en": "Original Bangla headline: গোপালগঞ্জে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সঙ্গে পুলিশ–বিজিবির সংঘর্ষ, তিনজন নিহত",
+              "bn": "গোপালগঞ্জে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সঙ্গে পুলিশ–বিজিবির সংঘর্ষ, তিনজন নিহত",
+              "d_en": "Original Bengali-source description: গোপালগঞ্জে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সঙ্গে পুলিশ–বিজিবির সংঘর্ষ, তিনজন নিহত",
+              "d_bn": "গোপালগঞ্জে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সঙ্গে পুলিশ–বিজিবির সংঘর্ষ, তিনজন নিহত",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T12:23:14Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/district/56yjz33mev",
+              "en": "Original Bangla headline: সেন্ট মার্টিনে আইন ভাঙলে বন্ধ হবে হোটেল-রিসোর্ট: বন প্রতিমন্ত্রী",
+              "bn": "সেন্ট মার্টিনে আইন ভাঙলে বন্ধ হবে হোটেল-রিসোর্ট: বন প্রতিমন্ত্রী",
+              "d_en": "Original Bengali-source description: সেন্ট মার্টিনে আইন ভাঙলে বন্ধ হবে হোটেল-রিসোর্ট: বন প্রতিমন্ত্রী",
+              "d_bn": "সেন্ট মার্টিনে আইন ভাঙলে বন্ধ হবে হোটেল-রিসোর্ট: বন প্রতিমন্ত্রী",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T12:10:34Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/video/bangladesh/icxfxrglew",
+              "en": "Original Bangla headline: তারেক রহমানের ভারত সফর নিয়ে ঢাকা-দিল্লিতে নতুন তৎপরতা",
+              "bn": "তারেক রহমানের ভারত সফর নিয়ে ঢাকা-দিল্লিতে নতুন তৎপরতা",
+              "d_en": "Original Bengali-source description: তারেক রহমানের ভারত সফর নিয়ে ঢাকা-দিল্লিতে নতুন তৎপরতা",
+              "d_bn": "তারেক রহমানের ভারত সফর নিয়ে ঢাকা-দিল্লিতে নতুন তৎপরতা",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T12:05:00Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/video/bangladesh/4keggfax49",
+              "en": "Original Bangla headline: তারেক রহমানের ভারত সফর নিয়ে ঢাকা-দিল্লিতে নতুন তৎপরতা",
+              "bn": "তারেক রহমানের ভারত সফর নিয়ে ঢাকা-দিল্লিতে নতুন তৎপরতা",
+              "d_en": "Original Bengali-source description: তারেক রহমানের ভারত সফর নিয়ে ঢাকা-দিল্লিতে নতুন তৎপরতা",
+              "d_bn": "তারেক রহমানের ভারত সফর নিয়ে ঢাকা-দিল্লিতে নতুন তৎপরতা",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T12:05:00Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/lifestyle/fashion/s83qzd323b",
+              "en": "Original Bangla headline: উজ্জ্বল হলুদ শিফনের শাড়িতে উষ্ণতা ছড়ালেন ঊষসী রায়",
+              "bn": "উজ্জ্বল হলুদ শিফনের শাড়িতে উষ্ণতা ছড়ালেন ঊষসী রায়",
+              "d_en": "Original Bengali-source description: উজ্জ্বল হলুদ শিফনের শাড়িতে উষ্ণতা ছড়ালেন ঊষসী রায়",
+              "d_bn": "উজ্জ্বল হলুদ শিফনের শাড়িতে উষ্ণতা ছড়ালেন ঊষসী রায়",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T12:04:53Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.bigganchinta.com/physics/8wse19kpma",
+              "en": "Original Bangla headline: জিম্যান ইফেক্ট : আলো, চুম্বক ও পরমাণুর রহস্য",
+              "bn": "জিম্যান ইফেক্ট : আলো, চুম্বক ও পরমাণুর রহস্য",
+              "d_en": "Original Bengali-source description: জিম্যান ইফেক্ট : আলো, চুম্বক ও পরমাণুর রহস্য",
+              "d_bn": "জিম্যান ইফেক্ট : আলো, চুম্বক ও পরমাণুর রহস্য",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T12:02:50Z",
+              "date": "2026-12-19"
             }
           ]
         },
@@ -118987,6 +119563,36 @@
               "language": "bn",
               "publishedAt": "2026-12-19T11:41:43Z",
               "date": "2026-12-19"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191804",
+              "en": "Original Bangla headline: সোনারগাঁয়ে গরু ব্যবসায়ীর ওপর হামলা, ৫ লাখ টাকা ছিনতাইয়ের অভিযোগ",
+              "bn": "সোনারগাঁয়ে গরু ব্যবসায়ীর ওপর হামলা, ৫ লাখ টাকা ছিনতাইয়ের অভিযোগ",
+              "d_en": "Original Bengali-source description: প্রাথমিক চিকিৎসা শেষে অবস্থার অবনতি হলে চিকিৎসক তাকে ঢাকা মেডিকেল কলেজ হাসপাতালে পাঠান...",
+              "d_bn": "প্রাথমিক চিকিৎসা শেষে অবস্থার অবনতি হলে চিকিৎসক তাকে ঢাকা মেডিকেল কলেজ হাসপাতালে পাঠান...",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T12:29:35Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/health/3-more-children-die-measles-symptoms-1637496",
+              "en": "3 more children die with measles symptoms",
+              "bn": "হামের উপসর্গ নিয়ে মারা গেছে আরও ৩ শিশু",
+              "d_en": "Three more children died with measles symptoms in the last 24 hours, ending at 8am today (19 December). Besides, 770 suspected and confirmed measles cases were reported during the period, said a press release issued by the Directorate General of Health Services (DGHS) here today. With the latest fatalities, the total number of deaths from the suspected measles reached 1,366 since March 15, 2026, the release said. No one died from confirmed measles in the last 24 hours, it said, adding that a total of 107 children have died from confirmed measles since March 15. The total number of fatalities from confirmed measles and measles-like symptoms has, so far, reached 1,473 since March 15. According to the release, 750 suspected measles cases were reported in the last 24 hours, while the number of suspected cases stood at 286,425 from March 15 to December 19. The number of confirmed measles cases was 20 in the last 24 hours, bringing the total number of confirmed cases to 27,989 since March 15. A total of 257,712 patients with suspected measles were admitted to different hospitals across the country from March 15 to December 19. During the period, a total of 248,712 patients were discharged from the hospitals, the release added. While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000",
+              "d_bn": "আজ (১৯ ডিসেম্বর) সকাল ৮টায় শেষ হওয়া গত ২৪ ঘণ্টায় হামের উপসর্গ নিয়ে আরও তিন শিশুর মৃত্যু হয়েছে। এছাড়াও, এই সময়ের মধ্যে 770 টি সন্দেহভাজন এবং নিশ্চিত হামের কেস রিপোর্ট করা হয়েছে, আজ এখানে হেলথ সার্ভিসেস ডিরেক্টরেট জেনারেল (DGHS) দ্বারা জারি করা এক প্রেস বিজ্ঞপ্তিতে বলা হয়েছে। সর্বশেষ মৃত্যুর সাথে, 15 মার্চ, 2026 সাল থেকে সন্দেহভাজন হামের মোট মৃত্যুর সংখ্যা 1,366 এ পৌঁছেছে, রিলিজ বলেছে। গত 24 ঘন্টায় নিশ্চিত হামে কেউ মারা যায়নি, এতে বলা হয়েছে, 15 মার্চ থেকে নিশ্চিত হওয়া হামে মোট 107 শিশু মারা গেছে। 15 মার্চ থেকে এ পর্যন্ত নিশ্চিত হওয়া হাম এবং হামের মতো উপসর্গের কারণে মোট মৃত্যুর সংখ্যা 1,473 তে পৌঁছেছে। রিলিজ অনুসারে, 750 সন্দেহভাজন মামলা হয়েছে এবং 4 ঘন্টা সন্দেহজনক হামের ঘটনা ঘটেছে। 15 মার্চ থেকে 19 ডিসেম্বর পর্যন্ত 286,425 জন। গত 24 ঘন্টায় নিশ্চিত হওয়া হামের সংখ্যা 20 ছিল, যা 15 মার্চ থেকে মোট নিশ্চিত হওয়া মামলার সংখ্যা 27,989 এ নিয়ে এসেছে। 15.12 ডিসেম্বর থেকে 15.12 ডিসেম্বর পর্যন্ত মোট 257,712 সন্দেহভাজন রোগী সারা দেশের বিভিন্ন হাসপাতালে ভর্তি হয়েছেন। হাসপাতাল থেকে ছেড়ে দেওয়া হয়েছে, বিজ্ঞপ্তিতে যোগ করা হয়েছে। যদিও বেশিরভাগ মন্তব্য পোস্ট করা হবে যদি সেগুলি বিষয়ভিত্তিক হয় এবং আপত্তিজনক না হয়, তবে সংযম সিদ্ধান্তগুলি বিষয়ভিত্তিক হয়৷ প্রকাশিত মন্তব্য পাঠকদের নিজস্ব মতামত এবং বিজনেস স্ট্যান্ডার্ড পাঠকদের কোনো মন্তব্যকে সমর্থন করে না। প্রধান কার্যালয়-৪/এ, ইস্কাটন গার্ডেন, ঢাকা- ১০০০",
+              "feed": "rss",
+              "language": "en",
+              "publishedAt": "2026-12-19T12:15:00Z",
+              "date": "2026-12-19",
+              "det": {
+                "upd": "2026-12-19T12:15:00Z",
+                "what": "Three more children died with measles symptoms in the last 24 hours, ending at 8am today (19 December). Besides, 770 suspected and confirmed measles cases were reported during the period, said a press release issued by the Directorate General of Health Services (DGHS) here today. With the latest fatalities, the total number of deaths from the suspected measles reached 1,366 since March 15, 2026, the release said. No one died from confirmed measles in the last 24 hours, it said, adding that a total of 107 children have died from confirmed measles since March 15. The total number of fatalities from confirmed measles and measles-like symptoms has, so far, reached 1,473 since March 15. According to the release, 750 suspected measles cases were reported in the last 24 hours, while the number of suspected cases stood at 286,425 from March 15 to December 19. The number of confirmed measles cases was 20 in the last 24 hours, bringing the total number of confirmed cases to 27,989 since March 15. A total of 257,712 patients with suspected measles were admitted to different hospitals across the country from March 15 to December 19. During the period, a total of 248,712 patients were discharged from the hospitals, the release added. While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000"
+              },
+              "detailSource": "Original linked report / RSS source",
+              "translationStatus": "translated"
             }
           ]
         },
@@ -120344,6 +120950,18 @@
               "feed": "rss",
               "language": "bn",
               "publishedAt": "2026-12-19T10:30:44Z",
+              "date": "2026-12-19"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/sports/cricket/ve1l02ng14",
+              "en": "Original Bangla headline: মোস্তাফিজকে বাদ দেওয়ার ১১ মাস পর কীভাবে আইপিএলে ফিরল বাংলাদেশ",
+              "bn": "মোস্তাফিজকে বাদ দেওয়ার ১১ মাস পর কীভাবে আইপিএলে ফিরল বাংলাদেশ",
+              "d_en": "Original Bengali-source description: মোস্তাফিজকে ছেড়ে দেওয়ার পর বাংলাদেশের ক্রিকেটারদের আইপিএলে অংশগ্রহণ নিয়ে যে অনিশ্চয়তা তৈরি হয়েছিল, ১১ মাস পর তার অবসান ঘটল কীভাবে?",
+              "d_bn": "মোস্তাফিজকে ছেড়ে দেওয়ার পর বাংলাদেশের ক্রিকেটারদের আইপিএলে অংশগ্রহণ নিয়ে যে অনিশ্চয়তা তৈরি হয়েছিল, ১১ মাস পর তার অবসান ঘটল কীভাবে?",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T12:08:21Z",
               "date": "2026-12-19"
             }
           ]
@@ -128881,6 +129499,18 @@
               },
               "detailSource": "Original linked report / RSS source",
               "translationStatus": "translated"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.bigganchinta.com/books/dbdpfbb0nb",
+              "en": "Original Bangla headline: অসনভি খিমি : মৌলের মাঝে ঐকতান ও মহাবিশ্বের সুর",
+              "bn": "অসনভি খিমি : মৌলের মাঝে ঐকতান ও মহাবিশ্বের সুর",
+              "d_en": "Original Bengali-source description: অসনভি খিমি : মৌলের মাঝে ঐকতান ও মহাবিশ্বের সুর",
+              "d_bn": "অসনভি খিমি : মৌলের মাঝে ঐকতান ও মহাবিশ্বের সুর",
+              "feed": "rss",
+              "language": "bn",
+              "publishedAt": "2026-12-19T12:18:06Z",
+              "date": "2026-12-19"
             }
           ]
         },
@@ -142125,7 +142755,7 @@
   "digest": [
     {
       "date": "2026-12-19",
-      "updatedAt": "2026-12-19T12:09:38Z",
+      "updatedAt": "2026-12-19T12:42:35Z",
       "topics": [
         {
           "cat": "intl",
@@ -146679,6 +147309,193 @@
           "url": "https://www.jagonews24.com/law-courts/news/1191736",
           "date": "2026-12-19",
           "publishedAt": "2026-12-19T09:51:46Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: প্রকাশিত হলো অনন্য কাওছারের ‘নিষিদ্ধ রেলিংয়ে সন্ন্যাস’",
+          "title_bn": "প্রকাশিত হলো অনন্য কাওছারের ‘নিষিদ্ধ রেলিংয়ে সন্ন্যাস’",
+          "sum_bn": "অমর একুশে বইমেলা ২০২৭ উপলক্ষে প্রকাশিত হয়েছে কবি অনন্য কাওছারের কবিতার বই ‘নিষিদ্ধ রেলিংয়ে সন্ন্যাস’। বইটি প্রকাশ করেছে প্রকাশনা প্রতিষ্ঠান বুনন...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/ekushey-book-fair/news/1191807",
+          "date": "2026-12-19",
+          "publishedAt": "2026-12-19T12:38:18Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: কাজ করার সময় এখনই, এখন না হলে আর কখনই নয়: প্রধান বিচারপতি",
+          "title_bn": "কাজ করার সময় এখনই, এখন না হলে আর কখনই নয়: প্রধান বিচারপতি",
+          "sum_bn": "বর্তমান সরকারের মেয়াদেই বিচার বিভাগের যৌক্তিক দাবিগুলো বাস্তবায়িত হবে বলে আশাবাদ ব্যক্ত করেছেন প্রধান বিচারপতি জুবায়ের রহমান চৌধুরী। বিচার বিভাগের স্বাধীনতা...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/law-courts/news/1191805",
+          "date": "2026-12-19",
+          "publishedAt": "2026-12-19T12:33:17Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "hlt",
+          "title_en": "Original Bangla headline: সোনারগাঁয়ে গরু ব্যবসায়ীর ওপর হামলা, ৫ লাখ টাকা ছিনতাইয়ের অভিযোগ",
+          "title_bn": "সোনারগাঁয়ে গরু ব্যবসায়ীর ওপর হামলা, ৫ লাখ টাকা ছিনতাইয়ের অভিযোগ",
+          "sum_bn": "প্রাথমিক চিকিৎসা শেষে অবস্থার অবনতি হলে চিকিৎসক তাকে ঢাকা মেডিকেল কলেজ হাসপাতালে পাঠান...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1191804",
+          "date": "2026-12-19",
+          "publishedAt": "2026-12-19T12:29:35Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: সন্ধ্যায় সারা দিনের খবর",
+          "title_bn": "সন্ধ্যায় সারা দিনের খবর",
+          "sum_bn": "সন্ধ্যায় সারা দিনের খবর",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/bangladesh/8w1woy2nwh",
+          "date": "2026-12-19",
+          "publishedAt": "2026-12-19T12:29:22Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: স্বাভাবিক প্রসব করাতে গিয়ে নবজাতকের শরীর থেকে মাথা বিচ্ছিন্ন",
+          "title_bn": "স্বাভাবিক প্রসব করাতে গিয়ে নবজাতকের শরীর থেকে মাথা বিচ্ছিন্ন",
+          "sum_bn": "নরসিংদীর মা ও শিশু কল্যাণ কেন্দ্রে স্বাভাবিক প্রসব করানোর সময় নবজাতকের শরীর থেকে মাথা বিচ্ছিন্ন হয়ে যাওয়ার অভিযোগ উঠেছে.....",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1191803",
+          "date": "2026-12-19",
+          "publishedAt": "2026-12-19T12:28:21Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: গোপালগঞ্জে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সঙ্গে পুলিশ–বিজিবির সংঘর্ষ, তিনজন নিহত",
+          "title_bn": "গোপালগঞ্জে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সঙ্গে পুলিশ–বিজিবির সংঘর্ষ, তিনজন নিহত",
+          "sum_bn": "গোপালগঞ্জে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সঙ্গে পুলিশ–বিজিবির সংঘর্ষ, তিনজন নিহত",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/video/bangladesh/teu0dwanmu",
+          "date": "2026-12-19",
+          "publishedAt": "2026-12-19T12:27:41Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: করপোরেট স্বার্থ ও ধর্মীয় উগ্রবাদের সমন্বয়ে দেশ পরিচালিত হচ্ছে: অধ্যাপক আনু মুহাম্মদ",
+          "title_bn": "করপোরেট স্বার্থ ও ধর্মীয় উগ্রবাদের সমন্বয়ে দেশ পরিচালিত হচ্ছে: অধ্যাপক আনু মুহাম্মদ",
+          "sum_bn": "আনু মুহাম্মদ বলেন, সরকারের ‘সবার আগে বাংলাদেশ’, ‘আই হ্যাভ প্ল্যান’—এ ধরনের বক্তব্যে মানুষ আশাবাদী হয়েছিল। ১০ মাস পর সেই আশা ধরে রাখা কঠিন হয়ে পড়েছে।",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/bangladesh/4hyeh4vr1c",
+          "date": "2026-12-19",
+          "publishedAt": "2026-12-19T12:25:01Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: মাদারীপুরে সংঘর্ষের পর পুলিশ বক্সে আগুন, ৮ ঘণ্টা ধরে ঢাকা-বরিশাল মহাসড়কে যান চলাচল বন্ধ",
+          "title_bn": "মাদারীপুরে সংঘর্ষের পর পুলিশ বক্সে আগুন, ৮ ঘণ্টা ধরে ঢাকা-বরিশাল মহাসড়কে যান চলাচল বন্ধ",
+          "sum_bn": "মাদারীপুরের রাজৈরে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতা-কর্মীদের সঙ্গে আইনশৃঙ্খলা রক্ষাকারী বাহিনীর সংঘর্ষের পর টেকেরহাট বাসস্ট্যান্ডে ট্রাফিক পুলিশ বক্সে ভাঙচুর ও অগ্নিসংযোগ। ভাঙচুর করা হয়েছে বাস কাউন্টারও।",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/bangladesh/district/uie9fzsqst",
+          "date": "2026-12-19",
+          "publishedAt": "2026-12-19T12:24:59Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: গোপালগঞ্জে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সঙ্গে পুলিশ–বিজিবির সংঘর্ষ, তিনজন নিহত",
+          "title_bn": "গোপালগঞ্জে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সঙ্গে পুলিশ–বিজিবির সংঘর্ষ, তিনজন নিহত",
+          "sum_bn": "গোপালগঞ্জে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সঙ্গে পুলিশ–বিজিবির সংঘর্ষ, তিনজন নিহত",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/video/bangladesh/wf5to9mi8r",
+          "date": "2026-12-19",
+          "publishedAt": "2026-12-19T12:23:14Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "intl",
+          "title_en": "Original Bangla headline: অসনভি খিমি : মৌলের মাঝে ঐকতান ও মহাবিশ্বের সুর",
+          "title_bn": "অসনভি খিমি : মৌলের মাঝে ঐকতান ও মহাবিশ্বের সুর",
+          "sum_bn": "অসনভি খিমি : মৌলের মাঝে ঐকতান ও মহাবিশ্বের সুর",
+          "src": "Prothom Alo",
+          "url": "https://www.bigganchinta.com/books/dbdpfbb0nb",
+          "date": "2026-12-19",
+          "publishedAt": "2026-12-19T12:18:06Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "hlt",
+          "title_en": "3 more children die with measles symptoms",
+          "title_bn": "",
+          "sum_bn": "",
+          "src": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/health/3-more-children-die-measles-symptoms-1637496",
+          "date": "2026-12-19",
+          "publishedAt": "2026-12-19T12:15:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: সেন্ট মার্টিনে আইন ভাঙলে বন্ধ হবে হোটেল-রিসোর্ট: বন প্রতিমন্ত্রী",
+          "title_bn": "সেন্ট মার্টিনে আইন ভাঙলে বন্ধ হবে হোটেল-রিসোর্ট: বন প্রতিমন্ত্রী",
+          "sum_bn": "সেন্ট মার্টিনে আইন ভাঙলে বন্ধ হবে হোটেল-রিসোর্ট: বন প্রতিমন্ত্রী",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/bangladesh/district/56yjz33mev",
+          "date": "2026-12-19",
+          "publishedAt": "2026-12-19T12:10:34Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "sport",
+          "title_en": "Original Bangla headline: মোস্তাফিজকে বাদ দেওয়ার ১১ মাস পর কীভাবে আইপিএলে ফিরল বাংলাদেশ",
+          "title_bn": "মোস্তাফিজকে বাদ দেওয়ার ১১ মাস পর কীভাবে আইপিএলে ফিরল বাংলাদেশ",
+          "sum_bn": "মোস্তাফিজকে ছেড়ে দেওয়ার পর বাংলাদেশের ক্রিকেটারদের আইপিএলে অংশগ্রহণ নিয়ে যে অনিশ্চয়তা তৈরি হয়েছিল, ১১ মাস পর তার অবসান ঘটল কীভাবে?",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/sports/cricket/ve1l02ng14",
+          "date": "2026-12-19",
+          "publishedAt": "2026-12-19T12:08:21Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: তারেক রহমানের ভারত সফর নিয়ে ঢাকা-দিল্লিতে নতুন তৎপরতা",
+          "title_bn": "তারেক রহমানের ভারত সফর নিয়ে ঢাকা-দিল্লিতে নতুন তৎপরতা",
+          "sum_bn": "তারেক রহমানের ভারত সফর নিয়ে ঢাকা-দিল্লিতে নতুন তৎপরতা",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/video/bangladesh/icxfxrglew",
+          "date": "2026-12-19",
+          "publishedAt": "2026-12-19T12:05:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: তারেক রহমানের ভারত সফর নিয়ে ঢাকা-দিল্লিতে নতুন তৎপরতা",
+          "title_bn": "তারেক রহমানের ভারত সফর নিয়ে ঢাকা-দিল্লিতে নতুন তৎপরতা",
+          "sum_bn": "তারেক রহমানের ভারত সফর নিয়ে ঢাকা-দিল্লিতে নতুন তৎপরতা",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/video/bangladesh/4keggfax49",
+          "date": "2026-12-19",
+          "publishedAt": "2026-12-19T12:05:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: উজ্জ্বল হলুদ শিফনের শাড়িতে উষ্ণতা ছড়ালেন ঊষসী রায়",
+          "title_bn": "উজ্জ্বল হলুদ শিফনের শাড়িতে উষ্ণতা ছড়ালেন ঊষসী রায়",
+          "sum_bn": "উজ্জ্বল হলুদ শিফনের শাড়িতে উষ্ণতা ছড়ালেন ঊষসী রায়",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/lifestyle/fashion/s83qzd323b",
+          "date": "2026-12-19",
+          "publishedAt": "2026-12-19T12:04:53Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Original Bangla headline: জিম্যান ইফেক্ট : আলো, চুম্বক ও পরমাণুর রহস্য",
+          "title_bn": "জিম্যান ইফেক্ট : আলো, চুম্বক ও পরমাণুর রহস্য",
+          "sum_bn": "জিম্যান ইফেক্ট : আলো, চুম্বক ও পরমাণুর রহস্য",
+          "src": "Prothom Alo",
+          "url": "https://www.bigganchinta.com/physics/8wse19kpma",
+          "date": "2026-12-19",
+          "publishedAt": "2026-12-19T12:02:50Z",
           "feed": "rss"
         }
       ],
@@ -184477,7 +185294,7 @@
     ]
   },
   "collectorStatus": {
-    "checkedAt": "2026-12-19T12:10:15Z",
+    "checkedAt": "2026-12-19T12:43:03Z",
     "intervalMinutes": 15,
     "status": "warning",
     "feeds": [
@@ -184498,7 +185315,7 @@
         "source": "The Business Standard",
         "status": "ok",
         "items": 20,
-        "seconds": 0.0
+        "seconds": 1.2
       },
       {
         "source": "Prothom Alo",
@@ -184510,7 +185327,7 @@
         "source": "Jago News 24",
         "status": "ok",
         "items": 80,
-        "seconds": 0.4
+        "seconds": 0.5
       },
       {
         "source": "New Age",
@@ -184539,7 +185356,7 @@
       "source": "Teletalk official live jobs list",
       "status": "ok",
       "activeJobs": 42,
-      "checkedAt": "2026-12-19T12:10:15Z"
+      "checkedAt": "2026-12-19T12:43:03Z"
     },
     "privateJobs": {
       "status": "error",
@@ -184549,7 +185366,7 @@
       "checkedAt": "2026-12-19"
     },
     "privateJobsChanged": false,
-    "newRssStories": 100,
+    "newRssStories": 17,
     "existingStoriesEnriched": 0,
     "archiveHeadlinesAdded": 0,
     "jobsChanged": false,
