@@ -40,8 +40,20 @@ def category_for(source: str, language: str, title: str, summary: str) -> str:
         "khulna", "rajshahi", "rangpur", "cox's bazar", "বাংলাদেশ",
         "ঢাকা", "চট্টগ্রাম", "সিলেট", "খুলনা", "রাজশাহী", "রংপুর",
     )
+    international_markers = (
+        "iran", "ইরান", "united states", "যুক্তরাষ্ট্র", "মার্কিন",
+        "india", "ভারত", "pakistan", "পাকিস্তান", "china", "চীন",
+        "russia", "রাশিয়া", "ukraine", "ইউক্রেন", "israel", "ইসরায়েল",
+        "palestine", "ফিলিস্তিন", "myanmar", "মিয়ানমার", "nepal", "নেপাল",
+        "afghanistan", "আফগানিস্তান", "saudi", "সৌদি", "europe", "ইউরোপ",
+        "জাতিসংঘ", "united nations", "brics", "nato", "asean", "বিশ্ব", "আন্তর্জাতিক",
+    )
     local_publishers = {"The Daily Star", "bdnews24", "The Business Standard", "Dhaka Tribune"}
-    if language == "bn" or (source in local_publishers and any(x in text for x in local_markers)):
+    if any(x in text for x in local_markers):
+        return "bd"
+    if any(x in text for x in international_markers):
+        return "intl"
+    if language == "bn" or source in local_publishers:
         return "bd"
     return "intl"
 
