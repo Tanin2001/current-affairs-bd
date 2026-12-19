@@ -789,7 +789,8 @@ def main():
                     if not dest:
                         dest={"cat":section["cat"],"title_en":section["title_en"],"title_bn":section["title_bn"],"items":[]}
                         record["sections"].append(dest); bycat[section["cat"]]=dest
-                    if not any(x.get("url")==item.get("url") for x in dest.get("items",[])):
+                    item_key = canonical_url(item.get("url", ""))
+                    if not any(canonical_url(x.get("url", "")) == item_key for x in dest.get("items", [])):
                         dest["items"].append(item); changed=True
             if changed or record.get("updatedAt") is None:
                 record["updatedAt"]=ed["updatedAt"]
@@ -801,11 +802,12 @@ def main():
         if not dig:
             dig={"date":date_id,"updatedAt":ed["updatedAt"],"topics":[],"mcqs":[]}
             store["digest"].append(dig)
-        existing_urls={x.get("url") for x in dig.get("topics",[])}
+        existing_urls={canonical_url(x.get("url", "")) for x in dig.get("topics",[])}
         for topic in added:
-            if topic.get("url") not in existing_urls:
+            topic_key = canonical_url(topic.get("url", ""))
+            if topic_key not in existing_urls:
                 dig["topics"].append(topic)
-                existing_urls.add(topic.get("url"))
+                existing_urls.add(topic_key)
         dig["updatedAt"]=ed["updatedAt"]
 
     # Lower-priority historical clipping backfill runs after current affairs checks and both job collectors.
