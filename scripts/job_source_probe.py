@@ -61,6 +61,8 @@ SOURCES = [
     ("Skill Jobs robots policy", "https://skill.jobs/robots.txt", "robots-policy"),
     ("Job.com.bd robots policy", "https://www.job.com.bd/robots.txt", "robots-policy"),
     ("JobShathi robots policy", "https://jobshathi.com/robots.txt", "robots-policy"),
+    ("Shomvob robots policy", "https://app.shomvob.co/robots.txt", "robots-policy"),
+    ("Youth Opportunities robots policy", "https://www.youthop.com/robots.txt", "robots-policy"),
 ]
 
 def robots_allows_crawler(robots_text: str, target_url: str) -> bool:
