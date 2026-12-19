@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-20T00:24:36+06:00",
+  "checkedAt": "2026-12-20T00:40:31+06:00",
   "status": "warning",
   "feedSuccess": 8,
   "feedTotal": 10,
-  "newItems": 7,
-  "translatedTitles": 2,
+  "newItems": 5,
+  "translatedTitles": 0,
   "feeds": [
     {
       "source": "Bangla News 24",
       "status": "error",
       "items": 0,
-      "message": "Request failed after 2 attempts: HTTP Error 403: Forbidden"
+      "message": "Request failed after 2 attempts: HTTP Error 404: Not Found"
     },
     {
       "source": "Prothom Alo",
       "status": "ok",
-      "items": 1
+      "items": 2
     },
     {
       "source": "bdnews24",
@@ -292,6 +292,19 @@
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/worldbiz/europe/offered-job-not-war-southeast-asians-duped-russias-fight-1636936",
       "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-e650b3678aa3003b",
+      "category": "intl",
+      "date": "2026-12-19",
+      "title": "ইসরায়েলকে ৭০০ কোটি ডলারের অস্ত্র দিচ্ছে যুক্তরাষ্ট্র",
+      "title_bn": "",
+      "summary": "মার্কিন পররাষ্ট্র দপ্তর জানায়, ইসরায়েলের নিরাপত্তায় যুক্তরাষ্ট্রের অঙ্গীকার অটুট। হামাস, হিজবুল্লাহ ও ইরান-সমর্থিত শক্তির বিরুদ্ধে লড়াইয়ে অস্ত্রগুলো কাজে লাগবে।",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/world/middle-east/i895co73iq",
+      "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
     },
@@ -824,19 +837,6 @@
       "summary": "ধুঁকতে থাকা ম্যানচেস্টার ইউনাইটেডের কোচিং প্যানেলে যোগ হয়েছে সুন্দর নাম। আনুষ্ঠানিকভাবে মাউরিসিও পচেত্তিনোর কোচিং স্টাফে যোগ দিয়েছেন সিলিভিয়া তুয়া ভিনাস...",
       "source": "Jago News 24",
       "url": "https://www.jagonews24.com/sports/football/1191592",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-7eda751535cd5dd3",
-      "category": "bd",
-      "date": "2026-12-19",
-      "title": "স্কাউটিংয়ের উন্নয়নে সরকারের সর্বোচ্চ সহযোগিতা অব্যাহত থাকবে",
-      "title_bn": "",
-      "summary": "স্কাউটিংয়ের উন্নয়ন ও সম্প্রসারণে সরকারের সর্বোচ্চ সহযোগিতা অব্যাহত থাকবে বলে জানিয়েছেন প্রধানমন্ত্রী তারেক রহমান...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/national/news/1191588",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
