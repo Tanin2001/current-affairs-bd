@@ -71,6 +71,37 @@ jobs:
           else:
               raise SystemExit(f"Worker health could not be verified: {last_error}")
           PY
+      - name: Verify one-click Worker can dispatch GitHub Actions (one-time test)
+        if: github.event_name == 'push' && contains(github.event.head_commit.message, 'test: verify one-click Worker dispatch')
+        continue-on-error: true
+        run: |
+          python - <<'PY'
+          import json
+          import urllib.error
+          import urllib.request
+
+          url = "https://current-affairs-one-click.current-affairs-bd-tanin.workers.dev/update"
+          request = urllib.request.Request(
+              url,
+              data=b"{}",
+              method="POST",
+              headers={
+                  "Origin": "https://tanin2001.github.io",
+                  "Content-Type": "application/json",
+                  "Accept": "application/json",
+                  "User-Agent": "CurrentAffairsBD-OneClick-Test/1.0",
+              },
+          )
+          try:
+              with urllib.request.urlopen(request, timeout=20) as response:
+                  result = json.loads(response.read().decode("utf-8"))
+          except urllib.error.HTTPError as exc:
+              detail = exc.read().decode("utf-8", "replace")
+              raise SystemExit(f"Worker dispatch returned HTTP {exc.code}: {detail}")
+          if not result.get("ok") or result.get("status") != "queued":
+              raise SystemExit(f"Unexpected Worker dispatch response: {result}")
+          print("One-click Worker accepted the GitHub Actions dispatch.")
+          PY
       - name: Run offline collector quality regression tests
         run: python scripts/test_collector_quality.py
       - name: Refresh exam-focused Current Affairs source watch first
