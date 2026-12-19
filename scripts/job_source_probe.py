@@ -46,8 +46,8 @@ SOURCES = [
     ("Bdjobs robots policy", "https://bdjobs.com/robots.txt", "robots-policy"),
     ("CV Bazar robots policy", "https://cvbazar.com/robots.txt", "robots-policy"),
     ("CircularBD robots policy", "https://www.circularbd.com/robots.txt", "robots-policy"),
-    ("DhakaCareers", "https://dhakacareers.com/jobs/", "private-aggregator"),
-    ("The CV Guy", "https://thecvguy.net/jobs-and-careertips/", "private-aggregator"),
+    ("DhakaCareers robots policy", "https://dhakacareers.com/robots.txt", "robots-policy"),
+    ("The CV Guy robots policy", "https://thecvguy.net/robots.txt", "robots-policy"),
 ]
 
 def probe(source: tuple[str, str, str]) -> dict:
@@ -66,6 +66,8 @@ def probe(source: tuple[str, str, str]) -> dict:
                     "Bdjobs robots policy": "https://bdjobs.com/h/jobs/",
                     "CV Bazar robots policy": "https://cvbazar.com/jobs/",
                     "CircularBD robots policy": "https://www.circularbd.com/alljobs",
+                    "DhakaCareers robots policy": "https://dhakacareers.com/jobs/",
+                    "The CV Guy robots policy": "https://thecvguy.net/jobs-and-careertips/",
                 }
                 test_url = test_urls.get(name, url)
                 parser = urllib.robotparser.RobotFileParser()
