@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T21:35:50Z",
+  "updatedAt": "2026-12-19T03:52:10Z",
   "language": "bn",
   "description": "২০২৪ থেকে ১৪ ডিসেম্বর ২০২৬ পর্যন্ত বাছাই করা, উৎস-সংযুক্ত গুরুত্বপূর্ণ পরিবর্তন। এটি প্রাথমিক সংস্করণ; আরও যাচাই করা ঘটনা ধাপে ধাপে যোগ হবে।",
   "categories": [
@@ -10,6 +10,56 @@
       "subtitle": "রাজনীতি, সরকার, প্রশাসন, কূটনীতি, অর্থনীতি, আইন ও জাতীয় পরিবর্তন",
       "icon": "🇧🇩",
       "events": [
+        {
+          "date": "2026-12-19",
+          "category": "আন্তর্জাতিক",
+          "text": "Bangladesh, Haiti sign agreement to facilitate deployment of Gang Suppression Force",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/foreign-policy/bangladesh-haiti-sign-agreement-facilitate-deployment-gang-suppression-force-1636946",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-19",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "আবার দিল্লি গেলেন দীনেশ ত্রিবেদী, আলোচনায় প্রধানমন্ত্রীর ভারত সফর",
+          "source": "Prothom Alo",
+          "url": "https://www.prothomalo.com/bangladesh/ow3skszgrs",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-19",
+          "category": "বাংলাদেশ",
+          "text": "১২ দেশের ৪৭ ব্যক্তি-প্রতিষ্ঠানকে কালো তালিকাভুক্ত করল যুক্তরাষ্ট্র",
+          "source": "Jago News 24",
+          "url": "https://www.jagonews24.com/international/news/1191600",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-19",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "কক্সবাজারে ডিসি কার্যালয় ও নির্বাচন অফিসের সামনে ককটেল বিস্ফোরণ",
+          "source": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1191593",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-19",
+          "category": "বাংলাদেশ",
+          "text": "পচেত্তিনোর হাত ধরে ম্যানইউর কোচিং স্টাফে প্রথম নারী সদস্যের যোগদান",
+          "source": "Jago News 24",
+          "url": "https://www.jagonews24.com/sports/football/1191592",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
         {
           "date": "2026-12-18",
           "category": "বাংলাদেশ",
@@ -885,10 +935,10 @@
     }
   ],
   "lastAutomaticCheck": {
-    "checkedAt": "2026-12-18T21:35:50Z",
+    "checkedAt": "2026-12-19T03:52:10Z",
     "feedsOk": 6,
     "feedsTotal": 8,
-    "newHeadlines": 0,
+    "newHeadlines": 5,
     "feeds": [
       {
         "source": "Bangla News 24",
@@ -903,17 +953,17 @@
       {
         "source": "The Business Standard",
         "status": "ok",
-        "newItems": 0
+        "newItems": 1
       },
       {
         "source": "Prothom Alo",
         "status": "ok",
-        "newItems": 0
+        "newItems": 1
       },
       {
         "source": "Jago News 24",
         "status": "ok",
-        "newItems": 0
+        "newItems": 3
       },
       {
         "source": "New Age",
