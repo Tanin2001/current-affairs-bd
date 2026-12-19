@@ -1,0 +1,323 @@
+{
+  "checkedAt": "2026-12-19T13:10:04Z",
+  "purpose": "availability-only; not proof of a current vacancy",
+  "sources": [
+    {
+      "name": "Teletalk Alljobs",
+      "url": "https://alljobs.teletalk.com.bd/en",
+      "category": "official-government",
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://alljobs.teletalk.com.bd/en",
+      "contentType": "text/html",
+      "bytesRead": 1691,
+      "robotsPolicy": null,
+      "signals": {
+        "jobPostingJsonLd": false,
+        "rssOrAtom": false,
+        "deadlineTerms": false,
+        "jobTerms": false
+      }
+    },
+    {
+      "name": "National Job Portal beta",
+      "url": "https://sqtc.jobs.gov.bd/",
+      "category": "official-government",
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://sqtc.jobs.gov.bd/",
+      "contentType": "text/html",
+      "bytesRead": 4216,
+      "robotsPolicy": null,
+      "signals": {
+        "jobPostingJsonLd": false,
+        "rssOrAtom": false,
+        "deadlineTerms": false,
+        "jobTerms": false
+      }
+    },
+    {
+      "name": "BPSC notices",
+      "url": "https://bpsc.gov.bd",
+      "category": "official-government",
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://bpsc.gov.bd",
+      "contentType": "text/html; charset=utf-8",
+      "bytesRead": 92402,
+      "robotsPolicy": null,
+      "signals": {
+        "jobPostingJsonLd": false,
+        "rssOrAtom": false,
+        "deadlineTerms": false,
+        "jobTerms": true
+      }
+    },
+    {
+      "name": "BPSC Teletalk applications",
+      "url": "https://bpsc.teletalk.com.bd/",
+      "category": "official-government",
+      "status": "error",
+      "message": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)>"
+    },
+    {
+      "name": "Bangladesh Bank e-Recruitment",
+      "url": "https://erecruitment.bb.org.bd",
+      "category": "official-bank",
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://erecruitment.bb.org.bd",
+      "contentType": "text/html; charset=utf-8",
+      "bytesRead": 246,
+      "robotsPolicy": null,
+      "signals": {
+        "jobPostingJsonLd": false,
+        "rssOrAtom": false,
+        "deadlineTerms": false,
+        "jobTerms": false
+      }
+    },
+    {
+      "name": "DPE",
+      "url": "https://dpe.gov.bd",
+      "category": "official-education",
+      "status": "error",
+      "message": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
+    },
+    {
+      "name": "NTRCA",
+      "url": "https://ntrca.gov.bd",
+      "category": "official-education",
+      "status": "error",
+      "message": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
+    },
+    {
+      "name": "BJSC",
+      "url": "https://bjsc.gov.bd",
+      "category": "official-judicial",
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://bjsc.gov.bd",
+      "contentType": "text/html",
+      "bytesRead": 42806,
+      "robotsPolicy": null,
+      "signals": {
+        "jobPostingJsonLd": false,
+        "rssOrAtom": false,
+        "deadlineTerms": false,
+        "jobTerms": false
+      }
+    },
+    {
+      "name": "BWDB Jobs",
+      "url": "https://jobs.bwdb.gov.bd",
+      "category": "official-government",
+      "status": "error",
+      "message": "<urlopen error timed out>"
+    },
+    {
+      "name": "PWD Teletalk",
+      "url": "https://pwd.teletalk.com.bd/",
+      "category": "official-government",
+      "status": "error",
+      "message": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)>"
+    },
+    {
+      "name": "PWD HRIS",
+      "url": "https://hris.pwd.gov.bd/",
+      "category": "official-government",
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://hris.pwd.gov.bd/",
+      "contentType": "text/html; charset=UTF-8",
+      "bytesRead": 78,
+      "robotsPolicy": null,
+      "signals": {
+        "jobPostingJsonLd": false,
+        "rssOrAtom": false,
+        "deadlineTerms": false,
+        "jobTerms": false
+      }
+    },
+    {
+      "name": "BIWTA Jobs",
+      "url": "http://jobsbiwta.gov.bd/website/",
+      "category": "official-government",
+      "status": "error",
+      "message": "<urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "name": "BADC Teletalk",
+      "url": "http://badc.teletalk.com.bd/",
+      "category": "official-government",
+      "status": "error",
+      "message": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)>"
+    },
+    {
+      "name": "BJRI Teletalk",
+      "url": "http://bjri.teletalk.com.bd/",
+      "category": "official-government",
+      "status": "error",
+      "message": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)>"
+    },
+    {
+      "name": "Department of Livestock Services",
+      "url": "http://job.dls.gov.bd/",
+      "category": "official-government",
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "http://job.dls.gov.bd/",
+      "contentType": "text/html; charset=UTF-8",
+      "bytesRead": 26943,
+      "robotsPolicy": null,
+      "signals": {
+        "jobPostingJsonLd": false,
+        "rssOrAtom": false,
+        "deadlineTerms": false,
+        "jobTerms": true
+      }
+    },
+    {
+      "name": "Bangladesh Shipping Corporation",
+      "url": "https://job.bsc.gov.bd/",
+      "category": "official-government",
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://job.bsc.gov.bd/",
+      "contentType": "text/html; charset=UTF-8",
+      "bytesRead": 91845,
+      "robotsPolicy": null,
+      "signals": {
+        "jobPostingJsonLd": false,
+        "rssOrAtom": false,
+        "deadlineTerms": false,
+        "jobTerms": true
+      }
+    },
+    {
+      "name": "Bangladesh Coast Guard",
+      "url": "https://jobs.coastguard.gov.bd/",
+      "category": "official-government",
+      "status": "error",
+      "message": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
+    },
+    {
+      "name": "Bangladesh Computer Council recruitment",
+      "url": "https://recruitment.bcc.gov.bd/exam/?lang=en",
+      "category": "official-government",
+      "status": "error",
+      "message": "<urlopen error timed out>"
+    },
+    {
+      "name": "Bdjobs robots policy",
+      "url": "https://bdjobs.com/robots.txt",
+      "category": "robots-policy",
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://bdjobs.com/robots.txt",
+      "contentType": "text/plain",
+      "bytesRead": 963,
+      "robotsPolicy": {
+        "collectorAllowed": false,
+        "checkedUrl": "https://bdjobs.com/h/jobs/",
+        "note": "Conservative check of all wildcard robots groups; not a vacancy feed."
+      },
+      "signals": {
+        "jobPostingJsonLd": false,
+        "rssOrAtom": false,
+        "deadlineTerms": false,
+        "jobTerms": true
+      }
+    },
+    {
+      "name": "CV Bazar robots policy",
+      "url": "https://cvbazar.com/robots.txt",
+      "category": "robots-policy",
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://cvbazar.com/robots.txt",
+      "contentType": "text/plain",
+      "bytesRead": 129,
+      "robotsPolicy": {
+        "collectorAllowed": true,
+        "checkedUrl": "https://cvbazar.com/jobs/",
+        "note": "Conservative check of all wildcard robots groups; not a vacancy feed."
+      },
+      "signals": {
+        "jobPostingJsonLd": false,
+        "rssOrAtom": false,
+        "deadlineTerms": false,
+        "jobTerms": false
+      }
+    },
+    {
+      "name": "CircularBD robots policy",
+      "url": "https://www.circularbd.com/robots.txt",
+      "category": "robots-policy",
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.circularbd.com/robots.txt",
+      "contentType": "text/plain; charset=utf-8",
+      "bytesRead": 24,
+      "robotsPolicy": {
+        "collectorAllowed": true,
+        "checkedUrl": "https://www.circularbd.com/alljobs",
+        "note": "Conservative check of all wildcard robots groups; not a vacancy feed."
+      },
+      "signals": {
+        "jobPostingJsonLd": false,
+        "rssOrAtom": false,
+        "deadlineTerms": false,
+        "jobTerms": false
+      }
+    },
+    {
+      "name": "DhakaCareers robots policy",
+      "url": "https://dhakacareers.com/robots.txt",
+      "category": "robots-policy",
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://dhakacareers.com/robots.txt",
+      "contentType": "text/plain; charset=utf-8",
+      "bytesRead": 173,
+      "robotsPolicy": {
+        "collectorAllowed": true,
+        "checkedUrl": "https://dhakacareers.com/jobs/",
+        "note": "Conservative check of all wildcard robots groups; not a vacancy feed."
+      },
+      "signals": {
+        "jobPostingJsonLd": false,
+        "rssOrAtom": false,
+        "deadlineTerms": false,
+        "jobTerms": true
+      }
+    },
+    {
+      "name": "The CV Guy robots policy",
+      "url": "https://thecvguy.net/robots.txt",
+      "category": "robots-policy",
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://thecvguy.net/robots.txt",
+      "contentType": "text/plain; charset=utf-8",
+      "bytesRead": 116,
+      "robotsPolicy": {
+        "collectorAllowed": true,
+        "checkedUrl": "https://thecvguy.net/jobs-and-careertips/",
+        "note": "Conservative check of all wildcard robots groups; not a vacancy feed."
+      },
+      "signals": {
+        "jobPostingJsonLd": false,
+        "rssOrAtom": false,
+        "deadlineTerms": false,
+        "jobTerms": false
+      }
+    }
+  ],
+  "summary": {
+    "total": 23,
+    "reachable": 13,
+    "httpErrors": 0,
+    "errors": 10
+  }
+}

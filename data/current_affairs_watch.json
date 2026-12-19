@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-19T18:59:10+06:00",
+  "checkedAt": "2026-12-19T19:09:49+06:00",
   "status": "warning",
   "feedSuccess": 7,
   "feedTotal": 9,
@@ -42,7 +42,7 @@
     {
       "source": "Jago News 24",
       "status": "ok",
-      "items": 6
+      "items": 5
     },
     {
       "source": "BBC World",
@@ -248,6 +248,19 @@
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/worldbiz/europe/offered-job-not-war-southeast-asians-duped-russias-fight-1636936",
       "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-7f4500b30dcb29b4",
+      "category": "bd",
+      "date": "2026-12-19",
+      "title": "প্রধানমন্ত্রী তারেক রহমানের ভারত সফর নিয়ে আবার আলোচনা",
+      "title_bn": "",
+      "summary": "",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/video/bangladesh/p1oczdlcir",
+      "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
     },
@@ -465,7 +478,7 @@
       "date": "2026-12-19",
       "title": "প্রযুক্তির ব্যবহারকারী নয়, উৎপাদন ও রপ্তানিকারক হতে হবে বাংলাদেশ",
       "title_bn": "",
-      "summary": "বাংলাদেশকে শুধু প্রযুক্তির ব্যবহারকারী নয়, বরং প্রযুক্তি উৎপাদন ও রপ্তানিকারক দেশ হিসেবে গড়ে তুলতে হবে বলে মন্তব্য করেছেন ডাক, টেলিযোগাযোগ ও তথ্যপ্রযুক্তিমন্ত্রী ফকির মাহবুব আনাম....",
+      "summary": "প্রযুক্তির ব্যবহারকারী নয়, উৎপাদন ও রপ্তানিকারক হতে হবে বাংলাদেশ",
       "source": "Jago News 24",
       "url": "https://www.jagonews24.com/country/news/1191801",
       "language": "bn",
@@ -819,19 +832,6 @@
       "summary": "Central bank officials are meeting top officials of 20 banks to discuss ways to increase lending",
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/economy/banking/cenbank-pushes-banks-expand-sme-and-retail-loans-asks-time-bound-action-plan-1636386",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-9779cf4496b490b2",
-      "category": "intl",
-      "date": "2026-12-18",
-      "title": "Defying Trump, Republican Congress overrides veto, Epstein files bill becomes law",
-      "title_bn": "ট্রাম্পকে অস্বীকার করে, রিপাবলিকান কংগ্রেস ভেটোকে অগ্রাহ্য করে, এপস্টেইন ফাইল বিল আইনে পরিণত হয়",
-      "summary": "Trump, who socialised extensively with Epstein in the 1990s and ​2000s, said he was never friends with the financier and had nothing to hide. \"All I&#039;m doing is protecting the Constitution of the United States,\" he said in a phone call to a business forum.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/worldbiz/usa/defying-trump-republican-congress-quickly-overrides-his-epstein-veto-1636351",
       "language": "en",
       "verified": false,
       "recordType": "publisher-headline"
