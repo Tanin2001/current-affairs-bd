@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-20T21:52:09+06:00",
+  "checkedAt": "2026-12-21T01:45:31+06:00",
   "status": "warning",
   "feedSuccess": 8,
   "feedTotal": 10,
-  "newItems": 5,
-  "translatedTitles": 3,
+  "newItems": 10,
+  "translatedTitles": 7,
   "feeds": [
     {
       "source": "Bangla News 24",
@@ -16,7 +16,7 @@
     {
       "source": "Prothom Alo",
       "status": "ok",
-      "items": 4
+      "items": 2
     },
     {
       "source": "bdnews24",
@@ -31,7 +31,7 @@
     {
       "source": "The Daily Star",
       "status": "ok",
-      "items": 0
+      "items": 1
     },
     {
       "source": "Jugantor",
@@ -52,7 +52,7 @@
     {
       "source": "BBC World",
       "status": "ok",
-      "items": 3
+      "items": 4
     },
     {
       "source": "UN News",
@@ -62,6 +62,19 @@
   ],
   "items": [
     {
+      "id": "watch-b7d52799b4c2a68a",
+      "category": "bd",
+      "date": "2026-12-20",
+      "title": "'Could he bowl slow even if he wanted to?': Rubel sees no brakes on Rana",
+      "title_bn": "'তিনি চাইলেও স্লো বোলিং করতে পারতেন?': রুবেল দেখেন রানার কোনো ব্রেক নেই",
+      "summary": "The Bangladesh fast bowler, who had missed several key national team assignments during his lengthy lay-off, is now closing in on a return to competitive cricket.",
+      "source": "The Daily Star",
+      "url": "https://www.thedailystar.net/sports/cricket/news/could-he-bowl-slow-even-if-he-wanted-rubel-sees-no-brakes-rana-4365491",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
       "id": "watch-ca27c72c90ff15c0",
       "category": "bd",
       "date": "2026-12-20",
@@ -70,6 +83,19 @@
       "summary": "He wants 45 percent to go to corporate borrowers, 35 percent to cottage, micro, small and medium enterprises (CMSME), and 20 percent to retail customers by the end of the next year",
       "source": "The Daily Star",
       "url": "https://www.thedailystar.net/business/news/governor-asks-banks-raise-capita-loans-tk-30000-nationwide-4365436",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-0426d6902b729669",
+      "category": "bd",
+      "date": "2026-12-20",
+      "title": "DSE approves transfer of 8.2 lakh Navana CNG, Aftab Automobiles shares to City Bank",
+      "title_bn": "সিটি ব্যাংকে 8.2 লাখ নাভানা সিএনজি, আফতাব অটোমোবাইলসের শেয়ার হস্তান্তরের অনুমোদন দিয়েছে ডিএসই",
+      "summary": "The transfers must be completed outside the stock exchange’s regular trading system within 30 working days from 17 December 2026.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/economy/stocks/dse-approves-transfer-82-lakh-navana-cng-aftab-automobiles-shares-city-bank-1638641",
       "language": "en",
       "verified": false,
       "recordType": "publisher-headline"
@@ -114,19 +140,6 @@
       "recordType": "publisher-headline"
     },
     {
-      "id": "watch-5b6e83e147d7bd45",
-      "category": "bd",
-      "date": "2026-12-20",
-      "title": "BTRC to auction 8.4 MHz Spectrum in 900 MHz Band tomorrow",
-      "title_bn": "BTRC আগামীকাল 900 MHz ব্যান্ডে 8.4 MHz স্পেকট্রাম নিলাম করবে",
-      "summary": "According to the BTRC, the extended 900MHz band is an expansion of the low-band mobile spectrum, which is used to improve the coverage and performance of voice and data networks.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/bangladesh/telecom/btrc-auction-84-mhz-spectrum-900-mhz-band-tomorrow-1638501",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
       "id": "watch-27e8e00dfe487827",
       "category": "intl",
       "date": "2026-12-20",
@@ -135,6 +148,19 @@
       "summary": "Trump says report on election fraud, foreign interference submitted on time, remains classified.",
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/worldbiz/usa/trump-says-report-election-fraud-foreign-interference-submitted-time-1638506",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-5b6e83e147d7bd45",
+      "category": "bd",
+      "date": "2026-12-20",
+      "title": "BTRC to auction 8.4 MHz Spectrum in 900 MHz Band tomorrow",
+      "title_bn": "BTRC আগামীকাল 900 MHz ব্যান্ডে 8.4 MHz স্পেকট্রাম নিলাম করবে",
+      "summary": "According to the BTRC, the extended 900MHz band is an expansion of the low-band mobile spectrum, which is used to improve the coverage and performance of voice and data networks.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/bangladesh/telecom/btrc-auction-84-mhz-spectrum-900-mhz-band-tomorrow-1638501",
       "language": "en",
       "verified": false,
       "recordType": "publisher-headline"
@@ -266,6 +292,32 @@
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/features/panorama/shrinking-shingara-inflation-official-data-fails-capture-1637856",
       "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-a5c0ebabaaa656c1",
+      "category": "bd",
+      "date": "2026-12-20",
+      "title": "দুই লাখ টাকা জরিমানার বিষয়টি তদন্ত ও আদায় করা অর্থ ফেরত চেয়ে আবেদন নিষ্পত্তির নির্দেশ",
+      "title_bn": "",
+      "summary": "বেআইনিভাবে জরিমানা আরোপ ও তা আদায়ের অভিযোগের নিরপেক্ষ তদন্ত ও প্রযোজ্য ক্ষেত্রে বিভাগীয় ব্যবস্থা গ্রহণ ও আদায় করা ওই অর্থ ফেরত চেয়ে একটি ব্যবসাপ্রতিষ্ঠানের করা আবেদন নিষ্পত্তি করতে নির্দেশ দিয়েছেন হাইকোর্ট।",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/bangladesh/9lanobqjm3",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-2876cf5b52edfc0e",
+      "category": "bd",
+      "date": "2026-12-20",
+      "title": "থানচির চার ও বিলাইছড়ির এক ইউনিয়নে নির্বাচন স্থগিত",
+      "title_bn": "",
+      "summary": "",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/bangladesh/district/9f79v97gp8",
+      "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
     },
@@ -460,6 +512,19 @@
       "summary": "সাবেক সংসদ সদস্য ও কার্যক্রম নিষিদ্ধ আওয়ামী লীগ নেতা এম এ জাহেরের ওই ইটভাটা এখন পরিচালনা করছেন বিএনপি নেতা মোরশেদ আলম।",
       "source": "Prothom Alo",
       "url": "https://www.prothomalo.com/bangladesh/district/pq6yo867yt",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-5b4070060c9a6cb5",
+      "category": "bd",
+      "date": "2026-12-20",
+      "title": "জাহাঙ্গীর কবির নানকের ঘনিষ্ঠ সহযোগী রিমন গ্রেফতার",
+      "title_bn": "",
+      "summary": "রাজধানীর আদাবর থেকে নিষিদ্ধ সংগঠন ছাত্রলীগের ঢাকা মহানগর উত্তরের সহ-সম্পাদক মো. রিমনকে গ্রেফতার করা হয়েছে...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/politics/news/1192211",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
@@ -725,10 +790,23 @@
       "recordType": "publisher-headline"
     },
     {
+      "id": "watch-97497cf92b3aea16",
+      "category": "intl",
+      "date": "2026-12-20",
+      "title": "Vance calls out hecklers as he's booed at conservative conference",
+      "title_bn": "ভ্যান্স রক্ষণশীল সম্মেলনে হেকলারদের ডাকে",
+      "summary": "The vice-president hits out at \"ankle-biters\" as protesters in the crowd chant against the Iran war.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
       "id": "watch-40b8c44c0b1e2769",
       "category": "intl",
       "date": "2026-12-20",
-      "title": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
+      "title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
       "title_bn": "ইসরায়েলে সরকারবিরোধী বিক্ষোভ সহিংস হয়ে উঠলে পুলিশ কর্মকর্তা আহত হয়েছেন",
       "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
       "source": "BBC World",
@@ -759,84 +837,6 @@
       "summary": "A schoolgirl in a sexually explicit photograph she never took. Parents watching a video of a kidnapping that never happened. A foreign minister apparently speaking words he never uttered. Welcome to the world of deepfakes, where even the evidence of our own eyes and ears can no longer be taken for granted.",
       "source": "UN News",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169022",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-e2103a97819bdec5",
-      "category": "intl",
-      "date": "2026-12-19",
-      "title": "Trump administration moves to send Israel nearly $7b in arms, officials say",
-      "title_bn": "কর্মকর্তারা বলছেন, ট্রাম্প প্রশাসন ইসরাইলকে প্রায় ৭ বিলিয়ন ডলারের অস্ত্র পাঠাতে চলেছে",
-      "summary": "Package includes heavy bombs and $1bn in interceptor missiles.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/world/trump-administration-moves-send-israel-nearly-7b-arms-officials-say-1637801",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-8e166fcd1dd6172a",
-      "category": "bd",
-      "date": "2026-12-19",
-      "title": "Bangladesh retains top spot in EU denim market despite export decline",
-      "title_bn": "রপ্তানি কমলেও ইইউ ডেনিমের বাজারে শীর্ষস্থান ধরে রেখেছে বাংলাদেশ",
-      "summary": "Shipments fall 2.02%, but October exports rebound sharply.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/economy/rmg/bangladesh-retains-top-spot-eu-denim-market-despite-export-decline-1637766",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-24d38d23eb8386b1",
-      "category": "bd",
-      "date": "2026-12-19",
-      "title": "Govt schools return to admission tests after 7 years, students get 5 choices",
-      "title_bn": "সরকারি স্কুলগুলো ৭ বছর পর ভর্তি পরীক্ষায় ফিরছে, শিক্ষার্থীরা পায় ৫টি পছন্দ",
-      "summary": "The unified system replaces the previous cluster-based process, allowing candidates to sit one exam per class and rank five preferred schools for admission.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/bangladesh/education/govt-schools-return-admission-tests-after-7-years-students-get-5-choices",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-0de9ffdd08207e63",
-      "category": "intl",
-      "date": "2026-12-19",
-      "title": "Delhi Court orders FIR against Sonia Gandhi over electoral roll entry",
-      "title_bn": "ভোটার তালিকা এন্ট্রি নিয়ে সোনিয়া গান্ধীর বিরুদ্ধে এফআইআর করার নির্দেশ দিল দিল্লি আদালত",
-      "summary": "The complaint was filed by advocate Vikas Tripathi, who alleged that Sonia Gandhi&#039;s name was included in the electoral rolls in 1980 despite her not being an Indian citizen at the time.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/world/south-asia/delhi-court-orders-fir-against-sonia-gandhi-over-electoral-roll-entry-1637371",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-0522f9c1e77dc395",
-      "category": "intl",
-      "date": "2026-12-19",
-      "title": "G20 government debt-to-GDP ratios: IMF&#039;s 2026 projections",
-      "title_bn": "G20 সরকারের ঋণ থেকে GDP অনুপাত: IMF এর 2026 অনুমান",
-      "summary": "",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/infograph/numbers/g20-government-debt-gdp-ratios-imfs-2026-projections-1637356",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-60e5dfa8ae6f3cb4",
-      "category": "bd",
-      "date": "2026-12-19",
-      "title": "Unconstitutional laws will be struck down: Chief justice",
-      "title_bn": "অসাংবিধানিক আইন ভেঙে দেওয়া হবে: প্রধান বিচারপতি",
-      "summary": "The chief justice made the remarks at the 61st annual conference of the Bangladesh Judicial Service Association in Dhaka today (19 December).",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/bangladesh/unconstitutional-laws-will-be-struck-down-chief-justice-1637326",
       "language": "en",
       "verified": false,
       "recordType": "publisher-headline"
