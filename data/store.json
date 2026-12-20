@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T03:24:12Z",
+  "updatedAt": "2026-12-20T03:26:54Z",
   "note": "Historical archives use up to 30 linked newspaper clippings per month from the Bangladesh Parliament Library e-Clipping service for 2025 and 2026; these are selected linked headlines, not full-text newspaper reproductions. Curated exam-focused Current Affairs are maintained separately in data/current_affairs.json, with Bangladesh and International categories and related MCQs in Quiz Center. The live RSS/Teletalk collector runs on an approximate 15-minute GitHub Actions schedule.",
   "editions": [
     {
       "date": "2026-12-20",
       "source": "live-feed",
-      "updatedAt": "2026-12-20T03:23:27Z",
+      "updatedAt": "2026-12-20T03:26:15Z",
       "title_en": "Daily Current Affairs — 2026-12-20",
       "title_bn": "দৈনিক কারেন্ট অ্যাফেয়ার্স — 2026-12-20",
       "top": [
@@ -335,7 +335,8 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only"
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-20"
             },
             {
               "src": "Prothom Alo",
@@ -351,7 +352,8 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only"
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-20"
             },
             {
               "src": "Prothom Alo",
@@ -63924,7 +63926,7 @@
     {
       "date": "2026-12",
       "source": "researched-archive",
-      "updatedAt": "2026-12-20T03:23:27Z",
+      "updatedAt": "2026-12-20T03:26:15Z",
       "title_en": "December 2026 — Monthly Affairs",
       "title_bn": "মাসিক কারেন্ট অ্যাফেয়ার্স — ডিসেম্বর ২০২৬",
       "top": [
@@ -89667,7 +89669,8 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only"
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-20"
             },
             {
               "src": "Prothom Alo",
@@ -89683,7 +89686,8 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only"
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-20"
             },
             {
               "src": "Prothom Alo",
@@ -119239,7 +119243,7 @@
     {
       "date": "2026",
       "source": "researched-archive",
-      "updatedAt": "2026-12-20T03:23:27Z",
+      "updatedAt": "2026-12-20T03:26:15Z",
       "title_en": "Yearly Current Affairs — 2026",
       "title_bn": "বার্ষিক কারেন্ট অ্যাফেয়ার্স — ২০২৬",
       "top": [
@@ -145464,7 +145468,8 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only"
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-20"
             },
             {
               "src": "Prothom Alo",
@@ -145480,7 +145485,8 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only"
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-20"
             },
             {
               "src": "Prothom Alo",
@@ -175749,7 +175755,7 @@
   "digest": [
     {
       "date": "2026-12-20",
-      "updatedAt": "2026-12-20T03:23:27Z",
+      "updatedAt": "2026-12-20T03:26:15Z",
       "topics": [
         {
           "cat": "bd",
@@ -228010,7 +228016,7 @@
     ]
   },
   "collectorStatus": {
-    "checkedAt": "2026-12-20T03:24:12Z",
+    "checkedAt": "2026-12-20T03:26:54Z",
     "intervalMinutes": 15,
     "status": "warning",
     "feeds": [
@@ -228043,7 +228049,7 @@
         "source": "The Daily Star",
         "status": "ok",
         "items": 10,
-        "seconds": 0.0
+        "seconds": 0.1
       },
       {
         "source": "Jugantor",
@@ -228056,25 +228062,25 @@
         "source": "Jago News 24",
         "status": "ok",
         "items": 80,
-        "seconds": 0.8
+        "seconds": 0.3
       },
       {
         "source": "BBC News বাংলা",
         "status": "ok",
         "items": 10,
-        "seconds": 0.3
+        "seconds": 0.2
       },
       {
         "source": "BBC World",
         "status": "ok",
         "items": 21,
-        "seconds": 0.3
+        "seconds": 0.1
       },
       {
         "source": "UN News",
         "status": "ok",
         "items": 11,
-        "seconds": 0.1
+        "seconds": 0.0
       }
     ],
     "feedSuccess": 8,
@@ -228084,7 +228090,7 @@
       "status": "ok",
       "activeJobs": 41,
       "circularLinks": 28,
-      "checkedAt": "2026-12-20T03:24:12Z"
+      "checkedAt": "2026-12-20T03:26:54Z"
     },
     "privateJobs": {
       "status": "error",
@@ -228094,9 +228100,9 @@
       "checkedAt": "2026-12-19"
     },
     "privateJobsChanged": false,
-    "newRssStories": 9,
+    "newRssStories": 0,
     "existingStoriesEnriched": 0,
-    "legacyPlaceholdersRemoved": 1016,
+    "legacyPlaceholdersRemoved": 1025,
     "titleBackfillAttempts": 2,
     "archiveHeadlinesAdded": 0,
     "jobsChanged": false,

@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-20T03:23:27Z",
+  "checkedAt": "2026-12-20T03:26:15Z",
   "purpose": "availability-only; not proof of a current vacancy",
   "sources": [
     {
@@ -99,7 +99,7 @@
       "httpStatus": 200,
       "finalUrl": "https://bjsc.gov.bd",
       "contentType": "text/html",
-      "bytesRead": 42841,
+      "bytesRead": 50070,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
