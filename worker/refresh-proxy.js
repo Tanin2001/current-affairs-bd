@@ -4,6 +4,7 @@
  * Required secret: GITHUB_TOKEN (fine-grained PAT for this repository,
  * Actions: Read and write; Metadata: Read-only).
  */
+let lastAcceptedAt = 0;
 export default {
   async fetch(request, env) {
     const origin = request.headers.get("Origin") || "";
@@ -35,6 +36,10 @@ export default {
         message: "Add the GITHUB_TOKEN Worker secret before updates can run."
       }, { status: 503, headers: { ...cors, "Content-Type": "application/json" } });
     }
+    if (Date.now() - lastAcceptedAt < 60000) {
+      return Response.json({ ok: false, code: "COOLDOWN", message: "Please wait one minute before requesting another update." }, { status: 429, headers: { ...cors, "Content-Type": "application/json" } });
+    }
+    lastAcceptedAt = Date.now();
 
     const github = await fetch(
       "https://api.github.com/repos/Tanin2001/current-affairs-bd/actions/workflows/live-updates.yml/dispatches",
