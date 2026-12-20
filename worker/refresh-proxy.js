@@ -48,7 +48,7 @@ export default {
         headers: {
           "Authorization": "Bearer " + env.GITHUB_TOKEN,
           "Accept": "application/vnd.github+json",
-          "X-GitHub-Api-Version": "2022-11-28",
+          "X-GitHub-Api-Version": "2026-03-10",
           "Content-Type": "application/json",
           "User-Agent": "Current-Affairs-BD-One-Click-Manager"
         },
