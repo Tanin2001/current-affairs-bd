@@ -1,0 +1,119 @@
+#!/usr/bin/env python3
+"""Priority-only publisher for Current Affairs source leads and job circulars.
+
+This mode deliberately does not touch RSS editions, Home top headlines, archive
+roll-ups, or digest content. It updates only the Current Affairs watch feed and
+the jobs collection inside data/store.json.
+"""
+from __future__ import annotations
+
+import datetime as dt
+import json
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+ROOT = Path(__file__).resolve().parents[1]
+STORE = ROOT / "data" / "store.json"
+WATCH = ROOT / "data" / "current_affairs_watch.json"
+TZ = ZoneInfo("Asia/Dhaka")
+
+import sys
+sys.path.insert(0, str(ROOT / "scripts"))
+import live_collector as collector
+
+
+def main() -> int:
+    store = json.loads(STORE.read_text(encoding="utf-8"))
+    store.setdefault("jobs", [])
+
+    group = next((g for g in store["jobs"] if g.get("id") == "teletalk-live-circulars"), None)
+    previous_items = {x.get("id"): x for x in (group or {}).get("items", []) if isinstance(x, dict) and x.get("id")}
+
+    fresh_jobs = collector.collect_jobs()
+    job_changed = False
+    if fresh_jobs is not None:
+        if group is None:
+            group = {"id": "teletalk-live-circulars", "items": []}
+            store["jobs"].append(group)
+        merged = dict(previous_items)
+        incoming_ids = set()
+        for item in fresh_jobs:
+            ident = item.get("id")
+            if not ident:
+                continue
+            old = previous_items.get(ident, {})
+            item["added"] = old.get("added", item.get("added") or dt.datetime.now(TZ).date().isoformat())
+            merged[ident] = item
+            incoming_ids.add(ident)
+        for ident, old in merged.items():
+            if ident not in incoming_ids and old.get("status") in ("open", "live"):
+                old["status"] = "not-listed"
+        new_items = list(merged.values())
+        job_changed = json.dumps(new_items, ensure_ascii=False, sort_keys=True) != json.dumps((group or {}).get("items", []), ensure_ascii=False, sort_keys=True)
+        group["items"] = new_items
+        group["checked"] = dt.datetime.now(TZ).date().isoformat()
+        group["source"] = collector.TELETALK_STATUS.get("source", "Alljobs by Teletalk")
+        group["lastStatus"] = collector.TELETALK_STATUS.get("status", "unknown")
+
+    watch = {}
+    if WATCH.exists():
+        try:
+            watch = json.loads(WATCH.read_text(encoding="utf-8"))
+        except Exception:
+            watch = {}
+
+    checked_at = dt.datetime.now(TZ).isoformat(timespec="seconds")
+    all_jobs = (group or {}).get("items", [])
+    today = dt.datetime.now(TZ).date()
+    def is_open(item):
+        if item.get("status") not in (None, "open", "live"):
+            return False
+        end = item.get("end")
+        if not end:
+            return True
+        try:
+            return dt.date.fromisoformat(str(end)[:10]) >= today
+        except Exception:
+            return False
+
+    government_count = sum(1 for x in all_jobs if (x.get("sector") or "government") == "government" and is_open(x))
+    private_count = sum(1 for x in all_jobs if x.get("sector") == "private" and is_open(x))
+    priority_status = {
+        "checkedAt": checked_at,
+        "mode": "priority-only",
+        "currentAffairs": {
+            "status": watch.get("status", "unknown"),
+            "items": len(watch.get("items", [])),
+            "newItems": watch.get("newItems", 0),
+            "feedSuccess": watch.get("feedSuccess", 0),
+            "feedTotal": watch.get("feedTotal", 0),
+            "latestSourceDate": max((x.get("date", "") for x in watch.get("items", []) if x.get("date")), default=""),
+        },
+        "jobs": {
+            **collector.TELETALK_STATUS,
+            "governmentOpen": government_count,
+            "privateOpen": private_count,
+            "changed": job_changed,
+        },
+        "result": "published" if fresh_jobs is not None else "partial-source-check",
+        "note": "Priority-only update: Current Affairs publisher leads and official job listings. General RSS/Home headlines and archive editions were not modified.",
+    }
+    store["priorityRefreshStatus"] = priority_status
+    STORE.write_text(json.dumps(store, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(json.dumps({
+        "mode": "priority-only",
+        "currentAffairsLeads": priority_status["currentAffairs"]["items"],
+        "currentAffairsNewLeads": priority_status["currentAffairs"]["newItems"],
+        "healthyAffairsFeeds": f'{priority_status["currentAffairs"]["feedSuccess"]}/{priority_status["currentAffairs"]["feedTotal"]}',
+        "governmentOpen": government_count,
+        "privateOpen": private_count,
+        "jobsSourceStatus": collector.TELETALK_STATUS.get("status"),
+        "jobsChanged": job_changed,
+    }, ensure_ascii=False))
+    # Source failures remain visible in priorityRefreshStatus but don't discard the
+    # last known good jobs or prevent the other data source from publishing.
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
