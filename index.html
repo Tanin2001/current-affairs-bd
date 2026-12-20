@@ -401,7 +401,24 @@ function rCurrentAffairs(a){
   });
   a.appendChild(regions);
   if(years.length){var yr=h('div','chips');var opts=[['all',L==='en'?'All years':'সব বছর']].concat(years.map(function(y){return [y,y]}));opts.forEach(function(x){var b=h('button','chip'+(year===x[0]?' on':''),x[1]);b.onclick=function(){window.CA_AFFAIR_YEAR=x[0];render()};yr.appendChild(b)});a.appendChild(yr)}
-  if(!list.length){var empty=h('div','card empty');empty.appendChild(h('div','big','📖'));empty.appendChild(h('h3','',L==='en'?'No affairs in this filter yet':'এই বিভাগে এখনো কোনো তথ্য নেই'));empty.appendChild(h('p','',L==='en'?'The historical archive is being expanded. Only source-supported exam-relevant facts should be added.':'পুরোনো বছরের আর্কাইভ সম্প্রসারণ করা হচ্ছে। কেবল নির্ভরযোগ্য সূত্রে যাচাইকৃত ও পরীক্ষার উপযোগী তথ্যই যোগ করা হবে।'));a.appendChild(empty);return}
+  var recentLeads=(AW||[]).filter(function(x){return (x.category||'intl')===region&&(year==='all'||String(x.date||'').slice(0,4)===year)}).sort(function(x,y){return String(y.date||'').localeCompare(String(x.date||''))});
+  if(recentLeads.length){
+    var watch=h('div','card');watch.appendChild(h('h3','sh',L==='en'?'⚡ Latest Current Affairs source updates':'⚡ সর্বশেষ Current Affairs সূত্র'));
+    watch.appendChild(h('p','src',L==='en'?'Fresh exam-relevant publisher leads. These are not independently fact-checked and are not yet full curated affairs or MCQs. Open the original source before relying on a claim.':'নতুন পরীক্ষাসংশ্লিষ্ট সংবাদসূত্রের শিরোনাম। এগুলো এখনো স্বাধীনভাবে যাচাই করা পূর্ণাঙ্গ Current Affairs বা MCQ নয়। কোনো তথ্য ব্যবহারের আগে মূল সংবাদসূত্র খুলে যাচাই করুন।'));
+    watch.appendChild(h('div','src',N(recentLeads.length)+(L==='en'?' recent source leads':'টি সাম্প্রতিক সূত্র')));
+    recentLeads.slice(0,20).forEach(function(x){
+      var row=h('div','it');
+      var titleText=L==='en'?(x.title||x.title_bn||''):(x.title_bn||x.title||'');
+      row.appendChild(h('b','',titleText));
+      if(L==='both'&&x.title&&x.title_bn&&x.title!==x.title_bn)row.appendChild(h('div','e',x.title));
+      row.appendChild(h('div','src','📅 '+(x.date||'')+' • '+(x.source||'Publisher')));
+      if(x.summary)row.appendChild(h('p','src',x.summary));
+      if(x.url)row.appendChild(link('src',L==='en'?'Open original report ↗':'মূল সংবাদ পড়ুন ↗',x.url));
+      watch.appendChild(row);
+    });
+    a.appendChild(watch);
+  }
+  if(!list.length&&!recentLeads.length{var empty=h('div','card empty');empty.appendChild(h('div','big','📖'));empty.appendChild(h('h3','',L==='en'?'No affairs in this filter yet':'এই বিভাগে এখনো কোনো তথ্য নেই'));empty.appendChild(h('p','',L==='en'?'The historical archive is being expanded. Only source-supported exam-relevant facts should be added.':'পুরোনো বছরের আর্কাইভ সম্প্রসারণ করা হচ্ছে। কেবল নির্ভরযোগ্য সূত্রে যাচাইকৃত ও পরীক্ষার উপযোগী তথ্যই যোগ করা হবে।'));a.appendChild(empty);return}
   list.forEach(function(item,idx){
     var card=h('div','card sec'),title=h('div','pt');title.appendChild(h('div','n',N(idx+1)));var tw=h('div','tx');
     if(L==='en')tw.appendChild(h('div','e',item.title_en||item.title_bn||''));else{tw.appendChild(h('div','b',item.title_bn||item.title_en||''));if(L==='both'&&item.title_en)tw.appendChild(h('div','e',item.title_en))}
@@ -546,7 +563,7 @@ async function runFullUpdate(btn){
       if(response.status===429)throw new Error(L==='en'?'An update was requested recently. Please wait a moment.':'সম্প্রতি একটি আপডেট চালু হয়েছে। কিছুক্ষণ অপেক্ষা করুন।');
       throw new Error(result.message||result.error||('Update request failed ('+response.status+').'));
     }
-    toast(L==='en'?'Priority update started: Current Affairs source leads, Private & Government Jobs, then news and archives. Waiting for results…':'Priority update শুরু হয়েছে: Current Affairs-এর নতুন সূত্র, বেসরকারি ও সরকারি চাকরি, তারপর খবর ও আর্কাইভ। ফলাফলের অপেক্ষা করছি…');
+    toast(L==='en'?'Priority update started: Current Affairs source leads and Government/Private Jobs first; other news and archives are secondary. Waiting for results…':'Priority update শুরু হয়েছে: Current Affairs-এর নতুন সূত্র, বেসরকারি ও সরকারি চাকরি, তারপর খবর ও আর্কাইভ। ফলাফলের অপেক্ষা করছি…');
     var completed=false,contentChanged=false,curatedChanged=false;
     for(var attempt=0;attempt<18;attempt++){
       await new Promise(function(resolve){setTimeout(resolve,10000)});
@@ -566,7 +583,7 @@ async function runFullUpdate(btn){
     if(curatedChanged){
       toast(L==='en'?'Curated Current Affairs were updated and published.':'Curated Current Affairs-এর তথ্য আপডেট ও প্রকাশিত হয়েছে।');
     }else if(contentChanged){
-      toast(L==='en'?'RSS/jobs/news data updated. Curated Current Affairs did NOT change; use “Open ChatGPT research” to research and publish verified affairs.':'RSS/চাকরি/সংবাদ আপডেট হয়েছে। কিন্তু মূল Current Affairs অপরিবর্তিত—যাচাইকৃত তথ্য যোগ করতে “ChatGPT দিয়ে Research করুন” ব্যবহার করুন।');
+      toast(L==='en'?'Latest Current Affairs source leads and job listings refreshed. No new independently verified curated entries were produced in this run.':'Current Affairs-এর নতুন সংবাদসূত্র ও চাকরির তালিকা আপডেট হয়েছে। তবে এই run-এ নতুন স্বাধীনভাবে যাচাইকৃত পূর্ণাঙ্গ Current Affairs যোগ হয়নি।');
     }else if(completed){
       var privateCount=privateJobStatus&&privateJobStatus.activeJobs||0;
       var privateState=privateJobStatus&&privateJobStatus.status||'unknown';
