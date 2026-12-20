@@ -547,8 +547,10 @@ def _normalize_alljobs_record(record, sector, old_by_id):
     detail_url = str(_api_value(record, "job_detail_url", "jobDetailUrl", "detail_url", "detailUrl", "job_url", "jobUrl", "url"))
     apply_url = str(_api_value(record, "application_site_url", "applicationSiteUrl", "application_url", "applicationUrl", "apply_url", "applyUrl"))
     link = detail_url or apply_url
-    if not link.startswith(("https://", "http://")):
-        link = "https://alljobs.teletalk.com.bd/en/jobs"
+    if link and not link.startswith(("https://", "http://")):
+        link = urljoin("https://alljobs.teletalk.com.bd/", link.lstrip("/"))
+    if not link:
+        link = f"https://alljobs.teletalk.com.bd/jobs/{sector}/{primary_id}"
     vacancy = _api_value(record, "vacancy", "vacancies", "number_of_vacancy", "numberOfVacancy", "total_vacancy", "totalVacancy")
     ident = "alljobs-" + str(primary_id).strip()
     old = old_by_id.get(ident, {})
