@@ -135,7 +135,7 @@ jobs:
               "- Important: this scheduled RSS/job collector does not research or write curated affairs; those require source-checked bilingual editorial updates.",
               f"- Current Affairs source leads awaiting review: {len(watch.get('items', []))}",
               f"- Current Affairs feeds healthy: {watch.get('feedSuccess', 0)}/{watch.get('feedTotal', 0)}",
-              "- Private-sector portals: manual discovery links only; no third-party scraper is enabled due robots/permission restrictions.",
+              "- Official Alljobs API: government and private listings are imported when the source publishes them; third-party portals remain discovery links until automated use is permitted.",
               f"- Official Teletalk jobs source: {govt.get('status', 'unknown')} ({govt.get('activeJobs', 0)} active jobs)",
               f"- RSS feeds healthy: {status.get('feedSuccess', 0)}/{status.get('feedTotal', len(feeds))}",
               f"- New RSS stories: {status.get('newRssStories', 0)}",
@@ -161,7 +161,12 @@ jobs:
             python scripts/current_affairs_watch.py
             python scripts/validate_current_affairs.py
             python scripts/job_source_probe.py
-            python scripts/live_collector.py
+            if [ "${{ inputs.priority_only }}" = "true" ]; then
+              python -m py_compile scripts/priority_refresh.py scripts/live_collector.py
+              python scripts/priority_refresh.py
+            else
+              python scripts/live_collector.py
+            fi
             python -m json.tool data/store.json > /dev/null
             python -m json.tool data/current_affairs_watch.json > /dev/null
             python -m json.tool data/job_source_health.json > /dev/null
@@ -185,7 +190,12 @@ jobs:
             python scripts/current_affairs_watch.py
             python scripts/validate_current_affairs.py
             python scripts/job_source_probe.py
-            python scripts/live_collector.py
+            if [ "${{ inputs.priority_only }}" = "true" ]; then
+              python -m py_compile scripts/priority_refresh.py scripts/live_collector.py
+              python scripts/priority_refresh.py
+            else
+              python scripts/live_collector.py
+            fi
             python -m json.tool data/store.json > /dev/null
             python -m json.tool data/current_affairs_watch.json > /dev/null
             python -m json.tool data/job_source_health.json > /dev/null
