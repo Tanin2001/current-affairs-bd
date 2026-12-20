@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T14:57:16Z",
+  "updatedAt": "2026-12-20T16:49:42Z",
   "language": "bn",
   "description": "২০২৪ থেকে ১৪ ডিসেম্বর ২০২৬ পর্যন্ত বাছাই করা, উৎস-সংযুক্ত গুরুত্বপূর্ণ পরিবর্তন। এটি প্রাথমিক সংস্করণ; আরও যাচাই করা ঘটনা ধাপে ধাপে যোগ হবে।",
   "categories": [
@@ -116,6 +116,26 @@
           "text": "Governor asks banks to raise per capita loans to Tk 30,000 nationwide",
           "source": "The Daily Star",
           "url": "https://www.thedailystar.net/business/news/governor-asks-banks-raise-capita-loans-tk-30000-nationwide-4365436",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-20",
+          "category": "আন্তর্জাতিক",
+          "text": "DSE approves transfer of 8.2 lakh Navana CNG, Aftab Automobiles shares to City Bank",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/economy/stocks/dse-approves-transfer-82-lakh-navana-cng-aftab-automobiles-shares-city-bank-1638641",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-20",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "&#039;I feel unsafe&#039;: Cox&#039;s Bazar Bar president alleges assault, abduction attempt by ex-Chhatra Dal leader",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/i-feel-unsafe-coxs-bazar-bar-president-alleges-assault-abduction-attempt-ex-chhatra-dal",
           "verified": false,
           "recordType": "publisher-headline",
           "language": "en"
@@ -1145,20 +1165,20 @@
     }
   ],
   "lastAutomaticCheck": {
-    "checkedAt": "2026-12-20T14:57:16Z",
+    "checkedAt": "2026-12-20T16:49:42Z",
     "feedsOk": 8,
     "feedsTotal": 10,
-    "newHeadlines": 6,
+    "newHeadlines": 2,
     "feeds": [
       {
         "source": "Bangla News 24",
         "status": "error",
-        "message": "Request failed after 2 attempts: HTTP Error 404: Not Found"
+        "message": "Request failed after 2 attempts: HTTP Error 403: Forbidden"
       },
       {
         "source": "Prothom Alo",
         "status": "ok",
-        "newItems": 2
+        "newItems": 0
       },
       {
         "source": "bdnews24",
@@ -1168,12 +1188,12 @@
       {
         "source": "The Business Standard",
         "status": "ok",
-        "newItems": 3
+        "newItems": 2
       },
       {
         "source": "The Daily Star",
         "status": "ok",
-        "newItems": 1
+        "newItems": 0
       },
       {
         "source": "Jugantor",
