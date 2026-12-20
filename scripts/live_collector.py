@@ -558,6 +558,34 @@ def collect_jagojobs_private(old_by_id=None):
     and stores only title, employer, published/deadline dates and source URL.
     """
     old_by_id = old_by_id or {}
+    previous = [
+        item for item in old_by_id.values()
+        if item.get("source") == "JagoJobs public listing"
+        and item.get("sector") == "private"
+        and item.get("status") == "open"
+        and (not item.get("end") or item.get("end") >= TODAY.isoformat())
+    ]
+    # Respect the latest robots check; a missing/denied policy means no scraping.
+    try:
+        health_path = ROOT / "data" / "job_source_health.json"
+        health = json.loads(health_path.read_text(encoding="utf-8")) if health_path.exists() else {}
+        policy = next((x for x in health.get("sources", []) if x.get("name") == "JagoJobs robots policy"), None)
+        if not policy or policy.get("status") != "ok" or not (policy.get("robotsPolicy") or {}).get("collectorAllowed"):
+            print("JagoJobs collector skipped: latest robots policy is missing or does not allow this path.", file=sys.stderr)
+            return previous
+    except Exception as exc:
+        print(f"JagoJobs robots-policy check unavailable; retaining previous public listings: {exc}", file=sys.stderr)
+        return previous
+    # Avoid repeated detail requests during an immediate manual refresh.
+    recent_checks = [x.get("sourceCheckedAt") for x in previous if x.get("sourceCheckedAt")]
+    if recent_checks:
+        try:
+            last_checked = max(dt.datetime.fromisoformat(x) for x in recent_checks)
+            if (NOW - last_checked).total_seconds() < 600:
+                print(f"JagoJobs public listings reused from recent check at {last_checked.isoformat()}.")
+                return previous
+        except Exception:
+            pass
     try:
         raw = fetch("https://jagojobs.com/", timeout=18, retries=2).decode("utf-8", "replace")
         parser = JagoJobsHomepageParser()
@@ -565,7 +593,7 @@ def collect_jagojobs_private(old_by_id=None):
         unique = {}
         for entry in parser.entries:
             unique[entry["id"]] = entry
-        candidates = list(unique.values())[:12]
+        candidates = list(unique.values())[:8]
 
         def enrich(entry):
             try:
@@ -577,6 +605,7 @@ def collect_jagojobs_private(old_by_id=None):
                 old = old_by_id.get(ident, {})
                 return {
                     "id": ident,
+                    "sourceCheckedAt": NOW.isoformat(timespec="seconds"),
                     "org_en": entry["company"],
                     "title_en": entry["title"],
                     "title_bn": entry["title"],
@@ -601,7 +630,7 @@ def collect_jagojobs_private(old_by_id=None):
         return items
     except Exception as exc:
         print(f"JagoJobs public listing check unavailable: {exc}", file=sys.stderr)
-        return []
+        return previous
 
 
 def parse_api_date(value):
