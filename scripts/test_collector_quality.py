@@ -168,6 +168,16 @@ class CollectorQualityTests(unittest.TestCase):
             "bd",
         )
 
+    def test_archive_rejects_incident_and_low_value_price_headlines(self):
+        self.assertFalse(watch.archive_rules.exam_relevance("কক্সবাজারে ডিসি কার্যালয়ের সামনে ককটেল বিস্ফোরণ", ""))
+        self.assertFalse(watch.archive_rules.exam_relevance("Gold becomes cheaper by Tk3,150 per bhori", ""))
+        self.assertFalse(watch.archive_rules.exam_relevance("Criminals cannot hide behind political identities: IGP", ""))
+        self.assertTrue(watch.archive_rules.exam_relevance("Bangladesh signs a new bilateral trade agreement", ""))
+
+    def test_archive_category_uses_story_subject_not_publisher_language(self):
+        self.assertEqual(collector.archive_rules.archive_category_id("ইসরায়েলকে অস্ত্র দিচ্ছে যুক্তরাষ্ট্র", "bn", "Prothom Alo"), "world")
+        self.assertEqual(collector.archive_rules.archive_category_id("পদ্মা সেতুতে নতুন উদ্যোগ", "bn", "Prothom Alo"), "bangladesh")
+
     def test_routine_personality_and_ceremonial_headlines_are_excluded(self):
         self.assertFalse(watch.archive_rules.exam_relevance(
             "অসুস্থ হেফাজত আমিরকে দেখতে হাসপাতালে নেতারা", ""
