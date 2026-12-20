@@ -4353,68 +4353,6 @@
     "source_name": "BSS"
   },
   {
-    "id": "2026-12-16-hsia-third-terminal-commercial-opening",
-    "date": "2026-12-16",
-    "eventDate": "১৬ ডিসেম্বর ২০২৬",
-    "category_bn": "বাংলাদেশ বিষয়াবলি",
-    "category_en": "Bangladesh Affairs",
-    "title_bn": "হযরত শাহজালাল আন্তর্জাতিক বিমানবন্দরের তৃতীয় টার্মিনাল উদ্বোধন; একই দিন বাণিজ্যিক ফ্লাইট চলাচল শুরু।",
-    "title_en": "Hazrat Shahjalal International Airport’s third terminal was inaugurated and began commercial operations on 16 December 2026.",
-    "place_bn": "ঢাকা, বাংলাদেশ",
-    "details_bn": "১৬ ডিসেম্বর ২০২৬ সন্ধ্যায় রাষ্ট্রপতি মির্জা ফখরুল ইসলাম আলমগীর হযরত শাহজালাল আন্তর্জাতিক বিমানবন্দরের তৃতীয় টার্মিনাল উদ্বোধন করেন। কুয়ালালামপুরগামী বিমান বাংলাদেশ এয়ারলাইন্সের BG 386 ফ্লাইটটি নতুন টার্মিনাল ব্যবহার করে প্রথম বাণিজ্যিক ফ্লাইট হিসেবে ছেড়ে যায়। BSS জানায়, উদ্বোধনের দিন মোট চারটি ফ্লাইট—দুটি আগমন ও দুটি বহির্গমন—টার্মিনালটি ব্যবহারের কথা ছিল। টার্মিনালটির আয়তন প্রায় ২,৩০,০০০ বর্গমিটার এবং নকশাগত বার্ষিক যাত্রী ধারণক্ষমতা ১ কোটি ২০ লাখ। পূর্ণ কার্যক্রম ধাপে ধাপে চালুর লক্ষ্য ২০২৮ সাল।",
-    "details_en": "President Mirza Fakhrul Islam Alamgir inaugurated the third terminal of Hazrat Shahjalal International Airport on 16 December 2026. Biman Bangladesh Airlines flight BG 386, bound for Kuala Lumpur, became its first commercial departure. Four flights—two arrivals and two departures—were scheduled to use it on opening day. The terminal covers about 230,000 square metres, is designed for 12 million passengers annually, and is targeted for full operations in 2028.",
-    "why_bn": "বিমানবন্দরের নাম, প্রথম বাণিজ্যিক ফ্লাইট, টার্মিনালের আয়তন, নকশাগত যাত্রী ধারণক্ষমতা ও পূর্ণ কার্যক্রমের লক্ষ্য-সাল—যোগাযোগ অবকাঠামো ও সাধারণ জ্ঞানভিত্তিক পরীক্ষার উপযোগী তথ্য।",
-    "source_url": "https://www.bssnews.net/news-flash/457517",
-    "source_name": "Bangladesh Sangbad Sangstha (BSS)",
-    "facts": [
-      {
-        "label_bn": "উদ্বোধন",
-        "value_bn": "১৬ ডিসেম্বর ২০২৬"
-      },
-      {
-        "label_bn": "প্রথম বাণিজ্যিক ফ্লাইট",
-        "value_bn": "বিমান বাংলাদেশ এয়ারলাইন্স BG 386; কুয়ালালামপুরগামী"
-      },
-      {
-        "label_bn": "আয়তন",
-        "value_bn": "প্রায় ২,৩০,০০০ বর্গমিটার"
-      },
-      {
-        "label_bn": "নকশাগত বার্ষিক যাত্রী ধারণক্ষমতা",
-        "value_bn": "১ কোটি ২০ লাখ"
-      },
-      {
-        "label_bn": "পূর্ণ কার্যক্রমের লক্ষ্য",
-        "value_bn": "২০২৮ সাল"
-      }
-    ],
-    "mcqs": [
-      {
-        "q_bn": "হযরত শাহজালাল আন্তর্জাতিক বিমানবন্দরের তৃতীয় টার্মিনাল থেকে প্রথম বাণিজ্যিক ফ্লাইট হিসেবে কোনটি ছেড়ে যায়?",
-        "q_en": "Which flight became the first commercial departure from HSIA’s third terminal?",
-        "opts_bn": [
-          "বিমান বাংলাদেশ এয়ারলাইন্সের BG 386",
-          "বিমান বাংলাদেশ এয়ারলাইন্সের BG 305",
-          "ইউএস-বাংলার BS 341",
-          "নভোএয়ারের VQ 901"
-        ],
-        "opts_en": [
-          "Biman Bangladesh Airlines BG 386",
-          "Biman Bangladesh Airlines BG 305",
-          "US-Bangla Airlines BS 341",
-          "Novoair VQ 901"
-        ],
-        "ans": 0,
-        "exp_bn": "কুয়ালালামপুরগামী বিমান বাংলাদেশ এয়ারলাইন্সের BG 386 ফ্লাইটটি নতুন টার্মিনাল থেকে প্রথম বাণিজ্যিক ফ্লাইট হিসেবে ছেড়ে যায়।",
-        "exp_en": "Biman Bangladesh Airlines flight BG 386, bound for Kuala Lumpur, was the first commercial departure.",
-        "cat": "bd",
-        "src": "BSS",
-        "date": "2026-12-16",
-        "url": "https://www.bssnews.net/news-flash/457517"
-      }
-    ]
-  },
-  {
     "id": "2026-12-16-eu-india-free-trade-agreement-signed",
     "date": "2026-12-16",
     "eventDate": "১৬ ডিসেম্বর ২০২৬",
@@ -4490,6 +4428,68 @@
     ]
   },
   {
+    "id": "2026-12-16-hsia-third-terminal-commercial-opening",
+    "date": "2026-12-16",
+    "eventDate": "১৬ ডিসেম্বর ২০২৬",
+    "category_bn": "বাংলাদেশ বিষয়াবলি",
+    "category_en": "Bangladesh Affairs",
+    "title_bn": "হযরত শাহজালাল আন্তর্জাতিক বিমানবন্দরের তৃতীয় টার্মিনাল উদ্বোধন; একই দিন বাণিজ্যিক ফ্লাইট চলাচল শুরু।",
+    "title_en": "Hazrat Shahjalal International Airport’s third terminal was inaugurated and began commercial operations on 16 December 2026.",
+    "place_bn": "ঢাকা, বাংলাদেশ",
+    "details_bn": "১৬ ডিসেম্বর ২০২৬ সন্ধ্যায় রাষ্ট্রপতি মির্জা ফখরুল ইসলাম আলমগীর হযরত শাহজালাল আন্তর্জাতিক বিমানবন্দরের তৃতীয় টার্মিনাল উদ্বোধন করেন। কুয়ালালামপুরগামী বিমান বাংলাদেশ এয়ারলাইন্সের BG 386 ফ্লাইটটি নতুন টার্মিনাল ব্যবহার করে প্রথম বাণিজ্যিক ফ্লাইট হিসেবে ছেড়ে যায়। BSS জানায়, উদ্বোধনের দিন মোট চারটি ফ্লাইট—দুটি আগমন ও দুটি বহির্গমন—টার্মিনালটি ব্যবহারের কথা ছিল। টার্মিনালটির আয়তন প্রায় ২,৩০,০০০ বর্গমিটার এবং নকশাগত বার্ষিক যাত্রী ধারণক্ষমতা ১ কোটি ২০ লাখ। পূর্ণ কার্যক্রম ধাপে ধাপে চালুর লক্ষ্য ২০২৮ সাল।",
+    "details_en": "President Mirza Fakhrul Islam Alamgir inaugurated the third terminal of Hazrat Shahjalal International Airport on 16 December 2026. Biman Bangladesh Airlines flight BG 386, bound for Kuala Lumpur, became its first commercial departure. Four flights—two arrivals and two departures—were scheduled to use it on opening day. The terminal covers about 230,000 square metres, is designed for 12 million passengers annually, and is targeted for full operations in 2028.",
+    "why_bn": "বিমানবন্দরের নাম, প্রথম বাণিজ্যিক ফ্লাইট, টার্মিনালের আয়তন, নকশাগত যাত্রী ধারণক্ষমতা ও পূর্ণ কার্যক্রমের লক্ষ্য-সাল—যোগাযোগ অবকাঠামো ও সাধারণ জ্ঞানভিত্তিক পরীক্ষার উপযোগী তথ্য।",
+    "source_url": "https://www.bssnews.net/news-flash/457517",
+    "source_name": "Bangladesh Sangbad Sangstha (BSS)",
+    "facts": [
+      {
+        "label_bn": "উদ্বোধন",
+        "value_bn": "১৬ ডিসেম্বর ২০২৬"
+      },
+      {
+        "label_bn": "প্রথম বাণিজ্যিক ফ্লাইট",
+        "value_bn": "বিমান বাংলাদেশ এয়ারলাইন্স BG 386; কুয়ালালামপুরগামী"
+      },
+      {
+        "label_bn": "আয়তন",
+        "value_bn": "প্রায় ২,৩০,০০০ বর্গমিটার"
+      },
+      {
+        "label_bn": "নকশাগত বার্ষিক যাত্রী ধারণক্ষমতা",
+        "value_bn": "১ কোটি ২০ লাখ"
+      },
+      {
+        "label_bn": "পূর্ণ কার্যক্রমের লক্ষ্য",
+        "value_bn": "২০২৮ সাল"
+      }
+    ],
+    "mcqs": [
+      {
+        "q_bn": "হযরত শাহজালাল আন্তর্জাতিক বিমানবন্দরের তৃতীয় টার্মিনাল থেকে প্রথম বাণিজ্যিক ফ্লাইট হিসেবে কোনটি ছেড়ে যায়?",
+        "q_en": "Which flight became the first commercial departure from HSIA’s third terminal?",
+        "opts_bn": [
+          "বিমান বাংলাদেশ এয়ারলাইন্সের BG 386",
+          "বিমান বাংলাদেশ এয়ারলাইন্সের BG 305",
+          "ইউএস-বাংলার BS 341",
+          "নভোএয়ারের VQ 901"
+        ],
+        "opts_en": [
+          "Biman Bangladesh Airlines BG 386",
+          "Biman Bangladesh Airlines BG 305",
+          "US-Bangla Airlines BS 341",
+          "Novoair VQ 901"
+        ],
+        "ans": 0,
+        "exp_bn": "কুয়ালালামপুরগামী বিমান বাংলাদেশ এয়ারলাইন্সের BG 386 ফ্লাইটটি নতুন টার্মিনাল থেকে প্রথম বাণিজ্যিক ফ্লাইট হিসেবে ছেড়ে যায়।",
+        "exp_en": "Biman Bangladesh Airlines flight BG 386, bound for Kuala Lumpur, was the first commercial departure.",
+        "cat": "bd",
+        "src": "BSS",
+        "date": "2026-12-16",
+        "url": "https://www.bssnews.net/news-flash/457517"
+      }
+    ]
+  },
+  {
     "id": "2026-12-17-bangladesh-india-ganges-treaty-renewal-talks",
     "date": "2026-12-17",
     "eventDate": "১২ ডিসেম্বর ২০২৬ (চুক্তির ৩০ বছর মেয়াদ শেষ); ১৭ ডিসেম্বর ২০২৬ (আলোচনার বিষয়ে বক্তব্য)",
@@ -4549,6 +4549,69 @@
     ]
   },
   {
+    "id": "2026-12-17-bangladesh-judicial-service-pay-order-2026",
+    "date": "2026-12-17",
+    "eventDate": "১৭ ডিসেম্বর ২০২৬ (আদেশ জারি); ১৯ ডিসেম্বর ২০২৬ (প্রকাশিত প্রতিবেদন)",
+    "publishedDate": "2026-12-19",
+    "category_bn": "বাংলাদেশ বিষয়াবলি",
+    "category_en": "Bangladesh Affairs",
+    "title_bn": "বাংলাদেশ জুডিশিয়াল সার্ভিসের নতুন বেতন ও ভাতা আদেশ, ২০২৬ জারি",
+    "title_en": "Bangladesh issues the Judicial Service (Pay and Allowances) Order, 2026",
+    "place_bn": "বাংলাদেশ",
+    "details_bn": "অর্থ বিভাগের Implementation-1 Sub-division রাষ্ট্রপতির আদেশক্রমে Bangladesh Judicial Service (Pay and Allowances) Order, 2026 জারি করে। নতুন আদেশে বিচার বিভাগীয় কর্মকর্তাদের বেতন ছয়টি গ্রেডে নির্ধারণ করা হয়েছে। গ্রেড ১-এর বেতনসীমা ১,৪১,৮৫০–১,৫২,৭০০ টাকা; তবে কমপক্ষে পাঁচ বছর চাকরিরত সিনিয়র জেলা ও দায়রা জজ এবং সমপর্যায়ের কর্মকর্তার মূল বেতন ১,৫৬,০০০ টাকা নির্ধারণ করা হয়েছে। আদেশটি ১ জুলাই ২০২৬ থেকে শর্তসাপেক্ষে কার্যকর। বাস্তবায়ন ধাপে ধাপে হবে: ২০২৬ সালের ১ জুলাই–৩১ ডিসেম্বর বিদ্যমান ও নতুন মূল বেতনের পার্থক্যের ৪০ শতাংশ, ২০২৭ সালের ১ জানুয়ারি–৩০ জুন ৭০ শতাংশ এবং ১ জুলাই ২০২৭ থেকে পূর্ণ নতুন মূল বেতন কার্যকর হবে। এটি ২০১৬ সালের আদেশকে প্রতিস্থাপন করেছে।",
+    "details_en": "The Finance Division’s Implementation-1 Sub-division issued the Bangladesh Judicial Service (Pay and Allowances) Order, 2026 under an order from the President. The new order sets salaries across six judicial-service grades. Grade 1 has a basic-pay range of Tk 141,850–152,700; senior district and sessions judges and equivalent officers with at least five years of service are set at Tk 156,000. Subject to conditions, the order takes effect from 1 July 2026 and is being implemented in phases: 40% of the difference between old and new basic pay from July–December 2026, 70% from January–June 2027, and the full revised basic pay from 1 July 2027. It replaces the 2016 order.",
+    "why_bn": "বাংলাদেশের বিচার বিভাগ, জুডিশিয়াল সার্ভিস, সরকারি বেতন-ভাতা এবং ২০২৬ সালের নতুন আদেশের কার্যকারিতা—BCS, BJS ও অন্যান্য নিয়োগ পরীক্ষার জন্য প্রাসঙ্গিক।",
+    "source_url": "https://bdnews24.com/bangladesh/um13bzt1k1",
+    "source_name": "bdnews24.com (Finance Division order-এর প্রতিবেদন)",
+    "facts": [
+      {
+        "label_bn": "আদেশের নাম",
+        "value_bn": "Bangladesh Judicial Service (Pay and Allowances) Order, 2026"
+      },
+      {
+        "label_bn": "গ্রেড সংখ্যা",
+        "value_bn": "৬টি"
+      },
+      {
+        "label_bn": "গ্রেড ১-এর বেতনসীমা",
+        "value_bn": "১,৪১,৮৫০–১,৫২,৭০০ টাকা"
+      },
+      {
+        "label_bn": "৫ বছর চাকরিরত সিনিয়র জেলা ও দায়রা জজের মূল বেতন",
+        "value_bn": "১,৫৬,০০০ টাকা"
+      },
+      {
+        "label_bn": "ধাপে বাস্তবায়ন",
+        "value_bn": "৪০% (জুলাই–ডিসেম্বর ২০২৬), ৭০% (জানুয়ারি–জুন ২০২৭), ১০০% (১ জুলাই ২০২৭ থেকে)"
+      }
+    ],
+    "mcqs": [
+      {
+        "q_bn": "বাংলাদেশ জুডিশিয়াল সার্ভিসের নতুন বেতন ও ভাতা আদেশ, ২০২৬ অনুযায়ী পূর্ণ নতুন মূল বেতন কবে থেকে কার্যকর হওয়ার কথা?",
+        "q_en": "Under Bangladesh Judicial Service (Pay and Allowances) Order, 2026, when is the full revised basic pay scheduled to take effect?",
+        "opts_bn": [
+          "১ জানুয়ারি ২০২৭",
+          "১ জুলাই ২০২৭",
+          "১ জানুয়ারি ২০২৮",
+          "১ জুলাই ২০২৬"
+        ],
+        "opts_en": [
+          "1 January 2027",
+          "1 July 2027",
+          "1 January 2028",
+          "1 July 2026"
+        ],
+        "ans": 1,
+        "exp_bn": "নতুন বেতন ধাপে বাস্তবায়িত হবে; পূর্ণ সংশোধিত মূল বেতন ১ জুলাই ২০২৭ থেকে কার্যকর হওয়ার কথা।",
+        "exp_en": "The revised pay is phased in; full revised basic pay is scheduled to take effect on 1 July 2027.",
+        "cat": "bd",
+        "src": "bdnews24.com",
+        "date": "2026-12-17",
+        "url": "https://bdnews24.com/bangladesh/um13bzt1k1"
+      }
+    ]
+  },
+  {
     "id": "2026-12-18-japan-hokkaido-earthquake-megaquake-advisory",
     "date": "2026-12-18",
     "eventDate": "১৮ ডিসেম্বর ২০২৬",
@@ -4600,6 +4663,73 @@
         "src": "Associated Press (AP)",
         "date": "2026-12-18",
         "url": "https://apnews.com/article/57d880a85382001640df3bd35cbeea68"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-18-un-security-council-resolution-2844-unifil-withdrawal",
+    "date": "2026-12-18",
+    "eventDate": "১৮ ডিসেম্বর ২০২৬",
+    "publishedDate": "2026-12-19",
+    "category_bn": "আন্তর্জাতিক বিষয়াবলি",
+    "category_en": "International Affairs",
+    "title_bn": "লেবানন থেকে UNIFIL-এর পর্যায়ক্রমিক প্রত্যাহারের রূপরেখা দিয়ে নিরাপত্তা পরিষদের ২৮৪৪ নম্বর প্রস্তাব গৃহীত",
+    "title_en": "UN Security Council adopts Resolution 2844 on the phased withdrawal of UNIFIL from Lebanon",
+    "place_bn": "নিউইয়র্ক, যুক্তরাষ্ট্র ও দক্ষিণ লেবানন",
+    "details_bn": "জাতিসংঘ নিরাপত্তা পরিষদ ১৮ ডিসেম্বর ২০২৬-এ Resolution 2844 (2026) গ্রহণ করে। এতে লেবাননে জাতিসংঘের অন্তর্বর্তী বাহিনী UNIFIL-এর ম্যান্ডেট ৩১ ডিসেম্বর ২০২৬-এ শেষ হওয়ার বিষয়টি পুনর্ব্যক্ত করা হয় এবং ১ জানুয়ারি ২০২৭ থেকে নিরাপদ ও সুশৃঙ্খল প্রত্যাহার-প্রক্রিয়া শুরুর পরিকল্পনা নিশ্চিত করা হয়। প্রত্যাহার চলাকালে সক্ষমতা ও নিরাপত্তা সাপেক্ষে UNIFIL কিছু সীমিত কাজ চালাতে পারবে—যেমন বিস্ফোরক ও মাইন অপসারণে সহায়তা, লেবাননের সশস্ত্র বাহিনীকে প্রকৌশল সহায়তা, লেবাননের নৌবাহিনীকে সহায়তা এবং লেবানন-ইসরায়েল বাহিনীর মধ্যে সমন্বয়। নিরাপত্তা পরিষদ Resolution 1701-এর পূর্ণ বাস্তবায়নের প্রতিশ্রুতিও পুনর্ব্যক্ত করে। UNIFIL ১৯৭৮ সালে প্রতিষ্ঠিত হয়েছিল।",
+    "details_en": "On 18 December 2026, the UN Security Council adopted Resolution 2844 (2026), reaffirming that the mandate of the United Nations Interim Force in Lebanon (UNIFIL) will end on 31 December 2026. An orderly and safe drawdown and withdrawal is planned to begin on 1 January 2027. During the drawdown, subject to capacity and security, UNIFIL may continue limited tasks including demining and explosive-ordnance disposal, engineering support to the Lebanese Armed Forces, maritime support to the Lebanese Navy, and liaison between Lebanese and Israeli forces. The Council also reaffirmed its commitment to the full implementation of Resolution 1701. UNIFIL was established in 1978.",
+    "why_bn": "জাতিসংঘ নিরাপত্তা পরিষদ, শান্তিরক্ষা মিশন UNIFIL, লেবানন-ইসরায়েল সীমান্ত এবং Resolution 1701 ও 2844—আন্তর্জাতিক সম্পর্ক ও সাধারণ জ্ঞানের গুরুত্বপূর্ণ বিষয়।",
+    "source_url": "https://peacekeeping.un.org/en/news/lebanon-warns-of-vacuum-we-must-avoid-as-un-peacekeepers-prepare-to-leave",
+    "source_name": "United Nations Peacekeeping; UNIFIL",
+    "facts": [
+      {
+        "label_bn": "প্রস্তাব",
+        "value_bn": "UN Security Council Resolution 2844 (2026)"
+      },
+      {
+        "label_bn": "গৃহীত",
+        "value_bn": "১৮ ডিসেম্বর ২০২৬"
+      },
+      {
+        "label_bn": "UNIFIL প্রতিষ্ঠা",
+        "value_bn": "১৯৭৮ সাল"
+      },
+      {
+        "label_bn": "ম্যান্ডেটের শেষ তারিখ",
+        "value_bn": "৩১ ডিসেম্বর ২০২৬"
+      },
+      {
+        "label_bn": "প্রত্যাহার শুরুর পরিকল্পিত তারিখ",
+        "value_bn": "১ জানুয়ারি ২০২৭"
+      },
+      {
+        "label_bn": "সম্পর্কিত পূর্ববর্তী প্রস্তাব",
+        "value_bn": "Resolution 1701 (2006)"
+      }
+    ],
+    "mcqs": [
+      {
+        "q_bn": "লেবাননে UNIFIL-এর ম্যান্ডেট শেষ হওয়ার তারিখ কোনটি?",
+        "q_en": "When is UNIFIL’s mandate in Lebanon scheduled to end?",
+        "opts_bn": [
+          "৩১ ডিসেম্বর ২০২৬",
+          "১ জানুয়ারি ২০২৭",
+          "৩১ মার্চ ২০২৭",
+          "৩১ ডিসেম্বর ২০২৭"
+        ],
+        "opts_en": [
+          "31 December 2026",
+          "1 January 2027",
+          "31 March 2027",
+          "31 December 2027"
+        ],
+        "ans": 0,
+        "exp_bn": "নিরাপত্তা পরিষদের Resolution 2844 (2026) অনুযায়ী UNIFIL-এর ম্যান্ডেট ৩১ ডিসেম্বর ২০২৬-এ শেষ হবে; এরপর প্রত্যাহার-প্রক্রিয়া শুরু হওয়ার কথা।",
+        "exp_en": "Under Security Council Resolution 2844 (2026), UNIFIL’s mandate ends on 31 December 2026, followed by the planned withdrawal process.",
+        "cat": "intl",
+        "src": "United Nations Peacekeeping",
+        "date": "2026-12-18",
+        "url": "https://peacekeeping.un.org/en/news/lebanon-warns-of-vacuum-we-must-avoid-as-un-peacekeepers-prepare-to-leave"
       }
     ]
   }
