@@ -1858,6 +1858,69 @@
     ]
   },
   {
+    "id": "2025-bangladesh-ilo-conventions",
+    "date": "2025-11-20",
+    "eventDate": "২০ নভেম্বর ২০২৫",
+    "category_bn": "বাংলাদেশ বিষয়াবলি",
+    "category_en": "Bangladesh Affairs",
+    "title_bn": "বাংলাদেশ ILO-এর ১০টি মৌলিক কনভেনশন অনুসমর্থন সম্পন্ন করে; ২০ নভেম্বর আরও তিনটি শ্রম কনভেনশন অনুমোদন করে।",
+    "title_en": "Bangladesh completed ratification of all ten ILO fundamental conventions and ratified three further labour conventions on 20 November 2025.",
+    "place_bn": "",
+    "details_bn": "২০ নভেম্বর ২০২৫ জেনেভায় আন্তর্জাতিক শ্রম সংস্থার (ILO) মহাপরিচালকের কাছে বাংলাদেশ C155 (Occupational Safety and Health), C187 (Promotional Framework for Occupational Safety and Health) এবং C190 (Violence and Harassment Convention) অনুসমর্থনের দলিল জমা দেয়। এর ফলে বাংলাদেশ ILO-এর ১০টি মৌলিক কনভেনশনই অনুসমর্থনকারী এশিয়ার প্রথম দেশ হয় এবং দক্ষিণ এশিয়ায় C190 অনুসমর্থনকারী প্রথম দেশ হয়। C190 কর্মক্ষেত্রে সহিংসতা ও হয়রানি প্রতিরোধ এবং প্রতিকারের আন্তর্জাতিক কাঠামো নির্ধারণ করে।",
+    "details_en": "On 20 November 2025, Bangladesh deposited instruments of ratification for ILO Conventions No. 155 (Occupational Safety and Health), No. 187 (Promotional Framework for Occupational Safety and Health) and No. 190 (Violence and Harassment) at ILO headquarters in Geneva. The ratifications completed Bangladesh's set of all ten ILO fundamental conventions, making it the first country in Asia to ratify all ten and the first in South Asia to ratify Convention No. 190.",
+    "why_bn": "ILO-এর পূর্ণরূপ, ১০টি মৌলিক কনভেনশন, C155/C187/C190-এর বিষয় এবং বাংলাদেশের আঞ্চলিক অবস্থান—শ্রম আইন ও আন্তর্জাতিক সংস্থাবিষয়ক পরীক্ষার গুরুত্বপূর্ণ তথ্য।",
+    "source_url": "https://www.ilo.org/resource/news/landmark-ratifications-bangladesh-towards-future-work-safe-healthy",
+    "facts": [
+      {
+        "label_bn": "তারিখ",
+        "value_bn": "২০ নভেম্বর ২০২৫"
+      },
+      {
+        "label_bn": "অনুসমর্থিত কনভেনশন",
+        "value_bn": "C155, C187 ও C190"
+      },
+      {
+        "label_bn": "মৌলিক কনভেনশন",
+        "value_bn": "ILO-এর ১০টি মৌলিক কনভেনশনই অনুসমর্থিত"
+      },
+      {
+        "label_bn": "এশিয়ায় অবস্থান",
+        "value_bn": "১০টি মৌলিক কনভেনশন অনুসমর্থনকারী প্রথম দেশ"
+      },
+      {
+        "label_bn": "দক্ষিণ এশিয়ায় অবস্থান",
+        "value_bn": "C190 অনুসমর্থনকারী প্রথম দেশ"
+      }
+    ],
+    "mcqs": [
+      {
+        "q_bn": "২০২৫ সালে ILO-এর ১০টি মৌলিক কনভেনশনই অনুসমর্থনকারী এশিয়ার প্রথম দেশ কোনটি?",
+        "q_en": "Which country became the first in Asia to ratify all ten fundamental ILO conventions?",
+        "opts_bn": [
+          "বাংলাদেশ",
+          "ভারত",
+          "জাপান",
+          "নেপাল"
+        ],
+        "opts_en": [
+          "Bangladesh",
+          "India",
+          "Japan",
+          "Nepal"
+        ],
+        "ans": 0,
+        "exp_bn": "বাংলাদেশ ২০ নভেম্বর ২০২৫ C155, C187 ও C190 অনুসমর্থন করে ১০টি মৌলিক কনভেনশনের সবগুলো সম্পন্ন করে।",
+        "exp_en": "On 20 November 2025, Bangladesh ratified C155, C187 and C190, completing ratification of all ten fundamental conventions.",
+        "cat": "bd",
+        "src": "ILO",
+        "date": "2025-11-20",
+        "url": "https://www.ilo.org/resource/news/landmark-ratifications-bangladesh-towards-future-work-safe-healthy"
+      }
+    ],
+    "source_name": "International Labour Organization (ILO)",
+    "publishedDate": "2025-11-20"
+  },
+  {
     "id": "2025-11-21-bangladesh-earthquake",
     "date": "2025-11-21",
     "eventDate": "২১ নভেম্বর ২০২৫",
@@ -1971,67 +2034,71 @@
     "source_name": "G20 South Africa Presidency"
   },
   {
-    "id": "2025-bangladesh-ilo-conventions",
-    "date": "2025-11-20",
-    "eventDate": "২০ নভেম্বর ২০২৫",
+    "id": "2025-12-11-bangladesh-election-schedule-announced",
+    "date": "2025-12-11",
+    "eventDate": "১১ ডিসেম্বর ২০২৫",
+    "publishedDate": "2025-12-11",
     "category_bn": "বাংলাদেশ বিষয়াবলি",
     "category_en": "Bangladesh Affairs",
-    "title_bn": "বাংলাদেশ ILO-এর ১০টি মৌলিক কনভেনশন অনুসমর্থন সম্পন্ন করে; ২০ নভেম্বর আরও তিনটি শ্রম কনভেনশন অনুমোদন করে।",
-    "title_en": "Bangladesh completed ratification of all ten ILO fundamental conventions and ratified three further labour conventions on 20 November 2025.",
-    "place_bn": "",
-    "details_bn": "২০ নভেম্বর ২০২৫ জেনেভায় আন্তর্জাতিক শ্রম সংস্থার (ILO) মহাপরিচালকের কাছে বাংলাদেশ C155 (Occupational Safety and Health), C187 (Promotional Framework for Occupational Safety and Health) এবং C190 (Violence and Harassment Convention) অনুসমর্থনের দলিল জমা দেয়। এর ফলে বাংলাদেশ ILO-এর ১০টি মৌলিক কনভেনশনই অনুসমর্থনকারী এশিয়ার প্রথম দেশ হয় এবং দক্ষিণ এশিয়ায় C190 অনুসমর্থনকারী প্রথম দেশ হয়। C190 কর্মক্ষেত্রে সহিংসতা ও হয়রানি প্রতিরোধ এবং প্রতিকারের আন্তর্জাতিক কাঠামো নির্ধারণ করে।",
-    "details_en": "On 20 November 2025, Bangladesh deposited instruments of ratification for ILO Conventions No. 155 (Occupational Safety and Health), No. 187 (Promotional Framework for Occupational Safety and Health) and No. 190 (Violence and Harassment) at ILO headquarters in Geneva. The ratifications completed Bangladesh's set of all ten ILO fundamental conventions, making it the first country in Asia to ratify all ten and the first in South Asia to ratify Convention No. 190.",
-    "why_bn": "ILO-এর পূর্ণরূপ, ১০টি মৌলিক কনভেনশন, C155/C187/C190-এর বিষয় এবং বাংলাদেশের আঞ্চলিক অবস্থান—শ্রম আইন ও আন্তর্জাতিক সংস্থাবিষয়ক পরীক্ষার গুরুত্বপূর্ণ তথ্য।",
-    "source_url": "https://www.ilo.org/resource/news/landmark-ratifications-bangladesh-towards-future-work-safe-healthy",
+    "title_bn": "ত্রয়োদশ জাতীয় সংসদ নির্বাচন ও জুলাই জাতীয় সনদ বাস্তবায়ন বিষয়ে গণভোটের তারিখ ১২ ফেব্রুয়ারি ২০২৬ ঘোষণা করা হয়।",
+    "title_en": "Bangladesh announced 12 February 2026 for the 13th parliamentary election and the July Charter referendum.",
+    "place_bn": "ঢাকা, বাংলাদেশ",
+    "details_bn": "১১ ডিসেম্বর ২০২৫ প্রধান নির্বাচন কমিশনার এ এম এম নাসির উদ্দিন জাতির উদ্দেশে দেওয়া টেলিভিশন ভাষণে ত্রয়োদশ জাতীয় সংসদ নির্বাচন ও জুলাই জাতীয় সনদ (সংবিধান সংস্কার) বাস্তবায়ন আদেশ ২০২৫-সংক্রান্ত গণভোট একই দিনে, ১২ ফেব্রুয়ারি ২০২৬, অনুষ্ঠানের তফসিল ঘোষণা করেন। ঘোষিত সূচি অনুযায়ী মনোনয়নপত্র জমার শেষ দিন ছিল ২৯ ডিসেম্বর ২০২৫; যাচাই-বাছাই ৩০ ডিসেম্বর থেকে ৪ জানুয়ারি; প্রার্থিতা প্রত্যাহারের শেষ দিন ২০ জানুয়ারি এবং প্রতীক বরাদ্দ ২১ জানুয়ারি ২০২৬। ভোটগ্রহণের সময় নির্ধারিত হয় সকাল ৭টা ৩০ মিনিট থেকে বিকেল ৪টা ৩০ মিনিট।",
+    "details_en": "On 11 December 2025, Chief Election Commissioner A.M.M. Nasir Uddin announced that Bangladesh's 13th parliamentary election and a referendum on the July National Charter (Constitutional Reform) Implementation Order 2025 would be held together on 12 February 2026. The announced schedule set 29 December 2025 as the nomination-submission deadline, scrutiny for 30 December–4 January, 20 January as the withdrawal deadline and 21 January for symbol allocation. Polling hours were set at 7:30 a.m. to 4:30 p.m.",
+    "why_bn": "নির্বাচনের তারিখ, সংসদের ক্রম, প্রধান নির্বাচন কমিশনারের নাম এবং একই দিনে গণভোট আয়োজন—বাংলাদেশের সংবিধান, নির্বাচনব্যবস্থা ও সাধারণ জ্ঞান পরীক্ষার জন্য অত্যন্ত গুরুত্বপূর্ণ।",
+    "source_url": "https://www.tbsnews.net/bangladesh/13th-national-polls-will-be-held-12-february-1307341",
+    "source_name": "The Business Standard",
     "facts": [
       {
-        "label_bn": "তারিখ",
-        "value_bn": "২০ নভেম্বর ২০২৫"
+        "label_bn": "তফসিল ঘোষণা",
+        "value_bn": "১১ ডিসেম্বর ২০২৫"
       },
       {
-        "label_bn": "অনুসমর্থিত কনভেনশন",
-        "value_bn": "C155, C187 ও C190"
+        "label_bn": "নির্বাচনের তারিখ",
+        "value_bn": "১২ ফেব্রুয়ারি ২০২৬"
       },
       {
-        "label_bn": "মৌলিক কনভেনশন",
-        "value_bn": "ILO-এর ১০টি মৌলিক কনভেনশনই অনুসমর্থিত"
+        "label_bn": "নির্বাচন",
+        "value_bn": "ত্রয়োদশ জাতীয় সংসদ নির্বাচন"
       },
       {
-        "label_bn": "এশিয়ায় অবস্থান",
-        "value_bn": "১০টি মৌলিক কনভেনশন অনুসমর্থনকারী প্রথম দেশ"
+        "label_bn": "একই দিনে গণভোট",
+        "value_bn": "জুলাই জাতীয় সনদ (সংবিধান সংস্কার) বাস্তবায়ন আদেশ ২০২৫"
       },
       {
-        "label_bn": "দক্ষিণ এশিয়ায় অবস্থান",
-        "value_bn": "C190 অনুসমর্থনকারী প্রথম দেশ"
+        "label_bn": "প্রধান নির্বাচন কমিশনার",
+        "value_bn": "এ এম এম নাসির উদ্দিন"
+      },
+      {
+        "label_bn": "ভোটগ্রহণের সময়",
+        "value_bn": "সকাল ৭:৩০–বিকেল ৪:৩০"
       }
     ],
     "mcqs": [
       {
-        "q_bn": "২০২৫ সালে ILO-এর ১০টি মৌলিক কনভেনশনই অনুসমর্থনকারী এশিয়ার প্রথম দেশ কোনটি?",
-        "q_en": "Which country became the first in Asia to ratify all ten fundamental ILO conventions?",
+        "q_bn": "ত্রয়োদশ জাতীয় সংসদ নির্বাচন ও জুলাই জাতীয় সনদ বিষয়ে গণভোটের তারিখ কবে ঘোষণা করা হয়?",
+        "q_en": "On what date was the 13th parliamentary election and July Charter referendum schedule announced?",
         "opts_bn": [
-          "বাংলাদেশ",
-          "ভারত",
-          "জাপান",
-          "নেপাল"
+          "১১ ডিসেম্বর ২০২৫",
+          "১২ ফেব্রুয়ারি ২০২৬",
+          "১৭ অক্টোবর ২০২৫",
+          "৫ আগস্ট ২০২৫"
         ],
         "opts_en": [
-          "Bangladesh",
-          "India",
-          "Japan",
-          "Nepal"
+          "11 December 2025",
+          "12 February 2026",
+          "17 October 2025",
+          "5 August 2025"
         ],
         "ans": 0,
-        "exp_bn": "বাংলাদেশ ২০ নভেম্বর ২০২৫ C155, C187 ও C190 অনুসমর্থন করে ১০টি মৌলিক কনভেনশনের সবগুলো সম্পন্ন করে।",
-        "exp_en": "On 20 November 2025, Bangladesh ratified C155, C187 and C190, completing ratification of all ten fundamental conventions.",
-        "cat": "bd",
-        "src": "ILO",
-        "date": "2025-11-20",
-        "url": "https://www.ilo.org/resource/news/landmark-ratifications-bangladesh-towards-future-work-safe-healthy"
+        "exp_bn": "প্রধান নির্বাচন কমিশনার ১১ ডিসেম্বর ২০২৫ তফসিল ঘোষণা করেন; ভোটের তারিখ নির্ধারিত হয় ১২ ফেব্রুয়ারি ২০২৬।",
+        "exp_en": "The Chief Election Commissioner announced the schedule on 11 December 2025, setting polling for 12 February 2026.",
+        "cat": "pol",
+        "src": "The Business Standard",
+        "date": "2025-12-11",
+        "url": "https://www.tbsnews.net/bangladesh/13th-national-polls-will-be-held-12-february-1307341"
       }
-    ],
-    "source_name": "International Labour Organization (ILO)",
-    "publishedDate": "2025-11-20"
+    ]
   },
   {
     "id": "2025-bd-remittance-record",
@@ -4348,73 +4415,6 @@
     ]
   },
   {
-    "id": "2025-12-11-bangladesh-election-schedule-announced",
-    "date": "2025-12-11",
-    "eventDate": "১১ ডিসেম্বর ২০২৫",
-    "publishedDate": "2025-12-11",
-    "category_bn": "বাংলাদেশ বিষয়াবলি",
-    "category_en": "Bangladesh Affairs",
-    "title_bn": "ত্রয়োদশ জাতীয় সংসদ নির্বাচন ও জুলাই জাতীয় সনদ বাস্তবায়ন বিষয়ে গণভোটের তারিখ ১২ ফেব্রুয়ারি ২০২৬ ঘোষণা করা হয়।",
-    "title_en": "Bangladesh announced 12 February 2026 for the 13th parliamentary election and the July Charter referendum.",
-    "place_bn": "ঢাকা, বাংলাদেশ",
-    "details_bn": "১১ ডিসেম্বর ২০২৫ প্রধান নির্বাচন কমিশনার এ এম এম নাসির উদ্দিন জাতির উদ্দেশে দেওয়া টেলিভিশন ভাষণে ত্রয়োদশ জাতীয় সংসদ নির্বাচন ও জুলাই জাতীয় সনদ (সংবিধান সংস্কার) বাস্তবায়ন আদেশ ২০২৫-সংক্রান্ত গণভোট একই দিনে, ১২ ফেব্রুয়ারি ২০২৬, অনুষ্ঠানের তফসিল ঘোষণা করেন। ঘোষিত সূচি অনুযায়ী মনোনয়নপত্র জমার শেষ দিন ছিল ২৯ ডিসেম্বর ২০২৫; যাচাই-বাছাই ৩০ ডিসেম্বর থেকে ৪ জানুয়ারি; প্রার্থিতা প্রত্যাহারের শেষ দিন ২০ জানুয়ারি এবং প্রতীক বরাদ্দ ২১ জানুয়ারি ২০২৬। ভোটগ্রহণের সময় নির্ধারিত হয় সকাল ৭টা ৩০ মিনিট থেকে বিকেল ৪টা ৩০ মিনিট।",
-    "details_en": "On 11 December 2025, Chief Election Commissioner A.M.M. Nasir Uddin announced that Bangladesh's 13th parliamentary election and a referendum on the July National Charter (Constitutional Reform) Implementation Order 2025 would be held together on 12 February 2026. The announced schedule set 29 December 2025 as the nomination-submission deadline, scrutiny for 30 December–4 January, 20 January as the withdrawal deadline and 21 January for symbol allocation. Polling hours were set at 7:30 a.m. to 4:30 p.m.",
-    "why_bn": "নির্বাচনের তারিখ, সংসদের ক্রম, প্রধান নির্বাচন কমিশনারের নাম এবং একই দিনে গণভোট আয়োজন—বাংলাদেশের সংবিধান, নির্বাচনব্যবস্থা ও সাধারণ জ্ঞান পরীক্ষার জন্য অত্যন্ত গুরুত্বপূর্ণ।",
-    "source_url": "https://www.tbsnews.net/bangladesh/13th-national-polls-will-be-held-12-february-1307341",
-    "source_name": "The Business Standard",
-    "facts": [
-      {
-        "label_bn": "তফসিল ঘোষণা",
-        "value_bn": "১১ ডিসেম্বর ২০২৫"
-      },
-      {
-        "label_bn": "নির্বাচনের তারিখ",
-        "value_bn": "১২ ফেব্রুয়ারি ২০২৬"
-      },
-      {
-        "label_bn": "নির্বাচন",
-        "value_bn": "ত্রয়োদশ জাতীয় সংসদ নির্বাচন"
-      },
-      {
-        "label_bn": "একই দিনে গণভোট",
-        "value_bn": "জুলাই জাতীয় সনদ (সংবিধান সংস্কার) বাস্তবায়ন আদেশ ২০২৫"
-      },
-      {
-        "label_bn": "প্রধান নির্বাচন কমিশনার",
-        "value_bn": "এ এম এম নাসির উদ্দিন"
-      },
-      {
-        "label_bn": "ভোটগ্রহণের সময়",
-        "value_bn": "সকাল ৭:৩০–বিকেল ৪:৩০"
-      }
-    ],
-    "mcqs": [
-      {
-        "q_bn": "ত্রয়োদশ জাতীয় সংসদ নির্বাচন ও জুলাই জাতীয় সনদ বিষয়ে গণভোটের তারিখ কবে ঘোষণা করা হয়?",
-        "q_en": "On what date was the 13th parliamentary election and July Charter referendum schedule announced?",
-        "opts_bn": [
-          "১১ ডিসেম্বর ২০২৫",
-          "১২ ফেব্রুয়ারি ২০২৬",
-          "১৭ অক্টোবর ২০২৫",
-          "৫ আগস্ট ২০২৫"
-        ],
-        "opts_en": [
-          "11 December 2025",
-          "12 February 2026",
-          "17 October 2025",
-          "5 August 2025"
-        ],
-        "ans": 0,
-        "exp_bn": "প্রধান নির্বাচন কমিশনার ১১ ডিসেম্বর ২০২৫ তফসিল ঘোষণা করেন; ভোটের তারিখ নির্ধারিত হয় ১২ ফেব্রুয়ারি ২০২৬।",
-        "exp_en": "The Chief Election Commissioner announced the schedule on 11 December 2025, setting polling for 12 February 2026.",
-        "cat": "pol",
-        "src": "The Business Standard",
-        "date": "2025-12-11",
-        "url": "https://www.tbsnews.net/bangladesh/13th-national-polls-will-be-held-12-february-1307341"
-      }
-    ]
-  },
-  {
     "id": "2026-12-16-eu-india-free-trade-agreement-signed",
     "date": "2026-12-16",
     "eventDate": "১৬ ডিসেম্বর ২০২৬",
@@ -4486,6 +4486,120 @@
         "src": "European Commission",
         "date": "2026-12-16",
         "url": "https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/india/eu-india-agreements_en"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-17-bangladesh-india-ganges-treaty-renewal-talks",
+    "date": "2026-12-17",
+    "eventDate": "১২ ডিসেম্বর ২০২৬ (চুক্তির ৩০ বছর মেয়াদ শেষ); ১৭ ডিসেম্বর ২০২৬ (আলোচনার বিষয়ে বক্তব্য)",
+    "publishedDate": "2026-12-17",
+    "category_bn": "বাংলাদেশ বিষয়াবলি",
+    "category_en": "Bangladesh Affairs",
+    "title_bn": "গঙ্গার পানি বণ্টন চুক্তির মেয়াদ শেষ হওয়ার পরও নবায়ন নিয়ে বাংলাদেশ-ভারত আলোচনা অব্যাহত",
+    "title_en": "Bangladesh and India continue discussions on renewing the Ganges water-sharing treaty after its 30-year term ended",
+    "place_bn": "ঢাকা ও নয়াদিল্লি",
+    "details_bn": "বাংলাদেশ ও ভারতের মধ্যে গঙ্গা/গঙ্গেস নদীর পানি বণ্টনসংক্রান্ত ৩০ বছর মেয়াদি চুক্তিটি ১২ ডিসেম্বর ১৯৯৬ সালে স্বাক্ষরিত হয়েছিল। চুক্তির Article XII অনুযায়ী এটি ৩০ বছর কার্যকর থাকার কথা এবং পারস্পরিক সম্মতির ভিত্তিতে নবায়নযোগ্য। ফলে ১২ ডিসেম্বর ২০২৬-এ এর নির্ধারিত মেয়াদ শেষ হয়। ১৭ ডিসেম্বর বাংলাদেশের পররাষ্ট্রবিষয়ক প্রতিমন্ত্রী হুমায়ুন কবির জানান, মেয়াদ শেষ হলেও আলোচনা বন্ধ হয়নি; দুই দেশ পারস্পরিকভাবে গ্রহণযোগ্য সমাধানের জন্য আলোচনা চালিয়ে যাবে। চুক্তিটি ফারাক্কা পয়েন্টে শুষ্ক মৌসুমে গঙ্গার পানি ভাগাভাগির কাঠামো নির্ধারণ করেছিল। নতুন চুক্তি বা অন্তর্বর্তী ব্যবস্থার বিষয়ে কোনো চূড়ান্ত সমঝোতা হয়েছে—এমন দাবি করা হয়নি।",
+    "details_en": "The 30-year Ganges/Ganga water-sharing treaty between Bangladesh and India was signed on 12 December 1996. Article XII provides that it remains in force for 30 years and may be renewed by mutual consent; its stated term therefore ended on 12 December 2026. On 17 December, Bangladesh's State Minister for Foreign Affairs Humaiun Kobir said discussions would continue despite the expiry and expressed hope for a mutually acceptable arrangement. The treaty established a framework for sharing Ganges waters at the Farakka point during the dry season. No final replacement treaty or interim agreement had been announced in the cited report.",
+    "why_bn": "বাংলাদেশ-ভারত সম্পর্ক, আন্তঃসীমান্ত নদী, ফারাক্কা ব্যারাজ, আন্তর্জাতিক পানি আইন এবং ১৯৯৬ সালের চুক্তির মেয়াদ—BCS ও অন্যান্য নিয়োগ পরীক্ষার গুরুত্বপূর্ণ বিষয়।",
+    "source_url": "https://www.bssnews.net/news-flash/457728",
+    "source_name": "Bangladesh Sangbad Sangstha (BSS); treaty text: United Nations Digital Library",
+    "facts": [
+      {
+        "label_bn": "চুক্তি স্বাক্ষরের তারিখ",
+        "value_bn": "১২ ডিসেম্বর ১৯৯৬"
+      },
+      {
+        "label_bn": "চুক্তির মেয়াদ",
+        "value_bn": "৩০ বছর"
+      },
+      {
+        "label_bn": "চুক্তির প্রাসঙ্গিক অনুচ্ছেদ",
+        "value_bn": "Article XII"
+      },
+      {
+        "label_bn": "পানি বণ্টনের স্থান",
+        "value_bn": "ফারাক্কা"
+      }
+    ],
+    "mcqs": [
+      {
+        "q_bn": "বাংলাদেশ ও ভারতের ১৯৯৬ সালের গঙ্গার পানি বণ্টন চুক্তির মেয়াদ কত বছর ছিল?",
+        "q_en": "What was the stated duration of the 1996 Ganges water-sharing treaty between Bangladesh and India?",
+        "opts_bn": [
+          "২০ বছর",
+          "২৫ বছর",
+          "৩০ বছর",
+          "৪০ বছর"
+        ],
+        "opts_en": [
+          "20 years",
+          "25 years",
+          "30 years",
+          "40 years"
+        ],
+        "ans": 2,
+        "exp_bn": "চুক্তির Article XII-তে ৩০ বছর মেয়াদের কথা বলা হয়েছে এবং পারস্পরিক সম্মতিতে নবায়নের সুযোগ রাখা হয়েছে।",
+        "exp_en": "Article XII states a 30-year term and allows renewal by mutual consent.",
+        "cat": "bd",
+        "src": "BSS; UN Treaty text",
+        "date": "2026-12-17",
+        "url": "https://www.bssnews.net/news-flash/457728"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-18-japan-hokkaido-earthquake-megaquake-advisory",
+    "date": "2026-12-18",
+    "eventDate": "১৮ ডিসেম্বর ২০২৬",
+    "publishedDate": "2026-12-19",
+    "category_bn": "আন্তর্জাতিক বিষয়াবলি",
+    "category_en": "International Affairs",
+    "title_bn": "জাপানের হোক্কাইডোর কাছে শক্তিশালী ভূমিকম্পের পর সাতটি অঞ্চলে এক সপ্তাহের সতর্কতা জারি",
+    "title_en": "Japan issues a week-long megaquake advisory for seven areas after a powerful Hokkaido offshore earthquake",
+    "place_bn": "হোক্কাইডো, জাপান",
+    "details_bn": "১৮ ডিসেম্বর ২০২৬ জাপানের উত্তরাঞ্চলীয় দ্বীপ হোক্কাইডোর পূর্ব উপকূলের কাছে শক্তিশালী সমুদ্রতলীয় ভূমিকম্প হয়। জাপান আবহাওয়া সংস্থা (Japan Meteorological Agency—JMA) পরবর্তী বড় ভূমিকম্পের সম্ভাবনা সম্পর্কে হোক্কাইডোসহ উত্তর-পূর্বাঞ্চলের ছয়টি প্রিফেকচারে প্রায় এক সপ্তাহ সতর্ক থাকার পরামর্শ দেয়; মোট ১৮২টি পৌরসভা এই পরামর্শের আওতায় ছিল। কর্তৃপক্ষ স্পষ্ট করে যে এটি বড় ভূমিকম্পের পূর্বাভাস বা উচ্ছেদ নির্দেশ নয়, বরং প্রস্তুতি ও সতর্কতা বাড়ানোর পরামর্শ। প্রাথমিক প্রতিবেদনে ভূমিকম্পের মাত্রা ৭.২ বলা হয়; বিভিন্ন সংস্থার পরিমাপে মান কিছুটা ভিন্ন হতে পারে।",
+    "details_en": "A powerful offshore earthquake struck near the eastern coast of Japan's northern island of Hokkaido on 18 December 2026. The Japan Meteorological Agency issued a week-long advisory urging extra caution in Hokkaido and six other northeastern prefectures, covering 182 municipalities. Authorities stressed that the advisory was not a prediction of another major earthquake and was not an evacuation order; it was a precautionary notice to review preparedness. Initial reporting cited a magnitude of 7.2, while measurements can differ between agencies.",
+    "why_bn": "জাপানের ভৌগোলিক অবস্থান, ভূমিকম্পপ্রবণতা, JMA এবং দুর্যোগ-ঝুঁকি ব্যবস্থাপনা—আন্তর্জাতিক সাধারণ জ্ঞান ও ভূগোলের পরীক্ষায় প্রাসঙ্গিক।",
+    "source_url": "https://apnews.com/article/57d880a85382001640df3bd35cbeea68",
+    "source_name": "Associated Press (AP), citing Japan Meteorological Agency",
+    "facts": [
+      {
+        "label_bn": "ভূমিকম্পের অঞ্চল",
+        "value_bn": "হোক্কাইডো, জাপান"
+      },
+      {
+        "label_bn": "সতর্কতা জারিকারী সংস্থা",
+        "value_bn": "Japan Meteorological Agency (JMA)"
+      },
+      {
+        "label_bn": "সতর্কতার আওতা",
+        "value_bn": "হোক্কাইডোসহ ৭টি প্রিফেকচারের ১৮২টি পৌরসভা"
+      }
+    ],
+    "mcqs": [
+      {
+        "q_bn": "জাপানের ভূমিকম্প ও আবহাওয়া-সংক্রান্ত সরকারি সংস্থার সংক্ষিপ্ত নাম কী?",
+        "q_en": "What is the abbreviation of Japan's meteorological agency?",
+        "opts_bn": [
+          "JMA",
+          "JICA",
+          "JAXA",
+          "NPA"
+        ],
+        "opts_en": [
+          "JMA",
+          "JICA",
+          "JAXA",
+          "NPA"
+        ],
+        "ans": 0,
+        "exp_bn": "JMA-এর পূর্ণরূপ Japan Meteorological Agency; সংস্থাটি ভূমিকম্প ও আবহাওয়া-সংক্রান্ত তথ্য ও সতর্কতা প্রকাশ করে।",
+        "exp_en": "JMA stands for Japan Meteorological Agency, which issues meteorological and earthquake-related information and advisories.",
+        "cat": "intl",
+        "src": "Associated Press (AP)",
+        "date": "2026-12-18",
+        "url": "https://apnews.com/article/57d880a85382001640df3bd35cbeea68"
       }
     ]
   }
