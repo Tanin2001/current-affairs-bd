@@ -59,5 +59,6 @@ assert.ok(worker.includes("/actions/workflows/live-updates.yml/dispatches"),"Wor
 assert.ok(worker.includes("priority_only: true"),"Worker must dispatch the priority-only workflow input");
 assert.ok(worker.includes("github.status !== 200 && github.status !== 204"),"Worker must accept current GitHub HTTP 200 and legacy 204 dispatch responses");
 assert.ok(worker.includes("workflowRunId: dispatch.workflow_run_id"),"Worker should return the GitHub workflow run ID after dispatch");
+assert.ok(worker.includes('"X-GitHub-Api-Version": "2026-03-10"'),"Worker should use the current documented GitHub REST API version");
 console.log("Current Affairs BD validation passed.");
 console.log("Daily "+store.editions.length+" | Monthly "+store.months.length+" | Yearly "+store.years.length+" | Digest "+store.digest.length+" | Prep "+store.prep.length+" | Jobs "+store.jobs.reduce((n,g)=>n+g.items.length,0));
