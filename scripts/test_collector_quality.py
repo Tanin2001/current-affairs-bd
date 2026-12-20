@@ -8,6 +8,33 @@ import current_affairs_watch as watch
 
 
 class CollectorQualityTests(unittest.TestCase):
+    def test_jagojobs_home_parser_keeps_only_private_employers(self):
+        page = """
+        <a href="/company-jobs/358">RFL Group</a>
+        <a href="/sales-marketing/211377">Sales Representative (SR)</a>
+        <a href="/sales-marketing/211376">Sales Executive (Showroom/ Retail Chain)</a>
+        <a href="/company-jobs/358">view all Jobs</a>
+        <a href="/company-jobs/88">Bangladesh Bureau of Statistics</a>
+        <a href="/government/220001">Office Support Staff</a>
+        """
+        parser = collector.JagoJobsHomepageParser()
+        parser.feed(page)
+        self.assertEqual([x["id"] for x in parser.entries], ["211377", "211376"])
+        self.assertEqual(parser.entries[0]["company"], "RFL Group")
+
+    def test_jagojobs_deadline_and_published_dates_are_parsed(self):
+        published, deadline = collector.parse_jagojobs_detail_dates(
+            "<html><div>Published 28 November 2026</div><div>Deadline : 30 Dec 2026</div></html>"
+        )
+        self.assertEqual(published, "2026-11-28")
+        self.assertEqual(deadline, "2026-12-30")
+
+    def test_jagojobs_private_employer_filter_excludes_government_offices(self):
+        self.assertTrue(collector.is_private_jagojobs_employer("PRAN Group"))
+        self.assertTrue(collector.is_private_jagojobs_employer("RFL Group"))
+        self.assertFalse(collector.is_private_jagojobs_employer("Bangladesh Bureau of Statistics"))
+        self.assertFalse(collector.is_private_jagojobs_employer("Ministry of Education"))
+
     def test_canonical_url_removes_tracking_and_fragment(self):
         self.assertEqual(
             collector.canonical_url("HTTPS://Example.com/news/story/?utm_source=rss&fbclid=abc#top"),
