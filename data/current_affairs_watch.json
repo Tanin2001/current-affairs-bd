@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-20T10:04:55+06:00",
+  "checkedAt": "2026-12-20T10:08:21+06:00",
   "status": "warning",
   "feedSuccess": 8,
   "feedTotal": 10,
@@ -11,7 +11,7 @@
       "source": "Bangla News 24",
       "status": "error",
       "items": 0,
-      "message": "Request failed after 2 attempts: HTTP Error 403: Forbidden"
+      "message": "Request failed after 2 attempts: HTTP Error 404: Not Found"
     },
     {
       "source": "Prothom Alo",
@@ -26,7 +26,7 @@
     {
       "source": "The Business Standard",
       "status": "ok",
-      "items": 4
+      "items": 3
     },
     {
       "source": "The Daily Star",
@@ -52,7 +52,7 @@
     {
       "source": "BBC World",
       "status": "ok",
-      "items": 2
+      "items": 3
     },
     {
       "source": "UN News",
@@ -97,6 +97,19 @@
       "source": "Jago News 24",
       "url": "https://www.jagonews24.com/international/news/1191917",
       "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-40b8c44c0b1e2769",
+      "category": "intl",
+      "date": "2026-12-20",
+      "title": "Police officers injured as Israel anti-government protests turn violent",
+      "title_bn": "",
+      "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+      "language": "en",
       "verified": false,
       "recordType": "publisher-headline"
     },
@@ -824,19 +837,6 @@
       "summary": "The UN’s top peacekeeping official has urged South Sudan’s leaders to let humanitarian aid reach people safely and unimpeded, as the UN and partners launched a $1.9 billion appeal for 2027 and new figures showed a sharp rise in violence against civilians.",
       "source": "UN News",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169023",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-8a7776b35c8753c8",
-      "category": "intl",
-      "date": "2026-12-17",
-      "title": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
-      "title_bn": "",
-      "summary": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter from the president.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
       "language": "en",
       "verified": false,
       "recordType": "publisher-headline"

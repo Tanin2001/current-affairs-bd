@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T04:06:01Z",
+  "updatedAt": "2026-12-20T04:09:32Z",
   "note": "Historical archives use up to 30 linked newspaper clippings per month from the Bangladesh Parliament Library e-Clipping service for 2025 and 2026; these are selected linked headlines, not full-text newspaper reproductions. Curated exam-focused Current Affairs are maintained separately in data/current_affairs.json, with Bangladesh and International categories and related MCQs in Quiz Center. The live RSS/Teletalk collector runs on an approximate 15-minute GitHub Actions schedule.",
   "editions": [
     {
       "date": "2026-12-20",
       "source": "live-feed",
-      "updatedAt": "2026-12-20T04:05:15Z",
+      "updatedAt": "2026-12-20T04:08:49Z",
       "title_en": "Daily Current Affairs — 2026-12-20",
       "title_bn": "দৈনিক কারেন্ট অ্যাফেয়ার্স — 2026-12-20",
       "top": [
@@ -505,7 +505,8 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only"
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-20"
             },
             {
               "src": "Jago News 24",
@@ -521,7 +522,8 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only"
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-20"
             },
             {
               "src": "Prothom Alo",
@@ -2692,6 +2694,28 @@
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
               "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/feature/news/1191919",
+              "en": "",
+              "bn": "নদীতে নতুন চর জাগলে জমি পাবেন কারা, জানুন নিয়ম",
+              "d_en": "",
+              "d_bn": "নতুন জেগে ওঠা চরের কৃষি খাসজমি এক বছরের জন্য পাবেন প্রকৃত কৃষকরা। পরিবারপ্রতি সর্বোচ্চ দুই একর জমি পেতে আবেদন ও সেলামির নিয়ম জেনে নিন।",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T04:07:15Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-20",
+              "det": {
+                "upd": "2026-12-20T04:07:15Z",
+                "what": "নতুন জেগে ওঠা চরের কৃষি খাসজমি এক বছরের জন্য পাবেন প্রকৃত কৃষকরা। পরিবারপ্রতি সর্বোচ্চ দুই একর জমি পেতে আবেদন ও সেলামির নিয়ম জেনে নিন।"
+              },
+              "detailSource": "Original publisher RSS/article; no independent fact-check performed"
             }
           ]
         },
@@ -3443,6 +3467,38 @@
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
               "translationStatus": "source-language-only"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/least-8-killed-gopalganj-madaripur-clashes-awami-league-lockdown-continues-1637881",
+              "en": "At least 8 killed in Gopalganj, Madaripur clashes as Awami League lockdown continues",
+              "bn": "",
+              "d_en": "Around 41 injured people are receiving treatment there, while 34 critically injured patients were referred to Gopalganj for advanced treatment",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "sourceLanguage": "en",
+              "publishedAt": "2026-12-20T03:55:00Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+              "en": "Serbia seeks international help to investigate factory explosion",
+              "bn": "",
+              "d_en": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "sourceLanguage": "en",
+              "publishedAt": "2026-12-20T02:00:53Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
             }
           ]
         },
@@ -3578,6 +3634,28 @@
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
               "translationStatus": "source-language-only"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/economy/rmg/over-200-businesses-under-nbr-scanner-over-bonded-warehouse-misuse-1637851",
+              "en": "Over 200 businesses under NBR scanner over bonded warehouse misuse",
+              "bn": "",
+              "d_en": "The National Board of Revenue (NBR) has placed more than 200 exporters under scrutiny over suspected misuse of bonded warehouse facilities, after a special drive over the past three months uncovered alleged duty evasion worth around Tk500 crore involving at least 30 businesses. NBR officials said the drive would continue in the coming months. \"We hope we will be able to uncover significant misuse of bonded warehouse facilities and the associated revenue losses,\" a senior NBR official told TBS, requesting anonymity. Most of the exporters under scrutiny are readymade garment (RMG) manufacturers, and the NBR is conducting detailed audits of their operations, the official said. The drive targets businesses accused of diverting duty-free imported raw materials into the domestic market instead of using them to manufacture goods for export, as well as trading in smuggled yarn and fabrics. According to NBR officials, the irregularities have been detected by different wings, including the three Customs Bond Commissionerates, the Customs Intelligence and Investigation Directorate (CIID), customs officials at ports and VAT authorities. Nahida Faridy, commissioner of the Dhaka North Bond Commissionerate, told TBS that her office had uncovered alleged bond-related evasion worth nearly Tk300 crore involving at least 14 businesses over the past three months. The Dhaka South Bond Commissionerate has identified another Tk50 crore in suspected evasion, according to sources at the office. Meanwhile, customs intelligence teams and port officials have uncovered irregularities involving at least eight businesses, with alleged duty evasion amounting to Tk106 crore. VAT officials have also seized foreign yarn and fabrics allegedly brought into the country through bonded warehouse facilities or smuggling in areas including Narayanganj, Narsingdi and Sirajganj, involving an estimated Tk50 crore in revenue. Local textile manufacturers have welcomed the NBR's drive but said enforcement efforts need to be strengthened to prevent further abuse of the bonded warehouse system. They say the diversion of duty-free raw materials and the widespread sale of smuggled yarn and fabrics have created unfair competition for domestic manufacturers, who have to pay duties and taxes on imported inputs.",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "sourceLanguage": "en",
+              "publishedAt": "2026-12-20T04:00:00Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-20",
+              "det": {
+                "upd": "2026-12-20T04:00:00Z",
+                "what": "The National Board of Revenue (NBR) has placed more than 200 exporters under scrutiny over suspected misuse of bonded warehouse facilities, after a special drive over the past three months uncovered alleged duty evasion worth around Tk500 crore involving at least 30 businesses. NBR officials said the drive would continue in the coming months. \"We hope we will be able to uncover significant misuse of bonded warehouse facilities and the associated revenue losses,\" a senior NBR official told TBS, requesting anonymity. Most of the exporters under scrutiny are readymade garment (RMG) manufacturers, and the NBR is conducting detailed audits of their operations, the official said. The drive targets businesses accused of diverting duty-free imported raw materials into the domestic market instead of using them to manufacture goods for export, as well as trading in smuggled yarn and fabrics. According to NBR officials, the irregularities have been detected by different wings, including the three Customs Bond Commissionerates, the Customs Intelligence and Investigation Directorate (CIID), customs officials at ports and VAT authorities. Nahida Faridy, commissioner of the Dhaka North Bond Commissionerate, told TBS that her office had uncovered alleged bond-related evasion worth nearly Tk300 crore involving at least 14 businesses over the past three months. The Dhaka South Bond Commissionerate has identified another Tk50 crore in suspected evasion, according to sources at the office. Meanwhile, customs intelligence teams and port officials have uncovered irregularities involving at least eight businesses, with alleged duty evasion amounting to Tk106 crore. VAT officials have also seized foreign yarn and fabrics allegedly brought into the country through bonded warehouse facilities or"
+              },
+              "detailSource": "Original publisher RSS/article; no independent fact-check performed"
             }
           ]
         },
@@ -3879,6 +3957,22 @@
               "language": "en",
               "sourceLanguage": "en",
               "publishedAt": "2026-12-20T01:30:00Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+              "en": "Police officers injured as Israel anti-government protests turn violent",
+              "bn": "",
+              "d_en": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "sourceLanguage": "en",
+              "publishedAt": "2026-12-20T00:05:23Z",
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
@@ -64296,7 +64390,7 @@
     {
       "date": "2026-12",
       "source": "researched-archive",
-      "updatedAt": "2026-12-20T04:05:15Z",
+      "updatedAt": "2026-12-20T04:08:49Z",
       "title_en": "December 2026 — Monthly Affairs",
       "title_bn": "মাসিক কারেন্ট অ্যাফেয়ার্স — ডিসেম্বর ২০২৬",
       "top": [
@@ -90209,7 +90303,8 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only"
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-20"
             },
             {
               "src": "Jago News 24",
@@ -90225,7 +90320,8 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only"
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-20"
             },
             {
               "src": "Prothom Alo",
@@ -92172,6 +92268,28 @@
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
               "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/feature/news/1191919",
+              "en": "",
+              "bn": "নদীতে নতুন চর জাগলে জমি পাবেন কারা, জানুন নিয়ম",
+              "d_en": "",
+              "d_bn": "নতুন জেগে ওঠা চরের কৃষি খাসজমি এক বছরের জন্য পাবেন প্রকৃত কৃষকরা। পরিবারপ্রতি সর্বোচ্চ দুই একর জমি পেতে আবেদন ও সেলামির নিয়ম জেনে নিন।",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T04:07:15Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-20",
+              "det": {
+                "upd": "2026-12-20T04:07:15Z",
+                "what": "নতুন জেগে ওঠা চরের কৃষি খাসজমি এক বছরের জন্য পাবেন প্রকৃত কৃষকরা। পরিবারপ্রতি সর্বোচ্চ দুই একর জমি পেতে আবেদন ও সেলামির নিয়ম জেনে নিন।"
+              },
+              "detailSource": "Original publisher RSS/article; no independent fact-check performed"
             }
           ]
         },
@@ -97128,6 +97246,28 @@
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
               "translationStatus": "source-language-only"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/economy/rmg/over-200-businesses-under-nbr-scanner-over-bonded-warehouse-misuse-1637851",
+              "en": "Over 200 businesses under NBR scanner over bonded warehouse misuse",
+              "bn": "",
+              "d_en": "The National Board of Revenue (NBR) has placed more than 200 exporters under scrutiny over suspected misuse of bonded warehouse facilities, after a special drive over the past three months uncovered alleged duty evasion worth around Tk500 crore involving at least 30 businesses. NBR officials said the drive would continue in the coming months. \"We hope we will be able to uncover significant misuse of bonded warehouse facilities and the associated revenue losses,\" a senior NBR official told TBS, requesting anonymity. Most of the exporters under scrutiny are readymade garment (RMG) manufacturers, and the NBR is conducting detailed audits of their operations, the official said. The drive targets businesses accused of diverting duty-free imported raw materials into the domestic market instead of using them to manufacture goods for export, as well as trading in smuggled yarn and fabrics. According to NBR officials, the irregularities have been detected by different wings, including the three Customs Bond Commissionerates, the Customs Intelligence and Investigation Directorate (CIID), customs officials at ports and VAT authorities. Nahida Faridy, commissioner of the Dhaka North Bond Commissionerate, told TBS that her office had uncovered alleged bond-related evasion worth nearly Tk300 crore involving at least 14 businesses over the past three months. The Dhaka South Bond Commissionerate has identified another Tk50 crore in suspected evasion, according to sources at the office. Meanwhile, customs intelligence teams and port officials have uncovered irregularities involving at least eight businesses, with alleged duty evasion amounting to Tk106 crore. VAT officials have also seized foreign yarn and fabrics allegedly brought into the country through bonded warehouse facilities or smuggling in areas including Narayanganj, Narsingdi and Sirajganj, involving an estimated Tk50 crore in revenue. Local textile manufacturers have welcomed the NBR's drive but said enforcement efforts need to be strengthened to prevent further abuse of the bonded warehouse system. They say the diversion of duty-free raw materials and the widespread sale of smuggled yarn and fabrics have created unfair competition for domestic manufacturers, who have to pay duties and taxes on imported inputs.",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "sourceLanguage": "en",
+              "publishedAt": "2026-12-20T04:00:00Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-20",
+              "det": {
+                "upd": "2026-12-20T04:00:00Z",
+                "what": "The National Board of Revenue (NBR) has placed more than 200 exporters under scrutiny over suspected misuse of bonded warehouse facilities, after a special drive over the past three months uncovered alleged duty evasion worth around Tk500 crore involving at least 30 businesses. NBR officials said the drive would continue in the coming months. \"We hope we will be able to uncover significant misuse of bonded warehouse facilities and the associated revenue losses,\" a senior NBR official told TBS, requesting anonymity. Most of the exporters under scrutiny are readymade garment (RMG) manufacturers, and the NBR is conducting detailed audits of their operations, the official said. The drive targets businesses accused of diverting duty-free imported raw materials into the domestic market instead of using them to manufacture goods for export, as well as trading in smuggled yarn and fabrics. According to NBR officials, the irregularities have been detected by different wings, including the three Customs Bond Commissionerates, the Customs Intelligence and Investigation Directorate (CIID), customs officials at ports and VAT authorities. Nahida Faridy, commissioner of the Dhaka North Bond Commissionerate, told TBS that her office had uncovered alleged bond-related evasion worth nearly Tk300 crore involving at least 14 businesses over the past three months. The Dhaka South Bond Commissionerate has identified another Tk50 crore in suspected evasion, according to sources at the office. Meanwhile, customs intelligence teams and port officials have uncovered irregularities involving at least eight businesses, with alleged duty evasion amounting to Tk106 crore. VAT officials have also seized foreign yarn and fabrics allegedly brought into the country through bonded warehouse facilities or"
+              },
+              "detailSource": "Original publisher RSS/article; no independent fact-check performed"
             }
           ]
         },
@@ -104938,6 +105078,38 @@
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
               "translationStatus": "source-language-only"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/least-8-killed-gopalganj-madaripur-clashes-awami-league-lockdown-continues-1637881",
+              "en": "At least 8 killed in Gopalganj, Madaripur clashes as Awami League lockdown continues",
+              "bn": "",
+              "d_en": "Around 41 injured people are receiving treatment there, while 34 critically injured patients were referred to Gopalganj for advanced treatment",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "sourceLanguage": "en",
+              "publishedAt": "2026-12-20T03:55:00Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+              "en": "Serbia seeks international help to investigate factory explosion",
+              "bn": "",
+              "d_en": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "sourceLanguage": "en",
+              "publishedAt": "2026-12-20T02:00:53Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
             }
           ]
         },
@@ -109075,6 +109247,22 @@
               "language": "en",
               "sourceLanguage": "en",
               "publishedAt": "2026-12-20T01:30:00Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+              "en": "Police officers injured as Israel anti-government protests turn violent",
+              "bn": "",
+              "d_en": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "sourceLanguage": "en",
+              "publishedAt": "2026-12-20T00:05:23Z",
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
@@ -119964,7 +120152,7 @@
     {
       "date": "2026",
       "source": "researched-archive",
-      "updatedAt": "2026-12-20T04:05:15Z",
+      "updatedAt": "2026-12-20T04:08:49Z",
       "title_en": "Yearly Current Affairs — 2026",
       "title_bn": "বার্ষিক কারেন্ট অ্যাফেয়ার্স — ২০২৬",
       "top": [
@@ -146359,7 +146547,8 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only"
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-20"
             },
             {
               "src": "Jago News 24",
@@ -146375,7 +146564,8 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only"
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-20"
             },
             {
               "src": "Prothom Alo",
@@ -148322,6 +148512,28 @@
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
               "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/feature/news/1191919",
+              "en": "",
+              "bn": "নদীতে নতুন চর জাগলে জমি পাবেন কারা, জানুন নিয়ম",
+              "d_en": "",
+              "d_bn": "নতুন জেগে ওঠা চরের কৃষি খাসজমি এক বছরের জন্য পাবেন প্রকৃত কৃষকরা। পরিবারপ্রতি সর্বোচ্চ দুই একর জমি পেতে আবেদন ও সেলামির নিয়ম জেনে নিন।",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T04:07:15Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-20",
+              "det": {
+                "upd": "2026-12-20T04:07:15Z",
+                "what": "নতুন জেগে ওঠা চরের কৃষি খাসজমি এক বছরের জন্য পাবেন প্রকৃত কৃষকরা। পরিবারপ্রতি সর্বোচ্চ দুই একর জমি পেতে আবেদন ও সেলামির নিয়ম জেনে নিন।"
+              },
+              "detailSource": "Original publisher RSS/article; no independent fact-check performed"
             }
           ]
         },
@@ -153320,6 +153532,28 @@
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
               "translationStatus": "source-language-only"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/economy/rmg/over-200-businesses-under-nbr-scanner-over-bonded-warehouse-misuse-1637851",
+              "en": "Over 200 businesses under NBR scanner over bonded warehouse misuse",
+              "bn": "",
+              "d_en": "The National Board of Revenue (NBR) has placed more than 200 exporters under scrutiny over suspected misuse of bonded warehouse facilities, after a special drive over the past three months uncovered alleged duty evasion worth around Tk500 crore involving at least 30 businesses. NBR officials said the drive would continue in the coming months. \"We hope we will be able to uncover significant misuse of bonded warehouse facilities and the associated revenue losses,\" a senior NBR official told TBS, requesting anonymity. Most of the exporters under scrutiny are readymade garment (RMG) manufacturers, and the NBR is conducting detailed audits of their operations, the official said. The drive targets businesses accused of diverting duty-free imported raw materials into the domestic market instead of using them to manufacture goods for export, as well as trading in smuggled yarn and fabrics. According to NBR officials, the irregularities have been detected by different wings, including the three Customs Bond Commissionerates, the Customs Intelligence and Investigation Directorate (CIID), customs officials at ports and VAT authorities. Nahida Faridy, commissioner of the Dhaka North Bond Commissionerate, told TBS that her office had uncovered alleged bond-related evasion worth nearly Tk300 crore involving at least 14 businesses over the past three months. The Dhaka South Bond Commissionerate has identified another Tk50 crore in suspected evasion, according to sources at the office. Meanwhile, customs intelligence teams and port officials have uncovered irregularities involving at least eight businesses, with alleged duty evasion amounting to Tk106 crore. VAT officials have also seized foreign yarn and fabrics allegedly brought into the country through bonded warehouse facilities or smuggling in areas including Narayanganj, Narsingdi and Sirajganj, involving an estimated Tk50 crore in revenue. Local textile manufacturers have welcomed the NBR's drive but said enforcement efforts need to be strengthened to prevent further abuse of the bonded warehouse system. They say the diversion of duty-free raw materials and the widespread sale of smuggled yarn and fabrics have created unfair competition for domestic manufacturers, who have to pay duties and taxes on imported inputs.",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "sourceLanguage": "en",
+              "publishedAt": "2026-12-20T04:00:00Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-20",
+              "det": {
+                "upd": "2026-12-20T04:00:00Z",
+                "what": "The National Board of Revenue (NBR) has placed more than 200 exporters under scrutiny over suspected misuse of bonded warehouse facilities, after a special drive over the past three months uncovered alleged duty evasion worth around Tk500 crore involving at least 30 businesses. NBR officials said the drive would continue in the coming months. \"We hope we will be able to uncover significant misuse of bonded warehouse facilities and the associated revenue losses,\" a senior NBR official told TBS, requesting anonymity. Most of the exporters under scrutiny are readymade garment (RMG) manufacturers, and the NBR is conducting detailed audits of their operations, the official said. The drive targets businesses accused of diverting duty-free imported raw materials into the domestic market instead of using them to manufacture goods for export, as well as trading in smuggled yarn and fabrics. According to NBR officials, the irregularities have been detected by different wings, including the three Customs Bond Commissionerates, the Customs Intelligence and Investigation Directorate (CIID), customs officials at ports and VAT authorities. Nahida Faridy, commissioner of the Dhaka North Bond Commissionerate, told TBS that her office had uncovered alleged bond-related evasion worth nearly Tk300 crore involving at least 14 businesses over the past three months. The Dhaka South Bond Commissionerate has identified another Tk50 crore in suspected evasion, according to sources at the office. Meanwhile, customs intelligence teams and port officials have uncovered irregularities involving at least eight businesses, with alleged duty evasion amounting to Tk106 crore. VAT officials have also seized foreign yarn and fabrics allegedly brought into the country through bonded warehouse facilities or"
+              },
+              "detailSource": "Original publisher RSS/article; no independent fact-check performed"
             }
           ]
         },
@@ -161760,6 +161994,38 @@
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
               "translationStatus": "source-language-only"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/least-8-killed-gopalganj-madaripur-clashes-awami-league-lockdown-continues-1637881",
+              "en": "At least 8 killed in Gopalganj, Madaripur clashes as Awami League lockdown continues",
+              "bn": "",
+              "d_en": "Around 41 injured people are receiving treatment there, while 34 critically injured patients were referred to Gopalganj for advanced treatment",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "sourceLanguage": "en",
+              "publishedAt": "2026-12-20T03:55:00Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+              "en": "Serbia seeks international help to investigate factory explosion",
+              "bn": "",
+              "d_en": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "sourceLanguage": "en",
+              "publishedAt": "2026-12-20T02:00:53Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
             }
           ]
         },
@@ -169541,6 +169807,22 @@
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
               "translationStatus": "source-language-only"
+            },
+            {
+              "src": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+              "en": "Police officers injured as Israel anti-government protests turn violent",
+              "bn": "",
+              "d_en": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "sourceLanguage": "en",
+              "publishedAt": "2026-12-20T00:05:23Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
             }
           ]
         },
@@ -176827,7 +177109,7 @@
   "digest": [
     {
       "date": "2026-12-20",
-      "updatedAt": "2026-12-20T04:05:15Z",
+      "updatedAt": "2026-12-20T04:08:49Z",
       "topics": [
         {
           "cat": "bd",
@@ -179908,6 +180190,71 @@
           "url": "https://www.tbsnews.net/tech/why-nvidia-matters-ai-industry-wall-street-and-us-economy-1637871",
           "date": "2026-12-20",
           "publishedAt": "2026-12-20T03:50:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "",
+          "title_bn": "নদীতে নতুন চর জাগলে জমি পাবেন কারা, জানুন নিয়ম",
+          "sourceLanguage": "bn",
+          "translationStatus": "source-language-only",
+          "sum_bn": "নতুন জেগে ওঠা চরের কৃষি খাসজমি এক বছরের জন্য পাবেন প্রকৃত কৃষকরা। পরিবারপ্রতি সর্বোচ্চ দুই একর জমি পেতে আবেদন ও সেলামির নিয়ম জেনে নিন।",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/feature/news/1191919",
+          "date": "2026-12-20",
+          "publishedAt": "2026-12-20T04:07:15Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "intl",
+          "title_en": "At least 8 killed in Gopalganj, Madaripur clashes as Awami League lockdown continues",
+          "title_bn": "",
+          "sourceLanguage": "en",
+          "translationStatus": "source-language-only",
+          "sum_bn": "",
+          "src": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/least-8-killed-gopalganj-madaripur-clashes-awami-league-lockdown-continues-1637881",
+          "date": "2026-12-20",
+          "publishedAt": "2026-12-20T03:55:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "intl",
+          "title_en": "Serbia seeks international help to investigate factory explosion",
+          "title_bn": "",
+          "sourceLanguage": "en",
+          "translationStatus": "source-language-only",
+          "sum_bn": "",
+          "src": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-20",
+          "publishedAt": "2026-12-20T02:00:53Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "eco",
+          "title_en": "Over 200 businesses under NBR scanner over bonded warehouse misuse",
+          "title_bn": "",
+          "sourceLanguage": "en",
+          "translationStatus": "source-language-only",
+          "sum_bn": "",
+          "src": "The Business Standard",
+          "url": "https://www.tbsnews.net/economy/rmg/over-200-businesses-under-nbr-scanner-over-bonded-warehouse-misuse-1637851",
+          "date": "2026-12-20",
+          "publishedAt": "2026-12-20T04:00:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "pol",
+          "title_en": "Police officers injured as Israel anti-government protests turn violent",
+          "title_bn": "",
+          "sourceLanguage": "en",
+          "translationStatus": "source-language-only",
+          "sum_bn": "",
+          "src": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-20",
+          "publishedAt": "2026-12-20T00:05:23Z",
           "feed": "rss"
         }
       ],
@@ -229445,6 +229792,22 @@
           "status": "open",
           "source": "Teletalk official live jobs list",
           "circularUrl": "http://csjashore.teletalk.com.bd/docs/CSJASHORE20261215.pdf"
+        },
+        {
+          "id": "teletalk-djmu-2027-01-20",
+          "org_bn": "",
+          "org_en": "Directorate of July Mass Uprising",
+          "title_en": "Recruitment circular — Directorate of July Mass Uprising",
+          "title_bn": "নিয়োগ বিজ্ঞপ্তি — Directorate of July Mass Uprising",
+          "cat": "other",
+          "start": "2026-12-20",
+          "end": "2027-01-20",
+          "note": "Teletalk-এর সরকারি All Government/Semi-Government/Autonomous Jobs তালিকায় LIVE হিসেবে পাওয়া গেছে। পদসংখ্যা, যোগ্যতা, ফি ও সময়সীমার সঠিক বিবরণ অফিসিয়াল বিজ্ঞপ্তি/পোর্টালে যাচাই করুন।",
+          "link": "https://djmu.teletalk.com.bd/",
+          "added": "2026-12-20",
+          "status": "open",
+          "source": "Teletalk official live jobs list",
+          "circularUrl": "https://djmu.teletalk.com.bd/docs/DJMU20261215.pdf"
         }
       ]
     },
@@ -229489,7 +229852,7 @@
     ]
   },
   "collectorStatus": {
-    "checkedAt": "2026-12-20T04:06:01Z",
+    "checkedAt": "2026-12-20T04:09:32Z",
     "intervalMinutes": 15,
     "status": "warning",
     "feeds": [
@@ -229497,8 +229860,8 @@
         "source": "Bangla News 24",
         "status": "error",
         "items": 0,
-        "seconds": 6.1,
-        "message": "Request failed after 3 attempts: HTTP Error 403: Forbidden"
+        "seconds": 6.6,
+        "message": "Request failed after 3 attempts: HTTP Error 404: Not Found"
       },
       {
         "source": "Prothom Alo",
@@ -229522,20 +229885,20 @@
         "source": "The Daily Star",
         "status": "ok",
         "items": 10,
-        "seconds": 0.0
+        "seconds": 0.1
       },
       {
         "source": "Jugantor",
         "status": "error",
         "items": 0,
-        "seconds": 6.2,
+        "seconds": 6.1,
         "message": "Request failed after 3 attempts: HTTP Error 403: Forbidden"
       },
       {
         "source": "Jago News 24",
         "status": "ok",
         "items": 80,
-        "seconds": 0.4
+        "seconds": 0.3
       },
       {
         "source": "BBC News বাংলা",
@@ -229546,14 +229909,14 @@
       {
         "source": "BBC World",
         "status": "ok",
-        "items": 21,
+        "items": 22,
         "seconds": 0.1
       },
       {
         "source": "UN News",
         "status": "ok",
         "items": 11,
-        "seconds": 0.1
+        "seconds": 0.0
       }
     ],
     "feedSuccess": 8,
@@ -229561,9 +229924,9 @@
     "jobs": {
       "source": "Teletalk official live jobs list",
       "status": "ok",
-      "activeJobs": 52,
-      "circularLinks": 36,
-      "checkedAt": "2026-12-20T04:06:01Z"
+      "activeJobs": 53,
+      "circularLinks": 37,
+      "checkedAt": "2026-12-20T04:09:32Z"
     },
     "privateJobs": {
       "status": "error",
@@ -229573,9 +229936,9 @@
       "checkedAt": "2026-12-19"
     },
     "privateJobsChanged": false,
-    "newRssStories": 12,
+    "newRssStories": 5,
     "existingStoriesEnriched": 0,
-    "legacyPlaceholdersRemoved": 1033,
+    "legacyPlaceholdersRemoved": 1045,
     "titleBackfillAttempts": 2,
     "archiveHeadlinesAdded": 0,
     "jobsChanged": true,
