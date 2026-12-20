@@ -88,6 +88,10 @@ EXAM_EXCLUDE = [
     "armed attack", "killed in", "shot dead", "at least", "stocks rise",
     "goes from", "ruthless autocrat", "call out putin",
     "bondi", "surf lifesavers", "shooting", "hostage", "জিম্মি",
+    "christmas", "new year celebrations", "security during christmas",
+    "football fraternity", "football fixing probe", "fixing probe", "big fishes",
+    "top enforcer", "underworld enforcer", "gangster", "shooter raihan",
+    "seven biranganas", "biranganas still await recognition", "still await recognition",
     "প্রভোস্ট", "অব্যাহতি", "বিজ্ঞপ্তি", "welcomes election of first",
     "গ্রেপ্তার", "আটক", "মারা গেছেন", "দাফন", "বিনোদন", "অভিনেতা",
     # Routine personalities, ceremonial observances and quote-only political items
