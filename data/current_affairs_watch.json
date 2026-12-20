@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-20T14:41:22+06:00",
+  "checkedAt": "2026-12-20T16:34:43+06:00",
   "status": "warning",
   "feedSuccess": 8,
   "feedTotal": 10,
-  "newItems": 14,
+  "newItems": 9,
   "translatedTitles": 2,
   "feeds": [
     {
       "source": "Bangla News 24",
       "status": "error",
       "items": 0,
-      "message": "Request failed after 2 attempts: HTTP Error 403: Forbidden"
+      "message": "Request failed after 2 attempts: HTTP Error 404: Not Found"
     },
     {
       "source": "Prothom Alo",
       "status": "ok",
-      "items": 3
+      "items": 4
     },
     {
       "source": "bdnews24",
@@ -26,7 +26,7 @@
     {
       "source": "The Business Standard",
       "status": "ok",
-      "items": 4
+      "items": 5
     },
     {
       "source": "The Daily Star",
@@ -42,7 +42,7 @@
     {
       "source": "Jago News 24",
       "status": "ok",
-      "items": 3
+      "items": 0
     },
     {
       "source": "BBC News বাংলা",
@@ -57,10 +57,23 @@
     {
       "source": "UN News",
       "status": "ok",
-      "items": 5
+      "items": 0
     }
   ],
   "items": [
+    {
+      "id": "watch-66221c48082e3c41",
+      "category": "bd",
+      "date": "2026-12-20",
+      "title": "'Big fishes' in fixing probe are not from football fraternity, Tabith says",
+      "title_bn": "",
+      "summary": "Bangladesh Football Federation (BFF) president Tabith Awal has sought government assistance to track down the masterminds behind match-fixing, saying the people he considers the ‘big fish’ are outside the jurisdiction of the football governing body.",
+      "source": "The Daily Star",
+      "url": "https://www.thedailystar.net/sports/football/news/big-fishes-fixing-probe-are-not-football-fraternity-tabith-says-4365306",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
     {
       "id": "watch-a8ba8641009cc370",
       "category": "intl",
@@ -70,6 +83,45 @@
       "summary": "Survivors of 1971 wartime sexual violence continue to live in poverty and neglect",
       "source": "The Daily Star",
       "url": "https://www.thedailystar.net/news/news/seven-biranganas-kurigram-still-await-recognition-4365176",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-d800f1ae346c8d8e",
+      "category": "bd",
+      "date": "2026-12-20",
+      "title": "Police step up security for Christmas, New Year&#039;s Eve: IGP",
+      "title_bn": "বড়দিন ও নববর্ষ উপলক্ষে পুলিশ নিরাপত্তা জোরদার করেছে: আইজিপি",
+      "summary": "Police will strengthen cyber monitoring to prevent rumours and communal incitement on social media during the festivities.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/bangladesh/police-step-security-christmas-new-years-eve-igp-1638211",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-d37793bed77fc742",
+      "category": "bd",
+      "date": "2026-12-20",
+      "title": "President urges EC to ensure free, fair, festive local govt elections",
+      "title_bn": "অবাধ, সুষ্ঠু ও উৎসবমুখর স্থানীয় সরকার নির্বাচন নিশ্চিত করতে ইসির প্রতি আহ্বান রাষ্ট্রপতির",
+      "summary": "The President also hoped that sincere cooperation and coordinated efforts from all concerned would help ensure festive and participatory local government elections.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/bangladesh/president-urges-ec-ensure-free-fair-festive-local-govt-elections-1638156",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-705852332d5b25ac",
+      "category": "bd",
+      "date": "2026-12-20",
+      "title": "BNP announces chairman candidates in 15 union parishads in Satkhira",
+      "title_bn": "",
+      "summary": "According to the District Election Office, elections will be held in 13 of the 14 union parishads in Satkhira Sadar upazila.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/bangladesh/bnp-announces-chairman-candidates-15-union-parishads-satkhira-1638131",
       "language": "en",
       "verified": false,
       "recordType": "publisher-headline"
@@ -136,6 +188,58 @@
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/features/panorama/shrinking-shingara-inflation-official-data-fails-capture-1637856",
       "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-99c351b970646c2e",
+      "category": "bd",
+      "date": "2026-12-20",
+      "title": "অবসায়নের পথে পদ্মা ব্যাংক, আমানতকারীদের বিষয়ে এখনই সিদ্ধান্ত নয়: বাংলাদেশ ব্যাংকের মুখপাত্র",
+      "title_bn": "",
+      "summary": "পদ্মা ব্যাংককে অবসায়নের দিকে নিয়ে যাচ্ছে বাংলাদেশ ব্যাংক। এ জন্য ব্যাংকটির দায় ও সম্পদ যাচাইয়ের কার্যক্রম শুরু হয়েছে।",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/business/bank/e7bixhxl7y",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-162aea5f51a803e2",
+      "category": "bd",
+      "date": "2026-12-20",
+      "title": "স্থানীয় সরকার নির্বাচন অবাধ, সুষ্ঠু ও উৎসবমুখর করার আহ্বান রাষ্ট্রপতির",
+      "title_bn": "",
+      "summary": "সাক্ষাৎকালে প্রধান নির্বাচন কমিশনার আসন্ন ইউনিয়ন পরিষদ নির্বাচনের প্রথম ধাপের ভোট গ্রহণের প্রস্তুতি, সংশ্লিষ্ট বিভিন্ন বিষয় এবং মাঠপর্যায়ের বিদ্যমান পরিস্থিতি সম্পর্কে রাষ্ট্রপতিকে জানান।",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/politics/nenas1rrcr",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-c64a9960fa96ad50",
+      "category": "bd",
+      "date": "2026-12-20",
+      "title": "সংস্কারের ৯০ শতাংশ চ্যালেঞ্জ বাস্তবায়নে: রেহমান সোবহান",
+      "title_bn": "",
+      "summary": "আজ রোববার রাজধানীর গুলশানের লেকশোর হোটেলে ‘বাংলাদেশের সংস্কার অভিজ্ঞতা বিশ্লেষণ’ শীর্ষক সংলাপের সমাপনী বক্তব্যে এ কথাগুলো বলেন রেহমান সোবহান।",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/business/economics/kms5pc092t",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-127b2cd89c28afc8",
+      "category": "intl",
+      "date": "2026-12-20",
+      "title": "ইয়েমেনের রাজধানীতে সৌদি আরবের হামলায় নিহত ১০, দাবি হুতিদের",
+      "title_bn": "",
+      "summary": "সৌদি নেতৃত্বাধীন জোটের হামলার জবাবে লোহিত সাগর উপকূলে সৌদি আরবের সব বন্দর থেকে কর্মী ও সংশ্লিষ্ট ব্যক্তিদের অবিলম্বে সরে যাওয়ার আহ্বান জানিয়েছে হুতিরা।",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/world/middle-east/aoqkwnjnvc",
+      "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
     },
@@ -273,7 +377,7 @@
       "id": "watch-40b8c44c0b1e2769",
       "category": "intl",
       "date": "2026-12-20",
-      "title": "Dozens injured as Israel anti-government protests turn violent",
+      "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
       "title_bn": "ইসরায়েলে সরকারবিরোধী বিক্ষোভ সহিংস হয়ে উঠলে পুলিশ কর্মকর্তা আহত হয়েছেন",
       "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
       "source": "BBC World",
@@ -733,110 +837,6 @@
       "summary": "ঢাকা মহানগরীর গণপরিবহনে শৃঙ্খলা প্রতিষ্ঠা ও যাত্রীসেবার মান উন্নয়নের লক্ষ্যে ‘এক রুট, এক কোম্পানি’ পদ্ধতিতে বাস পরিচালনা কার্যক্রমের আওতায় আগামী...",
       "source": "Jago News 24",
       "url": "https://www.jagonews24.com/national/news/1191882",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-2e55dcfd78c34f98",
-      "category": "intl",
-      "date": "2026-12-19",
-      "title": "এলএলবি পরীক্ষায় নকল, ভিসির পরিদর্শনে এবার বহিষ্কার ১৮",
-      "title_bn": "",
-      "summary": "জাতীয় বিশ্ববিদ্যালয়ের অধীনে অনুষ্ঠিত এলএলবি প্রথম বর্ষের পরীক্ষায় ফের নকল ও অব্যবস্থাপনা ধরা পড়েছে। এবার রাজধানীর সেন্ট্রাল উইমেন কলেজ কেন্দ্রে...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/education/news/1191880",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-46c15a2afd575a89",
-      "category": "bd",
-      "date": "2026-12-19",
-      "title": "বিচার বিভাগের পৃথক সচিবালয় চান বিচারকরা",
-      "title_bn": "",
-      "summary": "বিচার বিভাগের প্রকৃত স্বাধীনতা নিশ্চিত করতে পৃথক সচিবালয় প্রতিষ্ঠার দাবি জানিয়েছেন বাংলাদেশ জুডিশিয়াল সার্ভিস অ্যাসোসিয়েশনের মহাসচিব...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/national/news/1191879",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-b50ae1431d1590d1",
-      "category": "bd",
-      "date": "2026-12-19",
-      "title": "হাতিরঝিলে দোকানে ঢুকে তরুণকে গুলি",
-      "title_bn": "",
-      "summary": "রাজধানীর হাতিরঝিল থানাধীন রামপুরা ওয়াপদা রোড এলাকায় একটি ব্যবসা প্রতিষ্ঠানে ঢুকে মো. ইমন সর্দার (১৯) নামে এক তরুণকে গুলি করেছে দুর্বৃত্তরা। এ ঘটনায়...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/national/news/1191878",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-0ea50b886b8a3bb8",
-      "category": "bd",
-      "date": "2026-12-19",
-      "title": "মণিপুর স্কুলে সেশন চার্জের নামে ৮-১০ হাজার টাকা আদায়, বিক্ষোভ",
-      "title_bn": "",
-      "summary": "রাজধানীর মণিপুর উচ্চ বিদ্যালয় ও কলেজে সেশন চার্জের নামে আট থেকে ১০ হাজার টাকা আদায়ের ঘোষণায় বিক্ষোভ করেছেন অভিভাবকরা। তাদের অভিযোগ...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/education/news/1191874",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-a7077b61df38cff0",
-      "category": "bd",
-      "date": "2026-12-19",
-      "title": "কিশোরগঞ্জের নির্বাচনে কারসাজি হলে আইনশৃঙ্খলা পরিস্থিতির অবনতি হতে পারে",
-      "title_bn": "",
-      "summary": "কিশোরগঞ্জ-৩ (করিমগঞ্জ-তাড়াইল) আসনের উপনির্বাচনে কোনো ধরনের কারসাজি বা ‘ইঞ্জিনিয়ারিং’ হলে আইনশৃঙ্খলা পরিস্থিতির অবনতি হতে পারে বলে আশঙ্কা প্রকাশ করেছেন জামায়াতে ইসলামীর প্রার্থী প্রফেসর কর্নেল (অব.) ডা. জেহাদ খান....",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/country/news/1191837",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-f9253b39197f7628",
-      "category": "intl",
-      "date": "2026-12-19",
-      "title": "ইসরায়েলি হামলায় চার শান্তিরক্ষী নিহত: বিচারের দাবি নেপাল ও সিরিয়ার",
-      "title_bn": "",
-      "summary": "সিরিয়ায় ইসরায়েলি হামলায় জাতিসংঘের চার নেপালি শান্তিরক্ষী নিহত হওয়ার ঘটনায় দায়ীদের বিচারের আওতায় আনার দাবি জানিয়েছে নেপাল ও সিরিয়া...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/international/news/1191834",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-46d03ad703475ac7",
-      "category": "bd",
-      "date": "2026-12-19",
-      "title": "অভিশপ্ত হাসিনার ডাকে সাড়া দিয়ে গজব ডেকে আনবেন না: রাশেদ খাঁন",
-      "title_bn": "",
-      "summary": "ক্ষমতাচ্যুত প্রধানমন্ত্রী শেখ হাসিনার ডাকে সাড়া দিয়ে গজব না ডেকে আনতে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতাকর্মীদের প্রতি আহ্বান জানিয়েছেন প্রধানমন্ত্রীর...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/politics/news/1191833",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-f05e0da3be468f84",
-      "category": "bd",
-      "date": "2026-12-19",
-      "title": "সাংবিধানিক প্রতিষ্ঠানের মর্যাদা ফিরিয়ে আনতে কাজ করছে সরকার",
-      "title_bn": "",
-      "summary": "রাষ্ট্রের সব সাংবিধানিক প্রতিষ্ঠানের মর্যাদা ফিরিয়ে আনতে সরকার কাজ করছে বলে জানিয়েছেন প্রধানমন্ত্রী তারেক রহমান। তিনি বলেছেন, রাষ্ট্রের তিন বিভাগের মধ্যে সহাবস্থান...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/national/news/1191832",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
