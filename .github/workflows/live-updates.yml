@@ -30,7 +30,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: live-content-update-finalize-20261217
+  group: live-content-update-${{ github.event_name == 'workflow_dispatch' && inputs.priority_only == true && 'priority' || 'background' }}
   cancel-in-progress: false
 
 jobs:
