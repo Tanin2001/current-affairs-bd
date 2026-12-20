@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-20T04:16:10Z",
+  "checkedAt": "2026-12-20T04:56:05Z",
   "purpose": "availability-only; not proof of a current vacancy",
   "sources": [
     {
@@ -44,7 +44,7 @@
       "httpStatus": 200,
       "finalUrl": "https://bpsc.gov.bd",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 92403,
+      "bytesRead": 95041,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -99,7 +99,7 @@
       "httpStatus": 200,
       "finalUrl": "https://bjsc.gov.bd",
       "contentType": "text/html",
-      "bytesRead": 49011,
+      "bytesRead": 49122,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -184,14 +184,14 @@
       "status": "ok",
       "httpStatus": 200,
       "finalUrl": "https://job.bsc.gov.bd/",
-      "contentType": "text/html",
-      "bytesRead": 12074,
+      "contentType": "text/html; charset=UTF-8",
+      "bytesRead": 91845,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
         "rssOrAtom": false,
         "deadlineTerms": false,
-        "jobTerms": false
+        "jobTerms": true
       }
     },
     {
@@ -216,7 +216,7 @@
       "httpStatus": 200,
       "finalUrl": "https://mopa.gov.bd/",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 192669,
+      "bytesRead": 192665,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -233,7 +233,7 @@
       "httpStatus": 200,
       "finalUrl": "https://railway.gov.bd/",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 150265,
+      "bytesRead": 150272,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -257,7 +257,7 @@
       "httpStatus": 200,
       "finalUrl": "https://bangladesh.gov.bd/",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 134013,
+      "bytesRead": 136294,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -333,8 +333,22 @@
       "name": "DhakaCareers robots policy",
       "url": "https://dhakacareers.com/robots.txt",
       "category": "robots-policy",
-      "status": "error",
-      "message": "<urlopen error [Errno 101] Network is unreachable>"
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://dhakacareers.com/robots.txt",
+      "contentType": "text/plain; charset=utf-8",
+      "bytesRead": 173,
+      "robotsPolicy": {
+        "collectorAllowed": true,
+        "checkedUrl": "https://dhakacareers.com/jobs/",
+        "note": "Conservative check of all wildcard robots groups; not a vacancy feed."
+      },
+      "signals": {
+        "jobPostingJsonLd": false,
+        "rssOrAtom": false,
+        "deadlineTerms": false,
+        "jobTerms": true
+      }
     },
     {
       "name": "The CV Guy robots policy",
@@ -364,8 +378,8 @@
       "status": "ok",
       "httpStatus": 200,
       "finalUrl": "https://jobbangla.bd/robots.txt",
-      "contentType": "text/html",
-      "bytesRead": 12135,
+      "contentType": "text/plain",
+      "bytesRead": 3234,
       "robotsPolicy": {
         "collectorAllowed": true,
         "checkedUrl": "https://jobbangla.bd/en/jobs",
@@ -427,8 +441,8 @@
       "status": "ok",
       "httpStatus": 200,
       "finalUrl": "https://circularbd.net/robots.txt",
-      "contentType": "text/html",
-      "bytesRead": 12061,
+      "contentType": "text/plain",
+      "bytesRead": 100,
       "robotsPolicy": {
         "collectorAllowed": true,
         "checkedUrl": "https://circularbd.net/",
@@ -446,7 +460,7 @@
       "url": "https://myjobs.com.bd/robots.txt",
       "category": "robots-policy",
       "status": "error",
-      "message": "<urlopen error timed out>"
+      "message": "The read operation timed out"
     },
     {
       "name": "Niyog robots policy",
@@ -515,22 +529,8 @@
       "name": "Job.com.bd robots policy",
       "url": "https://www.job.com.bd/robots.txt",
       "category": "robots-policy",
-      "status": "ok",
-      "httpStatus": 200,
-      "finalUrl": "https://www.job.com.bd/robots.txt",
-      "contentType": "text/plain",
-      "bytesRead": 70,
-      "robotsPolicy": {
-        "collectorAllowed": true,
-        "checkedUrl": "https://www.job.com.bd/",
-        "note": "Conservative check of all wildcard robots groups; not a vacancy feed."
-      },
-      "signals": {
-        "jobPostingJsonLd": false,
-        "rssOrAtom": false,
-        "deadlineTerms": false,
-        "jobTerms": false
-      }
+      "status": "error",
+      "message": "<urlopen error timed out>"
     },
     {
       "name": "JobShathi robots policy",
@@ -561,13 +561,13 @@
       "httpStatus": 200,
       "finalUrl": "https://jobbangla.bd/en/jobs",
       "contentType": "text/html",
-      "bytesRead": 12128,
+      "bytesRead": 31911,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
         "rssOrAtom": false,
         "deadlineTerms": false,
-        "jobTerms": false
+        "jobTerms": true
       }
     },
     {
@@ -592,7 +592,7 @@
       "url": "https://myjobs.com.bd/posted-jobs",
       "category": "discovery-private",
       "status": "error",
-      "message": "<urlopen error timed out>"
+      "message": "The read operation timed out"
     },
     {
       "name": "Niyog jobs page",

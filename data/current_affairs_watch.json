@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-20T10:15:43+06:00",
+  "checkedAt": "2026-12-20T10:55:46+06:00",
   "status": "warning",
   "feedSuccess": 8,
   "feedTotal": 10,
-  "newItems": 1,
+  "newItems": 3,
   "translatedTitles": 2,
   "feeds": [
     {
       "source": "Bangla News 24",
       "status": "error",
       "items": 0,
-      "message": "Request failed after 2 attempts: HTTP Error 404: Not Found"
+      "message": "Request failed after 2 attempts: HTTP Error 403: Forbidden"
     },
     {
       "source": "Prothom Alo",
       "status": "ok",
-      "items": 1
+      "items": 3
     },
     {
       "source": "bdnews24",
@@ -75,6 +75,32 @@
       "recordType": "publisher-headline"
     },
     {
+      "id": "watch-c6345c4cd4954680",
+      "category": "bd",
+      "date": "2026-12-20",
+      "title": "স্যার ফজলে হাসান আবেদের শিল্প-সাহিত্যের ভুবন",
+      "title_bn": "",
+      "summary": "ব্র্যাকের প্রতিষ্ঠাতা স্যার ফজলে হাসান আবেদের সপ্তম মৃত্যুবার্ষিকী আজ। তিনি মৃত্যুবরণ করেন ২০১৯ সালের এই দিনে ৮৩ বছর বয়সে।",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/onnoalo/treatise/8ihfrusn2j",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-5be0661f95a15ff7",
+      "category": "bd",
+      "date": "2026-12-20",
+      "title": "ঢাকার বায়ুদূষণ আবার ‘বিপজ্জনক’ পর্যায়ে",
+      "title_bn": "",
+      "summary": "সুইজারল্যান্ডভিত্তিক বায়ুমান পর্যবেক্ষণকারী প্রতিষ্ঠান আইকিউএয়ারের ওয়েবসাইটে আজ সকাল সোয়া আটটার দিকে ঢাকার বায়ুমান সূচক (একিউআই) ছিল ৩৪৭।",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/bangladesh/environment/ohbo1558st",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
       "id": "watch-3bc4b9ce2df624db",
       "category": "bd",
       "date": "2026-12-20",
@@ -93,7 +119,7 @@
       "date": "2026-12-20",
       "title": "ইরানের সরকার পতনের আশা ছেড়ে নতুন কৌশলে ইসরায়েলের নতুন প্রধানমন্ত্রী",
       "title_bn": "",
-      "summary": "ইরানের সরকার পতনের লক্ষ্য থেকে সরে এসে দেশটির উচ্চমাত্রায় সমৃদ্ধ ইউরেনিয়ামের মজুত নিয়ন্ত্রণে গুরুত্ব দিচ্ছে ইসরায়েলের নতুন সরকার....",
+      "summary": "ইরানের সরকার পতনের আশা ছেড়ে নতুন কৌশলে ইসরায়েলের নতুন প্রধানমন্ত্রী",
       "source": "Jago News 24",
       "url": "https://www.jagonews24.com/international/news/1191917",
       "language": "bn",
@@ -807,36 +833,10 @@
       "category": "intl",
       "date": "2026-12-18",
       "title": "Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave",
-      "title_bn": "",
+      "title_bn": "জাতিসংঘ শান্তিরক্ষীরা চলে যাওয়ার প্রস্তুতি নেওয়ায় লেবানন 'শূন্যতা আমাদের এড়াতে হবে' সতর্ক করেছে",
       "summary": "UN&nbsp;peacekeepers will be allowed to keep clearing explosives and supporting the Lebanese Navy as they leave southern Lebanon over the coming year, after the&nbsp;Security Council voted on Friday to shape the final phase of a mission that began in 1978.",
       "source": "UN News",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169034",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-d1188c4fcc127c12",
-      "category": "intl",
-      "date": "2026-12-18",
-      "title": "Guterres urges continued UN reform as he presents final UN80 progress report",
-      "title_bn": "",
-      "summary": "As he prepares to leave office, Secretary-General António Guterres urged Member States on Friday to sustain efforts to make the United Nations more effective, warning that the Organization cannot afford to let successive crises dictate its future.",
-      "source": "UN News",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169031",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-0e5d80d0ac1f6469",
-      "category": "intl",
-      "date": "2026-12-17",
-      "title": "South Sudan: UN peacekeeping chief presses for aid access as $1.9 billion appeal launches",
-      "title_bn": "",
-      "summary": "The UN’s top peacekeeping official has urged South Sudan’s leaders to let humanitarian aid reach people safely and unimpeded, as the UN and partners launched a $1.9 billion appeal for 2027 and new figures showed a sharp rise in violence against civilians.",
-      "source": "UN News",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169023",
       "language": "en",
       "verified": false,
       "recordType": "publisher-headline"
