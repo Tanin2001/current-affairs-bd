@@ -50,7 +50,6 @@ jobs:
 
           url = "https://current-affairs-one-click.current-affairs-bd-tanin.workers.dev/health"
           request = urllib.request.Request(url, headers={
-              "Origin": "https://tanin2001.github.io",
               "Accept": "application/json",
               "User-Agent": "CurrentAffairsBD-HealthCheck/1.0",
           })
