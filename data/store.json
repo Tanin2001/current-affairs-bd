@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T15:09:35Z",
+  "updatedAt": "2026-12-20T15:17:38Z",
   "note": "Historical archives use up to 30 linked newspaper clippings per month from the Bangladesh Parliament Library e-Clipping service for 2025 and 2026; these are selected linked headlines, not full-text newspaper reproductions. Curated exam-focused Current Affairs are maintained separately in data/current_affairs.json, with Bangladesh and International categories and related MCQs in Quiz Center. The live RSS/Teletalk collector runs on an approximate 15-minute GitHub Actions schedule.",
   "editions": [
     {
       "date": "2026-12-20",
       "source": "live-feed",
-      "updatedAt": "2026-12-20T15:09:07Z",
+      "updatedAt": "2026-12-20T15:17:08Z",
       "title_en": "Daily Current Affairs — 2026-12-20",
       "title_bn": "দৈনিক কারেন্ট অ্যাফেয়ার্স — 2026-12-20",
       "top": [
@@ -1005,7 +1005,7 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "title-translated",
+              "translationStatus": "source-language-only",
               "translationAttemptedAt": "2026-12-20",
               "translationEngine": "public-google-translate-endpoint"
             },
@@ -1023,14 +1023,14 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "title-translated",
+              "translationStatus": "source-language-only",
               "translationAttemptedAt": "2026-12-20",
               "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Prothom Alo",
               "url": "https://www.prothomalo.com/bangladesh/district/tintti-kksse-jhulchil-maa-dui-meyyer-laash",
-              "en": "",
+              "en": "The bodies of mother and two daughters were hanging in three rooms",
               "bn": "তিনটি কক্ষে ঝুলছিল মা– দুই মেয়ের লাশ",
               "d_en": "",
               "d_bn": "তিনটি কক্ষে ঝুলছিল মা– দুই মেয়ের লাশ",
@@ -1041,12 +1041,14 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only"
+              "translationStatus": "title-translated",
+              "translationAttemptedAt": "2026-12-20",
+              "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Prothom Alo",
               "url": "https://www.prothomalo.com/religion/islam/ucl8q7jap1",
-              "en": "",
+              "en": "Did the Prophet say to go to China to gain knowledge?",
               "bn": "নবীজি কি জ্ঞান অর্জনে চীন দেশে যেতে বলেছেন",
               "d_en": "",
               "d_bn": "ওয়াজ-মাহফিল, দেয়ালিকা কিংবা ফেসবুক পোস্টেও বাক্যটি চোখে পড়ে।কিন্তু এটি কি হাদিস, নবীজি কি সত্যিই বলেছেন, ‘জ্ঞান অর্জনের জন্য প্রয়োজনে চীনে যাও’?",
@@ -1057,7 +1059,9 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only"
+              "translationStatus": "title-translated",
+              "translationAttemptedAt": "2026-12-20",
+              "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Jago News 24",
@@ -7564,6 +7568,108 @@
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
               "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1192181",
+              "en": "Chhatra Dal-Zubadal attack, kidnapping attempt on pro-BNP lawyer leader",
+              "bn": "বিএনপিপন্থি আইনজীবী নেতার ওপর ছাত্রদল-যুবদলের হামলা, অপহরণচেষ্টা",
+              "d_en": "",
+              "d_bn": "জাগোনিউজ২৪ বাংলাদেশের শীর্ষস্থানীয় অনলাইন নিউজ পোর্টাল। রাজনীতি, অর্থনীতি, খেলাধুলা ও বিনোদনসহ দেশ-বিদেশের সর্বশেষ ব্রেকিং নিউজ ও নির্ভরযোগ্য সংবাদের জন্য সাথেই থাকুন জাগোনিউজ২৪-এর। কক্সবাজার জেলা আইনজীবী সমিতির বিএনপিপন্থি সভাপতি আব্দুল মন্নানকে মারধর করার অভিযোগ উঠেছে ছাত্রদল ও যুবদলের একদল নেতাকর্মীর বিরুদ্ধে। তাকে অপহরণেরও চেষ্টা করা হয়। এ-সংক্রান্ত একটি সিসিটিভি ফুটেজ সামাজিক যোগাযোগমাধ্যমে ছড়িয়ে পড়েছে। রোববার (২০ ডিসেম্বর) দুপুর ২টার দিকে জেলা আইনজীবী সমিতির কার্যালয়ের সামনে এ ঘটনা ঘটে। এ ঘটনার প্রতিবাদে সোমবার (২১ ডিসেম্বর) দুই ঘণ্টার কর্মবিরতি, মানববন্ধন ও প্রতিবাদ সভার ঘোষণা দিয়েছে কক্সবাজার জেলা আইনজীবী সমিতি। পাশাপাশি ঘটনার সঙ্গে জড়িতদের বিরুদ্ধে মামলা ও গ্রেফতার না করা হলে পরবর্তী সিদ্ধান্ত না হওয়া পর্যন্ত কর্মবিরতি অব্যাহত রাখার ঘোষণাও দেওয়া হয়েছে। অভিযুক্ত আইনজীবী সাইফুল্লাহ নুরের সমিতির সদস্যপদ স্থগিত এবং জেলা ছাত্রদলের সাবেক ভারপ্রাপ্ত সভাপতি শিক্ষানবিশ সাইফুর রহমান নয়নকে আজীবনের জন্য সমিতির সদস্যপদ থেকে নিষিদ্ধের সিদ্ধান্ত নেওয়া হয়েছে। নয়নের নেতৃত্বেই এ হামলা চালানো হয়েছে বলে অভিযোগ করেছেন ভুক্তভোগী আইনজীবী। আইনজীবী আব্দুল মন্নান জানান, একটি মামলায় আসামিদের প্রধান আইনজীবী হিসেবে আদালতে জামিন শুনানিতে অংশ নেন তিনি। শুনানি শেষে আদালত থেকে বের হয়ে নিজের চেম্বারে ফিরছিলেন। পথে জেলা আইনজীবী সমিতির কার্যালয়ের সামনে তার পথ আটকান সাইফুর রহমান নয়নের নেতৃত্বে কয়েকজন। এসময় তারা তাকে গালিগালাজ করতে থাকেন। একপর্যায়ে লাথি, থাপ্পড় ও কিল-ঘুসি মেরে টেনেহিঁচড়ে কক্সবাজার জেলা নির্বাচন কার্যালয়ের ফটক পর্যন্ত নিয়ে যান। ঘটনাটি দেখতে পেয়ে অন্য আইনজীবীরা দ্রুত এগিয়ে গিয়ে তাকে উদ্ধার করেন। পরে তাকে আইনজীবী সমিতির কার্যালয়ে নিয়ে যাওয়া হয়। আব্দুল মন্নান বলেন, ‌‌‘আমি এখন হতাশ ও নিরাপত্তাহীনতায় ভুগছি। এ ঘটনায় শুধু সাধারণ আইনজীবীরাই নন, বিচারক, আইনজীবী সহকারীসহ আদালত সংশ্লিষ্ট সবার নিরাপত্তা নিয়ে শঙ্কা তৈরি হয়েছে।’ ঘটনার পর জেলা আইনজীবী সমিতির কার্যনির্বাহী কমিটির জরুরি সভা অনুষ্ঠিত হয়। সভার সিদ্ধান্ত অনুযায়ী, ঘটনায় নিয়মিত মামলার প্রস্তুতি নেওয়া হচ্ছে বলে জানান তিনি। এ বিষয়ে হামলায় অভিযুক্ত সাইফুর রহমান নয়ন অভিযোগ অস্বীকার করে বলেন, আমাদের বড় ভাই নেজাম উদ্দিনের (যুবদল নেতা) সঙ্গে পর্যটন জোনের একটি হোটেলে অনাকাঙ্ক্ষিত ঘটনার জেরে মামলা হয়েছে। সেই মামলায় নেজাম ভাইয়ের বিরোধী পার্টির আইনজীবী হয়ে লড়ছেন আব্দুল মান্নান। ওনি বিএনপিপন্থি প্যানেলের সভাপতি হিসেবে অনুরোধ করার পরও নেজাম ভাইয়ের বিরুদ্ধে গেছেন। এজলাসে তিনি বিএনপি এবং আমাদের নেতাকর্মীদের নিয়ে অশ্রাব্য ভাষা ব্যবহার করে যুক্তিতর্ক করেছেন বলে শুনেছি। তবে ঘটনার পরপরই নিজের ফেসবুক অ্যাকাউন্টে আইনজীবী সমিতির সভাপতি আব্দুল মন্নানের ছবি দিয়ে একটি পোস্ট করেন নয়ন। সেখানে তিনি লেখেন, ‘কক্সবাজার জেলা আইনজীবী সমিতির বিএনপিপন্থি সভাপতি অ্যাডভোকেট আবদুল মন্নান যুবদল নেতাকর্মীদের বিরুদ্ধে অবস্থান করে আওয়ামী দোসর পক্ষে জামিনদার হয়ে দলীয় নেতাকর্মীদের বিরুদ্ধে অবস্থান করেছেন। তার বিরুদ্ধে কেন ব্যবস্থা নেওয়া হবে না, বিএনপির নীতিনির্ধারকদের কাছে জানতে চাই।’ কক্সবাজার সদর থানার ভারপ্রাপ্ত কর্মকর্তা (ওসি) শেখ মোহাম্মদ আলী বলেন, আইনজীবী সমিতির পক্ষ থেকে বিষয়টি জানানোর পর পুলিশ ঘটনাস্থল পরিদর্শন করেছে। আশপাশের সিসিটিভি ক্যামেরার ফুটেজ সংগ্রহসহ প্রয়োজনীয় কার্যক্রম চলছে। আইনজীবীদের পক্ষ থেকে মামলার এজাহার পাওয়া গেলে আইনগত ব্যবস্থা নেওয়া হবে। পাঠকপ্রিয় অনলাইন নিউজ পোর্টাল জাগোনিউজ২৪.কমে লিখতে পারেন আপনিও। লেখার বিষয় ফিচার, ভ্রমণ, লাইফস্টাইল, ক্যারিয়ার, তথ্যপ্রযুক্তি, ধর্ম, কৃষি ও প্রকৃতি। আজই আপনার লেখাটি পাঠিয়ে দিন [email protected] ঠিকানায়।",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T15:15:19Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-20",
+              "det": {
+                "upd": "2026-12-20T15:15:19Z",
+                "what": "জাগোনিউজ২৪ বাংলাদেশের শীর্ষস্থানীয় অনলাইন নিউজ পোর্টাল। রাজনীতি, অর্থনীতি, খেলাধুলা ও বিনোদনসহ দেশ-বিদেশের সর্বশেষ ব্রেকিং নিউজ ও নির্ভরযোগ্য সংবাদের জন্য সাথেই থাকুন জাগোনিউজ২৪-এর। কক্সবাজার জেলা আইনজীবী সমিতির বিএনপিপন্থি সভাপতি আব্দুল মন্নানকে মারধর করার অভিযোগ উঠেছে ছাত্রদল ও যুবদলের একদল নেতাকর্মীর বিরুদ্ধে। তাকে অপহরণেরও চেষ্টা করা হয়। এ-সংক্রান্ত একটি সিসিটিভি ফুটেজ সামাজিক যোগাযোগমাধ্যমে ছড়িয়ে পড়েছে। রোববার (২০ ডিসেম্বর) দুপুর ২টার দিকে জেলা আইনজীবী সমিতির কার্যালয়ের সামনে এ ঘটনা ঘটে। এ ঘটনার প্রতিবাদে সোমবার (২১ ডিসেম্বর) দুই ঘণ্টার কর্মবিরতি, মানববন্ধন ও প্রতিবাদ সভার ঘোষণা দিয়েছে কক্সবাজার জেলা আইনজীবী সমিতি। পাশাপাশি ঘটনার সঙ্গে জড়িতদের বিরুদ্ধে মামলা ও গ্রেফতার না করা হলে পরবর্তী সিদ্ধান্ত না হওয়া পর্যন্ত কর্মবিরতি অব্যাহত রাখার ঘোষণাও দেওয়া হয়েছে। অভিযুক্ত আইনজীবী সাইফুল্লাহ নুরের সমিতির সদস্যপদ স্থগিত এবং জেলা ছাত্রদলের সাবেক ভারপ্রাপ্ত সভাপতি শিক্ষানবিশ সাইফুর রহমান নয়নকে আজীবনের জন্য সমিতির সদস্যপদ থেকে নিষিদ্ধের সিদ্ধান্ত নেওয়া হয়েছে। নয়নের নেতৃত্বেই এ হামলা চালানো হয়েছে বলে অভিযোগ করেছেন ভুক্তভোগী আইনজীবী। আইনজীবী আব্দুল মন্নান জানান, একটি মামলায় আসামিদের প্রধান আইনজীবী হিসেবে আদালতে জামিন শুনানিতে অংশ নেন তিনি। শুনানি শেষে আদালত থেকে বের হয়ে নিজের চেম্বারে ফিরছিলেন। পথে জেলা আইনজীবী সমিতির কার্যালয়ের সামনে তার পথ আটকান সাইফুর রহমান নয়নের নেতৃত্বে কয়েকজন। এসময় তারা তাকে গালিগালাজ করতে থাকেন। একপর্যায়ে লাথি, থাপ্পড় ও কিল-ঘুসি মেরে টেনেহিঁচড়ে কক্সবাজার জেলা নির্বাচন কার্যালয়ের ফটক পর্যন্ত নিয়ে যান। ঘটনাটি দেখতে পেয়ে অন্য আইনজীবীরা দ্রুত এগিয়ে গিয়ে তাকে উদ্ধার করেন। পরে তাকে আইনজীবী সমিতির কার্যালয়ে নিয়ে যাওয়া হয়। আব্দুল মন্নান বলেন, ‌‌‘আমি এখন হতাশ ও নিরাপত্তাহীনতায় ভুগছি। এ ঘটনায় শুধু সাধারণ আইনজীবীরাই নন, বিচারক, আইনজীবী সহকারীসহ আদালত সংশ্লিষ্ট সবার নিরাপত্তা নিয়ে শঙ্কা তৈরি হয়েছে।’ ঘটনার পর জেলা আইনজীবী সমিতির কার্যনির্বাহী কমিটির জরুরি সভা অনুষ্ঠি"
+              },
+              "detailSource": "Original publisher RSS/article; no independent fact-check performed"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/probash/news/1192179",
+              "en": "",
+              "bn": "মালয়েশিয়ায় প্রবাসী বাংলাদেশিদের নিয়ে নিরাপদ অভিবাসন বিষয়ে কর্মশালা",
+              "d_en": "",
+              "d_bn": "মালয়েশিয়ায় বসবাসরত প্রবাসী বাংলাদেশিদের মধ্যে নিরাপদ ও বৈধ অভিবাসন বিষয়ে সচেতনতা বৃদ্ধি, অভিবাসী কর্মীদের অধিকার ও সুরক্ষা নিশ্চিতকরণ এবং তাদের দোরগোড়ায় পাসপোর্ট ও কনস্যুলার সেবা পৌঁছে দিতে পেনাংয়ে দুই দিনব্যাপী বিশেষ কর্মসূচি...",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T15:13:04Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://nagorik.prothomalo.com/ayojon/z74ums1kzu",
+              "en": "",
+              "bn": "যে সকালে কাগজ আসেনি",
+              "d_en": "",
+              "d_bn": "যে সকালে কাগজ আসেনি",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T15:04:03Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/education/higher-education/4yvsg83tg7",
+              "en": "",
+              "bn": "‘অ্যাপ্লায়েড আইসিটি’ কোর্সের পাঠ্যসূচির ৭০ থেকে ৮০ শতাংশ ব্যবহারিকনির্ভর",
+              "d_en": "",
+              "d_bn": "‘অ্যাপ্লায়েড আইসিটি’ কোর্সের পাঠ্যসূচির ৭০ থেকে ৮০ শতাংশ ব্যবহারিকনির্ভর",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T15:03:23Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/business/world-business/59qqketrmk",
+              "en": "",
+              "bn": "বাফেটের পর গেটস, জাকারবার্গও সন্তানদের সব সম্পদ দিয়ে যাবেন না, কেন",
+              "d_en": "",
+              "d_bn": "বাফেটের পর গেটস, জাকারবার্গও সন্তানদের সব সম্পদ দিয়ে যাবেন না, কেন",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T15:00:00Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/photo/bangladesh/6clpvdory8",
+              "en": "",
+              "bn": "সর্বত্র দোকানের কারণে সৈকতে হাঁটা দায়",
+              "d_en": "",
+              "d_bn": "সর্বত্র দোকানের কারণে সৈকতে হাঁটা দায়",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T14:58:53Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
             }
           ]
         },
@@ -9389,6 +9495,22 @@
                 "what": "The US Senate has approved ​a rules change banning sexual ‌relations between senators and staff in the wake of misconduct scandals ​in Congress. The rules change, ​passed unanimously during an all-night session ⁠that lasted into Sunday ​morning, follows two resignations in ​the US House of Representatives this year that were prompted by allegations of ​sexual misconduct. Representative Eric Swalwell, a ​California Democrat, and Republican Representative Tony Gonzales of ‌Texas ⁠resigned in April amid misconduct allegations. Swalwell, who abandoned a bid for California governor amid the accusations, ​denied sexual ​assault ⁠allegations while acknowledging mistakes. Gonzales faced allegations he ​engaged in an affair ​with ⁠a staffer who later died by suicide, and acknowledged a \"mistake\" ⁠and \"lapse ​in judgment.\" While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000"
               },
               "detailSource": "Original publisher RSS/article; no independent fact-check performed"
+            },
+            {
+              "src": "The Daily Star",
+              "url": "https://www.thedailystar.net/news/news/awami-league-activists-block-roads-madaripur-shariatpur-after-yesterdays-deadly-clashes-4365506",
+              "en": "Awami League activists block roads in Madaripur, Shariatpur after yesterday’s deadly clashes",
+              "bn": "",
+              "d_en": "Long-distance bus services disrupted",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "sourceLanguage": "en",
+              "publishedAt": "2026-12-20T15:11:35Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
             }
           ]
         },
@@ -11492,6 +11614,28 @@
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
               "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/sports/cricket/1192180",
+              "en": "Travis Head will not play anything in IPL-PSL for the next 10 months",
+              "bn": "আগামী ১০ মাস আইপিএল-পিএসএল কিছুই খেলবেন না ট্রাভিস হেড",
+              "d_en": "World cricket is now buzzing about IPL players being taken away by PSL franchises for paying more money. Pakistan's tycoons are ready to spend big to attract the best cricketers in the world. In the continuation of which...",
+              "d_bn": "বেশি টাকা দিয়ে পিএসএলের ফ্রাঞ্চাইজি কর্তৃক আইপিএলের খেলোয়াড় কেড়ে নেওয়া নিয়েই এখন তোলপাড় বিশ্ব ক্রিকেটে। পাকিস্তানের ধনকুবেররা কাঁড়ি কাঁড়ি টাকা খরচ করতে প্রস্তুত বিশ্বের সেরা সেরা ক্রিকেটারকে দলে টানতে। যার ধারাবাহিকতায় এরই মধ্যে...",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T15:13:45Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "translated",
+              "translationAttemptedAt": "2026-12-20",
+              "det": {
+                "upd": "2026-12-20T15:13:45Z",
+                "what": "বেশি টাকা দিয়ে পিএসএলের ফ্রাঞ্চাইজি কর্তৃক আইপিএলের খেলোয়াড় কেড়ে নেওয়া নিয়েই এখন তোলপাড় বিশ্ব ক্রিকেটে। পাকিস্তানের ধনকুবেররা কাঁড়ি কাঁড়ি টাকা খরচ করতে প্রস্তুত বিশ্বের সেরা সেরা ক্রিকেটারকে দলে টানতে। যার ধারাবাহিকতায় এরই মধ্যে..."
+              },
+              "detailSource": "Original publisher RSS/article; no independent fact-check performed"
             }
           ]
         },
@@ -71818,7 +71962,7 @@
     {
       "date": "2026-12",
       "source": "researched-archive",
-      "updatedAt": "2026-12-20T15:09:07Z",
+      "updatedAt": "2026-12-20T15:17:08Z",
       "title_en": "December 2026 — Monthly Affairs",
       "title_bn": "মাসিক কারেন্ট অ্যাফেয়ার্স — ডিসেম্বর ২০২৬",
       "top": [
@@ -98231,7 +98375,7 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "title-translated",
+              "translationStatus": "source-language-only",
               "translationAttemptedAt": "2026-12-20",
               "translationEngine": "public-google-translate-endpoint"
             },
@@ -98249,14 +98393,14 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "title-translated",
+              "translationStatus": "source-language-only",
               "translationAttemptedAt": "2026-12-20",
               "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Prothom Alo",
               "url": "https://www.prothomalo.com/bangladesh/district/tintti-kksse-jhulchil-maa-dui-meyyer-laash",
-              "en": "",
+              "en": "The bodies of mother and two daughters were hanging in three rooms",
               "bn": "তিনটি কক্ষে ঝুলছিল মা– দুই মেয়ের লাশ",
               "d_en": "",
               "d_bn": "তিনটি কক্ষে ঝুলছিল মা– দুই মেয়ের লাশ",
@@ -98267,12 +98411,14 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only"
+              "translationStatus": "title-translated",
+              "translationAttemptedAt": "2026-12-20",
+              "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Prothom Alo",
               "url": "https://www.prothomalo.com/religion/islam/ucl8q7jap1",
-              "en": "",
+              "en": "Did the Prophet say to go to China to gain knowledge?",
               "bn": "নবীজি কি জ্ঞান অর্জনে চীন দেশে যেতে বলেছেন",
               "d_en": "",
               "d_bn": "ওয়াজ-মাহফিল, দেয়ালিকা কিংবা ফেসবুক পোস্টেও বাক্যটি চোখে পড়ে।কিন্তু এটি কি হাদিস, নবীজি কি সত্যিই বলেছেন, ‘জ্ঞান অর্জনের জন্য প্রয়োজনে চীনে যাও’?",
@@ -98283,7 +98429,9 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only"
+              "translationStatus": "title-translated",
+              "translationAttemptedAt": "2026-12-20",
+              "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Jago News 24",
@@ -104566,6 +104714,108 @@
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
               "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1192181",
+              "en": "Chhatra Dal-Zubadal attack, kidnapping attempt on pro-BNP lawyer leader",
+              "bn": "বিএনপিপন্থি আইনজীবী নেতার ওপর ছাত্রদল-যুবদলের হামলা, অপহরণচেষ্টা",
+              "d_en": "",
+              "d_bn": "জাগোনিউজ২৪ বাংলাদেশের শীর্ষস্থানীয় অনলাইন নিউজ পোর্টাল। রাজনীতি, অর্থনীতি, খেলাধুলা ও বিনোদনসহ দেশ-বিদেশের সর্বশেষ ব্রেকিং নিউজ ও নির্ভরযোগ্য সংবাদের জন্য সাথেই থাকুন জাগোনিউজ২৪-এর। কক্সবাজার জেলা আইনজীবী সমিতির বিএনপিপন্থি সভাপতি আব্দুল মন্নানকে মারধর করার অভিযোগ উঠেছে ছাত্রদল ও যুবদলের একদল নেতাকর্মীর বিরুদ্ধে। তাকে অপহরণেরও চেষ্টা করা হয়। এ-সংক্রান্ত একটি সিসিটিভি ফুটেজ সামাজিক যোগাযোগমাধ্যমে ছড়িয়ে পড়েছে। রোববার (২০ ডিসেম্বর) দুপুর ২টার দিকে জেলা আইনজীবী সমিতির কার্যালয়ের সামনে এ ঘটনা ঘটে। এ ঘটনার প্রতিবাদে সোমবার (২১ ডিসেম্বর) দুই ঘণ্টার কর্মবিরতি, মানববন্ধন ও প্রতিবাদ সভার ঘোষণা দিয়েছে কক্সবাজার জেলা আইনজীবী সমিতি। পাশাপাশি ঘটনার সঙ্গে জড়িতদের বিরুদ্ধে মামলা ও গ্রেফতার না করা হলে পরবর্তী সিদ্ধান্ত না হওয়া পর্যন্ত কর্মবিরতি অব্যাহত রাখার ঘোষণাও দেওয়া হয়েছে। অভিযুক্ত আইনজীবী সাইফুল্লাহ নুরের সমিতির সদস্যপদ স্থগিত এবং জেলা ছাত্রদলের সাবেক ভারপ্রাপ্ত সভাপতি শিক্ষানবিশ সাইফুর রহমান নয়নকে আজীবনের জন্য সমিতির সদস্যপদ থেকে নিষিদ্ধের সিদ্ধান্ত নেওয়া হয়েছে। নয়নের নেতৃত্বেই এ হামলা চালানো হয়েছে বলে অভিযোগ করেছেন ভুক্তভোগী আইনজীবী। আইনজীবী আব্দুল মন্নান জানান, একটি মামলায় আসামিদের প্রধান আইনজীবী হিসেবে আদালতে জামিন শুনানিতে অংশ নেন তিনি। শুনানি শেষে আদালত থেকে বের হয়ে নিজের চেম্বারে ফিরছিলেন। পথে জেলা আইনজীবী সমিতির কার্যালয়ের সামনে তার পথ আটকান সাইফুর রহমান নয়নের নেতৃত্বে কয়েকজন। এসময় তারা তাকে গালিগালাজ করতে থাকেন। একপর্যায়ে লাথি, থাপ্পড় ও কিল-ঘুসি মেরে টেনেহিঁচড়ে কক্সবাজার জেলা নির্বাচন কার্যালয়ের ফটক পর্যন্ত নিয়ে যান। ঘটনাটি দেখতে পেয়ে অন্য আইনজীবীরা দ্রুত এগিয়ে গিয়ে তাকে উদ্ধার করেন। পরে তাকে আইনজীবী সমিতির কার্যালয়ে নিয়ে যাওয়া হয়। আব্দুল মন্নান বলেন, ‌‌‘আমি এখন হতাশ ও নিরাপত্তাহীনতায় ভুগছি। এ ঘটনায় শুধু সাধারণ আইনজীবীরাই নন, বিচারক, আইনজীবী সহকারীসহ আদালত সংশ্লিষ্ট সবার নিরাপত্তা নিয়ে শঙ্কা তৈরি হয়েছে।’ ঘটনার পর জেলা আইনজীবী সমিতির কার্যনির্বাহী কমিটির জরুরি সভা অনুষ্ঠিত হয়। সভার সিদ্ধান্ত অনুযায়ী, ঘটনায় নিয়মিত মামলার প্রস্তুতি নেওয়া হচ্ছে বলে জানান তিনি। এ বিষয়ে হামলায় অভিযুক্ত সাইফুর রহমান নয়ন অভিযোগ অস্বীকার করে বলেন, আমাদের বড় ভাই নেজাম উদ্দিনের (যুবদল নেতা) সঙ্গে পর্যটন জোনের একটি হোটেলে অনাকাঙ্ক্ষিত ঘটনার জেরে মামলা হয়েছে। সেই মামলায় নেজাম ভাইয়ের বিরোধী পার্টির আইনজীবী হয়ে লড়ছেন আব্দুল মান্নান। ওনি বিএনপিপন্থি প্যানেলের সভাপতি হিসেবে অনুরোধ করার পরও নেজাম ভাইয়ের বিরুদ্ধে গেছেন। এজলাসে তিনি বিএনপি এবং আমাদের নেতাকর্মীদের নিয়ে অশ্রাব্য ভাষা ব্যবহার করে যুক্তিতর্ক করেছেন বলে শুনেছি। তবে ঘটনার পরপরই নিজের ফেসবুক অ্যাকাউন্টে আইনজীবী সমিতির সভাপতি আব্দুল মন্নানের ছবি দিয়ে একটি পোস্ট করেন নয়ন। সেখানে তিনি লেখেন, ‘কক্সবাজার জেলা আইনজীবী সমিতির বিএনপিপন্থি সভাপতি অ্যাডভোকেট আবদুল মন্নান যুবদল নেতাকর্মীদের বিরুদ্ধে অবস্থান করে আওয়ামী দোসর পক্ষে জামিনদার হয়ে দলীয় নেতাকর্মীদের বিরুদ্ধে অবস্থান করেছেন। তার বিরুদ্ধে কেন ব্যবস্থা নেওয়া হবে না, বিএনপির নীতিনির্ধারকদের কাছে জানতে চাই।’ কক্সবাজার সদর থানার ভারপ্রাপ্ত কর্মকর্তা (ওসি) শেখ মোহাম্মদ আলী বলেন, আইনজীবী সমিতির পক্ষ থেকে বিষয়টি জানানোর পর পুলিশ ঘটনাস্থল পরিদর্শন করেছে। আশপাশের সিসিটিভি ক্যামেরার ফুটেজ সংগ্রহসহ প্রয়োজনীয় কার্যক্রম চলছে। আইনজীবীদের পক্ষ থেকে মামলার এজাহার পাওয়া গেলে আইনগত ব্যবস্থা নেওয়া হবে। পাঠকপ্রিয় অনলাইন নিউজ পোর্টাল জাগোনিউজ২৪.কমে লিখতে পারেন আপনিও। লেখার বিষয় ফিচার, ভ্রমণ, লাইফস্টাইল, ক্যারিয়ার, তথ্যপ্রযুক্তি, ধর্ম, কৃষি ও প্রকৃতি। আজই আপনার লেখাটি পাঠিয়ে দিন [email protected] ঠিকানায়।",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T15:15:19Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-20",
+              "det": {
+                "upd": "2026-12-20T15:15:19Z",
+                "what": "জাগোনিউজ২৪ বাংলাদেশের শীর্ষস্থানীয় অনলাইন নিউজ পোর্টাল। রাজনীতি, অর্থনীতি, খেলাধুলা ও বিনোদনসহ দেশ-বিদেশের সর্বশেষ ব্রেকিং নিউজ ও নির্ভরযোগ্য সংবাদের জন্য সাথেই থাকুন জাগোনিউজ২৪-এর। কক্সবাজার জেলা আইনজীবী সমিতির বিএনপিপন্থি সভাপতি আব্দুল মন্নানকে মারধর করার অভিযোগ উঠেছে ছাত্রদল ও যুবদলের একদল নেতাকর্মীর বিরুদ্ধে। তাকে অপহরণেরও চেষ্টা করা হয়। এ-সংক্রান্ত একটি সিসিটিভি ফুটেজ সামাজিক যোগাযোগমাধ্যমে ছড়িয়ে পড়েছে। রোববার (২০ ডিসেম্বর) দুপুর ২টার দিকে জেলা আইনজীবী সমিতির কার্যালয়ের সামনে এ ঘটনা ঘটে। এ ঘটনার প্রতিবাদে সোমবার (২১ ডিসেম্বর) দুই ঘণ্টার কর্মবিরতি, মানববন্ধন ও প্রতিবাদ সভার ঘোষণা দিয়েছে কক্সবাজার জেলা আইনজীবী সমিতি। পাশাপাশি ঘটনার সঙ্গে জড়িতদের বিরুদ্ধে মামলা ও গ্রেফতার না করা হলে পরবর্তী সিদ্ধান্ত না হওয়া পর্যন্ত কর্মবিরতি অব্যাহত রাখার ঘোষণাও দেওয়া হয়েছে। অভিযুক্ত আইনজীবী সাইফুল্লাহ নুরের সমিতির সদস্যপদ স্থগিত এবং জেলা ছাত্রদলের সাবেক ভারপ্রাপ্ত সভাপতি শিক্ষানবিশ সাইফুর রহমান নয়নকে আজীবনের জন্য সমিতির সদস্যপদ থেকে নিষিদ্ধের সিদ্ধান্ত নেওয়া হয়েছে। নয়নের নেতৃত্বেই এ হামলা চালানো হয়েছে বলে অভিযোগ করেছেন ভুক্তভোগী আইনজীবী। আইনজীবী আব্দুল মন্নান জানান, একটি মামলায় আসামিদের প্রধান আইনজীবী হিসেবে আদালতে জামিন শুনানিতে অংশ নেন তিনি। শুনানি শেষে আদালত থেকে বের হয়ে নিজের চেম্বারে ফিরছিলেন। পথে জেলা আইনজীবী সমিতির কার্যালয়ের সামনে তার পথ আটকান সাইফুর রহমান নয়নের নেতৃত্বে কয়েকজন। এসময় তারা তাকে গালিগালাজ করতে থাকেন। একপর্যায়ে লাথি, থাপ্পড় ও কিল-ঘুসি মেরে টেনেহিঁচড়ে কক্সবাজার জেলা নির্বাচন কার্যালয়ের ফটক পর্যন্ত নিয়ে যান। ঘটনাটি দেখতে পেয়ে অন্য আইনজীবীরা দ্রুত এগিয়ে গিয়ে তাকে উদ্ধার করেন। পরে তাকে আইনজীবী সমিতির কার্যালয়ে নিয়ে যাওয়া হয়। আব্দুল মন্নান বলেন, ‌‌‘আমি এখন হতাশ ও নিরাপত্তাহীনতায় ভুগছি। এ ঘটনায় শুধু সাধারণ আইনজীবীরাই নন, বিচারক, আইনজীবী সহকারীসহ আদালত সংশ্লিষ্ট সবার নিরাপত্তা নিয়ে শঙ্কা তৈরি হয়েছে।’ ঘটনার পর জেলা আইনজীবী সমিতির কার্যনির্বাহী কমিটির জরুরি সভা অনুষ্ঠি"
+              },
+              "detailSource": "Original publisher RSS/article; no independent fact-check performed"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/probash/news/1192179",
+              "en": "",
+              "bn": "মালয়েশিয়ায় প্রবাসী বাংলাদেশিদের নিয়ে নিরাপদ অভিবাসন বিষয়ে কর্মশালা",
+              "d_en": "",
+              "d_bn": "মালয়েশিয়ায় বসবাসরত প্রবাসী বাংলাদেশিদের মধ্যে নিরাপদ ও বৈধ অভিবাসন বিষয়ে সচেতনতা বৃদ্ধি, অভিবাসী কর্মীদের অধিকার ও সুরক্ষা নিশ্চিতকরণ এবং তাদের দোরগোড়ায় পাসপোর্ট ও কনস্যুলার সেবা পৌঁছে দিতে পেনাংয়ে দুই দিনব্যাপী বিশেষ কর্মসূচি...",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T15:13:04Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://nagorik.prothomalo.com/ayojon/z74ums1kzu",
+              "en": "",
+              "bn": "যে সকালে কাগজ আসেনি",
+              "d_en": "",
+              "d_bn": "যে সকালে কাগজ আসেনি",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T15:04:03Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/education/higher-education/4yvsg83tg7",
+              "en": "",
+              "bn": "‘অ্যাপ্লায়েড আইসিটি’ কোর্সের পাঠ্যসূচির ৭০ থেকে ৮০ শতাংশ ব্যবহারিকনির্ভর",
+              "d_en": "",
+              "d_bn": "‘অ্যাপ্লায়েড আইসিটি’ কোর্সের পাঠ্যসূচির ৭০ থেকে ৮০ শতাংশ ব্যবহারিকনির্ভর",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T15:03:23Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/business/world-business/59qqketrmk",
+              "en": "",
+              "bn": "বাফেটের পর গেটস, জাকারবার্গও সন্তানদের সব সম্পদ দিয়ে যাবেন না, কেন",
+              "d_en": "",
+              "d_bn": "বাফেটের পর গেটস, জাকারবার্গও সন্তানদের সব সম্পদ দিয়ে যাবেন না, কেন",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T15:00:00Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/photo/bangladesh/6clpvdory8",
+              "en": "",
+              "bn": "সর্বত্র দোকানের কারণে সৈকতে হাঁটা দায়",
+              "d_en": "",
+              "d_bn": "সর্বত্র দোকানের কারণে সৈকতে হাঁটা দায়",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T14:58:53Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
             }
           ]
         },
@@ -108031,6 +108281,28 @@
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
               "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/sports/cricket/1192180",
+              "en": "Travis Head will not play anything in IPL-PSL for the next 10 months",
+              "bn": "আগামী ১০ মাস আইপিএল-পিএসএল কিছুই খেলবেন না ট্রাভিস হেড",
+              "d_en": "World cricket is now buzzing about IPL players being taken away by PSL franchises for paying more money. Pakistan's tycoons are ready to spend big to attract the best cricketers in the world. In the continuation of which...",
+              "d_bn": "বেশি টাকা দিয়ে পিএসএলের ফ্রাঞ্চাইজি কর্তৃক আইপিএলের খেলোয়াড় কেড়ে নেওয়া নিয়েই এখন তোলপাড় বিশ্ব ক্রিকেটে। পাকিস্তানের ধনকুবেররা কাঁড়ি কাঁড়ি টাকা খরচ করতে প্রস্তুত বিশ্বের সেরা সেরা ক্রিকেটারকে দলে টানতে। যার ধারাবাহিকতায় এরই মধ্যে...",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T15:13:45Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "translated",
+              "translationAttemptedAt": "2026-12-20",
+              "det": {
+                "upd": "2026-12-20T15:13:45Z",
+                "what": "বেশি টাকা দিয়ে পিএসএলের ফ্রাঞ্চাইজি কর্তৃক আইপিএলের খেলোয়াড় কেড়ে নেওয়া নিয়েই এখন তোলপাড় বিশ্ব ক্রিকেটে। পাকিস্তানের ধনকুবেররা কাঁড়ি কাঁড়ি টাকা খরচ করতে প্রস্তুত বিশ্বের সেরা সেরা ক্রিকেটারকে দলে টানতে। যার ধারাবাহিকতায় এরই মধ্যে..."
+              },
+              "detailSource": "Original publisher RSS/article; no independent fact-check performed"
             }
           ]
         },
@@ -119422,6 +119694,22 @@
                 "what": "The US Senate has approved ​a rules change banning sexual ‌relations between senators and staff in the wake of misconduct scandals ​in Congress. The rules change, ​passed unanimously during an all-night session ⁠that lasted into Sunday ​morning, follows two resignations in ​the US House of Representatives this year that were prompted by allegations of ​sexual misconduct. Representative Eric Swalwell, a ​California Democrat, and Republican Representative Tony Gonzales of ‌Texas ⁠resigned in April amid misconduct allegations. Swalwell, who abandoned a bid for California governor amid the accusations, ​denied sexual ​assault ⁠allegations while acknowledging mistakes. Gonzales faced allegations he ​engaged in an affair ​with ⁠a staffer who later died by suicide, and acknowledged a \"mistake\" ⁠and \"lapse ​in judgment.\" While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000"
               },
               "detailSource": "Original publisher RSS/article; no independent fact-check performed"
+            },
+            {
+              "src": "The Daily Star",
+              "url": "https://www.thedailystar.net/news/news/awami-league-activists-block-roads-madaripur-shariatpur-after-yesterdays-deadly-clashes-4365506",
+              "en": "Awami League activists block roads in Madaripur, Shariatpur after yesterday’s deadly clashes",
+              "bn": "",
+              "d_en": "Long-distance bus services disrupted",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "sourceLanguage": "en",
+              "publishedAt": "2026-12-20T15:11:35Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
             }
           ]
         },
@@ -135008,7 +135296,7 @@
     {
       "date": "2026",
       "source": "researched-archive",
-      "updatedAt": "2026-12-20T15:09:07Z",
+      "updatedAt": "2026-12-20T15:17:08Z",
       "title_en": "Yearly Current Affairs — 2026",
       "title_bn": "বার্ষিক কারেন্ট অ্যাফেয়ার্স — ২০২৬",
       "top": [
@@ -161903,7 +162191,7 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "title-translated",
+              "translationStatus": "source-language-only",
               "translationAttemptedAt": "2026-12-20",
               "translationEngine": "public-google-translate-endpoint"
             },
@@ -161921,14 +162209,14 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "title-translated",
+              "translationStatus": "source-language-only",
               "translationAttemptedAt": "2026-12-20",
               "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Prothom Alo",
               "url": "https://www.prothomalo.com/bangladesh/district/tintti-kksse-jhulchil-maa-dui-meyyer-laash",
-              "en": "",
+              "en": "The bodies of mother and two daughters were hanging in three rooms",
               "bn": "তিনটি কক্ষে ঝুলছিল মা– দুই মেয়ের লাশ",
               "d_en": "",
               "d_bn": "তিনটি কক্ষে ঝুলছিল মা– দুই মেয়ের লাশ",
@@ -161939,12 +162227,14 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only"
+              "translationStatus": "title-translated",
+              "translationAttemptedAt": "2026-12-20",
+              "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Prothom Alo",
               "url": "https://www.prothomalo.com/religion/islam/ucl8q7jap1",
-              "en": "",
+              "en": "Did the Prophet say to go to China to gain knowledge?",
               "bn": "নবীজি কি জ্ঞান অর্জনে চীন দেশে যেতে বলেছেন",
               "d_en": "",
               "d_bn": "ওয়াজ-মাহফিল, দেয়ালিকা কিংবা ফেসবুক পোস্টেও বাক্যটি চোখে পড়ে।কিন্তু এটি কি হাদিস, নবীজি কি সত্যিই বলেছেন, ‘জ্ঞান অর্জনের জন্য প্রয়োজনে চীনে যাও’?",
@@ -161955,7 +162245,9 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only"
+              "translationStatus": "title-translated",
+              "translationAttemptedAt": "2026-12-20",
+              "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Jago News 24",
@@ -168238,6 +168530,108 @@
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
               "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1192181",
+              "en": "Chhatra Dal-Zubadal attack, kidnapping attempt on pro-BNP lawyer leader",
+              "bn": "বিএনপিপন্থি আইনজীবী নেতার ওপর ছাত্রদল-যুবদলের হামলা, অপহরণচেষ্টা",
+              "d_en": "",
+              "d_bn": "জাগোনিউজ২৪ বাংলাদেশের শীর্ষস্থানীয় অনলাইন নিউজ পোর্টাল। রাজনীতি, অর্থনীতি, খেলাধুলা ও বিনোদনসহ দেশ-বিদেশের সর্বশেষ ব্রেকিং নিউজ ও নির্ভরযোগ্য সংবাদের জন্য সাথেই থাকুন জাগোনিউজ২৪-এর। কক্সবাজার জেলা আইনজীবী সমিতির বিএনপিপন্থি সভাপতি আব্দুল মন্নানকে মারধর করার অভিযোগ উঠেছে ছাত্রদল ও যুবদলের একদল নেতাকর্মীর বিরুদ্ধে। তাকে অপহরণেরও চেষ্টা করা হয়। এ-সংক্রান্ত একটি সিসিটিভি ফুটেজ সামাজিক যোগাযোগমাধ্যমে ছড়িয়ে পড়েছে। রোববার (২০ ডিসেম্বর) দুপুর ২টার দিকে জেলা আইনজীবী সমিতির কার্যালয়ের সামনে এ ঘটনা ঘটে। এ ঘটনার প্রতিবাদে সোমবার (২১ ডিসেম্বর) দুই ঘণ্টার কর্মবিরতি, মানববন্ধন ও প্রতিবাদ সভার ঘোষণা দিয়েছে কক্সবাজার জেলা আইনজীবী সমিতি। পাশাপাশি ঘটনার সঙ্গে জড়িতদের বিরুদ্ধে মামলা ও গ্রেফতার না করা হলে পরবর্তী সিদ্ধান্ত না হওয়া পর্যন্ত কর্মবিরতি অব্যাহত রাখার ঘোষণাও দেওয়া হয়েছে। অভিযুক্ত আইনজীবী সাইফুল্লাহ নুরের সমিতির সদস্যপদ স্থগিত এবং জেলা ছাত্রদলের সাবেক ভারপ্রাপ্ত সভাপতি শিক্ষানবিশ সাইফুর রহমান নয়নকে আজীবনের জন্য সমিতির সদস্যপদ থেকে নিষিদ্ধের সিদ্ধান্ত নেওয়া হয়েছে। নয়নের নেতৃত্বেই এ হামলা চালানো হয়েছে বলে অভিযোগ করেছেন ভুক্তভোগী আইনজীবী। আইনজীবী আব্দুল মন্নান জানান, একটি মামলায় আসামিদের প্রধান আইনজীবী হিসেবে আদালতে জামিন শুনানিতে অংশ নেন তিনি। শুনানি শেষে আদালত থেকে বের হয়ে নিজের চেম্বারে ফিরছিলেন। পথে জেলা আইনজীবী সমিতির কার্যালয়ের সামনে তার পথ আটকান সাইফুর রহমান নয়নের নেতৃত্বে কয়েকজন। এসময় তারা তাকে গালিগালাজ করতে থাকেন। একপর্যায়ে লাথি, থাপ্পড় ও কিল-ঘুসি মেরে টেনেহিঁচড়ে কক্সবাজার জেলা নির্বাচন কার্যালয়ের ফটক পর্যন্ত নিয়ে যান। ঘটনাটি দেখতে পেয়ে অন্য আইনজীবীরা দ্রুত এগিয়ে গিয়ে তাকে উদ্ধার করেন। পরে তাকে আইনজীবী সমিতির কার্যালয়ে নিয়ে যাওয়া হয়। আব্দুল মন্নান বলেন, ‌‌‘আমি এখন হতাশ ও নিরাপত্তাহীনতায় ভুগছি। এ ঘটনায় শুধু সাধারণ আইনজীবীরাই নন, বিচারক, আইনজীবী সহকারীসহ আদালত সংশ্লিষ্ট সবার নিরাপত্তা নিয়ে শঙ্কা তৈরি হয়েছে।’ ঘটনার পর জেলা আইনজীবী সমিতির কার্যনির্বাহী কমিটির জরুরি সভা অনুষ্ঠিত হয়। সভার সিদ্ধান্ত অনুযায়ী, ঘটনায় নিয়মিত মামলার প্রস্তুতি নেওয়া হচ্ছে বলে জানান তিনি। এ বিষয়ে হামলায় অভিযুক্ত সাইফুর রহমান নয়ন অভিযোগ অস্বীকার করে বলেন, আমাদের বড় ভাই নেজাম উদ্দিনের (যুবদল নেতা) সঙ্গে পর্যটন জোনের একটি হোটেলে অনাকাঙ্ক্ষিত ঘটনার জেরে মামলা হয়েছে। সেই মামলায় নেজাম ভাইয়ের বিরোধী পার্টির আইনজীবী হয়ে লড়ছেন আব্দুল মান্নান। ওনি বিএনপিপন্থি প্যানেলের সভাপতি হিসেবে অনুরোধ করার পরও নেজাম ভাইয়ের বিরুদ্ধে গেছেন। এজলাসে তিনি বিএনপি এবং আমাদের নেতাকর্মীদের নিয়ে অশ্রাব্য ভাষা ব্যবহার করে যুক্তিতর্ক করেছেন বলে শুনেছি। তবে ঘটনার পরপরই নিজের ফেসবুক অ্যাকাউন্টে আইনজীবী সমিতির সভাপতি আব্দুল মন্নানের ছবি দিয়ে একটি পোস্ট করেন নয়ন। সেখানে তিনি লেখেন, ‘কক্সবাজার জেলা আইনজীবী সমিতির বিএনপিপন্থি সভাপতি অ্যাডভোকেট আবদুল মন্নান যুবদল নেতাকর্মীদের বিরুদ্ধে অবস্থান করে আওয়ামী দোসর পক্ষে জামিনদার হয়ে দলীয় নেতাকর্মীদের বিরুদ্ধে অবস্থান করেছেন। তার বিরুদ্ধে কেন ব্যবস্থা নেওয়া হবে না, বিএনপির নীতিনির্ধারকদের কাছে জানতে চাই।’ কক্সবাজার সদর থানার ভারপ্রাপ্ত কর্মকর্তা (ওসি) শেখ মোহাম্মদ আলী বলেন, আইনজীবী সমিতির পক্ষ থেকে বিষয়টি জানানোর পর পুলিশ ঘটনাস্থল পরিদর্শন করেছে। আশপাশের সিসিটিভি ক্যামেরার ফুটেজ সংগ্রহসহ প্রয়োজনীয় কার্যক্রম চলছে। আইনজীবীদের পক্ষ থেকে মামলার এজাহার পাওয়া গেলে আইনগত ব্যবস্থা নেওয়া হবে। পাঠকপ্রিয় অনলাইন নিউজ পোর্টাল জাগোনিউজ২৪.কমে লিখতে পারেন আপনিও। লেখার বিষয় ফিচার, ভ্রমণ, লাইফস্টাইল, ক্যারিয়ার, তথ্যপ্রযুক্তি, ধর্ম, কৃষি ও প্রকৃতি। আজই আপনার লেখাটি পাঠিয়ে দিন [email protected] ঠিকানায়।",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T15:15:19Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-20",
+              "det": {
+                "upd": "2026-12-20T15:15:19Z",
+                "what": "জাগোনিউজ২৪ বাংলাদেশের শীর্ষস্থানীয় অনলাইন নিউজ পোর্টাল। রাজনীতি, অর্থনীতি, খেলাধুলা ও বিনোদনসহ দেশ-বিদেশের সর্বশেষ ব্রেকিং নিউজ ও নির্ভরযোগ্য সংবাদের জন্য সাথেই থাকুন জাগোনিউজ২৪-এর। কক্সবাজার জেলা আইনজীবী সমিতির বিএনপিপন্থি সভাপতি আব্দুল মন্নানকে মারধর করার অভিযোগ উঠেছে ছাত্রদল ও যুবদলের একদল নেতাকর্মীর বিরুদ্ধে। তাকে অপহরণেরও চেষ্টা করা হয়। এ-সংক্রান্ত একটি সিসিটিভি ফুটেজ সামাজিক যোগাযোগমাধ্যমে ছড়িয়ে পড়েছে। রোববার (২০ ডিসেম্বর) দুপুর ২টার দিকে জেলা আইনজীবী সমিতির কার্যালয়ের সামনে এ ঘটনা ঘটে। এ ঘটনার প্রতিবাদে সোমবার (২১ ডিসেম্বর) দুই ঘণ্টার কর্মবিরতি, মানববন্ধন ও প্রতিবাদ সভার ঘোষণা দিয়েছে কক্সবাজার জেলা আইনজীবী সমিতি। পাশাপাশি ঘটনার সঙ্গে জড়িতদের বিরুদ্ধে মামলা ও গ্রেফতার না করা হলে পরবর্তী সিদ্ধান্ত না হওয়া পর্যন্ত কর্মবিরতি অব্যাহত রাখার ঘোষণাও দেওয়া হয়েছে। অভিযুক্ত আইনজীবী সাইফুল্লাহ নুরের সমিতির সদস্যপদ স্থগিত এবং জেলা ছাত্রদলের সাবেক ভারপ্রাপ্ত সভাপতি শিক্ষানবিশ সাইফুর রহমান নয়নকে আজীবনের জন্য সমিতির সদস্যপদ থেকে নিষিদ্ধের সিদ্ধান্ত নেওয়া হয়েছে। নয়নের নেতৃত্বেই এ হামলা চালানো হয়েছে বলে অভিযোগ করেছেন ভুক্তভোগী আইনজীবী। আইনজীবী আব্দুল মন্নান জানান, একটি মামলায় আসামিদের প্রধান আইনজীবী হিসেবে আদালতে জামিন শুনানিতে অংশ নেন তিনি। শুনানি শেষে আদালত থেকে বের হয়ে নিজের চেম্বারে ফিরছিলেন। পথে জেলা আইনজীবী সমিতির কার্যালয়ের সামনে তার পথ আটকান সাইফুর রহমান নয়নের নেতৃত্বে কয়েকজন। এসময় তারা তাকে গালিগালাজ করতে থাকেন। একপর্যায়ে লাথি, থাপ্পড় ও কিল-ঘুসি মেরে টেনেহিঁচড়ে কক্সবাজার জেলা নির্বাচন কার্যালয়ের ফটক পর্যন্ত নিয়ে যান। ঘটনাটি দেখতে পেয়ে অন্য আইনজীবীরা দ্রুত এগিয়ে গিয়ে তাকে উদ্ধার করেন। পরে তাকে আইনজীবী সমিতির কার্যালয়ে নিয়ে যাওয়া হয়। আব্দুল মন্নান বলেন, ‌‌‘আমি এখন হতাশ ও নিরাপত্তাহীনতায় ভুগছি। এ ঘটনায় শুধু সাধারণ আইনজীবীরাই নন, বিচারক, আইনজীবী সহকারীসহ আদালত সংশ্লিষ্ট সবার নিরাপত্তা নিয়ে শঙ্কা তৈরি হয়েছে।’ ঘটনার পর জেলা আইনজীবী সমিতির কার্যনির্বাহী কমিটির জরুরি সভা অনুষ্ঠি"
+              },
+              "detailSource": "Original publisher RSS/article; no independent fact-check performed"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/probash/news/1192179",
+              "en": "",
+              "bn": "মালয়েশিয়ায় প্রবাসী বাংলাদেশিদের নিয়ে নিরাপদ অভিবাসন বিষয়ে কর্মশালা",
+              "d_en": "",
+              "d_bn": "মালয়েশিয়ায় বসবাসরত প্রবাসী বাংলাদেশিদের মধ্যে নিরাপদ ও বৈধ অভিবাসন বিষয়ে সচেতনতা বৃদ্ধি, অভিবাসী কর্মীদের অধিকার ও সুরক্ষা নিশ্চিতকরণ এবং তাদের দোরগোড়ায় পাসপোর্ট ও কনস্যুলার সেবা পৌঁছে দিতে পেনাংয়ে দুই দিনব্যাপী বিশেষ কর্মসূচি...",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T15:13:04Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://nagorik.prothomalo.com/ayojon/z74ums1kzu",
+              "en": "",
+              "bn": "যে সকালে কাগজ আসেনি",
+              "d_en": "",
+              "d_bn": "যে সকালে কাগজ আসেনি",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T15:04:03Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/education/higher-education/4yvsg83tg7",
+              "en": "",
+              "bn": "‘অ্যাপ্লায়েড আইসিটি’ কোর্সের পাঠ্যসূচির ৭০ থেকে ৮০ শতাংশ ব্যবহারিকনির্ভর",
+              "d_en": "",
+              "d_bn": "‘অ্যাপ্লায়েড আইসিটি’ কোর্সের পাঠ্যসূচির ৭০ থেকে ৮০ শতাংশ ব্যবহারিকনির্ভর",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T15:03:23Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/business/world-business/59qqketrmk",
+              "en": "",
+              "bn": "বাফেটের পর গেটস, জাকারবার্গও সন্তানদের সব সম্পদ দিয়ে যাবেন না, কেন",
+              "d_en": "",
+              "d_bn": "বাফেটের পর গেটস, জাকারবার্গও সন্তানদের সব সম্পদ দিয়ে যাবেন না, কেন",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T15:00:00Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/photo/bangladesh/6clpvdory8",
+              "en": "",
+              "bn": "সর্বত্র দোকানের কারণে সৈকতে হাঁটা দায়",
+              "d_en": "",
+              "d_bn": "সর্বত্র দোকানের কারণে সৈকতে হাঁটা দায়",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T14:58:53Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
             }
           ]
         },
@@ -171731,6 +172125,28 @@
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
               "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/sports/cricket/1192180",
+              "en": "Travis Head will not play anything in IPL-PSL for the next 10 months",
+              "bn": "আগামী ১০ মাস আইপিএল-পিএসএল কিছুই খেলবেন না ট্রাভিস হেড",
+              "d_en": "World cricket is now buzzing about IPL players being taken away by PSL franchises for paying more money. Pakistan's tycoons are ready to spend big to attract the best cricketers in the world. In the continuation of which...",
+              "d_bn": "বেশি টাকা দিয়ে পিএসএলের ফ্রাঞ্চাইজি কর্তৃক আইপিএলের খেলোয়াড় কেড়ে নেওয়া নিয়েই এখন তোলপাড় বিশ্ব ক্রিকেটে। পাকিস্তানের ধনকুবেররা কাঁড়ি কাঁড়ি টাকা খরচ করতে প্রস্তুত বিশ্বের সেরা সেরা ক্রিকেটারকে দলে টানতে। যার ধারাবাহিকতায় এরই মধ্যে...",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T15:13:45Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "translated",
+              "translationAttemptedAt": "2026-12-20",
+              "det": {
+                "upd": "2026-12-20T15:13:45Z",
+                "what": "বেশি টাকা দিয়ে পিএসএলের ফ্রাঞ্চাইজি কর্তৃক আইপিএলের খেলোয়াড় কেড়ে নেওয়া নিয়েই এখন তোলপাড় বিশ্ব ক্রিকেটে। পাকিস্তানের ধনকুবেররা কাঁড়ি কাঁড়ি টাকা খরচ করতে প্রস্তুত বিশ্বের সেরা সেরা ক্রিকেটারকে দলে টানতে। যার ধারাবাহিকতায় এরই মধ্যে..."
+              },
+              "detailSource": "Original publisher RSS/article; no independent fact-check performed"
             }
           ]
         },
@@ -183766,6 +184182,22 @@
                 "what": "The US Senate has approved ​a rules change banning sexual ‌relations between senators and staff in the wake of misconduct scandals ​in Congress. The rules change, ​passed unanimously during an all-night session ⁠that lasted into Sunday ​morning, follows two resignations in ​the US House of Representatives this year that were prompted by allegations of ​sexual misconduct. Representative Eric Swalwell, a ​California Democrat, and Republican Representative Tony Gonzales of ‌Texas ⁠resigned in April amid misconduct allegations. Swalwell, who abandoned a bid for California governor amid the accusations, ​denied sexual ​assault ⁠allegations while acknowledging mistakes. Gonzales faced allegations he ​engaged in an affair ​with ⁠a staffer who later died by suicide, and acknowledged a \"mistake\" ⁠and \"lapse ​in judgment.\" While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000"
               },
               "detailSource": "Original publisher RSS/article; no independent fact-check performed"
+            },
+            {
+              "src": "The Daily Star",
+              "url": "https://www.thedailystar.net/news/news/awami-league-activists-block-roads-madaripur-shariatpur-after-yesterdays-deadly-clashes-4365506",
+              "en": "Awami League activists block roads in Madaripur, Shariatpur after yesterday’s deadly clashes",
+              "bn": "",
+              "d_en": "Long-distance bus services disrupted",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "sourceLanguage": "en",
+              "publishedAt": "2026-12-20T15:11:35Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
             }
           ]
         },
@@ -199393,7 +199825,7 @@
   "digest": [
     {
       "date": "2026-12-20",
-      "updatedAt": "2026-12-20T15:09:07Z",
+      "updatedAt": "2026-12-20T15:17:08Z",
       "topics": [
         {
           "cat": "bd",
@@ -200102,7 +200534,7 @@
           "title_en": "Law and order forces are doing their duty to keep the situation normal: Home Minister",
           "title_bn": "পরিস্থিতি স্বাভাবিক রাখতে আইনশৃঙ্খলা বাহিনী তাদের দায়িত্ব পালন করছে: স্বরাষ্ট্রমন্ত্রী",
           "sourceLanguage": "bn",
-          "translationStatus": "title-translated",
+          "translationStatus": "source-language-only",
           "sum_bn": "পরিস্থিতি স্বাভাবিক রাখতে আইনশৃঙ্খলা বাহিনী তাদের দায়িত্ব পালন করছে: স্বরাষ্ট্রমন্ত্রী",
           "src": "Prothom Alo",
           "url": "https://www.prothomalo.com/video/bangladesh/4d9au7m95m",
@@ -200115,7 +200547,7 @@
           "title_en": "If attacks on the press cannot be prevented, democracy-rule of law becomes a hollow bully",
           "title_bn": "সংবাদপত্রে হামলা ঠেকাতে না পারলে গণতন্ত্র–আইনের শাসন ফাঁপা বুলি হয়ে দাঁড়ায়",
           "sourceLanguage": "bn",
-          "translationStatus": "title-translated",
+          "translationStatus": "source-language-only",
           "sum_bn": "সংবাদপত্রে হামলা ঠেকাতে না পারলে গণতন্ত্র–আইনের শাসন ফাঁপা বুলি হয়ে দাঁড়ায়",
           "src": "Prothom Alo",
           "url": "https://www.prothomalo.com/bangladesh/4e8wuxue8l",
@@ -200125,10 +200557,10 @@
         },
         {
           "cat": "bd",
-          "title_en": "",
+          "title_en": "The bodies of mother and two daughters were hanging in three rooms",
           "title_bn": "তিনটি কক্ষে ঝুলছিল মা– দুই মেয়ের লাশ",
           "sourceLanguage": "bn",
-          "translationStatus": "source-language-only",
+          "translationStatus": "title-translated",
           "sum_bn": "তিনটি কক্ষে ঝুলছিল মা– দুই মেয়ের লাশ",
           "src": "Prothom Alo",
           "url": "https://www.prothomalo.com/bangladesh/district/tintti-kksse-jhulchil-maa-dui-meyyer-laash",
@@ -200138,10 +200570,10 @@
         },
         {
           "cat": "bd",
-          "title_en": "",
+          "title_en": "Did the Prophet say to go to China to gain knowledge?",
           "title_bn": "নবীজি কি জ্ঞান অর্জনে চীন দেশে যেতে বলেছেন",
           "sourceLanguage": "bn",
-          "translationStatus": "source-language-only",
+          "translationStatus": "title-translated",
           "sum_bn": "ওয়াজ-মাহফিল, দেয়ালিকা কিংবা ফেসবুক পোস্টেও বাক্যটি চোখে পড়ে।কিন্তু এটি কি হাদিস, নবীজি কি সত্যিই বলেছেন, ‘জ্ঞান অর্জনের জন্য প্রয়োজনে চীনে যাও’?",
           "src": "Prothom Alo",
           "url": "https://www.prothomalo.com/religion/islam/ucl8q7jap1",
@@ -208428,6 +208860,110 @@
           "url": "https://www.tbsnews.net/worldbiz/usa/us-senate-bans-sexual-relations-between-members-and-staff-1638551",
           "date": "2026-12-20",
           "publishedAt": "2026-12-20T14:50:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Chhatra Dal-Zubadal attack, kidnapping attempt on pro-BNP lawyer leader",
+          "title_bn": "বিএনপিপন্থি আইনজীবী নেতার ওপর ছাত্রদল-যুবদলের হামলা, অপহরণচেষ্টা",
+          "sourceLanguage": "bn",
+          "translationStatus": "source-language-only",
+          "sum_bn": "জাগোনিউজ২৪ বাংলাদেশের শীর্ষস্থানীয় অনলাইন নিউজ পোর্টাল। রাজনীতি, অর্থনীতি, খেলাধুলা ও বিনোদনসহ দেশ-বিদেশের সর্বশেষ ব্রেকিং নিউজ ও নির্ভরযোগ্য সংবাদের জন্য সাথেই থাকুন জাগোনিউজ২৪-এর। কক্সবাজার জেলা আইনজীবী সমিতির বিএনপিপন্থি সভাপতি আব্দুল মন্নানকে মারধর করার অভিযোগ উঠেছে ছাত্রদল ও যুবদলের একদল নেতাকর্মীর বিরুদ্ধে। তাকে অপহরণেরও চেষ্টা করা হয়। এ-সংক্রান্ত একটি সিসিটিভি ফুটেজ সামাজিক যোগাযোগমাধ্যমে ছড়িয়ে পড়েছে। রোববার (২০ ডিসেম্বর) দুপুর ২টার দিকে জেলা আইনজীবী সমিতির কার্যালয়ের সামনে এ ঘটনা ঘটে। এ ঘটনার প্রতিবাদে সোমবার (২১ ডিসেম্বর) দুই ঘণ্টার কর্মবিরতি, মানববন্ধন ও প্রতিবাদ সভার ঘোষণা দিয়েছে কক্সবাজার জেলা আইনজীবী সমিতি। পাশাপাশি ঘটনার সঙ্গে জড়িতদের বিরুদ্ধে মামলা ও গ্রেফতার না করা হলে পরবর্তী সিদ্ধান্ত না হওয়া পর্যন্ত কর্মবিরতি অব্যাহত রাখার ঘোষণাও দেওয়া হয়েছে। অভিযুক্ত আইনজীবী সাইফুল্লাহ নুরের সমিতির সদস্যপদ স্থগিত এবং জেলা ছাত্রদলের সাবেক ভারপ্রাপ্ত সভাপতি শিক্ষানবিশ সাইফুর রহমান নয়নকে আজীবনের জন্য সমিতির সদস্যপদ থেকে নিষিদ্ধের সিদ্ধান্ত নেওয়া হয়েছে। নয়নের নেতৃত্বেই এ হামলা চালানো হয়েছে বলে অভিযোগ করেছেন ভুক্তভোগী আইনজীবী। আইনজীবী আব্দুল মন্নান জানান, একটি মামলায় আসামিদের প্রধান আইনজীবী হিসেবে আদালতে জামিন শুনানিতে অংশ নেন তিনি। শুনানি শেষে আদালত থেকে বের হয়ে নিজের চেম্বারে ফিরছিলেন। পথে জেলা আইনজীবী সমিতির কার্যালয়ের সামনে তার পথ আটকান সাইফুর রহমান নয়নের নেতৃত্বে কয়েকজন। এসময় তারা তাকে গালিগালাজ করতে থাকেন। একপর্যায়ে লাথি, থাপ্পড় ও কিল-ঘুসি মেরে টেনেহিঁচড়ে কক্সবাজার জেলা নির্বাচন কার্যালয়ের ফটক পর্যন্ত নিয়ে যান। ঘটনাটি দেখতে পেয়ে অন্য আইনজীবীরা দ্রুত এগিয়ে গিয়ে তাকে উদ্ধার করেন। পরে তাকে আইনজীবী সমিতির কার্যালয়ে নিয়ে যাওয়া হয়। আব্দুল মন্নান বলেন, ‌‌‘আমি এখন হতাশ ও নিরাপত্তাহীনতায় ভুগছি। এ ঘটনায় শুধু সাধারণ আইনজীবীরাই নন, বিচারক, আইনজীবী সহকারীসহ আদালত সংশ্লিষ্ট সবার নিরাপত্তা নিয়ে শঙ্কা তৈরি হয়েছে।’ ঘটনার পর জেলা আইনজীবী সমিতির কার্যনির্বাহী কমিটির জরুরি সভা অনুষ্ঠিত হয়। সভার সিদ্ধান্ত অনুযায়ী, ঘটনায় নিয়মিত মামলার প্রস্তুতি নেওয়া হচ্ছে বলে জানান তিনি। এ বিষয়ে হামলায় অভিযুক্ত সাইফুর রহমান নয়ন অভিযোগ অস্বীকার করে বলেন, আমাদের বড় ভাই নেজাম উদ্দিনের (যুবদল নেতা) সঙ্গে পর্যটন জোনের একটি হোটেলে অনাকাঙ্ক্ষিত ঘটনার জেরে মামলা হয়েছে। সেই মামলায় নেজাম ভাইয়ের বিরোধী পার্টির আইনজীবী হয়ে লড়ছেন আব্দুল মান্নান। ওনি বিএনপিপন্থি প্যানেলের সভাপতি হিসেবে অনুরোধ করার পরও নেজাম ভাইয়ের বিরুদ্ধে গেছেন। এজলাসে তিনি বিএনপি এবং আমাদের নেতাকর্মীদের নিয়ে অশ্রাব্য ভাষা ব্যবহার করে যুক্তিতর্ক করেছেন বলে শুনেছি। তবে ঘটনার পরপরই নিজের ফেসবুক অ্যাকাউন্টে আইনজীবী সমিতির সভাপতি আব্দুল মন্নানের ছবি দিয়ে একটি পোস্ট করেন নয়ন। সেখানে তিনি লেখেন, ‘কক্সবাজার জেলা আইনজীবী সমিতির বিএনপিপন্থি সভাপতি অ্যাডভোকেট আবদুল মন্নান যুবদল নেতাকর্মীদের বিরুদ্ধে অবস্থান করে আওয়ামী দোসর পক্ষে জামিনদার হয়ে দলীয় নেতাকর্মীদের বিরুদ্ধে অবস্থান করেছেন। তার বিরুদ্ধে কেন ব্যবস্থা নেওয়া হবে না, বিএনপির নীতিনির্ধারকদের কাছে জানতে চাই।’ কক্সবাজার সদর থানার ভারপ্রাপ্ত কর্মকর্তা (ওসি) শেখ মোহাম্মদ আলী বলেন, আইনজীবী সমিতির পক্ষ থেকে বিষয়টি জানানোর পর পুলিশ ঘটনাস্থল পরিদর্শন করেছে। আশপাশের সিসিটিভি ক্যামেরার ফুটেজ সংগ্রহসহ প্রয়োজনীয় কার্যক্রম চলছে। আইনজীবীদের পক্ষ থেকে মামলার এজাহার পাওয়া গেলে আইনগত ব্যবস্থা নেওয়া হবে। পাঠকপ্রিয় অনলাইন নিউজ পোর্টাল জাগোনিউজ২৪.কমে লিখতে পারেন আপনিও। লেখার বিষয় ফিচার, ভ্রমণ, লাইফস্টাইল, ক্যারিয়ার, তথ্যপ্রযুক্তি, ধর্ম, কৃষি ও প্রকৃতি। আজই আপনার লেখাটি পাঠিয়ে দিন [email protected] ঠিকানায়।",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1192181",
+          "date": "2026-12-20",
+          "publishedAt": "2026-12-20T15:15:19Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "",
+          "title_bn": "মালয়েশিয়ায় প্রবাসী বাংলাদেশিদের নিয়ে নিরাপদ অভিবাসন বিষয়ে কর্মশালা",
+          "sourceLanguage": "bn",
+          "translationStatus": "source-language-only",
+          "sum_bn": "মালয়েশিয়ায় বসবাসরত প্রবাসী বাংলাদেশিদের মধ্যে নিরাপদ ও বৈধ অভিবাসন বিষয়ে সচেতনতা বৃদ্ধি, অভিবাসী কর্মীদের অধিকার ও সুরক্ষা নিশ্চিতকরণ এবং তাদের দোরগোড়ায় পাসপোর্ট ও কনস্যুলার সেবা পৌঁছে দিতে পেনাংয়ে দুই দিনব্যাপী বিশেষ কর্মসূচি...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/probash/news/1192179",
+          "date": "2026-12-20",
+          "publishedAt": "2026-12-20T15:13:04Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "",
+          "title_bn": "যে সকালে কাগজ আসেনি",
+          "sourceLanguage": "bn",
+          "translationStatus": "source-language-only",
+          "sum_bn": "যে সকালে কাগজ আসেনি",
+          "src": "Prothom Alo",
+          "url": "https://nagorik.prothomalo.com/ayojon/z74ums1kzu",
+          "date": "2026-12-20",
+          "publishedAt": "2026-12-20T15:04:03Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "",
+          "title_bn": "‘অ্যাপ্লায়েড আইসিটি’ কোর্সের পাঠ্যসূচির ৭০ থেকে ৮০ শতাংশ ব্যবহারিকনির্ভর",
+          "sourceLanguage": "bn",
+          "translationStatus": "source-language-only",
+          "sum_bn": "‘অ্যাপ্লায়েড আইসিটি’ কোর্সের পাঠ্যসূচির ৭০ থেকে ৮০ শতাংশ ব্যবহারিকনির্ভর",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/education/higher-education/4yvsg83tg7",
+          "date": "2026-12-20",
+          "publishedAt": "2026-12-20T15:03:23Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "",
+          "title_bn": "বাফেটের পর গেটস, জাকারবার্গও সন্তানদের সব সম্পদ দিয়ে যাবেন না, কেন",
+          "sourceLanguage": "bn",
+          "translationStatus": "source-language-only",
+          "sum_bn": "বাফেটের পর গেটস, জাকারবার্গও সন্তানদের সব সম্পদ দিয়ে যাবেন না, কেন",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/business/world-business/59qqketrmk",
+          "date": "2026-12-20",
+          "publishedAt": "2026-12-20T15:00:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "",
+          "title_bn": "সর্বত্র দোকানের কারণে সৈকতে হাঁটা দায়",
+          "sourceLanguage": "bn",
+          "translationStatus": "source-language-only",
+          "sum_bn": "সর্বত্র দোকানের কারণে সৈকতে হাঁটা দায়",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/photo/bangladesh/6clpvdory8",
+          "date": "2026-12-20",
+          "publishedAt": "2026-12-20T14:58:53Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "intl",
+          "title_en": "Awami League activists block roads in Madaripur, Shariatpur after yesterday’s deadly clashes",
+          "title_bn": "",
+          "sourceLanguage": "en",
+          "translationStatus": "source-language-only",
+          "sum_bn": "",
+          "src": "The Daily Star",
+          "url": "https://www.thedailystar.net/news/news/awami-league-activists-block-roads-madaripur-shariatpur-after-yesterdays-deadly-clashes-4365506",
+          "date": "2026-12-20",
+          "publishedAt": "2026-12-20T15:11:35Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "sport",
+          "title_en": "Travis Head will not play anything in IPL-PSL for the next 10 months",
+          "title_bn": "আগামী ১০ মাস আইপিএল-পিএসএল কিছুই খেলবেন না ট্রাভিস হেড",
+          "sourceLanguage": "bn",
+          "translationStatus": "translated",
+          "sum_bn": "বেশি টাকা দিয়ে পিএসএলের ফ্রাঞ্চাইজি কর্তৃক আইপিএলের খেলোয়াড় কেড়ে নেওয়া নিয়েই এখন তোলপাড় বিশ্ব ক্রিকেটে। পাকিস্তানের ধনকুবেররা কাঁড়ি কাঁড়ি টাকা খরচ করতে প্রস্তুত বিশ্বের সেরা সেরা ক্রিকেটারকে দলে টানতে। যার ধারাবাহিকতায় এরই মধ্যে...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/sports/cricket/1192180",
+          "date": "2026-12-20",
+          "publishedAt": "2026-12-20T15:13:45Z",
           "feed": "rss"
         }
       ],
@@ -258385,7 +258921,7 @@
     ]
   },
   "collectorStatus": {
-    "checkedAt": "2026-12-20T15:09:35Z",
+    "checkedAt": "2026-12-20T15:17:38Z",
     "intervalMinutes": 15,
     "status": "warning",
     "feeds": [
@@ -258399,7 +258935,7 @@
       {
         "source": "Prothom Alo",
         "status": "ok",
-        "items": 73,
+        "items": 74,
         "seconds": 0.1
       },
       {
@@ -258412,7 +258948,7 @@
         "source": "The Business Standard",
         "status": "ok",
         "items": 20,
-        "seconds": 0.1
+        "seconds": 0.0
       },
       {
         "source": "The Daily Star",
@@ -258431,13 +258967,13 @@
         "source": "Jago News 24",
         "status": "ok",
         "items": 80,
-        "seconds": 1.0
+        "seconds": 1.6
       },
       {
         "source": "BBC News বাংলা",
         "status": "ok",
         "items": 9,
-        "seconds": 0.2
+        "seconds": 0.4
       },
       {
         "source": "BBC World",
@@ -258447,20 +258983,22 @@
       },
       {
         "source": "UN News",
-        "status": "warning",
-        "items": 0,
-        "seconds": 0.1,
-        "message": "Feed responded, but no recent items could be parsed."
+        "status": "ok",
+        "items": 7,
+        "seconds": 0.1
       }
     ],
-    "feedSuccess": 7,
+    "feedSuccess": 8,
     "feedTotal": 10,
     "jobs": {
       "source": "Alljobs by Teletalk public published-jobs API",
       "status": "ok",
       "activeJobs": 20,
       "privateJobs": 0,
-      "checkedAt": "2026-12-20T15:09:35Z"
+      "privateSources": [
+        "JagoJobs public listings"
+      ],
+      "checkedAt": "2026-12-20T15:17:38Z"
     },
     "privateJobs": {
       "status": "error",
@@ -258470,9 +259008,9 @@
       "checkedAt": "2026-12-19"
     },
     "privateJobsChanged": false,
-    "newRssStories": 0,
+    "newRssStories": 8,
     "existingStoriesEnriched": 0,
-    "legacyPlaceholdersRemoved": 1466,
+    "legacyPlaceholdersRemoved": 1464,
     "titleBackfillAttempts": 2,
     "archiveHeadlinesAdded": 0,
     "jobsChanged": false,
