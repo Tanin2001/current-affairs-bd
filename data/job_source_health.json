@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-20T04:12:52Z",
+  "checkedAt": "2026-12-20T04:16:10Z",
   "purpose": "availability-only; not proof of a current vacancy",
   "sources": [
     {
@@ -99,7 +99,7 @@
       "httpStatus": 200,
       "finalUrl": "https://bjsc.gov.bd",
       "contentType": "text/html",
-      "bytesRead": 49527,
+      "bytesRead": 49011,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -184,14 +184,14 @@
       "status": "ok",
       "httpStatus": 200,
       "finalUrl": "https://job.bsc.gov.bd/",
-      "contentType": "text/html; charset=UTF-8",
-      "bytesRead": 91845,
+      "contentType": "text/html",
+      "bytesRead": 12074,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
         "rssOrAtom": false,
         "deadlineTerms": false,
-        "jobTerms": true
+        "jobTerms": false
       }
     },
     {
@@ -333,22 +333,8 @@
       "name": "DhakaCareers robots policy",
       "url": "https://dhakacareers.com/robots.txt",
       "category": "robots-policy",
-      "status": "ok",
-      "httpStatus": 200,
-      "finalUrl": "https://dhakacareers.com/robots.txt",
-      "contentType": "text/plain; charset=utf-8",
-      "bytesRead": 173,
-      "robotsPolicy": {
-        "collectorAllowed": true,
-        "checkedUrl": "https://dhakacareers.com/jobs/",
-        "note": "Conservative check of all wildcard robots groups; not a vacancy feed."
-      },
-      "signals": {
-        "jobPostingJsonLd": false,
-        "rssOrAtom": false,
-        "deadlineTerms": false,
-        "jobTerms": true
-      }
+      "status": "error",
+      "message": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "name": "The CV Guy robots policy",
@@ -378,8 +364,8 @@
       "status": "ok",
       "httpStatus": 200,
       "finalUrl": "https://jobbangla.bd/robots.txt",
-      "contentType": "text/plain",
-      "bytesRead": 3234,
+      "contentType": "text/html",
+      "bytesRead": 12135,
       "robotsPolicy": {
         "collectorAllowed": true,
         "checkedUrl": "https://jobbangla.bd/en/jobs",
@@ -441,8 +427,8 @@
       "status": "ok",
       "httpStatus": 200,
       "finalUrl": "https://circularbd.net/robots.txt",
-      "contentType": "text/plain",
-      "bytesRead": 100,
+      "contentType": "text/html",
+      "bytesRead": 12061,
       "robotsPolicy": {
         "collectorAllowed": true,
         "checkedUrl": "https://circularbd.net/",
@@ -460,7 +446,7 @@
       "url": "https://myjobs.com.bd/robots.txt",
       "category": "robots-policy",
       "status": "error",
-      "message": "The read operation timed out"
+      "message": "<urlopen error timed out>"
     },
     {
       "name": "Niyog robots policy",
@@ -529,8 +515,22 @@
       "name": "Job.com.bd robots policy",
       "url": "https://www.job.com.bd/robots.txt",
       "category": "robots-policy",
-      "status": "error",
-      "message": "<urlopen error timed out>"
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.job.com.bd/robots.txt",
+      "contentType": "text/plain",
+      "bytesRead": 70,
+      "robotsPolicy": {
+        "collectorAllowed": true,
+        "checkedUrl": "https://www.job.com.bd/",
+        "note": "Conservative check of all wildcard robots groups; not a vacancy feed."
+      },
+      "signals": {
+        "jobPostingJsonLd": false,
+        "rssOrAtom": false,
+        "deadlineTerms": false,
+        "jobTerms": false
+      }
     },
     {
       "name": "JobShathi robots policy",
@@ -561,13 +561,13 @@
       "httpStatus": 200,
       "finalUrl": "https://jobbangla.bd/en/jobs",
       "contentType": "text/html",
-      "bytesRead": 31911,
+      "bytesRead": 12128,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
         "rssOrAtom": false,
         "deadlineTerms": false,
-        "jobTerms": true
+        "jobTerms": false
       }
     },
     {
@@ -592,7 +592,7 @@
       "url": "https://myjobs.com.bd/posted-jobs",
       "category": "discovery-private",
       "status": "error",
-      "message": "The read operation timed out"
+      "message": "<urlopen error timed out>"
     },
     {
       "name": "Niyog jobs page",

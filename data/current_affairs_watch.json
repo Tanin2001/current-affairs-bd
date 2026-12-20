@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-20T10:12:34+06:00",
+  "checkedAt": "2026-12-20T10:15:43+06:00",
   "status": "warning",
   "feedSuccess": 8,
   "feedTotal": 10,
@@ -11,7 +11,7 @@
       "source": "Bangla News 24",
       "status": "error",
       "items": 0,
-      "message": "Request failed after 2 attempts: HTTP Error 403: Forbidden"
+      "message": "Request failed after 2 attempts: HTTP Error 404: Not Found"
     },
     {
       "source": "Prothom Alo",
@@ -768,7 +768,7 @@
       "category": "intl",
       "date": "2026-12-19",
       "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-      "title_bn": "",
+      "title_bn": "ন্যাটো দেশের জলসীমায় তিনটি পণ্যবাহী জাহাজে হামলার জন্য রাশিয়াকে অভিযুক্ত করেছে রোমানিয়া",
       "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
@@ -794,7 +794,7 @@
       "category": "intl",
       "date": "2026-12-18",
       "title": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
-      "title_bn": "",
+      "title_bn": "গাজায় ঝড়ের আঘাতে প্রচণ্ড ঠান্ডায় নবজাতকের মৃত্যু হয়েছে",
       "summary": "The UN aid coordination office (OCHA) on Friday reported the death of an 11-day-old baby, who passed away from exposure to extreme cold in Gaza on 10 December – the second such child death so far this winter.",
       "source": "UN News",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169035",
