@@ -175,8 +175,8 @@ class CollectorQualityTests(unittest.TestCase):
         self.assertTrue(watch.archive_rules.exam_relevance("Bangladesh signs a new bilateral trade agreement", ""))
 
     def test_archive_category_uses_story_subject_not_publisher_language(self):
-        self.assertEqual(collector.archive_rules.archive_category_id("ইসরায়েলকে অস্ত্র দিচ্ছে যুক্তরাষ্ট্র", "bn", "Prothom Alo"), "world")
-        self.assertEqual(collector.archive_rules.archive_category_id("পদ্মা সেতুতে নতুন উদ্যোগ", "bn", "Prothom Alo"), "bangladesh")
+        self.assertEqual(watch.archive_rules.archive_category_id("ইসরায়েলকে অস্ত্র দিচ্ছে যুক্তরাষ্ট্র", "bn", "Prothom Alo"), "world")
+        self.assertEqual(watch.archive_rules.archive_category_id("পদ্মা সেতুতে নতুন উদ্যোগ", "bn", "Prothom Alo"), "bangladesh")
 
     def test_routine_personality_and_ceremonial_headlines_are_excluded(self):
         self.assertFalse(watch.archive_rules.exam_relevance(
