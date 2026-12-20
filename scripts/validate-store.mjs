@@ -57,5 +57,7 @@ assert.ok(worker.includes("env.GITHUB_TOKEN"),"Worker must read its private GitH
 assert.ok(worker.includes("https://tanin2001.github.io"),"Worker origin restriction missing");
 assert.ok(worker.includes("/actions/workflows/live-updates.yml/dispatches"),"Worker must dispatch the repository workflow");
 assert.ok(worker.includes("priority_only: true"),"Worker must dispatch the priority-only workflow input");
+assert.ok(worker.includes("github.status !== 200 && github.status !== 204"),"Worker must accept current GitHub HTTP 200 and legacy 204 dispatch responses");
+assert.ok(worker.includes("workflowRunId: dispatch.workflow_run_id"),"Worker should return the GitHub workflow run ID after dispatch");
 console.log("Current Affairs BD validation passed.");
 console.log("Daily "+store.editions.length+" | Monthly "+store.months.length+" | Yearly "+store.years.length+" | Digest "+store.digest.length+" | Prep "+store.prep.length+" | Jobs "+store.jobs.reduce((n,g)=>n+g.items.length,0));
