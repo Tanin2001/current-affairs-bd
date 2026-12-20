@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T03:44:39Z",
+  "updatedAt": "2026-12-20T11:38:27Z",
   "language": "bn",
   "description": "২০২৪ থেকে ১৪ ডিসেম্বর ২০২৬ পর্যন্ত বাছাই করা, উৎস-সংযুক্ত গুরুত্বপূর্ণ পরিবর্তন। এটি প্রাথমিক সংস্করণ; আরও যাচাই করা ঘটনা ধাপে ধাপে যোগ হবে।",
   "categories": [
@@ -19,6 +19,56 @@
           "verified": false,
           "recordType": "publisher-headline",
           "language": "en"
+        },
+        {
+          "date": "2026-12-20",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "যেখানে যে রকম প্রয়োজন হবে, সে রকম ব্যবস্থা: ইউপি নির্বাচন প্রসঙ্গে সিইসি",
+          "source": "Prothom Alo",
+          "url": "https://www.prothomalo.com/politics/vcr6eqggn4",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-20",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "e-Parliament project set for launch on 26 March next year",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/e-parliament-project-set-launch-26-march-next-year-1638311",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-20",
+          "category": "আন্তর্জাতিক",
+          "text": "Police step up security for Christmas, New Year&#039;s Eve: IGP",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/police-step-security-christmas-new-years-eve-igp-1638211",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-20",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "President urges EC to ensure free, fair, festive local govt elections",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/president-urges-ec-ensure-free-fair-festive-local-govt-elections-1638156",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-20",
+          "category": "বাংলাদেশ",
+          "text": "গুটিকয়েক প্রতিষ্ঠানের আধিপত্য কমাতে নিত্যপণ্য আমদানিতে আসছে নতুন মডেল",
+          "source": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1192088",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
         },
         {
           "date": "2026-12-19",
@@ -96,6 +146,16 @@
           "text": "Bangladesh retains top spot in EU denim market despite export decline",
           "source": "The Business Standard",
           "url": "https://www.tbsnews.net/economy/rmg/bangladesh-retains-top-spot-eu-denim-market-despite-export-decline-1637766",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-19",
+          "category": "আন্তর্জাতিক",
+          "text": "Govt schools return to admission tests after 7 years, students get 5 choices",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/education/govt-schools-return-admission-tests-after-7-years-students-get-5-choices",
           "verified": false,
           "recordType": "publisher-headline",
           "language": "en"
@@ -191,6 +251,36 @@
           "language": "bn"
         },
         {
+          "date": "2026-12-18",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "Scouting plays vital role in shaping ideal citizens: President",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/scouting-plays-vital-role-shaping-ideal-citizens-president-1636656",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-18",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "President urges action to curb middlemen in overseas recruitment",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/migration/president-urges-action-curb-middlemen-overseas-recruitment-1636621",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-18",
+          "category": "আন্তর্জাতিক",
+          "text": "Hadi martyrdom anniversary: People throng Shahbagh to join &#039;Shaheedi Rally&#039;",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/hadi-martyrdom-anniversary-people-throng-shahbagh-join-shaheedi-rally-1636586",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
           "date": "2026-12-17",
           "category": "বাংলাদেশ",
           "text": "মুক্তিযুদ্ধের চেতনা ছড়িয়ে দেওয়ার প্রত্যয়ে কুষ্টিয়া বন্ধুসভা",
@@ -216,6 +306,26 @@
           "text": "Per capita bank credit at Tk1.04 lakh nationally: BB governor",
           "source": "The Business Standard",
           "url": "https://www.tbsnews.net/economy/capita-bank-credit-tk104-lakh-nationally-bb-governor-1635976",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-17",
+          "category": "আন্তর্জাতিক",
+          "text": "TikTok fined €1.91 billion by EU over harmful addictive designs",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/world/tiktok-fined-eu191-billion-eu-over-harmful-addictive-designs-1636016",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-17",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "Gopalganj election office attacked; election materials including nomination forms taken",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/gopalganj-election-office-attacked-election-materials-including-nomination-forms-taken",
           "verified": false,
           "recordType": "publisher-headline",
           "language": "en"
@@ -259,6 +369,36 @@
           "verified": false,
           "recordType": "publisher-headline",
           "language": "bn"
+        },
+        {
+          "date": "2026-12-16",
+          "category": "আন্তর্জাতিক",
+          "text": "Saudi Arabia intercepts cruise missile launched by Yemen&#039;s Houthis towards Riyadh",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/worldbiz/middle-east/saudi-arabia-intercepts-cruise-missile-launched-yemens-houthis-towards-riyadh",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-16",
+          "category": "কূটনীতি ও আন্তর্জাতিক সম্পর্ক",
+          "text": "South Korea&#039;s Lee, Trump to hold summit at Mar-a-Lago on Friday",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/worldbiz/usa/south-koreas-lee-trump-hold-summit-mar-lago-friday-1634806",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-16",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "President vows greater government support for Bir Sreshtha families",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/president-vows-greater-government-support-bir-sreshtha-families-1635376",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
         },
         {
           "date": "2026-12-15",
@@ -309,6 +449,36 @@
           "verified": false,
           "recordType": "publisher-headline",
           "language": "bn"
+        },
+        {
+          "date": "2026-12-15",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "13th parliament&#039;s fifth session to begin 4 January",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/13th-parliaments-fifth-session-begin-4-january-1634011",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-15",
+          "category": "আন্তর্জাতিক",
+          "text": "ICC urges EU to act ‘now’ to protect it against US sanctions",
+          "source": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/world/north-america/427653/icc-urges-eu-to-act-%E2%80%98now%E2%80%99-to-protect-it-against-us",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-15",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "13th parliament’s fifth session to begin January 4",
+          "source": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/parliament/427644/13th-parliament%E2%80%99s-fifth-session-to-begin-january-4",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
         },
         {
           "date": "2026-08-05",
@@ -410,126 +580,6 @@
           "source": "আল জাজিরা",
           "url": "https://www.aljazeera.com/news/2026/2/8/timeline-of-past-bangladesh-elections-and-the-countrys-leaders",
           "verified": true
-        },
-        {
-          "date": "2026-12-19",
-          "category": "আন্তর্জাতিক",
-          "text": "Govt schools return to admission tests after 7 years, students get 5 choices",
-          "source": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/education/govt-schools-return-admission-tests-after-7-years-students-get-5-choices",
-          "verified": false,
-          "recordType": "publisher-headline",
-          "language": "en"
-        },
-        {
-          "date": "2026-12-18",
-          "category": "নির্বাচন ও রাজনীতি",
-          "text": "Scouting plays vital role in shaping ideal citizens: President",
-          "source": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/scouting-plays-vital-role-shaping-ideal-citizens-president-1636656",
-          "verified": false,
-          "recordType": "publisher-headline",
-          "language": "en"
-        },
-        {
-          "date": "2026-12-18",
-          "category": "নির্বাচন ও রাজনীতি",
-          "text": "President urges action to curb middlemen in overseas recruitment",
-          "source": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/migration/president-urges-action-curb-middlemen-overseas-recruitment-1636621",
-          "verified": false,
-          "recordType": "publisher-headline",
-          "language": "en"
-        },
-        {
-          "date": "2026-12-18",
-          "category": "আন্তর্জাতিক",
-          "text": "Hadi martyrdom anniversary: People throng Shahbagh to join &#039;Shaheedi Rally&#039;",
-          "source": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/hadi-martyrdom-anniversary-people-throng-shahbagh-join-shaheedi-rally-1636586",
-          "verified": false,
-          "recordType": "publisher-headline",
-          "language": "en"
-        },
-        {
-          "date": "2026-12-17",
-          "category": "আন্তর্জাতিক",
-          "text": "TikTok fined €1.91 billion by EU over harmful addictive designs",
-          "source": "The Business Standard",
-          "url": "https://www.tbsnews.net/world/tiktok-fined-eu191-billion-eu-over-harmful-addictive-designs-1636016",
-          "verified": false,
-          "recordType": "publisher-headline",
-          "language": "en"
-        },
-        {
-          "date": "2026-12-17",
-          "category": "নির্বাচন ও রাজনীতি",
-          "text": "Gopalganj election office attacked; election materials including nomination forms taken",
-          "source": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/gopalganj-election-office-attacked-election-materials-including-nomination-forms-taken",
-          "verified": false,
-          "recordType": "publisher-headline",
-          "language": "en"
-        },
-        {
-          "date": "2026-12-16",
-          "category": "আন্তর্জাতিক",
-          "text": "Saudi Arabia intercepts cruise missile launched by Yemen&#039;s Houthis towards Riyadh",
-          "source": "The Business Standard",
-          "url": "https://www.tbsnews.net/worldbiz/middle-east/saudi-arabia-intercepts-cruise-missile-launched-yemens-houthis-towards-riyadh",
-          "verified": false,
-          "recordType": "publisher-headline",
-          "language": "en"
-        },
-        {
-          "date": "2026-12-16",
-          "category": "কূটনীতি ও আন্তর্জাতিক সম্পর্ক",
-          "text": "South Korea&#039;s Lee, Trump to hold summit at Mar-a-Lago on Friday",
-          "source": "The Business Standard",
-          "url": "https://www.tbsnews.net/worldbiz/usa/south-koreas-lee-trump-hold-summit-mar-lago-friday-1634806",
-          "verified": false,
-          "recordType": "publisher-headline",
-          "language": "en"
-        },
-        {
-          "date": "2026-12-16",
-          "category": "নির্বাচন ও রাজনীতি",
-          "text": "President vows greater government support for Bir Sreshtha families",
-          "source": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/president-vows-greater-government-support-bir-sreshtha-families-1635376",
-          "verified": false,
-          "recordType": "publisher-headline",
-          "language": "en"
-        },
-        {
-          "date": "2026-12-15",
-          "category": "নির্বাচন ও রাজনীতি",
-          "text": "13th parliament&#039;s fifth session to begin 4 January",
-          "source": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/13th-parliaments-fifth-session-begin-4-january-1634011",
-          "verified": false,
-          "recordType": "publisher-headline",
-          "language": "en"
-        },
-        {
-          "date": "2026-12-15",
-          "category": "আন্তর্জাতিক",
-          "text": "ICC urges EU to act ‘now’ to protect it against US sanctions",
-          "source": "Dhaka Tribune",
-          "url": "https://www.dhakatribune.com/world/north-america/427653/icc-urges-eu-to-act-%E2%80%98now%E2%80%99-to-protect-it-against-us",
-          "verified": false,
-          "recordType": "publisher-headline",
-          "language": "en"
-        },
-        {
-          "date": "2026-12-15",
-          "category": "নির্বাচন ও রাজনীতি",
-          "text": "13th parliament’s fifth session to begin January 4",
-          "source": "Dhaka Tribune",
-          "url": "https://www.dhakatribune.com/bangladesh/parliament/427644/13th-parliament%E2%80%99s-fifth-session-to-begin-january-4",
-          "verified": false,
-          "recordType": "publisher-headline",
-          "language": "en"
         }
       ]
     },
@@ -1045,10 +1095,10 @@
     }
   ],
   "lastAutomaticCheck": {
-    "checkedAt": "2026-12-20T03:44:39Z",
+    "checkedAt": "2026-12-20T11:38:27Z",
     "feedsOk": 8,
     "feedsTotal": 10,
-    "newHeadlines": 1,
+    "newHeadlines": 5,
     "feeds": [
       {
         "source": "Bangla News 24",
@@ -1058,7 +1108,7 @@
       {
         "source": "Prothom Alo",
         "status": "ok",
-        "newItems": 0
+        "newItems": 1
       },
       {
         "source": "bdnews24",
@@ -1068,7 +1118,7 @@
       {
         "source": "The Business Standard",
         "status": "ok",
-        "newItems": 1
+        "newItems": 3
       },
       {
         "source": "The Daily Star",
@@ -1083,7 +1133,7 @@
       {
         "source": "Jago News 24",
         "status": "ok",
-        "newItems": 0
+        "newItems": 1
       },
       {
         "source": "BBC News বাংলা",
