@@ -25,6 +25,11 @@ class CollectorQualityTests(unittest.TestCase):
         self.assertEqual(result[0]["title"], "Newest copy")
         self.assertEqual({x["title"] for x in result}, {"Newest copy", "Separate story"})
 
+    def test_teletalk_job_title_does_not_invent_a_post_name(self):
+        en, bn = collector.teletalk_titles("Department of Public Health Engineering", "জনস্বাস্থ্য প্রকৌশল অধিদপ্তর")
+        self.assertEqual(en, "Recruitment circular — Department of Public Health Engineering")
+        self.assertEqual(bn, "নিয়োগ বিজ্ঞপ্তি — জনস্বাস্থ্য প্রকৌশল অধিদপ্তর")
+
     def test_active_teletalk_employers_have_bangla_names(self):
         for code in ("RNPL", "ERLB", "LGED", "BITAC", "DCNOAKHALI",
                      "BRRI", "DCKUSHTIA", "SBC", "DCSHARIATPUR"):
