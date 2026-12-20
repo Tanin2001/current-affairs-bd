@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-20T09:19:07+06:00",
+  "checkedAt": "2026-12-20T09:23:11+06:00",
   "status": "warning",
   "feedSuccess": 8,
   "feedTotal": 10,
-  "newItems": 3,
+  "newItems": 8,
   "translatedTitles": 0,
   "feeds": [
     {
@@ -16,7 +16,7 @@
     {
       "source": "Prothom Alo",
       "status": "ok",
-      "items": 0
+      "items": 1
     },
     {
       "source": "bdnews24",
@@ -42,7 +42,7 @@
     {
       "source": "Jago News 24",
       "status": "ok",
-      "items": 3
+      "items": 0
     },
     {
       "source": "BBC News বাংলা",
@@ -57,45 +57,19 @@
     {
       "source": "UN News",
       "status": "ok",
-      "items": 0
+      "items": 5
     }
   ],
   "items": [
     {
-      "id": "watch-fb0a91032f52af66",
+      "id": "watch-0fabb8f74d2ab67f",
       "category": "bd",
       "date": "2026-12-20",
-      "title": "অসুস্থ হেফাজত আমির বাবুনগরীকে দেখতে হাসপাতালে যান এনসিপি নেতারা",
+      "title": "জড়িতদের ধরুন, কঠোর সাজা দিন",
       "title_bn": "",
-      "summary": "হেফাজতে ইসলাম বাংলাদেশের আমির আল্লামা শাহ মুহিবুল্লাহ বাবুনগরী অসুস্থ হয়ে রাজধানীর এভারকেয়ার হাসপাতালে চিকিৎসাধীন...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/politics/news/1191902",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-8369c78974c1ea60",
-      "category": "bd",
-      "date": "2026-12-20",
-      "title": "‘সবার আগে বাংলাদেশ, দক্ষ হয়ে যাই বিদেশ’ স্লোগানে প্রবাসী দিবস পালন",
-      "title_bn": "",
-      "summary": "মালয়েশিয়ার জোহর বাহরুতে আন্তর্জাতিক অভিবাসী ও জাতীয় প্রবাসী দিবস উদযাপন করা হয়েছে। অনুষ্ঠানে প্রবাসীদের বৈধ চ্যানেলে রেমিট্যান্স পাঠানোর আহ্বান জানানো হয়...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/probash/news/1191900",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-0d48236f08df4540",
-      "category": "bd",
-      "date": "2026-12-20",
-      "title": "দলের চেয়ে দেশ বড়, ঐক্যবদ্ধভাবে কাজ করতে হবে: মীর হেলাল",
-      "title_bn": "",
-      "summary": "‘ব্যক্তির চেয়ে দল বড়, দলের চেয়ে দেশ বড়’ শহীদ রাষ্ট্রপতি জিয়াউর রহমানের এ নীতি অনুসরণ করে সবাইকে ঐক্যবদ্ধভাবে কাজ করার আহ্বান জানিয়েছেন ভূমি ও পার্বত্য চট্টগ্রামবিষয়ক প্রতিমন্ত্রী...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/politics/news/1191894",
+      "summary": "শিক্ষাসংশ্লিষ্ট সূত্রের অভিযোগ, কিছু শিক্ষাপ্রতিষ্ঠান প্রকৃত শিক্ষার্থীর চেয়ে বেশি শিক্ষার্থী দেখিয়ে অতিরিক্ত বই সংগ্রহ করে।",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/opinion/editorial/jlbw5wxjkq",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
@@ -167,7 +141,7 @@
     },
     {
       "id": "watch-1de2508541884f35",
-      "category": "intl",
+      "category": "bd",
       "date": "2026-12-19",
       "title": "Padma Bridge remains open despite closure rumours; strict action against road blockades: Home minister",
       "title_bn": "পদ্মা সেতু বন্ধের গুজব সত্ত্বেও খোলা রয়েছে; সড়ক অবরোধকারীদের বিরুদ্ধে কঠোর ব্যবস্থা নেওয়া হবে: স্বরাষ্ট্রমন্ত্রী",
@@ -206,7 +180,7 @@
     },
     {
       "id": "watch-0522f9c1e77dc395",
-      "category": "bd",
+      "category": "intl",
       "date": "2026-12-19",
       "title": "G20 government debt-to-GDP ratios: IMF&#039;s 2026 projections",
       "title_bn": "G20 সরকারের ঋণ থেকে GDP অনুপাত: IMF এর 2026 অনুমান",
@@ -258,7 +232,7 @@
     },
     {
       "id": "watch-68e5ddc07fba118e",
-      "category": "intl",
+      "category": "bd",
       "date": "2026-12-19",
       "title": "2 crude bombs explode in front of Cox&#039;s Bazar DC office",
       "title_bn": "কক্সবাজার জেলা প্রশাসকের কার্যালয়ের সামনে ২টি বোমা বিস্ফোরণ",
@@ -271,7 +245,7 @@
     },
     {
       "id": "watch-fa510fbe412f4558",
-      "category": "intl",
+      "category": "bd",
       "date": "2026-12-19",
       "title": "Justice will not depend on political identity, proximity to power: PM",
       "title_bn": "রাজনৈতিক পরিচয়, ক্ষমতার নৈকট্যের ওপর বিচার নির্ভর করবে না: প্রধানমন্ত্রী",
@@ -297,7 +271,7 @@
     },
     {
       "id": "watch-df654ef4e8ee30ee",
-      "category": "intl",
+      "category": "bd",
       "date": "2026-12-19",
       "title": "Inflation eases, but rising health costs deepen household burden",
       "title_bn": "মুদ্রাস্ফীতি সহজ হয়, কিন্তু ক্রমবর্ধমান স্বাস্থ্য খরচ পরিবারের বোঝাকে আরও গভীর করে",
@@ -323,7 +297,7 @@
     },
     {
       "id": "watch-3d64704b83e3655d",
-      "category": "intl",
+      "category": "bd",
       "date": "2026-12-19",
       "title": "President calls for strengthening acute medicine, critical care services",
       "title_bn": "রাষ্ট্রপতি তীব্র ওষুধ, গুরুতর যত্ন পরিষেবাগুলিকে শক্তিশালী করার আহ্বান জানিয়েছেন",
@@ -466,7 +440,7 @@
     },
     {
       "id": "watch-98d9742493bf8105",
-      "category": "bd",
+      "category": "intl",
       "date": "2026-12-19",
       "title": "নীরব রণক্ষেত্র, চিঠির কূটনীতি",
       "title_bn": "",
@@ -492,7 +466,7 @@
     },
     {
       "id": "watch-c495ccecdebb92a5",
-      "category": "bd",
+      "category": "intl",
       "date": "2026-12-19",
       "title": "আমাদের দেশে কোত্থেকে যে এত ভারতের দালাল আসল: হাফিজ উদ্দিন",
       "title_bn": "",
@@ -557,7 +531,7 @@
     },
     {
       "id": "watch-16ac295c605cda56",
-      "category": "bd",
+      "category": "intl",
       "date": "2026-12-19",
       "title": "২০২৭ সালের শুরুতে ভারত সফরে যেতে পারেন প্রধানমন্ত্রী তারেক রহমান",
       "title_bn": "",
@@ -596,7 +570,7 @@
     },
     {
       "id": "watch-2cdc723a331b4264",
-      "category": "bd",
+      "category": "intl",
       "date": "2026-12-19",
       "title": "আবার দিল্লি গেলেন দীনেশ ত্রিবেদী, আলোচনায় প্রধানমন্ত্রীর ভারত সফর",
       "title_bn": "",
@@ -817,7 +791,7 @@
     },
     {
       "id": "watch-3f1b7adf3e101264",
-      "category": "bd",
+      "category": "intl",
       "date": "2026-12-19",
       "title": "বিশ্বদরবারে রাবিকে তুলে ধরতে সহযোগিতার আশ্বাস পররাষ্ট্র প্রতিমন্ত্রীর",
       "title_bn": "",
@@ -837,6 +811,32 @@
       "summary": "মান্নার প্রযোজনা প্রতিষ্ঠান থেকে নতুন ছবি, থাকছেন বুবলী-রোশান-ঋতুপর্ণা",
       "source": "Jago News 24",
       "url": "https://www.jagonews24.com/entertainment/news/1191778",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-67870c0c42154a96",
+      "category": "intl",
+      "date": "2026-12-19",
+      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "title_bn": "",
+      "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-df8832609139987d",
+      "category": "intl",
+      "date": "2026-12-19",
+      "title": "আগামী এক বছরে ধাপে ধাপে লেবানন ছাড়বে জাতিসংঘের শান্তিরক্ষীরা",
+      "title_bn": "",
+      "summary": "সাম্প্রতিক মাসগুলোতে লেবানন ও ইসরায়েলের সেনাবাহিনীর মধ্যে সংঘাত এড়াতে সমন্বয় প্রক্রিয়ার অংশ হিসেবে কাজ করেছে শান্তিরক্ষীরা। পাশাপাশি দখলকৃত এলাকায় এখনো জনবসতি রয়েছে - এমন কয়েকটি মূলত খ্রিষ্টান অধ্যুষিত গ্রামে মানবিক সহায়তা পৌঁছে দিতে ত্রাণবাহী বহরকে নিরাপত্তা দিয়েছে তারা।",
+      "source": "BBC News বাংলা",
+      "url": "https://www.bbc.com/bengali/articles/cke898282jp1o?at_medium=RSS&at_campaign=rss",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
