@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - "scripts/current_affairs_watch.py"
+      - "scripts/priority_refresh.py"
       - "scripts/live_collector.py"
       - "scripts/test_collector_quality.py"
       - "scripts/validate-store.mjs"
@@ -18,6 +19,12 @@ on:
   schedule:
     - cron: "*/15 * * * *"
   workflow_dispatch:
+    inputs:
+      priority_only:
+        description: "Run only Current Affairs source-watch and Government/Private Job refresh"
+        required: false
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -78,7 +85,13 @@ jobs:
         run: python scripts/validate_current_affairs.py
       - name: Probe official and private job source availability
         run: python scripts/job_source_probe.py
-      - name: Collect official government jobs, RSS news and lower-priority clipping archive
+      - name: Run focused Current Affairs and job refresh (one-click mode)
+        if: ${{ inputs.priority_only == true }}
+        run: |
+          python -m py_compile scripts/priority_refresh.py scripts/live_collector.py
+          python scripts/priority_refresh.py
+      - name: Collect optional RSS headlines and archive updates (background mode)
+        if: ${{ inputs.priority_only != true }}
         run: |
           for attempt in 1 2; do
             if python scripts/live_collector.py; then
