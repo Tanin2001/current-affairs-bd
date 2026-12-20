@@ -96,12 +96,45 @@ EXAM_EXCLUDE = [
     "দিবস উদযাপন", "স্লোগানে", "ব্যক্তির চেয়ে", "দলের চেয়ে",
     "visited the hospital", "hospitalised", "hospitalized", "observed the day",
     "celebrated the day", "day celebration", "slogan",
+    # Routine crime/violence incidents and personality-led quotations.
+    "crude bomb", "bomb explod", "bomb blast", "cocktail blast", "ককটেল বিস্ফোরণ",
+    "বোমা বিস্ফোরণ", "বোমা হামলা", "সন্ত্রাসী হামলা", "shot dead", "gunfire",
+    "criminals cannot hide", "must remain united", "strict action against road blockades",
+    "justice will not depend on political identity", "ধরুন, কঠোর সাজা দিন",
+    # Daily retail price movements and lifestyle/feature stories are not exam affairs.
+    "gold becomes cheaper", "gold price", "gold rate", "per bhori",
+    "inside .* factory", "factory where work, art and nature meet",
 ]
 def exam_relevance(title: str, description: str = "") -> bool:
     t = (title + " " + description).casefold()
     if any(word in t for word in EXAM_EXCLUDE):
         return False
     return any(word in t for word in EXAM_TERMS)
+
+
+def archive_category_id(text: str, lang: str, source: str = "") -> str:
+    """Classify archive section from story subject, not just publisher language."""
+    t = text.casefold()
+    local = [
+        "bangladesh", "dhaka", "chattogram", "chittagong", "sylhet", "khulna",
+        "rajshahi", "rangpur", "cox's bazar", "padma bridge", "বাংলাদেশ", "ঢাকা",
+        "চট্টগ্রাম", "সিলেট", "খুলনা", "রাজশাহী", "রংপুর", "পদ্মা সেতু",
+        "bangladesh bank", "বাংলাদেশ ব্যাংক", "জাতীয় সংসদ", "জাতীয় সংসদ",
+    ]
+    international = [
+        "iran", "ইরান", "india", "ভারত", "pakistan", "পাকিস্তান", "china", "চীন",
+        "russia", "রাশিয়া", "ukraine", "ইউক্রেন", "israel", "ইসরায়েল",
+        "palestine", "ফিলিস্তিন", "myanmar", "মিয়ানমার", "united states",
+        "যুক্তরাষ্ট্র", "জাতিসংঘ", "united nations", "g20", "জি২০", "imf",
+        "world bank", "বিশ্বব্যাংক", "nato", "asean", "european union",
+    ]
+    if any(x in t for x in local):
+        return "bangladesh"
+    if any(x in t for x in international):
+        return "world"
+    if lang == "bn" or source in {"The Daily Star", "bdnews24", "The Business Standard", "Dhaka Tribune"}:
+        return "bangladesh"
+    return "world"
 
 def main() -> int:
     if not ARCHIVE.exists():
@@ -146,10 +179,8 @@ def main() -> int:
                 if len(text) > 420:
                     text = text[:417].rsplit(" ", 1)[0] + "..."
                 event_date = published.date().isoformat()
-                local_markers = ["bangladesh", "dhaka", "chattogram", "chittagong", "sylhet", "khulna", "rajshahi", "rangpur", "cox's bazar", "বাংলাদেশ", "ঢাকা", "চট্টগ্রাম", "সিলেট", "খুলনা", "রাজশাহী"]
                 combined = (title + " " + (item.get("description") or "")).casefold()
-                local_source = source in {"The Daily Star", "bdnews24", "The Business Standard", "Dhaka Tribune"}
-                cat_id = "bangladesh" if lang == "bn" or (local_source and any(marker in combined for marker in local_markers)) else "world"
+                cat_id = archive_category_id(combined, lang, source)
                 event = {
                     "date": event_date,
                     "category": category_for(title, lang),
@@ -170,7 +201,22 @@ def main() -> int:
     # Remove previously collected publisher headlines that do not meet the exam-relevance rule.
     # Retain manually curated archive records.
     for cat in categories.values():
-        cat["events"] = [event for event in cat.get("events", []) if event.get("recordType") != "publisher-headline" or exam_relevance(event.get("text", ""))]
+        kept = []
+        for event in cat.get("events", []):
+            if event.get("recordType") != "publisher-headline":
+                kept.append(event)
+                continue
+            headline = event.get("text", "")
+            if not exam_relevance(headline):
+                continue
+            destination = archive_category_id(
+                headline, event.get("language", ""), event.get("source", "")
+            )
+            if destination != cat.get("id"):
+                categories[destination].setdefault("events", []).append(event)
+            else:
+                kept.append(event)
+        cat["events"] = kept
         cat["events"].sort(key=lambda e: e.get("date", ""), reverse=True)
 
     data["updatedAt"] = NOW.isoformat(timespec="seconds").replace("+00:00", "Z")
