@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T03:16:22Z",
+  "updatedAt": "2026-12-20T03:20:08Z",
   "note": "Historical archives use up to 30 linked newspaper clippings per month from the Bangladesh Parliament Library e-Clipping service for 2025 and 2026; these are selected linked headlines, not full-text newspaper reproductions. Curated exam-focused Current Affairs are maintained separately in data/current_affairs.json, with Bangladesh and International categories and related MCQs in Quiz Center. The live RSS/Teletalk collector runs on an approximate 15-minute GitHub Actions schedule.",
   "editions": [
     {
       "date": "2026-12-20",
       "source": "live-feed",
-      "updatedAt": "2026-12-20T03:15:29Z",
+      "updatedAt": "2026-12-20T03:19:24Z",
       "title_en": "Daily Current Affairs — 2026-12-20",
       "title_bn": "দৈনিক কারেন্ট অ্যাফেয়ার্স — 2026-12-20",
       "top": [
@@ -267,7 +267,8 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only"
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-20"
             },
             {
               "src": "Prothom Alo",
@@ -283,7 +284,8 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only"
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-20"
             },
             {
               "src": "Prothom Alo",
@@ -2899,6 +2901,50 @@
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
               "translationStatus": "source-language-only"
+            },
+            {
+              "src": "The Daily Star",
+              "url": "https://www.thedailystar.net/sports/football/news/juve-increase-roma-misery-como-hold-milan-4365116",
+              "en": "Juve increase Roma misery as Como hold Milan",
+              "bn": "",
+              "d_en": "Copyright: Any unauthorized use or reproduction of The Daily Star content for commercial purposes is strictly prohibited and constitutes copyright infringement liable to legal action. Serie A title hopefuls Roma ended the year with a third consecutive league defeat as Juventus cruised to a 3-0 win at the Stadio Olimpico on Saturday, while AC Milan were held by Como. A Randal Kolo Muani strike and Nick Woltemade penalty gave Juve a comfortable lead at the break before substitute Francisco Conceicao wrapped up a dominant victory. It relieved pressure on coach Luciano Spalletti after Monday's shock defeat to Monza, as Juve moved up to sixth in the standings, six points behind Roma in fourth. \"Tonight we did everything right; we knew we would have to fight, but that alone wouldn't be enough,\" Spalletti told DAZN. \"We managed to achieve the consistency we have been striving for and really wanted. The lads earned themselves a hugely important victory.\" At the San Siro, Christian Pulisic's strike was cancelled out by Nico Paz as Milan and Como played out a 1-1 draw. It left Milan third, two points behind city rivals Inter Milan and seven behind leaders Lazio. Juve made a fast start under the Roman rain and deservedly took the lead in the 17th minute when Kolo Muani, returning from suspension, drove a shot into the bottom corner. The France striker could have had his second when a cross found him with space and time in the box, but he volleyed over the bar as the visitors continued to dominate. The second goal came from the penalty spot just before the break, won by Andrea Cambiaso when he was tripped while rounding Mile Svilar, and converted coolly by Woltemade for his fifth goal in the last six league games. Roma, without suspended head coach Gian Piero Gasperini, responded to a torrid first-half showing with more tempo and intensity after the break, but Paulo Dybala could not beat Guglielmo Vicario when one-on-one with the Juve goalkeeper.",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "sourceLanguage": "en",
+              "publishedAt": "2026-12-20T03:12:00Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-20",
+              "det": {
+                "upd": "2026-12-20T03:12:00Z",
+                "what": "Copyright: Any unauthorized use or reproduction of The Daily Star content for commercial purposes is strictly prohibited and constitutes copyright infringement liable to legal action. Serie A title hopefuls Roma ended the year with a third consecutive league defeat as Juventus cruised to a 3-0 win at the Stadio Olimpico on Saturday, while AC Milan were held by Como. A Randal Kolo Muani strike and Nick Woltemade penalty gave Juve a comfortable lead at the break before substitute Francisco Conceicao wrapped up a dominant victory. It relieved pressure on coach Luciano Spalletti after Monday's shock defeat to Monza, as Juve moved up to sixth in the standings, six points behind Roma in fourth. \"Tonight we did everything right; we knew we would have to fight, but that alone wouldn't be enough,\" Spalletti told DAZN. \"We managed to achieve the consistency we have been striving for and really wanted. The lads earned themselves a hugely important victory.\" At the San Siro, Christian Pulisic's strike was cancelled out by Nico Paz as Milan and Como played out a 1-1 draw. It left Milan third, two points behind city rivals Inter Milan and seven behind leaders Lazio. Juve made a fast start under the Roman rain and deservedly took the lead in the 17th minute when Kolo Muani, returning from suspension, drove a shot into the bottom corner. The France striker could have had his second when a cross found him with space and time in the box, but he volleyed over the bar as the visitors continued to dominate. The second goal came from the penalty spot just before the break, won by Andrea Cambiaso when he was tripped while rounding Mile Svilar, and converted coolly by Woltemade for his fifth goal in the last six league games. Roma, without suspended head coach Gian Piero Gasperini, responded t"
+              },
+              "detailSource": "Original publisher RSS/article; no independent fact-check performed"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/videos/discovery-two-monstrous-black-holes-raises-question-collision-inevitable-1637781",
+              "en": "Discovery of two monstrous black holes raises question: Is a collision inevitable?",
+              "bn": "",
+              "d_en": "While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "sourceLanguage": "en",
+              "publishedAt": "2026-12-20T02:00:00Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-20",
+              "det": {
+                "upd": "2026-12-20T02:00:00Z",
+                "what": "While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000"
+              },
+              "detailSource": "Original publisher RSS/article; no independent fact-check performed"
             }
           ]
         },
@@ -63720,7 +63766,7 @@
     {
       "date": "2026-12",
       "source": "researched-archive",
-      "updatedAt": "2026-12-20T03:15:29Z",
+      "updatedAt": "2026-12-20T03:19:24Z",
       "title_en": "December 2026 — Monthly Affairs",
       "title_bn": "মাসিক কারেন্ট অ্যাফেয়ার্স — ডিসেম্বর ২০২৬",
       "top": [
@@ -89395,7 +89441,8 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only"
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-20"
             },
             {
               "src": "Prothom Alo",
@@ -89411,7 +89458,8 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only"
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-20"
             },
             {
               "src": "Prothom Alo",
@@ -103805,6 +103853,50 @@
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
               "translationStatus": "source-language-only"
+            },
+            {
+              "src": "The Daily Star",
+              "url": "https://www.thedailystar.net/sports/football/news/juve-increase-roma-misery-como-hold-milan-4365116",
+              "en": "Juve increase Roma misery as Como hold Milan",
+              "bn": "",
+              "d_en": "Copyright: Any unauthorized use or reproduction of The Daily Star content for commercial purposes is strictly prohibited and constitutes copyright infringement liable to legal action. Serie A title hopefuls Roma ended the year with a third consecutive league defeat as Juventus cruised to a 3-0 win at the Stadio Olimpico on Saturday, while AC Milan were held by Como. A Randal Kolo Muani strike and Nick Woltemade penalty gave Juve a comfortable lead at the break before substitute Francisco Conceicao wrapped up a dominant victory. It relieved pressure on coach Luciano Spalletti after Monday's shock defeat to Monza, as Juve moved up to sixth in the standings, six points behind Roma in fourth. \"Tonight we did everything right; we knew we would have to fight, but that alone wouldn't be enough,\" Spalletti told DAZN. \"We managed to achieve the consistency we have been striving for and really wanted. The lads earned themselves a hugely important victory.\" At the San Siro, Christian Pulisic's strike was cancelled out by Nico Paz as Milan and Como played out a 1-1 draw. It left Milan third, two points behind city rivals Inter Milan and seven behind leaders Lazio. Juve made a fast start under the Roman rain and deservedly took the lead in the 17th minute when Kolo Muani, returning from suspension, drove a shot into the bottom corner. The France striker could have had his second when a cross found him with space and time in the box, but he volleyed over the bar as the visitors continued to dominate. The second goal came from the penalty spot just before the break, won by Andrea Cambiaso when he was tripped while rounding Mile Svilar, and converted coolly by Woltemade for his fifth goal in the last six league games. Roma, without suspended head coach Gian Piero Gasperini, responded to a torrid first-half showing with more tempo and intensity after the break, but Paulo Dybala could not beat Guglielmo Vicario when one-on-one with the Juve goalkeeper.",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "sourceLanguage": "en",
+              "publishedAt": "2026-12-20T03:12:00Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-20",
+              "det": {
+                "upd": "2026-12-20T03:12:00Z",
+                "what": "Copyright: Any unauthorized use or reproduction of The Daily Star content for commercial purposes is strictly prohibited and constitutes copyright infringement liable to legal action. Serie A title hopefuls Roma ended the year with a third consecutive league defeat as Juventus cruised to a 3-0 win at the Stadio Olimpico on Saturday, while AC Milan were held by Como. A Randal Kolo Muani strike and Nick Woltemade penalty gave Juve a comfortable lead at the break before substitute Francisco Conceicao wrapped up a dominant victory. It relieved pressure on coach Luciano Spalletti after Monday's shock defeat to Monza, as Juve moved up to sixth in the standings, six points behind Roma in fourth. \"Tonight we did everything right; we knew we would have to fight, but that alone wouldn't be enough,\" Spalletti told DAZN. \"We managed to achieve the consistency we have been striving for and really wanted. The lads earned themselves a hugely important victory.\" At the San Siro, Christian Pulisic's strike was cancelled out by Nico Paz as Milan and Como played out a 1-1 draw. It left Milan third, two points behind city rivals Inter Milan and seven behind leaders Lazio. Juve made a fast start under the Roman rain and deservedly took the lead in the 17th minute when Kolo Muani, returning from suspension, drove a shot into the bottom corner. The France striker could have had his second when a cross found him with space and time in the box, but he volleyed over the bar as the visitors continued to dominate. The second goal came from the penalty spot just before the break, won by Andrea Cambiaso when he was tripped while rounding Mile Svilar, and converted coolly by Woltemade for his fifth goal in the last six league games. Roma, without suspended head coach Gian Piero Gasperini, responded t"
+              },
+              "detailSource": "Original publisher RSS/article; no independent fact-check performed"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/videos/discovery-two-monstrous-black-holes-raises-question-collision-inevitable-1637781",
+              "en": "Discovery of two monstrous black holes raises question: Is a collision inevitable?",
+              "bn": "",
+              "d_en": "While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "sourceLanguage": "en",
+              "publishedAt": "2026-12-20T02:00:00Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-20",
+              "det": {
+                "upd": "2026-12-20T02:00:00Z",
+                "what": "While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000"
+              },
+              "detailSource": "Original publisher RSS/article; no independent fact-check performed"
             }
           ]
         },
@@ -118831,7 +118923,7 @@
     {
       "date": "2026",
       "source": "researched-archive",
-      "updatedAt": "2026-12-20T03:15:29Z",
+      "updatedAt": "2026-12-20T03:19:24Z",
       "title_en": "Yearly Current Affairs — 2026",
       "title_bn": "বার্ষিক কারেন্ট অ্যাফেয়ার্স — ২০২৬",
       "top": [
@@ -144988,7 +145080,8 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only"
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-20"
             },
             {
               "src": "Prothom Alo",
@@ -145004,7 +145097,8 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only"
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-20"
             },
             {
               "src": "Prothom Alo",
@@ -160070,6 +160164,50 @@
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
               "translationStatus": "source-language-only"
+            },
+            {
+              "src": "The Daily Star",
+              "url": "https://www.thedailystar.net/sports/football/news/juve-increase-roma-misery-como-hold-milan-4365116",
+              "en": "Juve increase Roma misery as Como hold Milan",
+              "bn": "",
+              "d_en": "Copyright: Any unauthorized use or reproduction of The Daily Star content for commercial purposes is strictly prohibited and constitutes copyright infringement liable to legal action. Serie A title hopefuls Roma ended the year with a third consecutive league defeat as Juventus cruised to a 3-0 win at the Stadio Olimpico on Saturday, while AC Milan were held by Como. A Randal Kolo Muani strike and Nick Woltemade penalty gave Juve a comfortable lead at the break before substitute Francisco Conceicao wrapped up a dominant victory. It relieved pressure on coach Luciano Spalletti after Monday's shock defeat to Monza, as Juve moved up to sixth in the standings, six points behind Roma in fourth. \"Tonight we did everything right; we knew we would have to fight, but that alone wouldn't be enough,\" Spalletti told DAZN. \"We managed to achieve the consistency we have been striving for and really wanted. The lads earned themselves a hugely important victory.\" At the San Siro, Christian Pulisic's strike was cancelled out by Nico Paz as Milan and Como played out a 1-1 draw. It left Milan third, two points behind city rivals Inter Milan and seven behind leaders Lazio. Juve made a fast start under the Roman rain and deservedly took the lead in the 17th minute when Kolo Muani, returning from suspension, drove a shot into the bottom corner. The France striker could have had his second when a cross found him with space and time in the box, but he volleyed over the bar as the visitors continued to dominate. The second goal came from the penalty spot just before the break, won by Andrea Cambiaso when he was tripped while rounding Mile Svilar, and converted coolly by Woltemade for his fifth goal in the last six league games. Roma, without suspended head coach Gian Piero Gasperini, responded to a torrid first-half showing with more tempo and intensity after the break, but Paulo Dybala could not beat Guglielmo Vicario when one-on-one with the Juve goalkeeper.",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "sourceLanguage": "en",
+              "publishedAt": "2026-12-20T03:12:00Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-20",
+              "det": {
+                "upd": "2026-12-20T03:12:00Z",
+                "what": "Copyright: Any unauthorized use or reproduction of The Daily Star content for commercial purposes is strictly prohibited and constitutes copyright infringement liable to legal action. Serie A title hopefuls Roma ended the year with a third consecutive league defeat as Juventus cruised to a 3-0 win at the Stadio Olimpico on Saturday, while AC Milan were held by Como. A Randal Kolo Muani strike and Nick Woltemade penalty gave Juve a comfortable lead at the break before substitute Francisco Conceicao wrapped up a dominant victory. It relieved pressure on coach Luciano Spalletti after Monday's shock defeat to Monza, as Juve moved up to sixth in the standings, six points behind Roma in fourth. \"Tonight we did everything right; we knew we would have to fight, but that alone wouldn't be enough,\" Spalletti told DAZN. \"We managed to achieve the consistency we have been striving for and really wanted. The lads earned themselves a hugely important victory.\" At the San Siro, Christian Pulisic's strike was cancelled out by Nico Paz as Milan and Como played out a 1-1 draw. It left Milan third, two points behind city rivals Inter Milan and seven behind leaders Lazio. Juve made a fast start under the Roman rain and deservedly took the lead in the 17th minute when Kolo Muani, returning from suspension, drove a shot into the bottom corner. The France striker could have had his second when a cross found him with space and time in the box, but he volleyed over the bar as the visitors continued to dominate. The second goal came from the penalty spot just before the break, won by Andrea Cambiaso when he was tripped while rounding Mile Svilar, and converted coolly by Woltemade for his fifth goal in the last six league games. Roma, without suspended head coach Gian Piero Gasperini, responded t"
+              },
+              "detailSource": "Original publisher RSS/article; no independent fact-check performed"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/videos/discovery-two-monstrous-black-holes-raises-question-collision-inevitable-1637781",
+              "en": "Discovery of two monstrous black holes raises question: Is a collision inevitable?",
+              "bn": "",
+              "d_en": "While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "sourceLanguage": "en",
+              "publishedAt": "2026-12-20T02:00:00Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-20",
+              "det": {
+                "upd": "2026-12-20T02:00:00Z",
+                "what": "While most comments will be posted if they are on-topic and not abusive, moderation decisions are subjective. Published comments are readers’ own views and The Business Standard does not endorse any of the readers’ comments. Main Office -4/A, Eskaton Garden, Dhaka- 1000"
+              },
+              "detailSource": "Original publisher RSS/article; no independent fact-check performed"
             }
           ]
         },
@@ -175137,7 +175275,7 @@
   "digest": [
     {
       "date": "2026-12-20",
-      "updatedAt": "2026-12-20T03:15:29Z",
+      "updatedAt": "2026-12-20T03:19:24Z",
       "topics": [
         {
           "cat": "bd",
@@ -177815,6 +177953,32 @@
           "url": "https://www.jagonews24.com/international/news/1191904",
           "date": "2026-12-20",
           "publishedAt": "2026-12-20T03:11:23Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "intl",
+          "title_en": "Juve increase Roma misery as Como hold Milan",
+          "title_bn": "",
+          "sourceLanguage": "en",
+          "translationStatus": "source-language-only",
+          "sum_bn": "",
+          "src": "The Daily Star",
+          "url": "https://www.thedailystar.net/sports/football/news/juve-increase-roma-misery-como-hold-milan-4365116",
+          "date": "2026-12-20",
+          "publishedAt": "2026-12-20T03:12:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "intl",
+          "title_en": "Discovery of two monstrous black holes raises question: Is a collision inevitable?",
+          "title_bn": "",
+          "sourceLanguage": "en",
+          "translationStatus": "source-language-only",
+          "sum_bn": "",
+          "src": "The Business Standard",
+          "url": "https://www.tbsnews.net/videos/discovery-two-monstrous-black-holes-raises-question-collision-inevitable-1637781",
+          "date": "2026-12-20",
+          "publishedAt": "2026-12-20T02:00:00Z",
           "feed": "rss"
         }
       ],
@@ -227255,7 +227419,7 @@
     ]
   },
   "collectorStatus": {
-    "checkedAt": "2026-12-20T03:16:22Z",
+    "checkedAt": "2026-12-20T03:20:08Z",
     "intervalMinutes": 15,
     "status": "warning",
     "feeds": [
@@ -227282,26 +227446,26 @@
         "source": "The Business Standard",
         "status": "ok",
         "items": 20,
-        "seconds": 0.1
+        "seconds": 0.0
       },
       {
         "source": "The Daily Star",
         "status": "ok",
         "items": 10,
-        "seconds": 0.1
+        "seconds": 0.0
       },
       {
         "source": "Jugantor",
         "status": "error",
         "items": 0,
-        "seconds": 6.2,
+        "seconds": 6.1,
         "message": "Request failed after 3 attempts: HTTP Error 403: Forbidden"
       },
       {
         "source": "Jago News 24",
         "status": "ok",
         "items": 80,
-        "seconds": 0.4
+        "seconds": 0.5
       },
       {
         "source": "BBC News বাংলা",
@@ -227319,7 +227483,7 @@
         "source": "UN News",
         "status": "ok",
         "items": 11,
-        "seconds": 0.1
+        "seconds": 0.0
       }
     ],
     "feedSuccess": 8,
@@ -227329,7 +227493,7 @@
       "status": "ok",
       "activeJobs": 41,
       "circularLinks": 28,
-      "checkedAt": "2026-12-20T03:16:22Z"
+      "checkedAt": "2026-12-20T03:20:08Z"
     },
     "privateJobs": {
       "status": "error",
@@ -227341,7 +227505,7 @@
     "privateJobsChanged": false,
     "newRssStories": 2,
     "existingStoriesEnriched": 0,
-    "legacyPlaceholdersRemoved": 1018,
+    "legacyPlaceholdersRemoved": 1014,
     "titleBackfillAttempts": 2,
     "archiveHeadlinesAdded": 0,
     "jobsChanged": false,
