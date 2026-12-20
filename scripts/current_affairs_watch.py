@@ -22,7 +22,7 @@ NOW = dt.datetime.now(dt.timezone.utc)
 CUTOFF = NOW - dt.timedelta(days=3)
 RETAIN_AFTER = NOW - dt.timedelta(days=7)
 MAX_ITEMS = 60
-TRANSLATE_LIMIT = 2
+TRANSLATE_LIMIT = 8
 
 sys.path.insert(0, str(ROOT / "scripts"))
 import live_collector as collector
@@ -45,6 +45,7 @@ def category_for(source: str, language: str, title: str, summary: str) -> str:
     )
     international_markers = (
         "iran", "ইরান", "united states", "যুক্তরাষ্ট্র", "মার্কিন",
+        "trump", "donald trump", "white house", "washington", "us president", "u.s. president", "election fraud",
         "india", "ভারত", "pakistan", "পাকিস্তান", "china", "চীন",
         "russia", "রাশিয়া", "ukraine", "ইউক্রেন", "israel", "ইসরায়েল",
         "palestine", "ফিলিস্তিন", "myanmar", "মিয়ানমার", "nepal", "নেপাল",
