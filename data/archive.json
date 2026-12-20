@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T16:49:42Z",
+  "updatedAt": "2026-12-20T21:05:15Z",
   "language": "bn",
   "description": "২০২৪ থেকে ১৪ ডিসেম্বর ২০২৬ পর্যন্ত বাছাই করা, উৎস-সংযুক্ত গুরুত্বপূর্ণ পরিবর্তন। এটি প্রাথমিক সংস্করণ; আরও যাচাই করা ঘটনা ধাপে ধাপে যোগ হবে।",
   "categories": [
@@ -139,6 +139,16 @@
           "verified": false,
           "recordType": "publisher-headline",
           "language": "en"
+        },
+        {
+          "date": "2026-12-20",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "থানচির চার ও বিলাইছড়ির এক ইউনিয়নে নির্বাচন স্থগিত",
+          "source": "Prothom Alo",
+          "url": "https://www.prothomalo.com/bangladesh/district/9f79v97gp8",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
         },
         {
           "date": "2026-12-19",
@@ -1165,10 +1175,10 @@
     }
   ],
   "lastAutomaticCheck": {
-    "checkedAt": "2026-12-20T16:49:42Z",
+    "checkedAt": "2026-12-20T21:05:15Z",
     "feedsOk": 8,
     "feedsTotal": 10,
-    "newHeadlines": 2,
+    "newHeadlines": 1,
     "feeds": [
       {
         "source": "Bangla News 24",
@@ -1178,7 +1188,7 @@
       {
         "source": "Prothom Alo",
         "status": "ok",
-        "newItems": 0
+        "newItems": 1
       },
       {
         "source": "bdnews24",
@@ -1188,7 +1198,7 @@
       {
         "source": "The Business Standard",
         "status": "ok",
-        "newItems": 2
+        "newItems": 0
       },
       {
         "source": "The Daily Star",
