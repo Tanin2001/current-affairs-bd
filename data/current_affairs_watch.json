@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-20T19:21:40+06:00",
+  "checkedAt": "2026-12-20T19:24:55+06:00",
   "status": "warning",
   "feedSuccess": 8,
   "feedTotal": 10,
-  "newItems": 8,
+  "newItems": 4,
   "translatedTitles": 2,
   "feeds": [
     {
@@ -66,7 +66,7 @@
       "category": "bd",
       "date": "2026-12-20",
       "title": "'Big fishes' in fixing probe are not from football fraternity, Tabith says",
-      "title_bn": "",
+      "title_bn": "ফিক্সিং তদন্তে 'বড় মাছ' ফুটবল ভ্রাতৃত্বের নয়, তাবিথ বলেছেন",
       "summary": "Bangladesh Football Federation (BFF) president Tabith Awal has sought government assistance to track down the masterminds behind match-fixing, saying the people he considers the ‘big fish’ are outside the jurisdiction of the football governing body.",
       "source": "The Daily Star",
       "url": "https://www.thedailystar.net/sports/football/news/big-fishes-fixing-probe-are-not-football-fraternity-tabith-says-4365306",
@@ -118,7 +118,7 @@
       "category": "bd",
       "date": "2026-12-20",
       "title": "Govt to tap global markets for high-value jute products: Commerce minister",
-      "title_bn": "",
+      "title_bn": "সরকার উচ্চমূল্যের পাটপণ্যের জন্য বিশ্ববাজারে প্রবেশ করবে: বাণিজ্যমন্ত্রী",
       "summary": "The government plans to boost production, improve seed supply and promote diversified jute goods to increase export earnings and reduce reliance on conventional products.",
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/bangladesh/govt-tap-global-markets-high-value-jute-products-commerce-minister-1638251",

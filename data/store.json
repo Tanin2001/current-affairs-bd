@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T13:22:50Z",
+  "updatedAt": "2026-12-20T13:26:04Z",
   "note": "Historical archives use up to 30 linked newspaper clippings per month from the Bangladesh Parliament Library e-Clipping service for 2025 and 2026; these are selected linked headlines, not full-text newspaper reproductions. Curated exam-focused Current Affairs are maintained separately in data/current_affairs.json, with Bangladesh and International categories and related MCQs in Quiz Center. The live RSS/Teletalk collector runs on an approximate 15-minute GitHub Actions schedule.",
   "editions": [
     {
       "date": "2026-12-20",
       "source": "live-feed",
-      "updatedAt": "2026-12-20T13:22:00Z",
+      "updatedAt": "2026-12-20T13:25:14Z",
       "title_en": "Daily Current Affairs — 2026-12-20",
       "title_bn": "দৈনিক কারেন্ট অ্যাফেয়ার্স — 2026-12-20",
       "top": [
@@ -753,7 +753,7 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "title-translated",
+              "translationStatus": "source-language-only",
               "translationAttemptedAt": "2026-12-20",
               "translationEngine": "public-google-translate-endpoint"
             },
@@ -771,14 +771,14 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "title-translated",
+              "translationStatus": "source-language-only",
               "translationAttemptedAt": "2026-12-20",
               "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Prothom Alo",
               "url": "https://www.prothomalo.com/bangladesh/q5oaa8t32c",
-              "en": "",
+              "en": "Liberation War Victory Book Fair ended with reading of letters from 1971",
               "bn": "একাত্তরের চিঠি পাঠসহ নানা আয়োজনে শেষ হলো মুক্তিযুদ্ধ বিজয় বইমেলা",
               "d_en": "",
               "d_bn": "একাত্তরের চিঠি পাঠসহ নানা আয়োজনে শেষ হলো মুক্তিযুদ্ধ বিজয় বইমেলা",
@@ -789,12 +789,14 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only"
+              "translationStatus": "title-translated",
+              "translationAttemptedAt": "2026-12-20",
+              "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Prothom Alo",
               "url": "https://www.prothomalo.com/bangladesh/district/anbh9tusv0",
-              "en": "",
+              "en": "In Gopalganj and Madaripur, the death toll has increased to 7",
               "bn": "গোপালগঞ্জ ও মাদারীপুরে সংঘর্ষে নিহতের সংখ্যা বেড়ে ৭",
               "d_en": "",
               "d_bn": "গোপালগঞ্জ ও মাদারীপুরে সংঘর্ষে নিহতের সংখ্যা বেড়ে ৭",
@@ -805,7 +807,9 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only"
+              "translationStatus": "title-translated",
+              "translationAttemptedAt": "2026-12-20",
+              "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Jago News 24",
@@ -6776,6 +6780,28 @@
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
               "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1192139",
+              "en": "Order to remove illegal poster-banner from DMTCL premises",
+              "bn": "ডিএমটিসিএলের স্থাপনায় অবৈধ পোস্টার-ব্যানার সরানোর নির্দেশ",
+              "d_en": "Illegally installed in all facilities under the jurisdiction of Dhaka Mass Transit Company Limited (DMTCL) including viaducts, piers, stations of Metrorail.",
+              "d_bn": "মেট্রোরেলের ভায়াডাক্ট, পিয়ার, স্টেশনসহ ঢাকা ম্যাস ট্রানজিট কোম্পানি লিমিটেডের (ডিএমটিসিএল) আওতাধীন সব স্থাপনায় অবৈধভাবে সাঁটানো..",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T13:24:01Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "translated",
+              "translationAttemptedAt": "2026-12-20",
+              "det": {
+                "upd": "2026-12-20T13:24:01Z",
+                "what": "মেট্রোরেলের ভায়াডাক্ট, পিয়ার, স্টেশনসহ ঢাকা ম্যাস ট্রানজিট কোম্পানি লিমিটেডের (ডিএমটিসিএল) আওতাধীন সব স্থাপনায় অবৈধভাবে সাঁটানো.."
+              },
+              "detailSource": "Original publisher RSS/article; no independent fact-check performed"
             }
           ]
         },
@@ -8816,6 +8842,28 @@
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
               "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/jago-jobs/news/1192138",
+              "en": "Southeast Bank recruitment circular, no age limit",
+              "bn": "সাউথইস্ট ব্যাংকের নিয়োগ বিজ্ঞপ্তি, থাকছে না বয়সসীমা",
+              "d_en": "Southeast Bank Plc has released a recruitment notification for the post of 'Legal Officer'. The application has already started and will continue till December 28. Interested candidates are scheduled...",
+              "d_bn": "সাউথইস্ট ব্যাংক পিএলসি ‘লিগ্যাল অফিসার’ পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ করেছে। এরই মধ্যে আবেদন শুরু হয়েছে, চলবে ২৮ ডিসেম্বর পর্যন্ত। আগ্রহী প্রার্থীরা নির্ধারিত...",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T13:23:29Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "translated",
+              "translationAttemptedAt": "2026-12-20",
+              "det": {
+                "upd": "2026-12-20T13:23:29Z",
+                "what": "সাউথইস্ট ব্যাংক পিএলসি ‘লিগ্যাল অফিসার’ পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ করেছে। এরই মধ্যে আবেদন শুরু হয়েছে, চলবে ২৮ ডিসেম্বর পর্যন্ত। আগ্রহী প্রার্থীরা নির্ধারিত..."
+              },
+              "detailSource": "Original publisher RSS/article; no independent fact-check performed"
             }
           ]
         },
@@ -70340,7 +70388,7 @@
     {
       "date": "2026-12",
       "source": "researched-archive",
-      "updatedAt": "2026-12-20T13:22:00Z",
+      "updatedAt": "2026-12-20T13:25:14Z",
       "title_en": "December 2026 — Monthly Affairs",
       "title_bn": "মাসিক কারেন্ট অ্যাফেয়ার্স — ডিসেম্বর ২০২৬",
       "top": [
@@ -96501,7 +96549,7 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "title-translated",
+              "translationStatus": "source-language-only",
               "translationAttemptedAt": "2026-12-20",
               "translationEngine": "public-google-translate-endpoint"
             },
@@ -96519,14 +96567,14 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "title-translated",
+              "translationStatus": "source-language-only",
               "translationAttemptedAt": "2026-12-20",
               "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Prothom Alo",
               "url": "https://www.prothomalo.com/bangladesh/q5oaa8t32c",
-              "en": "",
+              "en": "Liberation War Victory Book Fair ended with reading of letters from 1971",
               "bn": "একাত্তরের চিঠি পাঠসহ নানা আয়োজনে শেষ হলো মুক্তিযুদ্ধ বিজয় বইমেলা",
               "d_en": "",
               "d_bn": "একাত্তরের চিঠি পাঠসহ নানা আয়োজনে শেষ হলো মুক্তিযুদ্ধ বিজয় বইমেলা",
@@ -96537,12 +96585,14 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only"
+              "translationStatus": "title-translated",
+              "translationAttemptedAt": "2026-12-20",
+              "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Prothom Alo",
               "url": "https://www.prothomalo.com/bangladesh/district/anbh9tusv0",
-              "en": "",
+              "en": "In Gopalganj and Madaripur, the death toll has increased to 7",
               "bn": "গোপালগঞ্জ ও মাদারীপুরে সংঘর্ষে নিহতের সংখ্যা বেড়ে ৭",
               "d_en": "",
               "d_bn": "গোপালগঞ্জ ও মাদারীপুরে সংঘর্ষে নিহতের সংখ্যা বেড়ে ৭",
@@ -96553,7 +96603,9 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only"
+              "translationStatus": "title-translated",
+              "translationAttemptedAt": "2026-12-20",
+              "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Jago News 24",
@@ -102300,6 +102352,28 @@
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
               "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1192139",
+              "en": "Order to remove illegal poster-banner from DMTCL premises",
+              "bn": "ডিএমটিসিএলের স্থাপনায় অবৈধ পোস্টার-ব্যানার সরানোর নির্দেশ",
+              "d_en": "Illegally installed in all facilities under the jurisdiction of Dhaka Mass Transit Company Limited (DMTCL) including viaducts, piers, stations of Metrorail.",
+              "d_bn": "মেট্রোরেলের ভায়াডাক্ট, পিয়ার, স্টেশনসহ ঢাকা ম্যাস ট্রানজিট কোম্পানি লিমিটেডের (ডিএমটিসিএল) আওতাধীন সব স্থাপনায় অবৈধভাবে সাঁটানো..",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T13:24:01Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "translated",
+              "translationAttemptedAt": "2026-12-20",
+              "det": {
+                "upd": "2026-12-20T13:24:01Z",
+                "what": "মেট্রোরেলের ভায়াডাক্ট, পিয়ার, স্টেশনসহ ঢাকা ম্যাস ট্রানজিট কোম্পানি লিমিটেডের (ডিএমটিসিএল) আওতাধীন সব স্থাপনায় অবৈধভাবে সাঁটানো.."
+              },
+              "detailSource": "Original publisher RSS/article; no independent fact-check performed"
             }
           ]
         },
@@ -108010,6 +108084,28 @@
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
               "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/jago-jobs/news/1192138",
+              "en": "Southeast Bank recruitment circular, no age limit",
+              "bn": "সাউথইস্ট ব্যাংকের নিয়োগ বিজ্ঞপ্তি, থাকছে না বয়সসীমা",
+              "d_en": "Southeast Bank Plc has released a recruitment notification for the post of 'Legal Officer'. The application has already started and will continue till December 28. Interested candidates are scheduled...",
+              "d_bn": "সাউথইস্ট ব্যাংক পিএলসি ‘লিগ্যাল অফিসার’ পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ করেছে। এরই মধ্যে আবেদন শুরু হয়েছে, চলবে ২৮ ডিসেম্বর পর্যন্ত। আগ্রহী প্রার্থীরা নির্ধারিত...",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T13:23:29Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "translated",
+              "translationAttemptedAt": "2026-12-20",
+              "det": {
+                "upd": "2026-12-20T13:23:29Z",
+                "what": "সাউথইস্ট ব্যাংক পিএলসি ‘লিগ্যাল অফিসার’ পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ করেছে। এরই মধ্যে আবেদন শুরু হয়েছে, চলবে ২৮ ডিসেম্বর পর্যন্ত। আগ্রহী প্রার্থীরা নির্ধারিত..."
+              },
+              "detailSource": "Original publisher RSS/article; no independent fact-check performed"
             }
           ]
         },
@@ -132052,7 +132148,7 @@
     {
       "date": "2026",
       "source": "researched-archive",
-      "updatedAt": "2026-12-20T13:22:00Z",
+      "updatedAt": "2026-12-20T13:25:14Z",
       "title_en": "Yearly Current Affairs — 2026",
       "title_bn": "বার্ষিক কারেন্ট অ্যাফেয়ার্স — ২০২৬",
       "top": [
@@ -158695,7 +158791,7 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "title-translated",
+              "translationStatus": "source-language-only",
               "translationAttemptedAt": "2026-12-20",
               "translationEngine": "public-google-translate-endpoint"
             },
@@ -158713,14 +158809,14 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "title-translated",
+              "translationStatus": "source-language-only",
               "translationAttemptedAt": "2026-12-20",
               "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Prothom Alo",
               "url": "https://www.prothomalo.com/bangladesh/q5oaa8t32c",
-              "en": "",
+              "en": "Liberation War Victory Book Fair ended with reading of letters from 1971",
               "bn": "একাত্তরের চিঠি পাঠসহ নানা আয়োজনে শেষ হলো মুক্তিযুদ্ধ বিজয় বইমেলা",
               "d_en": "",
               "d_bn": "একাত্তরের চিঠি পাঠসহ নানা আয়োজনে শেষ হলো মুক্তিযুদ্ধ বিজয় বইমেলা",
@@ -158731,12 +158827,14 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only"
+              "translationStatus": "title-translated",
+              "translationAttemptedAt": "2026-12-20",
+              "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Prothom Alo",
               "url": "https://www.prothomalo.com/bangladesh/district/anbh9tusv0",
-              "en": "",
+              "en": "In Gopalganj and Madaripur, the death toll has increased to 7",
               "bn": "গোপালগঞ্জ ও মাদারীপুরে সংঘর্ষে নিহতের সংখ্যা বেড়ে ৭",
               "d_en": "",
               "d_bn": "গোপালগঞ্জ ও মাদারীপুরে সংঘর্ষে নিহতের সংখ্যা বেড়ে ৭",
@@ -158747,7 +158845,9 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only"
+              "translationStatus": "title-translated",
+              "translationAttemptedAt": "2026-12-20",
+              "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Jago News 24",
@@ -164494,6 +164594,28 @@
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
               "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1192139",
+              "en": "Order to remove illegal poster-banner from DMTCL premises",
+              "bn": "ডিএমটিসিএলের স্থাপনায় অবৈধ পোস্টার-ব্যানার সরানোর নির্দেশ",
+              "d_en": "Illegally installed in all facilities under the jurisdiction of Dhaka Mass Transit Company Limited (DMTCL) including viaducts, piers, stations of Metrorail.",
+              "d_bn": "মেট্রোরেলের ভায়াডাক্ট, পিয়ার, স্টেশনসহ ঢাকা ম্যাস ট্রানজিট কোম্পানি লিমিটেডের (ডিএমটিসিএল) আওতাধীন সব স্থাপনায় অবৈধভাবে সাঁটানো..",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T13:24:01Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "translated",
+              "translationAttemptedAt": "2026-12-20",
+              "det": {
+                "upd": "2026-12-20T13:24:01Z",
+                "what": "মেট্রোরেলের ভায়াডাক্ট, পিয়ার, স্টেশনসহ ঢাকা ম্যাস ট্রানজিট কোম্পানি লিমিটেডের (ডিএমটিসিএল) আওতাধীন সব স্থাপনায় অবৈধভাবে সাঁটানো.."
+              },
+              "detailSource": "Original publisher RSS/article; no independent fact-check performed"
             }
           ]
         },
@@ -170246,6 +170368,28 @@
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
               "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/jago-jobs/news/1192138",
+              "en": "Southeast Bank recruitment circular, no age limit",
+              "bn": "সাউথইস্ট ব্যাংকের নিয়োগ বিজ্ঞপ্তি, থাকছে না বয়সসীমা",
+              "d_en": "Southeast Bank Plc has released a recruitment notification for the post of 'Legal Officer'. The application has already started and will continue till December 28. Interested candidates are scheduled...",
+              "d_bn": "সাউথইস্ট ব্যাংক পিএলসি ‘লিগ্যাল অফিসার’ পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ করেছে। এরই মধ্যে আবেদন শুরু হয়েছে, চলবে ২৮ ডিসেম্বর পর্যন্ত। আগ্রহী প্রার্থীরা নির্ধারিত...",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T13:23:29Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "translated",
+              "translationAttemptedAt": "2026-12-20",
+              "det": {
+                "upd": "2026-12-20T13:23:29Z",
+                "what": "সাউথইস্ট ব্যাংক পিএলসি ‘লিগ্যাল অফিসার’ পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ করেছে। এরই মধ্যে আবেদন শুরু হয়েছে, চলবে ২৮ ডিসেম্বর পর্যন্ত। আগ্রহী প্রার্থীরা নির্ধারিত..."
+              },
+              "detailSource": "Original publisher RSS/article; no independent fact-check performed"
             }
           ]
         },
@@ -194959,7 +195103,7 @@
   "digest": [
     {
       "date": "2026-12-20",
-      "updatedAt": "2026-12-20T13:22:00Z",
+      "updatedAt": "2026-12-20T13:25:14Z",
       "topics": [
         {
           "cat": "bd",
@@ -195486,7 +195630,7 @@
           "title_en": "Prime Minister Tariq Rahman went to Evercare to see the sick Hefazat Amir",
           "title_bn": "অসুস্থ হেফাজত আমিরকে দেখতে এভারকেয়ারে গেলেন প্রধানমন্ত্রী তারেক রহমান",
           "sourceLanguage": "bn",
-          "translationStatus": "title-translated",
+          "translationStatus": "source-language-only",
           "sum_bn": "অসুস্থ হেফাজত আমিরকে দেখতে এভারকেয়ারে গেলেন প্রধানমন্ত্রী তারেক রহমান",
           "src": "Prothom Alo",
           "url": "https://www.prothomalo.com/bangladesh/ioplfmmm72",
@@ -195499,7 +195643,7 @@
           "title_en": "No long distance bus is running from Bagerhat via Gopalganj",
           "title_bn": "বাগেরহাট থেকে গোপালগঞ্জ হয়ে চলছে না দূরপাল্লার বাস",
           "sourceLanguage": "bn",
-          "translationStatus": "title-translated",
+          "translationStatus": "source-language-only",
           "sum_bn": "বাগেরহাট থেকে ঢাকা, চট্টগ্রামসহ দূরপাল্লার বেশির ভাগ পরিবহন চলে গোপালগঞ্জ হয়ে পদ্মা সেতু দিয়ে।",
           "src": "Prothom Alo",
           "url": "https://www.prothomalo.com/bangladesh/district/uz66c3fze0",
@@ -195509,10 +195653,10 @@
         },
         {
           "cat": "bd",
-          "title_en": "",
+          "title_en": "Liberation War Victory Book Fair ended with reading of letters from 1971",
           "title_bn": "একাত্তরের চিঠি পাঠসহ নানা আয়োজনে শেষ হলো মুক্তিযুদ্ধ বিজয় বইমেলা",
           "sourceLanguage": "bn",
-          "translationStatus": "source-language-only",
+          "translationStatus": "title-translated",
           "sum_bn": "একাত্তরের চিঠি পাঠসহ নানা আয়োজনে শেষ হলো মুক্তিযুদ্ধ বিজয় বইমেলা",
           "src": "Prothom Alo",
           "url": "https://www.prothomalo.com/bangladesh/q5oaa8t32c",
@@ -195522,10 +195666,10 @@
         },
         {
           "cat": "bd",
-          "title_en": "",
+          "title_en": "In Gopalganj and Madaripur, the death toll has increased to 7",
           "title_bn": "গোপালগঞ্জ ও মাদারীপুরে সংঘর্ষে নিহতের সংখ্যা বেড়ে ৭",
           "sourceLanguage": "bn",
-          "translationStatus": "source-language-only",
+          "translationStatus": "title-translated",
           "sum_bn": "গোপালগঞ্জ ও মাদারীপুরে সংঘর্ষে নিহতের সংখ্যা বেড়ে ৭",
           "src": "Prothom Alo",
           "url": "https://www.prothomalo.com/bangladesh/district/anbh9tusv0",
@@ -202850,6 +202994,32 @@
           "url": "https://www.thedailystar.net/sports/football/news/d3-trophy-t20-full-revised-fixtures-venue-and-timings-4365431",
           "date": "2026-12-20",
           "publishedAt": "2026-12-20T13:12:48Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Order to remove illegal poster-banner from DMTCL premises",
+          "title_bn": "ডিএমটিসিএলের স্থাপনায় অবৈধ পোস্টার-ব্যানার সরানোর নির্দেশ",
+          "sourceLanguage": "bn",
+          "translationStatus": "translated",
+          "sum_bn": "মেট্রোরেলের ভায়াডাক্ট, পিয়ার, স্টেশনসহ ঢাকা ম্যাস ট্রানজিট কোম্পানি লিমিটেডের (ডিএমটিসিএল) আওতাধীন সব স্থাপনায় অবৈধভাবে সাঁটানো..",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1192139",
+          "date": "2026-12-20",
+          "publishedAt": "2026-12-20T13:24:01Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "eco",
+          "title_en": "Southeast Bank recruitment circular, no age limit",
+          "title_bn": "সাউথইস্ট ব্যাংকের নিয়োগ বিজ্ঞপ্তি, থাকছে না বয়সসীমা",
+          "sourceLanguage": "bn",
+          "translationStatus": "translated",
+          "sum_bn": "সাউথইস্ট ব্যাংক পিএলসি ‘লিগ্যাল অফিসার’ পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ করেছে। এরই মধ্যে আবেদন শুরু হয়েছে, চলবে ২৮ ডিসেম্বর পর্যন্ত। আগ্রহী প্রার্থীরা নির্ধারিত...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/jago-jobs/news/1192138",
+          "date": "2026-12-20",
+          "publishedAt": "2026-12-20T13:23:29Z",
           "feed": "rss"
         }
       ],
@@ -252447,7 +252617,7 @@
     ]
   },
   "collectorStatus": {
-    "checkedAt": "2026-12-20T13:22:50Z",
+    "checkedAt": "2026-12-20T13:26:04Z",
     "intervalMinutes": 15,
     "status": "warning",
     "feeds": [
@@ -252455,38 +252625,38 @@
         "source": "Bangla News 24",
         "status": "error",
         "items": 0,
-        "seconds": 6.2,
+        "seconds": 6.1,
         "message": "Request failed after 3 attempts: HTTP Error 403: Forbidden"
       },
       {
         "source": "Prothom Alo",
         "status": "ok",
         "items": 80,
-        "seconds": 0.2
+        "seconds": 0.0
       },
       {
         "source": "bdnews24",
         "status": "ok",
         "items": 20,
-        "seconds": 0.2
+        "seconds": 0.1
       },
       {
         "source": "The Business Standard",
         "status": "ok",
         "items": 20,
-        "seconds": 0.1
+        "seconds": 0.0
       },
       {
         "source": "The Daily Star",
         "status": "ok",
         "items": 10,
-        "seconds": 0.1
+        "seconds": 0.0
       },
       {
         "source": "Jugantor",
         "status": "error",
         "items": 0,
-        "seconds": 6.2,
+        "seconds": 6.1,
         "message": "Request failed after 3 attempts: HTTP Error 403: Forbidden"
       },
       {
@@ -252511,7 +252681,7 @@
         "source": "UN News",
         "status": "ok",
         "items": 7,
-        "seconds": 0.2
+        "seconds": 0.0
       }
     ],
     "feedSuccess": 8,
@@ -252521,7 +252691,7 @@
       "status": "ok",
       "activeJobs": 53,
       "circularLinks": 37,
-      "checkedAt": "2026-12-20T13:22:50Z"
+      "checkedAt": "2026-12-20T13:26:04Z"
     },
     "privateJobs": {
       "status": "error",
@@ -252531,9 +252701,9 @@
       "checkedAt": "2026-12-19"
     },
     "privateJobsChanged": false,
-    "newRssStories": 39,
+    "newRssStories": 2,
     "existingStoriesEnriched": 0,
-    "legacyPlaceholdersRemoved": 1356,
+    "legacyPlaceholdersRemoved": 1397,
     "titleBackfillAttempts": 2,
     "archiveHeadlinesAdded": 0,
     "jobsChanged": false,
