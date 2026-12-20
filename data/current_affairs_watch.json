@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-20T21:05:04+06:00",
+  "checkedAt": "2026-12-20T21:07:23+06:00",
   "status": "warning",
   "feedSuccess": 8,
   "feedTotal": 10,
   "newItems": 1,
-  "translatedTitles": 2,
+  "translatedTitles": 6,
   "feeds": [
     {
       "source": "Bangla News 24",
       "status": "error",
       "items": 0,
-      "message": "Request failed after 2 attempts: HTTP Error 403: Forbidden"
+      "message": "Request failed after 2 attempts: HTTP Error 404: Not Found"
     },
     {
       "source": "Prothom Alo",
@@ -102,7 +102,7 @@
     },
     {
       "id": "watch-27e8e00dfe487827",
-      "category": "bd",
+      "category": "intl",
       "date": "2026-12-20",
       "title": "Trump says report on election fraud, foreign interference submitted on time",
       "title_bn": "ট্রাম্প বলেছেন, নির্বাচনী জালিয়াতি, বিদেশি হস্তক্ষেপের প্রতিবেদন যথাসময়ে জমা দেওয়া হয়েছে",
@@ -183,7 +183,7 @@
       "category": "bd",
       "date": "2026-12-20",
       "title": "BNP announces chairman candidates in 15 union parishads in Satkhira",
-      "title_bn": "",
+      "title_bn": "সাতক্ষীরার ১৫টি ইউনিয়ন পরিষদে চেয়ারম্যান প্রার্থী ঘোষণা করেছে বিএনপি",
       "summary": "According to the District Election Office, elections will be held in 13 of the 14 union parishads in Satkhira Sadar upazila.",
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/bangladesh/bnp-announces-chairman-candidates-15-union-parishads-satkhira-1638131",
@@ -206,7 +206,7 @@
     },
     {
       "id": "watch-425d5c0aa63ddef8",
-      "category": "bd",
+      "category": "intl",
       "date": "2026-12-20",
       "title": "Senate confirms Trump&#039;s CFPB choice Johnson and other nominees",
       "title_bn": "সিনেট ট্রাম্পের সিএফপিবি পছন্দ জনসন এবং অন্যান্য মনোনীতদের নিশ্চিত করেছে",
@@ -222,7 +222,7 @@
       "category": "bd",
       "date": "2026-12-20",
       "title": "EC warns of jail, fines, candidacy cancellation for UP poll code violations",
-      "title_bn": "",
+      "title_bn": "ইউপি নির্বাচনের কোড লঙ্ঘনের জন্য ইসি জেল, জরিমানা, প্রার্থিতা বাতিলের সতর্ক করেছে",
       "summary": "He also stressed that ensuring credible elections was a collective responsibility, adding that the government did not want to bear the blame for a flawed electoral process.",
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/bangladesh/ec-warns-jail-fines-candidacy-cancellation-poll-code-violations-1638026",
@@ -807,7 +807,7 @@
       "category": "intl",
       "date": "2026-12-19",
       "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-      "title_bn": "",
+      "title_bn": "ন্যাটো দেশের জলসীমায় তিনটি পণ্যবাহী জাহাজে হামলার জন্য রাশিয়াকে অভিযুক্ত করেছে রোমানিয়া",
       "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
@@ -820,7 +820,7 @@
       "category": "intl",
       "date": "2026-12-18",
       "title": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
-      "title_bn": "",
+      "title_bn": "গাজায় ঝড়ের আঘাতে প্রচণ্ড ঠান্ডায় নবজাতকের মৃত্যু হয়েছে",
       "summary": "The UN aid coordination office (OCHA) on Friday reported the death of an 11-day-old baby, who passed away from exposure to extreme cold in Gaza on 10 December – the second such child death so far this winter.",
       "source": "UN News",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169035",
@@ -833,7 +833,7 @@
       "category": "intl",
       "date": "2026-12-18",
       "title": "Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave",
-      "title_bn": "",
+      "title_bn": "জাতিসংঘ শান্তিরক্ষীরা চলে যাওয়ার প্রস্তুতি নেওয়ায় লেবানন 'শূন্যতা আমাদের এড়াতে হবে' সতর্ক করেছে",
       "summary": "UN&nbsp;peacekeepers will be allowed to keep clearing explosives and supporting the Lebanese Navy as they leave southern Lebanon over the coming year, after the&nbsp;Security Council voted on Friday to shape the final phase of a mission that began in 1978.",
       "source": "UN News",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169034",

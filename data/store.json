@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T15:06:05Z",
+  "updatedAt": "2026-12-20T15:08:17Z",
   "note": "Historical archives use up to 30 linked newspaper clippings per month from the Bangladesh Parliament Library e-Clipping service for 2025 and 2026; these are selected linked headlines, not full-text newspaper reproductions. Curated exam-focused Current Affairs are maintained separately in data/current_affairs.json, with Bangladesh and International categories and related MCQs in Quiz Center. The live RSS/Teletalk collector runs on an approximate 15-minute GitHub Actions schedule.",
   "editions": [
     {
       "date": "2026-12-20",
       "source": "live-feed",
-      "updatedAt": "2026-12-20T15:05:31Z",
+      "updatedAt": "2026-12-20T15:07:50Z",
       "title_en": "Daily Current Affairs — 2026-12-20",
       "title_bn": "দৈনিক কারেন্ট অ্যাফেয়ার্স — 2026-12-20",
       "top": [
@@ -933,7 +933,7 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "title-translated",
+              "translationStatus": "source-language-only",
               "translationAttemptedAt": "2026-12-20",
               "translationEngine": "public-google-translate-endpoint"
             },
@@ -951,14 +951,14 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "title-translated",
+              "translationStatus": "source-language-only",
               "translationAttemptedAt": "2026-12-20",
               "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Jago News 24",
               "url": "https://www.jagonews24.com/entertainment/news/1191852",
-              "en": "",
+              "en": "Naushaba will be seen in the story of women becoming self-reliant",
               "bn": "নারীর স্বাবলম্বী হওয়ার গল্পে দেখা যাবে নওশাবাকে",
               "d_en": "",
               "d_bn": "নারীর স্বাবলম্বী হওয়ার গল্পে দেখা যাবে নওশাবাকে",
@@ -969,12 +969,14 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only"
+              "translationStatus": "title-translated",
+              "translationAttemptedAt": "2026-12-20",
+              "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Jago News 24",
               "url": "https://www.jagonews24.com/mass-media/news/1191851",
-              "en": "",
+              "en": "Feni Journalist Forum Dhaka President Mizan Editor Zafar",
               "bn": "ফেনী সাংবাদিক ফোরাম ঢাকার সভাপতি মিজান সম্পাদক জাফর",
               "d_en": "",
               "d_bn": "ফেনী সাংবাদিক ফোরাম ঢাকার সভাপতি মিজান সম্পাদক জাফর",
@@ -985,7 +987,9 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only"
+              "translationStatus": "title-translated",
+              "translationAttemptedAt": "2026-12-20",
+              "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Prothom Alo",
@@ -71810,7 +71814,7 @@
     {
       "date": "2026-12",
       "source": "researched-archive",
-      "updatedAt": "2026-12-20T15:05:31Z",
+      "updatedAt": "2026-12-20T15:07:50Z",
       "title_en": "December 2026 — Monthly Affairs",
       "title_bn": "মাসিক কারেন্ট অ্যাফেয়ার্স — ডিসেম্বর ২০২৬",
       "top": [
@@ -98151,7 +98155,7 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "title-translated",
+              "translationStatus": "source-language-only",
               "translationAttemptedAt": "2026-12-20",
               "translationEngine": "public-google-translate-endpoint"
             },
@@ -98169,14 +98173,14 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "title-translated",
+              "translationStatus": "source-language-only",
               "translationAttemptedAt": "2026-12-20",
               "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Jago News 24",
               "url": "https://www.jagonews24.com/entertainment/news/1191852",
-              "en": "",
+              "en": "Naushaba will be seen in the story of women becoming self-reliant",
               "bn": "নারীর স্বাবলম্বী হওয়ার গল্পে দেখা যাবে নওশাবাকে",
               "d_en": "",
               "d_bn": "নারীর স্বাবলম্বী হওয়ার গল্পে দেখা যাবে নওশাবাকে",
@@ -98187,12 +98191,14 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only"
+              "translationStatus": "title-translated",
+              "translationAttemptedAt": "2026-12-20",
+              "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Jago News 24",
               "url": "https://www.jagonews24.com/mass-media/news/1191851",
-              "en": "",
+              "en": "Feni Journalist Forum Dhaka President Mizan Editor Zafar",
               "bn": "ফেনী সাংবাদিক ফোরাম ঢাকার সভাপতি মিজান সম্পাদক জাফর",
               "d_en": "",
               "d_bn": "ফেনী সাংবাদিক ফোরাম ঢাকার সভাপতি মিজান সম্পাদক জাফর",
@@ -98203,7 +98209,9 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only"
+              "translationStatus": "title-translated",
+              "translationAttemptedAt": "2026-12-20",
+              "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Prothom Alo",
@@ -134992,7 +135000,7 @@
     {
       "date": "2026",
       "source": "researched-archive",
-      "updatedAt": "2026-12-20T15:05:31Z",
+      "updatedAt": "2026-12-20T15:07:50Z",
       "title_en": "Yearly Current Affairs — 2026",
       "title_bn": "বার্ষিক কারেন্ট অ্যাফেয়ার্স — ২০২৬",
       "top": [
@@ -161815,7 +161823,7 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "title-translated",
+              "translationStatus": "source-language-only",
               "translationAttemptedAt": "2026-12-20",
               "translationEngine": "public-google-translate-endpoint"
             },
@@ -161833,14 +161841,14 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "title-translated",
+              "translationStatus": "source-language-only",
               "translationAttemptedAt": "2026-12-20",
               "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Jago News 24",
               "url": "https://www.jagonews24.com/entertainment/news/1191852",
-              "en": "",
+              "en": "Naushaba will be seen in the story of women becoming self-reliant",
               "bn": "নারীর স্বাবলম্বী হওয়ার গল্পে দেখা যাবে নওশাবাকে",
               "d_en": "",
               "d_bn": "নারীর স্বাবলম্বী হওয়ার গল্পে দেখা যাবে নওশাবাকে",
@@ -161851,12 +161859,14 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only"
+              "translationStatus": "title-translated",
+              "translationAttemptedAt": "2026-12-20",
+              "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Jago News 24",
               "url": "https://www.jagonews24.com/mass-media/news/1191851",
-              "en": "",
+              "en": "Feni Journalist Forum Dhaka President Mizan Editor Zafar",
               "bn": "ফেনী সাংবাদিক ফোরাম ঢাকার সভাপতি মিজান সম্পাদক জাফর",
               "d_en": "",
               "d_bn": "ফেনী সাংবাদিক ফোরাম ঢাকার সভাপতি মিজান সম্পাদক জাফর",
@@ -161867,7 +161877,9 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only"
+              "translationStatus": "title-translated",
+              "translationAttemptedAt": "2026-12-20",
+              "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Prothom Alo",
@@ -199369,7 +199381,7 @@
   "digest": [
     {
       "date": "2026-12-20",
-      "updatedAt": "2026-12-20T15:05:31Z",
+      "updatedAt": "2026-12-20T15:07:50Z",
       "topics": [
         {
           "cat": "bd",
@@ -200026,7 +200038,7 @@
           "title_en": "Salam, who hid the child in a hole in the ground after the kidnapping, was arrested",
           "title_bn": "অপহরণের পর শিশুকে মাটির গর্তে লুকিয়ে রাখা সেই সালাম গ্রেফতার",
           "sourceLanguage": "bn",
-          "translationStatus": "title-translated",
+          "translationStatus": "source-language-only",
           "sum_bn": "অপহরণের পর শিশুকে মাটির গর্তে লুকিয়ে রাখা সেই সালাম গ্রেফতার",
           "src": "Jago News 24",
           "url": "https://www.jagonews24.com/country/news/1191855",
@@ -200039,7 +200051,7 @@
           "title_en": "Worker killed by falling from 15-storey building in Chittagong",
           "title_bn": "চট্টগ্রামে ১৫তলা ভবন থেকে পড়ে শ্রমিক নিহত",
           "sourceLanguage": "bn",
-          "translationStatus": "title-translated",
+          "translationStatus": "source-language-only",
           "sum_bn": "চট্টগ্রামে ১৫তলা ভবন থেকে পড়ে শ্রমিক নিহত",
           "src": "Jago News 24",
           "url": "https://www.jagonews24.com/national/news/1191854",
@@ -200049,10 +200061,10 @@
         },
         {
           "cat": "bd",
-          "title_en": "",
+          "title_en": "Naushaba will be seen in the story of women becoming self-reliant",
           "title_bn": "নারীর স্বাবলম্বী হওয়ার গল্পে দেখা যাবে নওশাবাকে",
           "sourceLanguage": "bn",
-          "translationStatus": "source-language-only",
+          "translationStatus": "title-translated",
           "sum_bn": "নারীর স্বাবলম্বী হওয়ার গল্পে দেখা যাবে নওশাবাকে",
           "src": "Jago News 24",
           "url": "https://www.jagonews24.com/entertainment/news/1191852",
@@ -200062,10 +200074,10 @@
         },
         {
           "cat": "bd",
-          "title_en": "",
+          "title_en": "Feni Journalist Forum Dhaka President Mizan Editor Zafar",
           "title_bn": "ফেনী সাংবাদিক ফোরাম ঢাকার সভাপতি মিজান সম্পাদক জাফর",
           "sourceLanguage": "bn",
-          "translationStatus": "source-language-only",
+          "translationStatus": "title-translated",
           "sum_bn": "ফেনী সাংবাদিক ফোরাম ঢাকার সভাপতি মিজান সম্পাদক জাফর",
           "src": "Jago News 24",
           "url": "https://www.jagonews24.com/mass-media/news/1191851",
@@ -258361,7 +258373,7 @@
     ]
   },
   "collectorStatus": {
-    "checkedAt": "2026-12-20T15:06:05Z",
+    "checkedAt": "2026-12-20T15:08:17Z",
     "intervalMinutes": 15,
     "status": "warning",
     "feeds": [
@@ -258369,26 +258381,26 @@
         "source": "Bangla News 24",
         "status": "error",
         "items": 0,
-        "seconds": 6.1,
-        "message": "Request failed after 3 attempts: HTTP Error 403: Forbidden"
+        "seconds": 6.8,
+        "message": "Request failed after 3 attempts: HTTP Error 404: Not Found"
       },
       {
         "source": "Prothom Alo",
         "status": "ok",
         "items": 73,
-        "seconds": 0.1
+        "seconds": 0.0
       },
       {
         "source": "bdnews24",
         "status": "ok",
         "items": 20,
-        "seconds": 0.2
+        "seconds": 0.0
       },
       {
         "source": "The Business Standard",
         "status": "ok",
         "items": 20,
-        "seconds": 1.0
+        "seconds": 0.0
       },
       {
         "source": "The Daily Star",
@@ -258407,7 +258419,7 @@
         "source": "Jago News 24",
         "status": "ok",
         "items": 80,
-        "seconds": 1.2
+        "seconds": 2.5
       },
       {
         "source": "BBC News বাংলা",
@@ -258425,7 +258437,7 @@
         "source": "UN News",
         "status": "ok",
         "items": 7,
-        "seconds": 0.1
+        "seconds": 0.0
       }
     ],
     "feedSuccess": 8,
@@ -258435,7 +258447,7 @@
       "status": "ok",
       "activeJobs": 20,
       "privateJobs": 0,
-      "checkedAt": "2026-12-20T15:06:05Z"
+      "checkedAt": "2026-12-20T15:08:17Z"
     },
     "privateJobs": {
       "status": "error",
@@ -258445,9 +258457,9 @@
       "checkedAt": "2026-12-19"
     },
     "privateJobsChanged": false,
-    "newRssStories": 1,
+    "newRssStories": 0,
     "existingStoriesEnriched": 0,
-    "legacyPlaceholdersRemoved": 1470,
+    "legacyPlaceholdersRemoved": 1468,
     "titleBackfillAttempts": 2,
     "archiveHeadlinesAdded": 0,
     "jobsChanged": false,
