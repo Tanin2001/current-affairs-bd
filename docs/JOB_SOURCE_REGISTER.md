@@ -26,7 +26,7 @@ This register separates **official recruitment publishers** from **discovery por
 | CircularBD | https://www.circularbd.com/alljobs | Government, private and NGO circular discovery | Manual discovery candidate only; its public page currently flags the site as under construction |
 | Probdjobs | https://probdjobs.com/ | Government and private job circular discovery | Manual link only; its Terms prohibit bulk scraping and automated bots without prior written permission |
 | DhakaCareers | https://dhakacareers.com/jobs/ | Aggregated private listings | Secondary manual discovery link; no reliable automated parser is currently enabled |
-| The CV Guy | https://thecvguy.net/jobs-and-careertips/ | Curated MNC, bank, NGO and corporate roles | Secondary discovery candidate only. Check each employer's own career page and verify deadline before publishing; page freshness/automated access needs runtime testing |
+| The CV Guy | https://thecvguy.net/jobs-and-careertips/ | Curated MNC, bank, NGO, corporate, graduate and internship roles | Manual discovery link. Page was publicly showing fresh listings dated 19 Dec 2026 during this review; each job still requires employer-page and deadline verification. No automated republication enabled |
 | LinkedIn Jobs | https://www.linkedin.com/jobs/ | Employer and recruiter listings | Manual/discovery link only; no login scraping or automated collection in this free collector |
 
 ## 3. Rules before a job is published
@@ -41,6 +41,18 @@ This register separates **official recruitment publishers** from **discovery por
 8. A source outage is not proof that there are no vacancies. Preserve only plausibly current prior records and mark the source as unavailable.
 9. Separate Government, Bank, Education, Private, NGO/Development, Internship and Overseas categories where the existing site schema supports them.
 10. A job is not verified merely because an aggregator marks it “open”; verify the employer page and closing date.
+
+## 3A. Additional verified discovery sources (reviewed 2026-12-20)
+
+| Source | URL | Research finding | Use in this project |
+|---|---|---|---|
+| The CV Guy | https://thecvguy.net/jobs-and-careertips/ | Public feed showed current bank, MNC, corporate, NGO and graduate listings dated 19 Dec 2026, with employer apply links described on the page | Added to Private Jobs portal links; manual discovery only until reuse/automation terms are confirmed |
+| Alo Ghor Jobs | https://aloghor.com/jobs/ | Public jobs page exposes government, private, bank and NGO categories and an RSS label, but visible sample listings included records 11–12 months old | Added as a manual discovery link only; stale records mean never infer active status from its category page |
+| DhakaCareers | https://dhakacareers.com/jobs/ | Public page displays private-sector listings and separate government listings; its own page also shows expired government posts | Manual discovery only; verify employer and closing date |
+| JobShathi | https://jobshathi.com/sources | Its source disclosure says circulars are drawn from Teletalk and official employer portals, and links back to original notices | Useful official-source discovery guide; not a private vacancy source |
+| Careerjet Bangladesh | https://www.careerjet.com.bd/ | Job-search aggregator; free API terms restrict storing job links/data and full descriptions | Not used for scheduled storage under the no-cost requirement |
+
+The website's Private Jobs portal list now includes The CV Guy and Alo Ghor. The government portal list also includes the Ministry of Public Administration, Bangladesh Railway, Bangladesh Police, Department of Livestock Services, Bangladesh Shipping Corporation and Bangladesh Coast Guard.
 
 ## 4. Current implementation status
 
