@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-20T16:34:43+06:00",
+  "checkedAt": "2026-12-20T18:31:20+06:00",
   "status": "warning",
   "feedSuccess": 8,
   "feedTotal": 10,
-  "newItems": 9,
-  "translatedTitles": 2,
+  "newItems": 14,
+  "translatedTitles": 0,
   "feeds": [
     {
       "source": "Bangla News 24",
       "status": "error",
       "items": 0,
-      "message": "Request failed after 2 attempts: HTTP Error 404: Not Found"
+      "message": "Request failed after 2 attempts: HTTP Error 403: Forbidden"
     },
     {
       "source": "Prothom Alo",
       "status": "ok",
-      "items": 4
+      "items": 1
     },
     {
       "source": "bdnews24",
@@ -26,7 +26,7 @@
     {
       "source": "The Business Standard",
       "status": "ok",
-      "items": 5
+      "items": 4
     },
     {
       "source": "The Daily Star",
@@ -42,7 +42,7 @@
     {
       "source": "Jago News 24",
       "status": "ok",
-      "items": 0
+      "items": 6
     },
     {
       "source": "BBC News বাংলা",
@@ -57,7 +57,7 @@
     {
       "source": "UN News",
       "status": "ok",
-      "items": 0
+      "items": 4
     }
   ],
   "items": [
@@ -83,6 +83,45 @@
       "summary": "Survivors of 1971 wartime sexual violence continue to live in poverty and neglect",
       "source": "The Daily Star",
       "url": "https://www.thedailystar.net/news/news/seven-biranganas-kurigram-still-await-recognition-4365176",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-e965b7091104afbf",
+      "category": "bd",
+      "date": "2026-12-20",
+      "title": "First-phase UP polls to be held as scheduled: CEC",
+      "title_bn": "",
+      "summary": "The EC will monitor the law-and-order situation and may suspend voting at individual polling centres or postpone elections if necessary; polls in 17 Union Parishads have already been suspended.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/bangladesh/first-phase-polls-be-held-scheduled-cec-1638366",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-c4d31952420f367a",
+      "category": "bd",
+      "date": "2026-12-20",
+      "title": "e-Parliament project set for launch on 26 March next year",
+      "title_bn": "",
+      "summary": "The project has an estimated budget of Tk942.89 crore and will be implemented through nine packages.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/bangladesh/e-parliament-project-set-launch-26-march-next-year-1638311",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-7eb9c2026e7e6dbe",
+      "category": "bd",
+      "date": "2026-12-20",
+      "title": "Govt to tap global markets for high-value jute products: Commerce minister",
+      "title_bn": "",
+      "summary": "The government plans to boost production, improve seed supply and promote diversified jute goods to increase export earnings and reduce reliance on conventional products.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/bangladesh/govt-tap-global-markets-high-value-jute-products-commerce-minister-1638251",
       "language": "en",
       "verified": false,
       "recordType": "publisher-headline"
@@ -188,6 +227,19 @@
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/features/panorama/shrinking-shingara-inflation-official-data-fails-capture-1637856",
       "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-fd683c49d1574c6f",
+      "category": "bd",
+      "date": "2026-12-20",
+      "title": "হাসপাতাল পরিদর্শনে গেলে হান্নান মাসউদের সঙ্গে আরএমওর বাগ্‌বিতণ্ডা, পরে মারামারিতে আহত ১৫",
+      "title_bn": "",
+      "summary": "আকস্মিক নোয়াখালীর হাতিয়া উপজেলা স্বাস্থ্য কমপ্লেক্স পরিদর্শনে যান সংসদ সদস্য আবদুল হান্নান মাসউদ।",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/bangladesh/district/6nvlcwvq1w",
+      "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
     },
@@ -317,6 +369,84 @@
       "summary": "সাবেক সংসদ সদস্য ও কার্যক্রম নিষিদ্ধ আওয়ামী লীগ নেতা এম এ জাহেরের ওই ইটভাটা এখন পরিচালনা করছেন বিএনপি নেতা মোরশেদ আলম।",
       "source": "Prothom Alo",
       "url": "https://www.prothomalo.com/bangladesh/district/pq6yo867yt",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-c7e99a41c9dd1382",
+      "category": "bd",
+      "date": "2026-12-20",
+      "title": "ভারত থেকে বাংলাদেশে অস্থিতিশীলতা সৃষ্টির চেষ্টা করছেন হাসিনা: রিজভী",
+      "title_bn": "",
+      "summary": "বিএনপির ভারপ্রাপ্ত মহাসচিব অ্যাডভোকেট রুহুল কবির রিজভী বলেছেন, ক্ষমতাচ্যুত প্রধানমন্ত্রী শেখ হাসিনা ভারতে",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/politics/news/1192116",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-8ea7484b0404c33c",
+      "category": "bd",
+      "date": "2026-12-20",
+      "title": "জুডিসিয়াল সার্ভিস ভোটের ফল নিয়ে আপত্তি, কারিগরি নিরীক্ষার সিদ্ধান্ত",
+      "title_bn": "",
+      "summary": "বাংলাদেশ জুডিসিয়াল সার্ভিস অ্যাসোসিয়েশনের কেন্দ্রীয় নির্বাহী কমিটি নির্বাচন-২০২৭ এর ফলাফল ঘিরে তৈরি হয়েছে নতুন আলোচনা। অনলাইন ভোটের স্বয়ংক্রিয় ফলাফলে অসংগতি ও অসম্পূর্ণতার অভিযোগ তুলে কয়েকজন প্রার্থীর আপত্তির পরিপ্রেক্ষিতে ফলাফল...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/law-courts/news/1192115",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-6a5ba5d8f311aabb",
+      "category": "bd",
+      "date": "2026-12-20",
+      "title": "কওমি শিক্ষার্থীরা জনপ্রশাসনে সুযোগ পেলে সুশাসন প্রতিষ্ঠার পথ সুগম হবে",
+      "title_bn": "",
+      "summary": "কওমি মাদরাসার শিক্ষার্থীদের সরকারি চাকরিতে প্রবেশের সুযোগ দেওয়ার আহ্বান জানিয়েছেন ইসলামী আন্দোলন বাংলাদেশের সিনিয়র...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/politics/news/1192113",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-2f5bffdf92229560",
+      "category": "bd",
+      "date": "2026-12-20",
+      "title": "জাল পাসপোর্ট-ভিসা ও বৈদেশিক মুদ্রাসহ গ্রেফতার ৩",
+      "title_bn": "",
+      "summary": "নীলফামারীর কিশোরগঞ্জ উপজেলায় জাল পাসপোর্ট, ভিসা, বৈদেশিক মুদ্রা ও বিভিন্ন ভুয়া কাগজপত্রসহ তিনজনকে গ্রেফতার করেছে পুলিশ...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/country/news/1192110",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-fea4beae0e1e12dd",
+      "category": "bd",
+      "date": "2026-12-20",
+      "title": "ব্যাংক খাতে পরিবার ও গোষ্ঠীর আধিপত্য ভাঙতে আইন সংশোধন হচ্ছে: তিতুমীর",
+      "title_bn": "",
+      "summary": "ব্যাংক খাতে পরিবার ও গোষ্ঠীর আধিপত্য ভাঙতে ব্যাংক কোম্পানি আইন সংশোধন করা হচ্ছে বলে জানিয়েছেন প্রধানমন্ত্রীর অর্থনৈতিক উপদেষ্টা...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/economy/news/1192107",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-9904828ad3d3c63a",
+      "category": "bd",
+      "date": "2026-12-20",
+      "title": "গুটিকয়েক প্রতিষ্ঠানের আধিপত্য কমাতে নিত্যপণ্য আমদানিতে আসছে নতুন মডেল",
+      "title_bn": "",
+      "summary": "গুটিকয়েক প্রতিষ্ঠানের আধিপত্য কমাতে নিত্যপণ্য আমদানিতে আসছে নতুন মডেল",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/national/news/1192088",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
@@ -707,136 +837,6 @@
       "summary": "হাফিজ উদ্দিন আহমদ বলেন, ‘মুক্তিযুদ্ধের ধারেকাছে যারা ছিল না, তারাই এখন মুক্তিযুদ্ধের ধারকবাহক হয়ে গিয়েছে।’",
       "source": "Prothom Alo",
       "url": "https://www.prothomalo.com/bangladesh/9x9qb8srcj",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-78f91ddfa9b26282",
-      "category": "bd",
-      "date": "2026-12-19",
-      "title": "বই, প্রদর্শনী, খেলায় জমজমাট ‘বিজয় বইমেলা’",
-      "title_bn": "",
-      "summary": "মহান বিজয় দিবস উপলক্ষে রাজধানীর মাদানী অ্যাভিনিউয়ের ইউনাইটেড সিটির শেফস টেবিল প্রাঙ্গণে প্রথমা বুক ক্যাফেতে চলছে তিন দিনব্যাপী ‘মুক্তিযুদ্ধ বিজয় বইমেলা ২০২৬।’",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/photo/bangladesh/ze62gz8dif",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-9eb7e805fd674762",
-      "category": "bd",
-      "date": "2026-12-19",
-      "title": "বইয়ের পসরা, ইতিহাসের প্রদর্শনী আর নাটকে জমেছে মুক্তিযুদ্ধ বিজয় বইমেলা",
-      "title_bn": "",
-      "summary": "শেফ’স টেবিলে প্রথমা বুক ক্যাফে চত্বরে শুরু হয়েছে প্রথমা প্রকাশনের মুক্তিযুদ্ধ বিজয় বইমেলা। প্রযুক্তিবিষয়ক প্রতিষ্ঠান গিগাবাইট তিন দিনের এই মেলার সহযোগিতা করছে।",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/bangladesh/capital/9corbzkhi3",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-9daf580c67f47914",
-      "category": "bd",
-      "date": "2026-12-19",
-      "title": "শৈত্যপ্রবাহ আজ ১৬ জেলায়",
-      "title_bn": "",
-      "summary": "রাজধানীর তাপমাত্রাও বেড়েছে সামান্য। গতকাল রাজধানীর তাপমাত্রা ছিল ১৩ দশমিক ৪ ডিগ্রি সেলসিয়াস, আজ তা হয়েছে ১৩ দশমিক ৫ ডিগ্রি সেলসিয়াস।",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/bangladesh/environment/ichakq8pjj",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-5af1973727be123d",
-      "category": "bd",
-      "date": "2026-12-19",
-      "title": "মোদির পায়ে ‘বাছুরের চামড়া দিয়ে বানানো দেড় লাখের জুতা’ নিয়ে রাহুলের প্রশ্ন",
-      "title_bn": "",
-      "summary": "মোহন ভাগবতের উদ্দেশে রাহুল বলেছেন, ‘আপনার প্রধানমন্ত্রী গোমাতার সন্তানের (বাছুর) চামড়া দিয়ে তৈরি জুতা পরেছেন! আপনারা ওকে কী শিক্ষা দিয়েছেন? কী আপনার প্রতিক্রিয়া?’",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/world/india/iug3robs6p",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-16ac295c605cda56",
-      "category": "intl",
-      "date": "2026-12-19",
-      "title": "২০২৭ সালের শুরুতে ভারত সফরে যেতে পারেন প্রধানমন্ত্রী তারেক রহমান",
-      "title_bn": "",
-      "summary": "নতুন বছরে প্রধানমন্ত্রী তারেক রহমানের সম্ভাব্য ভারত সফর এবং গঙ্গার পানিবণ্টন চুক্তি-সংক্রান্ত বিষয়গুলো নিয়ে দুই দেশের মধ্যে আলোচনা চলছে।",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/bangladesh/osghehoznp",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-96192f6895e0012f",
-      "category": "bd",
-      "date": "2026-12-19",
-      "title": "বিশ্বে বায়ুদূষণে ঢাকা তৃতীয়, নগরীর ৩ স্থানে মারাত্মক দূষণ",
-      "title_bn": "",
-      "summary": "ঢাকার তিন স্থানে আজ দুর্যোগপূর্ণ অবস্থায় আছে ঢাকার বায়ু। এর মধ্যে আইকিউএয়ারের পর্যবেক্ষণকেন্দ্রগুলোর তথ্য অনুযায়ী, আজ সকালে রাজধানীর সবচেয়ে দূষিত এলাকা ছিল বারিধারার পার্ক রোড।",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/bangladesh/environment/fip2a157x3",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-440b38efec15377b",
-      "category": "bd",
-      "date": "2026-12-19",
-      "title": "প্রধান ও সহকারী প্রধান নিয়োগের মৌখিক পরীক্ষার ফল শিগগিরই, পদায়নের সিদ্ধান্ত হয়নি",
-      "title_bn": "",
-      "summary": "বেসরকারি শিক্ষাপ্রতিষ্ঠানের প্রধান ও সহকারী প্রধান নিয়োগের মৌখিক পরীক্ষার ফল শিগগিরই প্রকাশ, তবে পদায়নের সিদ্ধান্ত হয়নি।",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/chakri/employment/7zryrl9141",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-2cdc723a331b4264",
-      "category": "intl",
-      "date": "2026-12-19",
-      "title": "আবার দিল্লি গেলেন দীনেশ ত্রিবেদী, আলোচনায় প্রধানমন্ত্রীর ভারত সফর",
-      "title_bn": "",
-      "summary": "দীনেশ ত্রিবেদীর দিল্লি অবস্থানের সময় ভারতের প্রধানমন্ত্রী নরেন্দ্র মোদি, জাতীয় নিরাপত্তা উপদেষ্টা অজিত দোভালের সঙ্গে দেখা-সাক্ষাতের কথা রয়েছে।",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/bangladesh/ow3skszgrs",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-1baa5381a8ac22a8",
-      "category": "bd",
-      "date": "2026-12-19",
-      "title": "ক্রিকেটারদের কোটি টাকার চুক্তির পেছনে থাকেন যাঁরা, তাঁরা আসলে কতটা ক্ষমতাবান",
-      "title_bn": "",
-      "summary": "চুক্তি নিয়ে দর–কষাকষি। জাতীয় দলের কেন্দ্রীয় চুক্তি থেকে শুরু করে ঘরোয়া ক্রিকেট, বিদেশি লিগ কিংবা ব্যক্তিগত স্পনসরশিপ, সব ক্ষেত্রেই ক্রিকেটারের স্বার্থ রক্ষার চেষ্টা করেন এজেন্ট।",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/sports/cricket/oh0te8t1k7",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-11d6ce9cffe3019a",
-      "category": "bd",
-      "date": "2026-12-19",
-      "title": "১ জানুয়ারি থেকে আরও ২৩ রুটে চালু হচ্ছে কোম্পানিভিত্তিক বাস সেবা",
-      "title_bn": "",
-      "summary": "ঢাকা মহানগরীর গণপরিবহনে শৃঙ্খলা প্রতিষ্ঠা ও যাত্রীসেবার মান উন্নয়নের লক্ষ্যে ‘এক রুট, এক কোম্পানি’ পদ্ধতিতে বাস পরিচালনা কার্যক্রমের আওতায় আগামী...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/national/news/1191882",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
