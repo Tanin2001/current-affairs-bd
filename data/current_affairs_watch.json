@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-20T09:35:23+06:00",
+  "checkedAt": "2026-12-20T09:46:31+06:00",
   "status": "warning",
   "feedSuccess": 8,
   "feedTotal": 10,
-  "newItems": 5,
+  "newItems": 7,
   "translatedTitles": 0,
   "feeds": [
     {
@@ -26,7 +26,7 @@
     {
       "source": "The Business Standard",
       "status": "ok",
-      "items": 3
+      "items": 4
     },
     {
       "source": "The Daily Star",
@@ -62,14 +62,27 @@
   ],
   "items": [
     {
-      "id": "watch-0fabb8f74d2ab67f",
+      "id": "watch-4062bbcbec03c1f0",
       "category": "bd",
       "date": "2026-12-20",
-      "title": "জড়িতদের ধরুন, কঠোর সাজা দিন",
+      "title": "Shrinking shingara: The inflation official data fails to capture",
       "title_bn": "",
-      "summary": "শিক্ষাসংশ্লিষ্ট সূত্রের অভিযোগ, কিছু শিক্ষাপ্রতিষ্ঠান প্রকৃত শিক্ষার্থীর চেয়ে বেশি শিক্ষার্থী দেখিয়ে অতিরিক্ত বই সংগ্রহ করে।",
+      "summary": "Bangladesh’s official inflation data overlooks what economists call ‘shrinkflation’, as shrinking sizes and declining quality expose the hidden erosion of consumers’ purchasing power",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/features/panorama/shrinking-shingara-inflation-official-data-fails-capture-1637856",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-3bc4b9ce2df624db",
+      "category": "bd",
+      "date": "2026-12-20",
+      "title": "কার্যক্রম নিষিদ্ধ আওয়ামী লীগ নেতার ইটাভাটা চালাচ্ছেন বিএনপি নেতা, দখলে বিদ্যালয়ের মাঠও",
+      "title_bn": "",
+      "summary": "সাবেক সংসদ সদস্য ও কার্যক্রম নিষিদ্ধ আওয়ামী লীগ নেতা এম এ জাহেরের ওই ইটভাটা এখন পরিচালনা করছেন বিএনপি নেতা মোরশেদ আলম।",
       "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/opinion/editorial/jlbw5wxjkq",
+      "url": "https://www.prothomalo.com/bangladesh/district/pq6yo867yt",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
@@ -127,45 +140,6 @@
       "recordType": "publisher-headline"
     },
     {
-      "id": "watch-be38a2a5bd4720a6",
-      "category": "bd",
-      "date": "2026-12-19",
-      "title": "Criminals cannot hide behind political identities: IGP",
-      "title_bn": "রাজনৈতিক পরিচয়ে অপরাধীরা লুকিয়ে থাকতে পারে না: আইজিপি",
-      "summary": "Police are working to restore professionalism and accountability, Ali Hossain Fakir says, warning of action against those involved in sabotage and violence.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/bangladesh/criminals-cannot-hide-behind-political-identities-igp-1637546",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-1de2508541884f35",
-      "category": "bd",
-      "date": "2026-12-19",
-      "title": "Padma Bridge remains open despite closure rumours; strict action against road blockades: Home minister",
-      "title_bn": "পদ্মা সেতু বন্ধের গুজব সত্ত্বেও খোলা রয়েছে; সড়ক অবরোধকারীদের বিরুদ্ধে কঠোর ব্যবস্থা নেওয়া হবে: স্বরাষ্ট্রমন্ত্রী",
-      "summary": "Salahuddin Ahmed also calls for renewed international pressure on Myanmar over the Rohingya crisis.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/bangladesh/padma-bridge-remains-open-despite-closure-rumours-strict-action-against-road-blockades",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-c5bf43a866b5a306",
-      "category": "bd",
-      "date": "2026-12-19",
-      "title": "Armed forces must remain united to protect independence, sovereignty: Speaker",
-      "title_bn": "স্বাধীনতা, সার্বভৌমত্ব রক্ষায় সশস্ত্র বাহিনীকে ঐক্যবদ্ধ থাকতে হবে: স্পিকার",
-      "summary": "He recalled the glorious role of the armed forces in Bangladesh&#039;s Liberation War, saying their determination, extraordinary courage and patriotism had made a significant contribution to the country&#039;s victory in 1971.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/bangladesh/armed-forces-must-remain-united-protect-independence-sovereignty-speaker-1637421",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
       "id": "watch-0de9ffdd08207e63",
       "category": "intl",
       "date": "2026-12-19",
@@ -192,32 +166,6 @@
       "recordType": "publisher-headline"
     },
     {
-      "id": "watch-37077c17dbd47b09",
-      "category": "bd",
-      "date": "2026-12-19",
-      "title": "Inside Karupannya’s factory where work, art and nature meet",
-      "title_bn": "কারুপণ্যের কারখানার ভিতরে যেখানে কাজ, শিল্প এবং প্রকৃতি মিলিত হয়",
-      "summary": "At Karupannya Greenfield Factory in Rangpur, courtyards, water reservoirs and vertical gardens shape a more climate-conscious industrial workplace. Its design has drawn international recognition, while jobs and support facilities have opened new opportunities for workers, many of them women",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/features/tales-from-the-edge/inside-karupannyas-factory-where-work-art-and-nature-meet-1637346",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-ef28ad8481c48417",
-      "category": "intl",
-      "date": "2026-12-19",
-      "title": "Gold becomes cheaper by Tk3,150 per bhori",
-      "title_bn": "প্রতি ভরি স্বর্ণের দাম ৩ হাজার ১৫০ টাকা কমেছে",
-      "summary": "Under the revised rates, 21-carat gold will sell at Tk194,497 per bhori, 18-carat gold at Tk167,087, and gold of the traditional (sonaton) method at Tk136,177.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/bangladesh/gold-becomes-cheaper-tk3150-bhori-1637316",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
       "id": "watch-60e5dfa8ae6f3cb4",
       "category": "bd",
       "date": "2026-12-19",
@@ -226,32 +174,6 @@
       "summary": "The chief justice made the remarks at the 61st annual conference of the Bangladesh Judicial Service Association in Dhaka today (19 December).",
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/bangladesh/unconstitutional-laws-will-be-struck-down-chief-justice-1637326",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-68e5ddc07fba118e",
-      "category": "bd",
-      "date": "2026-12-19",
-      "title": "2 crude bombs explode in front of Cox&#039;s Bazar DC office",
-      "title_bn": "কক্সবাজার জেলা প্রশাসকের কার্যালয়ের সামনে ২টি বোমা বিস্ফোরণ",
-      "summary": "Police working to identify three youths who arrived on a motorcycle",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/bangladesh/2-crude-bombs-explode-front-coxs-bazar-dc-office-1637311",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-fa510fbe412f4558",
-      "category": "bd",
-      "date": "2026-12-19",
-      "title": "Justice will not depend on political identity, proximity to power: PM",
-      "title_bn": "রাজনৈতিক পরিচয়, ক্ষমতার নৈকট্যের ওপর বিচার নির্ভর করবে না: প্রধানমন্ত্রী",
-      "summary": "Tarique said independence of the judiciary should not remain confined to a pledge, and the government was committed to ensuring coordination and balance between the responsibilities and duties of the executive and judicial branches.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/bangladesh/justice-will-not-depend-political-identity-proximity-power-pm-1637251",
       "language": "en",
       "verified": false,
       "recordType": "publisher-headline"
@@ -838,6 +760,71 @@
       "source": "BBC News বাংলা",
       "url": "https://www.bbc.com/bengali/articles/cke898282jp1o?at_medium=RSS&at_campaign=rss",
       "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-aa3605cad12537cd",
+      "category": "intl",
+      "date": "2026-12-18",
+      "title": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
+      "title_bn": "",
+      "summary": "The UN aid coordination office (OCHA) on Friday reported the death of an 11-day-old baby, who passed away from exposure to extreme cold in Gaza on 10 December – the second such child death so far this winter.",
+      "source": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169035",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-63e8d607258fb591",
+      "category": "intl",
+      "date": "2026-12-18",
+      "title": "Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave",
+      "title_bn": "",
+      "summary": "UN&nbsp;peacekeepers will be allowed to keep clearing explosives and supporting the Lebanese Navy as they leave southern Lebanon over the coming year, after the&nbsp;Security Council voted on Friday to shape the final phase of a mission that began in 1978.",
+      "source": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169034",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-d1188c4fcc127c12",
+      "category": "intl",
+      "date": "2026-12-18",
+      "title": "Guterres urges continued UN reform as he presents final UN80 progress report",
+      "title_bn": "",
+      "summary": "As he prepares to leave office, Secretary-General António Guterres urged Member States on Friday to sustain efforts to make the United Nations more effective, warning that the Organization cannot afford to let successive crises dictate its future.",
+      "source": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169031",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-0e5d80d0ac1f6469",
+      "category": "intl",
+      "date": "2026-12-17",
+      "title": "South Sudan: UN peacekeeping chief presses for aid access as $1.9 billion appeal launches",
+      "title_bn": "",
+      "summary": "The UN’s top peacekeeping official has urged South Sudan’s leaders to let humanitarian aid reach people safely and unimpeded, as the UN and partners launched a $1.9 billion appeal for 2027 and new figures showed a sharp rise in violence against civilians.",
+      "source": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169023",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-8a7776b35c8753c8",
+      "category": "intl",
+      "date": "2026-12-17",
+      "title": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
+      "title_bn": "",
+      "summary": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter from the president.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
+      "language": "en",
       "verified": false,
       "recordType": "publisher-headline"
     }

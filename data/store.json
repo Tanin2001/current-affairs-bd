@@ -1,30 +1,30 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T03:36:29Z",
+  "updatedAt": "2026-12-20T03:47:34Z",
   "note": "Historical archives use up to 30 linked newspaper clippings per month from the Bangladesh Parliament Library e-Clipping service for 2025 and 2026; these are selected linked headlines, not full-text newspaper reproductions. Curated exam-focused Current Affairs are maintained separately in data/current_affairs.json, with Bangladesh and International categories and related MCQs in Quiz Center. The live RSS/Teletalk collector runs on an approximate 15-minute GitHub Actions schedule.",
   "editions": [
     {
       "date": "2026-12-20",
       "source": "live-feed",
-      "updatedAt": "2026-12-20T03:35:43Z",
+      "updatedAt": "2026-12-20T03:46:48Z",
       "title_en": "Daily Current Affairs — 2026-12-20",
       "title_bn": "দৈনিক কারেন্ট অ্যাফেয়ার্স — 2026-12-20",
       "top": [
         {
           "en": "",
-          "bn": "সরকারি গাড়ি কেন টোল-সুবিধা পাবে"
+          "bn": "কার্যক্রম নিষিদ্ধ আওয়ামী লীগ নেতার ইটাভাটা চালাচ্ছেন বিএনপি নেতা, দখলে বিদ্যালয়ের মাঠও"
+        },
+        {
+          "en": "Shrinking shingara: The inflation official data fails to capture",
+          "bn": ""
         },
         {
           "en": "",
-          "bn": "জড়িতদের ধরুন, কঠোর সাজা দিন"
+          "bn": "সরকারি গাড়ি কেন টোল-সুবিধা পাবে"
         },
         {
           "en": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
           "bn": "তার অত্যাশ্চর্য পরীক্ষার ফলাফল এআই প্রতারণার সন্দেহের জন্ম দেয় - তারপরে তাকে মৃত পাওয়া যায়"
-        },
-        {
-          "en": "",
-          "bn": "এলএলবি পরীক্ষায় নকল, ভিসির পরিদর্শনে এবার বহিষ্কার ১৮"
         }
       ],
       "sections": [
@@ -437,7 +437,8 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only"
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-20"
             },
             {
               "src": "Prothom Alo",
@@ -453,7 +454,8 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only"
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-20"
             },
             {
               "src": "Prothom Alo",
@@ -2526,6 +2528,82 @@
                 "what": "জাগোনিউজ২৪ বাংলাদেশের শীর্ষস্থানীয় অনলাইন নিউজ পোর্টাল। রাজনীতি, অর্থনীতি, খেলাধুলা ও বিনোদনসহ দেশ-বিদেশের সর্বশেষ ব্রেকিং নিউজ ও নির্ভরযোগ্য সংবাদের জন্য সাথেই থাকুন জাগোনিউজ২৪-এর। কুড়িগ্রামের ভূরুঙ্গামারীতে ১০ টনের বেশি ওজনের যান চলাচলে নিষেধাজ্ঞা রয়েছে সোনাহাট সেতুতে। সেই নিষেধাজ্ঞা অমান্য করে প্রায় ৩০ টন পাথরবোঝাই একটি ট্রাক সেতুতে ওঠার পর এর পূর্ব প্রান্তের স্টিলের অংশ ভেঙে পড়েছে। শনিবার (১৯ ডিসেম্বর) বিকেলে এ ঘটনা ঘটে। এরপর থেকে সেতু দিয়ে সব ধরনের যান চলাচল বন্ধ রয়েছে। এতে সেতুর দুই পাশে যানবাহনের দীর্ঘ সারি তৈরি হয়েছে। ভোগান্তিতে পড়েছেন স্থানীয় বাসিন্দারা। অনেকে বাধ্য হয়ে ঝুঁকি নিয়ে নৌকায় নদী পারাপার হচ্ছেন। সেতুর দুই প্রান্তে সড়ক ও জনপথ বিভাগের (সওজ) সতর্কতামূলক সাইনবোর্ড রয়েছে। তাতে ১০ টনের বেশি ওজনের যান চলাচল নিষিদ্ধ বলে উল্লেখ করা হয়েছে। তবে স্থানীয়দের অভিযোগ, নিষেধাজ্ঞা থাকলেও প্রতিনিয়ত অতিরিক্ত ওজনের যান চলাচল অব্যাহত র‌য়ে‌ছে। সেতু পাড়ের ব্যবসায়ী ফরিদুল, শফিকুল ও চাঁন মিয়া জানান, শনিবার বিকেলে সোনাহাট স্থলবন্দর থেকে পাথরবোঝাই একটি ট্রাক সেতুতে ওঠার পরপরই স্টিলের অংশ ভেঙে পড়ে। এরপর যান চলাচল বন্ধ হয়ে যায়। এতে স্থলবন্দরের সঙ্গে যোগাযোগ ব্যাহত হওয়ার পাশাপাশি ব্যবসায়িক কার্যক্রমেও প্রভাব পড়েছে। স্থানীয় বাসিন্দারা জানান, ১৮৮৭ সালে ব্রিটিশ আমলে নির্মিত সোনাহাট রেলসেতুটি দীর্ঘদিন ধরে ঝুঁকিপূর্ণ। সেতুটি দিয়ে প্রতিদিন অসংখ্য মানুষ ও যানবাহন চলাচল করে। বিশেষ করে সোনাহাট স্থলবন্দরের পণ্য পরিবহনে এটি গুরুত্বপূর্ণ যোগাযোগ পথ। স্থানীয় বাসিন্দা মেছবাহুল আলম বলেন, ‘রাতের অন্ধকারে মোটরসাইকেল নিয়ে নৌকায় নদী পার হয়েছি। খুবই কষ্ট হয়েছে। কিন্তু উপায় ছিল না। এই সেতু ভূরুঙ্গামারীর দুঃখ।’ জানা গে‌ছে, সেতুটির ঝুঁকিপূর্ণ অবস্থা বিবেচনায় পুরোনো সেতুর দক্ষিণ পাশে দুধকুমার নদের ওপর নতুন একটি আরসিসি গার্ডার সেতু নির্মাণের উদ্যোগ নেয় সড়ক ও জনপথ বিভাগ। ২০১৯ সালে ৬৪৫ দশমিক ০১৫ মিটার দীর্ঘ সেতুটির নির্মাণকাজ শুরু হয়। সেতু ও সংযোগ সড়ক নির্মাণে চুক্তিমূল্য ধরা হয় ১৩৬ কোটি ৩৩ লাখ টাকা। ২০২১ "
               },
               "detailSource": "Original publisher RSS/article; no independent fact-check performed"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/politics/news/1191912",
+              "en": "",
+              "bn": "আওয়ামী লীগের নেতৃত্ব নিয়ে মা-ছেলের দ্বন্দ্ব: রাশেদ খাঁন",
+              "d_en": "",
+              "d_bn": "আওয়ামী লীগের নেতৃত্ব নিয়ে শেখ হাসিনা ও সজীব ওয়াজেদ জয়ের মধ্যে দ্বন্দ্ব তৈরি হয়েছে বলে দাবি করেছেন রাশেদ খাঁন। এ নিয়ে নয়াদিল্লিতে তাদের রুদ্ধদ্বার বৈঠক হয়েছে।",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T03:45:27Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-20",
+              "det": {
+                "upd": "2026-12-20T03:45:27Z",
+                "what": "আওয়ামী লীগের নেতৃত্ব নিয়ে শেখ হাসিনা ও সজীব ওয়াজেদ জয়ের মধ্যে দ্বন্দ্ব তৈরি হয়েছে বলে দাবি করেছেন রাশেদ খাঁন। এ নিয়ে নয়াদিল্লিতে তাদের রুদ্ধদ্বার বৈঠক হয়েছে।"
+              },
+              "detailSource": "Original publisher RSS/article; no independent fact-check performed"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1191911",
+              "en": "",
+              "bn": "ইটনা উপজেলার সাবেক চেয়ারম্যান চৌধুরী কামরুল হাসান গ্রেফতার",
+              "d_en": "",
+              "d_bn": "কিশোরগঞ্জের ইটনা উপজেলার কার্যক্রম নিষিদ্ধ আওয়ামী লীগ সভাপতি ও উপজেলা পরিষদের টানা তিনবারের সাবেক চেয়ারম্যান চৌধুরী কামরুল হাসানকে ঢাকায় গ্রেফতার করেছে আদাবর থানা পুলিশ...",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T03:43:41Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-20",
+              "det": {
+                "upd": "2026-12-20T03:43:41Z",
+                "what": "কিশোরগঞ্জের ইটনা উপজেলার কার্যক্রম নিষিদ্ধ আওয়ামী লীগ সভাপতি ও উপজেলা পরিষদের টানা তিনবারের সাবেক চেয়ারম্যান চৌধুরী কামরুল হাসানকে ঢাকায় গ্রেফতার করেছে আদাবর থানা পুলিশ..."
+              },
+              "detailSource": "Original publisher RSS/article; no independent fact-check performed"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/probash/news/1191910",
+              "en": "",
+              "bn": "কুয়েতে প্রবাসী সাংবাদিক আবু বক্কর পাভেলকে বিদায়ী সংবর্ধনা",
+              "d_en": "",
+              "d_bn": "প্রবাসের কর্মব্যস্ত জীবনে শুধু কর্মস্থল আর বাসার মধ্যে সীমাবদ্ধ না থেকে সামাজিকযোগাযোগ, বন্ধুত্ব ও পারস্পরিক সুসম্পর্ক বাড়ানোর আহ্বান জানিয়েছেন কুয়েতের সাংবাদিক নেতারা...",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T03:40:58Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/district/pq6yo867yt",
+              "en": "",
+              "bn": "কার্যক্রম নিষিদ্ধ আওয়ামী লীগ নেতার ইটাভাটা চালাচ্ছেন বিএনপি নেতা, দখলে বিদ্যালয়ের মাঠও",
+              "d_en": "",
+              "d_bn": "সাবেক সংসদ সদস্য ও কার্যক্রম নিষিদ্ধ আওয়ামী লীগ নেতা এম এ জাহেরের ওই ইটভাটা এখন পরিচালনা করছেন বিএনপি নেতা মোরশেদ আলম।",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T03:30:00Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
             }
           ]
         },
@@ -3274,6 +3352,22 @@
               "language": "bn",
               "sourceLanguage": "bn",
               "publishedAt": "2026-12-20T02:57:41Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/features/panorama/shrinking-shingara-inflation-official-data-fails-capture-1637856",
+              "en": "Shrinking shingara: The inflation official data fails to capture",
+              "bn": "",
+              "d_en": "Bangladesh’s official inflation data overlooks what economists call ‘shrinkflation’, as shrinking sizes and declining quality expose the hidden erosion of consumers’ purchasing power",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "sourceLanguage": "en",
+              "publishedAt": "2026-12-20T03:30:00Z",
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
@@ -63996,7 +64090,7 @@
     {
       "date": "2026-12",
       "source": "researched-archive",
-      "updatedAt": "2026-12-20T03:35:43Z",
+      "updatedAt": "2026-12-20T03:46:48Z",
       "title_en": "December 2026 — Monthly Affairs",
       "title_bn": "মাসিক কারেন্ট অ্যাফেয়ার্স — ডিসেম্বর ২০২৬",
       "top": [
@@ -89841,7 +89935,8 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only"
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-20"
             },
             {
               "src": "Prothom Alo",
@@ -89857,7 +89952,8 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only"
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-20"
             },
             {
               "src": "Prothom Alo",
@@ -91706,6 +91802,82 @@
                 "what": "জাগোনিউজ২৪ বাংলাদেশের শীর্ষস্থানীয় অনলাইন নিউজ পোর্টাল। রাজনীতি, অর্থনীতি, খেলাধুলা ও বিনোদনসহ দেশ-বিদেশের সর্বশেষ ব্রেকিং নিউজ ও নির্ভরযোগ্য সংবাদের জন্য সাথেই থাকুন জাগোনিউজ২৪-এর। কুড়িগ্রামের ভূরুঙ্গামারীতে ১০ টনের বেশি ওজনের যান চলাচলে নিষেধাজ্ঞা রয়েছে সোনাহাট সেতুতে। সেই নিষেধাজ্ঞা অমান্য করে প্রায় ৩০ টন পাথরবোঝাই একটি ট্রাক সেতুতে ওঠার পর এর পূর্ব প্রান্তের স্টিলের অংশ ভেঙে পড়েছে। শনিবার (১৯ ডিসেম্বর) বিকেলে এ ঘটনা ঘটে। এরপর থেকে সেতু দিয়ে সব ধরনের যান চলাচল বন্ধ রয়েছে। এতে সেতুর দুই পাশে যানবাহনের দীর্ঘ সারি তৈরি হয়েছে। ভোগান্তিতে পড়েছেন স্থানীয় বাসিন্দারা। অনেকে বাধ্য হয়ে ঝুঁকি নিয়ে নৌকায় নদী পারাপার হচ্ছেন। সেতুর দুই প্রান্তে সড়ক ও জনপথ বিভাগের (সওজ) সতর্কতামূলক সাইনবোর্ড রয়েছে। তাতে ১০ টনের বেশি ওজনের যান চলাচল নিষিদ্ধ বলে উল্লেখ করা হয়েছে। তবে স্থানীয়দের অভিযোগ, নিষেধাজ্ঞা থাকলেও প্রতিনিয়ত অতিরিক্ত ওজনের যান চলাচল অব্যাহত র‌য়ে‌ছে। সেতু পাড়ের ব্যবসায়ী ফরিদুল, শফিকুল ও চাঁন মিয়া জানান, শনিবার বিকেলে সোনাহাট স্থলবন্দর থেকে পাথরবোঝাই একটি ট্রাক সেতুতে ওঠার পরপরই স্টিলের অংশ ভেঙে পড়ে। এরপর যান চলাচল বন্ধ হয়ে যায়। এতে স্থলবন্দরের সঙ্গে যোগাযোগ ব্যাহত হওয়ার পাশাপাশি ব্যবসায়িক কার্যক্রমেও প্রভাব পড়েছে। স্থানীয় বাসিন্দারা জানান, ১৮৮৭ সালে ব্রিটিশ আমলে নির্মিত সোনাহাট রেলসেতুটি দীর্ঘদিন ধরে ঝুঁকিপূর্ণ। সেতুটি দিয়ে প্রতিদিন অসংখ্য মানুষ ও যানবাহন চলাচল করে। বিশেষ করে সোনাহাট স্থলবন্দরের পণ্য পরিবহনে এটি গুরুত্বপূর্ণ যোগাযোগ পথ। স্থানীয় বাসিন্দা মেছবাহুল আলম বলেন, ‘রাতের অন্ধকারে মোটরসাইকেল নিয়ে নৌকায় নদী পার হয়েছি। খুবই কষ্ট হয়েছে। কিন্তু উপায় ছিল না। এই সেতু ভূরুঙ্গামারীর দুঃখ।’ জানা গে‌ছে, সেতুটির ঝুঁকিপূর্ণ অবস্থা বিবেচনায় পুরোনো সেতুর দক্ষিণ পাশে দুধকুমার নদের ওপর নতুন একটি আরসিসি গার্ডার সেতু নির্মাণের উদ্যোগ নেয় সড়ক ও জনপথ বিভাগ। ২০১৯ সালে ৬৪৫ দশমিক ০১৫ মিটার দীর্ঘ সেতুটির নির্মাণকাজ শুরু হয়। সেতু ও সংযোগ সড়ক নির্মাণে চুক্তিমূল্য ধরা হয় ১৩৬ কোটি ৩৩ লাখ টাকা। ২০২১ "
               },
               "detailSource": "Original publisher RSS/article; no independent fact-check performed"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/politics/news/1191912",
+              "en": "",
+              "bn": "আওয়ামী লীগের নেতৃত্ব নিয়ে মা-ছেলের দ্বন্দ্ব: রাশেদ খাঁন",
+              "d_en": "",
+              "d_bn": "আওয়ামী লীগের নেতৃত্ব নিয়ে শেখ হাসিনা ও সজীব ওয়াজেদ জয়ের মধ্যে দ্বন্দ্ব তৈরি হয়েছে বলে দাবি করেছেন রাশেদ খাঁন। এ নিয়ে নয়াদিল্লিতে তাদের রুদ্ধদ্বার বৈঠক হয়েছে।",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T03:45:27Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-20",
+              "det": {
+                "upd": "2026-12-20T03:45:27Z",
+                "what": "আওয়ামী লীগের নেতৃত্ব নিয়ে শেখ হাসিনা ও সজীব ওয়াজেদ জয়ের মধ্যে দ্বন্দ্ব তৈরি হয়েছে বলে দাবি করেছেন রাশেদ খাঁন। এ নিয়ে নয়াদিল্লিতে তাদের রুদ্ধদ্বার বৈঠক হয়েছে।"
+              },
+              "detailSource": "Original publisher RSS/article; no independent fact-check performed"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1191911",
+              "en": "",
+              "bn": "ইটনা উপজেলার সাবেক চেয়ারম্যান চৌধুরী কামরুল হাসান গ্রেফতার",
+              "d_en": "",
+              "d_bn": "কিশোরগঞ্জের ইটনা উপজেলার কার্যক্রম নিষিদ্ধ আওয়ামী লীগ সভাপতি ও উপজেলা পরিষদের টানা তিনবারের সাবেক চেয়ারম্যান চৌধুরী কামরুল হাসানকে ঢাকায় গ্রেফতার করেছে আদাবর থানা পুলিশ...",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T03:43:41Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-20",
+              "det": {
+                "upd": "2026-12-20T03:43:41Z",
+                "what": "কিশোরগঞ্জের ইটনা উপজেলার কার্যক্রম নিষিদ্ধ আওয়ামী লীগ সভাপতি ও উপজেলা পরিষদের টানা তিনবারের সাবেক চেয়ারম্যান চৌধুরী কামরুল হাসানকে ঢাকায় গ্রেফতার করেছে আদাবর থানা পুলিশ..."
+              },
+              "detailSource": "Original publisher RSS/article; no independent fact-check performed"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/probash/news/1191910",
+              "en": "",
+              "bn": "কুয়েতে প্রবাসী সাংবাদিক আবু বক্কর পাভেলকে বিদায়ী সংবর্ধনা",
+              "d_en": "",
+              "d_bn": "প্রবাসের কর্মব্যস্ত জীবনে শুধু কর্মস্থল আর বাসার মধ্যে সীমাবদ্ধ না থেকে সামাজিকযোগাযোগ, বন্ধুত্ব ও পারস্পরিক সুসম্পর্ক বাড়ানোর আহ্বান জানিয়েছেন কুয়েতের সাংবাদিক নেতারা...",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T03:40:58Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/district/pq6yo867yt",
+              "en": "",
+              "bn": "কার্যক্রম নিষিদ্ধ আওয়ামী লীগ নেতার ইটাভাটা চালাচ্ছেন বিএনপি নেতা, দখলে বিদ্যালয়ের মাঠও",
+              "d_en": "",
+              "d_bn": "সাবেক সংসদ সদস্য ও কার্যক্রম নিষিদ্ধ আওয়ামী লীগ নেতা এম এ জাহেরের ওই ইটভাটা এখন পরিচালনা করছেন বিএনপি নেতা মোরশেদ আলম।",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T03:30:00Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
             }
           ]
         },
@@ -96626,6 +96798,22 @@
               "language": "bn",
               "sourceLanguage": "bn",
               "publishedAt": "2026-12-20T02:57:41Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/features/panorama/shrinking-shingara-inflation-official-data-fails-capture-1637856",
+              "en": "Shrinking shingara: The inflation official data fails to capture",
+              "bn": "",
+              "d_en": "Bangladesh’s official inflation data overlooks what economists call ‘shrinkflation’, as shrinking sizes and declining quality expose the hidden erosion of consumers’ purchasing power",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "sourceLanguage": "en",
+              "publishedAt": "2026-12-20T03:30:00Z",
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
@@ -119383,7 +119571,7 @@
     {
       "date": "2026",
       "source": "researched-archive",
-      "updatedAt": "2026-12-20T03:35:43Z",
+      "updatedAt": "2026-12-20T03:46:48Z",
       "title_en": "Yearly Current Affairs — 2026",
       "title_bn": "বার্ষিক কারেন্ট অ্যাফেয়ার্স — ২০২৬",
       "top": [
@@ -145710,7 +145898,8 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only"
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-20"
             },
             {
               "src": "Prothom Alo",
@@ -145726,7 +145915,8 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only"
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-20"
             },
             {
               "src": "Prothom Alo",
@@ -147575,6 +147765,82 @@
                 "what": "জাগোনিউজ২৪ বাংলাদেশের শীর্ষস্থানীয় অনলাইন নিউজ পোর্টাল। রাজনীতি, অর্থনীতি, খেলাধুলা ও বিনোদনসহ দেশ-বিদেশের সর্বশেষ ব্রেকিং নিউজ ও নির্ভরযোগ্য সংবাদের জন্য সাথেই থাকুন জাগোনিউজ২৪-এর। কুড়িগ্রামের ভূরুঙ্গামারীতে ১০ টনের বেশি ওজনের যান চলাচলে নিষেধাজ্ঞা রয়েছে সোনাহাট সেতুতে। সেই নিষেধাজ্ঞা অমান্য করে প্রায় ৩০ টন পাথরবোঝাই একটি ট্রাক সেতুতে ওঠার পর এর পূর্ব প্রান্তের স্টিলের অংশ ভেঙে পড়েছে। শনিবার (১৯ ডিসেম্বর) বিকেলে এ ঘটনা ঘটে। এরপর থেকে সেতু দিয়ে সব ধরনের যান চলাচল বন্ধ রয়েছে। এতে সেতুর দুই পাশে যানবাহনের দীর্ঘ সারি তৈরি হয়েছে। ভোগান্তিতে পড়েছেন স্থানীয় বাসিন্দারা। অনেকে বাধ্য হয়ে ঝুঁকি নিয়ে নৌকায় নদী পারাপার হচ্ছেন। সেতুর দুই প্রান্তে সড়ক ও জনপথ বিভাগের (সওজ) সতর্কতামূলক সাইনবোর্ড রয়েছে। তাতে ১০ টনের বেশি ওজনের যান চলাচল নিষিদ্ধ বলে উল্লেখ করা হয়েছে। তবে স্থানীয়দের অভিযোগ, নিষেধাজ্ঞা থাকলেও প্রতিনিয়ত অতিরিক্ত ওজনের যান চলাচল অব্যাহত র‌য়ে‌ছে। সেতু পাড়ের ব্যবসায়ী ফরিদুল, শফিকুল ও চাঁন মিয়া জানান, শনিবার বিকেলে সোনাহাট স্থলবন্দর থেকে পাথরবোঝাই একটি ট্রাক সেতুতে ওঠার পরপরই স্টিলের অংশ ভেঙে পড়ে। এরপর যান চলাচল বন্ধ হয়ে যায়। এতে স্থলবন্দরের সঙ্গে যোগাযোগ ব্যাহত হওয়ার পাশাপাশি ব্যবসায়িক কার্যক্রমেও প্রভাব পড়েছে। স্থানীয় বাসিন্দারা জানান, ১৮৮৭ সালে ব্রিটিশ আমলে নির্মিত সোনাহাট রেলসেতুটি দীর্ঘদিন ধরে ঝুঁকিপূর্ণ। সেতুটি দিয়ে প্রতিদিন অসংখ্য মানুষ ও যানবাহন চলাচল করে। বিশেষ করে সোনাহাট স্থলবন্দরের পণ্য পরিবহনে এটি গুরুত্বপূর্ণ যোগাযোগ পথ। স্থানীয় বাসিন্দা মেছবাহুল আলম বলেন, ‘রাতের অন্ধকারে মোটরসাইকেল নিয়ে নৌকায় নদী পার হয়েছি। খুবই কষ্ট হয়েছে। কিন্তু উপায় ছিল না। এই সেতু ভূরুঙ্গামারীর দুঃখ।’ জানা গে‌ছে, সেতুটির ঝুঁকিপূর্ণ অবস্থা বিবেচনায় পুরোনো সেতুর দক্ষিণ পাশে দুধকুমার নদের ওপর নতুন একটি আরসিসি গার্ডার সেতু নির্মাণের উদ্যোগ নেয় সড়ক ও জনপথ বিভাগ। ২০১৯ সালে ৬৪৫ দশমিক ০১৫ মিটার দীর্ঘ সেতুটির নির্মাণকাজ শুরু হয়। সেতু ও সংযোগ সড়ক নির্মাণে চুক্তিমূল্য ধরা হয় ১৩৬ কোটি ৩৩ লাখ টাকা। ২০২১ "
               },
               "detailSource": "Original publisher RSS/article; no independent fact-check performed"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/politics/news/1191912",
+              "en": "",
+              "bn": "আওয়ামী লীগের নেতৃত্ব নিয়ে মা-ছেলের দ্বন্দ্ব: রাশেদ খাঁন",
+              "d_en": "",
+              "d_bn": "আওয়ামী লীগের নেতৃত্ব নিয়ে শেখ হাসিনা ও সজীব ওয়াজেদ জয়ের মধ্যে দ্বন্দ্ব তৈরি হয়েছে বলে দাবি করেছেন রাশেদ খাঁন। এ নিয়ে নয়াদিল্লিতে তাদের রুদ্ধদ্বার বৈঠক হয়েছে।",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T03:45:27Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-20",
+              "det": {
+                "upd": "2026-12-20T03:45:27Z",
+                "what": "আওয়ামী লীগের নেতৃত্ব নিয়ে শেখ হাসিনা ও সজীব ওয়াজেদ জয়ের মধ্যে দ্বন্দ্ব তৈরি হয়েছে বলে দাবি করেছেন রাশেদ খাঁন। এ নিয়ে নয়াদিল্লিতে তাদের রুদ্ধদ্বার বৈঠক হয়েছে।"
+              },
+              "detailSource": "Original publisher RSS/article; no independent fact-check performed"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1191911",
+              "en": "",
+              "bn": "ইটনা উপজেলার সাবেক চেয়ারম্যান চৌধুরী কামরুল হাসান গ্রেফতার",
+              "d_en": "",
+              "d_bn": "কিশোরগঞ্জের ইটনা উপজেলার কার্যক্রম নিষিদ্ধ আওয়ামী লীগ সভাপতি ও উপজেলা পরিষদের টানা তিনবারের সাবেক চেয়ারম্যান চৌধুরী কামরুল হাসানকে ঢাকায় গ্রেফতার করেছে আদাবর থানা পুলিশ...",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T03:43:41Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-20",
+              "det": {
+                "upd": "2026-12-20T03:43:41Z",
+                "what": "কিশোরগঞ্জের ইটনা উপজেলার কার্যক্রম নিষিদ্ধ আওয়ামী লীগ সভাপতি ও উপজেলা পরিষদের টানা তিনবারের সাবেক চেয়ারম্যান চৌধুরী কামরুল হাসানকে ঢাকায় গ্রেফতার করেছে আদাবর থানা পুলিশ..."
+              },
+              "detailSource": "Original publisher RSS/article; no independent fact-check performed"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/probash/news/1191910",
+              "en": "",
+              "bn": "কুয়েতে প্রবাসী সাংবাদিক আবু বক্কর পাভেলকে বিদায়ী সংবর্ধনা",
+              "d_en": "",
+              "d_bn": "প্রবাসের কর্মব্যস্ত জীবনে শুধু কর্মস্থল আর বাসার মধ্যে সীমাবদ্ধ না থেকে সামাজিকযোগাযোগ, বন্ধুত্ব ও পারস্পরিক সুসম্পর্ক বাড়ানোর আহ্বান জানিয়েছেন কুয়েতের সাংবাদিক নেতারা...",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T03:40:58Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/bangladesh/district/pq6yo867yt",
+              "en": "",
+              "bn": "কার্যক্রম নিষিদ্ধ আওয়ামী লীগ নেতার ইটাভাটা চালাচ্ছেন বিএনপি নেতা, দখলে বিদ্যালয়ের মাঠও",
+              "d_en": "",
+              "d_bn": "সাবেক সংসদ সদস্য ও কার্যক্রম নিষিদ্ধ আওয়ামী লীগ নেতা এম এ জাহেরের ওই ইটভাটা এখন পরিচালনা করছেন বিএনপি নেতা মোরশেদ আলম।",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T03:30:00Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
             }
           ]
         },
@@ -152537,6 +152803,22 @@
               "language": "bn",
               "sourceLanguage": "bn",
               "publishedAt": "2026-12-20T02:57:41Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/features/panorama/shrinking-shingara-inflation-official-data-fails-capture-1637856",
+              "en": "Shrinking shingara: The inflation official data fails to capture",
+              "bn": "",
+              "d_en": "Bangladesh’s official inflation data overlooks what economists call ‘shrinkflation’, as shrinking sizes and declining quality expose the hidden erosion of consumers’ purchasing power",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "sourceLanguage": "en",
+              "publishedAt": "2026-12-20T03:30:00Z",
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
@@ -175965,7 +176247,7 @@
   "digest": [
     {
       "date": "2026-12-20",
-      "updatedAt": "2026-12-20T03:35:43Z",
+      "updatedAt": "2026-12-20T03:46:48Z",
       "topics": [
         {
           "cat": "bd",
@@ -178825,6 +179107,71 @@
           "url": "https://www.jagonews24.com/country/news/1191908",
           "date": "2026-12-20",
           "publishedAt": "2026-12-20T03:35:59Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "",
+          "title_bn": "আওয়ামী লীগের নেতৃত্ব নিয়ে মা-ছেলের দ্বন্দ্ব: রাশেদ খাঁন",
+          "sourceLanguage": "bn",
+          "translationStatus": "source-language-only",
+          "sum_bn": "আওয়ামী লীগের নেতৃত্ব নিয়ে শেখ হাসিনা ও সজীব ওয়াজেদ জয়ের মধ্যে দ্বন্দ্ব তৈরি হয়েছে বলে দাবি করেছেন রাশেদ খাঁন। এ নিয়ে নয়াদিল্লিতে তাদের রুদ্ধদ্বার বৈঠক হয়েছে।",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/politics/news/1191912",
+          "date": "2026-12-20",
+          "publishedAt": "2026-12-20T03:45:27Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "",
+          "title_bn": "ইটনা উপজেলার সাবেক চেয়ারম্যান চৌধুরী কামরুল হাসান গ্রেফতার",
+          "sourceLanguage": "bn",
+          "translationStatus": "source-language-only",
+          "sum_bn": "কিশোরগঞ্জের ইটনা উপজেলার কার্যক্রম নিষিদ্ধ আওয়ামী লীগ সভাপতি ও উপজেলা পরিষদের টানা তিনবারের সাবেক চেয়ারম্যান চৌধুরী কামরুল হাসানকে ঢাকায় গ্রেফতার করেছে আদাবর থানা পুলিশ...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1191911",
+          "date": "2026-12-20",
+          "publishedAt": "2026-12-20T03:43:41Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "",
+          "title_bn": "কুয়েতে প্রবাসী সাংবাদিক আবু বক্কর পাভেলকে বিদায়ী সংবর্ধনা",
+          "sourceLanguage": "bn",
+          "translationStatus": "source-language-only",
+          "sum_bn": "প্রবাসের কর্মব্যস্ত জীবনে শুধু কর্মস্থল আর বাসার মধ্যে সীমাবদ্ধ না থেকে সামাজিকযোগাযোগ, বন্ধুত্ব ও পারস্পরিক সুসম্পর্ক বাড়ানোর আহ্বান জানিয়েছেন কুয়েতের সাংবাদিক নেতারা...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/probash/news/1191910",
+          "date": "2026-12-20",
+          "publishedAt": "2026-12-20T03:40:58Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "",
+          "title_bn": "কার্যক্রম নিষিদ্ধ আওয়ামী লীগ নেতার ইটাভাটা চালাচ্ছেন বিএনপি নেতা, দখলে বিদ্যালয়ের মাঠও",
+          "sourceLanguage": "bn",
+          "translationStatus": "source-language-only",
+          "sum_bn": "সাবেক সংসদ সদস্য ও কার্যক্রম নিষিদ্ধ আওয়ামী লীগ নেতা এম এ জাহেরের ওই ইটভাটা এখন পরিচালনা করছেন বিএনপি নেতা মোরশেদ আলম।",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/bangladesh/district/pq6yo867yt",
+          "date": "2026-12-20",
+          "publishedAt": "2026-12-20T03:30:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "eco",
+          "title_en": "Shrinking shingara: The inflation official data fails to capture",
+          "title_bn": "",
+          "sourceLanguage": "en",
+          "translationStatus": "source-language-only",
+          "sum_bn": "",
+          "src": "The Business Standard",
+          "url": "https://www.tbsnews.net/features/panorama/shrinking-shingara-inflation-official-data-fails-capture-1637856",
+          "date": "2026-12-20",
+          "publishedAt": "2026-12-20T03:30:00Z",
           "feed": "rss"
         }
       ],
@@ -228237,6 +228584,38 @@
           "status": "open",
           "source": "Teletalk official live jobs list",
           "circularUrl": "https://dcchandpur.teletalk.com.bd/dcchandpurV8/"
+        },
+        {
+          "id": "teletalk-dclakshmipur-2027-01-16",
+          "org_bn": "",
+          "org_en": "DC Office Lakshmipur",
+          "title_en": "Recruitment circular — DC Office Lakshmipur",
+          "title_bn": "নিয়োগ বিজ্ঞপ্তি — DC Office Lakshmipur",
+          "cat": "other",
+          "start": "2026-12-17",
+          "end": "2027-01-16",
+          "note": "Teletalk-এর সরকারি All Government/Semi-Government/Autonomous Jobs তালিকায় LIVE হিসেবে পাওয়া গেছে। পদসংখ্যা, যোগ্যতা, ফি ও সময়সীমার সঠিক বিবরণ অফিসিয়াল বিজ্ঞপ্তি/পোর্টালে যাচাই করুন।",
+          "link": "https://dclakshmipur.teletalk.com.bd/",
+          "added": "2026-12-20",
+          "status": "open",
+          "source": "Teletalk official live jobs list",
+          "circularUrl": "https://admit.dclakshmipur.teletalk.com.bd/"
+        },
+        {
+          "id": "teletalk-tgtdplc-2027-01-15",
+          "org_bn": "",
+          "org_en": "Titas Gas Transmission & Distribution PLC",
+          "title_en": "Recruitment circular — Titas Gas Transmission & Distribution PLC",
+          "title_bn": "নিয়োগ বিজ্ঞপ্তি — Titas Gas Transmission & Distribution PLC",
+          "cat": "other",
+          "start": "2026-12-17",
+          "end": "2027-01-15",
+          "note": "Teletalk-এর সরকারি All Government/Semi-Government/Autonomous Jobs তালিকায় LIVE হিসেবে পাওয়া গেছে। পদসংখ্যা, যোগ্যতা, ফি ও সময়সীমার সঠিক বিবরণ অফিসিয়াল বিজ্ঞপ্তি/পোর্টালে যাচাই করুন।",
+          "link": "https://tgtdplc.teletalk.com.bd/",
+          "added": "2026-12-20",
+          "status": "open",
+          "source": "Teletalk official live jobs list",
+          "circularUrl": "https://admit.tgtdplc.teletalk.com.bd/"
         }
       ]
     },
@@ -228281,7 +228660,7 @@
     ]
   },
   "collectorStatus": {
-    "checkedAt": "2026-12-20T03:36:29Z",
+    "checkedAt": "2026-12-20T03:47:34Z",
     "intervalMinutes": 15,
     "status": "warning",
     "feeds": [
@@ -228295,7 +228674,7 @@
       {
         "source": "Prothom Alo",
         "status": "ok",
-        "items": 28,
+        "items": 29,
         "seconds": 0.1
       },
       {
@@ -228314,7 +228693,7 @@
         "source": "The Daily Star",
         "status": "ok",
         "items": 10,
-        "seconds": 0.8
+        "seconds": 0.0
       },
       {
         "source": "Jugantor",
@@ -228327,7 +228706,7 @@
         "source": "Jago News 24",
         "status": "ok",
         "items": 80,
-        "seconds": 1.3
+        "seconds": 0.4
       },
       {
         "source": "BBC News বাংলা",
@@ -228353,9 +228732,9 @@
     "jobs": {
       "source": "Teletalk official live jobs list",
       "status": "ok",
-      "activeJobs": 42,
-      "circularLinks": 29,
-      "checkedAt": "2026-12-20T03:36:29Z"
+      "activeJobs": 44,
+      "circularLinks": 31,
+      "checkedAt": "2026-12-20T03:47:34Z"
     },
     "privateJobs": {
       "status": "error",
@@ -228365,9 +228744,9 @@
       "checkedAt": "2026-12-19"
     },
     "privateJobsChanged": false,
-    "newRssStories": 1,
+    "newRssStories": 5,
     "existingStoriesEnriched": 0,
-    "legacyPlaceholdersRemoved": 1027,
+    "legacyPlaceholdersRemoved": 1028,
     "titleBackfillAttempts": 2,
     "archiveHeadlinesAdded": 0,
     "jobsChanged": true,
