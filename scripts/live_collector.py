@@ -477,9 +477,9 @@ def parse_api_date(value):
             return dt.datetime.fromisoformat(raw.replace("Z", "+00:00")).date().isoformat()
         except Exception:
             pass
-        for fmt in ("%d-%b-%Y", "%d-%B-%Y", "%d/%m/%Y", "%d-%m-%Y", "%Y/%m/%d"):
+        for fmt in ("%Y-%m-%d %I:%M %p", "%Y-%m-%d %H:%M", "%Y-%m-%dT%H:%M:%S", "%Y-%m-%d", "%d-%b-%Y", "%d-%B-%Y", "%d/%m/%Y", "%d-%m-%Y", "%Y/%m/%d"):
             try:
-                return dt.datetime.strptime(raw[:20], fmt).date().isoformat()
+                return dt.datetime.strptime(raw[:25], fmt).date().isoformat()
             except Exception:
                 continue
     except Exception:
@@ -536,7 +536,9 @@ def _normalize_alljobs_record(record, sector, old_by_id):
     deadline = parse_api_date(_api_value(record, "deadline_date", "deadlineDate", "application_end_date", "applicationEndDate", "end_date", "last_date", "lastDate"))
     start = parse_api_date(_api_value(record, "application_start_date", "applicationStartDate", "start_date", "startDate"))
     status_raw = str(_api_value(record, "status", "job_status", "jobStatus", "application_status")).casefold()
-    if status_raw and not any(x in status_raw for x in ("live", "open", "published", "active")):
+    # Do not reject unfamiliar status labels: the public API may use values
+    # such as "ongoing" or numeric codes. Reject only explicit terminal states.
+    if any(x in status_raw for x in ("expired", "closed", "inactive", "cancelled", "canceled", "draft", "deleted")):
         return None
     if deadline and dt.date.fromisoformat(deadline) < TODAY:
         return None
@@ -589,6 +591,9 @@ def collect_alljobs_api(old_by_id=None):
     if govt is None and private is None:
         raise ValueError("Alljobs API response did not contain govtJobs/privateJobs arrays")
     records = []
+    if govt or private:
+        sample = (govt or private)[0]
+        print("Alljobs API sample fields: " + ", ".join(str(k) for k in sample.keys()) if isinstance(sample, dict) else "Alljobs API sample row is not an object.")
     for sector, rows in (("government", govt or []), ("private", private or [])):
         for row in rows:
             item = _normalize_alljobs_record(row, sector, old_by_id)
