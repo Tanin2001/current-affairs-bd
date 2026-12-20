@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T15:08:17Z",
+  "updatedAt": "2026-12-20T15:09:35Z",
   "note": "Historical archives use up to 30 linked newspaper clippings per month from the Bangladesh Parliament Library e-Clipping service for 2025 and 2026; these are selected linked headlines, not full-text newspaper reproductions. Curated exam-focused Current Affairs are maintained separately in data/current_affairs.json, with Bangladesh and International categories and related MCQs in Quiz Center. The live RSS/Teletalk collector runs on an approximate 15-minute GitHub Actions schedule.",
   "editions": [
     {
       "date": "2026-12-20",
       "source": "live-feed",
-      "updatedAt": "2026-12-20T15:07:50Z",
+      "updatedAt": "2026-12-20T15:09:07Z",
       "title_en": "Daily Current Affairs — 2026-12-20",
       "title_bn": "দৈনিক কারেন্ট অ্যাফেয়ার্স — 2026-12-20",
       "top": [
@@ -969,7 +969,7 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "title-translated",
+              "translationStatus": "source-language-only",
               "translationAttemptedAt": "2026-12-20",
               "translationEngine": "public-google-translate-endpoint"
             },
@@ -987,14 +987,14 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "title-translated",
+              "translationStatus": "source-language-only",
               "translationAttemptedAt": "2026-12-20",
               "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Prothom Alo",
               "url": "https://www.prothomalo.com/video/bangladesh/4d9au7m95m",
-              "en": "",
+              "en": "Law and order forces are doing their duty to keep the situation normal: Home Minister",
               "bn": "পরিস্থিতি স্বাভাবিক রাখতে আইনশৃঙ্খলা বাহিনী তাদের দায়িত্ব পালন করছে: স্বরাষ্ট্রমন্ত্রী",
               "d_en": "",
               "d_bn": "পরিস্থিতি স্বাভাবিক রাখতে আইনশৃঙ্খলা বাহিনী তাদের দায়িত্ব পালন করছে: স্বরাষ্ট্রমন্ত্রী",
@@ -1005,12 +1005,14 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only"
+              "translationStatus": "title-translated",
+              "translationAttemptedAt": "2026-12-20",
+              "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Prothom Alo",
               "url": "https://www.prothomalo.com/bangladesh/4e8wuxue8l",
-              "en": "",
+              "en": "If attacks on the press cannot be prevented, democracy-rule of law becomes a hollow bully",
               "bn": "সংবাদপত্রে হামলা ঠেকাতে না পারলে গণতন্ত্র–আইনের শাসন ফাঁপা বুলি হয়ে দাঁড়ায়",
               "d_en": "",
               "d_bn": "সংবাদপত্রে হামলা ঠেকাতে না পারলে গণতন্ত্র–আইনের শাসন ফাঁপা বুলি হয়ে দাঁড়ায়",
@@ -1021,7 +1023,9 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only"
+              "translationStatus": "title-translated",
+              "translationAttemptedAt": "2026-12-20",
+              "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Prothom Alo",
@@ -71814,7 +71818,7 @@
     {
       "date": "2026-12",
       "source": "researched-archive",
-      "updatedAt": "2026-12-20T15:07:50Z",
+      "updatedAt": "2026-12-20T15:09:07Z",
       "title_en": "December 2026 — Monthly Affairs",
       "title_bn": "মাসিক কারেন্ট অ্যাফেয়ার্স — ডিসেম্বর ২০২৬",
       "top": [
@@ -98191,7 +98195,7 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "title-translated",
+              "translationStatus": "source-language-only",
               "translationAttemptedAt": "2026-12-20",
               "translationEngine": "public-google-translate-endpoint"
             },
@@ -98209,14 +98213,14 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "title-translated",
+              "translationStatus": "source-language-only",
               "translationAttemptedAt": "2026-12-20",
               "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Prothom Alo",
               "url": "https://www.prothomalo.com/video/bangladesh/4d9au7m95m",
-              "en": "",
+              "en": "Law and order forces are doing their duty to keep the situation normal: Home Minister",
               "bn": "পরিস্থিতি স্বাভাবিক রাখতে আইনশৃঙ্খলা বাহিনী তাদের দায়িত্ব পালন করছে: স্বরাষ্ট্রমন্ত্রী",
               "d_en": "",
               "d_bn": "পরিস্থিতি স্বাভাবিক রাখতে আইনশৃঙ্খলা বাহিনী তাদের দায়িত্ব পালন করছে: স্বরাষ্ট্রমন্ত্রী",
@@ -98227,12 +98231,14 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only"
+              "translationStatus": "title-translated",
+              "translationAttemptedAt": "2026-12-20",
+              "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Prothom Alo",
               "url": "https://www.prothomalo.com/bangladesh/4e8wuxue8l",
-              "en": "",
+              "en": "If attacks on the press cannot be prevented, democracy-rule of law becomes a hollow bully",
               "bn": "সংবাদপত্রে হামলা ঠেকাতে না পারলে গণতন্ত্র–আইনের শাসন ফাঁপা বুলি হয়ে দাঁড়ায়",
               "d_en": "",
               "d_bn": "সংবাদপত্রে হামলা ঠেকাতে না পারলে গণতন্ত্র–আইনের শাসন ফাঁপা বুলি হয়ে দাঁড়ায়",
@@ -98243,7 +98249,9 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only"
+              "translationStatus": "title-translated",
+              "translationAttemptedAt": "2026-12-20",
+              "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Prothom Alo",
@@ -135000,7 +135008,7 @@
     {
       "date": "2026",
       "source": "researched-archive",
-      "updatedAt": "2026-12-20T15:07:50Z",
+      "updatedAt": "2026-12-20T15:09:07Z",
       "title_en": "Yearly Current Affairs — 2026",
       "title_bn": "বার্ষিক কারেন্ট অ্যাফেয়ার্স — ২০২৬",
       "top": [
@@ -161859,7 +161867,7 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "title-translated",
+              "translationStatus": "source-language-only",
               "translationAttemptedAt": "2026-12-20",
               "translationEngine": "public-google-translate-endpoint"
             },
@@ -161877,14 +161885,14 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "title-translated",
+              "translationStatus": "source-language-only",
               "translationAttemptedAt": "2026-12-20",
               "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Prothom Alo",
               "url": "https://www.prothomalo.com/video/bangladesh/4d9au7m95m",
-              "en": "",
+              "en": "Law and order forces are doing their duty to keep the situation normal: Home Minister",
               "bn": "পরিস্থিতি স্বাভাবিক রাখতে আইনশৃঙ্খলা বাহিনী তাদের দায়িত্ব পালন করছে: স্বরাষ্ট্রমন্ত্রী",
               "d_en": "",
               "d_bn": "পরিস্থিতি স্বাভাবিক রাখতে আইনশৃঙ্খলা বাহিনী তাদের দায়িত্ব পালন করছে: স্বরাষ্ট্রমন্ত্রী",
@@ -161895,12 +161903,14 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only"
+              "translationStatus": "title-translated",
+              "translationAttemptedAt": "2026-12-20",
+              "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Prothom Alo",
               "url": "https://www.prothomalo.com/bangladesh/4e8wuxue8l",
-              "en": "",
+              "en": "If attacks on the press cannot be prevented, democracy-rule of law becomes a hollow bully",
               "bn": "সংবাদপত্রে হামলা ঠেকাতে না পারলে গণতন্ত্র–আইনের শাসন ফাঁপা বুলি হয়ে দাঁড়ায়",
               "d_en": "",
               "d_bn": "সংবাদপত্রে হামলা ঠেকাতে না পারলে গণতন্ত্র–আইনের শাসন ফাঁপা বুলি হয়ে দাঁড়ায়",
@@ -161911,7 +161921,9 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only"
+              "translationStatus": "title-translated",
+              "translationAttemptedAt": "2026-12-20",
+              "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Prothom Alo",
@@ -199381,7 +199393,7 @@
   "digest": [
     {
       "date": "2026-12-20",
-      "updatedAt": "2026-12-20T15:07:50Z",
+      "updatedAt": "2026-12-20T15:09:07Z",
       "topics": [
         {
           "cat": "bd",
@@ -200064,7 +200076,7 @@
           "title_en": "Naushaba will be seen in the story of women becoming self-reliant",
           "title_bn": "নারীর স্বাবলম্বী হওয়ার গল্পে দেখা যাবে নওশাবাকে",
           "sourceLanguage": "bn",
-          "translationStatus": "title-translated",
+          "translationStatus": "source-language-only",
           "sum_bn": "নারীর স্বাবলম্বী হওয়ার গল্পে দেখা যাবে নওশাবাকে",
           "src": "Jago News 24",
           "url": "https://www.jagonews24.com/entertainment/news/1191852",
@@ -200077,7 +200089,7 @@
           "title_en": "Feni Journalist Forum Dhaka President Mizan Editor Zafar",
           "title_bn": "ফেনী সাংবাদিক ফোরাম ঢাকার সভাপতি মিজান সম্পাদক জাফর",
           "sourceLanguage": "bn",
-          "translationStatus": "title-translated",
+          "translationStatus": "source-language-only",
           "sum_bn": "ফেনী সাংবাদিক ফোরাম ঢাকার সভাপতি মিজান সম্পাদক জাফর",
           "src": "Jago News 24",
           "url": "https://www.jagonews24.com/mass-media/news/1191851",
@@ -200087,10 +200099,10 @@
         },
         {
           "cat": "bd",
-          "title_en": "",
+          "title_en": "Law and order forces are doing their duty to keep the situation normal: Home Minister",
           "title_bn": "পরিস্থিতি স্বাভাবিক রাখতে আইনশৃঙ্খলা বাহিনী তাদের দায়িত্ব পালন করছে: স্বরাষ্ট্রমন্ত্রী",
           "sourceLanguage": "bn",
-          "translationStatus": "source-language-only",
+          "translationStatus": "title-translated",
           "sum_bn": "পরিস্থিতি স্বাভাবিক রাখতে আইনশৃঙ্খলা বাহিনী তাদের দায়িত্ব পালন করছে: স্বরাষ্ট্রমন্ত্রী",
           "src": "Prothom Alo",
           "url": "https://www.prothomalo.com/video/bangladesh/4d9au7m95m",
@@ -200100,10 +200112,10 @@
         },
         {
           "cat": "bd",
-          "title_en": "",
+          "title_en": "If attacks on the press cannot be prevented, democracy-rule of law becomes a hollow bully",
           "title_bn": "সংবাদপত্রে হামলা ঠেকাতে না পারলে গণতন্ত্র–আইনের শাসন ফাঁপা বুলি হয়ে দাঁড়ায়",
           "sourceLanguage": "bn",
-          "translationStatus": "source-language-only",
+          "translationStatus": "title-translated",
           "sum_bn": "সংবাদপত্রে হামলা ঠেকাতে না পারলে গণতন্ত্র–আইনের শাসন ফাঁপা বুলি হয়ে দাঁড়ায়",
           "src": "Prothom Alo",
           "url": "https://www.prothomalo.com/bangladesh/4e8wuxue8l",
@@ -258373,7 +258385,7 @@
     ]
   },
   "collectorStatus": {
-    "checkedAt": "2026-12-20T15:08:17Z",
+    "checkedAt": "2026-12-20T15:09:35Z",
     "intervalMinutes": 15,
     "status": "warning",
     "feeds": [
@@ -258381,26 +258393,26 @@
         "source": "Bangla News 24",
         "status": "error",
         "items": 0,
-        "seconds": 6.8,
-        "message": "Request failed after 3 attempts: HTTP Error 404: Not Found"
+        "seconds": 6.1,
+        "message": "Request failed after 3 attempts: HTTP Error 403: Forbidden"
       },
       {
         "source": "Prothom Alo",
         "status": "ok",
         "items": 73,
-        "seconds": 0.0
+        "seconds": 0.1
       },
       {
         "source": "bdnews24",
         "status": "ok",
         "items": 20,
-        "seconds": 0.0
+        "seconds": 0.2
       },
       {
         "source": "The Business Standard",
         "status": "ok",
         "items": 20,
-        "seconds": 0.0
+        "seconds": 0.1
       },
       {
         "source": "The Daily Star",
@@ -258419,7 +258431,7 @@
         "source": "Jago News 24",
         "status": "ok",
         "items": 80,
-        "seconds": 2.5
+        "seconds": 1.0
       },
       {
         "source": "BBC News বাংলা",
@@ -258431,23 +258443,24 @@
         "source": "BBC World",
         "status": "ok",
         "items": 21,
-        "seconds": 0.0
+        "seconds": 0.1
       },
       {
         "source": "UN News",
-        "status": "ok",
-        "items": 7,
-        "seconds": 0.0
+        "status": "warning",
+        "items": 0,
+        "seconds": 0.1,
+        "message": "Feed responded, but no recent items could be parsed."
       }
     ],
-    "feedSuccess": 8,
+    "feedSuccess": 7,
     "feedTotal": 10,
     "jobs": {
       "source": "Alljobs by Teletalk public published-jobs API",
       "status": "ok",
       "activeJobs": 20,
       "privateJobs": 0,
-      "checkedAt": "2026-12-20T15:08:17Z"
+      "checkedAt": "2026-12-20T15:09:35Z"
     },
     "privateJobs": {
       "status": "error",
@@ -258459,7 +258472,7 @@
     "privateJobsChanged": false,
     "newRssStories": 0,
     "existingStoriesEnriched": 0,
-    "legacyPlaceholdersRemoved": 1468,
+    "legacyPlaceholdersRemoved": 1466,
     "titleBackfillAttempts": 2,
     "archiveHeadlinesAdded": 0,
     "jobsChanged": false,
