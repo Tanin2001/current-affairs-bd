@@ -608,7 +608,7 @@ def collect_jagojobs_private(old_by_id=None):
                     "sourceCheckedAt": NOW.isoformat(timespec="seconds"),
                     "org_en": entry["company"],
                     "title_en": entry["title"],
-                    "title_bn": entry["title"],
+                    "title_bn": "",
                     "cat": "other",
                     "start": published,
                     "end": deadline,
