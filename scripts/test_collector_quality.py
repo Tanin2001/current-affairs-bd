@@ -163,6 +163,20 @@ class CollectorQualityTests(unittest.TestCase):
             "bd",
         )
 
+    def test_routine_personality_and_ceremonial_headlines_are_excluded(self):
+        self.assertFalse(collector.archive_rules.exam_relevance(
+            "অসুস্থ হেফাজত আমিরকে দেখতে হাসপাতালে নেতারা", ""
+        ))
+        self.assertFalse(collector.archive_rules.exam_relevance(
+            "স্লোগানে প্রবাসী দিবস পালন", ""
+        ))
+        self.assertFalse(collector.archive_rules.exam_relevance(
+            "Leaders visited the hospital to see an ill party chief", ""
+        ))
+        self.assertTrue(collector.archive_rules.exam_relevance(
+            "Bangladesh signs a new bilateral trade agreement", ""
+        ))
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
