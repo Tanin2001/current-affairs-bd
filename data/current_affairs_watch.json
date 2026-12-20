@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-20T21:03:33+06:00",
+  "checkedAt": "2026-12-20T21:05:04+06:00",
   "status": "warning",
   "feedSuccess": 8,
   "feedTotal": 10,
-  "newItems": 7,
+  "newItems": 1,
   "translatedTitles": 2,
   "feeds": [
     {
@@ -66,7 +66,7 @@
       "category": "bd",
       "date": "2026-12-20",
       "title": "Governor asks banks to raise per capita loans to Tk 30,000 nationwide",
-      "title_bn": "",
+      "title_bn": "সারাদেশে মাথাপিছু ঋণ ৩০ হাজার টাকায় বাড়াতে ব্যাংকগুলোকে নির্দেশ গভর্নর",
       "summary": "He wants 45 percent to go to corporate borrowers, 35 percent to cottage, micro, small and medium enterprises (CMSME), and 20 percent to retail customers by the end of the next year",
       "source": "The Daily Star",
       "url": "https://www.thedailystar.net/business/news/governor-asks-banks-raise-capita-loans-tk-30000-nationwide-4365436",
@@ -105,7 +105,7 @@
       "category": "bd",
       "date": "2026-12-20",
       "title": "Trump says report on election fraud, foreign interference submitted on time",
-      "title_bn": "",
+      "title_bn": "ট্রাম্প বলেছেন, নির্বাচনী জালিয়াতি, বিদেশি হস্তক্ষেপের প্রতিবেদন যথাসময়ে জমা দেওয়া হয়েছে",
       "summary": "Trump says report on election fraud, foreign interference submitted on time, remains classified.",
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/worldbiz/usa/trump-says-report-election-fraud-foreign-interference-submitted-time-1638506",
