@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-20T09:46:31+06:00",
+  "checkedAt": "2026-12-20T10:04:55+06:00",
   "status": "warning",
   "feedSuccess": 8,
   "feedTotal": 10,
-  "newItems": 7,
+  "newItems": 1,
   "translatedTitles": 0,
   "feeds": [
     {
@@ -42,7 +42,7 @@
     {
       "source": "Jago News 24",
       "status": "ok",
-      "items": 0
+      "items": 1
     },
     {
       "source": "BBC News বাংলা",
@@ -83,6 +83,19 @@
       "summary": "সাবেক সংসদ সদস্য ও কার্যক্রম নিষিদ্ধ আওয়ামী লীগ নেতা এম এ জাহেরের ওই ইটভাটা এখন পরিচালনা করছেন বিএনপি নেতা মোরশেদ আলম।",
       "source": "Prothom Alo",
       "url": "https://www.prothomalo.com/bangladesh/district/pq6yo867yt",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-36a92ddbc7824aaf",
+      "category": "intl",
+      "date": "2026-12-20",
+      "title": "ইরানের সরকার পতনের আশা ছেড়ে নতুন কৌশলে ইসরায়েলের নতুন প্রধানমন্ত্রী",
+      "title_bn": "",
+      "summary": "ইরানের সরকার পতনের লক্ষ্য থেকে সরে এসে দেশটির উচ্চমাত্রায় সমৃদ্ধ ইউরেনিয়ামের মজুত নিয়ন্ত্রণে গুরুত্ব দিচ্ছে ইসরায়েলের নতুন সরকার....",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/international/news/1191917",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
