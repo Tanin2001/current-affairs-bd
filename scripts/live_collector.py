@@ -463,6 +463,147 @@ def teletalk_titles(org_en: str, org_bn: str = "") -> tuple[str, str]:
     )
 
 
+class JagoJobsHomepageParser(HTMLParser):
+    """Read only public job-card links grouped under employer headings."""
+    def __init__(self):
+        super().__init__()
+        self.company = ""
+        self.anchor = None
+        self.entries = []
+
+    def handle_starttag(self, tag, attrs):
+        if tag.lower() == "a":
+            attrs = dict(attrs)
+            self.anchor = {"href": attrs.get("href", ""), "text": []}
+
+    def handle_data(self, data):
+        if self.anchor is not None:
+            self.anchor["text"].append(data)
+
+    def handle_endtag(self, tag):
+        if tag.lower() != "a" or self.anchor is None:
+            return
+        href = urljoin("https://jagojobs.com/", self.anchor.get("href", ""))
+        label = clean(" ".join(self.anchor.get("text", [])))
+        self.anchor = None
+        if not href or not label:
+            return
+        path = urlparse(href).path
+        parts = [part for part in path.split("/") if part]
+        if "company-jobs" in parts:
+            if "view all" not in label.casefold():
+                self.company = label
+            return
+        # Individual JagoJobs cards use a category slug followed by a numeric ID.
+        if len(parts) >= 2 and parts[-1].isdigit() and parts[-2] != "company-jobs":
+            if is_private_jagojobs_employer(self.company):
+                self.entries.append({
+                    "company": self.company,
+                    "title": label,
+                    "url": href,
+                    "id": parts[-1],
+                })
+
+
+def is_private_jagojobs_employer(name: str) -> bool:
+    value = clean(name).casefold()
+    if not value:
+        return False
+    government_markers = (
+        "bangladesh", "ministry", "directorate", "university", "commission",
+        "police", "office", "authority", "department", "government", "govt",
+        "board", "tax commissioner", "railway", "port authority", "bepza",
+        "post directorate", "prime minister", "customs", "district",
+    )
+    if any(marker in value for marker in government_markers):
+        return False
+    private_markers = (
+        "group", "limited", " ltd", "plc", "industries", "pharmaceuticals",
+        "pharma", "garments", "textile", "telecom", "communications",
+        "holdings", "trading", "motors", "corporation",
+    )
+    return any(marker in value for marker in private_markers)
+
+
+def parse_jagojobs_detail_dates(page: str) -> tuple[str, str]:
+    """Extract published/deadline dates from a public job-detail page."""
+    text = clean(page)
+    deadline_match = re.search(
+        r"Deadline\\s*:?\\s*(\\d{1,2}\\s+[A-Za-z]{3,12}\\s+20\\d{2})",
+        text, re.I,
+    )
+    published_match = re.search(
+        r"Published\\s*:?\\s*(\\d{1,2}\\s+[A-Za-z]{3,12}\\s+20\\d{2})",
+        text, re.I,
+    )
+
+    def normalize(match):
+        if not match:
+            return ""
+        for fmt in ("%d %b %Y", "%d %B %Y"):
+            try:
+                return dt.datetime.strptime(match.group(1), fmt).date().isoformat()
+            except Exception:
+                continue
+        return ""
+
+    return normalize(published_match), normalize(deadline_match)
+
+
+def collect_jagojobs_private(old_by_id=None):
+    """Collect a small set of public private-sector listings from JagoJobs.
+
+    The collector checks its public robots policy through job_source_probe.py,
+    requests only the public homepage and at most 12 linked job detail pages,
+    and stores only title, employer, published/deadline dates and source URL.
+    """
+    old_by_id = old_by_id or {}
+    try:
+        raw = fetch("https://jagojobs.com/", timeout=18, retries=2).decode("utf-8", "replace")
+        parser = JagoJobsHomepageParser()
+        parser.feed(raw)
+        unique = {}
+        for entry in parser.entries:
+            unique[entry["id"]] = entry
+        candidates = list(unique.values())[:12]
+
+        def enrich(entry):
+            try:
+                detail = fetch(entry["url"], timeout=12, retries=1).decode("utf-8", "replace")
+                published, deadline = parse_jagojobs_detail_dates(detail)
+                if not deadline or dt.date.fromisoformat(deadline) < TODAY:
+                    return None
+                ident = "jagojobs-" + entry["id"]
+                old = old_by_id.get(ident, {})
+                return {
+                    "id": ident,
+                    "org_en": entry["company"],
+                    "title_en": entry["title"],
+                    "title_bn": entry["title"],
+                    "cat": "other",
+                    "start": published,
+                    "end": deadline,
+                    "note": "Listed publicly by JagoJobs. The deadline is shown as reported by the source; confirm eligibility and all instructions on the original listing and employer page.",
+                    "link": entry["url"],
+                    "added": old.get("added", TODAY.isoformat()),
+                    "status": "open",
+                    "sector": "private",
+                    "source": "JagoJobs public listing",
+                }
+            except Exception as exc:
+                print(f"JagoJobs detail skipped ({entry.get('url')}): {exc}", file=sys.stderr)
+                return None
+
+        with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
+            rows = list(pool.map(enrich, candidates))
+        items = [row for row in rows if row]
+        print(f"JagoJobs public listings: {len(candidates)} checked; {len(items)} current private vacancies with verified source deadlines.")
+        return items
+    except Exception as exc:
+        print(f"JagoJobs public listing check unavailable: {exc}", file=sys.stderr)
+        return []
+
+
 def parse_api_date(value):
     """Normalize public Alljobs API date fields to YYYY-MM-DD."""
     if value is None:
@@ -619,11 +760,14 @@ def collect_jobs():
     try:
         api_items = collect_alljobs_api(old_by_id)
         if api_items:
+            private_items = collect_jagojobs_private(old_by_id)
+            api_items.extend(private_items)
             TELETALK_STATUS = {
                 "source": "Alljobs by Teletalk public published-jobs API",
                 "status": "ok",
                 "activeJobs": len([x for x in api_items if x.get("sector") == "government"]),
                 "privateJobs": len([x for x in api_items if x.get("sector") == "private"]),
+                "privateSources": ["JagoJobs public listings"],
             }
             return api_items
         print("Alljobs API returned no current rows; falling back to the legacy official live-jobs index.", file=sys.stderr)
@@ -671,14 +815,18 @@ def collect_jobs():
                 "sector":"government",
             })
         circular_links = enrich_official_circular_links(items)
+        private_items = collect_jagojobs_private(old_by_id)
+        items.extend(private_items)
         if items:
             TELETALK_STATUS = {
                 "source": "Teletalk official live jobs list (legacy fallback)",
                 "status": "ok",
-                "activeJobs": len(items),
+                "activeJobs": len([x for x in items if (x.get("sector") or "government") == "government"]),
+                "privateJobs": len([x for x in items if x.get("sector") == "private"]),
+                "privateSources": ["JagoJobs public listings"],
                 "circularLinks": circular_links,
             }
-            print(f"Teletalk legacy fallback: {len(items)} active jobs; {circular_links} official circular links found.")
+            print(f"Teletalk legacy fallback: {TELETALK_STATUS['activeJobs']} government and {TELETALK_STATUS['privateJobs']} private jobs; {circular_links} official circular links found.")
             return items
         TELETALK_STATUS = {"source": "Alljobs by Teletalk + legacy official live jobs list", "status": "warning", "activeJobs": 0, "message": "No current public job rows were returned by either official source."}
         print("No live Teletalk rows were recognized.", file=sys.stderr)
