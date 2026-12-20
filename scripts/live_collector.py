@@ -454,6 +454,15 @@ def enrich_official_circular_links(items: list[dict]) -> int:
     return found
 
 
+def teletalk_titles(org_en: str, org_bn: str = "") -> tuple[str, str]:
+    """Use a transparent recruitment label when the live index omits individual post titles."""
+    org_en = clean(org_en) or "Government organisation"
+    org_bn = clean(org_bn)
+    return f"Recruitment circular — {org_en}", (
+        f"নিয়োগ বিজ্ঞপ্তি — {org_bn}" if org_bn else f"নিয়োগ বিজ্ঞপ্তি — {org_en}"
+    )
+
+
 def collect_jobs():
     global TELETALK_STATUS
     try:
@@ -486,8 +495,8 @@ def collect_jobs():
                 "id":"teletalk-"+ident.lower(),
                 "org_bn":JOB_BN.get(short, ""),
                 "org_en":label,
-                "title_en":label,
-                "title_bn":JOB_BN.get(short, ""),
+                "title_en":teletalk_titles(label, JOB_BN.get(short, ""))[0],
+                "title_bn":teletalk_titles(label, JOB_BN.get(short, ""))[1],
                 "cat":"other",
                 "start":start,
                 "end":end,
