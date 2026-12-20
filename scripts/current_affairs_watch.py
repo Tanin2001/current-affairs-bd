@@ -39,6 +39,9 @@ def category_for(source: str, language: str, title: str, summary: str) -> str:
         "bangladesh", "dhaka", "chattogram", "chittagong", "sylhet",
         "khulna", "rajshahi", "rangpur", "cox's bazar", "বাংলাদেশ",
         "ঢাকা", "চট্টগ্রাম", "সিলেট", "খুলনা", "রাজশাহী", "রংপুর",
+        "padma bridge", "পদ্মা সেতু", "bangladesh bank", "বাংলাদেশ ব্যাংক",
+        "bangladesh parliament", "জাতীয় সংসদ", "জাতীয় সংসদ",
+        "dhaka stock exchange", "ঢাকা স্টক এক্সচেঞ্জ",
     )
     international_markers = (
         "iran", "ইরান", "united states", "যুক্তরাষ্ট্র", "মার্কিন",
@@ -47,6 +50,8 @@ def category_for(source: str, language: str, title: str, summary: str) -> str:
         "palestine", "ফিলিস্তিন", "myanmar", "মিয়ানমার", "nepal", "নেপাল",
         "afghanistan", "আফগানিস্তান", "saudi", "সৌদি", "europe", "ইউরোপ",
         "জাতিসংঘ", "united nations", "brics", "nato", "asean", "বিশ্ব", "আন্তর্জাতিক",
+        "g20", "জি২০", "imf", "আইএমএফ", "world bank", "বিশ্বব্যাংক",
+        "world trade organization", "wto", "european union", "cop30", "cop31",
     )
     local_publishers = {"The Daily Star", "bdnews24", "The Business Standard", "Dhaka Tribune"}
     if any(x in text for x in local_markers):
