@@ -390,6 +390,10 @@ function rCurrentAffairs(a){
   head.appendChild(h('h2','',L==='en'?'📚 Current Affairs':'📚 কারেন্ট অ্যাফেয়ার্স'));
   head.appendChild(h('p','',L==='en'?'Exam-focused Bangladesh and international affairs, with expandable Bangla explanations.':'চাকরির পরীক্ষার উপযোগী বাংলাদেশ ও আন্তর্জাতিক সাম্প্রতিক বিষয়াবলি—বিস্তারিত জানতে প্রতিটি তথ্য খুলুন।'));
   head.appendChild(h('div','src',N(all.length)+(L==='en'?' curated affairs':'টি বাছাইকৃত তথ্য')));
+  var latestCuratedDate=all.length?String(all[0].date||''):'';
+  head.appendChild(h('div','src',(L==='en'?'Latest curated event date: ':'সর্বশেষ সংযোজিত ঘটনার তারিখ: ')+(latestCuratedDate||'—')));
+  head.appendChild(h('p','src',L==='en'?'This section changes only when source-checked bilingual entries are committed to data/current_affairs.json. The 15-minute RSS collector does not update this curated list.':'এই বিভাগে কেবল মূল সূত্র যাচাই করে বাংলা-ইংরেজি তথ্য data/current_affairs.json-এ Commit হলেই নতুন তথ্য আসে। ১৫ মিনিটের RSS Collector এই তালিকা আপডেট করে না।'));
+  head.appendChild(chatResearchLink('btn','🤖 '+(L==='en'?'Research and publish verified affairs':'যাচাই করা Current Affairs যোগ করুন')));
   a.appendChild(head);
   var regions=h('div','chips');
   [['bd','🇧🇩 '+(L==='en'?'Bangladesh Affairs':'বাংলাদেশ বিষয়াবলি')],['intl','🌍 '+(L==='en'?'International Affairs':'আন্তর্জাতিক বিষয়াবলি')]].forEach(function(x){
@@ -530,6 +534,8 @@ async function runFullUpdate(btn){
   var before=storeUpdatedAt||'';
   var beforeCheck=collectorStatus&&collectorStatus.checkedAt||'';
   var beforeWatchCheck=affairsWatchCheckedAt||'';
+  var beforeAffairs='';
+  try{var beforeAffairsResponse=await fetch('data/current_affairs.json?ts='+Date.now(),{cache:'no-store'});if(beforeAffairsResponse.ok)beforeAffairs=await beforeAffairsResponse.text();}catch(e){}
   window.CA_AI_BUSY=true;
   btn.textContent='…';btn.disabled=true;
   try{
@@ -541,13 +547,14 @@ async function runFullUpdate(btn){
       throw new Error(result.message||result.error||('Update request failed ('+response.status+').'));
     }
     toast(L==='en'?'Priority update started: Current Affairs source leads, Private & Government Jobs, then news and archives. Waiting for results…':'Priority update শুরু হয়েছে: Current Affairs-এর নতুন সূত্র, বেসরকারি ও সরকারি চাকরি, তারপর খবর ও আর্কাইভ। ফলাফলের অপেক্ষা করছি…');
-    var completed=false,contentChanged=false;
+    var completed=false,contentChanged=false,curatedChanged=false;
     for(var attempt=0;attempt<18;attempt++){
       await new Promise(function(resolve){setTimeout(resolve,10000)});
       await window.StaticDB.reloadAll();
       var latestCheck=collectorStatus&&collectorStatus.checkedAt||'';
       var latestWatchCheck=affairsWatchCheckedAt||'';
       contentChanged=(!!storeUpdatedAt&&storeUpdatedAt!==before)||(!!latestWatchCheck&&latestWatchCheck!==beforeWatchCheck);
+      try{var afterAffairsResponse=await fetch('data/current_affairs.json?ts='+Date.now(),{cache:'no-store'});if(afterAffairsResponse.ok){var afterAffairs=await afterAffairsResponse.text();curatedChanged=!!beforeAffairs&&afterAffairs!==beforeAffairs;}}catch(e){}
       if(latestCheck&&latestCheck!==beforeCheck){
         completed=true;
         break;
@@ -556,8 +563,10 @@ async function runFullUpdate(btn){
     var health=collectorStatus||{};
     var jobHealth=health.jobs||{};
     var feedHealth=(health.feedSuccess||0)+'/'+(health.feedTotal||0);
-    if(contentChanged){
-      toast(L==='en'?'New website data published successfully.':'নতুন ওয়েবসাইট তথ্য সফলভাবে প্রকাশিত হয়েছে।');
+    if(curatedChanged){
+      toast(L==='en'?'Curated Current Affairs were updated and published.':'Curated Current Affairs-এর তথ্য আপডেট ও প্রকাশিত হয়েছে।');
+    }else if(contentChanged){
+      toast(L==='en'?'RSS/jobs/news data updated. Curated Current Affairs did NOT change; use “Open ChatGPT research” to research and publish verified affairs.':'RSS/চাকরি/সংবাদ আপডেট হয়েছে। কিন্তু মূল Current Affairs অপরিবর্তিত—যাচাইকৃত তথ্য যোগ করতে “ChatGPT দিয়ে Research করুন” ব্যবহার করুন।');
     }else if(completed){
       var privateCount=privateJobStatus&&privateJobStatus.activeJobs||0;
       var privateState=privateJobStatus&&privateJobStatus.status||'unknown';
