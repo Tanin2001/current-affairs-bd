@@ -529,11 +529,11 @@ def parse_jagojobs_detail_dates(page: str) -> tuple[str, str]:
     """Extract published/deadline dates from a public job-detail page."""
     text = clean(page)
     deadline_match = re.search(
-        r"Deadline\\s*:?\\s*(\\d{1,2}\\s+[A-Za-z]{3,12}\\s+20\\d{2})",
+        r"Deadline\s*:?\s*(\d{1,2}\s+[A-Za-z]{3,12}\s+20\d{2})",
         text, re.I,
     )
     published_match = re.search(
-        r"Published\\s*:?\\s*(\\d{1,2}\\s+[A-Za-z]{3,12}\\s+20\\d{2})",
+        r"Published\s*:?\s*(\d{1,2}\s+[A-Za-z]{3,12}\s+20\d{2})",
         text, re.I,
     )
 
