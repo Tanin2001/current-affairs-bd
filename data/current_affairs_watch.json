@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-20T21:19:09+06:00",
+  "checkedAt": "2026-12-20T21:52:09+06:00",
   "status": "warning",
   "feedSuccess": 8,
   "feedTotal": 10,
-  "newItems": 0,
-  "translatedTitles": 0,
+  "newItems": 5,
+  "translatedTitles": 3,
   "feeds": [
     {
       "source": "Bangla News 24",
@@ -16,7 +16,7 @@
     {
       "source": "Prothom Alo",
       "status": "ok",
-      "items": 3
+      "items": 4
     },
     {
       "source": "bdnews24",
@@ -26,12 +26,12 @@
     {
       "source": "The Business Standard",
       "status": "ok",
-      "items": 4
+      "items": 6
     },
     {
       "source": "The Daily Star",
       "status": "ok",
-      "items": 1
+      "items": 0
     },
     {
       "source": "Jugantor",
@@ -57,7 +57,7 @@
     {
       "source": "UN News",
       "status": "ok",
-      "items": 0
+      "items": 4
     }
   ],
   "items": [
@@ -70,6 +70,32 @@
       "summary": "He wants 45 percent to go to corporate borrowers, 35 percent to cottage, micro, small and medium enterprises (CMSME), and 20 percent to retail customers by the end of the next year",
       "source": "The Daily Star",
       "url": "https://www.thedailystar.net/business/news/governor-asks-banks-raise-capita-loans-tk-30000-nationwide-4365436",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-62dee8ef1b65397a",
+      "category": "bd",
+      "date": "2026-12-20",
+      "title": "&#039;I feel unsafe&#039;: Cox&#039;s Bazar Bar president alleges assault, abduction attempt by ex-Chhatra Dal leader",
+      "title_bn": "'আমি অনিরাপদ বোধ করছি': সাবেক ছাত্রদল নেতাকে লাঞ্ছিত ও অপহরণের চেষ্টার অভিযোগ কক্সবাজার বারের সভাপতির",
+      "summary": "Lawyers have announced a two-hour work stoppage and protest, warning of further action if those involved are not arrested within 24 hours.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/bangladesh/i-feel-unsafe-coxs-bazar-bar-president-alleges-assault-abduction-attempt-ex-chhatra-dal",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-870cd83298dfffd0",
+      "category": "bd",
+      "date": "2026-12-20",
+      "title": "JS body recommends to keep commodity prices affordable during Ramadan",
+      "title_bn": "রমজানে পণ্যের দাম সাশ্রয়ী রাখার সুপারিশ করেছে জেএস বডি",
+      "summary": "The committee recommended that the Ministry of Commerce take steps to ensure that small traders, alongside large millers and traders, get opportunities to export aromatic rice.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/bangladesh/js-body-recommends-keep-commodity-prices-affordable-during-ramadan-1638621",
       "language": "en",
       "verified": false,
       "recordType": "publisher-headline"
@@ -240,6 +266,19 @@
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/features/panorama/shrinking-shingara-inflation-official-data-fails-capture-1637856",
       "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-b755a4e0934af3ff",
+      "category": "bd",
+      "date": "2026-12-20",
+      "title": "বন্ধুত্বের তথ্য প্রকাশ না করায় কানাডার প্রধানমন্ত্রীকে ১০০ ডলার জরিমানা",
+      "title_bn": "",
+      "summary": "",
+      "source": "Prothom Alo",
+      "url": "https://nagorik.prothomalo.com/durporobash/ayw1vhshky",
+      "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
     },
@@ -421,6 +460,19 @@
       "summary": "সাবেক সংসদ সদস্য ও কার্যক্রম নিষিদ্ধ আওয়ামী লীগ নেতা এম এ জাহেরের ওই ইটভাটা এখন পরিচালনা করছেন বিএনপি নেতা মোরশেদ আলম।",
       "source": "Prothom Alo",
       "url": "https://www.prothomalo.com/bangladesh/district/pq6yo867yt",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-3ba5602357a31a12",
+      "category": "bd",
+      "date": "2026-12-20",
+      "title": "বিজেএসএ ভোটের কারিগরি নিরীক্ষায় প্রার্থীদের পক্ষেও থাকবেন বিশেষজ্ঞ",
+      "title_bn": "",
+      "summary": "বিজেএসএর ২০২৭ মেয়াদের কার্যনির্বাহী কমিটির নির্বাচন ঘিরে বিতর্ক নিরসনে সোমবার কারিগরি নিরীক্ষা হবে। এতে প্রার্থীদের মনোনীত বিশেষজ্ঞরাও থাকতে পারবেন।",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/law-courts/news/1192187",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
@@ -785,58 +837,6 @@
       "summary": "The chief justice made the remarks at the 61st annual conference of the Bangladesh Judicial Service Association in Dhaka today (19 December).",
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/bangladesh/unconstitutional-laws-will-be-struck-down-chief-justice-1637326",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-03cfd07e14812c46",
-      "category": "intl",
-      "date": "2026-12-19",
-      "title": "India Supreme Court asks West Bengal to review welfare benefit denial to those excluded from voter list",
-      "title_bn": "ভারতের সুপ্রিম কোর্ট পশ্চিমবঙ্গকে ভোটার তালিকা থেকে বাদ পড়াদের কল্যাণ সুবিধা প্রত্যাখ্যান পর্যালোচনা করতে বলেছে",
-      "summary": "The court observed that social security measures are essential to a person’s life and therefore fall within the fundamental rights guaranteed under Article 21 of the Constitution, which protects the right to life and personal liberty.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/world/south-asia/india-supreme-court-asks-west-bengal-review-welfare-benefit-denial-those-excluded",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-67870c0c42154a96",
-      "category": "intl",
-      "date": "2026-12-19",
-      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-      "title_bn": "ন্যাটো দেশের জলসীমায় তিনটি পণ্যবাহী জাহাজে হামলার জন্য রাশিয়াকে অভিযুক্ত করেছে রোমানিয়া",
-      "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-aa3605cad12537cd",
-      "category": "intl",
-      "date": "2026-12-18",
-      "title": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
-      "title_bn": "গাজায় ঝড়ের আঘাতে প্রচণ্ড ঠান্ডায় নবজাতকের মৃত্যু হয়েছে",
-      "summary": "The UN aid coordination office (OCHA) on Friday reported the death of an 11-day-old baby, who passed away from exposure to extreme cold in Gaza on 10 December – the second such child death so far this winter.",
-      "source": "UN News",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169035",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-63e8d607258fb591",
-      "category": "intl",
-      "date": "2026-12-18",
-      "title": "Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave",
-      "title_bn": "জাতিসংঘ শান্তিরক্ষীরা চলে যাওয়ার প্রস্তুতি নেওয়ায় লেবানন 'শূন্যতা আমাদের এড়াতে হবে' সতর্ক করেছে",
-      "summary": "UN&nbsp;peacekeepers will be allowed to keep clearing explosives and supporting the Lebanese Navy as they leave southern Lebanon over the coming year, after the&nbsp;Security Council voted on Friday to shape the final phase of a mission that began in 1978.",
-      "source": "UN News",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169034",
       "language": "en",
       "verified": false,
       "recordType": "publisher-headline"
