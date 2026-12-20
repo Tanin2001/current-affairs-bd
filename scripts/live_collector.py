@@ -471,7 +471,7 @@ def parse_api_date(value):
     if not raw:
         return ""
     try:
-        if re.fullmatch(r"\\d{4}-\\d{2}-\\d{2}", raw):
+        if re.fullmatch(r"\d{4}-\d{2}-\d{2}", raw):
             return dt.date.fromisoformat(raw).isoformat()
         try:
             return dt.datetime.fromisoformat(raw.replace("Z", "+00:00")).date().isoformat()
@@ -484,7 +484,7 @@ def parse_api_date(value):
                 continue
     except Exception:
         pass
-    match = re.search(r"(\\d{4})-(\\d{2})-(\\d{2})", raw)
+    match = re.search(r"(\d{4})-(\d{2})-(\d{2})", raw)
     if match:
         try:
             return dt.date(int(match.group(1)), int(match.group(2)), int(match.group(3))).isoformat()
@@ -636,7 +636,7 @@ def collect_jobs():
         for row in parser.rows:
             cells=[x for x in row["cells"] if x]
             joined=" | ".join(cells)
-            dates=re.findall(r"\\b\\d{2}-[A-Za-z]{3}-\\d{4}\\b", joined)
+            dates=re.findall(r"\b\d{2}-[A-Za-z]{3}-\d{4}\b", joined)
             if len(dates)<2 or "live" not in joined.lower(): continue
             start,end=parse_date(dates[0]),parse_date(dates[1])
             if not start or not end or dt.date.fromisoformat(end)<TODAY: continue
