@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-20T06:02:11+06:00",
+  "checkedAt": "2026-12-20T09:08:19+06:00",
   "status": "warning",
   "feedSuccess": 8,
   "feedTotal": 10,
-  "newItems": 8,
+  "newItems": 10,
   "translatedTitles": 2,
   "feeds": [
     {
@@ -42,7 +42,7 @@
     {
       "source": "Jago News 24",
       "status": "ok",
-      "items": 5
+      "items": 3
     },
     {
       "source": "BBC News বাংলা",
@@ -61,6 +61,45 @@
     }
   ],
   "items": [
+    {
+      "id": "watch-fb0a91032f52af66",
+      "category": "bd",
+      "date": "2026-12-20",
+      "title": "অসুস্থ হেফাজত আমির বাবুনগরীকে দেখতে হাসপাতালে যান এনসিপি নেতারা",
+      "title_bn": "",
+      "summary": "হেফাজতে ইসলাম বাংলাদেশের আমির আল্লামা শাহ মুহিবুল্লাহ বাবুনগরী অসুস্থ হয়ে রাজধানীর এভারকেয়ার হাসপাতালে চিকিৎসাধীন...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/politics/news/1191902",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-8369c78974c1ea60",
+      "category": "bd",
+      "date": "2026-12-20",
+      "title": "‘সবার আগে বাংলাদেশ, দক্ষ হয়ে যাই বিদেশ’ স্লোগানে প্রবাসী দিবস পালন",
+      "title_bn": "",
+      "summary": "মালয়েশিয়ার জোহর বাহরুতে আন্তর্জাতিক অভিবাসী ও জাতীয় প্রবাসী দিবস উদযাপন করা হয়েছে। অনুষ্ঠানে প্রবাসীদের বৈধ চ্যানেলে রেমিট্যান্স পাঠানোর আহ্বান জানানো হয়...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/probash/news/1191900",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-0d48236f08df4540",
+      "category": "bd",
+      "date": "2026-12-20",
+      "title": "দলের চেয়ে দেশ বড়, ঐক্যবদ্ধভাবে কাজ করতে হবে: মীর হেলাল",
+      "title_bn": "",
+      "summary": "‘ব্যক্তির চেয়ে দল বড়, দলের চেয়ে দেশ বড়’ শহীদ রাষ্ট্রপতি জিয়াউর রহমানের এ নীতি অনুসরণ করে সবাইকে ঐক্যবদ্ধভাবে কাজ করার আহ্বান জানিয়েছেন ভূমি ও পার্বত্য চট্টগ্রামবিষয়ক প্রতিমন্ত্রী...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/politics/news/1191894",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
     {
       "id": "watch-e9e4a574636fdc65",
       "category": "intl",
@@ -798,45 +837,6 @@
       "summary": "মান্নার প্রযোজনা প্রতিষ্ঠান থেকে নতুন ছবি, থাকছেন বুবলী-রোশান-ঋতুপর্ণা",
       "source": "Jago News 24",
       "url": "https://www.jagonews24.com/entertainment/news/1191778",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-7b7589b31ea4e15f",
-      "category": "bd",
-      "date": "2026-12-19",
-      "title": "ইউপি নির্বাচনে দলীয় সমর্থন নিয়ে প্রতিবাদ, বিএনপির দুই নেতাকে শোকজ",
-      "title_bn": "",
-      "summary": "ইউপি নির্বাচনে দলীয় সমর্থন নিয়ে প্রতিবাদ, বিএনপির দুই নেতাকে শোকজ",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/country/news/1191767",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-4ddb45ce94b13afa",
-      "category": "bd",
-      "date": "2026-12-19",
-      "title": "মনোনয়ন ফরম সংগ্রহের পরদিনই গ্রেফতার সাবেক ইউপি চেয়ারম্যান",
-      "title_bn": "",
-      "summary": "জয়পুরহাটের ক্ষেতলালে আসন্ন ইউনিয়ন পরিষদ (ইউপি) নির্বাচনে স্বতন্ত্র প্রার্থী হিসেবে মনোনয়ন ফরম সংগ্রহের পরদিনই গ্রেফতার হয়েছেন মামুদপুর...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/country/news/1191658",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-3a1b0810645a40e3",
-      "category": "bd",
-      "date": "2026-12-19",
-      "title": "কুয়েতে প্রবাসী দিবসে চার ব্যক্তি ও প্রতিষ্ঠানকে রেমিট্যান্স পুরস্কার",
-      "title_bn": "",
-      "summary": "যথাযোগ্য মর্যাদা ও উৎসাহ-উদ্দীপনার মধ্য দিয়ে কুয়েতে আন্তর্জাতিক অভিবাসী দিবস ও জাতীয় প্রবাসী দিবস-২০২৬ উদযাপন করেছে বাংলাদেশ দূতাবাস...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/probash/news/1191656",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
