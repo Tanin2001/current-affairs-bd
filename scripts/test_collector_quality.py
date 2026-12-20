@@ -153,6 +153,16 @@ class CollectorQualityTests(unittest.TestCase):
             "bd",
         )
 
+    def test_local_and_global_institution_markers_override_local_publisher_default(self):
+        self.assertEqual(
+            watch.category_for("The Business Standard", "en", "G20 government debt-to-GDP ratios: IMF projections", ""),
+            "intl",
+        )
+        self.assertEqual(
+            watch.category_for("The Business Standard", "en", "Padma Bridge remains open despite closure rumours", ""),
+            "bd",
+        )
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
