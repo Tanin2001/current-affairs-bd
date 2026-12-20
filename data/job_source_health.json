@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-20T03:26:15Z",
+  "checkedAt": "2026-12-20T03:32:47Z",
   "purpose": "availability-only; not proof of a current vacancy",
   "sources": [
     {
@@ -99,7 +99,7 @@
       "httpStatus": 200,
       "finalUrl": "https://bjsc.gov.bd",
       "contentType": "text/html",
-      "bytesRead": 50070,
+      "bytesRead": 49920,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -184,14 +184,14 @@
       "status": "ok",
       "httpStatus": 200,
       "finalUrl": "https://job.bsc.gov.bd/",
-      "contentType": "text/html; charset=UTF-8",
-      "bytesRead": 91845,
+      "contentType": "text/html",
+      "bytesRead": 12039,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
         "rssOrAtom": false,
         "deadlineTerms": false,
-        "jobTerms": true
+        "jobTerms": false
       }
     },
     {
@@ -207,6 +207,64 @@
       "category": "official-government",
       "status": "error",
       "message": "<urlopen error timed out>"
+    },
+    {
+      "name": "Ministry of Public Administration",
+      "url": "https://mopa.gov.bd/",
+      "category": "official-government",
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://mopa.gov.bd/",
+      "contentType": "text/html; charset=utf-8",
+      "bytesRead": 192672,
+      "robotsPolicy": null,
+      "signals": {
+        "jobPostingJsonLd": false,
+        "rssOrAtom": false,
+        "deadlineTerms": false,
+        "jobTerms": true
+      }
+    },
+    {
+      "name": "Bangladesh Railway",
+      "url": "https://railway.gov.bd/",
+      "category": "official-government",
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://railway.gov.bd/",
+      "contentType": "text/html; charset=utf-8",
+      "bytesRead": 150272,
+      "robotsPolicy": null,
+      "signals": {
+        "jobPostingJsonLd": false,
+        "rssOrAtom": false,
+        "deadlineTerms": false,
+        "jobTerms": true
+      }
+    },
+    {
+      "name": "Bangladesh Police",
+      "url": "https://police.gov.bd/",
+      "category": "official-government",
+      "status": "error",
+      "message": "<urlopen error [Errno 111] Connection refused>"
+    },
+    {
+      "name": "Bangladesh National Portal",
+      "url": "https://bangladesh.gov.bd/",
+      "category": "official-government",
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://bangladesh.gov.bd/",
+      "contentType": "text/html; charset=utf-8",
+      "bytesRead": 133937,
+      "robotsPolicy": null,
+      "signals": {
+        "jobPostingJsonLd": false,
+        "rssOrAtom": false,
+        "deadlineTerms": false,
+        "jobTerms": true
+      }
     },
     {
       "name": "Bdjobs robots policy",
@@ -320,8 +378,8 @@
       "status": "ok",
       "httpStatus": 200,
       "finalUrl": "https://jobbangla.bd/robots.txt",
-      "contentType": "text/plain",
-      "bytesRead": 3234,
+      "contentType": "text/html",
+      "bytesRead": 12181,
       "robotsPolicy": {
         "collectorAllowed": true,
         "checkedUrl": "https://jobbangla.bd/en/jobs",
@@ -383,8 +441,8 @@
       "status": "ok",
       "httpStatus": 200,
       "finalUrl": "https://circularbd.net/robots.txt",
-      "contentType": "text/plain",
-      "bytesRead": 100,
+      "contentType": "text/html",
+      "bytesRead": 12127,
       "robotsPolicy": {
         "collectorAllowed": true,
         "checkedUrl": "https://circularbd.net/",
@@ -503,13 +561,13 @@
       "httpStatus": 200,
       "finalUrl": "https://jobbangla.bd/en/jobs",
       "contentType": "text/html",
-      "bytesRead": 31911,
+      "bytesRead": 12109,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
         "rssOrAtom": false,
         "deadlineTerms": false,
-        "jobTerms": true
+        "jobTerms": false
       }
     },
     {
@@ -631,9 +689,9 @@
     }
   ],
   "summary": {
-    "total": 41,
-    "reachable": 28,
+    "total": 45,
+    "reachable": 31,
     "httpErrors": 0,
-    "errors": 13
+    "errors": 14
   }
 }
