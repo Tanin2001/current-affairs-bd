@@ -463,13 +463,170 @@ def teletalk_titles(org_en: str, org_bn: str = "") -> tuple[str, str]:
     )
 
 
+def parse_api_date(value):
+    """Normalize public Alljobs API date fields to YYYY-MM-DD."""
+    if value is None:
+        return ""
+    raw = str(value).strip()
+    if not raw:
+        return ""
+    try:
+        if re.fullmatch(r"\\d{4}-\\d{2}-\\d{2}", raw):
+            return dt.date.fromisoformat(raw).isoformat()
+        try:
+            return dt.datetime.fromisoformat(raw.replace("Z", "+00:00")).date().isoformat()
+        except Exception:
+            pass
+        for fmt in ("%d-%b-%Y", "%d-%B-%Y", "%d/%m/%Y", "%d-%m-%Y", "%Y/%m/%d"):
+            try:
+                return dt.datetime.strptime(raw[:20], fmt).date().isoformat()
+            except Exception:
+                continue
+    except Exception:
+        pass
+    match = re.search(r"(\\d{4})-(\\d{2})-(\\d{2})", raw)
+    if match:
+        try:
+            return dt.date(int(match.group(1)), int(match.group(2)), int(match.group(3))).isoformat()
+        except Exception:
+            return ""
+    return ""
+
+
+def _find_api_list(document, keys):
+    """Find a named list through common API response wrappers."""
+    wanted = {x.casefold() for x in keys}
+    if isinstance(document, dict):
+        for key, value in document.items():
+            if str(key).casefold() in wanted and isinstance(value, list):
+                return value
+        for value in document.values():
+            found = _find_api_list(value, keys)
+            if found is not None:
+                return found
+    elif isinstance(document, list):
+        for value in document[:5]:
+            found = _find_api_list(value, keys)
+            if found is not None:
+                return found
+    return None
+
+
+def _api_value(record, *keys):
+    if not isinstance(record, dict):
+        return ""
+    for key in keys:
+        value = record.get(key)
+        if value not in (None, ""):
+            return value
+    lowered = {str(k).casefold(): v for k, v in record.items()}
+    for key in keys:
+        value = lowered.get(key.casefold())
+        if value not in (None, ""):
+            return value
+    return ""
+
+
+def _normalize_alljobs_record(record, sector, old_by_id):
+    primary_id = _api_value(record, "job_primary_id", "jobPrimaryId", "id", "job_id", "jobId")
+    title_en = clean(str(_api_value(record, "job_title", "jobTitle", "title", "post_name", "postName")))
+    title_bn = clean(str(_api_value(record, "job_title_bn", "jobTitleBn", "title_bn", "post_name_bn", "postNameBn")))
+    org_en = clean(str(_api_value(record, "org_name", "orgName", "organization_name", "organizationName", "company_name", "companyName")))
+    org_bn = clean(str(_api_value(record, "org_name_bn", "orgNameBn", "organization_name_bn", "company_name_bn")))
+    deadline = parse_api_date(_api_value(record, "deadline_date", "deadlineDate", "application_end_date", "applicationEndDate", "end_date", "last_date", "lastDate"))
+    start = parse_api_date(_api_value(record, "application_start_date", "applicationStartDate", "start_date", "startDate"))
+    status_raw = str(_api_value(record, "status", "job_status", "jobStatus", "application_status")).casefold()
+    if status_raw and not any(x in status_raw for x in ("live", "open", "published", "active")):
+        return None
+    if deadline and dt.date.fromisoformat(deadline) < TODAY:
+        return None
+    if not (title_en or title_bn or org_en or org_bn) or not primary_id:
+        return None
+    detail_url = str(_api_value(record, "job_detail_url", "jobDetailUrl", "detail_url", "detailUrl", "job_url", "jobUrl", "url"))
+    apply_url = str(_api_value(record, "application_site_url", "applicationSiteUrl", "application_url", "applicationUrl", "apply_url", "applyUrl"))
+    link = detail_url or apply_url
+    if not link.startswith(("https://", "http://")):
+        link = "https://alljobs.teletalk.com.bd/en/jobs"
+    vacancy = _api_value(record, "vacancy", "vacancies", "number_of_vacancy", "numberOfVacancy", "total_vacancy", "totalVacancy")
+    ident = "alljobs-" + str(primary_id).strip()
+    old = old_by_id.get(ident, {})
+    item = {
+        "id": ident,
+        "org_bn": org_bn,
+        "org_en": org_en or title_en or title_bn,
+        "title_en": title_en or title_bn,
+        "title_bn": title_bn or title_en,
+        "cat": "other",
+        "start": start,
+        "end": deadline,
+        "note": "Alljobs by Teletalk published-jobs API. Verify the official circular for eligibility, fee, post count and final application instructions.",
+        "link": link,
+        "added": old.get("added", TODAY.isoformat()),
+        "status": "open",
+        "sector": sector,
+        "source": "Alljobs by Teletalk official published-jobs API",
+        "primaryId": str(primary_id),
+    }
+    if vacancy not in (None, ""):
+        item["vac"] = clean(str(vacancy))
+    return item
+
+
+def collect_alljobs_api(old_by_id=None):
+    """Fetch current government/private listings from Teletalk's public Alljobs API."""
+    old_by_id = old_by_id or {}
+    endpoint = "https://alljobs.teletalk.com.bd/api/v1/published-jobs/search?searchKeyword="
+    request = urllib.request.Request(endpoint, headers={
+        **HEADERS,
+        "Accept": "application/json, text/plain, */*",
+        "Referer": "https://alljobs.teletalk.com.bd/en/jobs",
+    })
+    with urllib.request.urlopen(request, timeout=25) as response:
+        raw = response.read()
+    payload = json.loads(raw.decode("utf-8", "replace"))
+    govt = _find_api_list(payload, ("govtJobs", "governmentJobs", "govt_jobs", "government_jobs"))
+    private = _find_api_list(payload, ("privateJobs", "private_jobs", "privateVacancies"))
+    if govt is None and private is None:
+        raise ValueError("Alljobs API response did not contain govtJobs/privateJobs arrays")
+    records = []
+    for sector, rows in (("government", govt or []), ("private", private or [])):
+        for row in rows:
+            item = _normalize_alljobs_record(row, sector, old_by_id)
+            if item:
+                records.append(item)
+    print(f"Alljobs API: {len(govt or [])} government rows, {len(private or [])} private rows; {len(records)} current records normalized.")
+    return records
+
+
 def collect_jobs():
     global TELETALK_STATUS
+    previous_group = None
+    try:
+        store = json.loads(STORE.read_text(encoding="utf-8"))
+        previous_group = next((g for g in store.get("jobs", []) if g.get("id") == "teletalk-live-circulars"), None)
+    except Exception:
+        pass
+    old_by_id = {j.get("id"): j for j in (previous_group or {}).get("items", []) if isinstance(j, dict)}
+    # Prefer the current public Alljobs API because it includes real post titles,
+    # organization names, deadlines and separate government/private collections.
+    try:
+        api_items = collect_alljobs_api(old_by_id)
+        if api_items:
+            TELETALK_STATUS = {
+                "source": "Alljobs by Teletalk public published-jobs API",
+                "status": "ok",
+                "activeJobs": len([x for x in api_items if x.get("sector") == "government"]),
+                "privateJobs": len([x for x in api_items if x.get("sector") == "private"]),
+            }
+            return api_items
+        print("Alljobs API returned no current rows; falling back to the legacy official live-jobs index.", file=sys.stderr)
+    except Exception as exc:
+        print(f"Alljobs API unavailable; trying legacy Teletalk index: {exc}", file=sys.stderr)
+
     try:
         try:
             raw=fetch(TELETALK_URL, timeout=25).decode("utf-8","replace")
         except Exception:
-            # Retry with the system curl client and TLS 1.2 for this host.
             result=subprocess.run(["curl","--insecure","--location","--fail","--silent","--show-error","--retry","2","--max-time","35","--tlsv1.2","-A",HEADERS["User-Agent"],TELETALK_URL],capture_output=True,check=True,timeout=40)
             raw=result.stdout.decode("utf-8","replace")
         if "teletalk" not in raw.lower() and "jobs" not in raw.lower():
@@ -479,13 +636,12 @@ def collect_jobs():
         for row in parser.rows:
             cells=[x for x in row["cells"] if x]
             joined=" | ".join(cells)
-            dates=re.findall(r"\b\d{2}-[A-Za-z]{3}-\d{4}\b", joined)
+            dates=re.findall(r"\\b\\d{2}-[A-Za-z]{3}-\\d{4}\\b", joined)
             if len(dates)<2 or "live" not in joined.lower(): continue
             start,end=parse_date(dates[0]),parse_date(dates[1])
             if not start or not end or dt.date.fromisoformat(end)<TODAY: continue
             href=next((h for h in row["hrefs"] if urlparse(h).scheme in ("http","https") and ((urlparse(h).hostname or "").lower()=="teletalk.com.bd" or (urlparse(h).hostname or "").lower().endswith(".teletalk.com.bd"))), "")
             if not href: continue
-            # The official table has organization name, short code, dates and status.
             org=next((c for c in cells if c not in dates and c.lower() not in ("live","ongoing","apply")), "")
             short=next((c for c in cells if re.fullmatch(r"[A-Z0-9_-]{2,18}",c) and c.upper() not in {"LIVE","OPEN","ONGOING","APPLY","NEW","ADMIT","DOWNLOAD"}), "")
             label=org or short or "Government recruitment"
@@ -502,27 +658,25 @@ def collect_jobs():
                 "end":end,
                 "note":"Teletalk-এর সরকারি All Government/Semi-Government/Autonomous Jobs তালিকায় LIVE হিসেবে পাওয়া গেছে। পদসংখ্যা, যোগ্যতা, ফি ও সময়সীমার সঠিক বিবরণ অফিসিয়াল বিজ্ঞপ্তি/পোর্টালে যাচাই করুন।",
                 "link":href,
-                "added":TODAY.isoformat(),
+                "added":old_by_id.get("teletalk-"+ident.lower(),{}).get("added",TODAY.isoformat()),
                 "status":"open",
-                "source":"Teletalk official live jobs list"
+                "source":"Teletalk official live jobs list",
+                "sector":"government",
             })
-        # Enrich active application pages with their official advertisement PDF
-        # when one is publicly linked. Failures are isolated per portal.
         circular_links = enrich_official_circular_links(items)
-        # Some table variants include a logo cell before organization name; prefer a longer readable name.
         if items:
             TELETALK_STATUS = {
-                "source": "Teletalk official live jobs list",
+                "source": "Teletalk official live jobs list (legacy fallback)",
                 "status": "ok",
                 "activeJobs": len(items),
                 "circularLinks": circular_links,
             }
-            print(f"Teletalk: {len(items)} active jobs; {circular_links} official circular links found.")
+            print(f"Teletalk legacy fallback: {len(items)} active jobs; {circular_links} official circular links found.")
             return items
-        TELETALK_STATUS = {"source": "Teletalk official live jobs list", "status": "warning", "activeJobs": 0, "message": "Page loaded, but no active job rows were parsed; the previous list was kept."}
-        print("Teletalk page parsed but no live rows were recognized; keeping existing jobs.", file=sys.stderr)
+        TELETALK_STATUS = {"source": "Alljobs by Teletalk + legacy official live jobs list", "status": "warning", "activeJobs": 0, "message": "No current public job rows were returned by either official source."}
+        print("No live Teletalk rows were recognized.", file=sys.stderr)
     except Exception as e:
-        TELETALK_STATUS = {"source": "Teletalk official live jobs list", "status": "error", "activeJobs": 0, "message": str(e)[:240]}
+        TELETALK_STATUS = {"source": "Alljobs by Teletalk official jobs sources", "status": "error", "activeJobs": 0, "message": str(e)[:240]}
         print(f"Teletalk fetch unavailable: {e}", file=sys.stderr)
     return None
 
