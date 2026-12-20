@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T20:53:06Z",
+  "updatedAt": "2026-12-20T03:21:16Z",
   "language": "bn",
   "description": "২০২৪ থেকে ১৪ ডিসেম্বর ২০২৬ পর্যন্ত বাছাই করা, উৎস-সংযুক্ত গুরুত্বপূর্ণ পরিবর্তন। এটি প্রাথমিক সংস্করণ; আরও যাচাই করা ঘটনা ধাপে ধাপে যোগ হবে।",
   "categories": [
@@ -1055,10 +1055,10 @@
     }
   ],
   "lastAutomaticCheck": {
-    "checkedAt": "2026-12-19T20:53:06Z",
+    "checkedAt": "2026-12-20T03:21:16Z",
     "feedsOk": 8,
     "feedsTotal": 10,
-    "newHeadlines": 1,
+    "newHeadlines": 0,
     "feeds": [
       {
         "source": "Bangla News 24",
@@ -1078,7 +1078,7 @@
       {
         "source": "The Business Standard",
         "status": "ok",
-        "newItems": 1
+        "newItems": 0
       },
       {
         "source": "The Daily Star",
