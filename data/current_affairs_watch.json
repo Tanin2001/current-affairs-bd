@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-20T10:08:21+06:00",
+  "checkedAt": "2026-12-20T10:12:34+06:00",
   "status": "warning",
   "feedSuccess": 8,
   "feedTotal": 10,
   "newItems": 1,
-  "translatedTitles": 0,
+  "translatedTitles": 2,
   "feeds": [
     {
       "source": "Bangla News 24",
       "status": "error",
       "items": 0,
-      "message": "Request failed after 2 attempts: HTTP Error 404: Not Found"
+      "message": "Request failed after 2 attempts: HTTP Error 403: Forbidden"
     },
     {
       "source": "Prothom Alo",
@@ -66,7 +66,7 @@
       "category": "bd",
       "date": "2026-12-20",
       "title": "Shrinking shingara: The inflation official data fails to capture",
-      "title_bn": "",
+      "title_bn": "সঙ্কুচিত শিঙ্গারা: মুদ্রাস্ফীতি অফিসিয়াল ডেটা ক্যাপচার করতে ব্যর্থ হয়",
       "summary": "Bangladesh’s official inflation data overlooks what economists call ‘shrinkflation’, as shrinking sizes and declining quality expose the hidden erosion of consumers’ purchasing power",
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/features/panorama/shrinking-shingara-inflation-official-data-fails-capture-1637856",
@@ -105,7 +105,7 @@
       "category": "intl",
       "date": "2026-12-20",
       "title": "Police officers injured as Israel anti-government protests turn violent",
-      "title_bn": "",
+      "title_bn": "ইসরায়েলে সরকারবিরোধী বিক্ষোভ সহিংস হয়ে উঠলে পুলিশ কর্মকর্তা আহত হয়েছেন",
       "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",

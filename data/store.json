@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T04:09:32Z",
+  "updatedAt": "2026-12-20T04:13:33Z",
   "note": "Historical archives use up to 30 linked newspaper clippings per month from the Bangladesh Parliament Library e-Clipping service for 2025 and 2026; these are selected linked headlines, not full-text newspaper reproductions. Curated exam-focused Current Affairs are maintained separately in data/current_affairs.json, with Bangladesh and International categories and related MCQs in Quiz Center. The live RSS/Teletalk collector runs on an approximate 15-minute GitHub Actions schedule.",
   "editions": [
     {
       "date": "2026-12-20",
       "source": "live-feed",
-      "updatedAt": "2026-12-20T04:08:49Z",
+      "updatedAt": "2026-12-20T04:12:52Z",
       "title_en": "Daily Current Affairs — 2026-12-20",
       "title_bn": "দৈনিক কারেন্ট অ্যাফেয়ার্স — 2026-12-20",
       "top": [
@@ -528,7 +528,7 @@
             {
               "src": "Prothom Alo",
               "url": "https://www.prothomalo.com/video/bangladesh/f2fud2y6mk",
-              "en": "",
+              "en": "Awami League is an Indian party: Nahid Islam",
               "bn": "আওয়ামী লীগ একটা ইন্ডিয়ান পার্টি: নাহিদ ইসলাম",
               "d_en": "",
               "d_bn": "আওয়ামী লীগ একটা ইন্ডিয়ান পার্টি: নাহিদ ইসলাম",
@@ -539,12 +539,14 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only"
+              "translationStatus": "title-translated",
+              "translationAttemptedAt": "2026-12-20",
+              "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Prothom Alo",
               "url": "https://www.prothomalo.com/video/entertainment/a7umnf1sey",
-              "en": "",
+              "en": "Actress Bubli broke the cover after seven months, revealed Shakib's relationship with her daughter",
               "bn": "সাত মাস পর আড়াল ভাঙলেন চিত্রনায়িকা বুবলী, জানালেন মেয়ের সঙ্গে শাকিবের সম্পর্ক",
               "d_en": "",
               "d_bn": "সাত মাস পর আড়াল ভাঙলেন চিত্রনায়িকা বুবলী, জানালেন মেয়ের সঙ্গে শাকিবের সম্পর্ক",
@@ -555,7 +557,9 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only"
+              "translationStatus": "title-translated",
+              "translationAttemptedAt": "2026-12-20",
+              "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Jago News 24",
@@ -2716,6 +2720,140 @@
                 "what": "নতুন জেগে ওঠা চরের কৃষি খাসজমি এক বছরের জন্য পাবেন প্রকৃত কৃষকরা। পরিবারপ্রতি সর্বোচ্চ দুই একর জমি পেতে আবেদন ও সেলামির নিয়ম জেনে নিন।"
               },
               "detailSource": "Original publisher RSS/article; no independent fact-check performed"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/religion/islam/1191920",
+              "en": "Prayer Schedule: 20 December 2026",
+              "bn": "নামাজের সময়সূচি: ২০ ডিসেম্বর ২০২৬",
+              "d_en": "Today is Sunday, 20 December 2026 English, 5 Paush 1433 Bengali, 10 Rajab 1448 Hijri. The prayer schedule of Dhaka and its surrounding areas is highlighted",
+              "d_bn": "আজ রোববার, ২০ ডিসেম্বর ২০২৬ ইংরেজি, ৫ পৌষ ১৪৩৩ বাংলা, ১০ রজব ১৪৪৮ হিজরি। ঢাকা ও তার পার্শ্ববর্তী এলাকার নামাজের সময়সূচি তুলে ধরা হলো",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T04:09:22Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "translated",
+              "translationAttemptedAt": "2026-12-20",
+              "det": {
+                "upd": "2026-12-20T04:09:22Z",
+                "what": "আজ রোববার, ২০ ডিসেম্বর ২০২৬ ইংরেজি, ৫ পৌষ ১৪৩৩ বাংলা, ১০ রজব ১৪৪৮ হিজরি। ঢাকা ও তার পার্শ্ববর্তী এলাকার নামাজের সময়সূচি তুলে ধরা হলো"
+              },
+              "detailSource": "Original publisher RSS/article; no independent fact-check performed"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.haal.fashion/arrangement/event/1y2tkelr70",
+              "en": "",
+              "bn": "উদ্যোক্তাদের ক্যাটওয়াক আর শেষ মুহূর্তের কেনাকাটার ধুম: শেষ হলো উৎসবমুখর 'উইন্টার ফিয়েস্তা ২০২৬'",
+              "d_en": "",
+              "d_bn": "ক্রেতাদের শেষ মুহুর্তে কেনাকাটার ধুম, নিজেদের পোশাকে উদ্যোক্তাদের ক্যাটওয়াকে অংশগ্রহণের উৎসাহ আর র‍্যাফেল ড্রয়ের উত্তেজনায় শেষ হলো উইন্টার ফিয়েস্তা।",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T04:05:08Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/world/middle-east/3662hy01ho",
+              "en": "",
+              "bn": "আইজেনকটের বিরুদ্ধে তেল আবিবে ব্যাপক বিক্ষোভ, সহিংসতা–সংঘর্ষে ২৯ পুলিশ আহত",
+              "d_en": "",
+              "d_bn": "সাবেক প্রধানমন্ত্রী নেতানিয়াহুর সমর্থক দাঙ্গাকারীরা পুলিশকে লক্ষ্য করে পাথর ছোড়েন, আতশবাজি ও বিস্ফোরকজাতীয় বস্তু নিক্ষেপ করেন এবং মহাসড়কের বিভিন্ন স্থানে আগুন জ্বালান।",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T04:03:20Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/world/asia/6tv2ls3nrv",
+              "en": "",
+              "bn": "যুদ্ধের জন্য ইরান কেন পাঁচ আরব দেশের কাছে ক্ষতিপূরণ চাইছে, পেছনের কারণ কী",
+              "d_en": "",
+              "d_bn": "যুদ্ধের জন্য ইরান কেন পাঁচ আরব দেশের কাছে ক্ষতিপূরণ চাইছে, পেছনের কারণ কী",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T04:00:00Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/lifestyle/health/hywzmsu91m",
+              "en": "",
+              "bn": "অ্যান্টি–অক্সিডেন্ট শরীরে কী কাজ করে, কোন কোন খাবারে পাবেন",
+              "d_en": "",
+              "d_bn": "অ্যান্টি–অক্সিডেন্ট মূলত আমাদের কোষের অক্সিডেশন প্রতিরোধ করে এবং শরীরকে অক্সিডেটিভ স্ট্রেসের ক্ষতি থেকে সুরক্ষা দেয়।",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T04:00:00Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/sports/cricket/1o7kebwazh",
+              "en": "",
+              "bn": "পিএসএলে এত টাকা আসছে কোথা থেকে, কত দিন চলবে এমন",
+              "d_en": "",
+              "d_bn": "এত টাকা আসছে কোথা থেকে? আগে কেন এই বিনিয়োগ করা হয়নি? আর এভাবে কত দিন চলবে পিএসএলের অর্থের ঝনঝনানি?",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T04:00:00Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/photo/bangladesh/usdzm2qoel",
+              "en": "",
+              "bn": "চট্টগ্রামে হোটেল-রেস্তোরাঁয় বড়দিনের সাজ",
+              "d_en": "",
+              "d_bn": "২৫ ডিসেম্বর খ্রিষ্টধর্মাবলম্বীদের প্রধান ধর্মীয় উৎসব বড়দিন। দিনটি সামনে রেখে চট্টগ্রাম নগরে চলছে প্রস্তুতি।",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T04:00:00Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.kishoralo.com/feature/1xe2r1921w",
+              "en": "",
+              "bn": "একই সঙ্গে পানির ওপরে ও নিচে দেখতে পায় এই মাছ",
+              "d_en": "",
+              "d_bn": "এই মাছের চোখ মাথার ওপরের দিকে, খানিকটা ফোলা। সাঁতার কাটার সময় সে পানির একেবারে ওপরের স্তর ঘেঁষে চলে। তখন প্রতিটি চোখের অর্ধেক থাকে পানির ওপরে, বাকি অর্ধেক পানির নিচে",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T04:00:00Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
             }
           ]
         },
@@ -3499,6 +3637,38 @@
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
               "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/video/bangladesh/skupk4170j",
+              "en": "",
+              "bn": "এক ছাদেই বিশ্বজুড়ে চাহিদা থাকা ৩০০ শ্বেতচন্দনগাছ",
+              "d_en": "",
+              "d_bn": "এক ছাদেই বিশ্বজুড়ে চাহিদা থাকা ৩০০ শ্বেতচন্দনগাছ",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T04:00:00Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/video/bangladesh/n3z6ul9jnc",
+              "en": "",
+              "bn": "এক ছাদেই বিশ্বজুড়ে চাহিদা থাকা ৩০০ শ্বেতচন্দনগাছ",
+              "d_en": "",
+              "d_bn": "এক ছাদেই বিশ্বজুড়ে চাহিদা থাকা ৩০০ শ্বেতচন্দনগাছ",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T04:00:00Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
             }
           ]
         },
@@ -3654,6 +3824,28 @@
               "det": {
                 "upd": "2026-12-20T04:00:00Z",
                 "what": "The National Board of Revenue (NBR) has placed more than 200 exporters under scrutiny over suspected misuse of bonded warehouse facilities, after a special drive over the past three months uncovered alleged duty evasion worth around Tk500 crore involving at least 30 businesses. NBR officials said the drive would continue in the coming months. \"We hope we will be able to uncover significant misuse of bonded warehouse facilities and the associated revenue losses,\" a senior NBR official told TBS, requesting anonymity. Most of the exporters under scrutiny are readymade garment (RMG) manufacturers, and the NBR is conducting detailed audits of their operations, the official said. The drive targets businesses accused of diverting duty-free imported raw materials into the domestic market instead of using them to manufacture goods for export, as well as trading in smuggled yarn and fabrics. According to NBR officials, the irregularities have been detected by different wings, including the three Customs Bond Commissionerates, the Customs Intelligence and Investigation Directorate (CIID), customs officials at ports and VAT authorities. Nahida Faridy, commissioner of the Dhaka North Bond Commissionerate, told TBS that her office had uncovered alleged bond-related evasion worth nearly Tk300 crore involving at least 14 businesses over the past three months. The Dhaka South Bond Commissionerate has identified another Tk50 crore in suspected evasion, according to sources at the office. Meanwhile, customs intelligence teams and port officials have uncovered irregularities involving at least eight businesses, with alleged duty evasion amounting to Tk106 crore. VAT officials have also seized foreign yarn and fabrics allegedly brought into the country through bonded warehouse facilities or"
+              },
+              "detailSource": "Original publisher RSS/article; no independent fact-check performed"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/jago-jobs/news/1191921",
+              "en": "Frontier Bank Recruitment, Application Opportunity for Fresher Candidates",
+              "bn": "সীমান্ত ব্যাংকে নিয়োগ, ফ্রেশার প্রার্থীদের আবেদনের সুযোগ",
+              "d_en": "Border Bank Plc has released recruitment notification for the post of 'Trainee Assistant Officer'. The application has already started and will continue till December 24...",
+              "d_bn": "সীমান্ত ব্যাংক পিএলসি ‘ট্রেইনি অ্যাসিস্ট্যান্ট অফিসার’ পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ করেছে। এরই মধ্যে আবেদন শুরু হয়েছে, চলবে ২৪ ডিসেম্বর পর্যন্ত...",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T04:10:43Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "translated",
+              "translationAttemptedAt": "2026-12-20",
+              "det": {
+                "upd": "2026-12-20T04:10:43Z",
+                "what": "সীমান্ত ব্যাংক পিএলসি ‘ট্রেইনি অ্যাসিস্ট্যান্ট অফিসার’ পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ করেছে। এরই মধ্যে আবেদন শুরু হয়েছে, চলবে ২৪ ডিসেম্বর পর্যন্ত..."
               },
               "detailSource": "Original publisher RSS/article; no independent fact-check performed"
             }
@@ -64390,7 +64582,7 @@
     {
       "date": "2026-12",
       "source": "researched-archive",
-      "updatedAt": "2026-12-20T04:08:49Z",
+      "updatedAt": "2026-12-20T04:12:52Z",
       "title_en": "December 2026 — Monthly Affairs",
       "title_bn": "মাসিক কারেন্ট অ্যাফেয়ার্স — ডিসেম্বর ২০২৬",
       "top": [
@@ -90326,7 +90518,7 @@
             {
               "src": "Prothom Alo",
               "url": "https://www.prothomalo.com/video/bangladesh/f2fud2y6mk",
-              "en": "",
+              "en": "Awami League is an Indian party: Nahid Islam",
               "bn": "আওয়ামী লীগ একটা ইন্ডিয়ান পার্টি: নাহিদ ইসলাম",
               "d_en": "",
               "d_bn": "আওয়ামী লীগ একটা ইন্ডিয়ান পার্টি: নাহিদ ইসলাম",
@@ -90337,12 +90529,14 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only"
+              "translationStatus": "title-translated",
+              "translationAttemptedAt": "2026-12-20",
+              "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Prothom Alo",
               "url": "https://www.prothomalo.com/video/entertainment/a7umnf1sey",
-              "en": "",
+              "en": "Actress Bubli broke the cover after seven months, revealed Shakib's relationship with her daughter",
               "bn": "সাত মাস পর আড়াল ভাঙলেন চিত্রনায়িকা বুবলী, জানালেন মেয়ের সঙ্গে শাকিবের সম্পর্ক",
               "d_en": "",
               "d_bn": "সাত মাস পর আড়াল ভাঙলেন চিত্রনায়িকা বুবলী, জানালেন মেয়ের সঙ্গে শাকিবের সম্পর্ক",
@@ -90353,7 +90547,9 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only"
+              "translationStatus": "title-translated",
+              "translationAttemptedAt": "2026-12-20",
+              "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Jago News 24",
@@ -92290,6 +92486,140 @@
                 "what": "নতুন জেগে ওঠা চরের কৃষি খাসজমি এক বছরের জন্য পাবেন প্রকৃত কৃষকরা। পরিবারপ্রতি সর্বোচ্চ দুই একর জমি পেতে আবেদন ও সেলামির নিয়ম জেনে নিন।"
               },
               "detailSource": "Original publisher RSS/article; no independent fact-check performed"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/religion/islam/1191920",
+              "en": "Prayer Schedule: 20 December 2026",
+              "bn": "নামাজের সময়সূচি: ২০ ডিসেম্বর ২০২৬",
+              "d_en": "Today is Sunday, 20 December 2026 English, 5 Paush 1433 Bengali, 10 Rajab 1448 Hijri. The prayer schedule of Dhaka and its surrounding areas is highlighted",
+              "d_bn": "আজ রোববার, ২০ ডিসেম্বর ২০২৬ ইংরেজি, ৫ পৌষ ১৪৩৩ বাংলা, ১০ রজব ১৪৪৮ হিজরি। ঢাকা ও তার পার্শ্ববর্তী এলাকার নামাজের সময়সূচি তুলে ধরা হলো",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T04:09:22Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "translated",
+              "translationAttemptedAt": "2026-12-20",
+              "det": {
+                "upd": "2026-12-20T04:09:22Z",
+                "what": "আজ রোববার, ২০ ডিসেম্বর ২০২৬ ইংরেজি, ৫ পৌষ ১৪৩৩ বাংলা, ১০ রজব ১৪৪৮ হিজরি। ঢাকা ও তার পার্শ্ববর্তী এলাকার নামাজের সময়সূচি তুলে ধরা হলো"
+              },
+              "detailSource": "Original publisher RSS/article; no independent fact-check performed"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.haal.fashion/arrangement/event/1y2tkelr70",
+              "en": "",
+              "bn": "উদ্যোক্তাদের ক্যাটওয়াক আর শেষ মুহূর্তের কেনাকাটার ধুম: শেষ হলো উৎসবমুখর 'উইন্টার ফিয়েস্তা ২০২৬'",
+              "d_en": "",
+              "d_bn": "ক্রেতাদের শেষ মুহুর্তে কেনাকাটার ধুম, নিজেদের পোশাকে উদ্যোক্তাদের ক্যাটওয়াকে অংশগ্রহণের উৎসাহ আর র‍্যাফেল ড্রয়ের উত্তেজনায় শেষ হলো উইন্টার ফিয়েস্তা।",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T04:05:08Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/world/middle-east/3662hy01ho",
+              "en": "",
+              "bn": "আইজেনকটের বিরুদ্ধে তেল আবিবে ব্যাপক বিক্ষোভ, সহিংসতা–সংঘর্ষে ২৯ পুলিশ আহত",
+              "d_en": "",
+              "d_bn": "সাবেক প্রধানমন্ত্রী নেতানিয়াহুর সমর্থক দাঙ্গাকারীরা পুলিশকে লক্ষ্য করে পাথর ছোড়েন, আতশবাজি ও বিস্ফোরকজাতীয় বস্তু নিক্ষেপ করেন এবং মহাসড়কের বিভিন্ন স্থানে আগুন জ্বালান।",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T04:03:20Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/world/asia/6tv2ls3nrv",
+              "en": "",
+              "bn": "যুদ্ধের জন্য ইরান কেন পাঁচ আরব দেশের কাছে ক্ষতিপূরণ চাইছে, পেছনের কারণ কী",
+              "d_en": "",
+              "d_bn": "যুদ্ধের জন্য ইরান কেন পাঁচ আরব দেশের কাছে ক্ষতিপূরণ চাইছে, পেছনের কারণ কী",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T04:00:00Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/lifestyle/health/hywzmsu91m",
+              "en": "",
+              "bn": "অ্যান্টি–অক্সিডেন্ট শরীরে কী কাজ করে, কোন কোন খাবারে পাবেন",
+              "d_en": "",
+              "d_bn": "অ্যান্টি–অক্সিডেন্ট মূলত আমাদের কোষের অক্সিডেশন প্রতিরোধ করে এবং শরীরকে অক্সিডেটিভ স্ট্রেসের ক্ষতি থেকে সুরক্ষা দেয়।",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T04:00:00Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/sports/cricket/1o7kebwazh",
+              "en": "",
+              "bn": "পিএসএলে এত টাকা আসছে কোথা থেকে, কত দিন চলবে এমন",
+              "d_en": "",
+              "d_bn": "এত টাকা আসছে কোথা থেকে? আগে কেন এই বিনিয়োগ করা হয়নি? আর এভাবে কত দিন চলবে পিএসএলের অর্থের ঝনঝনানি?",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T04:00:00Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/photo/bangladesh/usdzm2qoel",
+              "en": "",
+              "bn": "চট্টগ্রামে হোটেল-রেস্তোরাঁয় বড়দিনের সাজ",
+              "d_en": "",
+              "d_bn": "২৫ ডিসেম্বর খ্রিষ্টধর্মাবলম্বীদের প্রধান ধর্মীয় উৎসব বড়দিন। দিনটি সামনে রেখে চট্টগ্রাম নগরে চলছে প্রস্তুতি।",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T04:00:00Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.kishoralo.com/feature/1xe2r1921w",
+              "en": "",
+              "bn": "একই সঙ্গে পানির ওপরে ও নিচে দেখতে পায় এই মাছ",
+              "d_en": "",
+              "d_bn": "এই মাছের চোখ মাথার ওপরের দিকে, খানিকটা ফোলা। সাঁতার কাটার সময় সে পানির একেবারে ওপরের স্তর ঘেঁষে চলে। তখন প্রতিটি চোখের অর্ধেক থাকে পানির ওপরে, বাকি অর্ধেক পানির নিচে",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T04:00:00Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
             }
           ]
         },
@@ -97266,6 +97596,28 @@
               "det": {
                 "upd": "2026-12-20T04:00:00Z",
                 "what": "The National Board of Revenue (NBR) has placed more than 200 exporters under scrutiny over suspected misuse of bonded warehouse facilities, after a special drive over the past three months uncovered alleged duty evasion worth around Tk500 crore involving at least 30 businesses. NBR officials said the drive would continue in the coming months. \"We hope we will be able to uncover significant misuse of bonded warehouse facilities and the associated revenue losses,\" a senior NBR official told TBS, requesting anonymity. Most of the exporters under scrutiny are readymade garment (RMG) manufacturers, and the NBR is conducting detailed audits of their operations, the official said. The drive targets businesses accused of diverting duty-free imported raw materials into the domestic market instead of using them to manufacture goods for export, as well as trading in smuggled yarn and fabrics. According to NBR officials, the irregularities have been detected by different wings, including the three Customs Bond Commissionerates, the Customs Intelligence and Investigation Directorate (CIID), customs officials at ports and VAT authorities. Nahida Faridy, commissioner of the Dhaka North Bond Commissionerate, told TBS that her office had uncovered alleged bond-related evasion worth nearly Tk300 crore involving at least 14 businesses over the past three months. The Dhaka South Bond Commissionerate has identified another Tk50 crore in suspected evasion, according to sources at the office. Meanwhile, customs intelligence teams and port officials have uncovered irregularities involving at least eight businesses, with alleged duty evasion amounting to Tk106 crore. VAT officials have also seized foreign yarn and fabrics allegedly brought into the country through bonded warehouse facilities or"
+              },
+              "detailSource": "Original publisher RSS/article; no independent fact-check performed"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/jago-jobs/news/1191921",
+              "en": "Frontier Bank Recruitment, Application Opportunity for Fresher Candidates",
+              "bn": "সীমান্ত ব্যাংকে নিয়োগ, ফ্রেশার প্রার্থীদের আবেদনের সুযোগ",
+              "d_en": "Border Bank Plc has released recruitment notification for the post of 'Trainee Assistant Officer'. The application has already started and will continue till December 24...",
+              "d_bn": "সীমান্ত ব্যাংক পিএলসি ‘ট্রেইনি অ্যাসিস্ট্যান্ট অফিসার’ পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ করেছে। এরই মধ্যে আবেদন শুরু হয়েছে, চলবে ২৪ ডিসেম্বর পর্যন্ত...",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T04:10:43Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "translated",
+              "translationAttemptedAt": "2026-12-20",
+              "det": {
+                "upd": "2026-12-20T04:10:43Z",
+                "what": "সীমান্ত ব্যাংক পিএলসি ‘ট্রেইনি অ্যাসিস্ট্যান্ট অফিসার’ পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ করেছে। এরই মধ্যে আবেদন শুরু হয়েছে, চলবে ২৪ ডিসেম্বর পর্যন্ত..."
               },
               "detailSource": "Original publisher RSS/article; no independent fact-check performed"
             }
@@ -105106,6 +105458,38 @@
               "language": "en",
               "sourceLanguage": "en",
               "publishedAt": "2026-12-20T02:00:53Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/video/bangladesh/skupk4170j",
+              "en": "",
+              "bn": "এক ছাদেই বিশ্বজুড়ে চাহিদা থাকা ৩০০ শ্বেতচন্দনগাছ",
+              "d_en": "",
+              "d_bn": "এক ছাদেই বিশ্বজুড়ে চাহিদা থাকা ৩০০ শ্বেতচন্দনগাছ",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T04:00:00Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/video/bangladesh/n3z6ul9jnc",
+              "en": "",
+              "bn": "এক ছাদেই বিশ্বজুড়ে চাহিদা থাকা ৩০০ শ্বেতচন্দনগাছ",
+              "d_en": "",
+              "d_bn": "এক ছাদেই বিশ্বজুড়ে চাহিদা থাকা ৩০০ শ্বেতচন্দনগাছ",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T04:00:00Z",
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
@@ -120152,7 +120536,7 @@
     {
       "date": "2026",
       "source": "researched-archive",
-      "updatedAt": "2026-12-20T04:08:49Z",
+      "updatedAt": "2026-12-20T04:12:52Z",
       "title_en": "Yearly Current Affairs — 2026",
       "title_bn": "বার্ষিক কারেন্ট অ্যাফেয়ার্স — ২০২৬",
       "top": [
@@ -146570,7 +146954,7 @@
             {
               "src": "Prothom Alo",
               "url": "https://www.prothomalo.com/video/bangladesh/f2fud2y6mk",
-              "en": "",
+              "en": "Awami League is an Indian party: Nahid Islam",
               "bn": "আওয়ামী লীগ একটা ইন্ডিয়ান পার্টি: নাহিদ ইসলাম",
               "d_en": "",
               "d_bn": "আওয়ামী লীগ একটা ইন্ডিয়ান পার্টি: নাহিদ ইসলাম",
@@ -146581,12 +146965,14 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only"
+              "translationStatus": "title-translated",
+              "translationAttemptedAt": "2026-12-20",
+              "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Prothom Alo",
               "url": "https://www.prothomalo.com/video/entertainment/a7umnf1sey",
-              "en": "",
+              "en": "Actress Bubli broke the cover after seven months, revealed Shakib's relationship with her daughter",
               "bn": "সাত মাস পর আড়াল ভাঙলেন চিত্রনায়িকা বুবলী, জানালেন মেয়ের সঙ্গে শাকিবের সম্পর্ক",
               "d_en": "",
               "d_bn": "সাত মাস পর আড়াল ভাঙলেন চিত্রনায়িকা বুবলী, জানালেন মেয়ের সঙ্গে শাকিবের সম্পর্ক",
@@ -146597,7 +146983,9 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only"
+              "translationStatus": "title-translated",
+              "translationAttemptedAt": "2026-12-20",
+              "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Jago News 24",
@@ -148534,6 +148922,140 @@
                 "what": "নতুন জেগে ওঠা চরের কৃষি খাসজমি এক বছরের জন্য পাবেন প্রকৃত কৃষকরা। পরিবারপ্রতি সর্বোচ্চ দুই একর জমি পেতে আবেদন ও সেলামির নিয়ম জেনে নিন।"
               },
               "detailSource": "Original publisher RSS/article; no independent fact-check performed"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/religion/islam/1191920",
+              "en": "Prayer Schedule: 20 December 2026",
+              "bn": "নামাজের সময়সূচি: ২০ ডিসেম্বর ২০২৬",
+              "d_en": "Today is Sunday, 20 December 2026 English, 5 Paush 1433 Bengali, 10 Rajab 1448 Hijri. The prayer schedule of Dhaka and its surrounding areas is highlighted",
+              "d_bn": "আজ রোববার, ২০ ডিসেম্বর ২০২৬ ইংরেজি, ৫ পৌষ ১৪৩৩ বাংলা, ১০ রজব ১৪৪৮ হিজরি। ঢাকা ও তার পার্শ্ববর্তী এলাকার নামাজের সময়সূচি তুলে ধরা হলো",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T04:09:22Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "translated",
+              "translationAttemptedAt": "2026-12-20",
+              "det": {
+                "upd": "2026-12-20T04:09:22Z",
+                "what": "আজ রোববার, ২০ ডিসেম্বর ২০২৬ ইংরেজি, ৫ পৌষ ১৪৩৩ বাংলা, ১০ রজব ১৪৪৮ হিজরি। ঢাকা ও তার পার্শ্ববর্তী এলাকার নামাজের সময়সূচি তুলে ধরা হলো"
+              },
+              "detailSource": "Original publisher RSS/article; no independent fact-check performed"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.haal.fashion/arrangement/event/1y2tkelr70",
+              "en": "",
+              "bn": "উদ্যোক্তাদের ক্যাটওয়াক আর শেষ মুহূর্তের কেনাকাটার ধুম: শেষ হলো উৎসবমুখর 'উইন্টার ফিয়েস্তা ২০২৬'",
+              "d_en": "",
+              "d_bn": "ক্রেতাদের শেষ মুহুর্তে কেনাকাটার ধুম, নিজেদের পোশাকে উদ্যোক্তাদের ক্যাটওয়াকে অংশগ্রহণের উৎসাহ আর র‍্যাফেল ড্রয়ের উত্তেজনায় শেষ হলো উইন্টার ফিয়েস্তা।",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T04:05:08Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/world/middle-east/3662hy01ho",
+              "en": "",
+              "bn": "আইজেনকটের বিরুদ্ধে তেল আবিবে ব্যাপক বিক্ষোভ, সহিংসতা–সংঘর্ষে ২৯ পুলিশ আহত",
+              "d_en": "",
+              "d_bn": "সাবেক প্রধানমন্ত্রী নেতানিয়াহুর সমর্থক দাঙ্গাকারীরা পুলিশকে লক্ষ্য করে পাথর ছোড়েন, আতশবাজি ও বিস্ফোরকজাতীয় বস্তু নিক্ষেপ করেন এবং মহাসড়কের বিভিন্ন স্থানে আগুন জ্বালান।",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T04:03:20Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/world/asia/6tv2ls3nrv",
+              "en": "",
+              "bn": "যুদ্ধের জন্য ইরান কেন পাঁচ আরব দেশের কাছে ক্ষতিপূরণ চাইছে, পেছনের কারণ কী",
+              "d_en": "",
+              "d_bn": "যুদ্ধের জন্য ইরান কেন পাঁচ আরব দেশের কাছে ক্ষতিপূরণ চাইছে, পেছনের কারণ কী",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T04:00:00Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/lifestyle/health/hywzmsu91m",
+              "en": "",
+              "bn": "অ্যান্টি–অক্সিডেন্ট শরীরে কী কাজ করে, কোন কোন খাবারে পাবেন",
+              "d_en": "",
+              "d_bn": "অ্যান্টি–অক্সিডেন্ট মূলত আমাদের কোষের অক্সিডেশন প্রতিরোধ করে এবং শরীরকে অক্সিডেটিভ স্ট্রেসের ক্ষতি থেকে সুরক্ষা দেয়।",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T04:00:00Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/sports/cricket/1o7kebwazh",
+              "en": "",
+              "bn": "পিএসএলে এত টাকা আসছে কোথা থেকে, কত দিন চলবে এমন",
+              "d_en": "",
+              "d_bn": "এত টাকা আসছে কোথা থেকে? আগে কেন এই বিনিয়োগ করা হয়নি? আর এভাবে কত দিন চলবে পিএসএলের অর্থের ঝনঝনানি?",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T04:00:00Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/photo/bangladesh/usdzm2qoel",
+              "en": "",
+              "bn": "চট্টগ্রামে হোটেল-রেস্তোরাঁয় বড়দিনের সাজ",
+              "d_en": "",
+              "d_bn": "২৫ ডিসেম্বর খ্রিষ্টধর্মাবলম্বীদের প্রধান ধর্মীয় উৎসব বড়দিন। দিনটি সামনে রেখে চট্টগ্রাম নগরে চলছে প্রস্তুতি।",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T04:00:00Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.kishoralo.com/feature/1xe2r1921w",
+              "en": "",
+              "bn": "একই সঙ্গে পানির ওপরে ও নিচে দেখতে পায় এই মাছ",
+              "d_en": "",
+              "d_bn": "এই মাছের চোখ মাথার ওপরের দিকে, খানিকটা ফোলা। সাঁতার কাটার সময় সে পানির একেবারে ওপরের স্তর ঘেঁষে চলে। তখন প্রতিটি চোখের অর্ধেক থাকে পানির ওপরে, বাকি অর্ধেক পানির নিচে",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T04:00:00Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
             }
           ]
         },
@@ -153552,6 +154074,28 @@
               "det": {
                 "upd": "2026-12-20T04:00:00Z",
                 "what": "The National Board of Revenue (NBR) has placed more than 200 exporters under scrutiny over suspected misuse of bonded warehouse facilities, after a special drive over the past three months uncovered alleged duty evasion worth around Tk500 crore involving at least 30 businesses. NBR officials said the drive would continue in the coming months. \"We hope we will be able to uncover significant misuse of bonded warehouse facilities and the associated revenue losses,\" a senior NBR official told TBS, requesting anonymity. Most of the exporters under scrutiny are readymade garment (RMG) manufacturers, and the NBR is conducting detailed audits of their operations, the official said. The drive targets businesses accused of diverting duty-free imported raw materials into the domestic market instead of using them to manufacture goods for export, as well as trading in smuggled yarn and fabrics. According to NBR officials, the irregularities have been detected by different wings, including the three Customs Bond Commissionerates, the Customs Intelligence and Investigation Directorate (CIID), customs officials at ports and VAT authorities. Nahida Faridy, commissioner of the Dhaka North Bond Commissionerate, told TBS that her office had uncovered alleged bond-related evasion worth nearly Tk300 crore involving at least 14 businesses over the past three months. The Dhaka South Bond Commissionerate has identified another Tk50 crore in suspected evasion, according to sources at the office. Meanwhile, customs intelligence teams and port officials have uncovered irregularities involving at least eight businesses, with alleged duty evasion amounting to Tk106 crore. VAT officials have also seized foreign yarn and fabrics allegedly brought into the country through bonded warehouse facilities or"
+              },
+              "detailSource": "Original publisher RSS/article; no independent fact-check performed"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/jago-jobs/news/1191921",
+              "en": "Frontier Bank Recruitment, Application Opportunity for Fresher Candidates",
+              "bn": "সীমান্ত ব্যাংকে নিয়োগ, ফ্রেশার প্রার্থীদের আবেদনের সুযোগ",
+              "d_en": "Border Bank Plc has released recruitment notification for the post of 'Trainee Assistant Officer'. The application has already started and will continue till December 24...",
+              "d_bn": "সীমান্ত ব্যাংক পিএলসি ‘ট্রেইনি অ্যাসিস্ট্যান্ট অফিসার’ পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ করেছে। এরই মধ্যে আবেদন শুরু হয়েছে, চলবে ২৪ ডিসেম্বর পর্যন্ত...",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T04:10:43Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "translated",
+              "translationAttemptedAt": "2026-12-20",
+              "det": {
+                "upd": "2026-12-20T04:10:43Z",
+                "what": "সীমান্ত ব্যাংক পিএলসি ‘ট্রেইনি অ্যাসিস্ট্যান্ট অফিসার’ পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ করেছে। এরই মধ্যে আবেদন শুরু হয়েছে, চলবে ২৪ ডিসেম্বর পর্যন্ত..."
               },
               "detailSource": "Original publisher RSS/article; no independent fact-check performed"
             }
@@ -162022,6 +162566,38 @@
               "language": "en",
               "sourceLanguage": "en",
               "publishedAt": "2026-12-20T02:00:53Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/video/bangladesh/skupk4170j",
+              "en": "",
+              "bn": "এক ছাদেই বিশ্বজুড়ে চাহিদা থাকা ৩০০ শ্বেতচন্দনগাছ",
+              "d_en": "",
+              "d_bn": "এক ছাদেই বিশ্বজুড়ে চাহিদা থাকা ৩০০ শ্বেতচন্দনগাছ",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T04:00:00Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Prothom Alo",
+              "url": "https://www.prothomalo.com/video/bangladesh/n3z6ul9jnc",
+              "en": "",
+              "bn": "এক ছাদেই বিশ্বজুড়ে চাহিদা থাকা ৩০০ শ্বেতচন্দনগাছ",
+              "d_en": "",
+              "d_bn": "এক ছাদেই বিশ্বজুড়ে চাহিদা থাকা ৩০০ শ্বেতচন্দনগাছ",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T04:00:00Z",
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
@@ -177109,7 +177685,7 @@
   "digest": [
     {
       "date": "2026-12-20",
-      "updatedAt": "2026-12-20T04:08:49Z",
+      "updatedAt": "2026-12-20T04:12:52Z",
       "topics": [
         {
           "cat": "bd",
@@ -177477,10 +178053,10 @@
         },
         {
           "cat": "bd",
-          "title_en": "",
+          "title_en": "Awami League is an Indian party: Nahid Islam",
           "title_bn": "আওয়ামী লীগ একটা ইন্ডিয়ান পার্টি: নাহিদ ইসলাম",
           "sourceLanguage": "bn",
-          "translationStatus": "source-language-only",
+          "translationStatus": "title-translated",
           "sum_bn": "আওয়ামী লীগ একটা ইন্ডিয়ান পার্টি: নাহিদ ইসলাম",
           "src": "Prothom Alo",
           "url": "https://www.prothomalo.com/video/bangladesh/f2fud2y6mk",
@@ -177490,10 +178066,10 @@
         },
         {
           "cat": "bd",
-          "title_en": "",
+          "title_en": "Actress Bubli broke the cover after seven months, revealed Shakib's relationship with her daughter",
           "title_bn": "সাত মাস পর আড়াল ভাঙলেন চিত্রনায়িকা বুবলী, জানালেন মেয়ের সঙ্গে শাকিবের সম্পর্ক",
           "sourceLanguage": "bn",
-          "translationStatus": "source-language-only",
+          "translationStatus": "title-translated",
           "sum_bn": "সাত মাস পর আড়াল ভাঙলেন চিত্রনায়িকা বুবলী, জানালেন মেয়ের সঙ্গে শাকিবের সম্পর্ক",
           "src": "Prothom Alo",
           "url": "https://www.prothomalo.com/video/entertainment/a7umnf1sey",
@@ -180255,6 +180831,149 @@
           "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
           "date": "2026-12-20",
           "publishedAt": "2026-12-20T00:05:23Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Prayer Schedule: 20 December 2026",
+          "title_bn": "নামাজের সময়সূচি: ২০ ডিসেম্বর ২০২৬",
+          "sourceLanguage": "bn",
+          "translationStatus": "translated",
+          "sum_bn": "আজ রোববার, ২০ ডিসেম্বর ২০২৬ ইংরেজি, ৫ পৌষ ১৪৩৩ বাংলা, ১০ রজব ১৪৪৮ হিজরি। ঢাকা ও তার পার্শ্ববর্তী এলাকার নামাজের সময়সূচি তুলে ধরা হলো",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/religion/islam/1191920",
+          "date": "2026-12-20",
+          "publishedAt": "2026-12-20T04:09:22Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "",
+          "title_bn": "উদ্যোক্তাদের ক্যাটওয়াক আর শেষ মুহূর্তের কেনাকাটার ধুম: শেষ হলো উৎসবমুখর 'উইন্টার ফিয়েস্তা ২০২৬'",
+          "sourceLanguage": "bn",
+          "translationStatus": "source-language-only",
+          "sum_bn": "ক্রেতাদের শেষ মুহুর্তে কেনাকাটার ধুম, নিজেদের পোশাকে উদ্যোক্তাদের ক্যাটওয়াকে অংশগ্রহণের উৎসাহ আর র‍্যাফেল ড্রয়ের উত্তেজনায় শেষ হলো উইন্টার ফিয়েস্তা।",
+          "src": "Prothom Alo",
+          "url": "https://www.haal.fashion/arrangement/event/1y2tkelr70",
+          "date": "2026-12-20",
+          "publishedAt": "2026-12-20T04:05:08Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "",
+          "title_bn": "আইজেনকটের বিরুদ্ধে তেল আবিবে ব্যাপক বিক্ষোভ, সহিংসতা–সংঘর্ষে ২৯ পুলিশ আহত",
+          "sourceLanguage": "bn",
+          "translationStatus": "source-language-only",
+          "sum_bn": "সাবেক প্রধানমন্ত্রী নেতানিয়াহুর সমর্থক দাঙ্গাকারীরা পুলিশকে লক্ষ্য করে পাথর ছোড়েন, আতশবাজি ও বিস্ফোরকজাতীয় বস্তু নিক্ষেপ করেন এবং মহাসড়কের বিভিন্ন স্থানে আগুন জ্বালান।",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/world/middle-east/3662hy01ho",
+          "date": "2026-12-20",
+          "publishedAt": "2026-12-20T04:03:20Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "",
+          "title_bn": "যুদ্ধের জন্য ইরান কেন পাঁচ আরব দেশের কাছে ক্ষতিপূরণ চাইছে, পেছনের কারণ কী",
+          "sourceLanguage": "bn",
+          "translationStatus": "source-language-only",
+          "sum_bn": "যুদ্ধের জন্য ইরান কেন পাঁচ আরব দেশের কাছে ক্ষতিপূরণ চাইছে, পেছনের কারণ কী",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/world/asia/6tv2ls3nrv",
+          "date": "2026-12-20",
+          "publishedAt": "2026-12-20T04:00:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "",
+          "title_bn": "অ্যান্টি–অক্সিডেন্ট শরীরে কী কাজ করে, কোন কোন খাবারে পাবেন",
+          "sourceLanguage": "bn",
+          "translationStatus": "source-language-only",
+          "sum_bn": "অ্যান্টি–অক্সিডেন্ট মূলত আমাদের কোষের অক্সিডেশন প্রতিরোধ করে এবং শরীরকে অক্সিডেটিভ স্ট্রেসের ক্ষতি থেকে সুরক্ষা দেয়।",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/lifestyle/health/hywzmsu91m",
+          "date": "2026-12-20",
+          "publishedAt": "2026-12-20T04:00:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "",
+          "title_bn": "পিএসএলে এত টাকা আসছে কোথা থেকে, কত দিন চলবে এমন",
+          "sourceLanguage": "bn",
+          "translationStatus": "source-language-only",
+          "sum_bn": "এত টাকা আসছে কোথা থেকে? আগে কেন এই বিনিয়োগ করা হয়নি? আর এভাবে কত দিন চলবে পিএসএলের অর্থের ঝনঝনানি?",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/sports/cricket/1o7kebwazh",
+          "date": "2026-12-20",
+          "publishedAt": "2026-12-20T04:00:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "",
+          "title_bn": "চট্টগ্রামে হোটেল-রেস্তোরাঁয় বড়দিনের সাজ",
+          "sourceLanguage": "bn",
+          "translationStatus": "source-language-only",
+          "sum_bn": "২৫ ডিসেম্বর খ্রিষ্টধর্মাবলম্বীদের প্রধান ধর্মীয় উৎসব বড়দিন। দিনটি সামনে রেখে চট্টগ্রাম নগরে চলছে প্রস্তুতি।",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/photo/bangladesh/usdzm2qoel",
+          "date": "2026-12-20",
+          "publishedAt": "2026-12-20T04:00:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "",
+          "title_bn": "একই সঙ্গে পানির ওপরে ও নিচে দেখতে পায় এই মাছ",
+          "sourceLanguage": "bn",
+          "translationStatus": "source-language-only",
+          "sum_bn": "এই মাছের চোখ মাথার ওপরের দিকে, খানিকটা ফোলা। সাঁতার কাটার সময় সে পানির একেবারে ওপরের স্তর ঘেঁষে চলে। তখন প্রতিটি চোখের অর্ধেক থাকে পানির ওপরে, বাকি অর্ধেক পানির নিচে",
+          "src": "Prothom Alo",
+          "url": "https://www.kishoralo.com/feature/1xe2r1921w",
+          "date": "2026-12-20",
+          "publishedAt": "2026-12-20T04:00:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "intl",
+          "title_en": "",
+          "title_bn": "এক ছাদেই বিশ্বজুড়ে চাহিদা থাকা ৩০০ শ্বেতচন্দনগাছ",
+          "sourceLanguage": "bn",
+          "translationStatus": "source-language-only",
+          "sum_bn": "এক ছাদেই বিশ্বজুড়ে চাহিদা থাকা ৩০০ শ্বেতচন্দনগাছ",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/video/bangladesh/skupk4170j",
+          "date": "2026-12-20",
+          "publishedAt": "2026-12-20T04:00:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "intl",
+          "title_en": "",
+          "title_bn": "এক ছাদেই বিশ্বজুড়ে চাহিদা থাকা ৩০০ শ্বেতচন্দনগাছ",
+          "sourceLanguage": "bn",
+          "translationStatus": "source-language-only",
+          "sum_bn": "এক ছাদেই বিশ্বজুড়ে চাহিদা থাকা ৩০০ শ্বেতচন্দনগাছ",
+          "src": "Prothom Alo",
+          "url": "https://www.prothomalo.com/video/bangladesh/n3z6ul9jnc",
+          "date": "2026-12-20",
+          "publishedAt": "2026-12-20T04:00:00Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "eco",
+          "title_en": "Frontier Bank Recruitment, Application Opportunity for Fresher Candidates",
+          "title_bn": "সীমান্ত ব্যাংকে নিয়োগ, ফ্রেশার প্রার্থীদের আবেদনের সুযোগ",
+          "sourceLanguage": "bn",
+          "translationStatus": "translated",
+          "sum_bn": "সীমান্ত ব্যাংক পিএলসি ‘ট্রেইনি অ্যাসিস্ট্যান্ট অফিসার’ পদে জনবল নিয়োগের বিজ্ঞপ্তি প্রকাশ করেছে। এরই মধ্যে আবেদন শুরু হয়েছে, চলবে ২৪ ডিসেম্বর পর্যন্ত...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/jago-jobs/news/1191921",
+          "date": "2026-12-20",
+          "publishedAt": "2026-12-20T04:10:43Z",
           "feed": "rss"
         }
       ],
@@ -229852,7 +230571,7 @@
     ]
   },
   "collectorStatus": {
-    "checkedAt": "2026-12-20T04:09:32Z",
+    "checkedAt": "2026-12-20T04:13:33Z",
     "intervalMinutes": 15,
     "status": "warning",
     "feeds": [
@@ -229860,14 +230579,14 @@
         "source": "Bangla News 24",
         "status": "error",
         "items": 0,
-        "seconds": 6.6,
-        "message": "Request failed after 3 attempts: HTTP Error 404: Not Found"
+        "seconds": 6.2,
+        "message": "Request failed after 3 attempts: HTTP Error 403: Forbidden"
       },
       {
         "source": "Prothom Alo",
         "status": "ok",
-        "items": 30,
-        "seconds": 0.1
+        "items": 40,
+        "seconds": 0.2
       },
       {
         "source": "bdnews24",
@@ -229891,14 +230610,14 @@
         "source": "Jugantor",
         "status": "error",
         "items": 0,
-        "seconds": 6.1,
+        "seconds": 6.2,
         "message": "Request failed after 3 attempts: HTTP Error 403: Forbidden"
       },
       {
         "source": "Jago News 24",
         "status": "ok",
         "items": 80,
-        "seconds": 0.3
+        "seconds": 0.5
       },
       {
         "source": "BBC News বাংলা",
@@ -229910,13 +230629,13 @@
         "source": "BBC World",
         "status": "ok",
         "items": 22,
-        "seconds": 0.1
+        "seconds": 0.2
       },
       {
         "source": "UN News",
         "status": "ok",
         "items": 11,
-        "seconds": 0.0
+        "seconds": 0.3
       }
     ],
     "feedSuccess": 8,
@@ -229926,7 +230645,7 @@
       "status": "ok",
       "activeJobs": 53,
       "circularLinks": 37,
-      "checkedAt": "2026-12-20T04:09:32Z"
+      "checkedAt": "2026-12-20T04:13:33Z"
     },
     "privateJobs": {
       "status": "error",
@@ -229936,12 +230655,12 @@
       "checkedAt": "2026-12-19"
     },
     "privateJobsChanged": false,
-    "newRssStories": 5,
+    "newRssStories": 11,
     "existingStoriesEnriched": 0,
-    "legacyPlaceholdersRemoved": 1045,
+    "legacyPlaceholdersRemoved": 1050,
     "titleBackfillAttempts": 2,
     "archiveHeadlinesAdded": 0,
-    "jobsChanged": true,
+    "jobsChanged": false,
     "result": "published"
   },
   "privateJobStatus": {
