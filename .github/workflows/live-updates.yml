@@ -77,6 +77,8 @@ jobs:
           else:
               raise SystemExit(f"Worker health could not be verified: {last_error}")
           PY
+      - name: Compile priority update modules
+        run: python -m py_compile scripts/priority_refresh.py scripts/live_collector.py scripts/current_affairs_watch.py
       - name: Run offline collector quality regression tests
         run: python scripts/test_collector_quality.py
       - name: Refresh exam-focused Current Affairs source watch first
