@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T03:40:06Z",
+  "updatedAt": "2026-12-20T03:44:39Z",
   "language": "bn",
   "description": "২০২৪ থেকে ১৪ ডিসেম্বর ২০২৬ পর্যন্ত বাছাই করা, উৎস-সংযুক্ত গুরুত্বপূর্ণ পরিবর্তন। এটি প্রাথমিক সংস্করণ; আরও যাচাই করা ঘটনা ধাপে ধাপে যোগ হবে।",
   "categories": [
@@ -10,6 +10,16 @@
       "subtitle": "রাজনীতি, সরকার, প্রশাসন, কূটনীতি, অর্থনীতি, আইন ও জাতীয় পরিবর্তন",
       "icon": "🇧🇩",
       "events": [
+        {
+          "date": "2026-12-20",
+          "category": "অর্থনীতি ও পরিসংখ্যান",
+          "text": "Shrinking shingara: The inflation official data fails to capture",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/features/panorama/shrinking-shingara-inflation-official-data-fails-capture-1637856",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
         {
           "date": "2026-12-19",
           "category": "আন্তর্জাতিক",
@@ -22,36 +32,6 @@
         },
         {
           "date": "2026-12-19",
-          "category": "নির্বাচন ও রাজনীতি",
-          "text": "আবার দিল্লি গেলেন দীনেশ ত্রিবেদী, আলোচনায় প্রধানমন্ত্রীর ভারত সফর",
-          "source": "Prothom Alo",
-          "url": "https://www.prothomalo.com/bangladesh/ow3skszgrs",
-          "verified": false,
-          "recordType": "publisher-headline",
-          "language": "bn"
-        },
-        {
-          "date": "2026-12-19",
-          "category": "বাংলাদেশ",
-          "text": "১২ দেশের ৪৭ ব্যক্তি-প্রতিষ্ঠানকে কালো তালিকাভুক্ত করল যুক্তরাষ্ট্র",
-          "source": "Jago News 24",
-          "url": "https://www.jagonews24.com/international/news/1191600",
-          "verified": false,
-          "recordType": "publisher-headline",
-          "language": "bn"
-        },
-        {
-          "date": "2026-12-19",
-          "category": "নির্বাচন ও রাজনীতি",
-          "text": "কক্সবাজারে ডিসি কার্যালয় ও নির্বাচন অফিসের সামনে ককটেল বিস্ফোরণ",
-          "source": "Jago News 24",
-          "url": "https://www.jagonews24.com/country/news/1191593",
-          "verified": false,
-          "recordType": "publisher-headline",
-          "language": "bn"
-        },
-        {
-          "date": "2026-12-19",
           "category": "বাংলাদেশ",
           "text": "পচেত্তিনোর হাত ধরে ম্যানইউর কোচিং স্টাফে প্রথম নারী সদস্যের যোগদান",
           "source": "Jago News 24",
@@ -59,16 +39,6 @@
           "verified": false,
           "recordType": "publisher-headline",
           "language": "bn"
-        },
-        {
-          "date": "2026-12-19",
-          "category": "আন্তর্জাতিক",
-          "text": "Armed forces must remain united to protect independence, sovereignty: Speaker",
-          "source": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/armed-forces-must-remain-united-protect-independence-sovereignty-speaker-1637421",
-          "verified": false,
-          "recordType": "publisher-headline",
-          "language": "en"
         },
         {
           "date": "2026-12-19",
@@ -122,26 +92,6 @@
         },
         {
           "date": "2026-12-19",
-          "category": "বাংলাদেশ",
-          "text": "আবার আলোচনায় তারেক রহমানের ভারত সফর",
-          "source": "BBC News বাংলা",
-          "url": "https://www.bbc.com/bengali/articles/cm5y1yp5pyeeo?at_medium=RSS&at_campaign=rss",
-          "verified": false,
-          "recordType": "publisher-headline",
-          "language": "bn"
-        },
-        {
-          "date": "2026-12-19",
-          "category": "কূটনীতি ও আন্তর্জাতিক সম্পর্ক",
-          "text": "আগামী এক বছরে ধাপে ধাপে লেবানন ছাড়বে জাতিসংঘের শান্তিরক্ষীরা",
-          "source": "BBC News বাংলা",
-          "url": "https://www.bbc.com/bengali/articles/cke898282jp1o?at_medium=RSS&at_campaign=rss",
-          "verified": false,
-          "recordType": "publisher-headline",
-          "language": "bn"
-        },
-        {
-          "date": "2026-12-19",
           "category": "আন্তর্জাতিক",
           "text": "Bangladesh retains top spot in EU denim market despite export decline",
           "source": "The Business Standard",
@@ -163,29 +113,9 @@
         {
           "date": "2026-12-18",
           "category": "নির্বাচন ও রাজনীতি",
-          "text": "প্রধানমন্ত্রীর ভারত সফর ও গঙ্গার পানি নিয়ে আলোচনার চলছে",
-          "source": "Jago News 24",
-          "url": "https://www.jagonews24.com/national/news/1191352",
-          "verified": false,
-          "recordType": "publisher-headline",
-          "language": "bn"
-        },
-        {
-          "date": "2026-12-18",
-          "category": "নির্বাচন ও রাজনীতি",
           "text": "২২ ডিসেম্বর রোভার স্কাউটদের সঙ্গে মতবিনিময় করবেন প্রধানমন্ত্রী",
           "source": "Jago News 24",
           "url": "https://www.jagonews24.com/national/news/1191348",
-          "verified": false,
-          "recordType": "publisher-headline",
-          "language": "bn"
-        },
-        {
-          "date": "2026-12-18",
-          "category": "বাংলাদেশ",
-          "text": "ফর্মহীনতায় পাকিস্তান সফরের দলে নেই বালবির্নি",
-          "source": "Jago News 24",
-          "url": "https://www.jagonews24.com/sports/cricket/1191345",
           "verified": false,
           "recordType": "publisher-headline",
           "language": "bn"
@@ -229,16 +159,6 @@
           "verified": false,
           "recordType": "publisher-headline",
           "language": "en"
-        },
-        {
-          "date": "2026-12-18",
-          "category": "বাংলাদেশ",
-          "text": "তারেক রহমানের ভারত সফর নিয়ে আবার আলোচনা ও অন্যান্য সংবাদ",
-          "source": "Prothom Alo",
-          "url": "https://www.prothomalo.com/video/bangladesh/my74ngragk",
-          "verified": false,
-          "recordType": "publisher-headline",
-          "language": "bn"
         },
         {
           "date": "2026-12-18",
@@ -292,16 +212,6 @@
         },
         {
           "date": "2026-12-17",
-          "category": "নির্বাচন ও রাজনীতি",
-          "text": "India too will suffer without new Ganges water-sharing treaty: Minister",
-          "source": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/india-too-will-suffer-without-new-ganges-water-sharing-treaty-minister-1636001",
-          "verified": false,
-          "recordType": "publisher-headline",
-          "language": "en"
-        },
-        {
-          "date": "2026-12-17",
           "category": "আন্তর্জাতিক",
           "text": "Per capita bank credit at Tk1.04 lakh nationally: BB governor",
           "source": "The Business Standard",
@@ -309,16 +219,6 @@
           "verified": false,
           "recordType": "publisher-headline",
           "language": "en"
-        },
-        {
-          "date": "2026-12-17",
-          "category": "আইন ও বিচার",
-          "text": "ইসরায়েলি স্বার্থেই কি সৌদির সঙ্গে পরমাণু চুক্তি চান ট্রাম্প",
-          "source": "Prothom Alo",
-          "url": "https://www.prothomalo.com/world/middle-east/n6o8ofz80y",
-          "verified": false,
-          "recordType": "publisher-headline",
-          "language": "bn"
         },
         {
           "date": "2026-12-16",
@@ -510,6 +410,126 @@
           "source": "আল জাজিরা",
           "url": "https://www.aljazeera.com/news/2026/2/8/timeline-of-past-bangladesh-elections-and-the-countrys-leaders",
           "verified": true
+        },
+        {
+          "date": "2026-12-19",
+          "category": "আন্তর্জাতিক",
+          "text": "Govt schools return to admission tests after 7 years, students get 5 choices",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/education/govt-schools-return-admission-tests-after-7-years-students-get-5-choices",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-18",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "Scouting plays vital role in shaping ideal citizens: President",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/scouting-plays-vital-role-shaping-ideal-citizens-president-1636656",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-18",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "President urges action to curb middlemen in overseas recruitment",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/migration/president-urges-action-curb-middlemen-overseas-recruitment-1636621",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-18",
+          "category": "আন্তর্জাতিক",
+          "text": "Hadi martyrdom anniversary: People throng Shahbagh to join &#039;Shaheedi Rally&#039;",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/hadi-martyrdom-anniversary-people-throng-shahbagh-join-shaheedi-rally-1636586",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-17",
+          "category": "আন্তর্জাতিক",
+          "text": "TikTok fined €1.91 billion by EU over harmful addictive designs",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/world/tiktok-fined-eu191-billion-eu-over-harmful-addictive-designs-1636016",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-17",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "Gopalganj election office attacked; election materials including nomination forms taken",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/gopalganj-election-office-attacked-election-materials-including-nomination-forms-taken",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-16",
+          "category": "আন্তর্জাতিক",
+          "text": "Saudi Arabia intercepts cruise missile launched by Yemen&#039;s Houthis towards Riyadh",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/worldbiz/middle-east/saudi-arabia-intercepts-cruise-missile-launched-yemens-houthis-towards-riyadh",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-16",
+          "category": "কূটনীতি ও আন্তর্জাতিক সম্পর্ক",
+          "text": "South Korea&#039;s Lee, Trump to hold summit at Mar-a-Lago on Friday",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/worldbiz/usa/south-koreas-lee-trump-hold-summit-mar-lago-friday-1634806",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-16",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "President vows greater government support for Bir Sreshtha families",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/president-vows-greater-government-support-bir-sreshtha-families-1635376",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-15",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "13th parliament&#039;s fifth session to begin 4 January",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/13th-parliaments-fifth-session-begin-4-january-1634011",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-15",
+          "category": "আন্তর্জাতিক",
+          "text": "ICC urges EU to act ‘now’ to protect it against US sanctions",
+          "source": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/world/north-america/427653/icc-urges-eu-to-act-%E2%80%98now%E2%80%99-to-protect-it-against-us",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-15",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "13th parliament’s fifth session to begin January 4",
+          "source": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/parliament/427644/13th-parliament%E2%80%99s-fifth-session-to-begin-january-4",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
         }
       ]
     },
@@ -532,16 +552,6 @@
         {
           "date": "2026-12-19",
           "category": "আন্তর্জাতিক",
-          "text": "Govt schools return to admission tests after 7 years, students get 5 choices",
-          "source": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/education/govt-schools-return-admission-tests-after-7-years-students-get-5-choices",
-          "verified": false,
-          "recordType": "publisher-headline",
-          "language": "en"
-        },
-        {
-          "date": "2026-12-19",
-          "category": "আন্তর্জাতিক",
           "text": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
           "source": "BBC World",
           "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
@@ -550,14 +560,44 @@
           "language": "en"
         },
         {
-          "date": "2026-12-18",
+          "date": "2026-12-19",
           "category": "নির্বাচন ও রাজনীতি",
-          "text": "Scouting plays vital role in shaping ideal citizens: President",
-          "source": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/scouting-plays-vital-role-shaping-ideal-citizens-president-1636656",
+          "text": "আবার দিল্লি গেলেন দীনেশ ত্রিবেদী, আলোচনায় প্রধানমন্ত্রীর ভারত সফর",
+          "source": "Prothom Alo",
+          "url": "https://www.prothomalo.com/bangladesh/ow3skszgrs",
           "verified": false,
           "recordType": "publisher-headline",
-          "language": "en"
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-19",
+          "category": "বাংলাদেশ",
+          "text": "১২ দেশের ৪৭ ব্যক্তি-প্রতিষ্ঠানকে কালো তালিকাভুক্ত করল যুক্তরাষ্ট্র",
+          "source": "Jago News 24",
+          "url": "https://www.jagonews24.com/international/news/1191600",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-19",
+          "category": "বাংলাদেশ",
+          "text": "আবার আলোচনায় তারেক রহমানের ভারত সফর",
+          "source": "BBC News বাংলা",
+          "url": "https://www.bbc.com/bengali/articles/cm5y1yp5pyeeo?at_medium=RSS&at_campaign=rss",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-19",
+          "category": "কূটনীতি ও আন্তর্জাতিক সম্পর্ক",
+          "text": "আগামী এক বছরে ধাপে ধাপে লেবানন ছাড়বে জাতিসংঘের শান্তিরক্ষীরা",
+          "source": "BBC News বাংলা",
+          "url": "https://www.bbc.com/bengali/articles/cke898282jp1o?at_medium=RSS&at_campaign=rss",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
         },
         {
           "date": "2026-12-18",
@@ -565,26 +605,6 @@
           "text": "G20 and COP: Summits without substance",
           "source": "The Business Standard",
           "url": "https://www.tbsnews.net/features/big-picture/g20-cop-summits-without-substance-1636631",
-          "verified": false,
-          "recordType": "publisher-headline",
-          "language": "en"
-        },
-        {
-          "date": "2026-12-18",
-          "category": "নির্বাচন ও রাজনীতি",
-          "text": "President urges action to curb middlemen in overseas recruitment",
-          "source": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/migration/president-urges-action-curb-middlemen-overseas-recruitment-1636621",
-          "verified": false,
-          "recordType": "publisher-headline",
-          "language": "en"
-        },
-        {
-          "date": "2026-12-18",
-          "category": "আন্তর্জাতিক",
-          "text": "Hadi martyrdom anniversary: People throng Shahbagh to join &#039;Shaheedi Rally&#039;",
-          "source": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/hadi-martyrdom-anniversary-people-throng-shahbagh-join-shaheedi-rally-1636586",
           "verified": false,
           "recordType": "publisher-headline",
           "language": "en"
@@ -620,14 +640,34 @@
           "language": "en"
         },
         {
-          "date": "2026-12-17",
-          "category": "আন্তর্জাতিক",
-          "text": "TikTok fined €1.91 billion by EU over harmful addictive designs",
-          "source": "The Business Standard",
-          "url": "https://www.tbsnews.net/world/tiktok-fined-eu191-billion-eu-over-harmful-addictive-designs-1636016",
+          "date": "2026-12-18",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "প্রধানমন্ত্রীর ভারত সফর ও গঙ্গার পানি নিয়ে আলোচনার চলছে",
+          "source": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1191352",
           "verified": false,
           "recordType": "publisher-headline",
-          "language": "en"
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-18",
+          "category": "বাংলাদেশ",
+          "text": "ফর্মহীনতায় পাকিস্তান সফরের দলে নেই বালবির্নি",
+          "source": "Jago News 24",
+          "url": "https://www.jagonews24.com/sports/cricket/1191345",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-18",
+          "category": "বাংলাদেশ",
+          "text": "তারেক রহমানের ভারত সফর নিয়ে আবার আলোচনা ও অন্যান্য সংবাদ",
+          "source": "Prothom Alo",
+          "url": "https://www.prothomalo.com/video/bangladesh/my74ngragk",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
         },
         {
           "date": "2026-12-17",
@@ -665,16 +705,6 @@
           "text": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
           "source": "BBC World",
           "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
-          "verified": false,
-          "recordType": "publisher-headline",
-          "language": "en"
-        },
-        {
-          "date": "2026-12-17",
-          "category": "নির্বাচন ও রাজনীতি",
-          "text": "Gopalganj election office attacked; election materials including nomination forms taken",
-          "source": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/gopalganj-election-office-attacked-election-materials-including-nomination-forms-taken",
           "verified": false,
           "recordType": "publisher-headline",
           "language": "en"
@@ -730,24 +760,24 @@
           "language": "en"
         },
         {
-          "date": "2026-12-16",
-          "category": "আন্তর্জাতিক",
-          "text": "Saudi Arabia intercepts cruise missile launched by Yemen&#039;s Houthis towards Riyadh",
+          "date": "2026-12-17",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "India too will suffer without new Ganges water-sharing treaty: Minister",
           "source": "The Business Standard",
-          "url": "https://www.tbsnews.net/worldbiz/middle-east/saudi-arabia-intercepts-cruise-missile-launched-yemens-houthis-towards-riyadh",
+          "url": "https://www.tbsnews.net/bangladesh/india-too-will-suffer-without-new-ganges-water-sharing-treaty-minister-1636001",
           "verified": false,
           "recordType": "publisher-headline",
           "language": "en"
         },
         {
-          "date": "2026-12-16",
-          "category": "কূটনীতি ও আন্তর্জাতিক সম্পর্ক",
-          "text": "South Korea&#039;s Lee, Trump to hold summit at Mar-a-Lago on Friday",
-          "source": "The Business Standard",
-          "url": "https://www.tbsnews.net/worldbiz/usa/south-koreas-lee-trump-hold-summit-mar-lago-friday-1634806",
+          "date": "2026-12-17",
+          "category": "আইন ও বিচার",
+          "text": "ইসরায়েলি স্বার্থেই কি সৌদির সঙ্গে পরমাণু চুক্তি চান ট্রাম্প",
+          "source": "Prothom Alo",
+          "url": "https://www.prothomalo.com/world/middle-east/n6o8ofz80y",
           "verified": false,
           "recordType": "publisher-headline",
-          "language": "en"
+          "language": "bn"
         },
         {
           "date": "2026-12-16",
@@ -792,16 +822,6 @@
         {
           "date": "2026-12-16",
           "category": "নির্বাচন ও রাজনীতি",
-          "text": "President vows greater government support for Bir Sreshtha families",
-          "source": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/president-vows-greater-government-support-bir-sreshtha-families-1635376",
-          "verified": false,
-          "recordType": "publisher-headline",
-          "language": "en"
-        },
-        {
-          "date": "2026-12-16",
-          "category": "নির্বাচন ও রাজনীতি",
           "text": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
           "source": "BBC World",
           "url": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&at_campaign=rss",
@@ -825,36 +845,6 @@
           "text": "Bhutan certified malaria-free by WHO",
           "source": "UN News",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169011",
-          "verified": false,
-          "recordType": "publisher-headline",
-          "language": "en"
-        },
-        {
-          "date": "2026-12-15",
-          "category": "নির্বাচন ও রাজনীতি",
-          "text": "13th parliament&#039;s fifth session to begin 4 January",
-          "source": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/13th-parliaments-fifth-session-begin-4-january-1634011",
-          "verified": false,
-          "recordType": "publisher-headline",
-          "language": "en"
-        },
-        {
-          "date": "2026-12-15",
-          "category": "আন্তর্জাতিক",
-          "text": "ICC urges EU to act ‘now’ to protect it against US sanctions",
-          "source": "Dhaka Tribune",
-          "url": "https://www.dhakatribune.com/world/north-america/427653/icc-urges-eu-to-act-%E2%80%98now%E2%80%99-to-protect-it-against-us",
-          "verified": false,
-          "recordType": "publisher-headline",
-          "language": "en"
-        },
-        {
-          "date": "2026-12-15",
-          "category": "নির্বাচন ও রাজনীতি",
-          "text": "13th parliament’s fifth session to begin January 4",
-          "source": "Dhaka Tribune",
-          "url": "https://www.dhakatribune.com/bangladesh/parliament/427644/13th-parliament%E2%80%99s-fifth-session-to-begin-january-4",
           "verified": false,
           "recordType": "publisher-headline",
           "language": "en"
@@ -1055,15 +1045,15 @@
     }
   ],
   "lastAutomaticCheck": {
-    "checkedAt": "2026-12-20T03:40:06Z",
+    "checkedAt": "2026-12-20T03:44:39Z",
     "feedsOk": 8,
     "feedsTotal": 10,
-    "newHeadlines": 0,
+    "newHeadlines": 1,
     "feeds": [
       {
         "source": "Bangla News 24",
         "status": "error",
-        "message": "Request failed after 2 attempts: HTTP Error 404: Not Found"
+        "message": "Request failed after 2 attempts: HTTP Error 403: Forbidden"
       },
       {
         "source": "Prothom Alo",
@@ -1078,7 +1068,7 @@
       {
         "source": "The Business Standard",
         "status": "ok",
-        "newItems": 0
+        "newItems": 1
       },
       {
         "source": "The Daily Star",
