@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T03:09:21Z",
+  "updatedAt": "2026-12-20T03:16:22Z",
   "note": "Historical archives use up to 30 linked newspaper clippings per month from the Bangladesh Parliament Library e-Clipping service for 2025 and 2026; these are selected linked headlines, not full-text newspaper reproductions. Curated exam-focused Current Affairs are maintained separately in data/current_affairs.json, with Bangladesh and International categories and related MCQs in Quiz Center. The live RSS/Teletalk collector runs on an approximate 15-minute GitHub Actions schedule.",
   "editions": [
     {
       "date": "2026-12-20",
       "source": "live-feed",
-      "updatedAt": "2026-12-20T03:08:37Z",
+      "updatedAt": "2026-12-20T03:15:29Z",
       "title_en": "Daily Current Affairs — 2026-12-20",
       "title_bn": "দৈনিক কারেন্ট অ্যাফেয়ার্স — 2026-12-20",
       "top": [
@@ -197,7 +197,7 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "title-translated",
+              "translationStatus": "source-language-only",
               "translationAttemptedAt": "2026-12-20",
               "translationEngine": "public-google-translate-endpoint"
             },
@@ -215,7 +215,7 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "title-translated",
+              "translationStatus": "source-language-only",
               "translationAttemptedAt": "2026-12-20",
               "translationEngine": "public-google-translate-endpoint"
             },
@@ -233,7 +233,8 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only"
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-20"
             },
             {
               "src": "Prothom Alo",
@@ -249,7 +250,8 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only"
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-20"
             },
             {
               "src": "Jago News 24",
@@ -2264,6 +2266,50 @@
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
               "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1191905",
+              "en": "",
+              "bn": "নারায়ণগঞ্জে গ্যাস লিকেজ থেকে আগুনে স্বামী-স্ত্রী-সন্তান দগ্ধ",
+              "d_en": "",
+              "d_bn": "নারায়ণগঞ্জে ভোরে রান্নার সময় গ্যাস লিকেজ থেকে আগুনে দুই বছরের শিশুসহ একই পরিবারের তিনজন দগ্ধ হয়েছেন। তাঁরা ঢাকার জাতীয় বার্ন ইনস্টিটিউটে চিকিৎসাধীন।",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T03:12:03Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-20",
+              "det": {
+                "upd": "2026-12-20T03:12:03Z",
+                "what": "নারায়ণগঞ্জে ভোরে রান্নার সময় গ্যাস লিকেজ থেকে আগুনে দুই বছরের শিশুসহ একই পরিবারের তিনজন দগ্ধ হয়েছেন। তাঁরা ঢাকার জাতীয় বার্ন ইনস্টিটিউটে চিকিৎসাধীন।"
+              },
+              "detailSource": "Original publisher RSS/article; no independent fact-check performed"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/international/news/1191904",
+              "en": "",
+              "bn": "ইরান যুদ্ধে জড়ানোর সিদ্ধান্তে ট্রাম্পের ভূমিকা খতিয়ে দেখবে সিনেট",
+              "d_en": "",
+              "d_bn": "ইরান যুদ্ধে যুক্তরাষ্ট্রের জড়িয়ে পড়ার সিদ্ধান্ত, ট্রাম্পের ভূমিকা ও তাকে দেওয়া পরামর্শ খতিয়ে দেখতে সিনেটে শুনানির উদ্যোগ নিচ্ছেন ডেমোক্র্যাট সিনেটর ক্রিস কুনস...",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T03:11:23Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-20",
+              "det": {
+                "upd": "2026-12-20T03:11:23Z",
+                "what": "ইরান যুদ্ধে যুক্তরাষ্ট্রের জড়িয়ে পড়ার সিদ্ধান্ত, ট্রাম্পের ভূমিকা ও তাকে দেওয়া পরামর্শ খতিয়ে দেখতে সিনেটে শুনানির উদ্যোগ নিচ্ছেন ডেমোক্র্যাট সিনেটর ক্রিস কুনস..."
+              },
+              "detailSource": "Original publisher RSS/article; no independent fact-check performed"
             }
           ]
         },
@@ -63674,7 +63720,7 @@
     {
       "date": "2026-12",
       "source": "researched-archive",
-      "updatedAt": "2026-12-20T03:08:37Z",
+      "updatedAt": "2026-12-20T03:15:29Z",
       "title_en": "December 2026 — Monthly Affairs",
       "title_bn": "মাসিক কারেন্ট অ্যাফেয়ার্স — ডিসেম্বর ২০২৬",
       "top": [
@@ -89011,7 +89057,8 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only"
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-20"
             },
             {
               "src": "Jago News 24",
@@ -89295,7 +89342,7 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "title-translated",
+              "translationStatus": "source-language-only",
               "translationAttemptedAt": "2026-12-20",
               "translationEngine": "public-google-translate-endpoint"
             },
@@ -89313,7 +89360,7 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "title-translated",
+              "translationStatus": "source-language-only",
               "translationAttemptedAt": "2026-12-20",
               "translationEngine": "public-google-translate-endpoint"
             },
@@ -89331,7 +89378,8 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only"
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-20"
             },
             {
               "src": "Jago News 24",
@@ -91122,6 +91170,50 @@
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
               "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1191905",
+              "en": "",
+              "bn": "নারায়ণগঞ্জে গ্যাস লিকেজ থেকে আগুনে স্বামী-স্ত্রী-সন্তান দগ্ধ",
+              "d_en": "",
+              "d_bn": "নারায়ণগঞ্জে ভোরে রান্নার সময় গ্যাস লিকেজ থেকে আগুনে দুই বছরের শিশুসহ একই পরিবারের তিনজন দগ্ধ হয়েছেন। তাঁরা ঢাকার জাতীয় বার্ন ইনস্টিটিউটে চিকিৎসাধীন।",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T03:12:03Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-20",
+              "det": {
+                "upd": "2026-12-20T03:12:03Z",
+                "what": "নারায়ণগঞ্জে ভোরে রান্নার সময় গ্যাস লিকেজ থেকে আগুনে দুই বছরের শিশুসহ একই পরিবারের তিনজন দগ্ধ হয়েছেন। তাঁরা ঢাকার জাতীয় বার্ন ইনস্টিটিউটে চিকিৎসাধীন।"
+              },
+              "detailSource": "Original publisher RSS/article; no independent fact-check performed"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/international/news/1191904",
+              "en": "",
+              "bn": "ইরান যুদ্ধে জড়ানোর সিদ্ধান্তে ট্রাম্পের ভূমিকা খতিয়ে দেখবে সিনেট",
+              "d_en": "",
+              "d_bn": "ইরান যুদ্ধে যুক্তরাষ্ট্রের জড়িয়ে পড়ার সিদ্ধান্ত, ট্রাম্পের ভূমিকা ও তাকে দেওয়া পরামর্শ খতিয়ে দেখতে সিনেটে শুনানির উদ্যোগ নিচ্ছেন ডেমোক্র্যাট সিনেটর ক্রিস কুনস...",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T03:11:23Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-20",
+              "det": {
+                "upd": "2026-12-20T03:11:23Z",
+                "what": "ইরান যুদ্ধে যুক্তরাষ্ট্রের জড়িয়ে পড়ার সিদ্ধান্ত, ট্রাম্পের ভূমিকা ও তাকে দেওয়া পরামর্শ খতিয়ে দেখতে সিনেটে শুনানির উদ্যোগ নিচ্ছেন ডেমোক্র্যাট সিনেটর ক্রিস কুনস..."
+              },
+              "detailSource": "Original publisher RSS/article; no independent fact-check performed"
             }
           ]
         },
@@ -118739,7 +118831,7 @@
     {
       "date": "2026",
       "source": "researched-archive",
-      "updatedAt": "2026-12-20T03:08:37Z",
+      "updatedAt": "2026-12-20T03:15:29Z",
       "title_en": "Yearly Current Affairs — 2026",
       "title_bn": "বার্ষিক কারেন্ট অ্যাফেয়ার্স — ২০২৬",
       "top": [
@@ -144558,7 +144650,8 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only"
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-20"
             },
             {
               "src": "Jago News 24",
@@ -144842,7 +144935,7 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "title-translated",
+              "translationStatus": "source-language-only",
               "translationAttemptedAt": "2026-12-20",
               "translationEngine": "public-google-translate-endpoint"
             },
@@ -144860,7 +144953,7 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "title-translated",
+              "translationStatus": "source-language-only",
               "translationAttemptedAt": "2026-12-20",
               "translationEngine": "public-google-translate-endpoint"
             },
@@ -144878,7 +144971,8 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only"
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-20"
             },
             {
               "src": "Jago News 24",
@@ -146669,6 +146763,50 @@
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
               "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1191905",
+              "en": "",
+              "bn": "নারায়ণগঞ্জে গ্যাস লিকেজ থেকে আগুনে স্বামী-স্ত্রী-সন্তান দগ্ধ",
+              "d_en": "",
+              "d_bn": "নারায়ণগঞ্জে ভোরে রান্নার সময় গ্যাস লিকেজ থেকে আগুনে দুই বছরের শিশুসহ একই পরিবারের তিনজন দগ্ধ হয়েছেন। তাঁরা ঢাকার জাতীয় বার্ন ইনস্টিটিউটে চিকিৎসাধীন।",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T03:12:03Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-20",
+              "det": {
+                "upd": "2026-12-20T03:12:03Z",
+                "what": "নারায়ণগঞ্জে ভোরে রান্নার সময় গ্যাস লিকেজ থেকে আগুনে দুই বছরের শিশুসহ একই পরিবারের তিনজন দগ্ধ হয়েছেন। তাঁরা ঢাকার জাতীয় বার্ন ইনস্টিটিউটে চিকিৎসাধীন।"
+              },
+              "detailSource": "Original publisher RSS/article; no independent fact-check performed"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/international/news/1191904",
+              "en": "",
+              "bn": "ইরান যুদ্ধে জড়ানোর সিদ্ধান্তে ট্রাম্পের ভূমিকা খতিয়ে দেখবে সিনেট",
+              "d_en": "",
+              "d_bn": "ইরান যুদ্ধে যুক্তরাষ্ট্রের জড়িয়ে পড়ার সিদ্ধান্ত, ট্রাম্পের ভূমিকা ও তাকে দেওয়া পরামর্শ খতিয়ে দেখতে সিনেটে শুনানির উদ্যোগ নিচ্ছেন ডেমোক্র্যাট সিনেটর ক্রিস কুনস...",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T03:11:23Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-20",
+              "det": {
+                "upd": "2026-12-20T03:11:23Z",
+                "what": "ইরান যুদ্ধে যুক্তরাষ্ট্রের জড়িয়ে পড়ার সিদ্ধান্ত, ট্রাম্পের ভূমিকা ও তাকে দেওয়া পরামর্শ খতিয়ে দেখতে সিনেটে শুনানির উদ্যোগ নিচ্ছেন ডেমোক্র্যাট সিনেটর ক্রিস কুনস..."
+              },
+              "detailSource": "Original publisher RSS/article; no independent fact-check performed"
             }
           ]
         },
@@ -174999,7 +175137,7 @@
   "digest": [
     {
       "date": "2026-12-20",
-      "updatedAt": "2026-12-20T03:08:37Z",
+      "updatedAt": "2026-12-20T03:15:29Z",
       "topics": [
         {
           "cat": "bd",
@@ -175110,7 +175248,7 @@
           "title_en": "Why do you dream, why do you forget?",
           "title_bn": "স্বপ্ন দেখি কেন, কেনই বা ভুলে যাই?",
           "sourceLanguage": "bn",
-          "translationStatus": "title-translated",
+          "translationStatus": "source-language-only",
           "sum_bn": "স্বপ্ন দেখি কেন, কেনই বা ভুলে যাই?",
           "src": "Prothom Alo",
           "url": "https://www.prothomalo.com/video/o9k8mzidtd",
@@ -175123,7 +175261,7 @@
           "title_en": "Why do you dream, why do you forget?",
           "title_bn": "স্বপ্ন দেখি কেন, কেনই বা ভুলে যাই?",
           "sourceLanguage": "bn",
-          "translationStatus": "title-translated",
+          "translationStatus": "source-language-only",
           "sum_bn": "স্বপ্ন দেখি কেন, কেনই বা ভুলে যাই?",
           "src": "Prothom Alo",
           "url": "https://www.prothomalo.com/video/ejdy6p4wy4",
@@ -177651,6 +177789,32 @@
           "url": "https://www.jagonews24.com/national/news/1191891",
           "date": "2026-12-20",
           "publishedAt": "2026-12-20T02:29:49Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "",
+          "title_bn": "নারায়ণগঞ্জে গ্যাস লিকেজ থেকে আগুনে স্বামী-স্ত্রী-সন্তান দগ্ধ",
+          "sourceLanguage": "bn",
+          "translationStatus": "source-language-only",
+          "sum_bn": "নারায়ণগঞ্জে ভোরে রান্নার সময় গ্যাস লিকেজ থেকে আগুনে দুই বছরের শিশুসহ একই পরিবারের তিনজন দগ্ধ হয়েছেন। তাঁরা ঢাকার জাতীয় বার্ন ইনস্টিটিউটে চিকিৎসাধীন।",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1191905",
+          "date": "2026-12-20",
+          "publishedAt": "2026-12-20T03:12:03Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "",
+          "title_bn": "ইরান যুদ্ধে জড়ানোর সিদ্ধান্তে ট্রাম্পের ভূমিকা খতিয়ে দেখবে সিনেট",
+          "sourceLanguage": "bn",
+          "translationStatus": "source-language-only",
+          "sum_bn": "ইরান যুদ্ধে যুক্তরাষ্ট্রের জড়িয়ে পড়ার সিদ্ধান্ত, ট্রাম্পের ভূমিকা ও তাকে দেওয়া পরামর্শ খতিয়ে দেখতে সিনেটে শুনানির উদ্যোগ নিচ্ছেন ডেমোক্র্যাট সিনেটর ক্রিস কুনস...",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/international/news/1191904",
+          "date": "2026-12-20",
+          "publishedAt": "2026-12-20T03:11:23Z",
           "feed": "rss"
         }
       ],
@@ -227091,7 +227255,7 @@
     ]
   },
   "collectorStatus": {
-    "checkedAt": "2026-12-20T03:09:21Z",
+    "checkedAt": "2026-12-20T03:16:22Z",
     "intervalMinutes": 15,
     "status": "warning",
     "feeds": [
@@ -227106,38 +227270,38 @@
         "source": "Prothom Alo",
         "status": "ok",
         "items": 18,
-        "seconds": 0.0
+        "seconds": 0.1
       },
       {
         "source": "bdnews24",
         "status": "ok",
         "items": 20,
-        "seconds": 0.1
+        "seconds": 0.2
       },
       {
         "source": "The Business Standard",
         "status": "ok",
         "items": 20,
-        "seconds": 0.0
+        "seconds": 0.1
       },
       {
         "source": "The Daily Star",
         "status": "ok",
         "items": 10,
-        "seconds": 0.0
+        "seconds": 0.1
       },
       {
         "source": "Jugantor",
         "status": "error",
         "items": 0,
-        "seconds": 6.1,
+        "seconds": 6.2,
         "message": "Request failed after 3 attempts: HTTP Error 403: Forbidden"
       },
       {
         "source": "Jago News 24",
         "status": "ok",
         "items": 80,
-        "seconds": 0.8
+        "seconds": 0.4
       },
       {
         "source": "BBC News বাংলা",
@@ -227149,13 +227313,13 @@
         "source": "BBC World",
         "status": "ok",
         "items": 21,
-        "seconds": 0.0
+        "seconds": 0.1
       },
       {
         "source": "UN News",
         "status": "ok",
         "items": 11,
-        "seconds": 0.0
+        "seconds": 0.1
       }
     ],
     "feedSuccess": 8,
@@ -227165,7 +227329,7 @@
       "status": "ok",
       "activeJobs": 41,
       "circularLinks": 28,
-      "checkedAt": "2026-12-20T03:09:21Z"
+      "checkedAt": "2026-12-20T03:16:22Z"
     },
     "privateJobs": {
       "status": "error",
@@ -227175,9 +227339,9 @@
       "checkedAt": "2026-12-19"
     },
     "privateJobsChanged": false,
-    "newRssStories": 49,
+    "newRssStories": 2,
     "existingStoriesEnriched": 0,
-    "legacyPlaceholdersRemoved": 973,
+    "legacyPlaceholdersRemoved": 1018,
     "titleBackfillAttempts": 2,
     "archiveHeadlinesAdded": 0,
     "jobsChanged": false,
