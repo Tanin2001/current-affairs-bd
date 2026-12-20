@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T15:17:38Z",
+  "updatedAt": "2026-12-20T15:20:00Z",
   "note": "Historical archives use up to 30 linked newspaper clippings per month from the Bangladesh Parliament Library e-Clipping service for 2025 and 2026; these are selected linked headlines, not full-text newspaper reproductions. Curated exam-focused Current Affairs are maintained separately in data/current_affairs.json, with Bangladesh and International categories and related MCQs in Quiz Center. The live RSS/Teletalk collector runs on an approximate 15-minute GitHub Actions schedule.",
   "editions": [
     {
       "date": "2026-12-20",
       "source": "live-feed",
-      "updatedAt": "2026-12-20T15:17:08Z",
+      "updatedAt": "2026-12-20T15:19:27Z",
       "title_en": "Daily Current Affairs — 2026-12-20",
       "title_bn": "দৈনিক কারেন্ট অ্যাফেয়ার্স — 2026-12-20",
       "top": [
@@ -1041,7 +1041,7 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "title-translated",
+              "translationStatus": "source-language-only",
               "translationAttemptedAt": "2026-12-20",
               "translationEngine": "public-google-translate-endpoint"
             },
@@ -1059,14 +1059,14 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "title-translated",
+              "translationStatus": "source-language-only",
               "translationAttemptedAt": "2026-12-20",
               "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Jago News 24",
               "url": "https://www.jagonews24.com/sports/cricket/1191849",
-              "en": "",
+              "en": "Taskin hints at retirement",
               "bn": "অবসরের ইঙ্গিত তাসকিনের",
               "d_en": "",
               "d_bn": "অবসরের ইঙ্গিত তাসকিনের",
@@ -1077,12 +1077,14 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only"
+              "translationStatus": "title-translated",
+              "translationAttemptedAt": "2026-12-20",
+              "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Prothom Alo",
               "url": "https://www.prothomalo.com/bangladesh/42qsetjl9t",
-              "en": "",
+              "en": "The Prime Minister will inaugurate the scholarship program on December 30",
               "bn": "৩০ ডিসেম্বর শিক্ষার্থীদের উপবৃত্তি দেওয়ার কার্যক্রম উদ্বোধন করবেন প্রধানমন্ত্রী",
               "d_en": "",
               "d_bn": "৩০ ডিসেম্বর শিক্ষার্থীদের উপবৃত্তি দেওয়ার কার্যক্রম উদ্বোধন করবেন প্রধানমন্ত্রী",
@@ -1093,7 +1095,9 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only"
+              "translationStatus": "title-translated",
+              "translationAttemptedAt": "2026-12-20",
+              "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Jago News 24",
@@ -7670,6 +7674,50 @@
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
               "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1192183",
+              "en": "10 injured in A-League-BNP clash in Narayanganj, houses vandalized",
+              "bn": "নারায়ণগঞ্জে আ’লীগ-বিএনপির সংঘর্ষে আহত ১০, বাড়িঘর ভাঙচুর",
+              "d_en": "",
+              "d_bn": "জাগোনিউজ২৪ বাংলাদেশের শীর্ষস্থানীয় অনলাইন নিউজ পোর্টাল। রাজনীতি, অর্থনীতি, খেলাধুলা ও বিনোদনসহ দেশ-বিদেশের সর্বশেষ ব্রেকিং নিউজ ও নির্ভরযোগ্য সংবাদের জন্য সাথেই থাকুন জাগোনিউজ২৪-এর। নারায়ণগঞ্জের সোনারগাঁয়ে তুচ্ছ ঘটনাকে কেন্দ্র করে কার্যক্রম নিষিদ্ধ আওয়ামী লীগ ও বিএনপি সমর্থকদের মধ্যে সংঘর্ষ হয়েছে। এতে উভয় পক্ষের নারীসহ অন্তত ১০ জন আহত হয়েছেন। রোববার (২০ ডিসেম্বর) দুপুরে বারদী ইউনিয়নের চেঙ্গাকান্দি এলাকায় এ ঘটনা ঘটে। সংঘর্ষে আহতরা হলেন স্বর্ণা আক্তার, হৃদয় মিয়া, অনিক হোসেন, জহিরুল ইসলাম, মোক্তার হোসেন, ইসা মিয়া, মোতালেব ও তানভীর। স্থানীয় সূত্রে জানা যায়, উপজেলার বারদী ইউনিয়নের চেঙ্গাকান্দি গ্রামের উত্তর ও দক্ষিণ পাড়ার দুই অটোরিকশাচালকের সঙ্গে শনিবার (১৯ ডিসেম্বর) বিকেলে শান্তিরবাজার এলাকায় কথা-কাটাকাটি হয়। এ নিয়ে উভয়ের মধ্যে ধস্তাধস্তি ও হাতাহাতির ঘটনা ঘটে। ঘটনার সময়ে ঘটনাস্থলে থাকা উপস্থিত বাজারের লোকজন মীমাংসা করে বাড়ি পাঠিয়ে দেয়। পরবর্তী সময়ে উভয় পক্ষের লোকজনকে বিষয়টি জানালে তাদের মধ্যে উত্তেজনা সৃষ্টি হয়। একপর্যায়ে বিএনপি পক্ষের ৫ নম্বর ওয়ার্ড যুবদলের সাবেক সভাপতি সুমন মিয়া এবং আওয়ামী লীগ পক্ষের রমজান মিয়ার সমর্থকরা সংঘর্ষে জড়িয়ে পড়েন। সংঘর্ষে উভয় পক্ষের অন্তত ১০ জন আহত হন। ঘটনা শেষে বাড়ি ফেরার পথে বারদী ইউনিয়ন ছাত্রদলের সাবেক দপ্তর সম্পাদক মো. ইউনুস গাজীর বাড়িঘরে হামলা চালিয়ে ভাঙচুর করে প্রতিপক্ষের লোকজন। এ বিষয়ে বারদী ইউনিয়ন ছাত্রদলের সাবেক দপ্তর সম্পাদক মো. ইউনুস গাজী বলেন, কোনো কারণ ছাড়াই আওয়ামী লীগের লোকজন আমার বাড়িতে হামলা করে। অথচ তাদের দুই পক্ষের সংঘর্ষের ঘটনার বিষয়ে আমার কিছু জানা নেই। বারদী ইউনিয়ন যুবদলের ৫ নম্বর ওয়ার্ডের সাবেক সভাপতি সুমন মিয়ার বলেন, ‌‘জয় বাংলা’ স্লোগান দিয়ে ফারুক মেম্বার, আলমগীর হোসেন ও রমজান মিয়া তাদের এলাকায় ঢুকে মারধর শুরু করেন। তাদের প্রতিরোধ গড়ে তোলার এক পর্যায়ে হামলাকারীরা পালিয়ে যান। এ বিষয়ে বারদী ইউনিয়ন আওয়ামী লীগের সদস্য মো. ফারুক হোসেনের সঙ্গে যোগাযোগ করা সম্ভব হয়নি। সোনারগাঁ থানার ভারপ্রাপ্ত কর্মকর্তা (ওসি) মুহম্মদ আবদুল বারিক জাগো নিউজকে বলেন, সংঘর্ষের খবর পেয়ে ঘটনাস্থলে পুলিশ পাঠানো হয়েছে। এ ঘটনায় এখন পর্যন্ত কোনো পক্ষ অভিযোগ দেননি। যারাই অভিযোগ দেবেন সরাসরি মামলা রুজু হবে। মো. আকাশ/এসআর/এএসএম পাঠকপ্রিয় অনলাইন নিউজ পোর্টাল জাগোনিউজ২৪.কমে লিখতে পারেন আপনিও। লেখার বিষয় ফিচার, ভ্রমণ, লাইফস্টাইল, ক্যারিয়ার, তথ্যপ্রযুক্তি, ধর্ম, কৃষি ও প্রকৃতি। আজই আপনার লেখাটি পাঠিয়ে দিন [email protected] ঠিকানায়।",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T15:19:34Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-20",
+              "det": {
+                "upd": "2026-12-20T15:19:34Z",
+                "what": "জাগোনিউজ২৪ বাংলাদেশের শীর্ষস্থানীয় অনলাইন নিউজ পোর্টাল। রাজনীতি, অর্থনীতি, খেলাধুলা ও বিনোদনসহ দেশ-বিদেশের সর্বশেষ ব্রেকিং নিউজ ও নির্ভরযোগ্য সংবাদের জন্য সাথেই থাকুন জাগোনিউজ২৪-এর। নারায়ণগঞ্জের সোনারগাঁয়ে তুচ্ছ ঘটনাকে কেন্দ্র করে কার্যক্রম নিষিদ্ধ আওয়ামী লীগ ও বিএনপি সমর্থকদের মধ্যে সংঘর্ষ হয়েছে। এতে উভয় পক্ষের নারীসহ অন্তত ১০ জন আহত হয়েছেন। রোববার (২০ ডিসেম্বর) দুপুরে বারদী ইউনিয়নের চেঙ্গাকান্দি এলাকায় এ ঘটনা ঘটে। সংঘর্ষে আহতরা হলেন স্বর্ণা আক্তার, হৃদয় মিয়া, অনিক হোসেন, জহিরুল ইসলাম, মোক্তার হোসেন, ইসা মিয়া, মোতালেব ও তানভীর। স্থানীয় সূত্রে জানা যায়, উপজেলার বারদী ইউনিয়নের চেঙ্গাকান্দি গ্রামের উত্তর ও দক্ষিণ পাড়ার দুই অটোরিকশাচালকের সঙ্গে শনিবার (১৯ ডিসেম্বর) বিকেলে শান্তিরবাজার এলাকায় কথা-কাটাকাটি হয়। এ নিয়ে উভয়ের মধ্যে ধস্তাধস্তি ও হাতাহাতির ঘটনা ঘটে। ঘটনার সময়ে ঘটনাস্থলে থাকা উপস্থিত বাজারের লোকজন মীমাংসা করে বাড়ি পাঠিয়ে দেয়। পরবর্তী সময়ে উভয় পক্ষের লোকজনকে বিষয়টি জানালে তাদের মধ্যে উত্তেজনা সৃষ্টি হয়। একপর্যায়ে বিএনপি পক্ষের ৫ নম্বর ওয়ার্ড যুবদলের সাবেক সভাপতি সুমন মিয়া এবং আওয়ামী লীগ পক্ষের রমজান মিয়ার সমর্থকরা সংঘর্ষে জড়িয়ে পড়েন। সংঘর্ষে উভয় পক্ষের অন্তত ১০ জন আহত হন। ঘটনা শেষে বাড়ি ফেরার পথে বারদী ইউনিয়ন ছাত্রদলের সাবেক দপ্তর সম্পাদক মো. ইউনুস গাজীর বাড়িঘরে হামলা চালিয়ে ভাঙচুর করে প্রতিপক্ষের লোকজন। এ বিষয়ে বারদী ইউনিয়ন ছাত্রদলের সাবেক দপ্তর সম্পাদক মো. ইউনুস গাজী বলেন, কোনো কারণ ছাড়াই আওয়ামী লীগের লোকজন আমার বাড়িতে হামলা করে। অথচ তাদের দুই পক্ষের সংঘর্ষের ঘটনার বিষয়ে আমার কিছু জানা নেই। বারদী ইউনিয়ন যুবদলের ৫ নম্বর ওয়ার্ডের সাবেক সভাপতি সুমন মিয়ার বলেন, ‌‘জয় বাংলা’ স্লোগান দিয়ে ফারুক মেম্বার, আলমগীর হোসেন ও রমজান মিয়া তাদের এলাকায় ঢুকে মারধর শুরু করেন। তাদের প্রতিরোধ গড়ে তোলার এক পর্যায়ে হামলাকারীরা পালিয়ে যান। এ বিষয়ে বারদী ইউনিয়ন আওয়ামী লীগের সদস্য মো. ফারুক হোসেনের সঙ্গে যোগাযোগ করা সম্ভব হয়নি। সোনারগাঁ থানার ভারপ্রাপ্ত কর্মকর্তা (ওসি) মুহম্মদ আবদুল বারি"
+              },
+              "detailSource": "Original publisher RSS/article; no independent fact-check performed"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/politics/news/1192182",
+              "en": "A-League is going to be divided like Japa due to Hasina-Jay conflict: Rashed Khan",
+              "bn": "হাসিনা-জয়ের দ্বন্দ্বে জাপার মতো বিভক্ত হতে যাচ্ছে আ’লীগ: রাশেদ খাঁন",
+              "d_en": "A-League is going to be divided like Japa due to Hasina-Jay conflict: Rashed Khan",
+              "d_bn": "হাসিনা-জয়ের দ্বন্দ্বে জাপার মতো বিভক্ত হতে যাচ্ছে আ’লীগ: রাশেদ খাঁন",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T15:19:25Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "translated",
+              "translationAttemptedAt": "2026-12-20",
+              "det": {
+                "upd": "2026-12-20T15:19:25Z",
+                "what": "হাসিনা-জয়ের দ্বন্দ্বে জাপার মতো বিভক্ত হতে যাচ্ছে আ’লীগ: রাশেদ খাঁন"
+              },
+              "detailSource": "Original publisher RSS/article; no independent fact-check performed"
             }
           ]
         },
@@ -11251,6 +11299,22 @@
               "language": "en",
               "sourceLanguage": "en",
               "publishedAt": "2026-12-20T14:30:00Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/crime/who-shooter-raihan-and-how-did-he-become-boro-sajjads-top-enforcer-1638451",
+              "en": "Who is &#039;Shooter&#039; Raihan, and how did he become &#039;Boro Sajjad&#039;s&#039; top enforcer?",
+              "bn": "",
+              "d_en": "Police say he joined the network after meeting ‘Choto Sazzad’ in prison and later became involved in extortion, territorial control and multiple killings.",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "sourceLanguage": "en",
+              "publishedAt": "2026-12-20T14:00:00Z",
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
@@ -71962,7 +72026,7 @@
     {
       "date": "2026-12",
       "source": "researched-archive",
-      "updatedAt": "2026-12-20T15:17:08Z",
+      "updatedAt": "2026-12-20T15:19:27Z",
       "title_en": "December 2026 — Monthly Affairs",
       "title_bn": "মাসিক কারেন্ট অ্যাফেয়ার্স — ডিসেম্বর ২০২৬",
       "top": [
@@ -98411,7 +98475,7 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "title-translated",
+              "translationStatus": "source-language-only",
               "translationAttemptedAt": "2026-12-20",
               "translationEngine": "public-google-translate-endpoint"
             },
@@ -98429,14 +98493,14 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "title-translated",
+              "translationStatus": "source-language-only",
               "translationAttemptedAt": "2026-12-20",
               "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Jago News 24",
               "url": "https://www.jagonews24.com/sports/cricket/1191849",
-              "en": "",
+              "en": "Taskin hints at retirement",
               "bn": "অবসরের ইঙ্গিত তাসকিনের",
               "d_en": "",
               "d_bn": "অবসরের ইঙ্গিত তাসকিনের",
@@ -98447,12 +98511,14 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only"
+              "translationStatus": "title-translated",
+              "translationAttemptedAt": "2026-12-20",
+              "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Prothom Alo",
               "url": "https://www.prothomalo.com/bangladesh/42qsetjl9t",
-              "en": "",
+              "en": "The Prime Minister will inaugurate the scholarship program on December 30",
               "bn": "৩০ ডিসেম্বর শিক্ষার্থীদের উপবৃত্তি দেওয়ার কার্যক্রম উদ্বোধন করবেন প্রধানমন্ত্রী",
               "d_en": "",
               "d_bn": "৩০ ডিসেম্বর শিক্ষার্থীদের উপবৃত্তি দেওয়ার কার্যক্রম উদ্বোধন করবেন প্রধানমন্ত্রী",
@@ -98463,7 +98529,9 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only"
+              "translationStatus": "title-translated",
+              "translationAttemptedAt": "2026-12-20",
+              "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Jago News 24",
@@ -104816,6 +104884,50 @@
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
               "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1192183",
+              "en": "10 injured in A-League-BNP clash in Narayanganj, houses vandalized",
+              "bn": "নারায়ণগঞ্জে আ’লীগ-বিএনপির সংঘর্ষে আহত ১০, বাড়িঘর ভাঙচুর",
+              "d_en": "",
+              "d_bn": "জাগোনিউজ২৪ বাংলাদেশের শীর্ষস্থানীয় অনলাইন নিউজ পোর্টাল। রাজনীতি, অর্থনীতি, খেলাধুলা ও বিনোদনসহ দেশ-বিদেশের সর্বশেষ ব্রেকিং নিউজ ও নির্ভরযোগ্য সংবাদের জন্য সাথেই থাকুন জাগোনিউজ২৪-এর। নারায়ণগঞ্জের সোনারগাঁয়ে তুচ্ছ ঘটনাকে কেন্দ্র করে কার্যক্রম নিষিদ্ধ আওয়ামী লীগ ও বিএনপি সমর্থকদের মধ্যে সংঘর্ষ হয়েছে। এতে উভয় পক্ষের নারীসহ অন্তত ১০ জন আহত হয়েছেন। রোববার (২০ ডিসেম্বর) দুপুরে বারদী ইউনিয়নের চেঙ্গাকান্দি এলাকায় এ ঘটনা ঘটে। সংঘর্ষে আহতরা হলেন স্বর্ণা আক্তার, হৃদয় মিয়া, অনিক হোসেন, জহিরুল ইসলাম, মোক্তার হোসেন, ইসা মিয়া, মোতালেব ও তানভীর। স্থানীয় সূত্রে জানা যায়, উপজেলার বারদী ইউনিয়নের চেঙ্গাকান্দি গ্রামের উত্তর ও দক্ষিণ পাড়ার দুই অটোরিকশাচালকের সঙ্গে শনিবার (১৯ ডিসেম্বর) বিকেলে শান্তিরবাজার এলাকায় কথা-কাটাকাটি হয়। এ নিয়ে উভয়ের মধ্যে ধস্তাধস্তি ও হাতাহাতির ঘটনা ঘটে। ঘটনার সময়ে ঘটনাস্থলে থাকা উপস্থিত বাজারের লোকজন মীমাংসা করে বাড়ি পাঠিয়ে দেয়। পরবর্তী সময়ে উভয় পক্ষের লোকজনকে বিষয়টি জানালে তাদের মধ্যে উত্তেজনা সৃষ্টি হয়। একপর্যায়ে বিএনপি পক্ষের ৫ নম্বর ওয়ার্ড যুবদলের সাবেক সভাপতি সুমন মিয়া এবং আওয়ামী লীগ পক্ষের রমজান মিয়ার সমর্থকরা সংঘর্ষে জড়িয়ে পড়েন। সংঘর্ষে উভয় পক্ষের অন্তত ১০ জন আহত হন। ঘটনা শেষে বাড়ি ফেরার পথে বারদী ইউনিয়ন ছাত্রদলের সাবেক দপ্তর সম্পাদক মো. ইউনুস গাজীর বাড়িঘরে হামলা চালিয়ে ভাঙচুর করে প্রতিপক্ষের লোকজন। এ বিষয়ে বারদী ইউনিয়ন ছাত্রদলের সাবেক দপ্তর সম্পাদক মো. ইউনুস গাজী বলেন, কোনো কারণ ছাড়াই আওয়ামী লীগের লোকজন আমার বাড়িতে হামলা করে। অথচ তাদের দুই পক্ষের সংঘর্ষের ঘটনার বিষয়ে আমার কিছু জানা নেই। বারদী ইউনিয়ন যুবদলের ৫ নম্বর ওয়ার্ডের সাবেক সভাপতি সুমন মিয়ার বলেন, ‌‘জয় বাংলা’ স্লোগান দিয়ে ফারুক মেম্বার, আলমগীর হোসেন ও রমজান মিয়া তাদের এলাকায় ঢুকে মারধর শুরু করেন। তাদের প্রতিরোধ গড়ে তোলার এক পর্যায়ে হামলাকারীরা পালিয়ে যান। এ বিষয়ে বারদী ইউনিয়ন আওয়ামী লীগের সদস্য মো. ফারুক হোসেনের সঙ্গে যোগাযোগ করা সম্ভব হয়নি। সোনারগাঁ থানার ভারপ্রাপ্ত কর্মকর্তা (ওসি) মুহম্মদ আবদুল বারিক জাগো নিউজকে বলেন, সংঘর্ষের খবর পেয়ে ঘটনাস্থলে পুলিশ পাঠানো হয়েছে। এ ঘটনায় এখন পর্যন্ত কোনো পক্ষ অভিযোগ দেননি। যারাই অভিযোগ দেবেন সরাসরি মামলা রুজু হবে। মো. আকাশ/এসআর/এএসএম পাঠকপ্রিয় অনলাইন নিউজ পোর্টাল জাগোনিউজ২৪.কমে লিখতে পারেন আপনিও। লেখার বিষয় ফিচার, ভ্রমণ, লাইফস্টাইল, ক্যারিয়ার, তথ্যপ্রযুক্তি, ধর্ম, কৃষি ও প্রকৃতি। আজই আপনার লেখাটি পাঠিয়ে দিন [email protected] ঠিকানায়।",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T15:19:34Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-20",
+              "det": {
+                "upd": "2026-12-20T15:19:34Z",
+                "what": "জাগোনিউজ২৪ বাংলাদেশের শীর্ষস্থানীয় অনলাইন নিউজ পোর্টাল। রাজনীতি, অর্থনীতি, খেলাধুলা ও বিনোদনসহ দেশ-বিদেশের সর্বশেষ ব্রেকিং নিউজ ও নির্ভরযোগ্য সংবাদের জন্য সাথেই থাকুন জাগোনিউজ২৪-এর। নারায়ণগঞ্জের সোনারগাঁয়ে তুচ্ছ ঘটনাকে কেন্দ্র করে কার্যক্রম নিষিদ্ধ আওয়ামী লীগ ও বিএনপি সমর্থকদের মধ্যে সংঘর্ষ হয়েছে। এতে উভয় পক্ষের নারীসহ অন্তত ১০ জন আহত হয়েছেন। রোববার (২০ ডিসেম্বর) দুপুরে বারদী ইউনিয়নের চেঙ্গাকান্দি এলাকায় এ ঘটনা ঘটে। সংঘর্ষে আহতরা হলেন স্বর্ণা আক্তার, হৃদয় মিয়া, অনিক হোসেন, জহিরুল ইসলাম, মোক্তার হোসেন, ইসা মিয়া, মোতালেব ও তানভীর। স্থানীয় সূত্রে জানা যায়, উপজেলার বারদী ইউনিয়নের চেঙ্গাকান্দি গ্রামের উত্তর ও দক্ষিণ পাড়ার দুই অটোরিকশাচালকের সঙ্গে শনিবার (১৯ ডিসেম্বর) বিকেলে শান্তিরবাজার এলাকায় কথা-কাটাকাটি হয়। এ নিয়ে উভয়ের মধ্যে ধস্তাধস্তি ও হাতাহাতির ঘটনা ঘটে। ঘটনার সময়ে ঘটনাস্থলে থাকা উপস্থিত বাজারের লোকজন মীমাংসা করে বাড়ি পাঠিয়ে দেয়। পরবর্তী সময়ে উভয় পক্ষের লোকজনকে বিষয়টি জানালে তাদের মধ্যে উত্তেজনা সৃষ্টি হয়। একপর্যায়ে বিএনপি পক্ষের ৫ নম্বর ওয়ার্ড যুবদলের সাবেক সভাপতি সুমন মিয়া এবং আওয়ামী লীগ পক্ষের রমজান মিয়ার সমর্থকরা সংঘর্ষে জড়িয়ে পড়েন। সংঘর্ষে উভয় পক্ষের অন্তত ১০ জন আহত হন। ঘটনা শেষে বাড়ি ফেরার পথে বারদী ইউনিয়ন ছাত্রদলের সাবেক দপ্তর সম্পাদক মো. ইউনুস গাজীর বাড়িঘরে হামলা চালিয়ে ভাঙচুর করে প্রতিপক্ষের লোকজন। এ বিষয়ে বারদী ইউনিয়ন ছাত্রদলের সাবেক দপ্তর সম্পাদক মো. ইউনুস গাজী বলেন, কোনো কারণ ছাড়াই আওয়ামী লীগের লোকজন আমার বাড়িতে হামলা করে। অথচ তাদের দুই পক্ষের সংঘর্ষের ঘটনার বিষয়ে আমার কিছু জানা নেই। বারদী ইউনিয়ন যুবদলের ৫ নম্বর ওয়ার্ডের সাবেক সভাপতি সুমন মিয়ার বলেন, ‌‘জয় বাংলা’ স্লোগান দিয়ে ফারুক মেম্বার, আলমগীর হোসেন ও রমজান মিয়া তাদের এলাকায় ঢুকে মারধর শুরু করেন। তাদের প্রতিরোধ গড়ে তোলার এক পর্যায়ে হামলাকারীরা পালিয়ে যান। এ বিষয়ে বারদী ইউনিয়ন আওয়ামী লীগের সদস্য মো. ফারুক হোসেনের সঙ্গে যোগাযোগ করা সম্ভব হয়নি। সোনারগাঁ থানার ভারপ্রাপ্ত কর্মকর্তা (ওসি) মুহম্মদ আবদুল বারি"
+              },
+              "detailSource": "Original publisher RSS/article; no independent fact-check performed"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/politics/news/1192182",
+              "en": "A-League is going to be divided like Japa due to Hasina-Jay conflict: Rashed Khan",
+              "bn": "হাসিনা-জয়ের দ্বন্দ্বে জাপার মতো বিভক্ত হতে যাচ্ছে আ’লীগ: রাশেদ খাঁন",
+              "d_en": "A-League is going to be divided like Japa due to Hasina-Jay conflict: Rashed Khan",
+              "d_bn": "হাসিনা-জয়ের দ্বন্দ্বে জাপার মতো বিভক্ত হতে যাচ্ছে আ’লীগ: রাশেদ খাঁন",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T15:19:25Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "translated",
+              "translationAttemptedAt": "2026-12-20",
+              "det": {
+                "upd": "2026-12-20T15:19:25Z",
+                "what": "হাসিনা-জয়ের দ্বন্দ্বে জাপার মতো বিভক্ত হতে যাচ্ছে আ’লীগ: রাশেদ খাঁন"
+              },
+              "detailSource": "Original publisher RSS/article; no independent fact-check performed"
             }
           ]
         },
@@ -124411,6 +124523,22 @@
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
               "translationStatus": "source-language-only"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/crime/who-shooter-raihan-and-how-did-he-become-boro-sajjads-top-enforcer-1638451",
+              "en": "Who is &#039;Shooter&#039; Raihan, and how did he become &#039;Boro Sajjad&#039;s&#039; top enforcer?",
+              "bn": "",
+              "d_en": "Police say he joined the network after meeting ‘Choto Sazzad’ in prison and later became involved in extortion, territorial control and multiple killings.",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "sourceLanguage": "en",
+              "publishedAt": "2026-12-20T14:00:00Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
             }
           ]
         },
@@ -135296,7 +135424,7 @@
     {
       "date": "2026",
       "source": "researched-archive",
-      "updatedAt": "2026-12-20T15:17:08Z",
+      "updatedAt": "2026-12-20T15:19:27Z",
       "title_en": "Yearly Current Affairs — 2026",
       "title_bn": "বার্ষিক কারেন্ট অ্যাফেয়ার্স — ২০২৬",
       "top": [
@@ -162227,7 +162355,7 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "title-translated",
+              "translationStatus": "source-language-only",
               "translationAttemptedAt": "2026-12-20",
               "translationEngine": "public-google-translate-endpoint"
             },
@@ -162245,14 +162373,14 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "title-translated",
+              "translationStatus": "source-language-only",
               "translationAttemptedAt": "2026-12-20",
               "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Jago News 24",
               "url": "https://www.jagonews24.com/sports/cricket/1191849",
-              "en": "",
+              "en": "Taskin hints at retirement",
               "bn": "অবসরের ইঙ্গিত তাসকিনের",
               "d_en": "",
               "d_bn": "অবসরের ইঙ্গিত তাসকিনের",
@@ -162263,12 +162391,14 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only"
+              "translationStatus": "title-translated",
+              "translationAttemptedAt": "2026-12-20",
+              "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Prothom Alo",
               "url": "https://www.prothomalo.com/bangladesh/42qsetjl9t",
-              "en": "",
+              "en": "The Prime Minister will inaugurate the scholarship program on December 30",
               "bn": "৩০ ডিসেম্বর শিক্ষার্থীদের উপবৃত্তি দেওয়ার কার্যক্রম উদ্বোধন করবেন প্রধানমন্ত্রী",
               "d_en": "",
               "d_bn": "৩০ ডিসেম্বর শিক্ষার্থীদের উপবৃত্তি দেওয়ার কার্যক্রম উদ্বোধন করবেন প্রধানমন্ত্রী",
@@ -162279,7 +162409,9 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only"
+              "translationStatus": "title-translated",
+              "translationAttemptedAt": "2026-12-20",
+              "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Jago News 24",
@@ -168632,6 +168764,50 @@
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
               "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1192183",
+              "en": "10 injured in A-League-BNP clash in Narayanganj, houses vandalized",
+              "bn": "নারায়ণগঞ্জে আ’লীগ-বিএনপির সংঘর্ষে আহত ১০, বাড়িঘর ভাঙচুর",
+              "d_en": "",
+              "d_bn": "জাগোনিউজ২৪ বাংলাদেশের শীর্ষস্থানীয় অনলাইন নিউজ পোর্টাল। রাজনীতি, অর্থনীতি, খেলাধুলা ও বিনোদনসহ দেশ-বিদেশের সর্বশেষ ব্রেকিং নিউজ ও নির্ভরযোগ্য সংবাদের জন্য সাথেই থাকুন জাগোনিউজ২৪-এর। নারায়ণগঞ্জের সোনারগাঁয়ে তুচ্ছ ঘটনাকে কেন্দ্র করে কার্যক্রম নিষিদ্ধ আওয়ামী লীগ ও বিএনপি সমর্থকদের মধ্যে সংঘর্ষ হয়েছে। এতে উভয় পক্ষের নারীসহ অন্তত ১০ জন আহত হয়েছেন। রোববার (২০ ডিসেম্বর) দুপুরে বারদী ইউনিয়নের চেঙ্গাকান্দি এলাকায় এ ঘটনা ঘটে। সংঘর্ষে আহতরা হলেন স্বর্ণা আক্তার, হৃদয় মিয়া, অনিক হোসেন, জহিরুল ইসলাম, মোক্তার হোসেন, ইসা মিয়া, মোতালেব ও তানভীর। স্থানীয় সূত্রে জানা যায়, উপজেলার বারদী ইউনিয়নের চেঙ্গাকান্দি গ্রামের উত্তর ও দক্ষিণ পাড়ার দুই অটোরিকশাচালকের সঙ্গে শনিবার (১৯ ডিসেম্বর) বিকেলে শান্তিরবাজার এলাকায় কথা-কাটাকাটি হয়। এ নিয়ে উভয়ের মধ্যে ধস্তাধস্তি ও হাতাহাতির ঘটনা ঘটে। ঘটনার সময়ে ঘটনাস্থলে থাকা উপস্থিত বাজারের লোকজন মীমাংসা করে বাড়ি পাঠিয়ে দেয়। পরবর্তী সময়ে উভয় পক্ষের লোকজনকে বিষয়টি জানালে তাদের মধ্যে উত্তেজনা সৃষ্টি হয়। একপর্যায়ে বিএনপি পক্ষের ৫ নম্বর ওয়ার্ড যুবদলের সাবেক সভাপতি সুমন মিয়া এবং আওয়ামী লীগ পক্ষের রমজান মিয়ার সমর্থকরা সংঘর্ষে জড়িয়ে পড়েন। সংঘর্ষে উভয় পক্ষের অন্তত ১০ জন আহত হন। ঘটনা শেষে বাড়ি ফেরার পথে বারদী ইউনিয়ন ছাত্রদলের সাবেক দপ্তর সম্পাদক মো. ইউনুস গাজীর বাড়িঘরে হামলা চালিয়ে ভাঙচুর করে প্রতিপক্ষের লোকজন। এ বিষয়ে বারদী ইউনিয়ন ছাত্রদলের সাবেক দপ্তর সম্পাদক মো. ইউনুস গাজী বলেন, কোনো কারণ ছাড়াই আওয়ামী লীগের লোকজন আমার বাড়িতে হামলা করে। অথচ তাদের দুই পক্ষের সংঘর্ষের ঘটনার বিষয়ে আমার কিছু জানা নেই। বারদী ইউনিয়ন যুবদলের ৫ নম্বর ওয়ার্ডের সাবেক সভাপতি সুমন মিয়ার বলেন, ‌‘জয় বাংলা’ স্লোগান দিয়ে ফারুক মেম্বার, আলমগীর হোসেন ও রমজান মিয়া তাদের এলাকায় ঢুকে মারধর শুরু করেন। তাদের প্রতিরোধ গড়ে তোলার এক পর্যায়ে হামলাকারীরা পালিয়ে যান। এ বিষয়ে বারদী ইউনিয়ন আওয়ামী লীগের সদস্য মো. ফারুক হোসেনের সঙ্গে যোগাযোগ করা সম্ভব হয়নি। সোনারগাঁ থানার ভারপ্রাপ্ত কর্মকর্তা (ওসি) মুহম্মদ আবদুল বারিক জাগো নিউজকে বলেন, সংঘর্ষের খবর পেয়ে ঘটনাস্থলে পুলিশ পাঠানো হয়েছে। এ ঘটনায় এখন পর্যন্ত কোনো পক্ষ অভিযোগ দেননি। যারাই অভিযোগ দেবেন সরাসরি মামলা রুজু হবে। মো. আকাশ/এসআর/এএসএম পাঠকপ্রিয় অনলাইন নিউজ পোর্টাল জাগোনিউজ২৪.কমে লিখতে পারেন আপনিও। লেখার বিষয় ফিচার, ভ্রমণ, লাইফস্টাইল, ক্যারিয়ার, তথ্যপ্রযুক্তি, ধর্ম, কৃষি ও প্রকৃতি। আজই আপনার লেখাটি পাঠিয়ে দিন [email protected] ঠিকানায়।",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T15:19:34Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-20",
+              "det": {
+                "upd": "2026-12-20T15:19:34Z",
+                "what": "জাগোনিউজ২৪ বাংলাদেশের শীর্ষস্থানীয় অনলাইন নিউজ পোর্টাল। রাজনীতি, অর্থনীতি, খেলাধুলা ও বিনোদনসহ দেশ-বিদেশের সর্বশেষ ব্রেকিং নিউজ ও নির্ভরযোগ্য সংবাদের জন্য সাথেই থাকুন জাগোনিউজ২৪-এর। নারায়ণগঞ্জের সোনারগাঁয়ে তুচ্ছ ঘটনাকে কেন্দ্র করে কার্যক্রম নিষিদ্ধ আওয়ামী লীগ ও বিএনপি সমর্থকদের মধ্যে সংঘর্ষ হয়েছে। এতে উভয় পক্ষের নারীসহ অন্তত ১০ জন আহত হয়েছেন। রোববার (২০ ডিসেম্বর) দুপুরে বারদী ইউনিয়নের চেঙ্গাকান্দি এলাকায় এ ঘটনা ঘটে। সংঘর্ষে আহতরা হলেন স্বর্ণা আক্তার, হৃদয় মিয়া, অনিক হোসেন, জহিরুল ইসলাম, মোক্তার হোসেন, ইসা মিয়া, মোতালেব ও তানভীর। স্থানীয় সূত্রে জানা যায়, উপজেলার বারদী ইউনিয়নের চেঙ্গাকান্দি গ্রামের উত্তর ও দক্ষিণ পাড়ার দুই অটোরিকশাচালকের সঙ্গে শনিবার (১৯ ডিসেম্বর) বিকেলে শান্তিরবাজার এলাকায় কথা-কাটাকাটি হয়। এ নিয়ে উভয়ের মধ্যে ধস্তাধস্তি ও হাতাহাতির ঘটনা ঘটে। ঘটনার সময়ে ঘটনাস্থলে থাকা উপস্থিত বাজারের লোকজন মীমাংসা করে বাড়ি পাঠিয়ে দেয়। পরবর্তী সময়ে উভয় পক্ষের লোকজনকে বিষয়টি জানালে তাদের মধ্যে উত্তেজনা সৃষ্টি হয়। একপর্যায়ে বিএনপি পক্ষের ৫ নম্বর ওয়ার্ড যুবদলের সাবেক সভাপতি সুমন মিয়া এবং আওয়ামী লীগ পক্ষের রমজান মিয়ার সমর্থকরা সংঘর্ষে জড়িয়ে পড়েন। সংঘর্ষে উভয় পক্ষের অন্তত ১০ জন আহত হন। ঘটনা শেষে বাড়ি ফেরার পথে বারদী ইউনিয়ন ছাত্রদলের সাবেক দপ্তর সম্পাদক মো. ইউনুস গাজীর বাড়িঘরে হামলা চালিয়ে ভাঙচুর করে প্রতিপক্ষের লোকজন। এ বিষয়ে বারদী ইউনিয়ন ছাত্রদলের সাবেক দপ্তর সম্পাদক মো. ইউনুস গাজী বলেন, কোনো কারণ ছাড়াই আওয়ামী লীগের লোকজন আমার বাড়িতে হামলা করে। অথচ তাদের দুই পক্ষের সংঘর্ষের ঘটনার বিষয়ে আমার কিছু জানা নেই। বারদী ইউনিয়ন যুবদলের ৫ নম্বর ওয়ার্ডের সাবেক সভাপতি সুমন মিয়ার বলেন, ‌‘জয় বাংলা’ স্লোগান দিয়ে ফারুক মেম্বার, আলমগীর হোসেন ও রমজান মিয়া তাদের এলাকায় ঢুকে মারধর শুরু করেন। তাদের প্রতিরোধ গড়ে তোলার এক পর্যায়ে হামলাকারীরা পালিয়ে যান। এ বিষয়ে বারদী ইউনিয়ন আওয়ামী লীগের সদস্য মো. ফারুক হোসেনের সঙ্গে যোগাযোগ করা সম্ভব হয়নি। সোনারগাঁ থানার ভারপ্রাপ্ত কর্মকর্তা (ওসি) মুহম্মদ আবদুল বারি"
+              },
+              "detailSource": "Original publisher RSS/article; no independent fact-check performed"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/politics/news/1192182",
+              "en": "A-League is going to be divided like Japa due to Hasina-Jay conflict: Rashed Khan",
+              "bn": "হাসিনা-জয়ের দ্বন্দ্বে জাপার মতো বিভক্ত হতে যাচ্ছে আ’লীগ: রাশেদ খাঁন",
+              "d_en": "A-League is going to be divided like Japa due to Hasina-Jay conflict: Rashed Khan",
+              "d_bn": "হাসিনা-জয়ের দ্বন্দ্বে জাপার মতো বিভক্ত হতে যাচ্ছে আ’লীগ: রাশেদ খাঁন",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-20T15:19:25Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "translated",
+              "translationAttemptedAt": "2026-12-20",
+              "det": {
+                "upd": "2026-12-20T15:19:25Z",
+                "what": "হাসিনা-জয়ের দ্বন্দ্বে জাপার মতো বিভক্ত হতে যাচ্ছে আ’লীগ: রাশেদ খাঁন"
+              },
+              "detailSource": "Original publisher RSS/article; no independent fact-check performed"
             }
           ]
         },
@@ -192539,6 +192715,22 @@
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
               "translationStatus": "source-language-only"
+            },
+            {
+              "src": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/crime/who-shooter-raihan-and-how-did-he-become-boro-sajjads-top-enforcer-1638451",
+              "en": "Who is &#039;Shooter&#039; Raihan, and how did he become &#039;Boro Sajjad&#039;s&#039; top enforcer?",
+              "bn": "",
+              "d_en": "Police say he joined the network after meeting ‘Choto Sazzad’ in prison and later became involved in extortion, territorial control and multiple killings.",
+              "d_bn": "",
+              "feed": "rss",
+              "language": "en",
+              "sourceLanguage": "en",
+              "publishedAt": "2026-12-20T14:00:00Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
             }
           ]
         },
@@ -199825,7 +200017,7 @@
   "digest": [
     {
       "date": "2026-12-20",
-      "updatedAt": "2026-12-20T15:17:08Z",
+      "updatedAt": "2026-12-20T15:19:27Z",
       "topics": [
         {
           "cat": "bd",
@@ -200560,7 +200752,7 @@
           "title_en": "The bodies of mother and two daughters were hanging in three rooms",
           "title_bn": "তিনটি কক্ষে ঝুলছিল মা– দুই মেয়ের লাশ",
           "sourceLanguage": "bn",
-          "translationStatus": "title-translated",
+          "translationStatus": "source-language-only",
           "sum_bn": "তিনটি কক্ষে ঝুলছিল মা– দুই মেয়ের লাশ",
           "src": "Prothom Alo",
           "url": "https://www.prothomalo.com/bangladesh/district/tintti-kksse-jhulchil-maa-dui-meyyer-laash",
@@ -200573,7 +200765,7 @@
           "title_en": "Did the Prophet say to go to China to gain knowledge?",
           "title_bn": "নবীজি কি জ্ঞান অর্জনে চীন দেশে যেতে বলেছেন",
           "sourceLanguage": "bn",
-          "translationStatus": "title-translated",
+          "translationStatus": "source-language-only",
           "sum_bn": "ওয়াজ-মাহফিল, দেয়ালিকা কিংবা ফেসবুক পোস্টেও বাক্যটি চোখে পড়ে।কিন্তু এটি কি হাদিস, নবীজি কি সত্যিই বলেছেন, ‘জ্ঞান অর্জনের জন্য প্রয়োজনে চীনে যাও’?",
           "src": "Prothom Alo",
           "url": "https://www.prothomalo.com/religion/islam/ucl8q7jap1",
@@ -200583,10 +200775,10 @@
         },
         {
           "cat": "bd",
-          "title_en": "",
+          "title_en": "Taskin hints at retirement",
           "title_bn": "অবসরের ইঙ্গিত তাসকিনের",
           "sourceLanguage": "bn",
-          "translationStatus": "source-language-only",
+          "translationStatus": "title-translated",
           "sum_bn": "অবসরের ইঙ্গিত তাসকিনের",
           "src": "Jago News 24",
           "url": "https://www.jagonews24.com/sports/cricket/1191849",
@@ -200596,10 +200788,10 @@
         },
         {
           "cat": "bd",
-          "title_en": "",
+          "title_en": "The Prime Minister will inaugurate the scholarship program on December 30",
           "title_bn": "৩০ ডিসেম্বর শিক্ষার্থীদের উপবৃত্তি দেওয়ার কার্যক্রম উদ্বোধন করবেন প্রধানমন্ত্রী",
           "sourceLanguage": "bn",
-          "translationStatus": "source-language-only",
+          "translationStatus": "title-translated",
           "sum_bn": "৩০ ডিসেম্বর শিক্ষার্থীদের উপবৃত্তি দেওয়ার কার্যক্রম উদ্বোধন করবেন প্রধানমন্ত্রী",
           "src": "Prothom Alo",
           "url": "https://www.prothomalo.com/bangladesh/42qsetjl9t",
@@ -208964,6 +209156,45 @@
           "url": "https://www.jagonews24.com/sports/cricket/1192180",
           "date": "2026-12-20",
           "publishedAt": "2026-12-20T15:13:45Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "10 injured in A-League-BNP clash in Narayanganj, houses vandalized",
+          "title_bn": "নারায়ণগঞ্জে আ’লীগ-বিএনপির সংঘর্ষে আহত ১০, বাড়িঘর ভাঙচুর",
+          "sourceLanguage": "bn",
+          "translationStatus": "source-language-only",
+          "sum_bn": "জাগোনিউজ২৪ বাংলাদেশের শীর্ষস্থানীয় অনলাইন নিউজ পোর্টাল। রাজনীতি, অর্থনীতি, খেলাধুলা ও বিনোদনসহ দেশ-বিদেশের সর্বশেষ ব্রেকিং নিউজ ও নির্ভরযোগ্য সংবাদের জন্য সাথেই থাকুন জাগোনিউজ২৪-এর। নারায়ণগঞ্জের সোনারগাঁয়ে তুচ্ছ ঘটনাকে কেন্দ্র করে কার্যক্রম নিষিদ্ধ আওয়ামী লীগ ও বিএনপি সমর্থকদের মধ্যে সংঘর্ষ হয়েছে। এতে উভয় পক্ষের নারীসহ অন্তত ১০ জন আহত হয়েছেন। রোববার (২০ ডিসেম্বর) দুপুরে বারদী ইউনিয়নের চেঙ্গাকান্দি এলাকায় এ ঘটনা ঘটে। সংঘর্ষে আহতরা হলেন স্বর্ণা আক্তার, হৃদয় মিয়া, অনিক হোসেন, জহিরুল ইসলাম, মোক্তার হোসেন, ইসা মিয়া, মোতালেব ও তানভীর। স্থানীয় সূত্রে জানা যায়, উপজেলার বারদী ইউনিয়নের চেঙ্গাকান্দি গ্রামের উত্তর ও দক্ষিণ পাড়ার দুই অটোরিকশাচালকের সঙ্গে শনিবার (১৯ ডিসেম্বর) বিকেলে শান্তিরবাজার এলাকায় কথা-কাটাকাটি হয়। এ নিয়ে উভয়ের মধ্যে ধস্তাধস্তি ও হাতাহাতির ঘটনা ঘটে। ঘটনার সময়ে ঘটনাস্থলে থাকা উপস্থিত বাজারের লোকজন মীমাংসা করে বাড়ি পাঠিয়ে দেয়। পরবর্তী সময়ে উভয় পক্ষের লোকজনকে বিষয়টি জানালে তাদের মধ্যে উত্তেজনা সৃষ্টি হয়। একপর্যায়ে বিএনপি পক্ষের ৫ নম্বর ওয়ার্ড যুবদলের সাবেক সভাপতি সুমন মিয়া এবং আওয়ামী লীগ পক্ষের রমজান মিয়ার সমর্থকরা সংঘর্ষে জড়িয়ে পড়েন। সংঘর্ষে উভয় পক্ষের অন্তত ১০ জন আহত হন। ঘটনা শেষে বাড়ি ফেরার পথে বারদী ইউনিয়ন ছাত্রদলের সাবেক দপ্তর সম্পাদক মো. ইউনুস গাজীর বাড়িঘরে হামলা চালিয়ে ভাঙচুর করে প্রতিপক্ষের লোকজন। এ বিষয়ে বারদী ইউনিয়ন ছাত্রদলের সাবেক দপ্তর সম্পাদক মো. ইউনুস গাজী বলেন, কোনো কারণ ছাড়াই আওয়ামী লীগের লোকজন আমার বাড়িতে হামলা করে। অথচ তাদের দুই পক্ষের সংঘর্ষের ঘটনার বিষয়ে আমার কিছু জানা নেই। বারদী ইউনিয়ন যুবদলের ৫ নম্বর ওয়ার্ডের সাবেক সভাপতি সুমন মিয়ার বলেন, ‌‘জয় বাংলা’ স্লোগান দিয়ে ফারুক মেম্বার, আলমগীর হোসেন ও রমজান মিয়া তাদের এলাকায় ঢুকে মারধর শুরু করেন। তাদের প্রতিরোধ গড়ে তোলার এক পর্যায়ে হামলাকারীরা পালিয়ে যান। এ বিষয়ে বারদী ইউনিয়ন আওয়ামী লীগের সদস্য মো. ফারুক হোসেনের সঙ্গে যোগাযোগ করা সম্ভব হয়নি। সোনারগাঁ থানার ভারপ্রাপ্ত কর্মকর্তা (ওসি) মুহম্মদ আবদুল বারিক জাগো নিউজকে বলেন, সংঘর্ষের খবর পেয়ে ঘটনাস্থলে পুলিশ পাঠানো হয়েছে। এ ঘটনায় এখন পর্যন্ত কোনো পক্ষ অভিযোগ দেননি। যারাই অভিযোগ দেবেন সরাসরি মামলা রুজু হবে। মো. আকাশ/এসআর/এএসএম পাঠকপ্রিয় অনলাইন নিউজ পোর্টাল জাগোনিউজ২৪.কমে লিখতে পারেন আপনিও। লেখার বিষয় ফিচার, ভ্রমণ, লাইফস্টাইল, ক্যারিয়ার, তথ্যপ্রযুক্তি, ধর্ম, কৃষি ও প্রকৃতি। আজই আপনার লেখাটি পাঠিয়ে দিন [email protected] ঠিকানায়।",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1192183",
+          "date": "2026-12-20",
+          "publishedAt": "2026-12-20T15:19:34Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "A-League is going to be divided like Japa due to Hasina-Jay conflict: Rashed Khan",
+          "title_bn": "হাসিনা-জয়ের দ্বন্দ্বে জাপার মতো বিভক্ত হতে যাচ্ছে আ’লীগ: রাশেদ খাঁন",
+          "sourceLanguage": "bn",
+          "translationStatus": "translated",
+          "sum_bn": "হাসিনা-জয়ের দ্বন্দ্বে জাপার মতো বিভক্ত হতে যাচ্ছে আ’লীগ: রাশেদ খাঁন",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/politics/news/1192182",
+          "date": "2026-12-20",
+          "publishedAt": "2026-12-20T15:19:25Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "pol",
+          "title_en": "Who is &#039;Shooter&#039; Raihan, and how did he become &#039;Boro Sajjad&#039;s&#039; top enforcer?",
+          "title_bn": "",
+          "sourceLanguage": "en",
+          "translationStatus": "source-language-only",
+          "sum_bn": "",
+          "src": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/crime/who-shooter-raihan-and-how-did-he-become-boro-sajjads-top-enforcer-1638451",
+          "date": "2026-12-20",
+          "publishedAt": "2026-12-20T14:00:00Z",
           "feed": "rss"
         }
       ],
@@ -258921,7 +259152,7 @@
     ]
   },
   "collectorStatus": {
-    "checkedAt": "2026-12-20T15:17:38Z",
+    "checkedAt": "2026-12-20T15:20:00Z",
     "intervalMinutes": 15,
     "status": "warning",
     "feeds": [
@@ -258948,13 +259179,13 @@
         "source": "The Business Standard",
         "status": "ok",
         "items": 20,
-        "seconds": 0.0
+        "seconds": 1.1
       },
       {
         "source": "The Daily Star",
         "status": "ok",
         "items": 10,
-        "seconds": 0.0
+        "seconds": 0.3
       },
       {
         "source": "Jugantor",
@@ -258967,13 +259198,13 @@
         "source": "Jago News 24",
         "status": "ok",
         "items": 80,
-        "seconds": 1.6
+        "seconds": 0.7
       },
       {
         "source": "BBC News বাংলা",
         "status": "ok",
         "items": 9,
-        "seconds": 0.4
+        "seconds": 0.3
       },
       {
         "source": "BBC World",
@@ -258983,12 +259214,13 @@
       },
       {
         "source": "UN News",
-        "status": "ok",
-        "items": 7,
-        "seconds": 0.1
+        "status": "warning",
+        "items": 0,
+        "seconds": 0.1,
+        "message": "Feed responded, but no recent items could be parsed."
       }
     ],
-    "feedSuccess": 8,
+    "feedSuccess": 7,
     "feedTotal": 10,
     "jobs": {
       "source": "Alljobs by Teletalk public published-jobs API",
@@ -258998,7 +259230,7 @@
       "privateSources": [
         "JagoJobs public listings"
       ],
-      "checkedAt": "2026-12-20T15:17:38Z"
+      "checkedAt": "2026-12-20T15:20:00Z"
     },
     "privateJobs": {
       "status": "error",
@@ -259008,9 +259240,9 @@
       "checkedAt": "2026-12-19"
     },
     "privateJobsChanged": false,
-    "newRssStories": 8,
+    "newRssStories": 3,
     "existingStoriesEnriched": 0,
-    "legacyPlaceholdersRemoved": 1464,
+    "legacyPlaceholdersRemoved": 1468,
     "titleBackfillAttempts": 2,
     "archiveHeadlinesAdded": 0,
     "jobsChanged": false,

@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-20T15:17:08Z",
+  "checkedAt": "2026-12-20T15:19:27Z",
   "purpose": "availability-only; not proof of a current vacancy",
   "sources": [
     {
@@ -89,7 +89,7 @@
       "url": "https://ntrca.gov.bd",
       "category": "official-education",
       "status": "error",
-      "message": "<urlopen error timed out>"
+      "message": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
     },
     {
       "name": "BJSC",
@@ -99,7 +99,7 @@
       "httpStatus": 200,
       "finalUrl": "https://bjsc.gov.bd",
       "contentType": "text/html",
-      "bytesRead": 46684,
+      "bytesRead": 47687,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -216,7 +216,7 @@
       "httpStatus": 200,
       "finalUrl": "https://mopa.gov.bd/",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 191495,
+      "bytesRead": 191496,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -233,7 +233,7 @@
       "httpStatus": 200,
       "finalUrl": "https://railway.gov.bd/",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 150254,
+      "bytesRead": 150257,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,

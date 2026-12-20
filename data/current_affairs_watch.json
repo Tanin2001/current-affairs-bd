@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-20T21:16:45+06:00",
+  "checkedAt": "2026-12-20T21:19:09+06:00",
   "status": "warning",
   "feedSuccess": 8,
   "feedTotal": 10,
-  "newItems": 1,
-  "translatedTitles": 1,
+  "newItems": 0,
+  "translatedTitles": 0,
   "feeds": [
     {
       "source": "Bangla News 24",
@@ -57,7 +57,7 @@
     {
       "source": "UN News",
       "status": "ok",
-      "items": 4
+      "items": 0
     }
   ],
   "items": [
