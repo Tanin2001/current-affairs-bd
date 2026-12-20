@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-21T01:45:31+06:00",
+  "checkedAt": "2026-12-21T05:01:06+06:00",
   "status": "warning",
   "feedSuccess": 8,
   "feedTotal": 10,
-  "newItems": 10,
-  "translatedTitles": 7,
+  "newItems": 7,
+  "translatedTitles": 4,
   "feeds": [
     {
       "source": "Bangla News 24",
@@ -16,7 +16,7 @@
     {
       "source": "Prothom Alo",
       "status": "ok",
-      "items": 2
+      "items": 0
     },
     {
       "source": "bdnews24",
@@ -42,7 +42,7 @@
     {
       "source": "Jago News 24",
       "status": "ok",
-      "items": 1
+      "items": 3
     },
     {
       "source": "BBC News বাংলা",
@@ -517,6 +517,45 @@
       "recordType": "publisher-headline"
     },
     {
+      "id": "watch-1e47d77543e84ab3",
+      "category": "intl",
+      "date": "2026-12-20",
+      "title": "কৃষি বিশ্ববিদ্যালয়ে বৃক্ষরোপণের টাকা ব্যয়ে গরমিলের অভিযোগ",
+      "title_bn": "",
+      "summary": "রাজধানীর শেরেবাংলা কৃষি বিশ্ববিদ্যালয়ের (শেকৃবি) পুরোনো গবেষণা মাঠে বৃক্ষরোপণের জন্য প্রাণিসম্পদ অধিদপ্তরের দেওয়া তিন লাখ টাকা ব্যয়ের হিসাবে...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/campus/news/1192228",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-f8b189f030af57fa",
+      "category": "bd",
+      "date": "2026-12-20",
+      "title": "যশোরে সেচ প্রকল্পের ৩ ট্রান্সফরমার চুরি",
+      "title_bn": "",
+      "summary": "যশোরের কেশবপুর উপজেলার মজিদপুর গ্রামের সৌর বিদ্যুৎচালিত কৃষি সেচ প্রকল্পের পাঁচ কেভির তিনটি বৈদ্যুতিক ট্রান্সফরমার চুরি হয়েছে...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/country/news/1192227",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-20a5c900dc057335",
+      "category": "bd",
+      "date": "2026-12-20",
+      "title": "সমর্থনপ্রত্যাশীদের আন্দোলনে ভূমিকা ও হয়রানির শিকারের তথ্য চাইলো বিএনপি",
+      "title_bn": "",
+      "summary": "সিলেট জেলায় আসন্ন প্রথম ও দ্বিতীয় ধাপের ইউনিয়ন পরিষদ (ইউপি) নির্বাচনে বিএনপির সমর্থনপ্রত্যাশী আগ্রহী প্রার্থীদের জীবনবৃত্তান্ত আহ্বান করা হয়েছে...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/country/news/1192222",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
       "id": "watch-5b4070060c9a6cb5",
       "category": "bd",
       "date": "2026-12-20",
@@ -798,45 +837,6 @@
       "summary": "The vice-president hits out at \"ankle-biters\" as protesters in the crowd chant against the Iran war.",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-40b8c44c0b1e2769",
-      "category": "intl",
-      "date": "2026-12-20",
-      "title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
-      "title_bn": "ইসরায়েলে সরকারবিরোধী বিক্ষোভ সহিংস হয়ে উঠলে পুলিশ কর্মকর্তা আহত হয়েছেন",
-      "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-3b6da5659d9c9e90",
-      "category": "intl",
-      "date": "2026-12-20",
-      "title": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
-      "title_bn": "দেখুন: কেন হাজার হাজার বিক্ষোভকারী তেল আবিবের রাস্তায় নেমেছে",
-      "summary": "Ousted Prime Minister Benjamin Netanyahu has called for nationwide protests to bring down the newly elected Gadi Eisenkot.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-e9e4a574636fdc65",
-      "category": "intl",
-      "date": "2026-12-19",
-      "title": "Deepfakes: When proving the truth becomes harder than creating a lie",
-      "title_bn": "ডিপফেকস: সত্য প্রমাণ করা মিথ্যা তৈরির চেয়ে কঠিন হয়ে যায়",
-      "summary": "A schoolgirl in a sexually explicit photograph she never took. Parents watching a video of a kidnapping that never happened. A foreign minister apparently speaking words he never uttered. Welcome to the world of deepfakes, where even the evidence of our own eyes and ears can no longer be taken for granted.",
-      "source": "UN News",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169022",
       "language": "en",
       "verified": false,
       "recordType": "publisher-headline"

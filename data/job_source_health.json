@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-20T19:45:50Z",
+  "checkedAt": "2026-12-20T23:01:25Z",
   "purpose": "availability-only; not proof of a current vacancy",
   "sources": [
     {
@@ -99,7 +99,7 @@
       "httpStatus": 200,
       "finalUrl": "https://bjsc.gov.bd",
       "contentType": "text/html",
-      "bytesRead": 46652,
+      "bytesRead": 47257,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -233,7 +233,7 @@
       "httpStatus": 200,
       "finalUrl": "https://railway.gov.bd/",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 150254,
+      "bytesRead": 150257,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -257,7 +257,7 @@
       "httpStatus": 200,
       "finalUrl": "https://bangladesh.gov.bd/",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 133656,
+      "bytesRead": 133995,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -578,7 +578,7 @@
       "httpStatus": 200,
       "finalUrl": "https://www.worklybd.com/jobs",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 194316,
+      "bytesRead": 194325,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -636,7 +636,7 @@
       "httpStatus": 200,
       "finalUrl": "https://jobshathi.com/sources",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 445957,
+      "bytesRead": 444969,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
