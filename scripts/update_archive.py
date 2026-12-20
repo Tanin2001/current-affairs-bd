@@ -90,6 +90,12 @@ EXAM_EXCLUDE = [
     "bondi", "surf lifesavers", "shooting", "hostage", "জিম্মি",
     "প্রভোস্ট", "অব্যাহতি", "বিজ্ঞপ্তি", "welcomes election of first",
     "গ্রেপ্তার", "আটক", "মারা গেছেন", "দাফন", "বিনোদন", "অভিনেতা",
+    # Routine personalities, ceremonial observances and quote-only political items
+    # are not retained as exam-current-affairs leads without a substantive policy event.
+    "দেখতে হাসপাতালে", "অসুস্থ হয়ে", "অসুস্থ হয়ে", "দিবস পালন",
+    "দিবস উদযাপন", "স্লোগানে", "ব্যক্তির চেয়ে", "দলের চেয়ে",
+    "visited the hospital", "hospitalised", "hospitalized", "observed the day",
+    "celebrated the day", "day celebration", "slogan",
 ]
 def exam_relevance(title: str, description: str = "") -> bool:
     t = (title + " " + description).casefold()
