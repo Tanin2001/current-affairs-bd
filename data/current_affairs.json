@@ -4797,6 +4797,65 @@
     ]
   },
   {
+    "id": "2026-12-19-bangladesh-common-question-papers-all-education-boards",
+    "date": "2026-12-19",
+    "eventDate": "১৯ ডিসেম্বর ২০২৬",
+    "publishedDate": "2026-12-19",
+    "category_bn": "বাংলাদেশ বিষয়াবলি",
+    "category_en": "Bangladesh Affairs",
+    "title_bn": "মাদ্রাসা বোর্ডসহ ভবিষ্যতের সব বোর্ড পরীক্ষায় অভিন্ন প্রশ্নপত্র চালুর ঘোষণা",
+    "title_en": "Bangladesh announces common question papers for future board examinations, including madrasa boards",
+    "place_bn": "ঢাকা, বাংলাদেশ",
+    "details_bn": "১৯ ডিসেম্বর ২০২৬ রাজধানীতে ইউনিভার্সিটি অব সাউথ এশিয়ার তৃতীয় সমাবর্তনে শিক্ষা এবং প্রাথমিক ও গণশিক্ষামন্ত্রী ড. আ ন ম এহছানুল হক মিলন জানান, ভবিষ্যতে মাদ্রাসা বোর্ডসহ দেশের সব শিক্ষা বোর্ডের পরীক্ষায় অভিন্ন প্রশ্নপত্র ব্যবহারের উদ্যোগ নেওয়া হবে। তাঁর বক্তব্য অনুযায়ী, সাধারণ শিক্ষা বোর্ডগুলোর SSC ও HSC পরীক্ষায় ইতোমধ্যে অভিন্ন প্রশ্নপত্রের ব্যবস্থা নেওয়া হয়েছে; পরবর্তী ধাপে মাদ্রাসাসহ অন্য বোর্ডগুলোকে একই ব্যবস্থার আওতায় আনার পরিকল্পনা রয়েছে। ঘোষণার উদ্দেশ্য বোর্ডভেদে প্রশ্নের মান ও কঠিনতার পার্থক্য কমিয়ে মূল্যায়নে সমতা আনা। এটি ভবিষ্যৎ পরিকল্পনা/ঘোষণা; সব বোর্ডে ইতোমধ্যে একযোগে বাস্তবায়িত হয়েছে—এমন নয়।",
+    "details_en": "At the third convocation of the University of South Asia in Dhaka on 19 December 2026, Education and Primary and Mass Education Minister Dr ANM Ehsanul Hoque Milon said the government planned to use common question papers for future board examinations, including those under madrasa education boards. According to the minister, a common-paper arrangement had already been introduced for SSC and HSC examinations under the general education boards, with other boards to be brought into the system in a later phase. The stated aim is to reduce differences in question standards and difficulty across boards and improve fairness in assessment. This was an announced plan, not confirmation that the system had already been implemented simultaneously by every board.",
+    "why_bn": "বাংলাদেশের শিক্ষা প্রশাসন, SSC-HSC, মাদ্রাসা শিক্ষা বোর্ড, অভিন্ন প্রশ্নপত্র ও মূল্যায়নব্যবস্থার সংস্কার—শিক্ষক নিয়োগ, NTRCA এবং সাধারণ জ্ঞানভিত্তিক পরীক্ষার জন্য প্রাসঙ্গিক।",
+    "source_url": "https://www.newsbangladesh.com/english/education/news/128285",
+    "source_name": "NewsBangladesh; Jamuna TV report of the minister’s announcement",
+    "facts": [
+      {
+        "label_bn": "ঘোষণার তারিখ",
+        "value_bn": "১৯ ডিসেম্বর ২০২৬"
+      },
+      {
+        "label_bn": "ঘোষণাকারী",
+        "value_bn": "শিক্ষা এবং প্রাথমিক ও গণশিক্ষামন্ত্রী ড. আ ন ম এহছানুল হক মিলন"
+      },
+      {
+        "label_bn": "অন্তর্ভুক্ত করার পরিকল্পনা",
+        "value_bn": "মাদ্রাসা বোর্ডসহ অন্যান্য শিক্ষা বোর্ড"
+      },
+      {
+        "label_bn": "উদ্দেশ্য",
+        "value_bn": "বোর্ডভেদে প্রশ্নের মান ও কঠিনতার পার্থক্য কমানো"
+      }
+    ],
+    "mcqs": [
+      {
+        "q_bn": "১৯ ডিসেম্বর ২০২৬-এ শিক্ষামন্ত্রী ভবিষ্যতে কোন বোর্ডগুলোতে অভিন্ন প্রশ্নপত্র চালুর কথা জানান?",
+        "q_en": "Which boards did the education minister say would be brought under the common-question-paper system in the future?",
+        "opts_bn": [
+          "শুধু সাধারণ শিক্ষা বোর্ড",
+          "শুধু মাদ্রাসা বোর্ড",
+          "মাদ্রাসা বোর্ডসহ দেশের সব শিক্ষা বোর্ড",
+          "শুধু কারিগরি শিক্ষা বোর্ড"
+        ],
+        "opts_en": [
+          "Only general education boards",
+          "Only madrasa boards",
+          "All education boards, including madrasa boards",
+          "Only technical education boards"
+        ],
+        "ans": 2,
+        "exp_bn": "শিক্ষামন্ত্রী জানান, ভবিষ্যতে মাদ্রাসা বোর্ডসহ দেশের সব শিক্ষা বোর্ডকে অভিন্ন প্রশ্নপত্রের ব্যবস্থার আওতায় আনার পরিকল্পনা রয়েছে।",
+        "exp_en": "The minister said the plan was to bring all education boards, including madrasa boards, under a common-question-paper system.",
+        "cat": "bd",
+        "src": "NewsBangladesh; Jamuna TV",
+        "date": "2026-12-19",
+        "url": "https://www.newsbangladesh.com/english/education/news/128285"
+      }
+    ]
+  },
+  {
     "id": "2026-12-19-bangladesh-india-pm-visit-diplomatic-discussions",
     "date": "2026-12-19",
     "eventDate": "১৯ ডিসেম্বর ২০২৬ (কূটনৈতিক আলোচনার সর্বশেষ প্রতিবেদন; সফরের তারিখ এখনো চূড়ান্ত নয়)",
