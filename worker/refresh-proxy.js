@@ -56,14 +56,27 @@ export default {
       }
     );
 
-    if (github.status !== 204) {
+    const responseText = await github.text();
+    let dispatch = {};
+    if (responseText) {
+      try { dispatch = JSON.parse(responseText); } catch (_) { dispatch = {}; }
+    }
+    // GitHub's current REST docs return 200 with a workflow_run_id.
+    // Keep 204 compatible with older API behavior as well.
+    if (github.status !== 200 && github.status !== 204) {
       return Response.json({
         ok: false,
         code: "GITHUB_ERROR",
         status: github.status,
-        detail: (await github.text()).slice(0, 300)
+        detail: responseText.slice(0, 300)
       }, { status: 502, headers: { ...cors, "Content-Type": "application/json" } });
     }
-    return Response.json({ ok: true, status: "queued" }, { headers: cors });
+    return Response.json({
+      ok: true,
+      status: "queued",
+      workflowRunId: dispatch.workflow_run_id || null,
+      runUrl: dispatch.run_url || null,
+      htmlUrl: dispatch.html_url || null
+    }, { headers: cors });
   }
 };
