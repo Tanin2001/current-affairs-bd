@@ -200,3 +200,18 @@ The canonical platform URL is **https://jobbar.labmirai.org/jobs** (not the unve
 - Jobbar closing soon: https://jobbar.labmirai.org/jobs?status=closing
 - Platform homepage: https://jobbar.labmirai.org/
 - Independent launch coverage: https://www.tbsnews.net/bangladesh/education/du-team-develops-ai-powered-jobbar-bhai-help-jobseekers-1637236
+
+
+## 11. Runtime robots-probe update (2026-12-20)
+
+The published source-health probe completed at **2026-12-20T00:02:29Z**. It reported 28 of 41 endpoints reachable. The following results are limited to HTTP reachability and the tested path's wildcard robots rules; they are not terms-of-service approval or permission to republish vacancy data.
+
+| Source | Robots endpoint | Tested jobs path | HTTP | Wildcard crawler allowed | Decision |
+|---|---|---|---:|---:|---|
+| Bdjobs | https://bdjobs.com/robots.txt | https://bdjobs.com/h/jobs/ | 200 | No | Keep manual-only; no automated collection |
+| DhakaCareers | https://dhakacareers.com/robots.txt | https://dhakacareers.com/jobs/ | 200 | Yes | Robots does not block the tested path, but terms/data-reuse permission and stable structured parsing remain unverified; no automated collection |
+| Chakrie | https://chakrie.com/robots.txt | https://chakrie.com/jobs/jobs-in-bangladesh/ | 200 | Yes | Robots does not block the tested path, but terms/data-reuse permission and stable structured parsing remain unverified; no automated collection |
+
+This corrects an overly broad reading of the earlier source notes: DhakaCareers and Chakrie are **not disallowed by the tested wildcard robots rules**. They are still not approved automated sources because robots permission alone does not grant a licence to copy, store or republish job data. The current scheduled workflow therefore correctly retains manual discovery links and does not create private job records from these portals.
+
+The latest published `data/store.json` still reports the DhakaCareers private collector as `error`, with zero active private records and `changed=false`. The workflow's source-health report is the evidence for the robots result; `collectorStatus` alone is not treated as proof of a vacancy or publication.
