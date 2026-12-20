@@ -47,7 +47,7 @@ export default {
           "Content-Type": "application/json",
           "User-Agent": "Current-Affairs-BD-One-Click-Manager"
         },
-        body: JSON.stringify({ ref: "main" })
+        body: JSON.stringify({ ref: "main", inputs: { priority_only: true } })
       }
     );
 
