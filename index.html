@@ -138,6 +138,7 @@ window.StaticDB={
     });
     storeUpdatedAt=raw.updatedAt||null;
     collectorStatus=raw.collectorStatus||null;
+    window.CA_PRIORITY_REFRESH_STATUS=raw.priorityRefreshStatus||null;
     S.daily={};S.monthly={};S.yearly={};D={};P={};J={};A=data.currentAffairs||[];AW=data.currentAffairsWatch||[];affairsWatchCheckedAt=raw.currentAffairsWatchCheckedAt||'';privateJobStatus=null;JCHK='';
     (data.editions||[]).forEach(function(v){if(v&&v.date)S.daily[v.date]=v});
     (data.months||[]).forEach(function(v){if(v&&v.date)S.monthly[v.date]=v});
@@ -329,7 +330,7 @@ function isNew(j){var k=lkey(j);if(!k)return false;var d=(new Date()-new Date(k+
 function jlist(){return Object.keys(J).map(function(k){return J[k]}).sort(function(x,y){var a=dleft(x),b=dleft(y);if((a<0)!==(b<0))return a<0?1:-1;if(jf==='latest'||jf==='open'&&false)return lkey(y)<lkey(x)?-1:lkey(y)>lkey(x)?1:0;return a<0?b-a:a-b})}
 function jobsPreview(a){var l=jlist().filter(function(j){return dleft(j)>=0}).slice(0,3);if(!l.length)return;var hd=h('h3','sh','💼 '+(L==='en'?'Job Circulars – closing soon':'চাকরির বিজ্ঞপ্তি – শিগগির শেষ'));var m=h('a','',L==='en'?'See all ›':'সব দেখুন ›');m.onclick=function(){goTab('jobs')};hd.appendChild(m);a.appendChild(hd);l.forEach(function(j){jobCard(a,j)})}
 function rJobs(a){var all=jlist(),sector=window.CA_JOB_SECTOR||'government';window.CA_JOB_SECTOR=sector;var sectorAll=all.filter(function(j){return (j.sector||'government')===sector});var open=sectorAll.filter(function(j){return dleft(j)>=0});
-  var hc=h('div','card hero');hc.appendChild(h('h2','',sector==='private'?(L==='en'?'🏢 Private Job Circulars':'🏢 বেসরকারি চাকরির বিজ্ঞপ্তি'):(L==='en'?'💼 Government Job Circulars':'💼 সরকারি চাকরির বিজ্ঞপ্তি')));hc.appendChild(h('p','',N(open.length)+(L==='en'?' open circulars':'টি চলমান বিজ্ঞপ্তি')+(sector==='private'?(L==='en'?' • Manual discovery links only':' • শুধু ম্যানুয়াল ব্রাউজিং লিংক'):(JCHK?' • '+(L==='en'?'Govt source checked ':'সরকারি উৎস পরীক্ষা ')+fd(JCHK):''))));a.appendChild(hc);
+  var hc=h('div','card hero');hc.appendChild(h('h2','',sector==='private'?(L==='en'?'🏢 Private Job Circulars':'🏢 বেসরকারি চাকরির বিজ্ঞপ্তি'):(L==='en'?'💼 Government Job Circulars':'💼 সরকারি চাকরির বিজ্ঞপ্তি')));hc.appendChild(h('p','',N(open.length)+(L==='en'?' open circulars':'টি চলমান বিজ্ঞপ্তি')+(sector==='private'?(L==='en'?' • Auto-collected where source listings are available':' • উৎসে বিজ্ঞপ্তি থাকলে স্বয়ংক্রিয়ভাবে সংগ্রহ'):(JCHK?' • '+(L==='en'?'Govt source checked ':'সরকারি উৎস পরীক্ষা ')+fd(JCHK):''))));a.appendChild(hc);
   var sectors=h('div','chips');
   [['government',L==='en'?'🏛 Government Jobs':'🏛 সরকারি চাকরি'],['private',L==='en'?'🏢 Private Jobs':'🏢 বেসরকারি চাকরি']].forEach(function(x){var b=h('button','chip'+(sector===x[0]?' on':''),x[1]);b.onclick=function(){window.CA_JOB_SECTOR=x[0];jf='open';jc='all';render()};sectors.appendChild(b)});a.appendChild(sectors);
   var pc=h('div','card');pc.appendChild(h('b','',sector==='private'?(L==='en'?'Private job portals':'বেসরকারি চাকরির পোর্টাল'):(L==='en'?'Official government portals':'সরকারি চাকরির অফিসিয়াল পোর্টাল')));var pl=h('div','pl');pl.style.marginTop='8px';
@@ -337,9 +338,9 @@ function rJobs(a){var all=jlist(),sector=window.CA_JOB_SECTOR||'government';wind
   var f=h('div','chips');[['latest',L==='en'?'🆕 Latest':'🆕 সর্বশেষ'],['open',L==='en'?'Open':'চলমান'],['soon',L==='en'?'Closing ≤7 days':'৭ দিনে শেষ'],['exp',L==='en'?'Closed':'শেষ'],['all',L==='en'?'All':'সব']].forEach(function(x){var b=h('button','chip'+(jf===x[0]?' on':''),x[1]);b.onclick=function(){jf=x[0];render()};f.appendChild(b)});a.appendChild(f);
   var cf=h('div','chips');var b0=h('button','chip'+(jc==='all'?' on':''),L==='en'?'All types':'সব ধরন');b0.onclick=function(){jc='all';render()};cf.appendChild(b0);Object.keys(JC).forEach(function(k){if(!sectorAll.some(function(j){return j.cat===k}))return;var b=h('button','chip'+(jc===k?' on':''),JC[k][0]+' '+(L==='en'?JC[k][2]:JC[k][1]));b.onclick=function(){jc=k;render()};cf.appendChild(b)});a.appendChild(cf);
   var l=sectorAll.filter(function(j){var d=dleft(j);return (jf==='all'||((jf==='open'||jf==='latest')&&d>=0)||(jf==='soon'&&d>=0&&d<=7)||(jf==='exp'&&d<0))&&(jc==='all'||j.cat===jc)});
-  if(!l.length){var e=h('div','card empty');e.appendChild(h('div','big',sector==='private'?'🏢':'💼'));e.appendChild(h('p','',loaded?(L==='en'?'No circulars in this category yet.':'এই বিভাগে এখনো কোনো বিজ্ঞপ্তি পাওয়া যায়নি।'):'…'));if(sector==='private')e.appendChild(h('p','',L==='en'?'Private-sector listings are not automatically collected at present. Use the verified portal links above to browse current vacancies manually.':'বর্তমানে বেসরকারি চাকরির বিজ্ঞপ্তি স্বয়ংক্রিয়ভাবে সংগ্রহ করা হয় না। উপরের পোর্টাল লিংক থেকে সরাসরি চলমান বিজ্ঞপ্তি দেখুন।'));a.appendChild(e)}
+  if(!l.length){var e=h('div','card empty');e.appendChild(h('div','big',sector==='private'?'🏢':'💼'));e.appendChild(h('p','',loaded?(L==='en'?'No circulars in this category yet.':'এই বিভাগে এখনো কোনো বিজ্ঞপ্তি পাওয়া যায়নি।'):'…'));if(sector==='private')e.appendChild(h('p','',L==='en'?'Private-sector records are auto-collected when the official Alljobs API publishes them. Other portals remain discovery links and must be checked at the employer's original source.':'Alljobs-এর অফিসিয়াল API-তে বেসরকারি বিজ্ঞপ্তি প্রকাশিত হলে সেগুলো স্বয়ংক্রিয়ভাবে এখানে আসবে। অন্য পোর্টালগুলো আপাতত খোঁজার লিংক; আবেদন করার আগে নিয়োগদাতার মূল সূত্র যাচাই করুন।'));a.appendChild(e)}
   l.forEach(function(j){jobCard(a,j)});
-  var n=h('div','card');n.style.fontSize='13.5px';n.style.color='var(--mute)';n.textContent=sector==='private'?(L==='en'?'Private-sector portals are provided as discovery links only; no third-party private-job scraper is currently enabled. Bdjobs disallows general crawlers in its robots.txt, and other aggregators require permission/terms review before automation. Confirm every circular, eligibility and deadline on the employer’s official page. Never pay anyone to obtain a job.':'বেসরকারি চাকরির পোর্টালগুলো এখানে শুধু খোঁজার লিংক হিসেবে দেওয়া হয়েছে; কোনো তৃতীয় পক্ষের বেসরকারি চাকরির scraper বর্তমানে চালু নেই। Bdjobs-এর robots.txt সাধারণ crawler-কে অনুমতি দেয় না, আর অন্য aggregator-এ automation চালুর আগে তাদের অনুমতি ও শর্ত যাচাই প্রয়োজন। আবেদন করার আগে নিয়োগদাতার মূল ওয়েবসাইটে বিজ্ঞপ্তি, যোগ্যতা ও শেষ তারিখ যাচাই করুন। চাকরির জন্য কাউকে টাকা দেবেন না।'):(L==='en'?'The official Teletalk live-jobs list is checked by the scheduled collector. Confirm post, eligibility, fee, application instructions and deadline in the original official circular before applying.':'সরকারি Teletalk Live Jobs তালিকা Collector পরীক্ষা করে। আবেদন করার আগে মূল সরকারি বিজ্ঞপ্তিতে পদ, যোগ্যতা, ফি, আবেদনপদ্ধতি ও শেষ তারিখ যাচাই করুন।');a.appendChild(n)}
+  var n=h('div','card');n.style.fontSize='13.5px';n.style.color='var(--mute)';n.textContent=sector==='private'?(L==='en'?'Alljobs private listings are collected when its official API publishes them. Other third-party portals are shown as discovery links only until their terms permit automated use. Confirm every circular, eligibility and deadline on the employer’s official page. Never pay anyone to obtain a job.':'Alljobs-এর অফিসিয়াল API-তে বেসরকারি বিজ্ঞপ্তি প্রকাশিত হলে সেগুলো স্বয়ংক্রিয়ভাবে সংগ্রহ করা হবে। অন্য তৃতীয় পক্ষের পোর্টালগুলো তাদের শর্তে অনুমতি নিশ্চিত না হওয়া পর্যন্ত শুধু খোঁজার লিংক হিসেবে থাকবে। আবেদন করার আগে নিয়োগদাতার মূল ওয়েবসাইটে বিজ্ঞপ্তি, যোগ্যতা ও শেষ তারিখ যাচাই করুন। চাকরির জন্য কাউকে টাকা দেবেন না।'):(L==='en'?'The official Teletalk live-jobs list is checked by the scheduled collector. Confirm post, eligibility, fee, application instructions and deadline in the original official circular before applying.':'সরকারি Teletalk Live Jobs তালিকা Collector পরীক্ষা করে। আবেদন করার আগে মূল সরকারি বিজ্ঞপ্তিতে পদ, যোগ্যতা, ফি, আবেদনপদ্ধতি ও শেষ তারিখ যাচাই করুন।');a.appendChild(n)}
 function rNews(a){var c0=h('div','card hero');c0.appendChild(h('h2','','📰 '+(L==='en'?'Newspapers':'সংবাদপত্র')));c0.appendChild(h('p','',L==='en'?'Tap a paper to open its official site in a new tab.':'পত্রিকায় ট্যাপ করলে অফিসিয়াল সাইট নতুন ট্যাবে খুলবে।'));a.appendChild(c0);
   NEWS.forEach(function(g){var c=h('div','card');c.appendChild(h('b','',g[0]+' '+(L==='en'?g[2]:g[1])));g[3].forEach(function(p){var x=link('nl',L==='en'?p[1]:p[0],p[2]);x.textContent='';x.appendChild(document.createTextNode(L==='en'?p[1]:p[0]));x.appendChild(h('span','',L==='both'?p[1]+' ↗':'↗'));c.appendChild(x)});a.appendChild(c)})}
 function rLive(a){
@@ -549,7 +550,7 @@ async function runFullUpdate(btn){
   if(window.CA_AI_BUSY)return;
   btn=btn||$('#ai-update');
   var before=storeUpdatedAt||'';
-  var beforeCheck=collectorStatus&&collectorStatus.checkedAt||'';
+  var beforeCheck=(window.CA_PRIORITY_REFRESH_STATUS&&window.CA_PRIORITY_REFRESH_STATUS.checkedAt)||(collectorStatus&&collectorStatus.checkedAt)||'';
   var beforeWatchCheck=affairsWatchCheckedAt||'';
   var beforeAffairs='';
   try{var beforeAffairsResponse=await fetch('data/current_affairs.json?ts='+Date.now(),{cache:'no-store'});if(beforeAffairsResponse.ok)beforeAffairs=await beforeAffairsResponse.text();}catch(e){}
@@ -568,7 +569,7 @@ async function runFullUpdate(btn){
     for(var attempt=0;attempt<18;attempt++){
       await new Promise(function(resolve){setTimeout(resolve,10000)});
       await window.StaticDB.reloadAll();
-      var latestCheck=collectorStatus&&collectorStatus.checkedAt||'';
+      var latestCheck=(window.CA_PRIORITY_REFRESH_STATUS&&window.CA_PRIORITY_REFRESH_STATUS.checkedAt)||(collectorStatus&&collectorStatus.checkedAt)||'';
       var latestWatchCheck=affairsWatchCheckedAt||'';
       contentChanged=(!!storeUpdatedAt&&storeUpdatedAt!==before)||(!!latestWatchCheck&&latestWatchCheck!==beforeWatchCheck);
       try{var afterAffairsResponse=await fetch('data/current_affairs.json?ts='+Date.now(),{cache:'no-store'});if(afterAffairsResponse.ok){var afterAffairs=await afterAffairsResponse.text();curatedChanged=!!beforeAffairs&&afterAffairs!==beforeAffairs;}}catch(e){}
@@ -578,17 +579,18 @@ async function runFullUpdate(btn){
       }
     }
     var health=collectorStatus||{};
-    var jobHealth=health.jobs||{};
+    var priority=window.CA_PRIORITY_REFRESH_STATUS||{};
+    var jobHealth=priority.jobs||health.jobs||{};
     var feedHealth=(health.feedSuccess||0)+'/'+(health.feedTotal||0);
     if(curatedChanged){
       toast(L==='en'?'Curated Current Affairs were updated and published.':'Curated Current Affairs-এর তথ্য আপডেট ও প্রকাশিত হয়েছে।');
     }else if(contentChanged){
       toast(L==='en'?'Latest Current Affairs source leads and job listings refreshed. No new independently verified curated entries were produced in this run.':'Current Affairs-এর নতুন সংবাদসূত্র ও চাকরির তালিকা আপডেট হয়েছে। তবে এই run-এ নতুন স্বাধীনভাবে যাচাইকৃত পূর্ণাঙ্গ Current Affairs যোগ হয়নি।');
     }else if(completed){
-      var privateCount=privateJobStatus&&privateJobStatus.activeJobs||0;
+      var privateCount=jobHealth.privateOpen||jobHealth.privateJobs||(privateJobStatus&&privateJobStatus.activeJobs)||0;
       var privateState=privateJobStatus&&privateJobStatus.status||'unknown';
-      var bn='Collector পরীক্ষা সম্পন্ন। Current Affairs source watch: '+N(AW.length)+'টি; সরকারি চাকরি '+N(jobHealth.activeJobs||0)+'টি; বেসরকারি চাকরি '+N(privateCount)+'টি ('+privateState+')। RSS: '+feedHealth+'.';
-      var en='Collector check completed. Current Affairs source watch: '+AW.length+' leads; government jobs: '+(jobHealth.activeJobs||0)+'; private jobs: '+privateCount+' ('+privateState+'). RSS feeds healthy: '+feedHealth+'.';
+      var bn='Collector পরীক্ষা সম্পন্ন। Current Affairs source watch: '+N(AW.length)+'টি; সরকারি চাকরি '+N(jobHealth.governmentOpen||jobHealth.activeJobs||0)+'টি; বেসরকারি চাকরি '+N(privateCount)+'টি ('+privateState+')। RSS: '+feedHealth+'.';
+      var en='Collector check completed. Current Affairs source watch: '+AW.length+' leads; government jobs: '+(jobHealth.governmentOpen||jobHealth.activeJobs||0)+'; private jobs: '+privateCount+' ('+privateState+'). RSS feeds healthy: '+feedHealth+'.';
       toast(L==='en'?en:bn);
     }else{
       toast(L==='en'?'The update request was accepted, but the collector check is not visible yet. Please check GitHub Actions.':'Update request গ্রহণ করা হয়েছে, কিন্তু Collector-এর ফলাফল এখনো পাওয়া যায়নি। GitHub Actions পরীক্ষা করুন।');
