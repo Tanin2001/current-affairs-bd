@@ -37,7 +37,7 @@ def category_for(source: str, language: str, title: str, summary: str) -> str:
     text = (title + " " + summary).casefold()
     local_markers = (
         "bangladesh", "dhaka", "chattogram", "chittagong", "sylhet",
-        "khulna", "rajshahi", "rangpur", "cox's bazar", "বাংলাদেশ",
+        "khulna", "rajshahi", "rangpur", "kurigram", "birangana", "বীরাঙ্গনা", "cox's bazar", "বাংলাদেশ",
         "ঢাকা", "চট্টগ্রাম", "সিলেট", "খুলনা", "রাজশাহী", "রংপুর",
         "padma bridge", "পদ্মা সেতু", "bangladesh bank", "বাংলাদেশ ব্যাংক",
         "bangladesh parliament", "জাতীয় সংসদ", "জাতীয় সংসদ",
