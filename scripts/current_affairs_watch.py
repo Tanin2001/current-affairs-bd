@@ -138,6 +138,17 @@ def main() -> int:
         except Exception:
             continue
         if date >= RETAIN_AFTER:
+            # Reapply today's exam-relevance and category rules to retained leads.
+            # This prevents stale low-value headlines or old category mistakes from
+            # surviving indefinitely when their original publisher feed is unavailable.
+            title = (item.get("title") or "").strip()
+            summary = (item.get("summary") or "").strip()
+            if not title or not archive_rules.exam_relevance(title, summary):
+                continue
+            item = dict(item)
+            item["category"] = category_for(
+                item.get("source", ""), item.get("language", ""), title, summary
+            )
             found[ident] = item
 
     # Translate a small number of English headlines per run; keep the original title too.
