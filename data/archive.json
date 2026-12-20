@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T03:21:16Z",
+  "updatedAt": "2026-12-20T03:40:06Z",
   "language": "bn",
   "description": "২০২৪ থেকে ১৪ ডিসেম্বর ২০২৬ পর্যন্ত বাছাই করা, উৎস-সংযুক্ত গুরুত্বপূর্ণ পরিবর্তন। এটি প্রাথমিক সংস্করণ; আরও যাচাই করা ঘটনা ধাপে ধাপে যোগ হবে।",
   "categories": [
@@ -1055,7 +1055,7 @@
     }
   ],
   "lastAutomaticCheck": {
-    "checkedAt": "2026-12-20T03:21:16Z",
+    "checkedAt": "2026-12-20T03:40:06Z",
     "feedsOk": 8,
     "feedsTotal": 10,
     "newHeadlines": 0,
@@ -1063,7 +1063,7 @@
       {
         "source": "Bangla News 24",
         "status": "error",
-        "message": "Request failed after 2 attempts: HTTP Error 403: Forbidden"
+        "message": "Request failed after 2 attempts: HTTP Error 404: Not Found"
       },
       {
         "source": "Prothom Alo",
