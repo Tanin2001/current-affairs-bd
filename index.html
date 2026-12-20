@@ -582,7 +582,7 @@ async function runFullUpdate(btn){
     window.CA_AI_BUSY=false;btn.textContent=btn.id==='ref'?'↻':'⚡';btn.disabled=false;render();
   }
 }
-$('#l-en').onclick=function(){setLang('en')};$('#l-bn').onclick=function(){setLang('bn')};$('#l-both').onclick=function(){setLang('both')};$('#ref').onclick=function(){refresh()};$('#ai-update').onclick=function(){runFullUpdate($('#ai-update'))};$('#srch').onclick=function(){goTab('search')};
+$('#l-en').onclick=function(){setLang('en')};$('#l-bn').onclick=function(){setLang('bn')};$('#l-both').onclick=function(){setLang('both')};$('#ref').onclick=function(){runFullUpdate($('#ref'))};$('#ai-update').onclick=function(){runFullUpdate($('#ai-update'))};$('#srch').onclick=function(){goTab('search')};
 document.querySelectorAll('nav button').forEach(function(b){b.onclick=function(){goTab(b.dataset.t)}});
 window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();defer=e;$('#inst').style.display='inline-block'});$('#inst').onclick=function(){if(defer){defer.prompt();defer=null}};
 try{BM=JSON.parse(ls('ca3-bm')||'{}')||{}}catch(e){BM={}}try{HI=JSON.parse(ls('ca4-hist')||'[]')||[];WR=JSON.parse(ls('ca4-wr')||'[]')||[];MB=JSON.parse(ls('ca4-mb')||'[]')||[]}catch(e){}var sl=ls('ca3-l');if(sl)setLang(sl);else render();
