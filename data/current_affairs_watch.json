@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-20T10:55:46+06:00",
+  "checkedAt": "2026-12-20T14:41:22+06:00",
   "status": "warning",
   "feedSuccess": 8,
   "feedTotal": 10,
-  "newItems": 3,
+  "newItems": 14,
   "translatedTitles": 2,
   "feeds": [
     {
@@ -26,12 +26,12 @@
     {
       "source": "The Business Standard",
       "status": "ok",
-      "items": 3
+      "items": 4
     },
     {
       "source": "The Daily Star",
       "status": "ok",
-      "items": 0
+      "items": 1
     },
     {
       "source": "Jugantor",
@@ -42,12 +42,12 @@
     {
       "source": "Jago News 24",
       "status": "ok",
-      "items": 1
+      "items": 3
     },
     {
       "source": "BBC News বাংলা",
       "status": "ok",
-      "items": 1
+      "items": 0
     },
     {
       "source": "BBC World",
@@ -62,6 +62,71 @@
   ],
   "items": [
     {
+      "id": "watch-a8ba8641009cc370",
+      "category": "intl",
+      "date": "2026-12-20",
+      "title": "Seven Biranganas in Kurigram still await recognition",
+      "title_bn": "",
+      "summary": "Survivors of 1971 wartime sexual violence continue to live in poverty and neglect",
+      "source": "The Daily Star",
+      "url": "https://www.thedailystar.net/news/news/seven-biranganas-kurigram-still-await-recognition-4365176",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-02255dd2e425c20c",
+      "category": "intl",
+      "date": "2026-12-20",
+      "title": "Romanian president blames Russia for drone strikes on three Black Sea ships",
+      "title_bn": "কৃষ্ণ সাগরের তিনটি জাহাজে ড্রোন হামলার জন্য রাশিয়াকে দায়ী করেছেন রোমানিয়ার প্রেসিডেন্ট",
+      "summary": "He said the drones&#039; flight paths provided evidence of their origin, adding that examinations of debris from previous attacks had also identified the drones as Russian. Moscow has repeatedly denied involvement in the incidents.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/world/romanian-president-blames-russia-drone-strikes-three-black-sea-ships-1638061",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-425d5c0aa63ddef8",
+      "category": "bd",
+      "date": "2026-12-20",
+      "title": "Senate confirms Trump&#039;s CFPB choice Johnson and other nominees",
+      "title_bn": "সিনেট ট্রাম্পের সিএফপিবি পছন্দ জনসন এবং অন্যান্য মনোনীতদের নিশ্চিত করেছে",
+      "summary": "Hundreds of employees have left the CFPB during its months of inactivity and with doubts over its future.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/worldbiz/usa/senate-confirms-trumps-cfpb-choice-johnson-and-other-nominees-1638071",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-20ea3271ed529cca",
+      "category": "bd",
+      "date": "2026-12-20",
+      "title": "EC warns of jail, fines, candidacy cancellation for UP poll code violations",
+      "title_bn": "",
+      "summary": "He also stressed that ensuring credible elections was a collective responsibility, adding that the government did not want to bear the blame for a flawed electoral process.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/bangladesh/ec-warns-jail-fines-candidacy-cancellation-poll-code-violations-1638026",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-d953ef9a827e9d0f",
+      "category": "bd",
+      "date": "2026-12-20",
+      "title": "Inside the Rhode Island factory making White House Christmas ornaments",
+      "title_bn": "",
+      "summary": "This year&#039;s ornament marks the 250th anniversary of American independence, featuring the Declaration of Independence and 24-karat gold detailing.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/worldbiz/usa/inside-rhode-island-factory-making-white-house-christmas-ornaments-1637976",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
       "id": "watch-4062bbcbec03c1f0",
       "category": "bd",
       "date": "2026-12-20",
@@ -71,6 +136,45 @@
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/features/panorama/shrinking-shingara-inflation-official-data-fails-capture-1637856",
       "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-5d86e05d7acc6e09",
+      "category": "bd",
+      "date": "2026-12-20",
+      "title": "আজকের বিনিময় হার",
+      "title_bn": "",
+      "summary": "বাংলাদেশ ব্যাংকের প্রকাশিত তথ্য অনুসারে, ডলারের দাম কিছুটা বেড়েছে। বাজারে ডলারের গড় দাম হয়েছে ১২৪ টাকা ৯৯ পয়সা।",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/business/bank/xmsqicabrg",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-557cfa6f68587ecb",
+      "category": "bd",
+      "date": "2026-12-20",
+      "title": "মুক্তিযুদ্ধ সামনে রেখে দেশ গঠনে বন্ধুরা সব সময় সোচ্চার",
+      "title_bn": "",
+      "summary": "শহীদদের স্মরণে মুক্তিযুদ্ধের স্মৃতিস্তম্ভে শ্রদ্ধা নিবেদন করে ফেনী বন্ধুসভা। এ উপলক্ষে ১৬ ডিসেম্বর সকালে শহরের পুরোনো জেল রোড এলাকায় মুক্তিযুদ্ধের স্মৃতিস্তম্ভে পুষ্পস্তবক অর্পণ করেন বন্ধুরা।",
+      "source": "Prothom Alo",
+      "url": "https://www.bondhushava.com/activities/7i9pdz0ken",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-d691e1c25120d330",
+      "category": "bd",
+      "date": "2026-12-20",
+      "title": "নতুন বইয়ে নতুন আঙ্গিকে মুক্তিযুদ্ধভিত্তিক বর্ণনা, কী আছে তাতে, আগে কী ছিল",
+      "title_bn": "",
+      "summary": "নবম-দশম শ্রেণির ‘বাংলাদেশের ইতিহাস ও বিশ্বসভ্যতা’ বইয়ে মুক্তিযুদ্ধের ইতিহাস বিস্তৃতভাবে বর্ণনা করা হয়েছে।",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/education/74ob8pi6dm",
+      "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
     },
@@ -114,6 +218,45 @@
       "recordType": "publisher-headline"
     },
     {
+      "id": "watch-2b31043bd4431dd1",
+      "category": "bd",
+      "date": "2026-12-20",
+      "title": "চট্টগ্রামের বোয়ালখালীতে জানালার গ্রিল কেটে স্কুলের মালামাল চুরি",
+      "title_bn": "",
+      "summary": "চট্টগ্রামের বোয়ালখালীতে একটি শিক্ষাপ্রতিষ্ঠানের জানালার গ্রিল কেটে কম্পিউটার, তিনটি বৈদ্যুতিক পাখা ও বিদ্যুতের তার নিয়ে গেছে চোরের দল...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/national/news/1192013",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-cc71f39238355ec2",
+      "category": "bd",
+      "date": "2026-12-20",
+      "title": "নির্বাচন বাদ দেওয়ার পরিস্থিতি নেই, আইনশৃঙ্খলার দায় ইসির নয়: সিইসি",
+      "title_bn": "",
+      "summary": "ইউনিয়ন পরিষদ নির্বাচন পুরোপুরি বাদ দেওয়ার পরিস্থিতি নেই বলে জানিয়েছেন সিইসি এ এম এম নাসির উদ্দিন। তবে সুষ্ঠু পরিবেশ না থাকলে ভোট স্থগিত করা হবে বলেও জানান তিনি।",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/national/news/1192011",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-d4c282f3bb8f5c56",
+      "category": "bd",
+      "date": "2026-12-20",
+      "title": "আজকের মুদ্রার বিনিময় হার: ইউরো-পাউন্ডের দাম বেড়েছে",
+      "title_bn": "",
+      "summary": "আজকের মুদ্রার বিনিময় হার: ইউরো-পাউন্ডের দাম বেড়েছে",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/economy/news/1191979",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
       "id": "watch-36a92ddbc7824aaf",
       "category": "intl",
       "date": "2026-12-20",
@@ -130,11 +273,24 @@
       "id": "watch-40b8c44c0b1e2769",
       "category": "intl",
       "date": "2026-12-20",
-      "title": "Police officers injured as Israel anti-government protests turn violent",
+      "title": "Dozens injured as Israel anti-government protests turn violent",
       "title_bn": "ইসরায়েলে সরকারবিরোধী বিক্ষোভ সহিংস হয়ে উঠলে পুলিশ কর্মকর্তা আহত হয়েছেন",
       "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-3b6da5659d9c9e90",
+      "category": "intl",
+      "date": "2026-12-20",
+      "title": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
+      "title_bn": "",
+      "summary": "Ousted Prime Minister Benjamin Netanyahu has called for nationwide protests to bring down the newly elected Gadi Eisenkot.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss",
       "language": "en",
       "verified": false,
       "recordType": "publisher-headline"
@@ -682,162 +838,6 @@
       "source": "Jago News 24",
       "url": "https://www.jagonews24.com/national/news/1191832",
       "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-e1ea131ed5e09871",
-      "category": "intl",
-      "date": "2026-12-19",
-      "title": "সেন্ট্রাল উইমেন কলেজ কেন্দ্রে নকল, ১৮ এলএলবি পরীক্ষার্থী বহিষ্কার",
-      "title_bn": "",
-      "summary": "রাজধানীর সেন্ট্রাল উইমেন কলেজে জাতীয় বিশ্ববিদ্যালয়ের অধীনে অনুষ্ঠিত এলএলবি প্রথম বর্ষের পরীক্ষার কেন্দ্র আকস্মিক...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/education/news/1191827",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-1d61f0391aa3a29d",
-      "category": "bd",
-      "date": "2026-12-19",
-      "title": "প্রযুক্তির ব্যবহারকারী নয়, উৎপাদন ও রপ্তানিকারক হতে হবে বাংলাদেশ",
-      "title_bn": "",
-      "summary": "প্রযুক্তির ব্যবহারকারী নয়, উৎপাদন ও রপ্তানিকারক হতে হবে বাংলাদেশ",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/country/news/1191801",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-887ff620f48a07d7",
-      "category": "bd",
-      "date": "2026-12-19",
-      "title": "সেন্ট মার্টিনে আইন ভাঙলে বন্ধ হবে হোটেল-রিসোর্ট: প্রতিমন্ত্রী",
-      "title_bn": "",
-      "summary": "পরিবেশবিধি লঙ্ঘন করলে জরিমানার পাশাপাশি প্রতিষ্ঠান বন্ধের মতো কঠোর ব্যবস্থা নেয়া হবে...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/country/news/1191820",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-877988555474b0cc",
-      "category": "bd",
-      "date": "2026-12-19",
-      "title": "‘দেশে ফিরতে সীমান্তে সুড়ঙ্গ খুঁজছেন বিতাড়িত ফ্যাসিস্টরা’",
-      "title_bn": "",
-      "summary": "দেশে ফিরতে বিতাড়িত ফ্যাসিস্টরা সীমান্তের ওপারে সুড়ঙ্গ খুঁজছেন বলে মন্তব্য করেছেন জামায়াতে ইসলামীর কেন্দ্রীয় নায়েবে আমির ও সংসদ সদস্য অধ্যাপক মুজিবুর রহমান....",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/country/news/1191809",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-cfaa512c93eae6d2",
-      "category": "bd",
-      "date": "2026-12-19",
-      "title": "প্রকাশিত হলো অনন্য কাওছারের ‘নিষিদ্ধ রেলিংয়ে সন্ন্যাস’",
-      "title_bn": "",
-      "summary": "অমর একুশে বইমেলা ২০২৭ উপলক্ষে প্রকাশিত হয়েছে কবি অনন্য কাওছারের কবিতার বই ‘নিষিদ্ধ রেলিংয়ে সন্ন্যাস’। বইটি প্রকাশ করেছে প্রকাশনা প্রতিষ্ঠান বুনন...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/ekushey-book-fair/news/1191807",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-80f2055ca9fca780",
-      "category": "bd",
-      "date": "2026-12-19",
-      "title": "কেউই আইনের ঊর্ধ্বে থাকবে না: প্রধানমন্ত্রী",
-      "title_bn": "",
-      "summary": "কেউই আইনের ঊর্ধ্বে থাকবে না: প্রধানমন্ত্রী",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/national/news/1191789",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-3f1b7adf3e101264",
-      "category": "intl",
-      "date": "2026-12-19",
-      "title": "বিশ্বদরবারে রাবিকে তুলে ধরতে সহযোগিতার আশ্বাস পররাষ্ট্র প্রতিমন্ত্রীর",
-      "title_bn": "",
-      "summary": "বিশ্বদরবারে রাবিকে তুলে ধরতে সহযোগিতার আশ্বাস পররাষ্ট্র প্রতিমন্ত্রীর",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/campus/news/1191783",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-20c3ad84247d9a2d",
-      "category": "bd",
-      "date": "2026-12-19",
-      "title": "মান্নার প্রযোজনা প্রতিষ্ঠান থেকে নতুন ছবি, থাকছেন বুবলী-রোশান-ঋতুপর্ণা",
-      "title_bn": "",
-      "summary": "মান্নার প্রযোজনা প্রতিষ্ঠান থেকে নতুন ছবি, থাকছেন বুবলী-রোশান-ঋতুপর্ণা",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/entertainment/news/1191778",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-67870c0c42154a96",
-      "category": "intl",
-      "date": "2026-12-19",
-      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-      "title_bn": "ন্যাটো দেশের জলসীমায় তিনটি পণ্যবাহী জাহাজে হামলার জন্য রাশিয়াকে অভিযুক্ত করেছে রোমানিয়া",
-      "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-df8832609139987d",
-      "category": "intl",
-      "date": "2026-12-19",
-      "title": "আগামী এক বছরে ধাপে ধাপে লেবানন ছাড়বে জাতিসংঘের শান্তিরক্ষীরা",
-      "title_bn": "",
-      "summary": "সাম্প্রতিক মাসগুলোতে লেবানন ও ইসরায়েলের সেনাবাহিনীর মধ্যে সংঘাত এড়াতে সমন্বয় প্রক্রিয়ার অংশ হিসেবে কাজ করেছে শান্তিরক্ষীরা। পাশাপাশি দখলকৃত এলাকায় এখনো জনবসতি রয়েছে - এমন কয়েকটি মূলত খ্রিষ্টান অধ্যুষিত গ্রামে মানবিক সহায়তা পৌঁছে দিতে ত্রাণবাহী বহরকে নিরাপত্তা দিয়েছে তারা।",
-      "source": "BBC News বাংলা",
-      "url": "https://www.bbc.com/bengali/articles/cke898282jp1o?at_medium=RSS&at_campaign=rss",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-aa3605cad12537cd",
-      "category": "intl",
-      "date": "2026-12-18",
-      "title": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
-      "title_bn": "গাজায় ঝড়ের আঘাতে প্রচণ্ড ঠান্ডায় নবজাতকের মৃত্যু হয়েছে",
-      "summary": "The UN aid coordination office (OCHA) on Friday reported the death of an 11-day-old baby, who passed away from exposure to extreme cold in Gaza on 10 December – the second such child death so far this winter.",
-      "source": "UN News",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169035",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-63e8d607258fb591",
-      "category": "intl",
-      "date": "2026-12-18",
-      "title": "Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave",
-      "title_bn": "জাতিসংঘ শান্তিরক্ষীরা চলে যাওয়ার প্রস্তুতি নেওয়ায় লেবানন 'শূন্যতা আমাদের এড়াতে হবে' সতর্ক করেছে",
-      "summary": "UN&nbsp;peacekeepers will be allowed to keep clearing explosives and supporting the Lebanese Navy as they leave southern Lebanon over the coming year, after the&nbsp;Security Council voted on Friday to shape the final phase of a mission that began in 1978.",
-      "source": "UN News",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169034",
-      "language": "en",
       "verified": false,
       "recordType": "publisher-headline"
     }
