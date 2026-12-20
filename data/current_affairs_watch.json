@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-20T03:42:11+06:00",
+  "checkedAt": "2026-12-20T06:02:11+06:00",
   "status": "warning",
   "feedSuccess": 8,
   "feedTotal": 10,
@@ -16,7 +16,7 @@
     {
       "source": "Prothom Alo",
       "status": "ok",
-      "items": 1
+      "items": 0
     },
     {
       "source": "bdnews24",
@@ -57,10 +57,23 @@
     {
       "source": "UN News",
       "status": "ok",
-      "items": 0
+      "items": 5
     }
   ],
   "items": [
+    {
+      "id": "watch-e9e4a574636fdc65",
+      "category": "intl",
+      "date": "2026-12-19",
+      "title": "Deepfakes: When proving the truth becomes harder than creating a lie",
+      "title_bn": "ডিপফেকস: সত্য প্রমাণ করা মিথ্যা তৈরির চেয়ে কঠিন হয়ে যায়",
+      "summary": "A schoolgirl in a sexually explicit photograph she never took. Parents watching a video of a kidnapping that never happened. A foreign minister apparently speaking words he never uttered. Welcome to the world of deepfakes, where even the evidence of our own eyes and ears can no longer be taken for granted.",
+      "source": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169022",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
     {
       "id": "watch-e2103a97819bdec5",
       "category": "intl",
@@ -824,19 +837,6 @@
       "summary": "যথাযোগ্য মর্যাদা ও উৎসাহ-উদ্দীপনার মধ্য দিয়ে কুয়েতে আন্তর্জাতিক অভিবাসী দিবস ও জাতীয় প্রবাসী দিবস-২০২৬ উদযাপন করেছে বাংলাদেশ দূতাবাস...",
       "source": "Jago News 24",
       "url": "https://www.jagonews24.com/probash/news/1191656",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-b554ef66d979177b",
-      "category": "bd",
-      "date": "2026-12-19",
-      "title": "ক্রেতার চোখে ‘টাটকা’, আড়ালে ‘অস্বাস্থ্যকর’ লাইভ বেকারি",
-      "title_bn": "",
-      "summary": "রাজধানীসহ বড় শহরগুলোতে বাড়ছে লাইভ বেকারির সংখ্যা। ক্রেতার সামনে তৈরি হচ্ছে পাউরুটি, কেক ও ফাস্টফুড। টাটকা খাবারের আশায় ভিড়ও করছেন মানুষ। কিন্তু আড়ালে অনেক...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/economy/news/1191655",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"

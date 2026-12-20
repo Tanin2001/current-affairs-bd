@@ -1,15 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T21:43:11Z",
+  "updatedAt": "2026-12-20T00:03:13Z",
   "note": "Historical archives use up to 30 linked newspaper clippings per month from the Bangladesh Parliament Library e-Clipping service for 2025 and 2026; these are selected linked headlines, not full-text newspaper reproductions. Curated exam-focused Current Affairs are maintained separately in data/current_affairs.json, with Bangladesh and International categories and related MCQs in Quiz Center. The live RSS/Teletalk collector runs on an approximate 15-minute GitHub Actions schedule.",
   "editions": [
     {
       "date": "2026-12-20",
       "source": "live-feed",
-      "updatedAt": "2026-12-19T21:42:30Z",
+      "updatedAt": "2026-12-20T00:02:29Z",
       "title_en": "Daily Current Affairs — 2026-12-20",
       "title_bn": "দৈনিক কারেন্ট অ্যাফেয়ার্স — 2026-12-20",
       "top": [
+        {
+          "en": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+          "bn": "তার অত্যাশ্চর্য পরীক্ষার ফলাফল এআই প্রতারণার সন্দেহের জন্ম দেয় - তারপরে তাকে মৃত পাওয়া যায়"
+        },
         {
           "en": "",
           "bn": "এলএলবি পরীক্ষায় নকল, ভিসির পরিদর্শনে এবার বহিষ্কার ১৮"
@@ -21,10 +25,6 @@
         {
           "en": "",
           "bn": "হাতিরঝিলে দোকানে ঢুকে তরুণকে গুলি"
-        },
-        {
-          "en": "Trump administration moves to send Israel nearly $7b in arms, officials say",
-          "bn": ""
         }
       ],
       "sections": [
@@ -125,7 +125,7 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "title-translated",
+              "translationStatus": "source-language-only",
               "translationAttemptedAt": "2026-12-20",
               "translationEngine": "public-google-translate-endpoint"
             },
@@ -143,14 +143,14 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "title-translated",
+              "translationStatus": "source-language-only",
               "translationAttemptedAt": "2026-12-20",
               "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Jago News 24",
               "url": "https://www.jagonews24.com/education/news/1191875",
-              "en": "",
+              "en": "The results of the medical-dental admission test will be released on Sunday",
               "bn": "মেডিকেল-ডেন্টাল ভর্তি পরীক্ষার ফল প্রকাশ রোববার",
               "d_en": "",
               "d_bn": "দেশের সরকারি-বেসরকারি মেডিকেল ও ডেন্টাল কলেজের ২০২৬-২৭ শিক্ষাবর্ষের ভর্তি পরীক্ষার ফল প্রকাশের প্রস্তুতি প্রায় শেষ। সবকিছু ঠিক থাকলে রোববার",
@@ -161,12 +161,14 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only"
+              "translationStatus": "title-translated",
+              "translationAttemptedAt": "2026-12-20",
+              "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Prothom Alo",
               "url": "https://www.prothomalo.com/bangladesh/vh2m3jj3ea",
-              "en": "",
+              "en": "Justice is the promise of the state: Prime Minister",
               "bn": "ন্যায়বিচার প্রতিষ্ঠাই রাষ্ট্রের অঙ্গীকার: প্রধানমন্ত্রী",
               "d_en": "",
               "d_bn": "ন্যায়বিচার প্রতিষ্ঠাই রাষ্ট্রের অঙ্গীকার: প্রধানমন্ত্রী",
@@ -177,7 +179,9 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only"
+              "translationStatus": "title-translated",
+              "translationAttemptedAt": "2026-12-20",
+              "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Prothom Alo",
@@ -1556,6 +1560,188 @@
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
               "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191884",
+              "en": "Locals along with BGB are guarding the mountain border throughout the night",
+              "bn": "রাতভর পাহাড়ি সীমান্ত পাহারায় বিজিবির সঙ্গে স্থানীয়রাও",
+              "d_en": "",
+              "d_bn": "জাগোনিউজ২৪ বাংলাদেশের শীর্ষস্থানীয় অনলাইন নিউজ পোর্টাল। রাজনীতি, অর্থনীতি, খেলাধুলা ও বিনোদনসহ দেশ-বিদেশের সর্বশেষ ব্রেকিং নিউজ ও নির্ভরযোগ্য সংবাদের জন্য সাথেই থাকুন জাগোনিউজ২৪-এর। সীমান্তে অবৈধ অনুপ্রবেশ, পুশ-ইন, মাদক ও পণ্য চোরাচালানসহ নানা অপতৎপরতা ঠেকাতে রাতের বেলায় নজরদারি জোরদার করেছে বর্ডার গার্ড বাংলাদেশ (বিজিবি)। খাগড়াছড়ির রামগড় ব্যাটালিয়ন (৪৩ বিজিবি) আধুনিক ড্রোন, সিসিটিভি ক্যামেরা ও প্রশিক্ষিত ডগ স্কোয়াডের মাধ্যমে এ নজরদারি চালাচ্ছে। এতে যুক্ত করা হয়েছে সীমান্তবর্তী এলাকার স্থানীয় বাসিন্দাদেরও। বিজিবি সূত্রে জানা গেছে, সীমান্তের নিরাপত্তা নিশ্চিত করতে নিয়মিত টহলের পাশাপাশি বিশেষ নজরদারি কার্যক্রম পরিচালনা করা হচ্ছে। দুর্গম পাহাড়ি এলাকায় আকাশপথে পর্যবেক্ষণের জন্য ব্যবহার করা হচ্ছে ড্রোন। গুরুত্বপূর্ণ স্থানে সিসিটিভি ক্যামেরার মাধ্যমে নজরদারি রাখা হচ্ছে। পাশাপাশি সন্দেহজনক যানবাহন ও মালামাল তল্লাশিতে কাজে লাগানো হচ্ছে প্রশিক্ষিত ডগ স্কোয়াড। এই কার্যক্রমে বিশেষ গুরুত্ব দেওয়া হচ্ছে স্থানীয় জনগণের অংশগ্রহণে। সীমান্তবর্তী এলাকার বাসিন্দাদের সঙ্গে নিয়ে রাতের আঁধারে পাহাড়ি এলাকায় টহল ও পাহারার ব্যবস্থা করা হয়েছে। অপরিচিত ব্যক্তির চলাচল, সন্দেহজনক যানবাহন কিংবা সীমান্ত এলাকায় অস্বাভাবিক কোনো তৎপরতা চোখে পড়লে দ্রুত বিজিবিকে তথ্য দেওয়ার জন্য স্থানীয়দের উদ্বুদ্ধ করা হচ্ছে। স্থানীয়রা জানান, সীমান্তবর্তী এলাকায় বসবাস করায় নানা ধরনের ঝুঁকি ও অপরিচিত মানুষের চলাচল সম্পর্কে তাঁদের সচেতন থাকতে হয়। বিজিবির সদস্যদের সঙ্গে স্থানীয়দের সম্পৃক্ত করে রাতের পাহারার উদ্যোগ নেওয়ায় সীমান্তের নিরাপত্তা নিয়ে তাদের মধ্যে সচেতনতা বাড়ছে। একই সঙ্গে কোনো সন্দেহজনক ঘটনা দেখলে বিজিবিকে জানানোর বিষয়ে তারা সহযোগিতা করছেন। স্থানীয় বাসিন্দা আমিনুল ইসলাম ও জহির উদ্দিন বলেন, সীমান্তের কাছাকাছি বসবাস করি আমরা। তাই এলাকার কোথায় কারা চলাচল করছে, সে বিষয়ে আমাদের কিছুটা ধারণা থাকে। বিজিবি আমাদের সঙ্গে নিয়ে রাতের বেলায় পাহারা দেওয়ায় আমরা সহযোগিতা করতে পারছি। সীমান্ত এলাকায় কোনো অপরিচিত বা সন্দেহজনক লোকজনের চলাচল দেখলে বিজিবিকে জানানোর চেষ্টা করি। আমরা চাই, সীমান্ত এলাকায় যেন কোনো ধরনের অবৈধ কর্মকাণ্ড না ঘটে এবং সবাই নিরাপদে বসবাস করতে পারি। রামগড় ৪৩ বিজিবির এই কার্যক্রমে নেতৃত্ব দিচ্ছেন জোন কমান্ডার লেফটেন্যান্ট কর্নেল মো. আহসান উল ইসলাম। তিনি বলেন, সীমান্তের নিরাপত্তা নিশ্চিত করা আমাদের অন্যতম প্রধান দায়িত্ব। অবৈধ অনুপ্রবেশ, পুশ-ইন, মাদক ও অন্যান্য পণ্য চোরাচালানসহ সীমান্তকেন্দ্রিক যেকোনো অপতৎপরতা প্রতিরোধে আমরা সর্বোচ্চ সতর্ক রয়েছি। এ জন্য নিয়মিত টহলের পাশাপাশি আধুনিক প্রযুক্তি ব্যবহার করছি। ড্রোন, সিসিটিভি ও প্রশিক্ষিত ডগ স্কোয়াডের মাধ্যমে নজরদারি ও তল্লাশি কার্যক্রম পরিচালনা করা হচ্ছে। একই সঙ্গে স্থানীয় জনগণকে সম্পৃক্ত করে রাতের বেলায়ও সীমান্তে নজরদারি জোরদার করা হয়েছে। সীমান্ত এলাকায় কোনো সন্দেহজনক ব্যক্তি বা কর্মকাণ্ড চোখে পড়লে দ্রুত বিজিবিকে জানানোর জন্য আমরা স্থানীয়দের প্রতি আহ্বান জানাচ্ছি। বিজিবি ও জনগণের সম্মিলিত প্রচেষ্টায় সীমান্তকে নিরাপদ রাখতে আমরা বদ্ধপরিকর। সীমান্ত সুরক্ষায় প্রযুক্তির ব্যবহার ও স্থানীয় জনগণের অংশগ্রহণকে গুরুত্ব দিয়ে রামগড় ৪৩ বিজিবির এ উদ্যোগ অব্যাহত রয়েছে। সংশ্লিষ্টদের মতে, সীমান্তবর্তী এলাকার মানুষের সচেতনতা, তথ্য আদান-প্রদান এবং বিজিবির নিয়মিত নজরদারি অবৈধ অনুপ্রবেশ ও চোরাচালান প্রতিরোধে সহায়ক হতে পারে। পাঠকপ্রিয় অনলাইন নিউজ পোর্টাল জাগোনিউজ২৪.কমে লিখতে পারেন আপনিও। লেখার বিষয় ফিচার, ভ্রমণ, লাইফস্টাইল, ক্যারিয়ার, তথ্যপ্রযুক্তি, ধর্ম, কৃষি ও প্রকৃতি। আজই আপনার লেখাটি পাঠিয়ে দিন [email protected] ঠিকানায়।",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-19T23:15:17Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-20",
+              "det": {
+                "upd": "2026-12-19T23:15:17Z",
+                "what": "জাগোনিউজ২৪ বাংলাদেশের শীর্ষস্থানীয় অনলাইন নিউজ পোর্টাল। রাজনীতি, অর্থনীতি, খেলাধুলা ও বিনোদনসহ দেশ-বিদেশের সর্বশেষ ব্রেকিং নিউজ ও নির্ভরযোগ্য সংবাদের জন্য সাথেই থাকুন জাগোনিউজ২৪-এর। সীমান্তে অবৈধ অনুপ্রবেশ, পুশ-ইন, মাদক ও পণ্য চোরাচালানসহ নানা অপতৎপরতা ঠেকাতে রাতের বেলায় নজরদারি জোরদার করেছে বর্ডার গার্ড বাংলাদেশ (বিজিবি)। খাগড়াছড়ির রামগড় ব্যাটালিয়ন (৪৩ বিজিবি) আধুনিক ড্রোন, সিসিটিভি ক্যামেরা ও প্রশিক্ষিত ডগ স্কোয়াডের মাধ্যমে এ নজরদারি চালাচ্ছে। এতে যুক্ত করা হয়েছে সীমান্তবর্তী এলাকার স্থানীয় বাসিন্দাদেরও। বিজিবি সূত্রে জানা গেছে, সীমান্তের নিরাপত্তা নিশ্চিত করতে নিয়মিত টহলের পাশাপাশি বিশেষ নজরদারি কার্যক্রম পরিচালনা করা হচ্ছে। দুর্গম পাহাড়ি এলাকায় আকাশপথে পর্যবেক্ষণের জন্য ব্যবহার করা হচ্ছে ড্রোন। গুরুত্বপূর্ণ স্থানে সিসিটিভি ক্যামেরার মাধ্যমে নজরদারি রাখা হচ্ছে। পাশাপাশি সন্দেহজনক যানবাহন ও মালামাল তল্লাশিতে কাজে লাগানো হচ্ছে প্রশিক্ষিত ডগ স্কোয়াড। এই কার্যক্রমে বিশেষ গুরুত্ব দেওয়া হচ্ছে স্থানীয় জনগণের অংশগ্রহণে। সীমান্তবর্তী এলাকার বাসিন্দাদের সঙ্গে নিয়ে রাতের আঁধারে পাহাড়ি এলাকায় টহল ও পাহারার ব্যবস্থা করা হয়েছে। অপরিচিত ব্যক্তির চলাচল, সন্দেহজনক যানবাহন কিংবা সীমান্ত এলাকায় অস্বাভাবিক কোনো তৎপরতা চোখে পড়লে দ্রুত বিজিবিকে তথ্য দেওয়ার জন্য স্থানীয়দের উদ্বুদ্ধ করা হচ্ছে। স্থানীয়রা জানান, সীমান্তবর্তী এলাকায় বসবাস করায় নানা ধরনের ঝুঁকি ও অপরিচিত মানুষের চলাচল সম্পর্কে তাঁদের সচেতন থাকতে হয়। বিজিবির সদস্যদের সঙ্গে স্থানীয়দের সম্পৃক্ত করে রাতের পাহারার উদ্যোগ নেওয়ায় সীমান্তের নিরাপত্তা নিয়ে তাদের মধ্যে সচেতনতা বাড়ছে। একই সঙ্গে কোনো সন্দেহজনক ঘটনা দেখলে বিজিবিকে জানানোর বিষয়ে তারা সহযোগিতা করছেন। স্থানীয় বাসিন্দা আমিনুল ইসলাম ও জহির উদ্দিন বলেন, সীমান্তের কাছাকাছি বসবাস করি আমরা। তাই এলাকার কোথায় কারা চলাচল করছে, সে বিষয়ে আমাদের কিছুটা ধারণা থাকে। বিজিবি আমাদের সঙ্গে নিয়ে রাতের বেলায় পাহারা দেওয়ায় আমরা সহযোগিতা করতে পারছি। সীমান্ত এলাকায় কোনো অপরিচিত বা সন্দেহজনক লোকজনের"
+              },
+              "detailSource": "Original publisher RSS/article; no independent fact-check performed"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/national/news/1191832",
+              "en": "",
+              "bn": "সাংবিধানিক প্রতিষ্ঠানের মর্যাদা ফিরিয়ে আনতে কাজ করছে সরকার",
+              "d_en": "",
+              "d_bn": "সাংবিধানিক প্রতিষ্ঠানের মর্যাদা ফিরিয়ে আনতে কাজ করছে সরকার",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-19T14:02:30Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191831",
+              "en": "",
+              "bn": "এবার শাহজালাল মাজারের দানবাক্সে কোটি টাকা, মিলল সোনা-রুপাও",
+              "d_en": "",
+              "d_bn": "এবার শাহজালাল মাজারের দানবাক্সে কোটি টাকা, মিলল সোনা-রুপাও",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-19T13:50:16Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/law-courts/news/1191830",
+              "en": "",
+              "bn": "জুতার ভেতরে সাড়ে ৭ কোটি টাকার সোনা, বিমানকর্মীর চার দিনের রিমান্ড",
+              "d_en": "",
+              "d_bn": "জুতার ভেতরে সাড়ে ৭ কোটি টাকার সোনা, বিমানকর্মীর চার দিনের রিমান্ড",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-19T13:48:17Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191829",
+              "en": "",
+              "bn": "আগুনে পুড়ে ছাই ২ হাজার সোনালী মুরগি, দিশেহারা খামারি",
+              "d_en": "",
+              "d_bn": "আগুনে পুড়ে ছাই ২ হাজার সোনালী মুরগি, দিশেহারা খামারি",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-19T13:48:11Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/entertainment/bollywood/1191828",
+              "en": "",
+              "bn": "‘কিং’ সিনেমায় শাহরুখের ১৫০ কোটি, দীপিকা-সুহানা কত নিচ্ছেন?",
+              "d_en": "",
+              "d_bn": "‘কিং’ সিনেমায় শাহরুখের ১৫০ কোটি, দীপিকা-সুহানা কত নিচ্ছেন?",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-19T13:45:01Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/education/news/1191827",
+              "en": "",
+              "bn": "সেন্ট্রাল উইমেন কলেজ কেন্দ্রে নকল, ১৮ এলএলবি পরীক্ষার্থী বহিষ্কার",
+              "d_en": "",
+              "d_bn": "সেন্ট্রাল উইমেন কলেজ কেন্দ্রে নকল, ১৮ এলএলবি পরীক্ষার্থী বহিষ্কার",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-19T13:40:16Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/international/news/1191825",
+              "en": "",
+              "bn": "পশ্চিমবঙ্গের কয়লা খনি থেকে আরও ১১ জনের মরদেহ উদ্ধার",
+              "d_en": "",
+              "d_bn": "পশ্চিমবঙ্গের কয়লা খনি থেকে আরও ১১ জনের মরদেহ উদ্ধার",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-19T13:37:44Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/economy/news/1191824",
+              "en": "",
+              "bn": "শিল্পমালিকদের স্বার্থ রক্ষায় উদ্যোগ নেবে বিসিআই",
+              "d_en": "",
+              "d_bn": "শিল্পমালিকদের স্বার্থ রক্ষায় উদ্যোগ নেবে বিসিআই",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-19T13:37:44Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191821",
+              "en": "",
+              "bn": "ভর্তি পরীক্ষার খাতায় নম্বরে কারসাজি, শিক্ষককে ৫ বছরের অব্যাহতি",
+              "d_en": "",
+              "d_bn": "ভর্তি পরীক্ষার খাতায় নম্বরে কারসাজি, শিক্ষককে ৫ বছরের অব্যাহতি",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-19T13:30:29Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191820",
+              "en": "",
+              "bn": "সেন্ট মার্টিনে আইন ভাঙলে বন্ধ হবে হোটেল-রিসোর্ট: প্রতিমন্ত্রী",
+              "d_en": "",
+              "d_bn": "সেন্ট মার্টিনে আইন ভাঙলে বন্ধ হবে হোটেল-রিসোর্ট: প্রতিমন্ত্রী",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-19T13:28:07Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
             }
           ]
         },
@@ -2095,6 +2281,28 @@
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
               "translationStatus": "source-language-only"
+            },
+            {
+              "src": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+              "en": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+              "bn": "তার অত্যাশ্চর্য পরীক্ষার ফলাফল এআই প্রতারণার সন্দেহের জন্ম দেয় - তারপরে তাকে মৃত পাওয়া যায়",
+              "d_en": "Lee Jin-woo styled himself as a revision expert and even released a self-help book of study tips Lee Jin-woo sold himself as a man who'd unlocked the code to genius. In 2023, he aced South Korea's gruelling university entrance exam, securing himself a spot at the prestigious Korea University. Two years later he did it again, answering correctly on all but one question. Then, this July, he became one of vanishingly few to ever achieve a perfect score on LEET, the country's notoriously difficult five-hour law school admission test. But a few weeks ago, aged 32, he was found dead. Lee's death has cast a spotlight on the huge role exams in South Korea play in determining young people's futures and the cost of success. The self-styled exam guru and dentistry student had become embroiled in a growing scandal over the use of artificial intelligence (AI) to cheat in exams. He denied ever cheating. Police, who are investigating the claims, say his death appeared to be suicide. Lee originally won a spot at Korea University, but switched to another top school pictured here - Seoul National University - to study dentistry With his sharp eyes and neat black hair, Lee claimed to have cracked the formula for academic success, taking repeated tests to prove it. In his self-help book, Brain Accel, he argued anyone could ace national exams using a few simple tricks. When he first took the university entrance test in 2012, his grades ranged from six to eight, on a scale where one is the highest and nine is the lowest. A decade later, he was getting ones and twos. Inspired by Lee, 21-year-old Hee-chan came to the Brain Accel launch event in the backroom of a Seoul bookshop, eager to turn around his own disappointing exam results. Among the 50 others there was a 40-something swimming instructor who'd almost given up on his dream of going to law school until he saw Lee's trajectory.",
+              "d_bn": "লি জিন-উ নিজেকে একজন রিভিশন বিশেষজ্ঞ হিসেবে স্টাইল করেছেন এবং এমনকি লি জিন-উ-এর অধ্যয়নের টিপসের একটি স্ব-সহায়ক বই প্রকাশ করেছেন, যিনি নিজেকে একজন মানুষ হিসেবে বিক্রি করেছেন যিনি প্রতিভাকে কোডটি আনলক করেছিলেন। 2023 সালে, তিনি দক্ষিণ কোরিয়ার কঠিন বিশ্ববিদ্যালয়ের প্রবেশিকা পরীক্ষায় উত্তীর্ণ হন, নিজেকে মর্যাদাপূর্ণ কোরিয়া বিশ্ববিদ্যালয়ে একটি স্থান নিশ্চিত করেন। দুই বছর পরে তিনি আবার এটি করেছিলেন, একটি প্রশ্ন ছাড়া সকলের সঠিক উত্তর দিয়েছিলেন। তারপর, এই জুলাইয়ে, তিনি LEET-তে নিখুঁত স্কোর অর্জনের জন্য অদৃশ্য হয়ে যাওয়া কয়েকজনের একজন হয়ে ওঠেন, যা দেশের কুখ্যাতভাবে কঠিন পাঁচ ঘণ্টার আইন স্কুল ভর্তি পরীক্ষা। কিন্তু কয়েক সপ্তাহ আগে 32 বছর বয়সে তাকে মৃত অবস্থায় পাওয়া যায়। তরুণদের ভবিষ্যত এবং সাফল্যের মূল্য নির্ধারণে দক্ষিণ কোরিয়ার পরীক্ষাগুলি যে বিশাল ভূমিকা পালন করে তার উপর লির মৃত্যু একটি স্পটলাইট তৈরি করেছে। পরীক্ষায় প্রতারণা করার জন্য কৃত্রিম বুদ্ধিমত্তার (AI) ব্যবহার নিয়ে ক্রমবর্ধমান কেলেঙ্কারিতে জড়িয়ে পড়েছিলেন স্ব-শৈলীর পরীক্ষার গুরু এবং ডেন্টিস্ট্রি ছাত্র। তিনি কখনো প্রতারণার কথা অস্বীকার করেছেন। পুলিশ, যারা দাবিগুলি তদন্ত করছে, বলছে তার মৃত্যু আত্মহত্যা বলে মনে হচ্ছে। লি মূলত কোরিয়া ইউনিভার্সিটিতে একটি স্পট জিতেছিলেন, কিন্তু এখানে চিত্রিত অন্য একটি শীর্ষ বিদ্যালয়ে স্যুইচ করেছিলেন - সিউল ন্যাশনাল ইউনিভার্সিটি - দন্তচিকিৎসা অধ্যয়ন করতে তার তীক্ষ্ণ চোখ এবং ঝরঝরে কালো চুলের সাথে, লি দাবি করেছিলেন যে একাডেমিক সাফল্যের সূত্রটি ভেঙে গেছে, এটি প্রমাণ করার জন্য বারবার পরীক্ষা নেওয়া হয়েছে৷ তার স্ব-সহায়ক বই, ব্রেইন অ্যাকসেল, তিনি যুক্তি দিয়েছিলেন যে কেউ কয়েকটি সহজ কৌশল ব্যবহার করে জাতীয় পরীক্ষায় উত্তীর্ণ হতে পারে। 2012 সালে যখন তিনি প্রথম বিশ্ববিদ্যালয়ের প্রবেশিকা পরীক্ষা দেন, তখন তার গ্রেড ছিল ছয় থেকে আট পর্যন্ত, এমন স্কেলে যেখানে একটি সর্বোচ্চ এবং নয়টি সর্বনিম্ন। এক দশক পরে, তিনি এক এবং দুই পেয়েছিলেন। লি দ্বারা অনুপ্রাণিত হয়ে, 21-বছর-বয়সী হি-চ্যান সিউলের একটি বইয়ের দোকানের ব্যাকরুমে ব্রেন অ্যাকসেল লঞ্চ ইভেন্টে এসেছিলেন, নিজের হতাশাজনক পরীক্ষার ফলাফলগুলি ঘুরে দাঁড়াতে আগ্রহী৷ অন্য 50 জনের মধ্যে একজন 40-কিছু সাঁতারের প্রশিক্ষক ছিলেন যিনি লি-এর পথচলা না দেখা পর্যন্ত আইন স্কুলে যাওয়ার স্বপ্ন প্রায় ছেড়েই দিয়েছিলেন।",
+              "feed": "rss",
+              "language": "en",
+              "sourceLanguage": "en",
+              "publishedAt": "2026-12-19T23:05:29Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "translated",
+              "translationAttemptedAt": "2026-12-20",
+              "det": {
+                "upd": "2026-12-19T23:05:29Z",
+                "what": "Lee Jin-woo styled himself as a revision expert and even released a self-help book of study tips Lee Jin-woo sold himself as a man who'd unlocked the code to genius. In 2023, he aced South Korea's gruelling university entrance exam, securing himself a spot at the prestigious Korea University. Two years later he did it again, answering correctly on all but one question. Then, this July, he became one of vanishingly few to ever achieve a perfect score on LEET, the country's notoriously difficult five-hour law school admission test. But a few weeks ago, aged 32, he was found dead. Lee's death has cast a spotlight on the huge role exams in South Korea play in determining young people's futures and the cost of success. The self-styled exam guru and dentistry student had become embroiled in a growing scandal over the use of artificial intelligence (AI) to cheat in exams. He denied ever cheating. Police, who are investigating the claims, say his death appeared to be suicide. Lee originally won a spot at Korea University, but switched to another top school pictured here - Seoul National University - to study dentistry With his sharp eyes and neat black hair, Lee claimed to have cracked the formula for academic success, taking repeated tests to prove it. In his self-help book, Brain Accel, he argued anyone could ace national exams using a few simple tricks. When he first took the university entrance test in 2012, his grades ranged from six to eight, on a scale where one is the highest and nine is the lowest. A decade later, he was getting ones and twos. Inspired by Lee, 21-year-old Hee-chan came to the Brain Accel launch event in the backroom of a Seoul bookshop, eager to turn around his own disappointing exam results. Among the 50 others there was a 40-something swimming instru"
+              },
+              "detailSource": "Original publisher RSS/article; no independent fact-check performed"
             }
           ]
         },
@@ -2368,6 +2576,22 @@
               "language": "en",
               "sourceLanguage": "en",
               "publishedAt": "2026-12-19T14:05:54Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/sports/football/1191823",
+              "en": "",
+              "bn": "ফিক্সিংয়ে তোলপাড় ফুটবল, সাংবাদিকদের সহযোগিতা চাইলো বাফুফে",
+              "d_en": "",
+              "d_bn": "ফিক্সিংয়ে তোলপাড় ফুটবল, সাংবাদিকদের সহযোগিতা চাইলো বাফুফে",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-19T13:35:10Z",
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
@@ -62650,7 +62874,7 @@
     {
       "date": "2026-12",
       "source": "researched-archive",
-      "updatedAt": "2026-12-19T21:42:30Z",
+      "updatedAt": "2026-12-20T00:02:29Z",
       "title_en": "December 2026 — Monthly Affairs",
       "title_bn": "মাসিক কারেন্ট অ্যাফেয়ার্স — ডিসেম্বর ২০২৬",
       "top": [
@@ -87609,12 +87833,14 @@
               "en": "",
               "bn": "সেন্ট মার্টিনে আইন ভাঙলে বন্ধ হবে হোটেল-রিসোর্ট: প্রতিমন্ত্রী",
               "d_en": "",
-              "d_bn": "পরিবেশবিধি লঙ্ঘন করলে জরিমানার পাশাপাশি প্রতিষ্ঠান বন্ধের মতো কঠোর ব্যবস্থা নেয়া হবে...",
+              "d_bn": "সেন্ট মার্টিনে আইন ভাঙলে বন্ধ হবে হোটেল-রিসোর্ট: প্রতিমন্ত্রী",
               "feed": "rss",
               "language": "bn",
-              "publishedAt": "2026-12-19T13:28:07Z",
-              "date": "2026-12-19",
               "sourceLanguage": "bn",
+              "publishedAt": "2026-12-19T13:28:07Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
               "translationStatus": "source-language-only"
             },
             {
@@ -87679,20 +87905,15 @@
               "en": "",
               "bn": "পশ্চিমবঙ্গের কয়লা খনি থেকে আরও ১১ জনের মরদেহ উদ্ধার",
               "d_en": "",
-              "d_bn": "পশ্চিমবঙ্গের আসানসোলের কুলটির চিনাকুড়ি ৩ নম্বর কয়লাখনি থেকে আরও ১১ জনের মরদেহ উদ্ধার করেছেন উদ্ধারকারী দলের সদস্যরা...",
+              "d_bn": "পশ্চিমবঙ্গের কয়লা খনি থেকে আরও ১১ জনের মরদেহ উদ্ধার",
               "feed": "rss",
               "language": "bn",
+              "sourceLanguage": "bn",
               "publishedAt": "2026-12-19T13:37:44Z",
-              "date": "2026-12-19",
+              "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only",
-              "det": {
-                "upd": "2026-12-19T13:37:44Z",
-                "what": "পশ্চিমবঙ্গের আসানসোলের কুলটির চিনাকুড়ি ৩ নম্বর কয়লাখনি থেকে আরও ১১ জনের মরদেহ উদ্ধার করেছেন উদ্ধারকারী দলের সদস্যরা..."
-              },
-              "detailSource": "Original publisher RSS/article; no independent fact-check performed",
-              "sourceLanguage": "bn"
+              "translationStatus": "source-language-only"
             },
             {
               "src": "Jago News 24",
@@ -87700,20 +87921,15 @@
               "en": "",
               "bn": "শিল্পমালিকদের স্বার্থ রক্ষায় উদ্যোগ নেবে বিসিআই",
               "d_en": "",
-              "d_bn": "শিল্পমালিকদের স্বার্থ রক্ষা এবং উৎপাদনমুখী শিল্পের বিভিন্ন সমস্যা সমাধানে প্রয়োজনীয় উদ্যোগ নেওয়ার আশ্বাস দিয়েছে বাংলাদেশ চেম্বার অব ইন্ডাস্ট্রিজ (বিসিআই)। সংগঠনটির নেতারা বলেছেন, শিল্প খাতের সমস্যা ও সম্ভাবনা নিয়ে উদ্যোক্তাদের সঙ্গে...",
+              "d_bn": "শিল্পমালিকদের স্বার্থ রক্ষায় উদ্যোগ নেবে বিসিআই",
               "feed": "rss",
               "language": "bn",
+              "sourceLanguage": "bn",
               "publishedAt": "2026-12-19T13:37:44Z",
-              "date": "2026-12-19",
+              "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only",
-              "det": {
-                "upd": "2026-12-19T13:37:44Z",
-                "what": "শিল্পমালিকদের স্বার্থ রক্ষা এবং উৎপাদনমুখী শিল্পের বিভিন্ন সমস্যা সমাধানে প্রয়োজনীয় উদ্যোগ নেওয়ার আশ্বাস দিয়েছে বাংলাদেশ চেম্বার অব ইন্ডাস্ট্রিজ (বিসিআই)। সংগঠনটির নেতারা বলেছেন, শিল্প খাতের সমস্যা ও সম্ভাবনা নিয়ে উদ্যোক্তাদের সঙ্গে..."
-              },
-              "detailSource": "Original publisher RSS/article; no independent fact-check performed",
-              "sourceLanguage": "bn"
+              "translationStatus": "source-language-only"
             },
             {
               "src": "Jago News 24",
@@ -87721,20 +87937,15 @@
               "en": "",
               "bn": "ভর্তি পরীক্ষার খাতায় নম্বরে কারসাজি, শিক্ষককে ৫ বছরের অব্যাহতি",
               "d_en": "",
-              "d_bn": "জাগোনিউজ২৪ বাংলাদেশের শীর্ষস্থানীয় অনলাইন নিউজ পোর্টাল। রাজনীতি, অর্থনীতি, খেলাধুলা ও বিনোদনসহ দেশ-বিদেশের সর্বশেষ ব্রেকিং নিউজ ও নির্ভরযোগ্য সংবাদের জন্য সাথেই থাকুন জাগোনিউজ২৪-এর। নেত্রকোনার মোহনগঞ্জ পাইলট সরকারি উচ্চ বিদ্যালয়ের ভর্তি পরীক্ষার খাতা নিরীক্ষায় কয়েকজন পরীক্ষার্থীর নম্বর বাড়িয়ে দেওয়ার অভিযোগ উঠেছে এক শিক্ষকের বিরুদ্ধে। এ ঘটনায় ওই শিক্ষককে আগামী পাঁচ বছরের জন্য পরীক্ষাসংক্রান্ত দায়িত্ব থেকে অব্যাহতি দেওয়া হয়েছে। শুক্রবার (১৮ ডিসেম্বর) সকাল ১০টা থেকে বেলা ১২টা পর্যন্ত বিদ্যালয়টিতে বিভিন্ন শ্রেণির ভর্তি পরীক্ষা অনুষ্ঠিত হয়। অভিযুক্ত ওই শিক্ষকের মীর্জা বায়েজিদ আহমেদ। তিনি ওই বিদ্যালয়ের ইংরেজি বিষয়ের জ্যেষ্ঠ শিক্ষক। বিদ্যালয়ের একাধিক শিক্ষক ও সংশ্লিষ্ট সূত্রে জানা গেছে, এবার ষষ্ঠ শ্রেণিতে ভর্তির জন্য ৭৯৩ জন আবেদন করে। পরীক্ষায় অংশ নেয় ৭৩৪ জন। সপ্তম শ্রেণিতে ১২৯ জনের মধ্যে ১২২ জন, অষ্টম শ্রেণিতে ১৪৭ জনের মধ্যে ১৪০ জন এবং নবম শ্রেণিতে ১৩৭ জনের মধ্যে ১২৯ জন পরীক্ষায় অংশ নেয়। সূত্র জানায়, আগে বিভিন্ন অভিযোগ থাকায় পরীক্ষার শুরুতে মীর্জা বায়েজিদ আহমেদকে পরীক্ষা পরিচালনা ও খাতা মূল্যায়নের দায়িত্ব থেকে বিরত রাখা হয়। তবে পরীক্ষা শেষে বিভিন্ন মহলের তদবিরে তাকে খাতা নিরীক্ষার দায়িত্ব দেওয়া হয়। পরে কয়েকটি খাতায় অতিরিক্ত নম্বর দেওয়ার বিষয়টি ধরা পড়ে। সংশ্লিষ্ট সূত্র আরও জানায়, বিষয়টি উপজেলা নির্বাহী কর্মকর্তা (ইউএনও) ও ভর্তি পরীক্ষা কমিটির সভাপতি আমেনা খাতুনের নজরে এলে তিনি ক্ষোভ প্রকাশ করেন। একপর্যায়ে অভিযুক্ত শিক্ষককে পুলিশের কাছে সোপর্দ করার নির্দেশ দেন। পরে তাকে পাঁচ বছরের জন্য পরীক্ষাসংক্রান্ত দায়িত্ব থেকে অব্যাহতি দেওয়া হয়। এ ঘটনায় অনিয়মের বিষয়টি ধামাচাপা দেওয়ার চেষ্টার অভিযোগও উঠেছে। এ বিষয়ে বক্তব্য জানতে অভিযুক্ত শিক্ষক মীর্জা বায়েজিদ আহমেদের মোবাইলফোনে একাধিকবার কল করা হলেও তিনি সাড়া দেননি। বিদ্যালয়ের ভারপ্রাপ্ত প্রধান শিক্ষক ও ভর্তি কমিটির সদস্যসচিব শেখ মোহাম্মদ আব্দুল ওয়াদুদ এবং উপজেলা মাধ্যমিক শিক্ষা কর্মকর্তা মাহবুবুল কবীরের সঙ্গে যোগাযোগের চেষ্টা করেও বক্তব্য পাওয়া যায়নি। ঘটনার সত্যতা নিশ্চিত করে ইউএনও আমেনা খাতুন বলেন, ‘নিরীক্ষার দায়িত্বে থাকা ওই শিক্ষক কয়েকটি খাতার ফলাফল সংশোধন করলেও সেখানে স্বাক্ষর দেননি। আরও কয়েকটি খাতায় অতিরিক্ত নম্বর দিয়েছেন, যার যৌক্তিক কারণ তিনি দেখাতে পারেননি। এ ঘটনায় তাকে আগামী পাঁচ বছরের জন্য পাবলিক পরীক্ষার দায়িত্ব থেকে অব্যাহতি দেওয়া হয়েছে।’ পাঠকপ্রিয় অনলাইন নিউজ পোর্টাল জাগোনিউজ২৪.কমে লিখতে পারেন আপনিও। লেখার বিষয় ফিচার, ভ্রমণ, লাইফস্টাইল, ক্যারিয়ার, তথ্যপ্রযুক্তি, ধর্ম, কৃষি ও প্রকৃতি। আজই আপনার লেখাটি পাঠিয়ে দিন [email protected] ঠিকানায়।",
+              "d_bn": "ভর্তি পরীক্ষার খাতায় নম্বরে কারসাজি, শিক্ষককে ৫ বছরের অব্যাহতি",
               "feed": "rss",
               "language": "bn",
+              "sourceLanguage": "bn",
               "publishedAt": "2026-12-19T13:30:29Z",
-              "date": "2026-12-19",
+              "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only",
-              "det": {
-                "upd": "2026-12-19T13:30:29Z",
-                "what": "জাগোনিউজ২৪ বাংলাদেশের শীর্ষস্থানীয় অনলাইন নিউজ পোর্টাল। রাজনীতি, অর্থনীতি, খেলাধুলা ও বিনোদনসহ দেশ-বিদেশের সর্বশেষ ব্রেকিং নিউজ ও নির্ভরযোগ্য সংবাদের জন্য সাথেই থাকুন জাগোনিউজ২৪-এর। নেত্রকোনার মোহনগঞ্জ পাইলট সরকারি উচ্চ বিদ্যালয়ের ভর্তি পরীক্ষার খাতা নিরীক্ষায় কয়েকজন পরীক্ষার্থীর নম্বর বাড়িয়ে দেওয়ার অভিযোগ উঠেছে এক শিক্ষকের বিরুদ্ধে। এ ঘটনায় ওই শিক্ষককে আগামী পাঁচ বছরের জন্য পরীক্ষাসংক্রান্ত দায়িত্ব থেকে অব্যাহতি দেওয়া হয়েছে। শুক্রবার (১৮ ডিসেম্বর) সকাল ১০টা থেকে বেলা ১২টা পর্যন্ত বিদ্যালয়টিতে বিভিন্ন শ্রেণির ভর্তি পরীক্ষা অনুষ্ঠিত হয়। অভিযুক্ত ওই শিক্ষকের মীর্জা বায়েজিদ আহমেদ। তিনি ওই বিদ্যালয়ের ইংরেজি বিষয়ের জ্যেষ্ঠ শিক্ষক। বিদ্যালয়ের একাধিক শিক্ষক ও সংশ্লিষ্ট সূত্রে জানা গেছে, এবার ষষ্ঠ শ্রেণিতে ভর্তির জন্য ৭৯৩ জন আবেদন করে। পরীক্ষায় অংশ নেয় ৭৩৪ জন। সপ্তম শ্রেণিতে ১২৯ জনের মধ্যে ১২২ জন, অষ্টম শ্রেণিতে ১৪৭ জনের মধ্যে ১৪০ জন এবং নবম শ্রেণিতে ১৩৭ জনের মধ্যে ১২৯ জন পরীক্ষায় অংশ নেয়। সূত্র জানায়, আগে বিভিন্ন অভিযোগ থাকায় পরীক্ষার শুরুতে মীর্জা বায়েজিদ আহমেদকে পরীক্ষা পরিচালনা ও খাতা মূল্যায়নের দায়িত্ব থেকে বিরত রাখা হয়। তবে পরীক্ষা শেষে বিভিন্ন মহলের তদবিরে তাকে খাতা নিরীক্ষার দায়িত্ব দেওয়া হয়। পরে কয়েকটি খাতায় অতিরিক্ত নম্বর দেওয়ার বিষয়টি ধরা পড়ে। সংশ্লিষ্ট সূত্র আরও জানায়, বিষয়টি উপজেলা নির্বাহী কর্মকর্তা (ইউএনও) ও ভর্তি পরীক্ষা কমিটির সভাপতি আমেনা খাতুনের নজরে এলে তিনি ক্ষোভ প্রকাশ করেন। একপর্যায়ে অভিযুক্ত শিক্ষককে পুলিশের কাছে সোপর্দ করার নির্দেশ দেন। পরে তাকে পাঁচ বছরের জন্য পরীক্ষাসংক্রান্ত দায়িত্ব থেকে অব্যাহতি দেওয়া হয়। এ ঘটনায় অনিয়মের বিষয়টি ধামাচাপা দেওয়ার চেষ্টার অভিযোগও উঠেছে। এ বিষয়ে বক্তব্য জানতে অভিযুক্ত শিক্ষক মীর্জা বায়েজিদ আহমেদের মোবাইলফোনে একাধিকবার কল করা হলেও তিনি সাড়া দেননি। বিদ্যালয়ের ভারপ্রাপ্ত প্রধান শিক্ষক ও ভর্তি কমিটির সদস্যসচিব শেখ মোহাম্মদ আব্দুল ওয়াদুদ এবং উপজেলা মাধ্যমিক শিক্ষা কর্মকর্তা মাহবুবুল কবীরের সঙ্গে যোগাযোগের চেষ্টা করেও বক্তব্য"
-              },
-              "detailSource": "Original publisher RSS/article; no independent fact-check performed",
-              "sourceLanguage": "bn"
+              "translationStatus": "source-language-only"
             },
             {
               "src": "Prothom Alo",
@@ -87795,20 +88006,15 @@
               "en": "",
               "bn": "‘কিং’ সিনেমায় শাহরুখের ১৫০ কোটি, দীপিকা-সুহানা কত নিচ্ছেন?",
               "d_en": "",
-              "d_bn": "শাহরুখ খান অভিনীত বহুল প্রতীক্ষিত সিনেমা ‘কিং’ নিয়ে দর্শকের আগ্রহ ক্রমেই বাড়ছে। ট্রেলার প্রকাশের পর থেকেই ছবিটি ঘিরে শুরু হয়েছে নানা আলোচনা...",
+              "d_bn": "‘কিং’ সিনেমায় শাহরুখের ১৫০ কোটি, দীপিকা-সুহানা কত নিচ্ছেন?",
               "feed": "rss",
               "language": "bn",
+              "sourceLanguage": "bn",
               "publishedAt": "2026-12-19T13:45:01Z",
-              "date": "2026-12-19",
+              "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only",
-              "det": {
-                "upd": "2026-12-19T13:45:01Z",
-                "what": "শাহরুখ খান অভিনীত বহুল প্রতীক্ষিত সিনেমা ‘কিং’ নিয়ে দর্শকের আগ্রহ ক্রমেই বাড়ছে। ট্রেলার প্রকাশের পর থেকেই ছবিটি ঘিরে শুরু হয়েছে নানা আলোচনা..."
-              },
-              "detailSource": "Original publisher RSS/article; no independent fact-check performed",
-              "sourceLanguage": "bn"
+              "translationStatus": "source-language-only"
             },
             {
               "src": "Jago News 24",
@@ -87816,20 +88022,15 @@
               "en": "",
               "bn": "জুতার ভেতরে সাড়ে ৭ কোটি টাকার সোনা, বিমানকর্মীর চার দিনের রিমান্ড",
               "d_en": "",
-              "d_bn": "বিমানের কারিগরি সহায়তার কাজ শেষে নেমে আসছিলেন এক কর্মী। কিন্তু বিমানবন্দরের নিরাপত্তাকর্মীদের তল্লাশিতে তার জুতার ভেতর থেকে বেরিয়ে আসে ৪০টি স্বর্ণের বার। প্রায় সাড়ে ৭ কোটি টাকার বেশি মূল্যের এসব সোনা উদ্ধারের ঘটনায় এবার চার দিনের রিমান্ডে...",
+              "d_bn": "জুতার ভেতরে সাড়ে ৭ কোটি টাকার সোনা, বিমানকর্মীর চার দিনের রিমান্ড",
               "feed": "rss",
               "language": "bn",
+              "sourceLanguage": "bn",
               "publishedAt": "2026-12-19T13:48:17Z",
-              "date": "2026-12-19",
+              "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only",
-              "det": {
-                "upd": "2026-12-19T13:48:17Z",
-                "what": "বিমানের কারিগরি সহায়তার কাজ শেষে নেমে আসছিলেন এক কর্মী। কিন্তু বিমানবন্দরের নিরাপত্তাকর্মীদের তল্লাশিতে তার জুতার ভেতর থেকে বেরিয়ে আসে ৪০টি স্বর্ণের বার। প্রায় সাড়ে ৭ কোটি টাকার বেশি মূল্যের এসব সোনা উদ্ধারের ঘটনায় এবার চার দিনের রিমান্ডে..."
-              },
-              "detailSource": "Original publisher RSS/article; no independent fact-check performed",
-              "sourceLanguage": "bn"
+              "translationStatus": "source-language-only"
             },
             {
               "src": "Jago News 24",
@@ -87837,20 +88038,15 @@
               "en": "",
               "bn": "আগুনে পুড়ে ছাই ২ হাজার সোনালী মুরগি, দিশেহারা খামারি",
               "d_en": "",
-              "d_bn": "জাগোনিউজ২৪ বাংলাদেশের শীর্ষস্থানীয় অনলাইন নিউজ পোর্টাল। রাজনীতি, অর্থনীতি, খেলাধুলা ও বিনোদনসহ দেশ-বিদেশের সর্বশেষ ব্রেকিং নিউজ ও নির্ভরযোগ্য সংবাদের জন্য সাথেই থাকুন জাগোনিউজ২৪-এর। চট্টগ্রামের মিরসরাইয়ে অগ্নিকাণ্ডে একটি পোল্ট্রি খামারের দুই হাজার মুরগি পুড়ে গেছে। এতে খামারটির ঘর ও মুরগির খাদ্যসহ প্রায় ৮ লাখ টাকার ক্ষতি হয়েছে বলে জানিয়েছেন ভুক্তভোগী। শনিবার (১৯ ডিসেম্বর) ভোরে উপজেলার মিরসরাই সদর ইউনিয়নের বিশ্বদরবার এলাকায় সুমন পোল্ট্রি খামারে এ ঘটনা ঘটে। খামারটির মালিক আহম্মেদ সুমন বলেন, শনিবার ভোর ৪টার দিকে নামাজ পড়তে মসজিদে যাওয়ার সময় কয়েকজন মুসল্লি খামার থেকে ধোঁয়া বের হতে দেখেন। খবর পেয়ে দ্রুত খামারে গিয়ে মুরগিগুলো রক্ষার চেষ্টা করেন তিনি। তবে আগুনের তীব্রতা বেশি থাকায় ভেতরে ঢুকতে পারেননি। পরে স্থানীয়রা আগুন নিয়ন্ত্রণে আনলেও ততক্ষণে সব মুরগি পুড়ে যায়। সুমন আরও বলেন, খামারে প্রায় দুই হাজার সোনালি মুরগি ছিল। মুরগি, খাদ্য ও ঘরসহ প্রায় ৮ লাখ টাকার ক্ষতি হয়েছে। কীভাবে আগুনের সূত্রপাত হয়েছে, তা এখনো বুঝতে পারছেন না তিনি। কারও সঙ্গে শত্রুতা নেই বলেও জানান সুমন। মিরসরাই ফায়ার সার্ভিস অ্যান্ড সিভিল ডিফেন্সের স্টেশন কর্মকর্তা ইফতেখার উদ্দিন বলেন, খবর পেয়ে তাদের দুটি ইউনিট ঘটনাস্থলে যাওয়ার চেষ্টা করে। তবে যিনি খবর দিয়েছিলেন, তিনি প্রথমে একটি রাস্তা দিয়ে যেতে বলেন। পরে অন্য রাস্তার কথা জানানো হয়। এর মধ্যে স্থানীয়রা আগুন নিয়ন্ত্রণে আনেন। পাঠকপ্রিয় অনলাইন নিউজ পোর্টাল জাগোনিউজ২৪.কমে লিখতে পারেন আপনিও। লেখার বিষয় ফিচার, ভ্রমণ, লাইফস্টাইল, ক্যারিয়ার, তথ্যপ্রযুক্তি, ধর্ম, কৃষি ও প্রকৃতি। আজই আপনার লেখাটি পাঠিয়ে দিন [email protected] ঠিকানায়।",
+              "d_bn": "আগুনে পুড়ে ছাই ২ হাজার সোনালী মুরগি, দিশেহারা খামারি",
               "feed": "rss",
               "language": "bn",
+              "sourceLanguage": "bn",
               "publishedAt": "2026-12-19T13:48:11Z",
-              "date": "2026-12-19",
+              "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only",
-              "det": {
-                "upd": "2026-12-19T13:48:11Z",
-                "what": "জাগোনিউজ২৪ বাংলাদেশের শীর্ষস্থানীয় অনলাইন নিউজ পোর্টাল। রাজনীতি, অর্থনীতি, খেলাধুলা ও বিনোদনসহ দেশ-বিদেশের সর্বশেষ ব্রেকিং নিউজ ও নির্ভরযোগ্য সংবাদের জন্য সাথেই থাকুন জাগোনিউজ২৪-এর। চট্টগ্রামের মিরসরাইয়ে অগ্নিকাণ্ডে একটি পোল্ট্রি খামারের দুই হাজার মুরগি পুড়ে গেছে। এতে খামারটির ঘর ও মুরগির খাদ্যসহ প্রায় ৮ লাখ টাকার ক্ষতি হয়েছে বলে জানিয়েছেন ভুক্তভোগী। শনিবার (১৯ ডিসেম্বর) ভোরে উপজেলার মিরসরাই সদর ইউনিয়নের বিশ্বদরবার এলাকায় সুমন পোল্ট্রি খামারে এ ঘটনা ঘটে। খামারটির মালিক আহম্মেদ সুমন বলেন, শনিবার ভোর ৪টার দিকে নামাজ পড়তে মসজিদে যাওয়ার সময় কয়েকজন মুসল্লি খামার থেকে ধোঁয়া বের হতে দেখেন। খবর পেয়ে দ্রুত খামারে গিয়ে মুরগিগুলো রক্ষার চেষ্টা করেন তিনি। তবে আগুনের তীব্রতা বেশি থাকায় ভেতরে ঢুকতে পারেননি। পরে স্থানীয়রা আগুন নিয়ন্ত্রণে আনলেও ততক্ষণে সব মুরগি পুড়ে যায়। সুমন আরও বলেন, খামারে প্রায় দুই হাজার সোনালি মুরগি ছিল। মুরগি, খাদ্য ও ঘরসহ প্রায় ৮ লাখ টাকার ক্ষতি হয়েছে। কীভাবে আগুনের সূত্রপাত হয়েছে, তা এখনো বুঝতে পারছেন না তিনি। কারও সঙ্গে শত্রুতা নেই বলেও জানান সুমন। মিরসরাই ফায়ার সার্ভিস অ্যান্ড সিভিল ডিফেন্সের স্টেশন কর্মকর্তা ইফতেখার উদ্দিন বলেন, খবর পেয়ে তাদের দুটি ইউনিট ঘটনাস্থলে যাওয়ার চেষ্টা করে। তবে যিনি খবর দিয়েছিলেন, তিনি প্রথমে একটি রাস্তা দিয়ে যেতে বলেন। পরে অন্য রাস্তার কথা জানানো হয়। এর মধ্যে স্থানীয়রা আগুন নিয়ন্ত্রণে আনেন। পাঠকপ্রিয় অনলাইন নিউজ পোর্টাল জাগোনিউজ২৪.কমে লিখতে পারেন আপনিও। লেখার বিষয় ফিচার, ভ্রমণ, লাইফস্টাইল, ক্যারিয়ার, তথ্যপ্রযুক্তি, ধর্ম, কৃষি ও প্রকৃতি। আজই আপনার লেখাটি পাঠিয়ে দিন [email protected] ঠিকানায়।"
-              },
-              "detailSource": "Original publisher RSS/article; no independent fact-check performed",
-              "sourceLanguage": "bn"
+              "translationStatus": "source-language-only"
             },
             {
               "src": "Prothom Alo",
@@ -87895,12 +88091,12 @@
               "en": "",
               "bn": "সাংবিধানিক প্রতিষ্ঠানের মর্যাদা ফিরিয়ে আনতে কাজ করছে সরকার",
               "d_en": "",
-              "d_bn": "রাষ্ট্রের সব সাংবিধানিক প্রতিষ্ঠানের মর্যাদা ফিরিয়ে আনতে সরকার কাজ করছে বলে জানিয়েছেন প্রধানমন্ত্রী তারেক রহমান। তিনি বলেছেন, রাষ্ট্রের তিন বিভাগের মধ্যে সহাবস্থান...",
+              "d_bn": "সাংবিধানিক প্রতিষ্ঠানের মর্যাদা ফিরিয়ে আনতে কাজ করছে সরকার",
               "feed": "rss",
               "language": "bn",
               "sourceLanguage": "bn",
               "publishedAt": "2026-12-19T14:02:30Z",
-              "date": "2026-12-19",
+              "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
               "translationStatus": "source-language-only"
@@ -87927,12 +88123,12 @@
               "en": "",
               "bn": "এবার শাহজালাল মাজারের দানবাক্সে কোটি টাকা, মিলল সোনা-রুপাও",
               "d_en": "",
-              "d_bn": "নগদ অর্থের পাশাপাশি ২ ভরি ১০ আনা স্বর্ণ এবং ২ ভরি ২ রতি ৪ পয়েন্ট রুপা পাওয়া গেছে...",
+              "d_bn": "এবার শাহজালাল মাজারের দানবাক্সে কোটি টাকা, মিলল সোনা-রুপাও",
               "feed": "rss",
               "language": "bn",
               "sourceLanguage": "bn",
               "publishedAt": "2026-12-19T13:50:16Z",
-              "date": "2026-12-19",
+              "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
               "translationStatus": "source-language-only"
@@ -88227,7 +88423,7 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "title-translated",
+              "translationStatus": "source-language-only",
               "translationAttemptedAt": "2026-12-20",
               "translationEngine": "public-google-translate-endpoint"
             },
@@ -88245,14 +88441,14 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "title-translated",
+              "translationStatus": "source-language-only",
               "translationAttemptedAt": "2026-12-20",
               "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Jago News 24",
               "url": "https://www.jagonews24.com/education/news/1191875",
-              "en": "",
+              "en": "The results of the medical-dental admission test will be released on Sunday",
               "bn": "মেডিকেল-ডেন্টাল ভর্তি পরীক্ষার ফল প্রকাশ রোববার",
               "d_en": "",
               "d_bn": "দেশের সরকারি-বেসরকারি মেডিকেল ও ডেন্টাল কলেজের ২০২৬-২৭ শিক্ষাবর্ষের ভর্তি পরীক্ষার ফল প্রকাশের প্রস্তুতি প্রায় শেষ। সবকিছু ঠিক থাকলে রোববার",
@@ -88263,12 +88459,14 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only"
+              "translationStatus": "title-translated",
+              "translationAttemptedAt": "2026-12-20",
+              "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Prothom Alo",
               "url": "https://www.prothomalo.com/bangladesh/vh2m3jj3ea",
-              "en": "",
+              "en": "Justice is the promise of the state: Prime Minister",
               "bn": "ন্যায়বিচার প্রতিষ্ঠাই রাষ্ট্রের অঙ্গীকার: প্রধানমন্ত্রী",
               "d_en": "",
               "d_bn": "ন্যায়বিচার প্রতিষ্ঠাই রাষ্ট্রের অঙ্গীকার: প্রধানমন্ত্রী",
@@ -88279,7 +88477,9 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only"
+              "translationStatus": "title-translated",
+              "translationAttemptedAt": "2026-12-20",
+              "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Prothom Alo",
@@ -89558,6 +89758,44 @@
               "language": "bn",
               "sourceLanguage": "bn",
               "publishedAt": "2026-12-19T14:04:58Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191884",
+              "en": "Locals along with BGB are guarding the mountain border throughout the night",
+              "bn": "রাতভর পাহাড়ি সীমান্ত পাহারায় বিজিবির সঙ্গে স্থানীয়রাও",
+              "d_en": "",
+              "d_bn": "জাগোনিউজ২৪ বাংলাদেশের শীর্ষস্থানীয় অনলাইন নিউজ পোর্টাল। রাজনীতি, অর্থনীতি, খেলাধুলা ও বিনোদনসহ দেশ-বিদেশের সর্বশেষ ব্রেকিং নিউজ ও নির্ভরযোগ্য সংবাদের জন্য সাথেই থাকুন জাগোনিউজ২৪-এর। সীমান্তে অবৈধ অনুপ্রবেশ, পুশ-ইন, মাদক ও পণ্য চোরাচালানসহ নানা অপতৎপরতা ঠেকাতে রাতের বেলায় নজরদারি জোরদার করেছে বর্ডার গার্ড বাংলাদেশ (বিজিবি)। খাগড়াছড়ির রামগড় ব্যাটালিয়ন (৪৩ বিজিবি) আধুনিক ড্রোন, সিসিটিভি ক্যামেরা ও প্রশিক্ষিত ডগ স্কোয়াডের মাধ্যমে এ নজরদারি চালাচ্ছে। এতে যুক্ত করা হয়েছে সীমান্তবর্তী এলাকার স্থানীয় বাসিন্দাদেরও। বিজিবি সূত্রে জানা গেছে, সীমান্তের নিরাপত্তা নিশ্চিত করতে নিয়মিত টহলের পাশাপাশি বিশেষ নজরদারি কার্যক্রম পরিচালনা করা হচ্ছে। দুর্গম পাহাড়ি এলাকায় আকাশপথে পর্যবেক্ষণের জন্য ব্যবহার করা হচ্ছে ড্রোন। গুরুত্বপূর্ণ স্থানে সিসিটিভি ক্যামেরার মাধ্যমে নজরদারি রাখা হচ্ছে। পাশাপাশি সন্দেহজনক যানবাহন ও মালামাল তল্লাশিতে কাজে লাগানো হচ্ছে প্রশিক্ষিত ডগ স্কোয়াড। এই কার্যক্রমে বিশেষ গুরুত্ব দেওয়া হচ্ছে স্থানীয় জনগণের অংশগ্রহণে। সীমান্তবর্তী এলাকার বাসিন্দাদের সঙ্গে নিয়ে রাতের আঁধারে পাহাড়ি এলাকায় টহল ও পাহারার ব্যবস্থা করা হয়েছে। অপরিচিত ব্যক্তির চলাচল, সন্দেহজনক যানবাহন কিংবা সীমান্ত এলাকায় অস্বাভাবিক কোনো তৎপরতা চোখে পড়লে দ্রুত বিজিবিকে তথ্য দেওয়ার জন্য স্থানীয়দের উদ্বুদ্ধ করা হচ্ছে। স্থানীয়রা জানান, সীমান্তবর্তী এলাকায় বসবাস করায় নানা ধরনের ঝুঁকি ও অপরিচিত মানুষের চলাচল সম্পর্কে তাঁদের সচেতন থাকতে হয়। বিজিবির সদস্যদের সঙ্গে স্থানীয়দের সম্পৃক্ত করে রাতের পাহারার উদ্যোগ নেওয়ায় সীমান্তের নিরাপত্তা নিয়ে তাদের মধ্যে সচেতনতা বাড়ছে। একই সঙ্গে কোনো সন্দেহজনক ঘটনা দেখলে বিজিবিকে জানানোর বিষয়ে তারা সহযোগিতা করছেন। স্থানীয় বাসিন্দা আমিনুল ইসলাম ও জহির উদ্দিন বলেন, সীমান্তের কাছাকাছি বসবাস করি আমরা। তাই এলাকার কোথায় কারা চলাচল করছে, সে বিষয়ে আমাদের কিছুটা ধারণা থাকে। বিজিবি আমাদের সঙ্গে নিয়ে রাতের বেলায় পাহারা দেওয়ায় আমরা সহযোগিতা করতে পারছি। সীমান্ত এলাকায় কোনো অপরিচিত বা সন্দেহজনক লোকজনের চলাচল দেখলে বিজিবিকে জানানোর চেষ্টা করি। আমরা চাই, সীমান্ত এলাকায় যেন কোনো ধরনের অবৈধ কর্মকাণ্ড না ঘটে এবং সবাই নিরাপদে বসবাস করতে পারি। রামগড় ৪৩ বিজিবির এই কার্যক্রমে নেতৃত্ব দিচ্ছেন জোন কমান্ডার লেফটেন্যান্ট কর্নেল মো. আহসান উল ইসলাম। তিনি বলেন, সীমান্তের নিরাপত্তা নিশ্চিত করা আমাদের অন্যতম প্রধান দায়িত্ব। অবৈধ অনুপ্রবেশ, পুশ-ইন, মাদক ও অন্যান্য পণ্য চোরাচালানসহ সীমান্তকেন্দ্রিক যেকোনো অপতৎপরতা প্রতিরোধে আমরা সর্বোচ্চ সতর্ক রয়েছি। এ জন্য নিয়মিত টহলের পাশাপাশি আধুনিক প্রযুক্তি ব্যবহার করছি। ড্রোন, সিসিটিভি ও প্রশিক্ষিত ডগ স্কোয়াডের মাধ্যমে নজরদারি ও তল্লাশি কার্যক্রম পরিচালনা করা হচ্ছে। একই সঙ্গে স্থানীয় জনগণকে সম্পৃক্ত করে রাতের বেলায়ও সীমান্তে নজরদারি জোরদার করা হয়েছে। সীমান্ত এলাকায় কোনো সন্দেহজনক ব্যক্তি বা কর্মকাণ্ড চোখে পড়লে দ্রুত বিজিবিকে জানানোর জন্য আমরা স্থানীয়দের প্রতি আহ্বান জানাচ্ছি। বিজিবি ও জনগণের সম্মিলিত প্রচেষ্টায় সীমান্তকে নিরাপদ রাখতে আমরা বদ্ধপরিকর। সীমান্ত সুরক্ষায় প্রযুক্তির ব্যবহার ও স্থানীয় জনগণের অংশগ্রহণকে গুরুত্ব দিয়ে রামগড় ৪৩ বিজিবির এ উদ্যোগ অব্যাহত রয়েছে। সংশ্লিষ্টদের মতে, সীমান্তবর্তী এলাকার মানুষের সচেতনতা, তথ্য আদান-প্রদান এবং বিজিবির নিয়মিত নজরদারি অবৈধ অনুপ্রবেশ ও চোরাচালান প্রতিরোধে সহায়ক হতে পারে। পাঠকপ্রিয় অনলাইন নিউজ পোর্টাল জাগোনিউজ২৪.কমে লিখতে পারেন আপনিও। লেখার বিষয় ফিচার, ভ্রমণ, লাইফস্টাইল, ক্যারিয়ার, তথ্যপ্রযুক্তি, ধর্ম, কৃষি ও প্রকৃতি। আজই আপনার লেখাটি পাঠিয়ে দিন [email protected] ঠিকানায়।",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-19T23:15:17Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-20",
+              "det": {
+                "upd": "2026-12-19T23:15:17Z",
+                "what": "জাগোনিউজ২৪ বাংলাদেশের শীর্ষস্থানীয় অনলাইন নিউজ পোর্টাল। রাজনীতি, অর্থনীতি, খেলাধুলা ও বিনোদনসহ দেশ-বিদেশের সর্বশেষ ব্রেকিং নিউজ ও নির্ভরযোগ্য সংবাদের জন্য সাথেই থাকুন জাগোনিউজ২৪-এর। সীমান্তে অবৈধ অনুপ্রবেশ, পুশ-ইন, মাদক ও পণ্য চোরাচালানসহ নানা অপতৎপরতা ঠেকাতে রাতের বেলায় নজরদারি জোরদার করেছে বর্ডার গার্ড বাংলাদেশ (বিজিবি)। খাগড়াছড়ির রামগড় ব্যাটালিয়ন (৪৩ বিজিবি) আধুনিক ড্রোন, সিসিটিভি ক্যামেরা ও প্রশিক্ষিত ডগ স্কোয়াডের মাধ্যমে এ নজরদারি চালাচ্ছে। এতে যুক্ত করা হয়েছে সীমান্তবর্তী এলাকার স্থানীয় বাসিন্দাদেরও। বিজিবি সূত্রে জানা গেছে, সীমান্তের নিরাপত্তা নিশ্চিত করতে নিয়মিত টহলের পাশাপাশি বিশেষ নজরদারি কার্যক্রম পরিচালনা করা হচ্ছে। দুর্গম পাহাড়ি এলাকায় আকাশপথে পর্যবেক্ষণের জন্য ব্যবহার করা হচ্ছে ড্রোন। গুরুত্বপূর্ণ স্থানে সিসিটিভি ক্যামেরার মাধ্যমে নজরদারি রাখা হচ্ছে। পাশাপাশি সন্দেহজনক যানবাহন ও মালামাল তল্লাশিতে কাজে লাগানো হচ্ছে প্রশিক্ষিত ডগ স্কোয়াড। এই কার্যক্রমে বিশেষ গুরুত্ব দেওয়া হচ্ছে স্থানীয় জনগণের অংশগ্রহণে। সীমান্তবর্তী এলাকার বাসিন্দাদের সঙ্গে নিয়ে রাতের আঁধারে পাহাড়ি এলাকায় টহল ও পাহারার ব্যবস্থা করা হয়েছে। অপরিচিত ব্যক্তির চলাচল, সন্দেহজনক যানবাহন কিংবা সীমান্ত এলাকায় অস্বাভাবিক কোনো তৎপরতা চোখে পড়লে দ্রুত বিজিবিকে তথ্য দেওয়ার জন্য স্থানীয়দের উদ্বুদ্ধ করা হচ্ছে। স্থানীয়রা জানান, সীমান্তবর্তী এলাকায় বসবাস করায় নানা ধরনের ঝুঁকি ও অপরিচিত মানুষের চলাচল সম্পর্কে তাঁদের সচেতন থাকতে হয়। বিজিবির সদস্যদের সঙ্গে স্থানীয়দের সম্পৃক্ত করে রাতের পাহারার উদ্যোগ নেওয়ায় সীমান্তের নিরাপত্তা নিয়ে তাদের মধ্যে সচেতনতা বাড়ছে। একই সঙ্গে কোনো সন্দেহজনক ঘটনা দেখলে বিজিবিকে জানানোর বিষয়ে তারা সহযোগিতা করছেন। স্থানীয় বাসিন্দা আমিনুল ইসলাম ও জহির উদ্দিন বলেন, সীমান্তের কাছাকাছি বসবাস করি আমরা। তাই এলাকার কোথায় কারা চলাচল করছে, সে বিষয়ে আমাদের কিছুটা ধারণা থাকে। বিজিবি আমাদের সঙ্গে নিয়ে রাতের বেলায় পাহারা দেওয়ায় আমরা সহযোগিতা করতে পারছি। সীমান্ত এলাকায় কোনো অপরিচিত বা সন্দেহজনক লোকজনের"
+              },
+              "detailSource": "Original publisher RSS/article; no independent fact-check performed"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/education/news/1191827",
+              "en": "",
+              "bn": "সেন্ট্রাল উইমেন কলেজ কেন্দ্রে নকল, ১৮ এলএলবি পরীক্ষার্থী বহিষ্কার",
+              "d_en": "",
+              "d_bn": "সেন্ট্রাল উইমেন কলেজ কেন্দ্রে নকল, ১৮ এলএলবি পরীক্ষার্থী বহিষ্কার",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-19T13:40:16Z",
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
@@ -92313,20 +92551,15 @@
               "en": "",
               "bn": "ফিক্সিংয়ে তোলপাড় ফুটবল, সাংবাদিকদের সহযোগিতা চাইলো বাফুফে",
               "d_en": "",
-              "d_bn": "পাতানো খেলা ও স্পট ফিক্সিংয়ের অভিযোগে দেশের ফুটবলে তোলপাড় সৃষ্টি হয়েছে। শুরুতে একটি ম্যাচ নিয়ে তদন্ত শুরু করলেও এখন আরও ১১টি ম্যাচকে সন্দেহের তালিকায় রেখেছে বাংলাদেশ ফুটবল ফেডারেশন...",
+              "d_bn": "ফিক্সিংয়ে তোলপাড় ফুটবল, সাংবাদিকদের সহযোগিতা চাইলো বাফুফে",
               "feed": "rss",
               "language": "bn",
+              "sourceLanguage": "bn",
               "publishedAt": "2026-12-19T13:35:10Z",
-              "date": "2026-12-19",
+              "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only",
-              "det": {
-                "upd": "2026-12-19T13:35:10Z",
-                "what": "পাতানো খেলা ও স্পট ফিক্সিংয়ের অভিযোগে দেশের ফুটবলে তোলপাড় সৃষ্টি হয়েছে। শুরুতে একটি ম্যাচ নিয়ে তদন্ত শুরু করলেও এখন আরও ১১টি ম্যাচকে সন্দেহের তালিকায় রেখেছে বাংলাদেশ ফুটবল ফেডারেশন..."
-              },
-              "detailSource": "Original publisher RSS/article; no independent fact-check performed",
-              "sourceLanguage": "bn"
+              "translationStatus": "source-language-only"
             },
             {
               "src": "Prothom Alo",
@@ -102844,6 +103077,28 @@
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
               "translationStatus": "source-language-only"
+            },
+            {
+              "src": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+              "en": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+              "bn": "তার অত্যাশ্চর্য পরীক্ষার ফলাফল এআই প্রতারণার সন্দেহের জন্ম দেয় - তারপরে তাকে মৃত পাওয়া যায়",
+              "d_en": "Lee Jin-woo styled himself as a revision expert and even released a self-help book of study tips Lee Jin-woo sold himself as a man who'd unlocked the code to genius. In 2023, he aced South Korea's gruelling university entrance exam, securing himself a spot at the prestigious Korea University. Two years later he did it again, answering correctly on all but one question. Then, this July, he became one of vanishingly few to ever achieve a perfect score on LEET, the country's notoriously difficult five-hour law school admission test. But a few weeks ago, aged 32, he was found dead. Lee's death has cast a spotlight on the huge role exams in South Korea play in determining young people's futures and the cost of success. The self-styled exam guru and dentistry student had become embroiled in a growing scandal over the use of artificial intelligence (AI) to cheat in exams. He denied ever cheating. Police, who are investigating the claims, say his death appeared to be suicide. Lee originally won a spot at Korea University, but switched to another top school pictured here - Seoul National University - to study dentistry With his sharp eyes and neat black hair, Lee claimed to have cracked the formula for academic success, taking repeated tests to prove it. In his self-help book, Brain Accel, he argued anyone could ace national exams using a few simple tricks. When he first took the university entrance test in 2012, his grades ranged from six to eight, on a scale where one is the highest and nine is the lowest. A decade later, he was getting ones and twos. Inspired by Lee, 21-year-old Hee-chan came to the Brain Accel launch event in the backroom of a Seoul bookshop, eager to turn around his own disappointing exam results. Among the 50 others there was a 40-something swimming instructor who'd almost given up on his dream of going to law school until he saw Lee's trajectory.",
+              "d_bn": "লি জিন-উ নিজেকে একজন রিভিশন বিশেষজ্ঞ হিসেবে স্টাইল করেছেন এবং এমনকি লি জিন-উ-এর অধ্যয়নের টিপসের একটি স্ব-সহায়ক বই প্রকাশ করেছেন, যিনি নিজেকে একজন মানুষ হিসেবে বিক্রি করেছেন যিনি প্রতিভাকে কোডটি আনলক করেছিলেন। 2023 সালে, তিনি দক্ষিণ কোরিয়ার কঠিন বিশ্ববিদ্যালয়ের প্রবেশিকা পরীক্ষায় উত্তীর্ণ হন, নিজেকে মর্যাদাপূর্ণ কোরিয়া বিশ্ববিদ্যালয়ে একটি স্থান নিশ্চিত করেন। দুই বছর পরে তিনি আবার এটি করেছিলেন, একটি প্রশ্ন ছাড়া সকলের সঠিক উত্তর দিয়েছিলেন। তারপর, এই জুলাইয়ে, তিনি LEET-তে নিখুঁত স্কোর অর্জনের জন্য অদৃশ্য হয়ে যাওয়া কয়েকজনের একজন হয়ে ওঠেন, যা দেশের কুখ্যাতভাবে কঠিন পাঁচ ঘণ্টার আইন স্কুল ভর্তি পরীক্ষা। কিন্তু কয়েক সপ্তাহ আগে 32 বছর বয়সে তাকে মৃত অবস্থায় পাওয়া যায়। তরুণদের ভবিষ্যত এবং সাফল্যের মূল্য নির্ধারণে দক্ষিণ কোরিয়ার পরীক্ষাগুলি যে বিশাল ভূমিকা পালন করে তার উপর লির মৃত্যু একটি স্পটলাইট তৈরি করেছে। পরীক্ষায় প্রতারণা করার জন্য কৃত্রিম বুদ্ধিমত্তার (AI) ব্যবহার নিয়ে ক্রমবর্ধমান কেলেঙ্কারিতে জড়িয়ে পড়েছিলেন স্ব-শৈলীর পরীক্ষার গুরু এবং ডেন্টিস্ট্রি ছাত্র। তিনি কখনো প্রতারণার কথা অস্বীকার করেছেন। পুলিশ, যারা দাবিগুলি তদন্ত করছে, বলছে তার মৃত্যু আত্মহত্যা বলে মনে হচ্ছে। লি মূলত কোরিয়া ইউনিভার্সিটিতে একটি স্পট জিতেছিলেন, কিন্তু এখানে চিত্রিত অন্য একটি শীর্ষ বিদ্যালয়ে স্যুইচ করেছিলেন - সিউল ন্যাশনাল ইউনিভার্সিটি - দন্তচিকিৎসা অধ্যয়ন করতে তার তীক্ষ্ণ চোখ এবং ঝরঝরে কালো চুলের সাথে, লি দাবি করেছিলেন যে একাডেমিক সাফল্যের সূত্রটি ভেঙে গেছে, এটি প্রমাণ করার জন্য বারবার পরীক্ষা নেওয়া হয়েছে৷ তার স্ব-সহায়ক বই, ব্রেইন অ্যাকসেল, তিনি যুক্তি দিয়েছিলেন যে কেউ কয়েকটি সহজ কৌশল ব্যবহার করে জাতীয় পরীক্ষায় উত্তীর্ণ হতে পারে। 2012 সালে যখন তিনি প্রথম বিশ্ববিদ্যালয়ের প্রবেশিকা পরীক্ষা দেন, তখন তার গ্রেড ছিল ছয় থেকে আট পর্যন্ত, এমন স্কেলে যেখানে একটি সর্বোচ্চ এবং নয়টি সর্বনিম্ন। এক দশক পরে, তিনি এক এবং দুই পেয়েছিলেন। লি দ্বারা অনুপ্রাণিত হয়ে, 21-বছর-বয়সী হি-চ্যান সিউলের একটি বইয়ের দোকানের ব্যাকরুমে ব্রেন অ্যাকসেল লঞ্চ ইভেন্টে এসেছিলেন, নিজের হতাশাজনক পরীক্ষার ফলাফলগুলি ঘুরে দাঁড়াতে আগ্রহী৷ অন্য 50 জনের মধ্যে একজন 40-কিছু সাঁতারের প্রশিক্ষক ছিলেন যিনি লি-এর পথচলা না দেখা পর্যন্ত আইন স্কুলে যাওয়ার স্বপ্ন প্রায় ছেড়েই দিয়েছিলেন।",
+              "feed": "rss",
+              "language": "en",
+              "sourceLanguage": "en",
+              "publishedAt": "2026-12-19T23:05:29Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "translated",
+              "translationAttemptedAt": "2026-12-20",
+              "det": {
+                "upd": "2026-12-19T23:05:29Z",
+                "what": "Lee Jin-woo styled himself as a revision expert and even released a self-help book of study tips Lee Jin-woo sold himself as a man who'd unlocked the code to genius. In 2023, he aced South Korea's gruelling university entrance exam, securing himself a spot at the prestigious Korea University. Two years later he did it again, answering correctly on all but one question. Then, this July, he became one of vanishingly few to ever achieve a perfect score on LEET, the country's notoriously difficult five-hour law school admission test. But a few weeks ago, aged 32, he was found dead. Lee's death has cast a spotlight on the huge role exams in South Korea play in determining young people's futures and the cost of success. The self-styled exam guru and dentistry student had become embroiled in a growing scandal over the use of artificial intelligence (AI) to cheat in exams. He denied ever cheating. Police, who are investigating the claims, say his death appeared to be suicide. Lee originally won a spot at Korea University, but switched to another top school pictured here - Seoul National University - to study dentistry With his sharp eyes and neat black hair, Lee claimed to have cracked the formula for academic success, taking repeated tests to prove it. In his self-help book, Brain Accel, he argued anyone could ace national exams using a few simple tricks. When he first took the university entrance test in 2012, his grades ranged from six to eight, on a scale where one is the highest and nine is the lowest. A decade later, he was getting ones and twos. Inspired by Lee, 21-year-old Hee-chan came to the Brain Accel launch event in the backroom of a Seoul bookshop, eager to turn around his own disappointing exam results. Among the 50 others there was a 40-something swimming instru"
+              },
+              "detailSource": "Original publisher RSS/article; no independent fact-check performed"
             }
           ]
         },
@@ -116884,7 +117139,7 @@
     {
       "date": "2026",
       "source": "researched-archive",
-      "updatedAt": "2026-12-19T21:42:30Z",
+      "updatedAt": "2026-12-20T00:02:29Z",
       "title_en": "Yearly Current Affairs — 2026",
       "title_bn": "বার্ষিক কারেন্ট অ্যাফেয়ার্স — ২০২৬",
       "top": [
@@ -142325,12 +142580,14 @@
               "en": "",
               "bn": "সেন্ট মার্টিনে আইন ভাঙলে বন্ধ হবে হোটেল-রিসোর্ট: প্রতিমন্ত্রী",
               "d_en": "",
-              "d_bn": "পরিবেশবিধি লঙ্ঘন করলে জরিমানার পাশাপাশি প্রতিষ্ঠান বন্ধের মতো কঠোর ব্যবস্থা নেয়া হবে...",
+              "d_bn": "সেন্ট মার্টিনে আইন ভাঙলে বন্ধ হবে হোটেল-রিসোর্ট: প্রতিমন্ত্রী",
               "feed": "rss",
               "language": "bn",
-              "publishedAt": "2026-12-19T13:28:07Z",
-              "date": "2026-12-19",
               "sourceLanguage": "bn",
+              "publishedAt": "2026-12-19T13:28:07Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
               "translationStatus": "source-language-only"
             },
             {
@@ -142395,20 +142652,15 @@
               "en": "",
               "bn": "পশ্চিমবঙ্গের কয়লা খনি থেকে আরও ১১ জনের মরদেহ উদ্ধার",
               "d_en": "",
-              "d_bn": "পশ্চিমবঙ্গের আসানসোলের কুলটির চিনাকুড়ি ৩ নম্বর কয়লাখনি থেকে আরও ১১ জনের মরদেহ উদ্ধার করেছেন উদ্ধারকারী দলের সদস্যরা...",
+              "d_bn": "পশ্চিমবঙ্গের কয়লা খনি থেকে আরও ১১ জনের মরদেহ উদ্ধার",
               "feed": "rss",
               "language": "bn",
+              "sourceLanguage": "bn",
               "publishedAt": "2026-12-19T13:37:44Z",
-              "date": "2026-12-19",
+              "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only",
-              "det": {
-                "upd": "2026-12-19T13:37:44Z",
-                "what": "পশ্চিমবঙ্গের আসানসোলের কুলটির চিনাকুড়ি ৩ নম্বর কয়লাখনি থেকে আরও ১১ জনের মরদেহ উদ্ধার করেছেন উদ্ধারকারী দলের সদস্যরা..."
-              },
-              "detailSource": "Original publisher RSS/article; no independent fact-check performed",
-              "sourceLanguage": "bn"
+              "translationStatus": "source-language-only"
             },
             {
               "src": "Jago News 24",
@@ -142416,20 +142668,15 @@
               "en": "",
               "bn": "শিল্পমালিকদের স্বার্থ রক্ষায় উদ্যোগ নেবে বিসিআই",
               "d_en": "",
-              "d_bn": "শিল্পমালিকদের স্বার্থ রক্ষা এবং উৎপাদনমুখী শিল্পের বিভিন্ন সমস্যা সমাধানে প্রয়োজনীয় উদ্যোগ নেওয়ার আশ্বাস দিয়েছে বাংলাদেশ চেম্বার অব ইন্ডাস্ট্রিজ (বিসিআই)। সংগঠনটির নেতারা বলেছেন, শিল্প খাতের সমস্যা ও সম্ভাবনা নিয়ে উদ্যোক্তাদের সঙ্গে...",
+              "d_bn": "শিল্পমালিকদের স্বার্থ রক্ষায় উদ্যোগ নেবে বিসিআই",
               "feed": "rss",
               "language": "bn",
+              "sourceLanguage": "bn",
               "publishedAt": "2026-12-19T13:37:44Z",
-              "date": "2026-12-19",
+              "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only",
-              "det": {
-                "upd": "2026-12-19T13:37:44Z",
-                "what": "শিল্পমালিকদের স্বার্থ রক্ষা এবং উৎপাদনমুখী শিল্পের বিভিন্ন সমস্যা সমাধানে প্রয়োজনীয় উদ্যোগ নেওয়ার আশ্বাস দিয়েছে বাংলাদেশ চেম্বার অব ইন্ডাস্ট্রিজ (বিসিআই)। সংগঠনটির নেতারা বলেছেন, শিল্প খাতের সমস্যা ও সম্ভাবনা নিয়ে উদ্যোক্তাদের সঙ্গে..."
-              },
-              "detailSource": "Original publisher RSS/article; no independent fact-check performed",
-              "sourceLanguage": "bn"
+              "translationStatus": "source-language-only"
             },
             {
               "src": "Jago News 24",
@@ -142437,20 +142684,15 @@
               "en": "",
               "bn": "ভর্তি পরীক্ষার খাতায় নম্বরে কারসাজি, শিক্ষককে ৫ বছরের অব্যাহতি",
               "d_en": "",
-              "d_bn": "জাগোনিউজ২৪ বাংলাদেশের শীর্ষস্থানীয় অনলাইন নিউজ পোর্টাল। রাজনীতি, অর্থনীতি, খেলাধুলা ও বিনোদনসহ দেশ-বিদেশের সর্বশেষ ব্রেকিং নিউজ ও নির্ভরযোগ্য সংবাদের জন্য সাথেই থাকুন জাগোনিউজ২৪-এর। নেত্রকোনার মোহনগঞ্জ পাইলট সরকারি উচ্চ বিদ্যালয়ের ভর্তি পরীক্ষার খাতা নিরীক্ষায় কয়েকজন পরীক্ষার্থীর নম্বর বাড়িয়ে দেওয়ার অভিযোগ উঠেছে এক শিক্ষকের বিরুদ্ধে। এ ঘটনায় ওই শিক্ষককে আগামী পাঁচ বছরের জন্য পরীক্ষাসংক্রান্ত দায়িত্ব থেকে অব্যাহতি দেওয়া হয়েছে। শুক্রবার (১৮ ডিসেম্বর) সকাল ১০টা থেকে বেলা ১২টা পর্যন্ত বিদ্যালয়টিতে বিভিন্ন শ্রেণির ভর্তি পরীক্ষা অনুষ্ঠিত হয়। অভিযুক্ত ওই শিক্ষকের মীর্জা বায়েজিদ আহমেদ। তিনি ওই বিদ্যালয়ের ইংরেজি বিষয়ের জ্যেষ্ঠ শিক্ষক। বিদ্যালয়ের একাধিক শিক্ষক ও সংশ্লিষ্ট সূত্রে জানা গেছে, এবার ষষ্ঠ শ্রেণিতে ভর্তির জন্য ৭৯৩ জন আবেদন করে। পরীক্ষায় অংশ নেয় ৭৩৪ জন। সপ্তম শ্রেণিতে ১২৯ জনের মধ্যে ১২২ জন, অষ্টম শ্রেণিতে ১৪৭ জনের মধ্যে ১৪০ জন এবং নবম শ্রেণিতে ১৩৭ জনের মধ্যে ১২৯ জন পরীক্ষায় অংশ নেয়। সূত্র জানায়, আগে বিভিন্ন অভিযোগ থাকায় পরীক্ষার শুরুতে মীর্জা বায়েজিদ আহমেদকে পরীক্ষা পরিচালনা ও খাতা মূল্যায়নের দায়িত্ব থেকে বিরত রাখা হয়। তবে পরীক্ষা শেষে বিভিন্ন মহলের তদবিরে তাকে খাতা নিরীক্ষার দায়িত্ব দেওয়া হয়। পরে কয়েকটি খাতায় অতিরিক্ত নম্বর দেওয়ার বিষয়টি ধরা পড়ে। সংশ্লিষ্ট সূত্র আরও জানায়, বিষয়টি উপজেলা নির্বাহী কর্মকর্তা (ইউএনও) ও ভর্তি পরীক্ষা কমিটির সভাপতি আমেনা খাতুনের নজরে এলে তিনি ক্ষোভ প্রকাশ করেন। একপর্যায়ে অভিযুক্ত শিক্ষককে পুলিশের কাছে সোপর্দ করার নির্দেশ দেন। পরে তাকে পাঁচ বছরের জন্য পরীক্ষাসংক্রান্ত দায়িত্ব থেকে অব্যাহতি দেওয়া হয়। এ ঘটনায় অনিয়মের বিষয়টি ধামাচাপা দেওয়ার চেষ্টার অভিযোগও উঠেছে। এ বিষয়ে বক্তব্য জানতে অভিযুক্ত শিক্ষক মীর্জা বায়েজিদ আহমেদের মোবাইলফোনে একাধিকবার কল করা হলেও তিনি সাড়া দেননি। বিদ্যালয়ের ভারপ্রাপ্ত প্রধান শিক্ষক ও ভর্তি কমিটির সদস্যসচিব শেখ মোহাম্মদ আব্দুল ওয়াদুদ এবং উপজেলা মাধ্যমিক শিক্ষা কর্মকর্তা মাহবুবুল কবীরের সঙ্গে যোগাযোগের চেষ্টা করেও বক্তব্য পাওয়া যায়নি। ঘটনার সত্যতা নিশ্চিত করে ইউএনও আমেনা খাতুন বলেন, ‘নিরীক্ষার দায়িত্বে থাকা ওই শিক্ষক কয়েকটি খাতার ফলাফল সংশোধন করলেও সেখানে স্বাক্ষর দেননি। আরও কয়েকটি খাতায় অতিরিক্ত নম্বর দিয়েছেন, যার যৌক্তিক কারণ তিনি দেখাতে পারেননি। এ ঘটনায় তাকে আগামী পাঁচ বছরের জন্য পাবলিক পরীক্ষার দায়িত্ব থেকে অব্যাহতি দেওয়া হয়েছে।’ পাঠকপ্রিয় অনলাইন নিউজ পোর্টাল জাগোনিউজ২৪.কমে লিখতে পারেন আপনিও। লেখার বিষয় ফিচার, ভ্রমণ, লাইফস্টাইল, ক্যারিয়ার, তথ্যপ্রযুক্তি, ধর্ম, কৃষি ও প্রকৃতি। আজই আপনার লেখাটি পাঠিয়ে দিন [email protected] ঠিকানায়।",
+              "d_bn": "ভর্তি পরীক্ষার খাতায় নম্বরে কারসাজি, শিক্ষককে ৫ বছরের অব্যাহতি",
               "feed": "rss",
               "language": "bn",
+              "sourceLanguage": "bn",
               "publishedAt": "2026-12-19T13:30:29Z",
-              "date": "2026-12-19",
+              "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only",
-              "det": {
-                "upd": "2026-12-19T13:30:29Z",
-                "what": "জাগোনিউজ২৪ বাংলাদেশের শীর্ষস্থানীয় অনলাইন নিউজ পোর্টাল। রাজনীতি, অর্থনীতি, খেলাধুলা ও বিনোদনসহ দেশ-বিদেশের সর্বশেষ ব্রেকিং নিউজ ও নির্ভরযোগ্য সংবাদের জন্য সাথেই থাকুন জাগোনিউজ২৪-এর। নেত্রকোনার মোহনগঞ্জ পাইলট সরকারি উচ্চ বিদ্যালয়ের ভর্তি পরীক্ষার খাতা নিরীক্ষায় কয়েকজন পরীক্ষার্থীর নম্বর বাড়িয়ে দেওয়ার অভিযোগ উঠেছে এক শিক্ষকের বিরুদ্ধে। এ ঘটনায় ওই শিক্ষককে আগামী পাঁচ বছরের জন্য পরীক্ষাসংক্রান্ত দায়িত্ব থেকে অব্যাহতি দেওয়া হয়েছে। শুক্রবার (১৮ ডিসেম্বর) সকাল ১০টা থেকে বেলা ১২টা পর্যন্ত বিদ্যালয়টিতে বিভিন্ন শ্রেণির ভর্তি পরীক্ষা অনুষ্ঠিত হয়। অভিযুক্ত ওই শিক্ষকের মীর্জা বায়েজিদ আহমেদ। তিনি ওই বিদ্যালয়ের ইংরেজি বিষয়ের জ্যেষ্ঠ শিক্ষক। বিদ্যালয়ের একাধিক শিক্ষক ও সংশ্লিষ্ট সূত্রে জানা গেছে, এবার ষষ্ঠ শ্রেণিতে ভর্তির জন্য ৭৯৩ জন আবেদন করে। পরীক্ষায় অংশ নেয় ৭৩৪ জন। সপ্তম শ্রেণিতে ১২৯ জনের মধ্যে ১২২ জন, অষ্টম শ্রেণিতে ১৪৭ জনের মধ্যে ১৪০ জন এবং নবম শ্রেণিতে ১৩৭ জনের মধ্যে ১২৯ জন পরীক্ষায় অংশ নেয়। সূত্র জানায়, আগে বিভিন্ন অভিযোগ থাকায় পরীক্ষার শুরুতে মীর্জা বায়েজিদ আহমেদকে পরীক্ষা পরিচালনা ও খাতা মূল্যায়নের দায়িত্ব থেকে বিরত রাখা হয়। তবে পরীক্ষা শেষে বিভিন্ন মহলের তদবিরে তাকে খাতা নিরীক্ষার দায়িত্ব দেওয়া হয়। পরে কয়েকটি খাতায় অতিরিক্ত নম্বর দেওয়ার বিষয়টি ধরা পড়ে। সংশ্লিষ্ট সূত্র আরও জানায়, বিষয়টি উপজেলা নির্বাহী কর্মকর্তা (ইউএনও) ও ভর্তি পরীক্ষা কমিটির সভাপতি আমেনা খাতুনের নজরে এলে তিনি ক্ষোভ প্রকাশ করেন। একপর্যায়ে অভিযুক্ত শিক্ষককে পুলিশের কাছে সোপর্দ করার নির্দেশ দেন। পরে তাকে পাঁচ বছরের জন্য পরীক্ষাসংক্রান্ত দায়িত্ব থেকে অব্যাহতি দেওয়া হয়। এ ঘটনায় অনিয়মের বিষয়টি ধামাচাপা দেওয়ার চেষ্টার অভিযোগও উঠেছে। এ বিষয়ে বক্তব্য জানতে অভিযুক্ত শিক্ষক মীর্জা বায়েজিদ আহমেদের মোবাইলফোনে একাধিকবার কল করা হলেও তিনি সাড়া দেননি। বিদ্যালয়ের ভারপ্রাপ্ত প্রধান শিক্ষক ও ভর্তি কমিটির সদস্যসচিব শেখ মোহাম্মদ আব্দুল ওয়াদুদ এবং উপজেলা মাধ্যমিক শিক্ষা কর্মকর্তা মাহবুবুল কবীরের সঙ্গে যোগাযোগের চেষ্টা করেও বক্তব্য"
-              },
-              "detailSource": "Original publisher RSS/article; no independent fact-check performed",
-              "sourceLanguage": "bn"
+              "translationStatus": "source-language-only"
             },
             {
               "src": "Prothom Alo",
@@ -142511,20 +142753,15 @@
               "en": "",
               "bn": "‘কিং’ সিনেমায় শাহরুখের ১৫০ কোটি, দীপিকা-সুহানা কত নিচ্ছেন?",
               "d_en": "",
-              "d_bn": "শাহরুখ খান অভিনীত বহুল প্রতীক্ষিত সিনেমা ‘কিং’ নিয়ে দর্শকের আগ্রহ ক্রমেই বাড়ছে। ট্রেলার প্রকাশের পর থেকেই ছবিটি ঘিরে শুরু হয়েছে নানা আলোচনা...",
+              "d_bn": "‘কিং’ সিনেমায় শাহরুখের ১৫০ কোটি, দীপিকা-সুহানা কত নিচ্ছেন?",
               "feed": "rss",
               "language": "bn",
+              "sourceLanguage": "bn",
               "publishedAt": "2026-12-19T13:45:01Z",
-              "date": "2026-12-19",
+              "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only",
-              "det": {
-                "upd": "2026-12-19T13:45:01Z",
-                "what": "শাহরুখ খান অভিনীত বহুল প্রতীক্ষিত সিনেমা ‘কিং’ নিয়ে দর্শকের আগ্রহ ক্রমেই বাড়ছে। ট্রেলার প্রকাশের পর থেকেই ছবিটি ঘিরে শুরু হয়েছে নানা আলোচনা..."
-              },
-              "detailSource": "Original publisher RSS/article; no independent fact-check performed",
-              "sourceLanguage": "bn"
+              "translationStatus": "source-language-only"
             },
             {
               "src": "Jago News 24",
@@ -142532,20 +142769,15 @@
               "en": "",
               "bn": "জুতার ভেতরে সাড়ে ৭ কোটি টাকার সোনা, বিমানকর্মীর চার দিনের রিমান্ড",
               "d_en": "",
-              "d_bn": "বিমানের কারিগরি সহায়তার কাজ শেষে নেমে আসছিলেন এক কর্মী। কিন্তু বিমানবন্দরের নিরাপত্তাকর্মীদের তল্লাশিতে তার জুতার ভেতর থেকে বেরিয়ে আসে ৪০টি স্বর্ণের বার। প্রায় সাড়ে ৭ কোটি টাকার বেশি মূল্যের এসব সোনা উদ্ধারের ঘটনায় এবার চার দিনের রিমান্ডে...",
+              "d_bn": "জুতার ভেতরে সাড়ে ৭ কোটি টাকার সোনা, বিমানকর্মীর চার দিনের রিমান্ড",
               "feed": "rss",
               "language": "bn",
+              "sourceLanguage": "bn",
               "publishedAt": "2026-12-19T13:48:17Z",
-              "date": "2026-12-19",
+              "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only",
-              "det": {
-                "upd": "2026-12-19T13:48:17Z",
-                "what": "বিমানের কারিগরি সহায়তার কাজ শেষে নেমে আসছিলেন এক কর্মী। কিন্তু বিমানবন্দরের নিরাপত্তাকর্মীদের তল্লাশিতে তার জুতার ভেতর থেকে বেরিয়ে আসে ৪০টি স্বর্ণের বার। প্রায় সাড়ে ৭ কোটি টাকার বেশি মূল্যের এসব সোনা উদ্ধারের ঘটনায় এবার চার দিনের রিমান্ডে..."
-              },
-              "detailSource": "Original publisher RSS/article; no independent fact-check performed",
-              "sourceLanguage": "bn"
+              "translationStatus": "source-language-only"
             },
             {
               "src": "Jago News 24",
@@ -142553,20 +142785,15 @@
               "en": "",
               "bn": "আগুনে পুড়ে ছাই ২ হাজার সোনালী মুরগি, দিশেহারা খামারি",
               "d_en": "",
-              "d_bn": "জাগোনিউজ২৪ বাংলাদেশের শীর্ষস্থানীয় অনলাইন নিউজ পোর্টাল। রাজনীতি, অর্থনীতি, খেলাধুলা ও বিনোদনসহ দেশ-বিদেশের সর্বশেষ ব্রেকিং নিউজ ও নির্ভরযোগ্য সংবাদের জন্য সাথেই থাকুন জাগোনিউজ২৪-এর। চট্টগ্রামের মিরসরাইয়ে অগ্নিকাণ্ডে একটি পোল্ট্রি খামারের দুই হাজার মুরগি পুড়ে গেছে। এতে খামারটির ঘর ও মুরগির খাদ্যসহ প্রায় ৮ লাখ টাকার ক্ষতি হয়েছে বলে জানিয়েছেন ভুক্তভোগী। শনিবার (১৯ ডিসেম্বর) ভোরে উপজেলার মিরসরাই সদর ইউনিয়নের বিশ্বদরবার এলাকায় সুমন পোল্ট্রি খামারে এ ঘটনা ঘটে। খামারটির মালিক আহম্মেদ সুমন বলেন, শনিবার ভোর ৪টার দিকে নামাজ পড়তে মসজিদে যাওয়ার সময় কয়েকজন মুসল্লি খামার থেকে ধোঁয়া বের হতে দেখেন। খবর পেয়ে দ্রুত খামারে গিয়ে মুরগিগুলো রক্ষার চেষ্টা করেন তিনি। তবে আগুনের তীব্রতা বেশি থাকায় ভেতরে ঢুকতে পারেননি। পরে স্থানীয়রা আগুন নিয়ন্ত্রণে আনলেও ততক্ষণে সব মুরগি পুড়ে যায়। সুমন আরও বলেন, খামারে প্রায় দুই হাজার সোনালি মুরগি ছিল। মুরগি, খাদ্য ও ঘরসহ প্রায় ৮ লাখ টাকার ক্ষতি হয়েছে। কীভাবে আগুনের সূত্রপাত হয়েছে, তা এখনো বুঝতে পারছেন না তিনি। কারও সঙ্গে শত্রুতা নেই বলেও জানান সুমন। মিরসরাই ফায়ার সার্ভিস অ্যান্ড সিভিল ডিফেন্সের স্টেশন কর্মকর্তা ইফতেখার উদ্দিন বলেন, খবর পেয়ে তাদের দুটি ইউনিট ঘটনাস্থলে যাওয়ার চেষ্টা করে। তবে যিনি খবর দিয়েছিলেন, তিনি প্রথমে একটি রাস্তা দিয়ে যেতে বলেন। পরে অন্য রাস্তার কথা জানানো হয়। এর মধ্যে স্থানীয়রা আগুন নিয়ন্ত্রণে আনেন। পাঠকপ্রিয় অনলাইন নিউজ পোর্টাল জাগোনিউজ২৪.কমে লিখতে পারেন আপনিও। লেখার বিষয় ফিচার, ভ্রমণ, লাইফস্টাইল, ক্যারিয়ার, তথ্যপ্রযুক্তি, ধর্ম, কৃষি ও প্রকৃতি। আজই আপনার লেখাটি পাঠিয়ে দিন [email protected] ঠিকানায়।",
+              "d_bn": "আগুনে পুড়ে ছাই ২ হাজার সোনালী মুরগি, দিশেহারা খামারি",
               "feed": "rss",
               "language": "bn",
+              "sourceLanguage": "bn",
               "publishedAt": "2026-12-19T13:48:11Z",
-              "date": "2026-12-19",
+              "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only",
-              "det": {
-                "upd": "2026-12-19T13:48:11Z",
-                "what": "জাগোনিউজ২৪ বাংলাদেশের শীর্ষস্থানীয় অনলাইন নিউজ পোর্টাল। রাজনীতি, অর্থনীতি, খেলাধুলা ও বিনোদনসহ দেশ-বিদেশের সর্বশেষ ব্রেকিং নিউজ ও নির্ভরযোগ্য সংবাদের জন্য সাথেই থাকুন জাগোনিউজ২৪-এর। চট্টগ্রামের মিরসরাইয়ে অগ্নিকাণ্ডে একটি পোল্ট্রি খামারের দুই হাজার মুরগি পুড়ে গেছে। এতে খামারটির ঘর ও মুরগির খাদ্যসহ প্রায় ৮ লাখ টাকার ক্ষতি হয়েছে বলে জানিয়েছেন ভুক্তভোগী। শনিবার (১৯ ডিসেম্বর) ভোরে উপজেলার মিরসরাই সদর ইউনিয়নের বিশ্বদরবার এলাকায় সুমন পোল্ট্রি খামারে এ ঘটনা ঘটে। খামারটির মালিক আহম্মেদ সুমন বলেন, শনিবার ভোর ৪টার দিকে নামাজ পড়তে মসজিদে যাওয়ার সময় কয়েকজন মুসল্লি খামার থেকে ধোঁয়া বের হতে দেখেন। খবর পেয়ে দ্রুত খামারে গিয়ে মুরগিগুলো রক্ষার চেষ্টা করেন তিনি। তবে আগুনের তীব্রতা বেশি থাকায় ভেতরে ঢুকতে পারেননি। পরে স্থানীয়রা আগুন নিয়ন্ত্রণে আনলেও ততক্ষণে সব মুরগি পুড়ে যায়। সুমন আরও বলেন, খামারে প্রায় দুই হাজার সোনালি মুরগি ছিল। মুরগি, খাদ্য ও ঘরসহ প্রায় ৮ লাখ টাকার ক্ষতি হয়েছে। কীভাবে আগুনের সূত্রপাত হয়েছে, তা এখনো বুঝতে পারছেন না তিনি। কারও সঙ্গে শত্রুতা নেই বলেও জানান সুমন। মিরসরাই ফায়ার সার্ভিস অ্যান্ড সিভিল ডিফেন্সের স্টেশন কর্মকর্তা ইফতেখার উদ্দিন বলেন, খবর পেয়ে তাদের দুটি ইউনিট ঘটনাস্থলে যাওয়ার চেষ্টা করে। তবে যিনি খবর দিয়েছিলেন, তিনি প্রথমে একটি রাস্তা দিয়ে যেতে বলেন। পরে অন্য রাস্তার কথা জানানো হয়। এর মধ্যে স্থানীয়রা আগুন নিয়ন্ত্রণে আনেন। পাঠকপ্রিয় অনলাইন নিউজ পোর্টাল জাগোনিউজ২৪.কমে লিখতে পারেন আপনিও। লেখার বিষয় ফিচার, ভ্রমণ, লাইফস্টাইল, ক্যারিয়ার, তথ্যপ্রযুক্তি, ধর্ম, কৃষি ও প্রকৃতি। আজই আপনার লেখাটি পাঠিয়ে দিন [email protected] ঠিকানায়।"
-              },
-              "detailSource": "Original publisher RSS/article; no independent fact-check performed",
-              "sourceLanguage": "bn"
+              "translationStatus": "source-language-only"
             },
             {
               "src": "Prothom Alo",
@@ -142611,12 +142838,12 @@
               "en": "",
               "bn": "সাংবিধানিক প্রতিষ্ঠানের মর্যাদা ফিরিয়ে আনতে কাজ করছে সরকার",
               "d_en": "",
-              "d_bn": "রাষ্ট্রের সব সাংবিধানিক প্রতিষ্ঠানের মর্যাদা ফিরিয়ে আনতে সরকার কাজ করছে বলে জানিয়েছেন প্রধানমন্ত্রী তারেক রহমান। তিনি বলেছেন, রাষ্ট্রের তিন বিভাগের মধ্যে সহাবস্থান...",
+              "d_bn": "সাংবিধানিক প্রতিষ্ঠানের মর্যাদা ফিরিয়ে আনতে কাজ করছে সরকার",
               "feed": "rss",
               "language": "bn",
               "sourceLanguage": "bn",
               "publishedAt": "2026-12-19T14:02:30Z",
-              "date": "2026-12-19",
+              "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
               "translationStatus": "source-language-only"
@@ -142643,12 +142870,12 @@
               "en": "",
               "bn": "এবার শাহজালাল মাজারের দানবাক্সে কোটি টাকা, মিলল সোনা-রুপাও",
               "d_en": "",
-              "d_bn": "নগদ অর্থের পাশাপাশি ২ ভরি ১০ আনা স্বর্ণ এবং ২ ভরি ২ রতি ৪ পয়েন্ট রুপা পাওয়া গেছে...",
+              "d_bn": "এবার শাহজালাল মাজারের দানবাক্সে কোটি টাকা, মিলল সোনা-রুপাও",
               "feed": "rss",
               "language": "bn",
               "sourceLanguage": "bn",
               "publishedAt": "2026-12-19T13:50:16Z",
-              "date": "2026-12-19",
+              "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
               "translationStatus": "source-language-only"
@@ -142943,7 +143170,7 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "title-translated",
+              "translationStatus": "source-language-only",
               "translationAttemptedAt": "2026-12-20",
               "translationEngine": "public-google-translate-endpoint"
             },
@@ -142961,14 +143188,14 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "title-translated",
+              "translationStatus": "source-language-only",
               "translationAttemptedAt": "2026-12-20",
               "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Jago News 24",
               "url": "https://www.jagonews24.com/education/news/1191875",
-              "en": "",
+              "en": "The results of the medical-dental admission test will be released on Sunday",
               "bn": "মেডিকেল-ডেন্টাল ভর্তি পরীক্ষার ফল প্রকাশ রোববার",
               "d_en": "",
               "d_bn": "দেশের সরকারি-বেসরকারি মেডিকেল ও ডেন্টাল কলেজের ২০২৬-২৭ শিক্ষাবর্ষের ভর্তি পরীক্ষার ফল প্রকাশের প্রস্তুতি প্রায় শেষ। সবকিছু ঠিক থাকলে রোববার",
@@ -142979,12 +143206,14 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only"
+              "translationStatus": "title-translated",
+              "translationAttemptedAt": "2026-12-20",
+              "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Prothom Alo",
               "url": "https://www.prothomalo.com/bangladesh/vh2m3jj3ea",
-              "en": "",
+              "en": "Justice is the promise of the state: Prime Minister",
               "bn": "ন্যায়বিচার প্রতিষ্ঠাই রাষ্ট্রের অঙ্গীকার: প্রধানমন্ত্রী",
               "d_en": "",
               "d_bn": "ন্যায়বিচার প্রতিষ্ঠাই রাষ্ট্রের অঙ্গীকার: প্রধানমন্ত্রী",
@@ -142995,7 +143224,9 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only"
+              "translationStatus": "title-translated",
+              "translationAttemptedAt": "2026-12-20",
+              "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Prothom Alo",
@@ -144274,6 +144505,44 @@
               "language": "bn",
               "sourceLanguage": "bn",
               "publishedAt": "2026-12-19T14:04:58Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/country/news/1191884",
+              "en": "Locals along with BGB are guarding the mountain border throughout the night",
+              "bn": "রাতভর পাহাড়ি সীমান্ত পাহারায় বিজিবির সঙ্গে স্থানীয়রাও",
+              "d_en": "",
+              "d_bn": "জাগোনিউজ২৪ বাংলাদেশের শীর্ষস্থানীয় অনলাইন নিউজ পোর্টাল। রাজনীতি, অর্থনীতি, খেলাধুলা ও বিনোদনসহ দেশ-বিদেশের সর্বশেষ ব্রেকিং নিউজ ও নির্ভরযোগ্য সংবাদের জন্য সাথেই থাকুন জাগোনিউজ২৪-এর। সীমান্তে অবৈধ অনুপ্রবেশ, পুশ-ইন, মাদক ও পণ্য চোরাচালানসহ নানা অপতৎপরতা ঠেকাতে রাতের বেলায় নজরদারি জোরদার করেছে বর্ডার গার্ড বাংলাদেশ (বিজিবি)। খাগড়াছড়ির রামগড় ব্যাটালিয়ন (৪৩ বিজিবি) আধুনিক ড্রোন, সিসিটিভি ক্যামেরা ও প্রশিক্ষিত ডগ স্কোয়াডের মাধ্যমে এ নজরদারি চালাচ্ছে। এতে যুক্ত করা হয়েছে সীমান্তবর্তী এলাকার স্থানীয় বাসিন্দাদেরও। বিজিবি সূত্রে জানা গেছে, সীমান্তের নিরাপত্তা নিশ্চিত করতে নিয়মিত টহলের পাশাপাশি বিশেষ নজরদারি কার্যক্রম পরিচালনা করা হচ্ছে। দুর্গম পাহাড়ি এলাকায় আকাশপথে পর্যবেক্ষণের জন্য ব্যবহার করা হচ্ছে ড্রোন। গুরুত্বপূর্ণ স্থানে সিসিটিভি ক্যামেরার মাধ্যমে নজরদারি রাখা হচ্ছে। পাশাপাশি সন্দেহজনক যানবাহন ও মালামাল তল্লাশিতে কাজে লাগানো হচ্ছে প্রশিক্ষিত ডগ স্কোয়াড। এই কার্যক্রমে বিশেষ গুরুত্ব দেওয়া হচ্ছে স্থানীয় জনগণের অংশগ্রহণে। সীমান্তবর্তী এলাকার বাসিন্দাদের সঙ্গে নিয়ে রাতের আঁধারে পাহাড়ি এলাকায় টহল ও পাহারার ব্যবস্থা করা হয়েছে। অপরিচিত ব্যক্তির চলাচল, সন্দেহজনক যানবাহন কিংবা সীমান্ত এলাকায় অস্বাভাবিক কোনো তৎপরতা চোখে পড়লে দ্রুত বিজিবিকে তথ্য দেওয়ার জন্য স্থানীয়দের উদ্বুদ্ধ করা হচ্ছে। স্থানীয়রা জানান, সীমান্তবর্তী এলাকায় বসবাস করায় নানা ধরনের ঝুঁকি ও অপরিচিত মানুষের চলাচল সম্পর্কে তাঁদের সচেতন থাকতে হয়। বিজিবির সদস্যদের সঙ্গে স্থানীয়দের সম্পৃক্ত করে রাতের পাহারার উদ্যোগ নেওয়ায় সীমান্তের নিরাপত্তা নিয়ে তাদের মধ্যে সচেতনতা বাড়ছে। একই সঙ্গে কোনো সন্দেহজনক ঘটনা দেখলে বিজিবিকে জানানোর বিষয়ে তারা সহযোগিতা করছেন। স্থানীয় বাসিন্দা আমিনুল ইসলাম ও জহির উদ্দিন বলেন, সীমান্তের কাছাকাছি বসবাস করি আমরা। তাই এলাকার কোথায় কারা চলাচল করছে, সে বিষয়ে আমাদের কিছুটা ধারণা থাকে। বিজিবি আমাদের সঙ্গে নিয়ে রাতের বেলায় পাহারা দেওয়ায় আমরা সহযোগিতা করতে পারছি। সীমান্ত এলাকায় কোনো অপরিচিত বা সন্দেহজনক লোকজনের চলাচল দেখলে বিজিবিকে জানানোর চেষ্টা করি। আমরা চাই, সীমান্ত এলাকায় যেন কোনো ধরনের অবৈধ কর্মকাণ্ড না ঘটে এবং সবাই নিরাপদে বসবাস করতে পারি। রামগড় ৪৩ বিজিবির এই কার্যক্রমে নেতৃত্ব দিচ্ছেন জোন কমান্ডার লেফটেন্যান্ট কর্নেল মো. আহসান উল ইসলাম। তিনি বলেন, সীমান্তের নিরাপত্তা নিশ্চিত করা আমাদের অন্যতম প্রধান দায়িত্ব। অবৈধ অনুপ্রবেশ, পুশ-ইন, মাদক ও অন্যান্য পণ্য চোরাচালানসহ সীমান্তকেন্দ্রিক যেকোনো অপতৎপরতা প্রতিরোধে আমরা সর্বোচ্চ সতর্ক রয়েছি। এ জন্য নিয়মিত টহলের পাশাপাশি আধুনিক প্রযুক্তি ব্যবহার করছি। ড্রোন, সিসিটিভি ও প্রশিক্ষিত ডগ স্কোয়াডের মাধ্যমে নজরদারি ও তল্লাশি কার্যক্রম পরিচালনা করা হচ্ছে। একই সঙ্গে স্থানীয় জনগণকে সম্পৃক্ত করে রাতের বেলায়ও সীমান্তে নজরদারি জোরদার করা হয়েছে। সীমান্ত এলাকায় কোনো সন্দেহজনক ব্যক্তি বা কর্মকাণ্ড চোখে পড়লে দ্রুত বিজিবিকে জানানোর জন্য আমরা স্থানীয়দের প্রতি আহ্বান জানাচ্ছি। বিজিবি ও জনগণের সম্মিলিত প্রচেষ্টায় সীমান্তকে নিরাপদ রাখতে আমরা বদ্ধপরিকর। সীমান্ত সুরক্ষায় প্রযুক্তির ব্যবহার ও স্থানীয় জনগণের অংশগ্রহণকে গুরুত্ব দিয়ে রামগড় ৪৩ বিজিবির এ উদ্যোগ অব্যাহত রয়েছে। সংশ্লিষ্টদের মতে, সীমান্তবর্তী এলাকার মানুষের সচেতনতা, তথ্য আদান-প্রদান এবং বিজিবির নিয়মিত নজরদারি অবৈধ অনুপ্রবেশ ও চোরাচালান প্রতিরোধে সহায়ক হতে পারে। পাঠকপ্রিয় অনলাইন নিউজ পোর্টাল জাগোনিউজ২৪.কমে লিখতে পারেন আপনিও। লেখার বিষয় ফিচার, ভ্রমণ, লাইফস্টাইল, ক্যারিয়ার, তথ্যপ্রযুক্তি, ধর্ম, কৃষি ও প্রকৃতি। আজই আপনার লেখাটি পাঠিয়ে দিন [email protected] ঠিকানায়।",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-19T23:15:17Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "source-language-only",
+              "translationAttemptedAt": "2026-12-20",
+              "det": {
+                "upd": "2026-12-19T23:15:17Z",
+                "what": "জাগোনিউজ২৪ বাংলাদেশের শীর্ষস্থানীয় অনলাইন নিউজ পোর্টাল। রাজনীতি, অর্থনীতি, খেলাধুলা ও বিনোদনসহ দেশ-বিদেশের সর্বশেষ ব্রেকিং নিউজ ও নির্ভরযোগ্য সংবাদের জন্য সাথেই থাকুন জাগোনিউজ২৪-এর। সীমান্তে অবৈধ অনুপ্রবেশ, পুশ-ইন, মাদক ও পণ্য চোরাচালানসহ নানা অপতৎপরতা ঠেকাতে রাতের বেলায় নজরদারি জোরদার করেছে বর্ডার গার্ড বাংলাদেশ (বিজিবি)। খাগড়াছড়ির রামগড় ব্যাটালিয়ন (৪৩ বিজিবি) আধুনিক ড্রোন, সিসিটিভি ক্যামেরা ও প্রশিক্ষিত ডগ স্কোয়াডের মাধ্যমে এ নজরদারি চালাচ্ছে। এতে যুক্ত করা হয়েছে সীমান্তবর্তী এলাকার স্থানীয় বাসিন্দাদেরও। বিজিবি সূত্রে জানা গেছে, সীমান্তের নিরাপত্তা নিশ্চিত করতে নিয়মিত টহলের পাশাপাশি বিশেষ নজরদারি কার্যক্রম পরিচালনা করা হচ্ছে। দুর্গম পাহাড়ি এলাকায় আকাশপথে পর্যবেক্ষণের জন্য ব্যবহার করা হচ্ছে ড্রোন। গুরুত্বপূর্ণ স্থানে সিসিটিভি ক্যামেরার মাধ্যমে নজরদারি রাখা হচ্ছে। পাশাপাশি সন্দেহজনক যানবাহন ও মালামাল তল্লাশিতে কাজে লাগানো হচ্ছে প্রশিক্ষিত ডগ স্কোয়াড। এই কার্যক্রমে বিশেষ গুরুত্ব দেওয়া হচ্ছে স্থানীয় জনগণের অংশগ্রহণে। সীমান্তবর্তী এলাকার বাসিন্দাদের সঙ্গে নিয়ে রাতের আঁধারে পাহাড়ি এলাকায় টহল ও পাহারার ব্যবস্থা করা হয়েছে। অপরিচিত ব্যক্তির চলাচল, সন্দেহজনক যানবাহন কিংবা সীমান্ত এলাকায় অস্বাভাবিক কোনো তৎপরতা চোখে পড়লে দ্রুত বিজিবিকে তথ্য দেওয়ার জন্য স্থানীয়দের উদ্বুদ্ধ করা হচ্ছে। স্থানীয়রা জানান, সীমান্তবর্তী এলাকায় বসবাস করায় নানা ধরনের ঝুঁকি ও অপরিচিত মানুষের চলাচল সম্পর্কে তাঁদের সচেতন থাকতে হয়। বিজিবির সদস্যদের সঙ্গে স্থানীয়দের সম্পৃক্ত করে রাতের পাহারার উদ্যোগ নেওয়ায় সীমান্তের নিরাপত্তা নিয়ে তাদের মধ্যে সচেতনতা বাড়ছে। একই সঙ্গে কোনো সন্দেহজনক ঘটনা দেখলে বিজিবিকে জানানোর বিষয়ে তারা সহযোগিতা করছেন। স্থানীয় বাসিন্দা আমিনুল ইসলাম ও জহির উদ্দিন বলেন, সীমান্তের কাছাকাছি বসবাস করি আমরা। তাই এলাকার কোথায় কারা চলাচল করছে, সে বিষয়ে আমাদের কিছুটা ধারণা থাকে। বিজিবি আমাদের সঙ্গে নিয়ে রাতের বেলায় পাহারা দেওয়ায় আমরা সহযোগিতা করতে পারছি। সীমান্ত এলাকায় কোনো অপরিচিত বা সন্দেহজনক লোকজনের"
+              },
+              "detailSource": "Original publisher RSS/article; no independent fact-check performed"
+            },
+            {
+              "src": "Jago News 24",
+              "url": "https://www.jagonews24.com/education/news/1191827",
+              "en": "",
+              "bn": "সেন্ট্রাল উইমেন কলেজ কেন্দ্রে নকল, ১৮ এলএলবি পরীক্ষার্থী বহিষ্কার",
+              "d_en": "",
+              "d_bn": "সেন্ট্রাল উইমেন কলেজ কেন্দ্রে নকল, ১৮ এলএলবি পরীক্ষার্থী বহিষ্কার",
+              "feed": "rss",
+              "language": "bn",
+              "sourceLanguage": "bn",
+              "publishedAt": "2026-12-19T13:40:16Z",
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
@@ -147057,20 +147326,15 @@
               "en": "",
               "bn": "ফিক্সিংয়ে তোলপাড় ফুটবল, সাংবাদিকদের সহযোগিতা চাইলো বাফুফে",
               "d_en": "",
-              "d_bn": "পাতানো খেলা ও স্পট ফিক্সিংয়ের অভিযোগে দেশের ফুটবলে তোলপাড় সৃষ্টি হয়েছে। শুরুতে একটি ম্যাচ নিয়ে তদন্ত শুরু করলেও এখন আরও ১১টি ম্যাচকে সন্দেহের তালিকায় রেখেছে বাংলাদেশ ফুটবল ফেডারেশন...",
+              "d_bn": "ফিক্সিংয়ে তোলপাড় ফুটবল, সাংবাদিকদের সহযোগিতা চাইলো বাফুফে",
               "feed": "rss",
               "language": "bn",
+              "sourceLanguage": "bn",
               "publishedAt": "2026-12-19T13:35:10Z",
-              "date": "2026-12-19",
+              "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only",
-              "det": {
-                "upd": "2026-12-19T13:35:10Z",
-                "what": "পাতানো খেলা ও স্পট ফিক্সিংয়ের অভিযোগে দেশের ফুটবলে তোলপাড় সৃষ্টি হয়েছে। শুরুতে একটি ম্যাচ নিয়ে তদন্ত শুরু করলেও এখন আরও ১১টি ম্যাচকে সন্দেহের তালিকায় রেখেছে বাংলাদেশ ফুটবল ফেডারেশন..."
-              },
-              "detailSource": "Original publisher RSS/article; no independent fact-check performed",
-              "sourceLanguage": "bn"
+              "translationStatus": "source-language-only"
             },
             {
               "src": "Prothom Alo",
@@ -158232,6 +158496,28 @@
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
               "translationStatus": "source-language-only"
+            },
+            {
+              "src": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+              "en": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+              "bn": "তার অত্যাশ্চর্য পরীক্ষার ফলাফল এআই প্রতারণার সন্দেহের জন্ম দেয় - তারপরে তাকে মৃত পাওয়া যায়",
+              "d_en": "Lee Jin-woo styled himself as a revision expert and even released a self-help book of study tips Lee Jin-woo sold himself as a man who'd unlocked the code to genius. In 2023, he aced South Korea's gruelling university entrance exam, securing himself a spot at the prestigious Korea University. Two years later he did it again, answering correctly on all but one question. Then, this July, he became one of vanishingly few to ever achieve a perfect score on LEET, the country's notoriously difficult five-hour law school admission test. But a few weeks ago, aged 32, he was found dead. Lee's death has cast a spotlight on the huge role exams in South Korea play in determining young people's futures and the cost of success. The self-styled exam guru and dentistry student had become embroiled in a growing scandal over the use of artificial intelligence (AI) to cheat in exams. He denied ever cheating. Police, who are investigating the claims, say his death appeared to be suicide. Lee originally won a spot at Korea University, but switched to another top school pictured here - Seoul National University - to study dentistry With his sharp eyes and neat black hair, Lee claimed to have cracked the formula for academic success, taking repeated tests to prove it. In his self-help book, Brain Accel, he argued anyone could ace national exams using a few simple tricks. When he first took the university entrance test in 2012, his grades ranged from six to eight, on a scale where one is the highest and nine is the lowest. A decade later, he was getting ones and twos. Inspired by Lee, 21-year-old Hee-chan came to the Brain Accel launch event in the backroom of a Seoul bookshop, eager to turn around his own disappointing exam results. Among the 50 others there was a 40-something swimming instructor who'd almost given up on his dream of going to law school until he saw Lee's trajectory.",
+              "d_bn": "লি জিন-উ নিজেকে একজন রিভিশন বিশেষজ্ঞ হিসেবে স্টাইল করেছেন এবং এমনকি লি জিন-উ-এর অধ্যয়নের টিপসের একটি স্ব-সহায়ক বই প্রকাশ করেছেন, যিনি নিজেকে একজন মানুষ হিসেবে বিক্রি করেছেন যিনি প্রতিভাকে কোডটি আনলক করেছিলেন। 2023 সালে, তিনি দক্ষিণ কোরিয়ার কঠিন বিশ্ববিদ্যালয়ের প্রবেশিকা পরীক্ষায় উত্তীর্ণ হন, নিজেকে মর্যাদাপূর্ণ কোরিয়া বিশ্ববিদ্যালয়ে একটি স্থান নিশ্চিত করেন। দুই বছর পরে তিনি আবার এটি করেছিলেন, একটি প্রশ্ন ছাড়া সকলের সঠিক উত্তর দিয়েছিলেন। তারপর, এই জুলাইয়ে, তিনি LEET-তে নিখুঁত স্কোর অর্জনের জন্য অদৃশ্য হয়ে যাওয়া কয়েকজনের একজন হয়ে ওঠেন, যা দেশের কুখ্যাতভাবে কঠিন পাঁচ ঘণ্টার আইন স্কুল ভর্তি পরীক্ষা। কিন্তু কয়েক সপ্তাহ আগে 32 বছর বয়সে তাকে মৃত অবস্থায় পাওয়া যায়। তরুণদের ভবিষ্যত এবং সাফল্যের মূল্য নির্ধারণে দক্ষিণ কোরিয়ার পরীক্ষাগুলি যে বিশাল ভূমিকা পালন করে তার উপর লির মৃত্যু একটি স্পটলাইট তৈরি করেছে। পরীক্ষায় প্রতারণা করার জন্য কৃত্রিম বুদ্ধিমত্তার (AI) ব্যবহার নিয়ে ক্রমবর্ধমান কেলেঙ্কারিতে জড়িয়ে পড়েছিলেন স্ব-শৈলীর পরীক্ষার গুরু এবং ডেন্টিস্ট্রি ছাত্র। তিনি কখনো প্রতারণার কথা অস্বীকার করেছেন। পুলিশ, যারা দাবিগুলি তদন্ত করছে, বলছে তার মৃত্যু আত্মহত্যা বলে মনে হচ্ছে। লি মূলত কোরিয়া ইউনিভার্সিটিতে একটি স্পট জিতেছিলেন, কিন্তু এখানে চিত্রিত অন্য একটি শীর্ষ বিদ্যালয়ে স্যুইচ করেছিলেন - সিউল ন্যাশনাল ইউনিভার্সিটি - দন্তচিকিৎসা অধ্যয়ন করতে তার তীক্ষ্ণ চোখ এবং ঝরঝরে কালো চুলের সাথে, লি দাবি করেছিলেন যে একাডেমিক সাফল্যের সূত্রটি ভেঙে গেছে, এটি প্রমাণ করার জন্য বারবার পরীক্ষা নেওয়া হয়েছে৷ তার স্ব-সহায়ক বই, ব্রেইন অ্যাকসেল, তিনি যুক্তি দিয়েছিলেন যে কেউ কয়েকটি সহজ কৌশল ব্যবহার করে জাতীয় পরীক্ষায় উত্তীর্ণ হতে পারে। 2012 সালে যখন তিনি প্রথম বিশ্ববিদ্যালয়ের প্রবেশিকা পরীক্ষা দেন, তখন তার গ্রেড ছিল ছয় থেকে আট পর্যন্ত, এমন স্কেলে যেখানে একটি সর্বোচ্চ এবং নয়টি সর্বনিম্ন। এক দশক পরে, তিনি এক এবং দুই পেয়েছিলেন। লি দ্বারা অনুপ্রাণিত হয়ে, 21-বছর-বয়সী হি-চ্যান সিউলের একটি বইয়ের দোকানের ব্যাকরুমে ব্রেন অ্যাকসেল লঞ্চ ইভেন্টে এসেছিলেন, নিজের হতাশাজনক পরীক্ষার ফলাফলগুলি ঘুরে দাঁড়াতে আগ্রহী৷ অন্য 50 জনের মধ্যে একজন 40-কিছু সাঁতারের প্রশিক্ষক ছিলেন যিনি লি-এর পথচলা না দেখা পর্যন্ত আইন স্কুলে যাওয়ার স্বপ্ন প্রায় ছেড়েই দিয়েছিলেন।",
+              "feed": "rss",
+              "language": "en",
+              "sourceLanguage": "en",
+              "publishedAt": "2026-12-19T23:05:29Z",
+              "date": "2026-12-20",
+              "verified": false,
+              "sourceVerification": "publisher-feed-lead",
+              "translationStatus": "translated",
+              "translationAttemptedAt": "2026-12-20",
+              "det": {
+                "upd": "2026-12-19T23:05:29Z",
+                "what": "Lee Jin-woo styled himself as a revision expert and even released a self-help book of study tips Lee Jin-woo sold himself as a man who'd unlocked the code to genius. In 2023, he aced South Korea's gruelling university entrance exam, securing himself a spot at the prestigious Korea University. Two years later he did it again, answering correctly on all but one question. Then, this July, he became one of vanishingly few to ever achieve a perfect score on LEET, the country's notoriously difficult five-hour law school admission test. But a few weeks ago, aged 32, he was found dead. Lee's death has cast a spotlight on the huge role exams in South Korea play in determining young people's futures and the cost of success. The self-styled exam guru and dentistry student had become embroiled in a growing scandal over the use of artificial intelligence (AI) to cheat in exams. He denied ever cheating. Police, who are investigating the claims, say his death appeared to be suicide. Lee originally won a spot at Korea University, but switched to another top school pictured here - Seoul National University - to study dentistry With his sharp eyes and neat black hair, Lee claimed to have cracked the formula for academic success, taking repeated tests to prove it. In his self-help book, Brain Accel, he argued anyone could ace national exams using a few simple tricks. When he first took the university entrance test in 2012, his grades ranged from six to eight, on a scale where one is the highest and nine is the lowest. A decade later, he was getting ones and twos. Inspired by Lee, 21-year-old Hee-chan came to the Brain Accel launch event in the backroom of a Seoul bookshop, eager to turn around his own disappointing exam results. Among the 50 others there was a 40-something swimming instru"
+              },
+              "detailSource": "Original publisher RSS/article; no independent fact-check performed"
             }
           ]
         },
@@ -172313,7 +172599,7 @@
   "digest": [
     {
       "date": "2026-12-20",
-      "updatedAt": "2026-12-19T21:42:30Z",
+      "updatedAt": "2026-12-20T00:02:29Z",
       "topics": [
         {
           "cat": "bd",
@@ -172372,7 +172658,7 @@
           "title_en": "Chayanot's solidarity-gathering in songs",
           "title_bn": "গানে গানে ছায়ানটের সংহতি-সমাবেশ",
           "sourceLanguage": "bn",
-          "translationStatus": "title-translated",
+          "translationStatus": "source-language-only",
           "sum_bn": "গানে গানে ছায়ানটের সংহতি-সমাবেশ",
           "src": "Prothom Alo",
           "url": "https://www.prothomalo.com/bangladesh/capital/xcgahqdeng",
@@ -172385,7 +172671,7 @@
           "title_en": "Modern Park, Futsal Court, etc. will be under Farmgate Metrorail Station",
           "title_bn": "ফার্মগেট মেট্রোরেল স্টেশনের নিচে হবে আধুনিক পার্ক, ফুটসাল কোর্ট, আরও যা যা থাকছে",
           "sourceLanguage": "bn",
-          "translationStatus": "title-translated",
+          "translationStatus": "source-language-only",
           "sum_bn": "ফার্মগেট মেট্রোরেল স্টেশনের নিচে হবে আধুনিক পার্ক, ফুটসাল কোর্ট, আরও যা যা থাকছে",
           "src": "Prothom Alo",
           "url": "https://www.prothomalo.com/business/economics/chb6oueitb",
@@ -172395,10 +172681,10 @@
         },
         {
           "cat": "bd",
-          "title_en": "",
+          "title_en": "The results of the medical-dental admission test will be released on Sunday",
           "title_bn": "মেডিকেল-ডেন্টাল ভর্তি পরীক্ষার ফল প্রকাশ রোববার",
           "sourceLanguage": "bn",
-          "translationStatus": "source-language-only",
+          "translationStatus": "title-translated",
           "sum_bn": "দেশের সরকারি-বেসরকারি মেডিকেল ও ডেন্টাল কলেজের ২০২৬-২৭ শিক্ষাবর্ষের ভর্তি পরীক্ষার ফল প্রকাশের প্রস্তুতি প্রায় শেষ। সবকিছু ঠিক থাকলে রোববার",
           "src": "Jago News 24",
           "url": "https://www.jagonews24.com/education/news/1191875",
@@ -172408,10 +172694,10 @@
         },
         {
           "cat": "bd",
-          "title_en": "",
+          "title_en": "Justice is the promise of the state: Prime Minister",
           "title_bn": "ন্যায়বিচার প্রতিষ্ঠাই রাষ্ট্রের অঙ্গীকার: প্রধানমন্ত্রী",
           "sourceLanguage": "bn",
-          "translationStatus": "source-language-only",
+          "translationStatus": "title-translated",
           "sum_bn": "ন্যায়বিচার প্রতিষ্ঠাই রাষ্ট্রের অঙ্গীকার: প্রধানমন্ত্রী",
           "src": "Prothom Alo",
           "url": "https://www.prothomalo.com/bangladesh/vh2m3jj3ea",
@@ -174159,6 +174445,175 @@
           "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
           "date": "2026-12-20",
           "publishedAt": "2026-12-19T19:07:20Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "Locals along with BGB are guarding the mountain border throughout the night",
+          "title_bn": "রাতভর পাহাড়ি সীমান্ত পাহারায় বিজিবির সঙ্গে স্থানীয়রাও",
+          "sourceLanguage": "bn",
+          "translationStatus": "source-language-only",
+          "sum_bn": "জাগোনিউজ২৪ বাংলাদেশের শীর্ষস্থানীয় অনলাইন নিউজ পোর্টাল। রাজনীতি, অর্থনীতি, খেলাধুলা ও বিনোদনসহ দেশ-বিদেশের সর্বশেষ ব্রেকিং নিউজ ও নির্ভরযোগ্য সংবাদের জন্য সাথেই থাকুন জাগোনিউজ২৪-এর। সীমান্তে অবৈধ অনুপ্রবেশ, পুশ-ইন, মাদক ও পণ্য চোরাচালানসহ নানা অপতৎপরতা ঠেকাতে রাতের বেলায় নজরদারি জোরদার করেছে বর্ডার গার্ড বাংলাদেশ (বিজিবি)। খাগড়াছড়ির রামগড় ব্যাটালিয়ন (৪৩ বিজিবি) আধুনিক ড্রোন, সিসিটিভি ক্যামেরা ও প্রশিক্ষিত ডগ স্কোয়াডের মাধ্যমে এ নজরদারি চালাচ্ছে। এতে যুক্ত করা হয়েছে সীমান্তবর্তী এলাকার স্থানীয় বাসিন্দাদেরও। বিজিবি সূত্রে জানা গেছে, সীমান্তের নিরাপত্তা নিশ্চিত করতে নিয়মিত টহলের পাশাপাশি বিশেষ নজরদারি কার্যক্রম পরিচালনা করা হচ্ছে। দুর্গম পাহাড়ি এলাকায় আকাশপথে পর্যবেক্ষণের জন্য ব্যবহার করা হচ্ছে ড্রোন। গুরুত্বপূর্ণ স্থানে সিসিটিভি ক্যামেরার মাধ্যমে নজরদারি রাখা হচ্ছে। পাশাপাশি সন্দেহজনক যানবাহন ও মালামাল তল্লাশিতে কাজে লাগানো হচ্ছে প্রশিক্ষিত ডগ স্কোয়াড। এই কার্যক্রমে বিশেষ গুরুত্ব দেওয়া হচ্ছে স্থানীয় জনগণের অংশগ্রহণে। সীমান্তবর্তী এলাকার বাসিন্দাদের সঙ্গে নিয়ে রাতের আঁধারে পাহাড়ি এলাকায় টহল ও পাহারার ব্যবস্থা করা হয়েছে। অপরিচিত ব্যক্তির চলাচল, সন্দেহজনক যানবাহন কিংবা সীমান্ত এলাকায় অস্বাভাবিক কোনো তৎপরতা চোখে পড়লে দ্রুত বিজিবিকে তথ্য দেওয়ার জন্য স্থানীয়দের উদ্বুদ্ধ করা হচ্ছে। স্থানীয়রা জানান, সীমান্তবর্তী এলাকায় বসবাস করায় নানা ধরনের ঝুঁকি ও অপরিচিত মানুষের চলাচল সম্পর্কে তাঁদের সচেতন থাকতে হয়। বিজিবির সদস্যদের সঙ্গে স্থানীয়দের সম্পৃক্ত করে রাতের পাহারার উদ্যোগ নেওয়ায় সীমান্তের নিরাপত্তা নিয়ে তাদের মধ্যে সচেতনতা বাড়ছে। একই সঙ্গে কোনো সন্দেহজনক ঘটনা দেখলে বিজিবিকে জানানোর বিষয়ে তারা সহযোগিতা করছেন। স্থানীয় বাসিন্দা আমিনুল ইসলাম ও জহির উদ্দিন বলেন, সীমান্তের কাছাকাছি বসবাস করি আমরা। তাই এলাকার কোথায় কারা চলাচল করছে, সে বিষয়ে আমাদের কিছুটা ধারণা থাকে। বিজিবি আমাদের সঙ্গে নিয়ে রাতের বেলায় পাহারা দেওয়ায় আমরা সহযোগিতা করতে পারছি। সীমান্ত এলাকায় কোনো অপরিচিত বা সন্দেহজনক লোকজনের চলাচল দেখলে বিজিবিকে জানানোর চেষ্টা করি। আমরা চাই, সীমান্ত এলাকায় যেন কোনো ধরনের অবৈধ কর্মকাণ্ড না ঘটে এবং সবাই নিরাপদে বসবাস করতে পারি। রামগড় ৪৩ বিজিবির এই কার্যক্রমে নেতৃত্ব দিচ্ছেন জোন কমান্ডার লেফটেন্যান্ট কর্নেল মো. আহসান উল ইসলাম। তিনি বলেন, সীমান্তের নিরাপত্তা নিশ্চিত করা আমাদের অন্যতম প্রধান দায়িত্ব। অবৈধ অনুপ্রবেশ, পুশ-ইন, মাদক ও অন্যান্য পণ্য চোরাচালানসহ সীমান্তকেন্দ্রিক যেকোনো অপতৎপরতা প্রতিরোধে আমরা সর্বোচ্চ সতর্ক রয়েছি। এ জন্য নিয়মিত টহলের পাশাপাশি আধুনিক প্রযুক্তি ব্যবহার করছি। ড্রোন, সিসিটিভি ও প্রশিক্ষিত ডগ স্কোয়াডের মাধ্যমে নজরদারি ও তল্লাশি কার্যক্রম পরিচালনা করা হচ্ছে। একই সঙ্গে স্থানীয় জনগণকে সম্পৃক্ত করে রাতের বেলায়ও সীমান্তে নজরদারি জোরদার করা হয়েছে। সীমান্ত এলাকায় কোনো সন্দেহজনক ব্যক্তি বা কর্মকাণ্ড চোখে পড়লে দ্রুত বিজিবিকে জানানোর জন্য আমরা স্থানীয়দের প্রতি আহ্বান জানাচ্ছি। বিজিবি ও জনগণের সম্মিলিত প্রচেষ্টায় সীমান্তকে নিরাপদ রাখতে আমরা বদ্ধপরিকর। সীমান্ত সুরক্ষায় প্রযুক্তির ব্যবহার ও স্থানীয় জনগণের অংশগ্রহণকে গুরুত্ব দিয়ে রামগড় ৪৩ বিজিবির এ উদ্যোগ অব্যাহত রয়েছে। সংশ্লিষ্টদের মতে, সীমান্তবর্তী এলাকার মানুষের সচেতনতা, তথ্য আদান-প্রদান এবং বিজিবির নিয়মিত নজরদারি অবৈধ অনুপ্রবেশ ও চোরাচালান প্রতিরোধে সহায়ক হতে পারে। পাঠকপ্রিয় অনলাইন নিউজ পোর্টাল জাগোনিউজ২৪.কমে লিখতে পারেন আপনিও। লেখার বিষয় ফিচার, ভ্রমণ, লাইফস্টাইল, ক্যারিয়ার, তথ্যপ্রযুক্তি, ধর্ম, কৃষি ও প্রকৃতি। আজই আপনার লেখাটি পাঠিয়ে দিন [email protected] ঠিকানায়।",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1191884",
+          "date": "2026-12-20",
+          "publishedAt": "2026-12-19T23:15:17Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "",
+          "title_bn": "সাংবিধানিক প্রতিষ্ঠানের মর্যাদা ফিরিয়ে আনতে কাজ করছে সরকার",
+          "sourceLanguage": "bn",
+          "translationStatus": "source-language-only",
+          "sum_bn": "সাংবিধানিক প্রতিষ্ঠানের মর্যাদা ফিরিয়ে আনতে কাজ করছে সরকার",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1191832",
+          "date": "2026-12-20",
+          "publishedAt": "2026-12-19T14:02:30Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "",
+          "title_bn": "এবার শাহজালাল মাজারের দানবাক্সে কোটি টাকা, মিলল সোনা-রুপাও",
+          "sourceLanguage": "bn",
+          "translationStatus": "source-language-only",
+          "sum_bn": "এবার শাহজালাল মাজারের দানবাক্সে কোটি টাকা, মিলল সোনা-রুপাও",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1191831",
+          "date": "2026-12-20",
+          "publishedAt": "2026-12-19T13:50:16Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "",
+          "title_bn": "জুতার ভেতরে সাড়ে ৭ কোটি টাকার সোনা, বিমানকর্মীর চার দিনের রিমান্ড",
+          "sourceLanguage": "bn",
+          "translationStatus": "source-language-only",
+          "sum_bn": "জুতার ভেতরে সাড়ে ৭ কোটি টাকার সোনা, বিমানকর্মীর চার দিনের রিমান্ড",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/law-courts/news/1191830",
+          "date": "2026-12-20",
+          "publishedAt": "2026-12-19T13:48:17Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "",
+          "title_bn": "আগুনে পুড়ে ছাই ২ হাজার সোনালী মুরগি, দিশেহারা খামারি",
+          "sourceLanguage": "bn",
+          "translationStatus": "source-language-only",
+          "sum_bn": "আগুনে পুড়ে ছাই ২ হাজার সোনালী মুরগি, দিশেহারা খামারি",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1191829",
+          "date": "2026-12-20",
+          "publishedAt": "2026-12-19T13:48:11Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "",
+          "title_bn": "‘কিং’ সিনেমায় শাহরুখের ১৫০ কোটি, দীপিকা-সুহানা কত নিচ্ছেন?",
+          "sourceLanguage": "bn",
+          "translationStatus": "source-language-only",
+          "sum_bn": "‘কিং’ সিনেমায় শাহরুখের ১৫০ কোটি, দীপিকা-সুহানা কত নিচ্ছেন?",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/entertainment/bollywood/1191828",
+          "date": "2026-12-20",
+          "publishedAt": "2026-12-19T13:45:01Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "",
+          "title_bn": "সেন্ট্রাল উইমেন কলেজ কেন্দ্রে নকল, ১৮ এলএলবি পরীক্ষার্থী বহিষ্কার",
+          "sourceLanguage": "bn",
+          "translationStatus": "source-language-only",
+          "sum_bn": "সেন্ট্রাল উইমেন কলেজ কেন্দ্রে নকল, ১৮ এলএলবি পরীক্ষার্থী বহিষ্কার",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/education/news/1191827",
+          "date": "2026-12-20",
+          "publishedAt": "2026-12-19T13:40:16Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "",
+          "title_bn": "পশ্চিমবঙ্গের কয়লা খনি থেকে আরও ১১ জনের মরদেহ উদ্ধার",
+          "sourceLanguage": "bn",
+          "translationStatus": "source-language-only",
+          "sum_bn": "পশ্চিমবঙ্গের কয়লা খনি থেকে আরও ১১ জনের মরদেহ উদ্ধার",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/international/news/1191825",
+          "date": "2026-12-20",
+          "publishedAt": "2026-12-19T13:37:44Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "",
+          "title_bn": "শিল্পমালিকদের স্বার্থ রক্ষায় উদ্যোগ নেবে বিসিআই",
+          "sourceLanguage": "bn",
+          "translationStatus": "source-language-only",
+          "sum_bn": "শিল্পমালিকদের স্বার্থ রক্ষায় উদ্যোগ নেবে বিসিআই",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/economy/news/1191824",
+          "date": "2026-12-20",
+          "publishedAt": "2026-12-19T13:37:44Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "",
+          "title_bn": "ভর্তি পরীক্ষার খাতায় নম্বরে কারসাজি, শিক্ষককে ৫ বছরের অব্যাহতি",
+          "sourceLanguage": "bn",
+          "translationStatus": "source-language-only",
+          "sum_bn": "ভর্তি পরীক্ষার খাতায় নম্বরে কারসাজি, শিক্ষককে ৫ বছরের অব্যাহতি",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1191821",
+          "date": "2026-12-20",
+          "publishedAt": "2026-12-19T13:30:29Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "bd",
+          "title_en": "",
+          "title_bn": "সেন্ট মার্টিনে আইন ভাঙলে বন্ধ হবে হোটেল-রিসোর্ট: প্রতিমন্ত্রী",
+          "sourceLanguage": "bn",
+          "translationStatus": "source-language-only",
+          "sum_bn": "সেন্ট মার্টিনে আইন ভাঙলে বন্ধ হবে হোটেল-রিসোর্ট: প্রতিমন্ত্রী",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1191820",
+          "date": "2026-12-20",
+          "publishedAt": "2026-12-19T13:28:07Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "sci",
+          "title_en": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+          "title_bn": "তার অত্যাশ্চর্য পরীক্ষার ফলাফল এআই প্রতারণার সন্দেহের জন্ম দেয় - তারপরে তাকে মৃত পাওয়া যায়",
+          "sourceLanguage": "en",
+          "translationStatus": "translated",
+          "sum_bn": "লি জিন-উ নিজেকে একজন রিভিশন বিশেষজ্ঞ হিসেবে স্টাইল করেছেন এবং এমনকি লি জিন-উ-এর অধ্যয়নের টিপসের একটি স্ব-সহায়ক বই প্রকাশ করেছেন, যিনি নিজেকে একজন মানুষ হিসেবে বিক্রি করেছেন যিনি প্রতিভাকে কোডটি আনলক করেছিলেন। 2023 সালে, তিনি দক্ষিণ কোরিয়ার কঠিন বিশ্ববিদ্যালয়ের প্রবেশিকা পরীক্ষায় উত্তীর্ণ হন, নিজেকে মর্যাদাপূর্ণ কোরিয়া বিশ্ববিদ্যালয়ে একটি স্থান নিশ্চিত করেন। দুই বছর পরে তিনি আবার এটি করেছিলেন, একটি প্রশ্ন ছাড়া সকলের সঠিক উত্তর দিয়েছিলেন। তারপর, এই জুলাইয়ে, তিনি LEET-তে নিখুঁত স্কোর অর্জনের জন্য অদৃশ্য হয়ে যাওয়া কয়েকজনের একজন হয়ে ওঠেন, যা দেশের কুখ্যাতভাবে কঠিন পাঁচ ঘণ্টার আইন স্কুল ভর্তি পরীক্ষা। কিন্তু কয়েক সপ্তাহ আগে 32 বছর বয়সে তাকে মৃত অবস্থায় পাওয়া যায়। তরুণদের ভবিষ্যত এবং সাফল্যের মূল্য নির্ধারণে দক্ষিণ কোরিয়ার পরীক্ষাগুলি যে বিশাল ভূমিকা পালন করে তার উপর লির মৃত্যু একটি স্পটলাইট তৈরি করেছে। পরীক্ষায় প্রতারণা করার জন্য কৃত্রিম বুদ্ধিমত্তার (AI) ব্যবহার নিয়ে ক্রমবর্ধমান কেলেঙ্কারিতে জড়িয়ে পড়েছিলেন স্ব-শৈলীর পরীক্ষার গুরু এবং ডেন্টিস্ট্রি ছাত্র। তিনি কখনো প্রতারণার কথা অস্বীকার করেছেন। পুলিশ, যারা দাবিগুলি তদন্ত করছে, বলছে তার মৃত্যু আত্মহত্যা বলে মনে হচ্ছে। লি মূলত কোরিয়া ইউনিভার্সিটিতে একটি স্পট জিতেছিলেন, কিন্তু এখানে চিত্রিত অন্য একটি শীর্ষ বিদ্যালয়ে স্যুইচ করেছিলেন - সিউল ন্যাশনাল ইউনিভার্সিটি - দন্তচিকিৎসা অধ্যয়ন করতে তার তীক্ষ্ণ চোখ এবং ঝরঝরে কালো চুলের সাথে, লি দাবি করেছিলেন যে একাডেমিক সাফল্যের সূত্রটি ভেঙে গেছে, এটি প্রমাণ করার জন্য বারবার পরীক্ষা নেওয়া হয়েছে৷ তার স্ব-সহায়ক বই, ব্রেইন অ্যাকসেল, তিনি যুক্তি দিয়েছিলেন যে কেউ কয়েকটি সহজ কৌশল ব্যবহার করে জাতীয় পরীক্ষায় উত্তীর্ণ হতে পারে। 2012 সালে যখন তিনি প্রথম বিশ্ববিদ্যালয়ের প্রবেশিকা পরীক্ষা দেন, তখন তার গ্রেড ছিল ছয় থেকে আট পর্যন্ত, এমন স্কেলে যেখানে একটি সর্বোচ্চ এবং নয়টি সর্বনিম্ন। এক দশক পরে, তিনি এক এবং দুই পেয়েছিলেন। লি দ্বারা অনুপ্রাণিত হয়ে, 21-বছর-বয়সী হি-চ্যান সিউলের একটি বইয়ের দোকানের ব্যাকরুমে ব্রেন অ্যাকসেল লঞ্চ ইভেন্টে এসেছিলেন, নিজের হতাশাজনক পরীক্ষার ফলাফলগুলি ঘুরে দাঁড়াতে আগ্রহী৷ অন্য 50 জনের মধ্যে একজন 40-কিছু সাঁতারের প্রশিক্ষক ছিলেন যিনি লি-এর পথচলা না দেখা পর্যন্ত আইন স্কুলে যাওয়ার স্বপ্ন প্রায় ছেড়েই দিয়েছিলেন।",
+          "src": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-20",
+          "publishedAt": "2026-12-19T23:05:29Z",
+          "feed": "rss"
+        },
+        {
+          "cat": "sport",
+          "title_en": "",
+          "title_bn": "ফিক্সিংয়ে তোলপাড় ফুটবল, সাংবাদিকদের সহযোগিতা চাইলো বাফুফে",
+          "sourceLanguage": "bn",
+          "translationStatus": "source-language-only",
+          "sum_bn": "ফিক্সিংয়ে তোলপাড় ফুটবল, সাংবাদিকদের সহযোগিতা চাইলো বাফুফে",
+          "src": "Jago News 24",
+          "url": "https://www.jagonews24.com/sports/football/1191823",
+          "date": "2026-12-20",
+          "publishedAt": "2026-12-19T13:35:10Z",
           "feed": "rss"
         }
       ],
@@ -223599,7 +224054,7 @@
     ]
   },
   "collectorStatus": {
-    "checkedAt": "2026-12-19T21:43:11Z",
+    "checkedAt": "2026-12-20T00:03:13Z",
     "intervalMinutes": 15,
     "status": "warning",
     "feeds": [
@@ -223613,26 +224068,26 @@
       {
         "source": "Prothom Alo",
         "status": "ok",
-        "items": 15,
+        "items": 2,
         "seconds": 0.1
       },
       {
         "source": "bdnews24",
         "status": "ok",
         "items": 20,
-        "seconds": 0.1
+        "seconds": 0.2
       },
       {
         "source": "The Business Standard",
         "status": "ok",
         "items": 20,
-        "seconds": 0.0
+        "seconds": 0.1
       },
       {
         "source": "The Daily Star",
         "status": "ok",
         "items": 10,
-        "seconds": 0.0
+        "seconds": 0.1
       },
       {
         "source": "Jugantor",
@@ -223645,13 +224100,13 @@
         "source": "Jago News 24",
         "status": "ok",
         "items": 80,
-        "seconds": 0.3
+        "seconds": 0.6
       },
       {
         "source": "BBC News বাংলা",
         "status": "ok",
         "items": 10,
-        "seconds": 0.3
+        "seconds": 0.2
       },
       {
         "source": "BBC World",
@@ -223661,20 +224116,19 @@
       },
       {
         "source": "UN News",
-        "status": "warning",
-        "items": 0,
-        "seconds": 0.0,
-        "message": "Feed responded, but no recent items could be parsed."
+        "status": "ok",
+        "items": 11,
+        "seconds": 0.1
       }
     ],
-    "feedSuccess": 7,
+    "feedSuccess": 8,
     "feedTotal": 10,
     "jobs": {
       "source": "Teletalk official live jobs list",
       "status": "ok",
       "activeJobs": 41,
       "circularLinks": 28,
-      "checkedAt": "2026-12-19T21:43:11Z"
+      "checkedAt": "2026-12-20T00:03:13Z"
     },
     "privateJobs": {
       "status": "error",
@@ -223684,9 +224138,9 @@
       "checkedAt": "2026-12-19"
     },
     "privateJobsChanged": false,
-    "newRssStories": 39,
+    "newRssStories": 13,
     "existingStoriesEnriched": 0,
-    "legacyPlaceholdersRemoved": 923,
+    "legacyPlaceholdersRemoved": 964,
     "titleBackfillAttempts": 2,
     "archiveHeadlinesAdded": 0,
     "jobsChanged": false,

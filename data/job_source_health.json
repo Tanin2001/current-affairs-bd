@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-19T21:42:30Z",
+  "checkedAt": "2026-12-20T00:02:29Z",
   "purpose": "availability-only; not proof of a current vacancy",
   "sources": [
     {
@@ -44,7 +44,7 @@
       "httpStatus": 200,
       "finalUrl": "https://bpsc.gov.bd",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 92406,
+      "bytesRead": 92408,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -99,7 +99,7 @@
       "httpStatus": 200,
       "finalUrl": "https://bjsc.gov.bd",
       "contentType": "text/html",
-      "bytesRead": 43049,
+      "bytesRead": 44573,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -520,7 +520,7 @@
       "httpStatus": 200,
       "finalUrl": "https://www.worklybd.com/jobs",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 193884,
+      "bytesRead": 193950,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
