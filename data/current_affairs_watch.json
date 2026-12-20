@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-20T20:43:17+06:00",
+  "checkedAt": "2026-12-20T21:03:33+06:00",
   "status": "warning",
   "feedSuccess": 8,
   "feedTotal": 10,
-  "newItems": 13,
+  "newItems": 7,
   "translatedTitles": 2,
   "feeds": [
     {
@@ -31,7 +31,7 @@
     {
       "source": "The Daily Star",
       "status": "ok",
-      "items": 2
+      "items": 1
     },
     {
       "source": "Jugantor",
@@ -42,7 +42,7 @@
     {
       "source": "Jago News 24",
       "status": "ok",
-      "items": 5
+      "items": 1
     },
     {
       "source": "BBC News বাংলা",
@@ -57,23 +57,10 @@
     {
       "source": "UN News",
       "status": "ok",
-      "items": 0
+      "items": 4
     }
   ],
   "items": [
-    {
-      "id": "watch-62753e8620a2059b",
-      "category": "bd",
-      "date": "2026-12-20",
-      "title": "Police prepared to ensure security during Christmas, New Year celebrations: IGP",
-      "title_bn": "",
-      "summary": "Security to be tightened at churches and tourist destinations nationwide",
-      "source": "The Daily Star",
-      "url": "https://www.thedailystar.net/news/crime-justice/news/police-prepared-ensure-security-during-christmas-new-year-celebrations-igp-4365486",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
     {
       "id": "watch-ca27c72c90ff15c0",
       "category": "bd",
@@ -88,40 +75,40 @@
       "recordType": "publisher-headline"
     },
     {
-      "id": "watch-66221c48082e3c41",
+      "id": "watch-654ccdb0eb261511",
       "category": "bd",
       "date": "2026-12-20",
-      "title": "'Big fishes' in fixing probe are not from football fraternity, Tabith says",
-      "title_bn": "ফিক্সিং তদন্তে 'বড় মাছ' ফুটবল ভ্রাতৃত্বের নয়, তাবিথ বলেছেন",
-      "summary": "Bangladesh Football Federation (BFF) president Tabith Awal has sought government assistance to track down the masterminds behind match-fixing, saying the people he considers the ‘big fish’ are outside the jurisdiction of the football governing body.",
-      "source": "The Daily Star",
-      "url": "https://www.thedailystar.net/sports/football/news/big-fishes-fixing-probe-are-not-football-fraternity-tabith-says-4365306",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-a8ba8641009cc370",
-      "category": "intl",
-      "date": "2026-12-20",
-      "title": "Seven Biranganas in Kurigram still await recognition",
-      "title_bn": "কুড়িগ্রামের সাতটি বীরাঙ্গনা এখনো স্বীকৃতির অপেক্ষায়",
-      "summary": "Survivors of 1971 wartime sexual violence continue to live in poverty and neglect",
-      "source": "The Daily Star",
-      "url": "https://www.thedailystar.net/news/news/seven-biranganas-kurigram-still-await-recognition-4365176",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-1653c1a5a5424d8d",
-      "category": "bd",
-      "date": "2026-12-20",
-      "title": "Who is &#039;Shooter&#039; Raihan, and how did he become &#039;Boro Sajjad&#039;s&#039; top enforcer?",
-      "title_bn": "'শুটার' রায়হান কে এবং কীভাবে তিনি 'বোরো সাজ্জাদের' শীর্ষ কর্মী হলেন?",
-      "summary": "Police say he joined the network after meeting ‘Choto Sazzad’ in prison and later became involved in extortion, territorial control and multiple killings.",
+      "title": "ACC files chargesheet against ex-air chief Hannan over Tk5.08cr illegal assets",
+      "title_bn": "সাবেক বিমানপ্রধান হান্নানের বিরুদ্ধে ৫.০৮ কোটি টাকার অবৈধ সম্পদের অভিযোগপত্র দাখিল করেছে দুদক",
+      "summary": "The investigation found Tk30.67 crore in suspicious transactions across eight bank accounts, alongside properties in Dhaka, Bagerhat and Narayanganj.",
       "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/bangladesh/law-order/who-shooter-raihan-and-how-did-he-become-boro-sajjads-top-enforcer-1638451",
+      "url": "https://www.tbsnews.net/bangladesh/corruption/acc-files-chargesheet-against-ex-air-chief-hannan-over-tk508cr-illegal-assets",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-5b6e83e147d7bd45",
+      "category": "bd",
+      "date": "2026-12-20",
+      "title": "BTRC to auction 8.4 MHz Spectrum in 900 MHz Band tomorrow",
+      "title_bn": "BTRC আগামীকাল 900 MHz ব্যান্ডে 8.4 MHz স্পেকট্রাম নিলাম করবে",
+      "summary": "According to the BTRC, the extended 900MHz band is an expansion of the low-band mobile spectrum, which is used to improve the coverage and performance of voice and data networks.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/bangladesh/telecom/btrc-auction-84-mhz-spectrum-900-mhz-band-tomorrow-1638501",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-27e8e00dfe487827",
+      "category": "bd",
+      "date": "2026-12-20",
+      "title": "Trump says report on election fraud, foreign interference submitted on time",
+      "title_bn": "",
+      "summary": "Trump says report on election fraud, foreign interference submitted on time, remains classified.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/worldbiz/usa/trump-says-report-election-fraud-foreign-interference-submitted-time-1638506",
       "language": "en",
       "verified": false,
       "recordType": "publisher-headline"
@@ -174,19 +161,6 @@
       "summary": "The government plans to boost production, improve seed supply and promote diversified jute goods to increase export earnings and reduce reliance on conventional products.",
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/bangladesh/govt-tap-global-markets-high-value-jute-products-commerce-minister-1638251",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-d800f1ae346c8d8e",
-      "category": "bd",
-      "date": "2026-12-20",
-      "title": "Police step up security for Christmas, New Year&#039;s Eve: IGP",
-      "title_bn": "বড়দিন ও নববর্ষ উপলক্ষে পুলিশ নিরাপত্তা জোরদার করেছে: আইজিপি",
-      "summary": "Police will strengthen cyber monitoring to prevent rumours and communal incitement on social media during the festivities.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/bangladesh/police-step-security-christmas-new-years-eve-igp-1638211",
       "language": "en",
       "verified": false,
       "recordType": "publisher-headline"
@@ -252,19 +226,6 @@
       "summary": "He also stressed that ensuring credible elections was a collective responsibility, adding that the government did not want to bear the blame for a flawed electoral process.",
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/bangladesh/ec-warns-jail-fines-candidacy-cancellation-poll-code-violations-1638026",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-d953ef9a827e9d0f",
-      "category": "bd",
-      "date": "2026-12-20",
-      "title": "Inside the Rhode Island factory making White House Christmas ornaments",
-      "title_bn": "",
-      "summary": "This year&#039;s ornament marks the 250th anniversary of American independence, featuring the Declaration of Independence and 24-karat gold detailing.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/worldbiz/usa/inside-rhode-island-factory-making-white-house-christmas-ornaments-1637976",
       "language": "en",
       "verified": false,
       "recordType": "publisher-headline"
@@ -465,6 +426,19 @@
       "recordType": "publisher-headline"
     },
     {
+      "id": "watch-7829a5e1b1c14cfa",
+      "category": "bd",
+      "date": "2026-12-20",
+      "title": "২০৩০ সালের মধ্যেই সংসদ হবে পেপারলেস, ব্যয় ৯৪২ কোটি টাকা",
+      "title_bn": "",
+      "summary": "২০৩০ সালের মধ্যেই সংসদ হবে পেপারলেস, ব্যয় ৯৪২ কোটি টাকা",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/national/news/1192156",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
       "id": "watch-9e8c3f51b9c4bb8b",
       "category": "bd",
       "date": "2026-12-20",
@@ -486,19 +460,6 @@
       "summary": "দেশ-বিদেশের শিক্ষাবিদ, গবেষক ও শিল্প খাতের শীর্ষস্থানীয় ব্যক্তিদের অংশগ্রহণে ইস্ট ওয়েস্ট ইউনিভার্সিটিতে অনুষ্ঠিত হয়েছে সাপ্লাই চেইন বিষয়ক আন্তর্জাতিক সম্মেলন। দুই দিনব্যাপী এ সম্মেলনে ৩৭টি বিশ্ববিদ্যালয়, ১০টি গবেষণা প্রতিষ্ঠান ও ছয়টি পেশাজীবী...",
       "source": "Jago News 24",
       "url": "https://www.jagonews24.com/education/news/1192158",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-7829a5e1b1c14cfa",
-      "category": "bd",
-      "date": "2026-12-20",
-      "title": "২০৩০ সালের মধ্যেই সংসদ হবে পেপারলেস, ব্যয় ৯৪২ কোটি টাকা",
-      "title_bn": "",
-      "summary": "২০২৭ সালের ২৬ মার্চের মধ্যে ‘ই-বাংলাদেশ পার্লামেন্ট প্রকল্প’র কার্যক্রম শুরুর উদ্যোগ নিয়েছে বাংলাদেশ জাতীয় সংসদের ই-পার্লামেন্ট...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/national/news/1192156",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
@@ -837,6 +798,45 @@
       "summary": "The court observed that social security measures are essential to a person’s life and therefore fall within the fundamental rights guaranteed under Article 21 of the Constitution, which protects the right to life and personal liberty.",
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/world/south-asia/india-supreme-court-asks-west-bengal-review-welfare-benefit-denial-those-excluded",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-67870c0c42154a96",
+      "category": "intl",
+      "date": "2026-12-19",
+      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "title_bn": "",
+      "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-aa3605cad12537cd",
+      "category": "intl",
+      "date": "2026-12-18",
+      "title": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
+      "title_bn": "",
+      "summary": "The UN aid coordination office (OCHA) on Friday reported the death of an 11-day-old baby, who passed away from exposure to extreme cold in Gaza on 10 December – the second such child death so far this winter.",
+      "source": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169035",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-63e8d607258fb591",
+      "category": "intl",
+      "date": "2026-12-18",
+      "title": "Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave",
+      "title_bn": "",
+      "summary": "UN&nbsp;peacekeepers will be allowed to keep clearing explosives and supporting the Lebanese Navy as they leave southern Lebanon over the coming year, after the&nbsp;Security Council voted on Friday to shape the final phase of a mission that began in 1978.",
+      "source": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169034",
       "language": "en",
       "verified": false,
       "recordType": "publisher-headline"
