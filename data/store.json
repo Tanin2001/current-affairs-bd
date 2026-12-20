@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T13:26:04Z",
+  "updatedAt": "2026-12-20T13:28:56Z",
   "note": "Historical archives use up to 30 linked newspaper clippings per month from the Bangladesh Parliament Library e-Clipping service for 2025 and 2026; these are selected linked headlines, not full-text newspaper reproductions. Curated exam-focused Current Affairs are maintained separately in data/current_affairs.json, with Bangladesh and International categories and related MCQs in Quiz Center. The live RSS/Teletalk collector runs on an approximate 15-minute GitHub Actions schedule.",
   "editions": [
     {
       "date": "2026-12-20",
       "source": "live-feed",
-      "updatedAt": "2026-12-20T13:25:14Z",
+      "updatedAt": "2026-12-20T13:28:11Z",
       "title_en": "Daily Current Affairs — 2026-12-20",
       "title_bn": "দৈনিক কারেন্ট অ্যাফেয়ার্স — 2026-12-20",
       "top": [
@@ -789,7 +789,7 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "title-translated",
+              "translationStatus": "source-language-only",
               "translationAttemptedAt": "2026-12-20",
               "translationEngine": "public-google-translate-endpoint"
             },
@@ -807,14 +807,14 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "title-translated",
+              "translationStatus": "source-language-only",
               "translationAttemptedAt": "2026-12-20",
               "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Jago News 24",
               "url": "https://www.jagonews24.com/country/news/1191859",
-              "en": "",
+              "en": "The reason for the high prices of vegetables in the market was explained by the Agriculture Minister",
               "bn": "বাজারে শাকসবজির অতিরিক্ত দামের কারণ জানালেন কৃষিমন্ত্রী",
               "d_en": "",
               "d_bn": "বাজারে শাকসবজির অতিরিক্ত দামের কারণ জানালেন কৃষিমন্ত্রী",
@@ -825,12 +825,14 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only"
+              "translationStatus": "title-translated",
+              "translationAttemptedAt": "2026-12-20",
+              "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Jago News 24",
               "url": "https://www.jagonews24.com/country/news/1191857",
-              "en": "",
+              "en": "Fraud in the name of NID revision in Panchari, 3 arrested",
               "bn": "পানছড়িতে এনআইডি সংশোধনের নামে প্রতারণা, গ্রেফতার ৩",
               "d_en": "",
               "d_bn": "পানছড়িতে এনআইডি সংশোধনের নামে প্রতারণা, গ্রেফতার ৩",
@@ -841,7 +843,9 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only"
+              "translationStatus": "title-translated",
+              "translationAttemptedAt": "2026-12-20",
+              "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Prothom Alo",
@@ -70388,7 +70392,7 @@
     {
       "date": "2026-12",
       "source": "researched-archive",
-      "updatedAt": "2026-12-20T13:25:14Z",
+      "updatedAt": "2026-12-20T13:28:11Z",
       "title_en": "December 2026 — Monthly Affairs",
       "title_bn": "মাসিক কারেন্ট অ্যাফেয়ার্স — ডিসেম্বর ২০২৬",
       "top": [
@@ -96585,7 +96589,7 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "title-translated",
+              "translationStatus": "source-language-only",
               "translationAttemptedAt": "2026-12-20",
               "translationEngine": "public-google-translate-endpoint"
             },
@@ -96603,14 +96607,14 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "title-translated",
+              "translationStatus": "source-language-only",
               "translationAttemptedAt": "2026-12-20",
               "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Jago News 24",
               "url": "https://www.jagonews24.com/country/news/1191859",
-              "en": "",
+              "en": "The reason for the high prices of vegetables in the market was explained by the Agriculture Minister",
               "bn": "বাজারে শাকসবজির অতিরিক্ত দামের কারণ জানালেন কৃষিমন্ত্রী",
               "d_en": "",
               "d_bn": "বাজারে শাকসবজির অতিরিক্ত দামের কারণ জানালেন কৃষিমন্ত্রী",
@@ -96621,12 +96625,14 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only"
+              "translationStatus": "title-translated",
+              "translationAttemptedAt": "2026-12-20",
+              "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Jago News 24",
               "url": "https://www.jagonews24.com/country/news/1191857",
-              "en": "",
+              "en": "Fraud in the name of NID revision in Panchari, 3 arrested",
               "bn": "পানছড়িতে এনআইডি সংশোধনের নামে প্রতারণা, গ্রেফতার ৩",
               "d_en": "",
               "d_bn": "পানছড়িতে এনআইডি সংশোধনের নামে প্রতারণা, গ্রেফতার ৩",
@@ -96637,7 +96643,9 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only"
+              "translationStatus": "title-translated",
+              "translationAttemptedAt": "2026-12-20",
+              "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Prothom Alo",
@@ -132148,7 +132156,7 @@
     {
       "date": "2026",
       "source": "researched-archive",
-      "updatedAt": "2026-12-20T13:25:14Z",
+      "updatedAt": "2026-12-20T13:28:11Z",
       "title_en": "Yearly Current Affairs — 2026",
       "title_bn": "বার্ষিক কারেন্ট অ্যাফেয়ার্স — ২০২৬",
       "top": [
@@ -158827,7 +158835,7 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "title-translated",
+              "translationStatus": "source-language-only",
               "translationAttemptedAt": "2026-12-20",
               "translationEngine": "public-google-translate-endpoint"
             },
@@ -158845,14 +158853,14 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "title-translated",
+              "translationStatus": "source-language-only",
               "translationAttemptedAt": "2026-12-20",
               "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Jago News 24",
               "url": "https://www.jagonews24.com/country/news/1191859",
-              "en": "",
+              "en": "The reason for the high prices of vegetables in the market was explained by the Agriculture Minister",
               "bn": "বাজারে শাকসবজির অতিরিক্ত দামের কারণ জানালেন কৃষিমন্ত্রী",
               "d_en": "",
               "d_bn": "বাজারে শাকসবজির অতিরিক্ত দামের কারণ জানালেন কৃষিমন্ত্রী",
@@ -158863,12 +158871,14 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only"
+              "translationStatus": "title-translated",
+              "translationAttemptedAt": "2026-12-20",
+              "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Jago News 24",
               "url": "https://www.jagonews24.com/country/news/1191857",
-              "en": "",
+              "en": "Fraud in the name of NID revision in Panchari, 3 arrested",
               "bn": "পানছড়িতে এনআইডি সংশোধনের নামে প্রতারণা, গ্রেফতার ৩",
               "d_en": "",
               "d_bn": "পানছড়িতে এনআইডি সংশোধনের নামে প্রতারণা, গ্রেফতার ৩",
@@ -158879,7 +158889,9 @@
               "date": "2026-12-20",
               "verified": false,
               "sourceVerification": "publisher-feed-lead",
-              "translationStatus": "source-language-only"
+              "translationStatus": "title-translated",
+              "translationAttemptedAt": "2026-12-20",
+              "translationEngine": "public-google-translate-endpoint"
             },
             {
               "src": "Prothom Alo",
@@ -195103,7 +195115,7 @@
   "digest": [
     {
       "date": "2026-12-20",
-      "updatedAt": "2026-12-20T13:25:14Z",
+      "updatedAt": "2026-12-20T13:28:11Z",
       "topics": [
         {
           "cat": "bd",
@@ -195656,7 +195668,7 @@
           "title_en": "Liberation War Victory Book Fair ended with reading of letters from 1971",
           "title_bn": "একাত্তরের চিঠি পাঠসহ নানা আয়োজনে শেষ হলো মুক্তিযুদ্ধ বিজয় বইমেলা",
           "sourceLanguage": "bn",
-          "translationStatus": "title-translated",
+          "translationStatus": "source-language-only",
           "sum_bn": "একাত্তরের চিঠি পাঠসহ নানা আয়োজনে শেষ হলো মুক্তিযুদ্ধ বিজয় বইমেলা",
           "src": "Prothom Alo",
           "url": "https://www.prothomalo.com/bangladesh/q5oaa8t32c",
@@ -195669,7 +195681,7 @@
           "title_en": "In Gopalganj and Madaripur, the death toll has increased to 7",
           "title_bn": "গোপালগঞ্জ ও মাদারীপুরে সংঘর্ষে নিহতের সংখ্যা বেড়ে ৭",
           "sourceLanguage": "bn",
-          "translationStatus": "title-translated",
+          "translationStatus": "source-language-only",
           "sum_bn": "গোপালগঞ্জ ও মাদারীপুরে সংঘর্ষে নিহতের সংখ্যা বেড়ে ৭",
           "src": "Prothom Alo",
           "url": "https://www.prothomalo.com/bangladesh/district/anbh9tusv0",
@@ -195679,10 +195691,10 @@
         },
         {
           "cat": "bd",
-          "title_en": "",
+          "title_en": "The reason for the high prices of vegetables in the market was explained by the Agriculture Minister",
           "title_bn": "বাজারে শাকসবজির অতিরিক্ত দামের কারণ জানালেন কৃষিমন্ত্রী",
           "sourceLanguage": "bn",
-          "translationStatus": "source-language-only",
+          "translationStatus": "title-translated",
           "sum_bn": "বাজারে শাকসবজির অতিরিক্ত দামের কারণ জানালেন কৃষিমন্ত্রী",
           "src": "Jago News 24",
           "url": "https://www.jagonews24.com/country/news/1191859",
@@ -195692,10 +195704,10 @@
         },
         {
           "cat": "bd",
-          "title_en": "",
+          "title_en": "Fraud in the name of NID revision in Panchari, 3 arrested",
           "title_bn": "পানছড়িতে এনআইডি সংশোধনের নামে প্রতারণা, গ্রেফতার ৩",
           "sourceLanguage": "bn",
-          "translationStatus": "source-language-only",
+          "translationStatus": "title-translated",
           "sum_bn": "পানছড়িতে এনআইডি সংশোধনের নামে প্রতারণা, গ্রেফতার ৩",
           "src": "Jago News 24",
           "url": "https://www.jagonews24.com/country/news/1191857",
@@ -252617,7 +252629,7 @@
     ]
   },
   "collectorStatus": {
-    "checkedAt": "2026-12-20T13:26:04Z",
+    "checkedAt": "2026-12-20T13:28:56Z",
     "intervalMinutes": 15,
     "status": "warning",
     "feeds": [
@@ -252632,13 +252644,13 @@
         "source": "Prothom Alo",
         "status": "ok",
         "items": 80,
-        "seconds": 0.0
+        "seconds": 0.1
       },
       {
         "source": "bdnews24",
         "status": "ok",
         "items": 20,
-        "seconds": 0.1
+        "seconds": 0.3
       },
       {
         "source": "The Business Standard",
@@ -252691,7 +252703,7 @@
       "status": "ok",
       "activeJobs": 53,
       "circularLinks": 37,
-      "checkedAt": "2026-12-20T13:26:04Z"
+      "checkedAt": "2026-12-20T13:28:56Z"
     },
     "privateJobs": {
       "status": "error",
@@ -252701,9 +252713,9 @@
       "checkedAt": "2026-12-19"
     },
     "privateJobsChanged": false,
-    "newRssStories": 2,
+    "newRssStories": 0,
     "existingStoriesEnriched": 0,
-    "legacyPlaceholdersRemoved": 1397,
+    "legacyPlaceholdersRemoved": 1395,
     "titleBackfillAttempts": 2,
     "archiveHeadlinesAdded": 0,
     "jobsChanged": false,
