@@ -114,9 +114,9 @@ jobs:
           status = store.get("collectorStatus", {})
           feeds = status.get("feeds", [])
           govt = status.get("jobs", {})
+          latest_affairs_date = max((str(item.get("date", "")) for item in affairs if item.get("date")), default="not available")
           lines = [
               "## Priority collector health",
-              latest_affairs_date = max((str(item.get("date", "")) for item in affairs if item.get("date")), default="not available")
               f"- Curated Current Affairs validated: {len(affairs)}",
               f"- Latest curated event date: {latest_affairs_date}",
               "- Important: this scheduled RSS/job collector does not research or write curated affairs; those require source-checked bilingual editorial updates.",
