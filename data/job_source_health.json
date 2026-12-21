@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-21T06:24:08Z",
+  "checkedAt": "2026-12-21T06:26:20Z",
   "purpose": "availability-only; not proof of a current vacancy",
   "sources": [
     {
@@ -44,7 +44,7 @@
       "httpStatus": 200,
       "finalUrl": "https://bpsc.gov.bd",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 94981,
+      "bytesRead": 94987,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -99,7 +99,7 @@
       "httpStatus": 200,
       "finalUrl": "https://bjsc.gov.bd",
       "contentType": "text/html",
-      "bytesRead": 50508,
+      "bytesRead": 48977,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -257,7 +257,7 @@
       "httpStatus": 200,
       "finalUrl": "https://bangladesh.gov.bd/",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 133929,
+      "bytesRead": 134012,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
