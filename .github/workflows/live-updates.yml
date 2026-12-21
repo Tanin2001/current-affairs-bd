@@ -33,7 +33,8 @@ permissions:
 
 concurrency:
   group: live-content-update-primary
-  cancel-in-progress: false
+  # A newer push supersedes an older queued priority refresh; avoid stale runs blocking the latest code.
+  cancel-in-progress: true
 
 jobs:
   update-live-content:
