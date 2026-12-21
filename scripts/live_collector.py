@@ -27,6 +27,7 @@ TODAY = NOW.date()
 MONTH_ID = TODAY.strftime("%Y-%m")
 YEAR_ID = TODAY.strftime("%Y")
 ENRICH_LIMIT_PER_RUN = 2  # Keep optional translations within public endpoint rate limits.
+PRIVATE_JOB_STATUS = {"source": "Alljobs by Teletalk + JagoJobs", "status": "unknown", "activeJobs": 0, "changed": False}
 
 FEEDS = [
     # Bangladesh sources: prefer publisher RSS endpoints with recent third-party
@@ -776,7 +777,7 @@ def collect_alljobs_api(old_by_id=None):
 
 
 def collect_jobs():
-    global TELETALK_STATUS
+    global TELETALK_STATUS, PRIVATE_JOB_STATUS
     previous_group = None
     try:
         store = json.loads(STORE.read_text(encoding="utf-8"))
@@ -791,6 +792,17 @@ def collect_jobs():
         if api_items:
             private_items = collect_jagojobs_private(old_by_id)
             api_items.extend(private_items)
+            private_open = [x for x in api_items if x.get("sector") == "private" and x.get("status") in (None, "open", "live") and (not x.get("end") or x.get("end") >= TODAY.isoformat())]
+            old_private_ids = {x.get("id") for x in old_by_id.values() if x.get("sector") == "private" and x.get("status") in (None, "open", "live")}
+            new_private_ids = {x.get("id") for x in private_open}
+            PRIVATE_JOB_STATUS = {
+                "source": "Alljobs by Teletalk API + JagoJobs public listings",
+                "status": "ok" if private_open else "no-current-listings",
+                "activeJobs": len(private_open),
+                "checkedAt": NOW.isoformat(timespec="seconds"),
+                "changed": old_private_ids != new_private_ids,
+                "message": "" if private_open else "No verifiable current private-sector listings with source-reported deadlines were returned by the checked public sources."
+            }
             TELETALK_STATUS = {
                 "source": "Alljobs by Teletalk public published-jobs API",
                 "status": "ok",
@@ -846,6 +858,17 @@ def collect_jobs():
         circular_links = enrich_official_circular_links(items)
         private_items = collect_jagojobs_private(old_by_id)
         items.extend(private_items)
+        private_open = [x for x in items if x.get("sector") == "private" and x.get("status") in (None, "open", "live") and (not x.get("end") or x.get("end") >= TODAY.isoformat())]
+        old_private_ids = {x.get("id") for x in old_by_id.values() if x.get("sector") == "private" and x.get("status") in (None, "open", "live")}
+        new_private_ids = {x.get("id") for x in private_open}
+        PRIVATE_JOB_STATUS = {
+            "source": "Teletalk legacy index + JagoJobs public listings",
+            "status": "ok" if private_open else "no-current-listings",
+            "activeJobs": len(private_open),
+            "checkedAt": NOW.isoformat(timespec="seconds"),
+            "changed": old_private_ids != new_private_ids,
+            "message": "" if private_open else "No verifiable current private-sector listings with source-reported deadlines were returned by the checked public sources."
+        }
         if items:
             TELETALK_STATUS = {
                 "source": "Teletalk official live jobs list (legacy fallback)",
@@ -862,6 +885,15 @@ def collect_jobs():
     except Exception as e:
         TELETALK_STATUS = {"source": "Alljobs by Teletalk official jobs sources", "status": "error", "activeJobs": 0, "message": str(e)[:240]}
         print(f"Teletalk fetch unavailable: {e}", file=sys.stderr)
+    previous_private_count = sum(1 for x in old_by_id.values() if x.get("sector") == "private" and x.get("status") in (None, "open", "live") and (not x.get("end") or x.get("end") >= TODAY.isoformat()))
+    PRIVATE_JOB_STATUS = {
+        "source": "Alljobs by Teletalk + JagoJobs public listings",
+        "status": "warning",
+        "activeJobs": previous_private_count,
+        "checkedAt": NOW.isoformat(timespec="seconds"),
+        "changed": False,
+        "message": "The public job sources could not be refreshed; previously published records were retained."
+    }
     return None
 
 def ensure_edition(store, date_id):
@@ -1333,16 +1365,20 @@ def main():
     # Don't create an empty day or a no-op commit when there is nothing new.
     if not had_edition and not added:
         store["editions"]=[x for x in store["editions"] if x.get("date")!=date_id]
-    private_job_status=store.get("privateJobStatus", {})
-    private_job_changed=bool(private_job_status.get("changed"))
-    changed=bool(added) or job_changed or bool(archive_added) or private_job_changed or bool(enriched_existing) or bool(migrated_placeholders) or bool(title_backfill_attempts)
     checked_at=dt.datetime.now(TZ).astimezone(dt.timezone.utc).isoformat(timespec="seconds").replace("+00:00","Z")
+    previous_private_status=store.get("privateJobStatus", {})
+    private_job_status=dict(PRIVATE_JOB_STATUS)
+    private_job_status["checkedAt"]=checked_at
+    private_job_changed=any(previous_private_status.get(k)!=private_job_status.get(k) for k in ("status", "activeJobs", "source"))
+    private_job_status["changed"]=private_job_changed
+    store["privateJobStatus"]=private_job_status
+    changed=bool(added) or job_changed or bool(archive_added) or private_job_changed or bool(enriched_existing) or bool(migrated_placeholders) or bool(title_backfill_attempts)
     job_status["checkedAt"]=checked_at
     successful_feeds=sum(1 for x in feed_status if x["status"]=="ok")
     store["collectorStatus"]={
         "checkedAt": checked_at,
         "intervalMinutes": 15,
-        "status": "ok" if successful_feeds==len(FEEDS) and job_status["status"]=="ok" and private_job_status.get("status")=="ok" else "warning",
+        "status": "ok" if successful_feeds==len(FEEDS) and job_status["status"]=="ok" and private_job_status.get("status") in ("ok", "no-current-listings") else "warning",
         "feeds": feed_status,
         "feedSuccess": successful_feeds,
         "feedTotal": len(FEEDS),
