@@ -33,15 +33,15 @@ PRIVATE_JOB_STATUS = {"source": "Alljobs by Teletalk + JagoJobs", "status": "unk
 FEEDS = [
     # Bangladesh sources: prefer publisher RSS endpoints with recent third-party
     # feed-monitor evidence; source failures are isolated by the watch collector.
-    ("Bangla News 24", "https://www.banglanews24.com/rss/rss.xml", "bn"),
+    ("Dhaka Post", "https://www.dhakapost.com/feed", "bn"),
     ("Prothom Alo", "https://www.prothomalo.com/stories.rss", "bn"),
     ("bdnews24", "https://prod-qt-images.s3.amazonaws.com/production/bdnews24-english/feed.xml", "en"),
     ("The Business Standard", "https://www.tbsnews.net/top-news/rss.xml", "en"),
     ("The Daily Star", "https://www.thedailystar.net/taxonomy/term/1/rss.xml", "en"),
-    ("Jugantor", "https://www.jugantor.com/feed/rss.xml", "bn"),
+    ("New Age", "https://www.newagebd.net/feed", "en"),
     ("Jago News 24", "https://www.jagonews24.com/rss/rss.xml", "bn"),
-    ("Bangla Tribune", "https://www.banglatribune.com/feed/", "bn"),
-    ("Kaler Kantho", "https://www.kalerkantho.com/rss.xml", "bn"),
+
+
     ("BBC News বাংলা", "https://feeds.bbci.co.uk/bengali/rss.xml", "bn"),
     # International sources
     ("BBC World", "https://feeds.bbci.co.uk/news/world/rss.xml", "en"),
