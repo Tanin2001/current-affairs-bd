@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T03:57:35Z",
+  "updatedAt": "2026-12-21T14:14:38Z",
   "language": "bn",
   "description": "২০২৪ থেকে ১৪ ডিসেম্বর ২০২৬ পর্যন্ত বাছাই করা, উৎস-সংযুক্ত গুরুত্বপূর্ণ পরিবর্তন। এটি প্রাথমিক সংস্করণ; আরও যাচাই করা ঘটনা ধাপে ধাপে যোগ হবে।",
   "categories": [
@@ -16,6 +16,26 @@
           "text": "বর্ষাকাল যেভাবে মুক্তিযুদ্ধের মোড় ঘুরিয়ে দিয়েছিল",
           "source": "BBC News বাংলা",
           "url": "https://www.bbc.com/bengali/articles/cmjwjj99xqj3o?at_medium=RSS&at_campaign=rss",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-21",
+          "category": "আন্তর্জাতিক",
+          "text": "Jamaat revokes Chattogram-15 MP Shahjahan Chowdhury&#039;s membership",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/politics/jamaat-revokes-chattogram-15-mp-shahjahan-chowdhurys-membership-1639226",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-21",
+          "category": "শিক্ষা ও বিজ্ঞান",
+          "text": "নতুন শিক্ষাবর্ষে শিক্ষাপ্রতিষ্ঠানের জন্য মন্ত্রণালয়ের ৯ নির্দেশনা",
+          "source": "Jago News 24",
+          "url": "https://www.jagonews24.com/education/news/1192520",
           "verified": false,
           "recordType": "publisher-headline",
           "language": "bn"
@@ -680,6 +700,36 @@
       "icon": "🌍",
       "events": [
         {
+          "date": "2026-12-21",
+          "category": "আইন ও বিচার",
+          "text": "China threatens measures against US laws to restrict AI chip exports",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-21",
+          "category": "আন্তর্জাতিক",
+          "text": "Aliens and Terminator actor Lance Henriksen dies at 86",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmr44019er32o?at_medium=RSS&at_campaign=rss",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-21",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "Equatorial Guinea president's son freed after repaying money for plane sale",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cw800exm3ldzo?at_medium=RSS&at_campaign=rss",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
           "date": "2026-12-19",
           "category": "নির্বাচন ও রাজনীতি",
           "text": "G20 government debt-to-GDP ratios: IMF&#039;s 2026 projections",
@@ -1185,15 +1235,15 @@
     }
   ],
   "lastAutomaticCheck": {
-    "checkedAt": "2026-12-21T03:57:35Z",
+    "checkedAt": "2026-12-21T14:14:38Z",
     "feedsOk": 8,
     "feedsTotal": 10,
-    "newHeadlines": 1,
+    "newHeadlines": 5,
     "feeds": [
       {
-        "source": "Bangla News 24",
+        "source": "Dhaka Post",
         "status": "error",
-        "message": "Request failed after 2 attempts: HTTP Error 403: Forbidden"
+        "message": "Request failed after 2 attempts: HTTP Error 404: Not Found"
       },
       {
         "source": "Prothom Alo",
@@ -1208,7 +1258,7 @@
       {
         "source": "The Business Standard",
         "status": "ok",
-        "newItems": 0
+        "newItems": 1
       },
       {
         "source": "The Daily Star",
@@ -1216,24 +1266,24 @@
         "newItems": 0
       },
       {
-        "source": "Jugantor",
+        "source": "Dhaka Tribune",
         "status": "error",
         "message": "Request failed after 2 attempts: HTTP Error 403: Forbidden"
       },
       {
         "source": "Jago News 24",
         "status": "ok",
-        "newItems": 0
+        "newItems": 1
       },
       {
         "source": "BBC News বাংলা",
         "status": "ok",
-        "newItems": 1
+        "newItems": 0
       },
       {
         "source": "BBC World",
         "status": "ok",
-        "newItems": 0
+        "newItems": 3
       },
       {
         "source": "UN News",
