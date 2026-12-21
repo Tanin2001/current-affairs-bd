@@ -599,7 +599,7 @@ def parse_jagojobs_detail_dates(page: str) -> tuple[str, str]:
     published = ""
     deadline = ""
     for match in re.finditer(
-        r"<script[^>]+type=[\\"']application/ld\\+json[\\"'][^>]*>(.*?)</script>",
+        r"<script[^>]+type=['\"]application/ld\+json['\"][^>]*>(.*?)</script>",
         page or "", re.I | re.S,
     ):
         try:
