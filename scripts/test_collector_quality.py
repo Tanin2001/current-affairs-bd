@@ -42,6 +42,17 @@ class CollectorQualityTests(unittest.TestCase):
         self.assertEqual(published, "2026-12-20")
         self.assertEqual(deadline, "2026-12-23")
 
+    def test_jagojobs_homepage_ignores_employer_blog_links(self):
+        parser = collector.JagoJobsHomepageParser()
+        parser.feed(
+            '<a href="/company-jobs/18">RFL Group</a>'
+            '<a href="/sales-marketing/211377">Sales Representative (SR)</a>'
+            '<a href="/blog/bn/68">বিস্তারিত পড়ুন</a>'
+        )
+        self.assertEqual(len(parser.entries), 1)
+        self.assertEqual(parser.entries[0]["title"], "Sales Representative (SR)")
+        self.assertIn("/sales-marketing/211377", parser.entries[0]["url"])
+
     def test_jagojobs_private_employer_filter_excludes_government_offices(self):
         self.assertTrue(collector.is_private_jagojobs_employer("PRAN Group"))
         self.assertTrue(collector.is_private_jagojobs_employer("RFL Group"))
