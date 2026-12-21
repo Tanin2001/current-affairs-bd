@@ -15,7 +15,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: live-content-update-primary
+  group: live-content-update-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
