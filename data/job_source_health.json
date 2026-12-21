@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-21T06:19:08Z",
+  "checkedAt": "2026-12-21T06:19:58Z",
   "purpose": "availability-only; not proof of a current vacancy",
   "sources": [
     {
@@ -99,7 +99,7 @@
       "httpStatus": 200,
       "finalUrl": "https://bjsc.gov.bd",
       "contentType": "text/html",
-      "bytesRead": 46989,
+      "bytesRead": 43463,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -184,14 +184,14 @@
       "status": "ok",
       "httpStatus": 200,
       "finalUrl": "https://job.bsc.gov.bd/",
-      "contentType": "text/html; charset=UTF-8",
-      "bytesRead": 91845,
+      "contentType": "text/html",
+      "bytesRead": 12084,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
         "rssOrAtom": false,
         "deadlineTerms": false,
-        "jobTerms": true
+        "jobTerms": false
       }
     },
     {
@@ -233,7 +233,7 @@
       "httpStatus": 200,
       "finalUrl": "https://railway.gov.bd/",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 150253,
+      "bytesRead": 150257,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -333,22 +333,8 @@
       "name": "DhakaCareers robots policy",
       "url": "https://dhakacareers.com/robots.txt",
       "category": "robots-policy",
-      "status": "ok",
-      "httpStatus": 200,
-      "finalUrl": "https://dhakacareers.com/robots.txt",
-      "contentType": "text/plain; charset=utf-8",
-      "bytesRead": 173,
-      "robotsPolicy": {
-        "collectorAllowed": true,
-        "checkedUrl": "https://dhakacareers.com/jobs/",
-        "note": "Conservative check of all wildcard robots groups; not a vacancy feed."
-      },
-      "signals": {
-        "jobPostingJsonLd": false,
-        "rssOrAtom": false,
-        "deadlineTerms": false,
-        "jobTerms": true
-      }
+      "status": "error",
+      "message": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "name": "The CV Guy robots policy",
@@ -378,8 +364,8 @@
       "status": "ok",
       "httpStatus": 200,
       "finalUrl": "https://jobbangla.bd/robots.txt",
-      "contentType": "text/plain",
-      "bytesRead": 3234,
+      "contentType": "text/html",
+      "bytesRead": 12281,
       "robotsPolicy": {
         "collectorAllowed": true,
         "checkedUrl": "https://jobbangla.bd/en/jobs",
@@ -441,8 +427,8 @@
       "status": "ok",
       "httpStatus": 200,
       "finalUrl": "https://circularbd.net/robots.txt",
-      "contentType": "text/plain",
-      "bytesRead": 100,
+      "contentType": "text/html",
+      "bytesRead": 12066,
       "robotsPolicy": {
         "collectorAllowed": true,
         "checkedUrl": "https://circularbd.net/",
@@ -459,9 +445,8 @@
       "name": "MyJobs robots policy",
       "url": "https://myjobs.com.bd/robots.txt",
       "category": "robots-policy",
-      "status": "http_error",
-      "httpStatus": 404,
-      "message": "HTTP Error 404: Not Found"
+      "status": "error",
+      "message": "<urlopen error timed out>"
     },
     {
       "name": "Niyog robots policy",
@@ -562,13 +547,13 @@
       "httpStatus": 200,
       "finalUrl": "https://jobbangla.bd/en/jobs",
       "contentType": "text/html",
-      "bytesRead": 31911,
+      "bytesRead": 12225,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
         "rssOrAtom": false,
         "deadlineTerms": false,
-        "jobTerms": true
+        "jobTerms": false
       }
     },
     {
@@ -592,18 +577,8 @@
       "name": "MyJobs listings page",
       "url": "https://myjobs.com.bd/posted-jobs",
       "category": "discovery-private",
-      "status": "ok",
-      "httpStatus": 200,
-      "finalUrl": "https://myjobs.com.bd/posted-jobs",
-      "contentType": "text/html; charset=utf-8",
-      "bytesRead": 101042,
-      "robotsPolicy": null,
-      "signals": {
-        "jobPostingJsonLd": false,
-        "rssOrAtom": false,
-        "deadlineTerms": true,
-        "jobTerms": true
-      }
+      "status": "error",
+      "message": "<urlopen error timed out>"
     },
     {
       "name": "Niyog jobs page",
@@ -701,8 +676,8 @@
   ],
   "summary": {
     "total": 45,
-    "reachable": 32,
-    "httpErrors": 1,
-    "errors": 12
+    "reachable": 30,
+    "httpErrors": 0,
+    "errors": 15
   }
 }
