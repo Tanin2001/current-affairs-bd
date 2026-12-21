@@ -148,7 +148,7 @@ window.StaticDB={
     (data.digest||[]).forEach(function(v){if(v&&v.date)D[v.date]=v});
     (data.prep||[]).forEach(function(v){if(v&&v.id)P[v.id]=v});
     (data.jobs||[]).forEach(function(group){
-      if(!group||group.id==='private-bdjobs')return;
+      if(!group)return;
       if(Array.isArray(group.items))group.items.forEach(function(j){if(j&&j.id)J[j.id]=j});
       else if(group.id)J[group.id]=group;
       if(group.checked&&group.id!=="private-dhakacareers"&&group.id!=="private-bdjobs")JCHK=group.checked;
