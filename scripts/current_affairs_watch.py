@@ -23,7 +23,7 @@ NOW = dt.datetime.now(dt.timezone.utc)
 CUTOFF = NOW - dt.timedelta(days=3)
 RETAIN_AFTER = NOW - dt.timedelta(days=7)
 MAX_ITEMS = 60
-TRANSLATE_LIMIT = 8
+TRANSLATE_LIMIT = 20
 
 sys.path.insert(0, str(ROOT / "scripts"))
 import live_collector as collector
