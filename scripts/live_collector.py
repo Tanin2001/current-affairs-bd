@@ -671,6 +671,8 @@ def collect_jagojobs_private(old_by_id=None):
         raw = fetch("https://jagojobs.com/", timeout=18, retries=2).decode("utf-8", "replace")
         parser = JagoJobsHomepageParser()
         parser.feed(raw)
+        home_text = clean(raw)
+        home_folded = home_text.casefold()
         unique = {}
         for entry in parser.entries:
             unique[entry["id"]] = entry
@@ -678,8 +680,24 @@ def collect_jagojobs_private(old_by_id=None):
 
         def enrich(entry):
             try:
-                detail = fetch(entry["url"], timeout=12, retries=1).decode("utf-8", "replace")
-                published, deadline = parse_jagojobs_detail_dates(detail)
+                published = ""
+                deadline = ""
+                title_index = home_folded.find(entry["title"].casefold())
+                if title_index >= 0:
+                    # Some public listing cards show dates beside the title,
+                    # even when their linked detail route is JavaScript-rendered.
+                    card_text = home_text[max(0, title_index - 180):title_index + 1100]
+                    published, deadline = parse_jagojobs_detail_dates(card_text)
+                if not deadline or not published:
+                    try:
+                        detail = fetch(entry["url"], timeout=12, retries=1).decode("utf-8", "replace")
+                        detail_published, detail_deadline = parse_jagojobs_detail_dates(detail)
+                        published = published or detail_published
+                        deadline = detail_deadline or deadline
+                    except Exception as detail_error:
+                        if not published and not deadline:
+                            print(f"JagoJobs detail skipped ({entry['url']}): {detail_error}", file=sys.stderr)
+                            return None
                 # Some current JagoJobs posts expose a publication date but omit
                 # a deadline. Keep only recent (45-day) posts in that case and
                 # make the missing deadline explicit in the card note.
@@ -713,7 +731,8 @@ def collect_jagojobs_private(old_by_id=None):
         with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
             rows = list(pool.map(enrich, candidates))
         items = [row for row in rows if row]
-        print(f"JagoJobs public listings: {len(candidates)} checked; {len(items)} current private vacancies with verified source deadlines.")
+        with_deadline = sum(1 for item in items if item.get("end"))
+        print(f"JagoJobs public listings: {len(candidates)} checked; {len(items)} current private listings, {with_deadline} with a source-listed deadline.")
         return items
     except Exception as exc:
         print(f"JagoJobs public listing check unavailable: {exc}", file=sys.stderr)
