@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import datetime as dt
 import hashlib
+from html import unescape
 import json
 import sys
 from pathlib import Path
@@ -46,13 +47,31 @@ WATCH_EXCLUDE = (
     "international conference", "আন্তর্জাতিক সম্মেলন", "৩৭ বিশ্ববিদ্যালয়",
     "৩৭টি বিশ্ববিদ্যালয়", "হাতে নগদ অর্থ রাখার পরামর্শ",
     "দুই লাখ টাকা জরিমানা", "আজকের বিনিময় হার",
+    "abduction attempt", "alleges assault", "work stoppage", "lawyers have announced",
+    "prophet's trade journeys", "prophet's two trade", "ancient city", "historical feature",
+    "friends always vocal", "বন্ধুরা সব সময় সোচ্চার", "বন্ধুরা সবসময় সোচ্চার",
+    "brick kiln", "ইটাভাটা চালাচ্ছেন", "school playground", "দখলে বিদ্যালয়ের মাঠ",
+    "supporters' movement", "supporters movement", "সমর্থনপ্রত্যাশীদের আন্দোলনে",
+    "close aide", "ঘনিষ্ঠ সহযোগী", "গ্রেফতার", "technical audit", "কারিগরি নিরীক্ষা",
+    "বিজেএসএ ভোট", "chairman candidates announced", "chairman candidate",
+    "চেয়ারম্যান প্রার্থী ঘোষণা", "চেয়ারম্যান প্রার্থী ঘোষণা",
+    "slow bowling", "no brakes", "বোলিং করতে পারতেন", "dse approves transfer",
+    "navana cng", "8.2 lakh shares", "cyberattack risk", "সাইবার হামলার শঙ্কা",
+    "keep cash", "call for cancellation", "cancel military purchase deal",
+    "বাতিল করা হোক", "রমজানে পণ্যের দাম সাশ্রয়ী রাখার সুপারিশ",
+    "protesters have taken to streets of tel aviv", "why thousands of protesters",
+    "হাজারো বিক্ষোভকারী", "মালয়েশিয়ায় ক্ষমতাসীন জোটে ভাঙন",
+    "স্থানীয় সরকার নির্বাচন অবাধ, সুষ্ঠু ও উৎসবমুখর করার আহ্বান রাষ্ট্রপতির",
+    "বিস্মিত আইজেনকট", "নেতানিয়াহু এ কী করেছেন",
 )
 
 def watch_relevance(title: str, summary: str = "") -> bool:
-    text = (title + " " + summary).casefold()
+    clean_title = unescape(title or "")
+    clean_summary = unescape(summary or "")
+    text = (clean_title + " " + clean_summary).casefold()
     if any(term in text for term in WATCH_EXCLUDE):
         return False
-    return archive_rules.exam_relevance(title, summary)
+    return archive_rules.exam_relevance(clean_title, clean_summary)
 
 
 def canonical(url: str) -> str:
