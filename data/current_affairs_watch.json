@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-21T12:07:23+06:00",
+  "checkedAt": "2026-12-21T12:10:59+06:00",
   "status": "warning",
   "feedSuccess": 8,
-  "feedTotal": 10,
-  "newItems": 0,
-  "translatedTitles": 0,
+  "feedTotal": 12,
+  "newItems": 4,
+  "translatedTitles": 8,
   "feeds": [
     {
       "source": "Bangla News 24",
@@ -45,6 +45,18 @@
       "items": 1
     },
     {
+      "source": "Bangla Tribune",
+      "status": "error",
+      "items": 0,
+      "message": "Request failed after 2 attempts: HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Kaler Kantho",
+      "status": "error",
+      "items": 0,
+      "message": "Request failed after 2 attempts: HTTP Error 403: Forbidden"
+    },
+    {
       "source": "BBC News বাংলা",
       "status": "ok",
       "items": 0
@@ -57,7 +69,7 @@
     {
       "source": "UN News",
       "status": "ok",
-      "items": 0
+      "items": 4
     }
   ],
   "items": [
@@ -66,7 +78,7 @@
       "category": "bd",
       "date": "2026-12-21",
       "title": "Bangladesh&#039;s export growth stalls at 1%, three of top 10 markets record declines",
-      "title_bn": "",
+      "title_bn": "বাংলাদেশের রপ্তানি প্রবৃদ্ধি ১% -এ স্থবির, শীর্ষ ১০টি বাজারের মধ্যে তিনটি বাজারে রপ্তানি হ্রাস পেয়েছে",
       "summary": "The US remained Bangladesh’s largest export destination, accounting for 18.8% of total earnings. Exports to the market rose 6.5% to Tk1.12 lakh crore.",
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/bangladesh/bangladeshs-export-growth-stalls-1-three-top-10-markets-record-declines-1638771",
@@ -79,7 +91,7 @@
       "category": "intl",
       "date": "2026-12-21",
       "title": "Malaysia&#039;s Barisan Nasional coalition withdraws support for PM, ministers to resign",
-      "title_bn": "",
+      "title_bn": "মালয়েশিয়ার বারিসান ন্যাশনাল জোট প্রধানমন্ত্রীর প্রতি সমর্থন প্রত্যাহার করে নিয়েছে, মন্ত্রীরা পদত্যাগ করবেন",
       "summary": "The withdrawal of the bloc would leave Anwar with a slim parliamentary majority.",
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/worldbiz/asia/malaysias-barisan-nasional-coalition-withdraws-support-pm-ministers-resign-1638816",
@@ -92,7 +104,7 @@
       "category": "intl",
       "date": "2026-12-21",
       "title": "Govt panels to assess World Bank&#039;s $10b programme with $3b for banking reform",
-      "title_bn": "",
+      "title_bn": "ব্যাঙ্কিং সংস্কারের জন্য $3 বিলিয়ন সহ ওয়ার্ল্ড ব্যাঙ্কের $10 বিলিয়ন কর্মসূচির মূল্যায়ন করবে সরকারি প্যানেলগুলি",
       "summary": "The proposed financing programme comprises four windows with a potential financing of $10 billion in total.",
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/economy/banking/govt-panels-assess-world-banks-10b-programme-3b-banking-reform-1638746",
@@ -105,7 +117,7 @@
       "category": "bd",
       "date": "2026-12-21",
       "title": "BGB deploys 135 platoons in 11 districts",
-      "title_bn": "",
+      "title_bn": "বিজিবি ১১টি জেলায় ১৩৫টি প্লাটুনের বাহিনী মোতায়েন করেছে",
       "summary": "The BGB headquarters&#039; monitoring cell is maintaining technology-based surveillance to closely monitor the field situation and ensure coordination.",
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/bangladesh/bgb-deploys-135-platoons-11-districts-1638801",
@@ -119,7 +131,7 @@
       "date": "2026-12-21",
       "title": "মাধ্যমিক শিক্ষা খাতে ৭৫০ কোটি টাকা অতিরিক্ত দিচ্ছে বিশ্বব্যাংক",
       "title_bn": "",
-      "summary": "দেশের মাধ্যমিক শিক্ষা খাতের মানোন্নয়ন, শিক্ষার্থীদের ঝরে পড়া রোধ ও শিখনফলের গতি বাড়াতে ৬ কোটি মার্কিন ডলার...",
+      "summary": "মাধ্যমিক শিক্ষা খাতে ৭৫০ কোটি টাকা অতিরিক্ত দিচ্ছে বিশ্বব্যাংক",
       "source": "Jago News 24",
       "url": "https://www.jagonews24.com/economy/news/1192297",
       "language": "bn",
@@ -148,19 +160,6 @@
       "summary": "He wants 45 percent to go to corporate borrowers, 35 percent to cottage, micro, small and medium enterprises (CMSME), and 20 percent to retail customers by the end of the next year",
       "source": "The Daily Star",
       "url": "https://www.thedailystar.net/business/news/governor-asks-banks-raise-capita-loans-tk-30000-nationwide-4365436",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-870cd83298dfffd0",
-      "category": "bd",
-      "date": "2026-12-20",
-      "title": "JS body recommends to keep commodity prices affordable during Ramadan",
-      "title_bn": "রমজানে পণ্যের দাম সাশ্রয়ী রাখার সুপারিশ করেছে জেএস বডি",
-      "summary": "The committee recommended that the Ministry of Commerce take steps to ensure that small traders, alongside large millers and traders, get opportunities to export aromatic rice.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/bangladesh/js-body-recommends-keep-commodity-prices-affordable-during-ramadan-1638621",
       "language": "en",
       "verified": false,
       "recordType": "publisher-headline"
@@ -335,19 +334,6 @@
       "recordType": "publisher-headline"
     },
     {
-      "id": "watch-49aa531a9f3c612b",
-      "category": "intl",
-      "date": "2026-12-20",
-      "title": "জারাশ নগরী: নবীজির দুই বাণিজ্য সফরের খোঁজে",
-      "title_bn": "",
-      "summary": "নবীজির সেই বাণিজ্যিক কাফেলা দুবার জারাশে গিয়ে নিরাপদেই মক্কায় ফিরে এসেছিল। বিশ্বস্ত মাইসারা কি এ দুই সফরে সঙ্গে ছিলেন, নাকি অন্য কেউ?",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/religion/islam/qrkz0p87dn",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
       "id": "watch-99c351b970646c2e",
       "category": "bd",
       "date": "2026-12-20",
@@ -356,32 +342,6 @@
       "summary": "পদ্মা ব্যাংককে অবসায়নের দিকে নিয়ে যাচ্ছে বাংলাদেশ ব্যাংক। এ জন্য ব্যাংকটির দায় ও সম্পদ যাচাইয়ের কার্যক্রম শুরু হয়েছে।",
       "source": "Prothom Alo",
       "url": "https://www.prothomalo.com/business/bank/e7bixhxl7y",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-162aea5f51a803e2",
-      "category": "bd",
-      "date": "2026-12-20",
-      "title": "স্থানীয় সরকার নির্বাচন অবাধ, সুষ্ঠু ও উৎসবমুখর করার আহ্বান রাষ্ট্রপতির",
-      "title_bn": "",
-      "summary": "সাক্ষাৎকালে প্রধান নির্বাচন কমিশনার আসন্ন ইউনিয়ন পরিষদ নির্বাচনের প্রথম ধাপের ভোট গ্রহণের প্রস্তুতি, সংশ্লিষ্ট বিভিন্ন বিষয় এবং মাঠপর্যায়ের বিদ্যমান পরিস্থিতি সম্পর্কে রাষ্ট্রপতিকে জানান।",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/politics/nenas1rrcr",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-c64a9960fa96ad50",
-      "category": "bd",
-      "date": "2026-12-20",
-      "title": "সংস্কারের ৯০ শতাংশ চ্যালেঞ্জ বাস্তবায়নে: রেহমান সোবহান",
-      "title_bn": "",
-      "summary": "আজ রোববার রাজধানীর গুলশানের লেকশোর হোটেলে ‘বাংলাদেশের সংস্কার অভিজ্ঞতা বিশ্লেষণ’ শীর্ষক সংলাপের সমাপনী বক্তব্যে এ কথাগুলো বলেন রেহমান সোবহান।",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/business/economics/kms5pc092t",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
@@ -400,19 +360,6 @@
       "recordType": "publisher-headline"
     },
     {
-      "id": "watch-5be0661f95a15ff7",
-      "category": "bd",
-      "date": "2026-12-20",
-      "title": "ঢাকার বায়ুদূষণ আবার ‘বিপজ্জনক’ পর্যায়ে",
-      "title_bn": "",
-      "summary": "সুইজারল্যান্ডভিত্তিক বায়ুমান পর্যবেক্ষণকারী প্রতিষ্ঠান আইকিউএয়ারের ওয়েবসাইটে আজ সকাল সোয়া আটটার দিকে ঢাকার বায়ুমান সূচক (একিউআই) ছিল ৩৪৭।",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/bangladesh/environment/ohbo1558st",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
       "id": "watch-7829a5e1b1c14cfa",
       "category": "bd",
       "date": "2026-12-20",
@@ -422,6 +369,58 @@
       "source": "Jago News 24",
       "url": "https://www.jagonews24.com/national/news/1192156",
       "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-e9e4a574636fdc65",
+      "category": "intl",
+      "date": "2026-12-19",
+      "title": "Deepfakes: When proving the truth becomes harder than creating a lie",
+      "title_bn": "ডিপফেক: যখন সত্য প্রমাণ করা মিথ্যা তৈরি করার চেয়ে কঠিন হয়ে পড়ে",
+      "summary": "A schoolgirl in a sexually explicit photograph she never took. Parents watching a video of a kidnapping that never happened. A foreign minister apparently speaking words he never uttered. Welcome to the world of deepfakes, where even the evidence of our own eyes and ears can no longer be taken for granted.",
+      "source": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169022",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-aa3605cad12537cd",
+      "category": "intl",
+      "date": "2026-12-18",
+      "title": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
+      "title_bn": "গাজায় বাস্তুচ্যুতদের আশ্রয়স্থলগুলিতে ঝড়-বৃষ্টির তাণ্ডবের মধ্যে তীব্র ঠান্ডায় নবজাতকের মৃত্যু",
+      "summary": "The UN aid coordination office (OCHA) on Friday reported the death of an 11-day-old baby, who passed away from exposure to extreme cold in Gaza on 10 December – the second such child death so far this winter.",
+      "source": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169035",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-63e8d607258fb591",
+      "category": "intl",
+      "date": "2026-12-18",
+      "title": "Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave",
+      "title_bn": "জাতিসংঘের শান্তিরক্ষীরা চলে যাওয়ার প্রস্তুতি নিলে লেবানন 'আমাদের এড়াতে হবে এমন শূন্যতার' বিষয়ে সতর্ক করে",
+      "summary": "UN&nbsp;peacekeepers will be allowed to keep clearing explosives and supporting the Lebanese Navy as they leave southern Lebanon over the coming year, after the&nbsp;Security Council voted on Friday to shape the final phase of a mission that began in 1978.",
+      "source": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169034",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-d1188c4fcc127c12",
+      "category": "intl",
+      "date": "2026-12-18",
+      "title": "Guterres urges continued UN reform as he presents final UN80 progress report",
+      "title_bn": "গুটেরেস চূড়ান্ত UN80 অগ্রগতি প্রতিবেদন পেশ করার সময় জাতিসংঘের সংস্কার অব্যাহত রাখার আহ্বান জানিয়েছেন",
+      "summary": "As he prepares to leave office, Secretary-General António Guterres urged Member States on Friday to sustain efforts to make the United Nations more effective, warning that the Organization cannot afford to let successive crises dictate its future.",
+      "source": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169031",
+      "language": "en",
       "verified": false,
       "recordType": "publisher-headline"
     }
