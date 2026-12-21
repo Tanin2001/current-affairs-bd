@@ -47,7 +47,7 @@ assert.ok(html.includes("data/store.json"),"missing shared data loader");
 assert.ok(html.includes('id="ca-offline-data"'),"missing offline fallback");
 assert.ok(!html.includes("claude.use(")&&!html.includes("sample.json("),"Claude runtime dependency remains");
 assert.ok(html.includes("function chatResearchLink("),"missing ChatGPT research handoff");
-assert.ok(html.includes("var recentLeads=(AW||[])"),"Current Affairs source-watch leads are not rendered in the main section");
+assert.ok(!html.includes("var recentLeads=(AW||[])"),"Unverified Current Affairs source-watch leads must not be rendered in the curated main section");
 assert.ok(html.includes("window.CA_PRIORITY_REFRESH_STATUS=raw.priorityRefreshStatus||null"),"priority refresh status is not loaded by the app");
 assert.ok(html.includes("https://chatgpt.com/?q="),"ChatGPT handoff URL missing");
 assert.ok(html.includes("$('#ref').onclick=function(){refresh()}"),"Refresh must only reload the latest published snapshot");
