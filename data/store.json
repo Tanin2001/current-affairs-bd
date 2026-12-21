@@ -269120,7 +269120,9 @@
           "primaryId": "15828",
           "vac": "04"
         }
-      ]
+      ],
+      "source": "Alljobs by Teletalk public published-jobs API",
+      "lastStatus": "ok"
     },
     {
       "id": "private-dhakacareers",
@@ -269259,10 +269261,37 @@
     "result": "published"
   },
   "privateJobStatus": {
-    "status": "error",
-    "source": "DhakaCareers",
+    "source": "Alljobs by Teletalk API + JagoJobs public listings",
+    "status": "no-current-listings",
     "activeJobs": 0,
-    "changed": false,
-    "checkedAt": "2026-12-19"
+    "checkedAt": "2026-12-21T12:00:11+06:00",
+    "changed": true,
+    "message": "No verifiable current private-sector listings with source-reported deadlines were returned by the checked public sources."
+  },
+  "priorityRefreshStatus": {
+    "checkedAt": "2026-12-21T12:00:11+06:00",
+    "mode": "priority-only",
+    "currentAffairs": {
+      "status": "warning",
+      "items": 60,
+      "newItems": 18,
+      "feedSuccess": 8,
+      "feedTotal": 10,
+      "latestSourceDate": "2026-12-21"
+    },
+    "jobs": {
+      "source": "Alljobs by Teletalk public published-jobs API",
+      "status": "ok",
+      "activeJobs": 20,
+      "privateJobs": 0,
+      "privateSources": [
+        "JagoJobs public listings"
+      ],
+      "governmentOpen": 20,
+      "privateOpen": 0,
+      "changed": false
+    },
+    "result": "published",
+    "note": "Priority-only update: Current Affairs publisher leads and official job listings. General RSS/Home headlines and archive editions were not modified."
   }
 }

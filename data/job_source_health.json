@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-21T02:01:36Z",
+  "checkedAt": "2026-12-21T06:00:05Z",
   "purpose": "availability-only; not proof of a current vacancy",
   "sources": [
     {
@@ -44,7 +44,7 @@
       "httpStatus": 200,
       "finalUrl": "https://bpsc.gov.bd",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 95013,
+      "bytesRead": 94987,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -64,8 +64,18 @@
       "name": "Bangladesh Bank e-Recruitment",
       "url": "https://erecruitment.bb.org.bd",
       "category": "official-bank",
-      "status": "error",
-      "message": "<urlopen error timed out>"
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://erecruitment.bb.org.bd",
+      "contentType": "text/html; charset=utf-8",
+      "bytesRead": 246,
+      "robotsPolicy": null,
+      "signals": {
+        "jobPostingJsonLd": false,
+        "rssOrAtom": false,
+        "deadlineTerms": false,
+        "jobTerms": false
+      }
     },
     {
       "name": "DPE",
@@ -79,7 +89,7 @@
       "url": "https://ntrca.gov.bd",
       "category": "official-education",
       "status": "error",
-      "message": "<urlopen error timed out>"
+      "message": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
     },
     {
       "name": "BJSC",
@@ -89,7 +99,7 @@
       "httpStatus": 200,
       "finalUrl": "https://bjsc.gov.bd",
       "contentType": "text/html",
-      "bytesRead": 45906,
+      "bytesRead": 48129,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -120,7 +130,7 @@
       "httpStatus": 200,
       "finalUrl": "https://hris.pwd.gov.bd/",
       "contentType": "text/html; charset=UTF-8",
-      "bytesRead": 78,
+      "bytesRead": 41658,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -206,7 +216,7 @@
       "httpStatus": 200,
       "finalUrl": "https://mopa.gov.bd/",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 188470,
+      "bytesRead": 188467,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -223,7 +233,7 @@
       "httpStatus": 200,
       "finalUrl": "https://railway.gov.bd/",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 150257,
+      "bytesRead": 150255,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -247,7 +257,7 @@
       "httpStatus": 200,
       "finalUrl": "https://bangladesh.gov.bd/",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 133946,
+      "bytesRead": 133910,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -323,8 +333,22 @@
       "name": "DhakaCareers robots policy",
       "url": "https://dhakacareers.com/robots.txt",
       "category": "robots-policy",
-      "status": "error",
-      "message": "<urlopen error [Errno 101] Network is unreachable>"
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://dhakacareers.com/robots.txt",
+      "contentType": "text/plain; charset=utf-8",
+      "bytesRead": 173,
+      "robotsPolicy": {
+        "collectorAllowed": true,
+        "checkedUrl": "https://dhakacareers.com/jobs/",
+        "note": "Conservative check of all wildcard robots groups; not a vacancy feed."
+      },
+      "signals": {
+        "jobPostingJsonLd": false,
+        "rssOrAtom": false,
+        "deadlineTerms": false,
+        "jobTerms": true
+      }
     },
     {
       "name": "The CV Guy robots policy",
@@ -435,8 +459,9 @@
       "name": "MyJobs robots policy",
       "url": "https://myjobs.com.bd/robots.txt",
       "category": "robots-policy",
-      "status": "error",
-      "message": "<urlopen error timed out>"
+      "status": "http_error",
+      "httpStatus": 404,
+      "message": "HTTP Error 404: Not Found"
     },
     {
       "name": "Niyog robots policy",
@@ -554,7 +579,7 @@
       "httpStatus": 200,
       "finalUrl": "https://www.worklybd.com/jobs",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 194325,
+      "bytesRead": 195079,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -567,8 +592,18 @@
       "name": "MyJobs listings page",
       "url": "https://myjobs.com.bd/posted-jobs",
       "category": "discovery-private",
-      "status": "error",
-      "message": "<urlopen error timed out>"
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://myjobs.com.bd/posted-jobs",
+      "contentType": "text/html; charset=utf-8",
+      "bytesRead": 100998,
+      "robotsPolicy": null,
+      "signals": {
+        "jobPostingJsonLd": false,
+        "rssOrAtom": false,
+        "deadlineTerms": true,
+        "jobTerms": true
+      }
     },
     {
       "name": "Niyog jobs page",
@@ -612,7 +647,7 @@
       "httpStatus": 200,
       "finalUrl": "https://jobshathi.com/sources",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 444969,
+      "bytesRead": 444975,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -646,14 +681,28 @@
       "name": "Youth Opportunities robots policy",
       "url": "https://www.youthop.com/robots.txt",
       "category": "robots-policy",
-      "status": "error",
-      "message": "The read operation timed out"
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.youthop.com/robots.txt",
+      "contentType": "text/plain; charset=utf-8",
+      "bytesRead": 67,
+      "robotsPolicy": {
+        "collectorAllowed": true,
+        "checkedUrl": "https://www.youthop.com/robots.txt",
+        "note": "Conservative check of all wildcard robots groups; not a vacancy feed."
+      },
+      "signals": {
+        "jobPostingJsonLd": false,
+        "rssOrAtom": false,
+        "deadlineTerms": false,
+        "jobTerms": false
+      }
     }
   ],
   "summary": {
     "total": 45,
-    "reachable": 28,
-    "httpErrors": 0,
-    "errors": 17
+    "reachable": 32,
+    "httpErrors": 1,
+    "errors": 12
   }
 }
