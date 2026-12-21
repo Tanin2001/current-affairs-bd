@@ -78,6 +78,12 @@ def main() -> int:
 
     government_count = sum(1 for x in all_jobs if (x.get("sector") or "government") == "government" and is_open(x))
     private_count = sum(1 for x in all_jobs if x.get("sector") == "private" and is_open(x))
+    previous_private_status = store.get("privateJobStatus", {})
+    private_status = dict(collector.PRIVATE_JOB_STATUS)
+    private_status["activeJobs"] = private_count
+    private_status["checkedAt"] = checked_at
+    private_status["changed"] = any(previous_private_status.get(k) != private_status.get(k) for k in ("status", "activeJobs", "source"))
+    store["privateJobStatus"] = private_status
     priority_status = {
         "checkedAt": checked_at,
         "mode": "priority-only",
