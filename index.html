@@ -578,7 +578,7 @@ async function runFullUpdate(btn){
       if(latestCheck&&latestCheck!==beforeCheck){
         await window.StaticDB.reloadAll();
         var latestWatchCheck=affairsWatchCheckedAt||'';
-        contentChanged=(!!storeUpdatedAt&&storeUpdatedAt!==before)||(!!latestWatchCheck&&latestWatchCheck!==beforeWatchCheck)||true;
+        contentChanged=(!!storeUpdatedAt&&storeUpdatedAt!==before)||(!!latestWatchCheck&&latestWatchCheck!==beforeWatchCheck);
         try{var afterAffairsResponse=await fetch('data/current_affairs.json?ts='+Date.now(),{cache:'no-store'});if(afterAffairsResponse.ok){var afterAffairs=await afterAffairsResponse.text();curatedChanged=!!beforeAffairs&&afterAffairs!==beforeAffairs;}}catch(e){}
         completed=true;
         break;

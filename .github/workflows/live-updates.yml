@@ -110,7 +110,7 @@ jobs:
           python -m json.tool data/store.json > /dev/null
           python -m json.tool data/current_affairs_watch.json > /dev/null
           python -m json.tool data/job_source_health.json > /dev/null
-          python -m json.tool data/priority_status.json > /dev/null
+            python -m json.tool data/priority_status.json > /dev/null
           python scripts/validate_current_affairs.py
           node scripts/validate-store.mjs
       - name: Add source health to the run summary
@@ -176,7 +176,7 @@ jobs:
             python -m json.tool data/store.json > /dev/null
             python -m json.tool data/current_affairs_watch.json > /dev/null
             python -m json.tool data/job_source_health.json > /dev/null
-          python -m json.tool data/priority_status.json > /dev/null
+            python -m json.tool data/priority_status.json > /dev/null
             node scripts/validate-store.mjs
           fi
 
@@ -206,7 +206,7 @@ jobs:
             python -m json.tool data/store.json > /dev/null
             python -m json.tool data/current_affairs_watch.json > /dev/null
             python -m json.tool data/job_source_health.json > /dev/null
-          python -m json.tool data/priority_status.json > /dev/null
+            python -m json.tool data/priority_status.json > /dev/null
             node scripts/validate-store.mjs
             sleep 5
           done
