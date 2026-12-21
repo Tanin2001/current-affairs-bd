@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T12:20:01+06:00",
+  "updatedAt": "2026-12-21T12:21:10+06:00",
   "note": "Historical archives use up to 30 linked newspaper clippings per month from the Bangladesh Parliament Library e-Clipping service for 2025 and 2026; these are selected linked headlines, not full-text newspaper reproductions. Curated exam-focused Current Affairs are maintained separately in data/current_affairs.json, with Bangladesh and International categories and related MCQs in Quiz Center. The live RSS/Teletalk collector runs on an approximate 15-minute GitHub Actions schedule.",
   "editions": [
     {
@@ -269486,7 +269486,7 @@
           "note": "Listed publicly by JagoJobs. The source did not publish an application deadline; verify it on the original listing/employer page. Confirm eligibility and all instructions on the original listing and employer page.",
           "link": "https://jagojobs.com/blog/bn/68",
           "added": "2026-12-21",
-          "status": "open",
+          "status": "not-listed",
           "sector": "private",
           "source": "JagoJobs public listing"
         },
@@ -269502,7 +269502,7 @@
           "note": "Listed publicly by JagoJobs. The source did not publish an application deadline; verify it on the original listing/employer page. Confirm eligibility and all instructions on the original listing and employer page.",
           "link": "https://jagojobs.com/blog/bn/66",
           "added": "2026-12-21",
-          "status": "open",
+          "status": "not-listed",
           "sector": "private",
           "source": "JagoJobs public listing"
         },
@@ -269518,7 +269518,7 @@
           "note": "Listed publicly by JagoJobs. The source did not publish an application deadline; verify it on the original listing/employer page. Confirm eligibility and all instructions on the original listing and employer page.",
           "link": "https://jagojobs.com/blog/bn/65",
           "added": "2026-12-21",
-          "status": "open",
+          "status": "not-listed",
           "sector": "private",
           "source": "JagoJobs public listing"
         },
@@ -269534,7 +269534,7 @@
           "note": "Listed publicly by JagoJobs. The source did not publish an application deadline; verify it on the original listing/employer page. Confirm eligibility and all instructions on the original listing and employer page.",
           "link": "https://jagojobs.com/blog/bn/56",
           "added": "2026-12-21",
-          "status": "open",
+          "status": "not-listed",
           "sector": "private",
           "source": "JagoJobs public listing"
         },
@@ -269550,7 +269550,7 @@
           "note": "Listed publicly by JagoJobs. The source did not publish an application deadline; verify it on the original listing/employer page. Confirm eligibility and all instructions on the original listing and employer page.",
           "link": "https://jagojobs.com/blog/bn/55",
           "added": "2026-12-21",
-          "status": "open",
+          "status": "not-listed",
           "sector": "private",
           "source": "JagoJobs public listing"
         },
@@ -269566,7 +269566,7 @@
           "note": "Listed publicly by JagoJobs. The source did not publish an application deadline; verify it on the original listing/employer page. Confirm eligibility and all instructions on the original listing and employer page.",
           "link": "https://jagojobs.com/blog/bn/52",
           "added": "2026-12-21",
-          "status": "open",
+          "status": "not-listed",
           "sector": "private",
           "source": "JagoJobs public listing"
         },
@@ -269582,7 +269582,7 @@
           "note": "Listed publicly by JagoJobs. The source did not publish an application deadline; verify it on the original listing/employer page. Confirm eligibility and all instructions on the original listing and employer page.",
           "link": "https://jagojobs.com/blog/bn/51",
           "added": "2026-12-21",
-          "status": "open",
+          "status": "not-listed",
           "sector": "private",
           "source": "JagoJobs public listing"
         },
@@ -269598,7 +269598,7 @@
           "note": "Listed publicly by JagoJobs. The source did not publish an application deadline; verify it on the original listing/employer page. Confirm eligibility and all instructions on the original listing and employer page.",
           "link": "https://jagojobs.com/blog/bn/50",
           "added": "2026-12-21",
-          "status": "open",
+          "status": "not-listed",
           "sector": "private",
           "source": "JagoJobs public listing"
         }
@@ -269745,13 +269745,13 @@
   "privateJobStatus": {
     "source": "Alljobs by Teletalk API + JagoJobs public listings",
     "status": "ok",
-    "activeJobs": 11,
-    "checkedAt": "2026-12-21T12:20:01+06:00",
-    "changed": false,
+    "activeJobs": 3,
+    "checkedAt": "2026-12-21T12:21:10+06:00",
+    "changed": true,
     "message": ""
   },
   "priorityRefreshStatus": {
-    "checkedAt": "2026-12-21T12:20:01+06:00",
+    "checkedAt": "2026-12-21T12:21:10+06:00",
     "mode": "priority-only",
     "currentAffairs": {
       "status": "warning",
@@ -269765,12 +269765,12 @@
       "source": "Alljobs by Teletalk public published-jobs API",
       "status": "ok",
       "activeJobs": 20,
-      "privateJobs": 11,
+      "privateJobs": 3,
       "privateSources": [
         "JagoJobs public listings"
       ],
       "governmentOpen": 20,
-      "privateOpen": 11,
+      "privateOpen": 3,
       "changed": false
     },
     "result": "published",
