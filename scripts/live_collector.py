@@ -509,6 +509,12 @@ class JagoJobsHomepageParser(HTMLParser):
             return
         path = urlparse(href).path
         parts = [part for part in path.split("/") if part]
+        # Employer blogs and article links sometimes inherit the previous
+        # company heading; they are not job circulars.
+        if any(part.casefold() in {"blog", "blogs", "article", "articles", "news"} for part in parts):
+            return
+        if label.casefold().startswith("বিস্তারিত") or label.casefold().startswith("details"):
+            return
         if "company-jobs" in parts:
             if "view all" not in label.casefold():
                 self.company = label
