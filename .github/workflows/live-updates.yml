@@ -32,9 +32,10 @@ permissions:
   contents: write
 
 concurrency:
-  group: live-content-update-primary
-  # A newer push supersedes an older queued priority refresh; avoid stale runs blocking the latest code.
-  cancel-in-progress: true
+  # Isolate runs so a stale runner cannot block a new priority refresh.
+  # The publishing step already fetches latest main and retries safe merges.
+  group: live-content-update-${{ github.run_id }}
+  cancel-in-progress: false
 
 jobs:
   update-live-content:
