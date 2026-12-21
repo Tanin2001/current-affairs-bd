@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-21T12:14:28+06:00",
+  "checkedAt": "2026-12-21T12:16:53+06:00",
   "mode": "priority-only",
   "currentAffairs": {
     "status": "warning",
@@ -13,12 +13,12 @@
     "source": "Alljobs by Teletalk public published-jobs API",
     "status": "ok",
     "activeJobs": 20,
-    "privateJobs": 0,
+    "privateJobs": 11,
     "privateSources": [
       "JagoJobs public listings"
     ],
     "governmentOpen": 20,
-    "privateOpen": 0,
+    "privateOpen": 11,
     "changed": true
   },
   "result": "published",

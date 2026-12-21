@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-21T06:14:20Z",
+  "checkedAt": "2026-12-21T06:16:46Z",
   "purpose": "availability-only; not proof of a current vacancy",
   "sources": [
     {
@@ -99,7 +99,7 @@
       "httpStatus": 200,
       "finalUrl": "https://bjsc.gov.bd",
       "contentType": "text/html",
-      "bytesRead": 46323,
+      "bytesRead": 49805,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -216,7 +216,7 @@
       "httpStatus": 200,
       "finalUrl": "https://mopa.gov.bd/",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 188467,
+      "bytesRead": 188470,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
