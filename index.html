@@ -98,7 +98,7 @@ a.src{text-decoration:none;color:var(--g1);background:#e7f6f0;margin-left:6px;fo
 (function(){
 var CAT={bd:['🇧🇩','Bangladesh','বাংলাদেশ','#0a7556'],pol:['🏛','Politics','রাজনীতি','#6d4bd1'],eco:['💹','Economy','অর্থনীতি','#e08a00'],intl:['🌍','International','আন্তর্জাতিক','#1e6fd9'],sci:['🔬','Science & Tech','বিজ্ঞান ও প্রযুক্তি','#0f9aa8'],sport:['🏏','Sports','ক্রীড়া','#e5484d'],env:['🌱','Environment','পরিবেশ','#4f9d2d'],days:['📌','Important Days','গুরুত্বপূর্ণ দিবস','#a15c1b'],awd:['🏆','Awards & Books','পুরস্কার ও বই','#c2336f'],edu:['🎓','Education & Jobs','শিক্ষা ও চাকরি','#3f51b5'],law:['⚖️','Law & Justice','আইন ও বিচার','#7a5230'],hlt:['🩺','Health','স্বাস্থ্য','#d6336c'],frn:['🤝','Foreign Affairs','পররাষ্ট্র','#0b7285'],def:['🛡️','Defence','প্রতিরক্ষা','#475569']};
 var COL={daily:'editions',monthly:'months',yearly:'years'},NM={daily:['Daily','দৈনিক'],monthly:['Monthly','মাসিক'],yearly:['Yearly','বার্ষিক']};
-var L='both',tab='home',cat='all',J={},P={},D={},A=[],AW=[],affairsWatchCheckedAt='',privateJobStatus=null,dg='all',dsel=null,sq='',sd='',HI=[],WR=[],MB=[],autoDone=false,calD=null,calOpen=false,lastSync=null,JCHK='',jf='latest',jc='all',AI={q:'',en:'',bn:'',busy:false},S={daily:{},monthly:{},yearly:{}},C={daily:null,monthly:null,yearly:null},BM={},loaded=false,storeUpdatedAt=null,collectorStatus=null,busy=false,defer=null,Q=null;
+var L='both',tab='home',cat='all',J={},P={},D={},A=[],AW=[],affairsWatchCheckedAt='',affairsWatchFeedSuccess=0,affairsWatchFeedTotal=0,privateJobStatus=null,dg='all',dsel=null,sq='',sd='',HI=[],WR=[],MB=[],autoDone=false,calD=null,calOpen=false,lastSync=null,JCHK='',jf='latest',jc='all',AI={q:'',en:'',bn:'',busy:false},S={daily:{},monthly:{},yearly:{}},C={daily:null,monthly:null,yearly:null},BM={},loaded=false,storeUpdatedAt=null,collectorStatus=null,busy=false,defer=null,Q=null;
 var $=function(s){return document.querySelector(s)};
 function h(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
 function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){}return null}
@@ -122,7 +122,7 @@ window.StaticDB={
       if(!response.ok)throw new Error('Shared data file could not be loaded: '+response.status);
       raw=await response.json();
       try{var caResponse=await fetch('data/current_affairs.json?ts='+Date.now(),{cache:'no-store'});if(caResponse.ok)raw.currentAffairs=await caResponse.json();}catch(caError){raw.currentAffairs=raw.currentAffairs||[];}
-      try{var watchResponse=await fetch('data/current_affairs_watch.json?ts='+Date.now(),{cache:'no-store'});if(watchResponse.ok){var watchData=await watchResponse.json();raw.currentAffairsWatch=watchData.items||[];raw.currentAffairsWatchCheckedAt=watchData.checkedAt||'';raw.currentAffairsWatchStatus=watchData.status||'';}}catch(watchError){raw.currentAffairsWatch=raw.currentAffairsWatch||[];}
+      try{var watchResponse=await fetch('data/current_affairs_watch.json?ts='+Date.now(),{cache:'no-store'});if(watchResponse.ok){var watchData=await watchResponse.json();raw.currentAffairsWatch=watchData.items||[];raw.currentAffairsWatchCheckedAt=watchData.checkedAt||'';raw.currentAffairsWatchStatus=watchData.status||'';raw.currentAffairsWatchFeedSuccess=watchData.feedSuccess||0;raw.currentAffairsWatchFeedTotal=watchData.feedTotal||0;}}catch(watchError){raw.currentAffairsWatch=raw.currentAffairsWatch||[];}
     }catch(networkError){
       var embedded=document.getElementById('ca-offline-data');
       if(!embedded)throw networkError;
@@ -138,6 +138,8 @@ window.StaticDB={
     });
     storeUpdatedAt=raw.updatedAt||null;
     collectorStatus=raw.collectorStatus||null;
+    privateJobStatus=raw.privateJobStatus||null;
+    affairsWatchFeedSuccess=raw.currentAffairsWatchFeedSuccess||0;affairsWatchFeedTotal=raw.currentAffairsWatchFeedTotal||0;
     window.CA_PRIORITY_REFRESH_STATUS=raw.priorityRefreshStatus||null;
     S.daily={};S.monthly={};S.yearly={};D={};P={};J={};A=data.currentAffairs||[];AW=data.currentAffairsWatch||[];affairsWatchCheckedAt=raw.currentAffairsWatchCheckedAt||'';privateJobStatus=null;JCHK='';
     (data.editions||[]).forEach(function(v){if(v&&v.date)S.daily[v.date]=v});
@@ -330,7 +332,7 @@ function isNew(j){var k=lkey(j);if(!k)return false;var d=(new Date()-new Date(k+
 function jlist(){return Object.keys(J).map(function(k){return J[k]}).sort(function(x,y){var a=dleft(x),b=dleft(y);if((a<0)!==(b<0))return a<0?1:-1;if(jf==='latest'||jf==='open'&&false)return lkey(y)<lkey(x)?-1:lkey(y)>lkey(x)?1:0;return a<0?b-a:a-b})}
 function jobsPreview(a){var l=jlist().filter(function(j){return dleft(j)>=0}).slice(0,3);if(!l.length)return;var hd=h('h3','sh','💼 '+(L==='en'?'Job Circulars – closing soon':'চাকরির বিজ্ঞপ্তি – শিগগির শেষ'));var m=h('a','',L==='en'?'See all ›':'সব দেখুন ›');m.onclick=function(){goTab('jobs')};hd.appendChild(m);a.appendChild(hd);l.forEach(function(j){jobCard(a,j)})}
 function rJobs(a){var all=jlist(),sector=window.CA_JOB_SECTOR||'government';window.CA_JOB_SECTOR=sector;var sectorAll=all.filter(function(j){return (j.sector||'government')===sector});var open=sectorAll.filter(function(j){return dleft(j)>=0});
-  var hc=h('div','card hero');hc.appendChild(h('h2','',sector==='private'?(L==='en'?'🏢 Private Job Circulars':'🏢 বেসরকারি চাকরির বিজ্ঞপ্তি'):(L==='en'?'💼 Government Job Circulars':'💼 সরকারি চাকরির বিজ্ঞপ্তি')));hc.appendChild(h('p','',N(open.length)+(L==='en'?' open circulars':'টি চলমান বিজ্ঞপ্তি')+(sector==='private'?(L==='en'?' • Auto-collected where source listings are available':' • উৎসে বিজ্ঞপ্তি থাকলে স্বয়ংক্রিয়ভাবে সংগ্রহ'):(JCHK?' • '+(L==='en'?'Govt source checked ':'সরকারি উৎস পরীক্ষা ')+fd(JCHK):''))));a.appendChild(hc);
+  var hc=h('div','card hero');hc.appendChild(h('h2','',sector==='private'?(L==='en'?'🏢 Private Job Circulars':'🏢 বেসরকারি চাকরির বিজ্ঞপ্তি'):(L==='en'?'💼 Government Job Circulars':'💼 সরকারি চাকরির বিজ্ঞপ্তি')));hc.appendChild(h('p','',N(open.length)+(L==='en'?' open circulars':'টি চলমান বিজ্ঞপ্তি')+(sector==='private'?(L==='en'?' • Auto-collected where source listings are available':' • উৎসে বিজ্ঞপ্তি থাকলে স্বয়ংক্রিয়ভাবে সংগ্রহ'):(JCHK?' • '+(L==='en'?'Govt source checked ':'সরকারি উৎস পরীক্ষা ')+fd(JCHK):''))));var jobChecked=(collectorStatus&&collectorStatus.jobs&&collectorStatus.jobs.checkedAt)||(collectorStatus&&collectorStatus.checkedAt);if(jobChecked)hc.appendChild(h('div','src',(L==='en'?'Last source check: ':'সর্বশেষ উৎস পরীক্ষা: ')+new Date(jobChecked).toLocaleString(L==='en'?'en-GB':'bn-BD')));if(sector==='private'&&privateJobStatus)hc.appendChild(h('div','src',(L==='en'?'Private source status: ':'বেসরকারি উৎসের অবস্থা: ')+(privateJobStatus.status||'unknown')+' • '+N(privateJobStatus.activeJobs||0)+(L==='en'?' active listings':'টি চলমান বিজ্ঞপ্তি')));a.appendChild(hc);
   var sectors=h('div','chips');
   [['government',L==='en'?'🏛 Government Jobs':'🏛 সরকারি চাকরি'],['private',L==='en'?'🏢 Private Jobs':'🏢 বেসরকারি চাকরি']].forEach(function(x){var b=h('button','chip'+(sector===x[0]?' on':''),x[1]);b.onclick=function(){window.CA_JOB_SECTOR=x[0];jf='open';jc='all';render()};sectors.appendChild(b)});a.appendChild(sectors);
   var pc=h('div','card');pc.appendChild(h('b','',sector==='private'?(L==='en'?'Private job portals':'বেসরকারি চাকরির পোর্টাল'):(L==='en'?'Official government portals':'সরকারি চাকরির অফিসিয়াল পোর্টাল')));var pl=h('div','pl');pl.style.marginTop='8px';
@@ -391,6 +393,7 @@ function rCurrentAffairs(a){
   head.appendChild(h('h2','',L==='en'?'📚 Current Affairs':'📚 কারেন্ট অ্যাফেয়ার্স'));
   head.appendChild(h('p','',L==='en'?'Exam-focused Bangladesh and international affairs, with expandable Bangla explanations.':'চাকরির পরীক্ষার উপযোগী বাংলাদেশ ও আন্তর্জাতিক সাম্প্রতিক বিষয়াবলি—বিস্তারিত জানতে প্রতিটি তথ্য খুলুন।'));
   head.appendChild(h('div','src',N(all.length)+(L==='en'?' curated affairs':'টি বাছাইকৃত তথ্য')));
+  if(affairsWatchCheckedAt)head.appendChild(h('div','src',(L==='en'?'Latest source check: ':'সর্বশেষ সূত্র পরীক্ষা: ')+new Date(affairsWatchCheckedAt).toLocaleString(L==='en'?'en-GB':'bn-BD')+' • '+N(affairsWatchFeedSuccess)+'/'+N(affairsWatchFeedTotal)+(L==='en'?' feeds OK':'টি feed সচল')));
   var latestCuratedDate=all.length?String(all[0].date||''):'';
   head.appendChild(h('div','src',(L==='en'?'Latest curated event date: ':'সর্বশেষ সংযোজিত ঘটনার তারিখ: ')+(latestCuratedDate||'—')));
   head.appendChild(h('p','src',L==='en'?'This section changes only when source-checked bilingual entries are committed to data/current_affairs.json. The 15-minute RSS collector does not update this curated list.':'এই বিভাগে কেবল মূল সূত্র যাচাই করে বাংলা-ইংরেজি তথ্য data/current_affairs.json-এ Commit হলেই নতুন তথ্য আসে। ১৫ মিনিটের RSS Collector এই তালিকা আপডেট করে না।'));
@@ -566,7 +569,7 @@ async function runFullUpdate(btn){
     }
     toast(L==='en'?'Priority update started: Current Affairs source leads and Government/Private Jobs first; other news and archives are secondary. Waiting for results…':'Priority update শুরু হয়েছে: Current Affairs-এর নতুন সূত্র, বেসরকারি ও সরকারি চাকরি, তারপর খবর ও আর্কাইভ। ফলাফলের অপেক্ষা করছি…');
     var completed=false,contentChanged=false,curatedChanged=false;
-    for(var attempt=0;attempt<18;attempt++){
+    for(var attempt=0;attempt<60;attempt++){
       await new Promise(function(resolve){setTimeout(resolve,10000)});
       await window.StaticDB.reloadAll();
       var latestCheck=(window.CA_PRIORITY_REFRESH_STATUS&&window.CA_PRIORITY_REFRESH_STATUS.checkedAt)||(collectorStatus&&collectorStatus.checkedAt)||'';
