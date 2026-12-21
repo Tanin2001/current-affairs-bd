@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-21T12:20:50+06:00",
+  "checkedAt": "2026-12-21T12:22:51+06:00",
   "status": "warning",
   "feedSuccess": 8,
   "feedTotal": 12,
-  "newItems": 0,
-  "translatedTitles": 0,
+  "newItems": 1,
+  "translatedTitles": 1,
   "feeds": [
     {
       "source": "Bangla News 24",
@@ -108,6 +108,19 @@
       "summary": "The proposed financing programme comprises four windows with a potential financing of $10 billion in total.",
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/economy/banking/govt-panels-assess-world-banks-10b-programme-3b-banking-reform-1638746",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-b494c5e41dadadf6",
+      "category": "bd",
+      "date": "2026-12-21",
+      "title": "132 BGB platoons deployed across 11 districts to maintain law and order",
+      "title_bn": "আইন-শৃঙ্খলা বজায় রাখার জন্য 11টি জেলায় 132টি BGB প্লাটুনের মোতায়েন",
+      "summary": "The BGB headquarters&#039; monitoring cell is maintaining technology-based surveillance to closely monitor the field situation and ensure coordination.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/bangladesh/132-bgb-platoons-deployed-across-11-districts-maintain-law-and-order-1638801",
       "language": "en",
       "verified": false,
       "recordType": "publisher-headline"
