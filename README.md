@@ -1,41 +1,54 @@
 # Current Affairs BD
 
-A free, independent GitHub Pages website based on the original Claude-exported HTML. The original design, navigation and study features are retained; the app does not require Claude's artifact runtime.
+A free, independent GitHub Pages website based on the original exported HTML. The site keeps its study features and does not require an AI API key or paid content API.
 
 ## Live website
+
 https://tanin2001.github.io/current-affairs-bd/
 
 ## Main files
-- `index.html`: website interface and Refresh button.
-- `data/store.json`: shared news, daily editions, newspaper digest, quizzes, job preparation and job circulars.
-- `scripts/live_collector.py`: free RSS headline and official Teletalk job-list collector.
-- `.github/workflows/live-updates.yml`: primary scheduled collector (four times per hour, every 15 minutes).
-- `.github/workflows/live-updates-backup.yml`: manual fallback collector; it has no schedule, so it cannot duplicate the primary schedule.
-- `.github/workflows/validate-content.yml` and `scripts/validate-store.mjs`: data and app validation.
-- `sw.js`, `manifest.webmanifest`, `icon.svg`: installable PWA and offline support.
+
+- `index.html`: website interface, ordinary snapshot reload and the ⚡ priority-update button.
+- `data/current_affairs.json`: curated, source-checked bilingual affairs and linked MCQs.
+- `data/current_affairs_watch.json`: fresh publisher leads awaiting independent editorial verification.
+- `data/store.json`: published job circulars and the shared website data.
+- `data/priority_status.json`: lightweight status file polled by the ⚡ button.
+- `scripts/current_affairs_watch.py`: RSS/source-watch collector and exam-relevance filter.
+- `scripts/priority_refresh.py`: priority-only Current Affairs and job refresh.
+- `scripts/live_collector.py`: Alljobs by Teletalk and JagoJobs job collection.
+- `scripts/job_source_probe.py`: source reachability and robots-policy checks.
+- `.github/workflows/live-updates.yml`: priority collector, scheduled every two hours (Asia/Dhaka), plus push and manual triggers.
+- `.github/workflows/archive-updates.yml`: separate historical archive refresh.
+- `.github/workflows/live-updates-backup.yml`: manual fallback collector.
 
 ## How updates work
-1. GitHub Actions runs a background collector on the primary 15-minute UTC schedule. GitHub may delay or skip scheduled jobs, so the schedule is approximate rather than an exact guarantee.
-2. The ⚡ one-click button is a separate **priority-only** path. It asks the Cloudflare Worker `current-affairs-one-click` to dispatch `live-updates.yml` with `priority_only=true`. That path refreshes the Current Affairs publisher-source watch and Government/Private Job records first. It skips general Home RSS headlines, digest editions and archive roll-ups. The GitHub Actions concurrency group for this path is separate from the background collector, so a running Home/news update does not hold up the priority job.
-3. Current Affairs has two layers: `data/current_affairs.json` contains fully curated bilingual affairs and linked MCQs; `data/current_affairs_watch.json` contains fresh publisher leads displayed in the Current Affairs section with a clear **unverified source lead** label. The automated collector does not invent full explanations or MCQs. A lead becomes a curated affair only after independent source checking and editorial review.
-4. Government jobs are collected from the public Alljobs by Teletalk API, with the legacy official Teletalk live-jobs index as fallback. Private posts are collected from Alljobs when its API supplies them and from a small JagoJobs public-listing parser when the latest robots check permits it and a source-reported deadline can be read. Other portals (including Bdjobs, whose robots policy disallows this collector) remain discovery links until a permitted feed/API is confirmed. The collector stores only the job title, employer, dates, source and original listing link; applicants should confirm details on the employer's original circular.
-5. The ↻ Refresh button reloads the latest published snapshot already available on GitHub Pages. It does not launch a collector. The website also reloads data at startup, every five minutes while open, and when the tab becomes visible again.
-6. The Worker keeps the private `GITHUB_TOKEN` as a secret; the token is never exposed in `index.html` or the browser. The Worker checks its secret, applies a short cooldown and dispatches the priority-only workflow.
+
+1. **Scheduled priority refresh:** GitHub Actions runs the Current Affairs source-watch and Government/Private Job collectors every two hours in the Asia/Dhaka timezone. GitHub may delay a scheduled run, so this is an approximate schedule rather than an exact-minute guarantee.
+2. **⚡ one-click update:** the button asks the Cloudflare Worker `current-affairs-one-click` to dispatch `live-updates.yml` with `priority_only=true`. It prioritises Current Affairs source leads and job circulars, validates the published data, and writes a status update to `data/priority_status.json`. The page polls that status and reloads the latest published data when the run completes.
+3. **What priority mode skips:** it intentionally does not refresh Home RSS headlines, newspaper digests or historical archive roll-ups. Home RSS collection is a separate background/manual path; the archive has its own workflow. The ordinary ↻ button only reloads the latest snapshot and does not start a collector.
+4. **Current Affairs has two layers:** `data/current_affairs.json` contains fully curated bilingual explanations and linked MCQs. `data/current_affairs_watch.json` contains recent publisher leads shown separately with an unverified-source warning. The automated source-watch does not invent full explanations or MCQs and never promotes a lead into the curated list by itself.
+5. **Jobs:** Government vacancies are collected from the public Alljobs by Teletalk API, with official source links. Private vacancies are collected from Alljobs when supplied and from JagoJobs public listings when a current employer post can be verified. Some JagoJobs posts do not state an application deadline; those cards explicitly say so and link to the original listing. Applicants must verify the employer's original circular before applying.
+6. **Other job portals:** Bdjobs is kept as a discovery link because its robots policy disallows general crawling. Other portals remain discovery links until a permitted, reliable feed/API or parser is verified. The collector does not fabricate vacancy titles or deadlines.
+7. **Page polling:** the website reloads published data at startup, every five minutes while open, and when the tab becomes visible again. The five-minute page check does not run a collector; it only looks for data already published by GitHub Actions.
+8. **Worker security:** the Cloudflare Worker keeps the private `GITHUB_TOKEN` in Worker Secrets. The token is never exposed in `index.html` or browser code. The Worker checks that the secret is configured, applies a short cooldown and dispatches the priority-only workflow.
+
 ## Reliability and limits
-- Collectors retry transient feed failures and preserve still-valid previously published job records when a source is unavailable or cannot be parsed. Bdjobs robots.txt disallows general crawlers, so automated Bdjobs scraping is disabled. Probdjobs terms prohibit automated bots and bulk scraping without written permission. Official BPSC, Bangladesh Bank, DPE, NTRCA and related portals are currently monitored for reachability, not yet parsed into vacancy records. DhakaCareers is retained as a source-register/manual discovery candidate unless a repeatable public listing parser can be verified.
-- Collector status reports feed success counts and the last check time. Some publisher feeds may be unavailable, delayed, incomplete or change format.
-- RSS headlines are kept in their original language. The collector does not provide verified automatic translation or AI-written analysis.
-- GitHub Actions scheduling and GitHub Pages deployment are controlled by GitHub and cannot be guaranteed to run at an exact minute.
-- The site is static and free to host. One-tap collection is handled by the separate Cloudflare Worker; keep its GitHub credential in Worker Secrets and never place a personal access token in `index.html`.
+
+- The priority workflow validates JSON and curated affairs, runs offline collector regression tests, checks the protected Worker health endpoint and retries safe publication after refreshing from the latest `main` branch.
+- Priority runs replace older priority runs so a stale run cannot block a newer refresh. Archive and manual-backup runs queue behind priority updates.
+- Collector status reports source-check time and feed success counts. Some publisher feeds may be unavailable, delayed, incomplete or change format.
+- RSS headlines stay in their publisher's original language; automatic translations are not treated as verified.
+- The static site and GitHub Actions are controlled by GitHub, so exact deployment and schedule timing cannot be guaranteed.
+- The site is free to host but the repository is public. Never put passwords, API keys, personal data or private notes in repository files.
 
 ## Shared updates with ChatGPT and Claude
-Both assistants should update the same `data/store.json` file, preserving its schema and existing records. Read `AI_UPDATE_GUIDE_BN.md` before preparing a researched edition. Claude's standard GitHub connector may read repository files; direct commits require Claude Code with GitHub write access. ChatGPT's GitHub permission does not grant Claude access.
+
+Both assistants should update the same repository while preserving the existing data schema. Read `AI_UPDATE_GUIDE_BN.md` before preparing a researched edition. The ChatGPT research handoff opens a prefilled task in the user's own ChatGPT session; it requires the user to be signed in and approve the work. The website does not run ChatGPT unattended and does not need an OpenAI API key.
 
 ## Browser backup
-The Admin panel exports and imports JSON backups. An import is stored only in that browser/device; it does not automatically update GitHub. To publish shared updates, commit the updated `data/store.json` file to `main`.
 
-## Privacy
-This repository is public because GitHub Free Pages sites are public. Never put passwords, API keys, personal data or private notes in repository files.
+The Admin panel exports and imports JSON backups. An import is stored only in that browser/device; it does not automatically update GitHub. To publish shared updates, commit the updated data file to `main`.
 
 ## Historical archive coverage
+
 The 2026 monthly and yearly archives were reconstructed from public parliamentary press-clipping archives and cited reporting. Daily entries are key-date snapshots, not a complete reconstruction of the private Claude Artifact database. Monthly archives contain a phone-friendly selection of linked clippings, not every full-text newspaper article.
