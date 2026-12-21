@@ -63,6 +63,13 @@ WATCH_EXCLUDE = (
     "হাজারো বিক্ষোভকারী", "মালয়েশিয়ায় ক্ষমতাসীন জোটে ভাঙন",
     "স্থানীয় সরকার নির্বাচন অবাধ, সুষ্ঠু ও উৎসবমুখর করার আহ্বান রাষ্ট্রপতির",
     "বিস্মিত আইজেনকট", "নেতানিয়াহু এ কী করেছেন",
+    "জারাশ নগরী", "নবীজির দুই বাণিজ্য সফরের খোঁজে",
+    "রমজানে পণ্যের দাম সাশ্রয়ী রাখার সুপারিশ",
+    "রমজানে পণ্যের দাম সাশ্রয়ী রাখার সুপারিশ",
+    "স্থানীয় সরকার নির্বাচন অবাধ, সুষ্ঠু ও উৎসবমুখর করার আহ্বান রাষ্ট্রপতির",
+    "স্থানীয় সরকার নির্বাচন অবাধ, সুষ্ঠু ও উৎসবমুখর করার আহ্বান রাষ্ট্রপতির",
+    "ঢাকার বায়ুদূষণ আবার", "ঢাকার বায়ুদূষণ আবার", "air pollution again",
+    "সংস্কারের ৯০ শতাংশ চ্যালেঞ্জ বাস্তবায়নে",
 )
 
 def watch_relevance(title: str, summary: str = "") -> bool:
@@ -146,12 +153,12 @@ def main() -> int:
 
                 title = (entry.get("title") or "").strip()
                 summary = (entry.get("description") or "").strip()
-                if not title or not watch_relevance(title, summary):
-                    continue
-
                 url = canonical(entry["url"])
                 ident = "watch-" + hashlib.sha1(url.encode("utf-8")).hexdigest()[:16]
                 old = previous.get(ident, {})
+                if not title or not watch_relevance(title, summary + " " + old.get("title_bn", "")):
+                    continue
+
                 found[ident] = {
                     "id": ident,
                     "category": category_for(source, language, title, summary),
@@ -189,7 +196,7 @@ def main() -> int:
             # surviving indefinitely when their original publisher feed is unavailable.
             title = (item.get("title") or "").strip()
             summary = (item.get("summary") or "").strip()
-            if not title or not watch_relevance(title, summary):
+            if not title or not watch_relevance(title, summary + " " + item.get("title_bn", "")):
                 continue
             item = dict(item)
             item["category"] = category_for(
