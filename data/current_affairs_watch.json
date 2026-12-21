@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-21T12:11:52+06:00",
+  "checkedAt": "2026-12-21T12:14:02+06:00",
   "status": "warning",
   "feedSuccess": 8,
   "feedTotal": 12,
@@ -11,7 +11,7 @@
       "source": "Bangla News 24",
       "status": "error",
       "items": 0,
-      "message": "Request failed after 2 attempts: HTTP Error 404: Not Found"
+      "message": "Request failed after 2 attempts: HTTP Error 403: Forbidden"
     },
     {
       "source": "Prothom Alo",
@@ -69,7 +69,7 @@
     {
       "source": "UN News",
       "status": "ok",
-      "items": 0
+      "items": 4
     }
   ],
   "items": [
