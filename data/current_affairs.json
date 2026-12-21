@@ -5167,5 +5167,131 @@
         "url": "https://www.bssnews.net/news-flash/458572"
       }
     ]
+  },
+  {
+    "id": "2026-12-20-btrc-extended-900mhz-spectrum-auction",
+    "date": "2026-12-20",
+    "eventDate": "২০ ডিসেম্বর ২০২৬ (ঘোষণা); ২১ ডিসেম্বর ২০২৬ (নিলামের নির্ধারিত তারিখ)",
+    "publishedDate": "2026-12-20",
+    "category_bn": "বাংলাদেশ বিষয়াবলি",
+    "category_en": "Bangladesh Affairs",
+    "title_bn": "বর্ধিত ৯০০ মেগাহার্টজ ব্যান্ডে ৮.৪ মেগাহার্টজ স্পেকট্রাম নিলামের ঘোষণা",
+    "title_en": "BTRC announces an auction of 8.4 MHz in the extended 900 MHz spectrum band",
+    "place_bn": "ঢাকা, বাংলাদেশ",
+    "details_bn": "বাংলাদেশ টেলিযোগাযোগ নিয়ন্ত্রণ কমিশন (BTRC) ২০ ডিসেম্বর ২০২৬ জানায়, ২১ ডিসেম্বর বর্ধিত ৯০০ মেগাহার্টজ ব্যান্ডের ৮.৪ মেগাহার্টজ স্পেকট্রাম নিলামে তোলা হবে। প্রথম পর্যায়ে ভিত্তিমূল্য নির্ধারণ করা হয় প্রতি মেগাহার্টজ ২১৪ কোটি টাকা। BTRC-এর নির্দেশনা অনুযায়ী, স্পেকট্রামটি সাতটি ব্লকে তিন ধাপে বিক্রি করার পরিকল্পনা করা হয়; প্রথম ব্লক ২.৪০ মেগাহার্টজ এবং পরের ছয়টি ব্লক প্রতিটি ১ মেগাহার্টজ। দ্বিতীয় পর্যায়ের ব্লকগুলোর ভিত্তিমূল্য প্রতি মেগাহার্টজ ১৭৮ কোটি টাকা। ৯০০ মেগাহার্টজের মতো low-band spectrum শহর, গ্রাম ও প্রত্যন্ত এলাকায় মোবাইল নেটওয়ার্কের কভারেজ এবং ভবনের ভেতরে সংকেত উন্নত করতে সহায়ক। এটি নিলামের ঘোষিত পরিকল্পনা; ঘোষণার তথ্যকে নিলামের চূড়ান্ত ফলাফল হিসেবে ধরা যাবে না।",
+    "details_en": "On 20 December 2026, the Bangladesh Telecommunication Regulatory Commission (BTRC) announced that it would auction 8.4 MHz of spectrum in the extended 900 MHz band on 21 December. The first-phase base price was set at Tk 214 crore per MHz. BTRC's instructions divided the spectrum into seven blocks to be offered in three phases: the first block is 2.40 MHz and each of the next six blocks is 1 MHz. The second-phase base price was set at Tk 178 crore per MHz. Low-band spectrum such as 900 MHz can improve mobile coverage in cities, rural and remote areas, and indoor locations. This entry records the announced auction plan, not the final auction result.",
+    "why_bn": "BTRC, মোবাইল স্পেকট্রাম, ৯০০ মেগাহার্টজ ব্যান্ড, 2G/3G/4G/5G নেটওয়ার্ক এবং টেলিযোগাযোগ নিয়ন্ত্রণ—প্রযুক্তি ও সাধারণ জ্ঞানভিত্তিক নিয়োগ পরীক্ষার গুরুত্বপূর্ণ বিষয়।",
+    "source_url": "https://www.bssnews.net/others/458640",
+    "source_name": "Bangladesh Sangbad Sangstha (BSS); BTRC auction instructions cited in report",
+    "facts": [
+      {
+        "label_bn": "নিয়ন্ত্রক সংস্থা",
+        "value_bn": "বাংলাদেশ টেলিযোগাযোগ নিয়ন্ত্রণ কমিশন (BTRC)"
+      },
+      {
+        "label_bn": "ব্যান্ড",
+        "value_bn": "বর্ধিত ৯০০ মেগাহার্টজ"
+      },
+      {
+        "label_bn": "নিলামের জন্য ঘোষিত স্পেকট্রাম",
+        "value_bn": "৮.৪ মেগাহার্টজ"
+      },
+      {
+        "label_bn": "প্রথম পর্যায়ের ভিত্তিমূল্য",
+        "value_bn": "প্রতি মেগাহার্টজ ২১৪ কোটি টাকা"
+      },
+      {
+        "label_bn": "নিলামের নির্ধারিত তারিখ",
+        "value_bn": "২১ ডিসেম্বর ২০২৬"
+      }
+    ],
+    "mcqs": [
+      {
+        "q_bn": "বর্ধিত ৯০০ মেগাহার্টজ ব্যান্ডে ৮.৪ মেগাহার্টজ স্পেকট্রামের নিলামে প্রথম পর্যায়ের ভিত্তিমূল্য কত নির্ধারণ করা হয়েছিল?",
+        "q_en": "What was the first-phase base price announced for the 8.4 MHz extended 900 MHz spectrum auction?",
+        "opts_bn": [
+          "প্রতি মেগাহার্টজ ২১৪ কোটি টাকা",
+          "প্রতি মেগাহার্টজ ১৭৮ কোটি টাকা",
+          "প্রতি মেগাহার্টজ ২৫০ কোটি টাকা",
+          "প্রতি মেগাহার্টজ ৩১৬ কোটি টাকা"
+        ],
+        "opts_en": [
+          "Tk 214 crore per MHz",
+          "Tk 178 crore per MHz",
+          "Tk 250 crore per MHz",
+          "Tk 316 crore per MHz"
+        ],
+        "ans": 0,
+        "exp_bn": "BTRC-এর ঘোষণায় প্রথম পর্যায়ের ভিত্তিমূল্য ছিল প্রতি মেগাহার্টজ ২১৪ কোটি টাকা।",
+        "exp_en": "BTRC announced a first-phase base price of Tk 214 crore per MHz.",
+        "cat": "bd",
+        "src": "BSS",
+        "date": "2026-12-20",
+        "url": "https://www.bssnews.net/others/458640"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-malaysia-barisan-nasional-withdraws-support-anwar",
+    "date": "2026-12-21",
+    "eventDate": "২১ ডিসেম্বর ২০২৬",
+    "publishedDate": "2026-12-21",
+    "category_bn": "আন্তর্জাতিক বিষয়াবলি",
+    "category_en": "International Affairs",
+    "title_bn": "মালয়েশিয়ার বারিসান ন্যাশনাল জোট প্রধানমন্ত্রী আনোয়ার ইব্রাহিমের প্রতি সমর্থন প্রত্যাহারের ঘোষণা দেয়",
+    "title_en": "Malaysia's Barisan Nasional announces withdrawal of support for Prime Minister Anwar Ibrahim",
+    "place_bn": "মালয়েশিয়া",
+    "details_bn": "২১ ডিসেম্বর ২০২৬ মালয়েশিয়ার ক্ষমতাসীন ঐক্যজোটের গুরুত্বপূর্ণ অংশ Barisan Nasional (BN) প্রধানমন্ত্রী আনোয়ার ইব্রাহিমের সরকারের প্রতি সমর্থন প্রত্যাহার এবং মন্ত্রিসভা থেকে তাদের মন্ত্রীদের সরিয়ে নেওয়ার ঘোষণা দেয়। BN চেয়ারম্যান আহমদ জাহিদ হামিদি জোট-চুক্তি ভঙ্গের অভিযোগকে এ সিদ্ধান্তের কারণ হিসেবে উল্লেখ করেন। Reuters-এর প্রতিবেদনে বলা হয়, ঘোষণার পর মন্ত্রীদের আনুষ্ঠানিক পদত্যাগ ও তা গ্রহণের অবস্থা তখনও স্পষ্ট ছিল না। এই সিদ্ধান্ত আনোয়ার সরকারের ওপর রাজনৈতিক চাপ বাড়ায়, তবে তাৎক্ষণিকভাবে সরকার পতন ঘটায়নি; সংসদে সমর্থন বজায় থাকলে সরকার সাধারণ সংখ্যাগরিষ্ঠতা ধরে রাখতে পারে, যদিও সাংবিধানিক সংস্কারের জন্য প্রয়োজনীয় দুই-তৃতীয়াংশ সমর্থন দুর্বল হয়।",
+    "details_en": "On 21 December 2026, Barisan Nasional (BN), a major bloc in Malaysia's governing unity alliance, announced that it was withdrawing support for Prime Minister Anwar Ibrahim and would remove its ministers from the cabinet. BN chairman Ahmad Zahid Hamidi cited an alleged breach of the coalition agreement. Reuters reported that the formal status of the ministers' resignations and whether they would be accepted remained unclear at the time. The move increased political pressure on Anwar but did not immediately bring down the government; if parliamentary support held, he could retain a simple majority, though the coalition's ability to secure a two-thirds majority for constitutional reforms was weakened.",
+    "why_bn": "মালয়েশিয়ার রাজনৈতিক ব্যবস্থা, প্রধানমন্ত্রী আনোয়ার ইব্রাহিম, Barisan Nasional (BN), UMNO এবং জোট সরকার—দক্ষিণ-পূর্ব এশিয়ার সমসাময়িক রাজনীতির গুরুত্বপূর্ণ বিষয়।",
+    "source_url": "https://www.reuters.com/world/asia-pacific/malaysias-barisan-nasional-coalition-withdraws-support-pm-ministers-resign-2026-12-21/",
+    "source_name": "Reuters; Associated Press",
+    "facts": [
+      {
+        "label_bn": "দেশ",
+        "value_bn": "মালয়েশিয়া"
+      },
+      {
+        "label_bn": "প্রধানমন্ত্রী",
+        "value_bn": "আনোয়ার ইব্রাহিম"
+      },
+      {
+        "label_bn": "সমর্থন প্রত্যাহারের ঘোষণা দেওয়া জোট",
+        "value_bn": "Barisan Nasional (BN)"
+      },
+      {
+        "label_bn": "BN চেয়ারম্যান",
+        "value_bn": "আহমদ জাহিদ হামিদি"
+      },
+      {
+        "label_bn": "ঘোষণার তারিখ",
+        "value_bn": "২১ ডিসেম্বর ২০২৬"
+      }
+    ],
+    "mcqs": [
+      {
+        "q_bn": "২০২৬ সালের ২১ ডিসেম্বর মালয়েশিয়ার প্রধানমন্ত্রী আনোয়ার ইব্রাহিমের সরকারের প্রতি সমর্থন প্রত্যাহারের ঘোষণা দেয় কোন জোট?",
+        "q_en": "Which coalition announced that it was withdrawing support for Malaysian Prime Minister Anwar Ibrahim on 21 December 2026?",
+        "opts_bn": [
+          "Barisan Nasional (BN)",
+          "Pakatan Harapan (PH)",
+          "Perikatan Nasional (PN)",
+          "Gabungan Parti Sarawak (GPS)"
+        ],
+        "opts_en": [
+          "Barisan Nasional (BN)",
+          "Pakatan Harapan (PH)",
+          "Perikatan Nasional (PN)",
+          "Gabungan Parti Sarawak (GPS)"
+        ],
+        "ans": 0,
+        "exp_bn": "Barisan Nasional (BN) প্রধানমন্ত্রী আনোয়ার ইব্রাহিমের সরকারের প্রতি সমর্থন প্রত্যাহারের ঘোষণা দেয়।",
+        "exp_en": "Barisan Nasional announced that it was withdrawing support for Prime Minister Anwar Ibrahim's government.",
+        "cat": "intl",
+        "src": "Reuters",
+        "date": "2026-12-21",
+        "url": "https://www.reuters.com/world/asia-pacific/malaysias-barisan-nasional-coalition-withdraws-support-pm-ministers-resign-2026-12-21/"
+      }
+    ]
   }
 ]
