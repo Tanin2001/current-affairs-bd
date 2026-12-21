@@ -17,20 +17,22 @@ on:
       - "data/current_affairs.json"
       - ".github/workflows/live-updates.yml"
   schedule:
-    - cron: "*/15 * * * *"
+    # Priority Current Affairs source-watch + Government/Private Jobs every 2 hours.
+    - cron: "17 */2 * * *"
+      timezone: "Asia/Dhaka"
   workflow_dispatch:
     inputs:
       priority_only:
         description: "Run only Current Affairs source-watch and Government/Private Job refresh"
         required: false
         type: boolean
-        default: false
+        default: true
 
 permissions:
   contents: write
 
 concurrency:
-  group: live-content-update-${{ github.event_name == 'workflow_dispatch' && inputs.priority_only == true && 'priority' || 'background' }}
+  group: live-content-update-${{ (github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.priority_only == true)) && 'priority' || 'background' }}
   cancel-in-progress: false
 
 jobs:
@@ -88,12 +90,12 @@ jobs:
       - name: Probe official and private job source availability
         run: python scripts/job_source_probe.py
       - name: Run focused Current Affairs and job refresh (one-click mode)
-        if: ${{ inputs.priority_only == true }}
+        if: ${{ inputs.priority_only == true || github.event_name == 'schedule' }}
         run: |
           python -m py_compile scripts/priority_refresh.py scripts/live_collector.py
           python scripts/priority_refresh.py
       - name: Collect optional RSS headlines and archive updates (background mode)
-        if: ${{ inputs.priority_only != true }}
+        if: ${{ inputs.priority_only != true && github.event_name != 'schedule' }}
         run: |
           for attempt in 1 2; do
             if python scripts/live_collector.py; then
@@ -157,13 +159,14 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
           git fetch origin main
+          PRIORITY_MODE="${{ github.event_name == 'schedule' || inputs.priority_only == true }}"
           if [ "$(git rev-parse HEAD)" != "$(git rev-parse origin/main)" ]; then
             echo "Main changed during collection; re-running against the newest data."
             git reset --hard origin/main
             python scripts/current_affairs_watch.py
             python scripts/validate_current_affairs.py
             python scripts/job_source_probe.py
-            if [ "${{ inputs.priority_only }}" = "true" ]; then
+            if [ "$PRIORITY_MODE" = "true" ]; then
               python -m py_compile scripts/priority_refresh.py scripts/live_collector.py
               python scripts/priority_refresh.py
             else
@@ -192,7 +195,7 @@ jobs:
             python scripts/current_affairs_watch.py
             python scripts/validate_current_affairs.py
             python scripts/job_source_probe.py
-            if [ "${{ inputs.priority_only }}" = "true" ]; then
+            if [ "$PRIORITY_MODE" = "true" ]; then
               python -m py_compile scripts/priority_refresh.py scripts/live_collector.py
               python scripts/priority_refresh.py
             else
