@@ -32,7 +32,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: live-content-update-${{ (github.event_name == 'schedule' || github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.priority_only == true)) && 'priority' || 'background' }}
+  group: live-content-update-primary
   cancel-in-progress: false
 
 jobs:
@@ -180,7 +180,7 @@ jobs:
             node scripts/validate-store.mjs
           fi
 
-          for attempt in 1 2 3; do
+          for attempt in 1 2 3 4 5; do
             git add data/store.json data/current_affairs_watch.json data/job_source_health.json data/priority_status.json
             if git diff --cached --quiet; then
               echo "No data changes to publish."
@@ -208,8 +208,8 @@ jobs:
             python -m json.tool data/job_source_health.json > /dev/null
             python -m json.tool data/priority_status.json > /dev/null
             node scripts/validate-store.mjs
-            sleep 5
+            sleep 8
           done
 
-          echo "Unable to publish after three attempts." >&2
+          echo "Unable to publish after five attempts." >&2
           exit 1
