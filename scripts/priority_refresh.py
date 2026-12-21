@@ -15,6 +15,7 @@ from zoneinfo import ZoneInfo
 ROOT = Path(__file__).resolve().parents[1]
 STORE = ROOT / "data" / "store.json"
 WATCH = ROOT / "data" / "current_affairs_watch.json"
+STATUS = ROOT / "data" / "priority_status.json"
 TZ = ZoneInfo("Asia/Dhaka")
 
 import sys
@@ -105,7 +106,9 @@ def main() -> int:
         "note": "Priority-only update: Current Affairs publisher leads and official job listings. General RSS/Home headlines and archive editions were not modified.",
     }
     store["priorityRefreshStatus"] = priority_status
+    store["updatedAt"] = checked_at
     STORE.write_text(json.dumps(store, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    STATUS.write_text(json.dumps(priority_status, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(json.dumps({
         "mode": "priority-only",
         "currentAffairsLeads": priority_status["currentAffairs"]["items"],

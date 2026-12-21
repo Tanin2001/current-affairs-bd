@@ -571,12 +571,15 @@ async function runFullUpdate(btn){
     var completed=false,contentChanged=false,curatedChanged=false;
     for(var attempt=0;attempt<60;attempt++){
       await new Promise(function(resolve){setTimeout(resolve,10000)});
-      await window.StaticDB.reloadAll();
-      var latestCheck=(window.CA_PRIORITY_REFRESH_STATUS&&window.CA_PRIORITY_REFRESH_STATUS.checkedAt)||(collectorStatus&&collectorStatus.checkedAt)||'';
-      var latestWatchCheck=affairsWatchCheckedAt||'';
-      contentChanged=(!!storeUpdatedAt&&storeUpdatedAt!==before)||(!!latestWatchCheck&&latestWatchCheck!==beforeWatchCheck)||(!!latestCheck&&latestCheck!==beforeCheck);
-      try{var afterAffairsResponse=await fetch('data/current_affairs.json?ts='+Date.now(),{cache:'no-store'});if(afterAffairsResponse.ok){var afterAffairs=await afterAffairsResponse.text();curatedChanged=!!beforeAffairs&&afterAffairs!==beforeAffairs;}}catch(e){}
+      var statusResponse=await fetch('data/priority_status.json?ts='+Date.now(),{cache:'no-store'});
+      if(!statusResponse.ok)continue;
+      var freshPriority=await statusResponse.json();
+      var latestCheck=freshPriority.checkedAt||'';
       if(latestCheck&&latestCheck!==beforeCheck){
+        await window.StaticDB.reloadAll();
+        var latestWatchCheck=affairsWatchCheckedAt||'';
+        contentChanged=(!!storeUpdatedAt&&storeUpdatedAt!==before)||(!!latestWatchCheck&&latestWatchCheck!==beforeWatchCheck)||true;
+        try{var afterAffairsResponse=await fetch('data/current_affairs.json?ts='+Date.now(),{cache:'no-store'});if(afterAffairsResponse.ok){var afterAffairs=await afterAffairsResponse.text();curatedChanged=!!beforeAffairs&&afterAffairs!==beforeAffairs;}}catch(e){}
         completed=true;
         break;
       }

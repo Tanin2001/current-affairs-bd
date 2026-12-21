@@ -110,6 +110,7 @@ jobs:
           python -m json.tool data/store.json > /dev/null
           python -m json.tool data/current_affairs_watch.json > /dev/null
           python -m json.tool data/job_source_health.json > /dev/null
+          python -m json.tool data/priority_status.json > /dev/null
           python scripts/validate_current_affairs.py
           node scripts/validate-store.mjs
       - name: Add source health to the run summary
@@ -175,11 +176,12 @@ jobs:
             python -m json.tool data/store.json > /dev/null
             python -m json.tool data/current_affairs_watch.json > /dev/null
             python -m json.tool data/job_source_health.json > /dev/null
+          python -m json.tool data/priority_status.json > /dev/null
             node scripts/validate-store.mjs
           fi
 
           for attempt in 1 2 3; do
-            git add data/store.json data/current_affairs_watch.json data/job_source_health.json
+            git add data/store.json data/current_affairs_watch.json data/job_source_health.json data/priority_status.json
             if git diff --cached --quiet; then
               echo "No data changes to publish."
               exit 0
@@ -204,6 +206,7 @@ jobs:
             python -m json.tool data/store.json > /dev/null
             python -m json.tool data/current_affairs_watch.json > /dev/null
             python -m json.tool data/job_source_health.json > /dev/null
+          python -m json.tool data/priority_status.json > /dev/null
             node scripts/validate-store.mjs
             sleep 5
           done
