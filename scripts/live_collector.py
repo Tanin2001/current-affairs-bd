@@ -680,7 +680,12 @@ def collect_jagojobs_private(old_by_id=None):
             try:
                 detail = fetch(entry["url"], timeout=12, retries=1).decode("utf-8", "replace")
                 published, deadline = parse_jagojobs_detail_dates(detail)
-                if not deadline or dt.date.fromisoformat(deadline) < TODAY:
+                # Some current JagoJobs posts expose a publication date but omit
+                # a deadline. Keep only recent (45-day) posts in that case and
+                # make the missing deadline explicit in the card note.
+                if deadline and dt.date.fromisoformat(deadline) < TODAY:
+                    return None
+                if not published or dt.date.fromisoformat(published) < TODAY - dt.timedelta(days=45):
                     return None
                 ident = "jagojobs-" + entry["id"]
                 old = old_by_id.get(ident, {})
@@ -693,7 +698,7 @@ def collect_jagojobs_private(old_by_id=None):
                     "cat": "other",
                     "start": published,
                     "end": deadline,
-                    "note": "Listed publicly by JagoJobs. The deadline is shown as reported by the source; confirm eligibility and all instructions on the original listing and employer page.",
+                    "note": "Listed publicly by JagoJobs. " + (deadline ? "The deadline is shown as reported by the source." : "The source did not publish an application deadline; verify it on the original listing/employer page.") + " Confirm eligibility and all instructions on the original listing and employer page.",
                     "link": entry["url"],
                     "added": old.get("added", TODAY.isoformat()),
                     "status": "open",
