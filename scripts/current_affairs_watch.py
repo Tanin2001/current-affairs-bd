@@ -28,6 +28,32 @@ sys.path.insert(0, str(ROOT / "scripts"))
 import live_collector as collector
 import update_archive as archive_rules
 
+# Exclude routine sports, entertainment, crime, opinion and daily-market noise
+# even when an RSS description happens to contain a broad exam keyword.
+WATCH_EXCLUDE = (
+    "friendlies", "unpaid dues", "calls out hecklers", "hecklers", "heckling",
+    "cyber heist", "film shooting", "movie shooting", "movie", "film",
+    "celebrity", "entertainment", "বিক্ষোভে গুলিতে", "গুলিতে নিহত",
+    "ধর্ষণ", "rape allegation", "অভিযুক্ত দুই কূটনীতিক",
+    "বর্ষাকাল যেভাবে মুক্তিযুদ্ধের", "স্লো বোলিং", "রুবেল দেখেন",
+    "সিনেমা", "শুটিং", "মধ্যপ্রাচ্যের ভবিষ্যৎ", "আজকের বিনিময় হার",
+    "দৈনিক বিনিময় হার", "daily exchange rate", "বিনিময় হার",
+    "share transfer", "shares transferred", "শেয়ার হস্তান্তর", "শেয়ার হস্তান্তর",
+    "viral video", "ছড়িয়ে পড়া ভিডিও", "ছড়িয়ে পড়া ভিডিও",
+    "অপহরণের চেষ্টা", "অপহরণ", "হাসপাতাল পরিদর্শনে", "হাতাহাতিতে আহত",
+    "ট্রান্সফরমার চুরি", "বৃক্ষরোপণের টাকা", "বন্ধুত্বের তথ্য",
+    "new book", "নতুন বইয়ে", "শিল্প-সাহিত্যের ভুবন",
+    "international conference", "আন্তর্জাতিক সম্মেলন", "৩৭ বিশ্ববিদ্যালয়",
+    "৩৭টি বিশ্ববিদ্যালয়", "হাতে নগদ অর্থ রাখার পরামর্শ",
+    "দুই লাখ টাকা জরিমানা", "আজকের বিনিময় হার",
+)
+
+def watch_relevance(title: str, summary: str = "") -> bool:
+    text = (title + " " + summary).casefold()
+    if any(term in text for term in WATCH_EXCLUDE):
+        return False
+    return archive_rules.exam_relevance(title, summary)
+
 
 def canonical(url: str) -> str:
     return collector.canonical_url(url)
@@ -44,7 +70,7 @@ def category_for(source: str, language: str, title: str, summary: str) -> str:
         "dhaka stock exchange", "ঢাকা স্টক এক্সচেঞ্জ",
     )
     international_markers = (
-        "iran", "ইরান", "united states", "যুক্তরাষ্ট্র", "মার্কিন",
+        "iran", "ইরান", "malaysia", "মালয়েশিয়া", "মালয়েশিয়া", "brazil", "ব্রাজিল", "uruguay", "উরুগুয়ে", "panama", "পানামা", "france", "ফ্রান্স", "lebanon", "লেবানন", "syria", "সিরিয়া", "romania", "রোমানিয়া", "yemen", "ইয়েমেন", "canada", "কানাডা", "united kingdom", "britain", "germany", "германия", "japan", "জাপান", "যুক্তরাষ্ট্র", "মার্কিন",
         "trump", "donald trump", "white house", "washington", "us president", "u.s. president", "election fraud",
         "india", "ভারত", "pakistan", "পাকিস্তান", "china", "চীন",
         "russia", "রাশিয়া", "ukraine", "ইউক্রেন", "israel", "ইসরায়েল",
@@ -101,7 +127,7 @@ def main() -> int:
 
                 title = (entry.get("title") or "").strip()
                 summary = (entry.get("description") or "").strip()
-                if not title or not archive_rules.exam_relevance(title, summary):
+                if not title or not watch_relevance(title, summary):
                     continue
 
                 url = canonical(entry["url"])
@@ -144,7 +170,7 @@ def main() -> int:
             # surviving indefinitely when their original publisher feed is unavailable.
             title = (item.get("title") or "").strip()
             summary = (item.get("summary") or "").strip()
-            if not title or not archive_rules.exam_relevance(title, summary):
+            if not title or not watch_relevance(title, summary):
                 continue
             item = dict(item)
             item["category"] = category_for(
