@@ -34,8 +34,8 @@ permissions:
 concurrency:
   # Isolate runs so a stale runner cannot block a new priority refresh.
   # The publishing step already fetches latest main and retries safe merges.
-  group: live-content-update-${{ github.run_id }}
-  cancel-in-progress: false
+  group: live-content-update-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   update-live-content:
