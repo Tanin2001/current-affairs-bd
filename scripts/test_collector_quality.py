@@ -42,6 +42,16 @@ class CollectorQualityTests(unittest.TestCase):
         self.assertEqual(published, "2026-12-20")
         self.assertEqual(deadline, "2026-12-23")
 
+    def test_jagojobs_cached_records_reject_blog_and_details_links(self):
+        self.assertFalse(collector.is_valid_jagojobs_job_record({
+            "title_en": "বিস্তারিত",
+            "link": "https://jagojobs.com/blog/bn/68",
+        }))
+        self.assertTrue(collector.is_valid_jagojobs_job_record({
+            "title_en": "Sales Representative (SR)",
+            "link": "https://jagojobs.com/sales-marketing/211377",
+        }))
+
     def test_jagojobs_homepage_ignores_employer_blog_links(self):
         parser = collector.JagoJobsHomepageParser()
         parser.feed(
