@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-21T12:04:37+06:00",
+  "checkedAt": "2026-12-21T12:07:23+06:00",
   "status": "warning",
   "feedSuccess": 8,
   "feedTotal": 10,
-  "newItems": 1,
+  "newItems": 0,
   "translatedTitles": 0,
   "feeds": [
     {
@@ -42,7 +42,7 @@
     {
       "source": "Jago News 24",
       "status": "ok",
-      "items": 2
+      "items": 1
     },
     {
       "source": "BBC News বাংলা",
@@ -52,7 +52,7 @@
     {
       "source": "BBC World",
       "status": "ok",
-      "items": 1
+      "items": 0
     },
     {
       "source": "UN News",
@@ -114,19 +114,6 @@
       "recordType": "publisher-headline"
     },
     {
-      "id": "watch-1eef61277c343236",
-      "category": "intl",
-      "date": "2026-12-21",
-      "title": "মালয়েশিয়ায় ক্ষমতাসীন জোটে ভাঙন, মন্ত্রিসভা ছাড়ছেন বিএন-এর সদস্যরা",
-      "title_bn": "",
-      "summary": "মালয়েশিয়ার প্রধানমন্ত্রী আনোয়ার ইব্রাহিমের নেতৃত্বাধীন ঐক্য সরকার থেকে সমর্থন প্রত্যাহারের ঘোষণা দিয়েছে দেশটির প্রধান রাজনৈতিক জোট বারিসান ন্যাশনাল...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/probash/news/1192306",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
       "id": "watch-d4bad3c3d2029c8d",
       "category": "intl",
       "date": "2026-12-21",
@@ -135,19 +122,6 @@
       "summary": "দেশের মাধ্যমিক শিক্ষা খাতের মানোন্নয়ন, শিক্ষার্থীদের ঝরে পড়া রোধ ও শিখনফলের গতি বাড়াতে ৬ কোটি মার্কিন ডলার...",
       "source": "Jago News 24",
       "url": "https://www.jagonews24.com/economy/news/1192297",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-db40d590bc269f63",
-      "category": "intl",
-      "date": "2026-12-21",
-      "title": "ভারতের সঙ্গে সামরিক ক্রয়চুক্তি বাতিল করা হোক: নাসীরুদ্দীন পাটওয়ারী",
-      "title_bn": "",
-      "summary": "ভারতের সঙ্গে সামরিক ক্রয়চুক্তি বাতিল করার দাবি জানিয়েছেন জাতীয় নাগরিক পার্টির (এনসিপি) সিনিয়র যুগ্ম আহ্বায়ক নাসীরুদ্দীন পাটওয়ারী...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/politics/news/1192237",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
@@ -166,19 +140,6 @@
       "recordType": "publisher-headline"
     },
     {
-      "id": "watch-b7d52799b4c2a68a",
-      "category": "bd",
-      "date": "2026-12-20",
-      "title": "'Could he bowl slow even if he wanted to?': Rubel sees no brakes on Rana",
-      "title_bn": "'তিনি চাইলেও স্লো বোলিং করতে পারতেন?': রুবেল দেখেন রানার কোনো ব্রেক নেই",
-      "summary": "The Bangladesh fast bowler, who had missed several key national team assignments during his lengthy lay-off, is now closing in on a return to competitive cricket.",
-      "source": "The Daily Star",
-      "url": "https://www.thedailystar.net/sports/cricket/news/could-he-bowl-slow-even-if-he-wanted-rubel-sees-no-brakes-rana-4365491",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
       "id": "watch-ca27c72c90ff15c0",
       "category": "bd",
       "date": "2026-12-20",
@@ -187,32 +148,6 @@
       "summary": "He wants 45 percent to go to corporate borrowers, 35 percent to cottage, micro, small and medium enterprises (CMSME), and 20 percent to retail customers by the end of the next year",
       "source": "The Daily Star",
       "url": "https://www.thedailystar.net/business/news/governor-asks-banks-raise-capita-loans-tk-30000-nationwide-4365436",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-0426d6902b729669",
-      "category": "bd",
-      "date": "2026-12-20",
-      "title": "DSE approves transfer of 8.2 lakh Navana CNG, Aftab Automobiles shares to City Bank",
-      "title_bn": "সিটি ব্যাংকে 8.2 লাখ নাভানা সিএনজি, আফতাব অটোমোবাইলসের শেয়ার হস্তান্তরের অনুমোদন দিয়েছে ডিএসই",
-      "summary": "The transfers must be completed outside the stock exchange’s regular trading system within 30 working days from 17 December 2026.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/economy/stocks/dse-approves-transfer-82-lakh-navana-cng-aftab-automobiles-shares-city-bank-1638641",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-62dee8ef1b65397a",
-      "category": "bd",
-      "date": "2026-12-20",
-      "title": "&#039;I feel unsafe&#039;: Cox&#039;s Bazar Bar president alleges assault, abduction attempt by ex-Chhatra Dal leader",
-      "title_bn": "'আমি অনিরাপদ বোধ করছি': সাবেক ছাত্রদল নেতাকে লাঞ্ছিত ও অপহরণের চেষ্টার অভিযোগ কক্সবাজার বারের সভাপতির",
-      "summary": "Lawyers have announced a two-hour work stoppage and protest, warning of further action if those involved are not arrested within 24 hours.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/bangladesh/i-feel-unsafe-coxs-bazar-bar-president-alleges-assault-abduction-attempt-ex-chhatra-dal",
       "language": "en",
       "verified": false,
       "recordType": "publisher-headline"
@@ -335,19 +270,6 @@
       "recordType": "publisher-headline"
     },
     {
-      "id": "watch-705852332d5b25ac",
-      "category": "bd",
-      "date": "2026-12-20",
-      "title": "BNP announces chairman candidates in 15 union parishads in Satkhira",
-      "title_bn": "সাতক্ষীরার ১৫টি ইউনিয়ন পরিষদে চেয়ারম্যান প্রার্থী ঘোষণা করেছে বিএনপি",
-      "summary": "According to the District Election Office, elections will be held in 13 of the 14 union parishads in Satkhira Sadar upazila.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/bangladesh/bnp-announces-chairman-candidates-15-union-parishads-satkhira-1638131",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
       "id": "watch-02255dd2e425c20c",
       "category": "intl",
       "date": "2026-12-20",
@@ -426,19 +348,6 @@
       "recordType": "publisher-headline"
     },
     {
-      "id": "watch-dc5a028f2823794d",
-      "category": "bd",
-      "date": "2026-12-20",
-      "title": "প্রধানমন্ত্রীর দপ্তরে ঢুকে বিস্মিত আইজেনকট, নেতানিয়াহু এ কী করেছেন",
-      "title_bn": "",
-      "summary": "",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/world/middle-east/vwq4ahajkq",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
       "id": "watch-99c351b970646c2e",
       "category": "bd",
       "date": "2026-12-20",
@@ -491,19 +400,6 @@
       "recordType": "publisher-headline"
     },
     {
-      "id": "watch-557cfa6f68587ecb",
-      "category": "bd",
-      "date": "2026-12-20",
-      "title": "মুক্তিযুদ্ধ সামনে রেখে দেশ গঠনে বন্ধুরা সব সময় সোচ্চার",
-      "title_bn": "",
-      "summary": "শহীদদের স্মরণে মুক্তিযুদ্ধের স্মৃতিস্তম্ভে শ্রদ্ধা নিবেদন করে ফেনী বন্ধুসভা। এ উপলক্ষে ১৬ ডিসেম্বর সকালে শহরের পুরোনো জেল রোড এলাকায় মুক্তিযুদ্ধের স্মৃতিস্তম্ভে পুষ্পস্তবক অর্পণ করেন বন্ধুরা।",
-      "source": "Prothom Alo",
-      "url": "https://www.bondhushava.com/activities/7i9pdz0ken",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
       "id": "watch-5be0661f95a15ff7",
       "category": "bd",
       "date": "2026-12-20",
@@ -512,58 +408,6 @@
       "summary": "সুইজারল্যান্ডভিত্তিক বায়ুমান পর্যবেক্ষণকারী প্রতিষ্ঠান আইকিউএয়ারের ওয়েবসাইটে আজ সকাল সোয়া আটটার দিকে ঢাকার বায়ুমান সূচক (একিউআই) ছিল ৩৪৭।",
       "source": "Prothom Alo",
       "url": "https://www.prothomalo.com/bangladesh/environment/ohbo1558st",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-3bc4b9ce2df624db",
-      "category": "bd",
-      "date": "2026-12-20",
-      "title": "কার্যক্রম নিষিদ্ধ আওয়ামী লীগ নেতার ইটাভাটা চালাচ্ছেন বিএনপি নেতা, দখলে বিদ্যালয়ের মাঠও",
-      "title_bn": "",
-      "summary": "সাবেক সংসদ সদস্য ও কার্যক্রম নিষিদ্ধ আওয়ামী লীগ নেতা এম এ জাহেরের ওই ইটভাটা এখন পরিচালনা করছেন বিএনপি নেতা মোরশেদ আলম।",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/bangladesh/district/pq6yo867yt",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-20a5c900dc057335",
-      "category": "bd",
-      "date": "2026-12-20",
-      "title": "সমর্থনপ্রত্যাশীদের আন্দোলনে ভূমিকা ও হয়রানির শিকারের তথ্য চাইলো বিএনপি",
-      "title_bn": "",
-      "summary": "সিলেট জেলায় আসন্ন প্রথম ও দ্বিতীয় ধাপের ইউনিয়ন পরিষদ (ইউপি) নির্বাচনে বিএনপির সমর্থনপ্রত্যাশী আগ্রহী প্রার্থীদের জীবনবৃত্তান্ত আহ্বান করা হয়েছে...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/country/news/1192222",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-5b4070060c9a6cb5",
-      "category": "bd",
-      "date": "2026-12-20",
-      "title": "জাহাঙ্গীর কবির নানকের ঘনিষ্ঠ সহযোগী রিমন গ্রেফতার",
-      "title_bn": "",
-      "summary": "রাজধানীর আদাবর থেকে নিষিদ্ধ সংগঠন ছাত্রলীগের ঢাকা মহানগর উত্তরের সহ-সম্পাদক মো. রিমনকে গ্রেফতার করা হয়েছে...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/politics/news/1192211",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-3ba5602357a31a12",
-      "category": "bd",
-      "date": "2026-12-20",
-      "title": "বিজেএসএ ভোটের কারিগরি নিরীক্ষায় প্রার্থীদের পক্ষেও থাকবেন বিশেষজ্ঞ",
-      "title_bn": "",
-      "summary": "বিজেএসএর ২০২৭ মেয়াদের কার্যনির্বাহী কমিটির নির্বাচন ঘিরে বিতর্ক নিরসনে সোমবার কারিগরি নিরীক্ষা হবে। এতে প্রার্থীদের মনোনীত বিশেষজ্ঞরাও থাকতে পারবেন।",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/law-courts/news/1192187",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
@@ -578,19 +422,6 @@
       "source": "Jago News 24",
       "url": "https://www.jagonews24.com/national/news/1192156",
       "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-3b6da5659d9c9e90",
-      "category": "intl",
-      "date": "2026-12-20",
-      "title": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
-      "title_bn": "",
-      "summary": "Ousted Prime Minister Benjamin Netanyahu has called for nationwide protests to bring down the newly elected Gadi Eisenkot.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss",
-      "language": "en",
       "verified": false,
       "recordType": "publisher-headline"
     }

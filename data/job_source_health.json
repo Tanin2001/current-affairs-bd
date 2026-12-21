@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-21T06:04:55Z",
+  "checkedAt": "2026-12-21T06:07:39Z",
   "purpose": "availability-only; not proof of a current vacancy",
   "sources": [
     {
@@ -99,7 +99,7 @@
       "httpStatus": 200,
       "finalUrl": "https://bjsc.gov.bd",
       "contentType": "text/html",
-      "bytesRead": 46922,
+      "bytesRead": 42332,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -233,7 +233,7 @@
       "httpStatus": 200,
       "finalUrl": "https://railway.gov.bd/",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 150253,
+      "bytesRead": 150254,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
