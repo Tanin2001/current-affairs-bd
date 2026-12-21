@@ -4006,6 +4006,69 @@
     "publishedDate": "2026-12-08"
   },
   {
+    "id": "2026-12-12-bangladesh-trillion-dollar-economy-target",
+    "date": "2026-12-12",
+    "eventDate": "১২ ডিসেম্বর ২০২৬",
+    "publishedDate": "2026-12-12",
+    "category_bn": "বাংলাদেশ বিষয়াবলি",
+    "category_en": "Bangladesh Affairs",
+    "title_bn": "২০৩৪ সালের মধ্যে এক ট্রিলিয়ন ডলারের অর্থনীতি ও এক কোটি উৎপাদনশীল কর্মসংস্থানের লক্ষ্য",
+    "title_en": "Bangladesh sets a target of a US$1 trillion economy and 10 million productive jobs by 2034",
+    "place_bn": "ঢাকা, বাংলাদেশ",
+    "details_bn": "১২ ডিসেম্বর ২০২৬ অর্থ ও পরিকল্পনা উপদেষ্টা ড. রাশেদ আল মাহমুদ তিতুমীর বলেন, কাঠামোগত সংস্কার, বিনিয়োগ বৃদ্ধি ও প্রাতিষ্ঠানিক জবাবদিহির মাধ্যমে ২০৩৪ সালের মধ্যে বাংলাদেশকে এক ট্রিলিয়ন মার্কিন ডলারের অর্থনীতিতে উন্নীত করা এবং এক কোটি উৎপাদনশীল কর্মসংস্থান সৃষ্টির লক্ষ্য নেওয়া হয়েছে। বিশ্বব্যাংক ও BRAC Institute of Governance and Development (BIGD)-এর যৌথ আয়োজনে ‘Reimagining the Foundations for Growth and Jobs in Bangladesh’ শীর্ষক নীতিসেমিনারে তিনি এ লক্ষ্য তুলে ধরেন। এটি সরকারের দীর্ঘমেয়াদি অর্থনৈতিক লক্ষ্য—অর্জিত ফলাফল নয়। লক্ষ্য বাস্তবায়নে উৎপাদনশীল বিনিয়োগ, দক্ষতা, কর্মসংস্থান, ব্যবসাবান্ধব পরিবেশ এবং প্রতিষ্ঠানগুলোর জবাবদিহি গুরুত্বপূর্ণ বলে তিনি উল্লেখ করেন।",
+    "details_en": "On 12 December 2026, Finance and Planning Adviser Dr Rashed Al Mahmud Titumir said Bangladesh was targeting a US$1 trillion economy and 10 million productive jobs by 2034 through structural reforms, higher investment and institutional accountability. He outlined the goal at the policy seminar “Reimagining the Foundations for Growth and Jobs in Bangladesh”, jointly organised by the World Bank and the BRAC Institute of Governance and Development (BIGD). This is a long-term government target, not an achieved outcome. The adviser highlighted productive investment, skills, employment, a business-friendly environment and institutional accountability as important to reaching it.",
+    "why_bn": "বাংলাদেশের দীর্ঘমেয়াদি অর্থনৈতিক লক্ষ্য, জিডিপির আকার, কর্মসংস্থান, বিনিয়োগ ও বিশ্বব্যাংক–BIGD-এর নীতিসেমিনার—অর্থনীতি ও সাধারণ জ্ঞানভিত্তিক পরীক্ষায় গুরুত্বপূর্ণ।",
+    "source_url": "https://www.bssnews.net/news/456054",
+    "source_name": "Bangladesh Sangbad Sangstha (BSS)",
+    "facts": [
+      {
+        "label_bn": "অর্থনীতির লক্ষ্য",
+        "value_bn": "২০৩৪ সালের মধ্যে ১ ট্রিলিয়ন মার্কিন ডলার"
+      },
+      {
+        "label_bn": "উৎপাদনশীল কর্মসংস্থানের লক্ষ্য",
+        "value_bn": "২০৩৪ সালের মধ্যে ১ কোটি"
+      },
+      {
+        "label_bn": "বক্তা",
+        "value_bn": "ড. রাশেদ আল মাহমুদ তিতুমীর"
+      },
+      {
+        "label_bn": "নীতিসেমিনারের আয়োজক",
+        "value_bn": "বিশ্বব্যাংক ও BRAC Institute of Governance and Development (BIGD)"
+      },
+      {
+        "label_bn": "লক্ষ্যের প্রকৃতি",
+        "value_bn": "দীর্ঘমেয়াদি সরকারি লক্ষ্য; অর্জিত ফলাফল নয়"
+      }
+    ],
+    "mcqs": [
+      {
+        "q_bn": "বাংলাদেশকে কত সালের মধ্যে এক ট্রিলিয়ন মার্কিন ডলারের অর্থনীতিতে উন্নীত করার লক্ষ্য জানানো হয়েছে?",
+        "q_en": "By which year has Bangladesh set a target of becoming a US$1 trillion economy?",
+        "opts_bn": [
+          "২০৩০",
+          "২০৩২",
+          "২০৩৪",
+          "২০৪১"
+        ],
+        "opts_en": [
+          "2030",
+          "2032",
+          "2034",
+          "2041"
+        ],
+        "ans": 2,
+        "exp_bn": "অর্থ ও পরিকল্পনা উপদেষ্টার বক্তব্য অনুযায়ী, বাংলাদেশের লক্ষ্য ২০৩৪ সালের মধ্যে এক ট্রিলিয়ন ডলারের অর্থনীতি গড়ে তোলা।",
+        "exp_en": "According to the finance and planning adviser's remarks, Bangladesh is targeting a US$1 trillion economy by 2034.",
+        "cat": "bd",
+        "src": "BSS",
+        "date": "2026-12-12",
+        "url": "https://www.bssnews.net/news/456054"
+      }
+    ]
+  },
+  {
     "id": "2026-12-14-bangladesh-maldives-trade",
     "date": "2026-12-14",
     "eventDate": "১৪ ডিসেম্বর ২০২৬",
@@ -5228,6 +5291,69 @@
         "src": "BSS",
         "date": "2026-12-20",
         "url": "https://www.bssnews.net/others/458640"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-20-bangladesh-one-citizen-one-card-social-protection",
+    "date": "2026-12-20",
+    "eventDate": "২০ ডিসেম্বর ২০২৬",
+    "publishedDate": "2026-12-20",
+    "category_bn": "বাংলাদেশ বিষয়াবলি",
+    "category_en": "Bangladesh Affairs",
+    "title_bn": "সামাজিক সুরক্ষা ব্যবস্থায় ‘One Citizen, One Card’ ডিজিটাল পরিচয় কাঠামো চালুর পরিকল্পনা",
+    "title_en": "Bangladesh plans a 'One Citizen, One Card' digital identity framework for social protection",
+    "place_bn": "ঢাকা, বাংলাদেশ",
+    "details_bn": "২০ ডিসেম্বর ২০২৬ অর্থ ও পরিকল্পনা উপদেষ্টা ড. রাশেদ আল মাহমুদ তিতুমীর জানান, সামাজিক সুরক্ষা কর্মসূচিতে প্রকৃত সুবিধাভোগী নির্বাচন উন্নত করতে সরকার ‘One Citizen, One Card’ ডিজিটাল পরিচয় কাঠামো চালু করছে। এর মাধ্যমে জন্মনিবন্ধন, বাংলাদেশ পরিসংখ্যান ব্যুরোর (BBS) জনসংখ্যা-সংক্রান্ত তথ্য এবং বিভিন্ন মন্ত্রণালয়ের তথ্যভান্ডার সমন্বয়ের পরিকল্পনা রয়েছে। উপদেষ্টা বলেন, জন্মনিবন্ধন ডেটাবেজে ২৬ কোটি এন্ট্রি থাকলেও BBS-এর জনসংখ্যা ডেটাবেজে ১৭ কোটি দেখানো হয়েছে; এ পার্থক্য তথ্যভান্ডারগুলোর সমন্বয়ের প্রয়োজনীয়তা তুলে ধরে। তিনি সামাজিক সুরক্ষা ব্যবস্থার তিনটি সমস্যা—যোগ্য ব্যক্তিকে বাদ পড়া (exclusion error), অযোগ্য ব্যক্তির অন্তর্ভুক্তি (inclusion error) এবং মন্ত্রণালয়ভিত্তিক কর্মসূচির বিচ্ছিন্নতা—চিহ্নিত করেন। উল্লিখিত ২৬ কোটি ও ১৭ কোটির সংখ্যা উপদেষ্টার বক্তব্যে উদ্ধৃত ডেটাবেজ-সংক্রান্ত পরিসংখ্যান; এগুলোকে দেশের প্রকৃত জনসংখ্যার নতুন হিসাব হিসেবে ব্যবহার করা যাবে না।",
+    "details_en": "On 20 December 2026, Finance and Planning Adviser Dr Rashed Al Mahmud Titumir said the government was introducing a “One Citizen, One Card” digital identity framework to improve the selection of beneficiaries for social protection programmes. The plan is to integrate birth-registration records, Bangladesh Bureau of Statistics (BBS) population data and databases held by different ministries. The adviser said the birth-registration database contained 26 crore entries while the BBS population database showed 17 crore, highlighting the need to harmonise government records. He identified three weaknesses in social protection: exclusion errors, inclusion errors and fragmented programmes across ministries. The 26-crore and 17-crore figures are database figures cited by the adviser; they should not be treated as a new estimate of Bangladesh's actual population.",
+    "why_bn": "সামাজিক নিরাপত্তা বেষ্টনী, ডিজিটাল পরিচয়, জন্মনিবন্ধন, BBS, তথ্যভান্ডার সমন্বয় এবং inclusion/exclusion error—প্রশাসন, সমাজনীতি ও সাধারণ জ্ঞানভিত্তিক পরীক্ষার গুরুত্বপূর্ণ বিষয়।",
+    "source_url": "https://www.bssnews.net/news-flash/458572",
+    "source_name": "Bangladesh Sangbad Sangstha (BSS)",
+    "facts": [
+      {
+        "label_bn": "ডিজিটাল পরিচয় কাঠামোর নাম",
+        "value_bn": "One Citizen, One Card"
+      },
+      {
+        "label_bn": "মূল উদ্দেশ্য",
+        "value_bn": "সামাজিক সুরক্ষা কর্মসূচির প্রকৃত সুবিধাভোগী নির্বাচন উন্নত করা"
+      },
+      {
+        "label_bn": "সমন্বয়ের পরিকল্পিত তথ্যভান্ডার",
+        "value_bn": "জন্মনিবন্ধন, BBS জনসংখ্যা-তথ্য ও বিভিন্ন মন্ত্রণালয়ের ডেটাবেজ"
+      },
+      {
+        "label_bn": "জন্মনিবন্ধন ডেটাবেজে উদ্ধৃত এন্ট্রি",
+        "value_bn": "২৬ কোটি"
+      },
+      {
+        "label_bn": "BBS ডেটাবেজে উদ্ধৃত জনসংখ্যা",
+        "value_bn": "১৭ কোটি"
+      }
+    ],
+    "mcqs": [
+      {
+        "q_bn": "সামাজিক সুরক্ষা কর্মসূচির সুবিধাভোগী নির্বাচন উন্নত করতে কোন ডিজিটাল পরিচয় কাঠামো চালুর পরিকল্পনা করা হয়েছে?",
+        "q_en": "Which digital identity framework is planned to improve beneficiary selection for social protection programmes?",
+        "opts_bn": [
+          "এক নাগরিক, এক কার্ড (One Citizen, One Card)",
+          "এক জেলা, এক সেবা",
+          "ডিজিটাল বাংলাদেশ কার্ড",
+          "জাতীয় স্মার্ট পাস"
+        ],
+        "opts_en": [
+          "One Citizen, One Card",
+          "One District, One Service",
+          "Digital Bangladesh Card",
+          "National Smart Pass"
+        ],
+        "ans": 0,
+        "exp_bn": "সরকারি তথ্যভান্ডার সমন্বয় এবং সামাজিক সুরক্ষার প্রকৃত সুবিধাভোগী শনাক্ত করতে ‘One Citizen, One Card’ কাঠামো চালুর পরিকল্পনা জানানো হয়।",
+        "exp_en": "The proposed One Citizen, One Card framework is intended to integrate government databases and improve the identification of eligible social-protection beneficiaries.",
+        "cat": "bd",
+        "src": "BSS",
+        "date": "2026-12-20",
+        "url": "https://www.bssnews.net/news-flash/458572"
       }
     ]
   },
