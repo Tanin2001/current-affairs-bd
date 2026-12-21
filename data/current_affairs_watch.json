@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-21T12:26:02+06:00",
+  "checkedAt": "2026-12-21T12:27:39+06:00",
   "status": "warning",
   "feedSuccess": 8,
   "feedTotal": 10,
@@ -57,7 +57,7 @@
     {
       "source": "UN News",
       "status": "ok",
-      "items": 4
+      "items": 0
     }
   ],
   "items": [
@@ -101,19 +101,6 @@
       "recordType": "publisher-headline"
     },
     {
-      "id": "watch-e3ccc98caa7e3929",
-      "category": "bd",
-      "date": "2026-12-21",
-      "title": "BGB deploys 135 platoons in 11 districts",
-      "title_bn": "বিজিবি ১১টি জেলায় ১৩৫টি প্লাটুনের বাহিনী মোতায়েন করেছে",
-      "summary": "The BGB headquarters&#039; monitoring cell is maintaining technology-based surveillance to closely monitor the field situation and ensure coordination.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/bangladesh/bgb-deploys-135-platoons-11-districts-1638801",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
       "id": "watch-b494c5e41dadadf6",
       "category": "bd",
       "date": "2026-12-21",
@@ -122,6 +109,19 @@
       "summary": "The BGB headquarters&#039; monitoring cell is maintaining technology-based surveillance to closely monitor the field situation and ensure coordination.",
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/bangladesh/132-bgb-platoons-deployed-across-11-districts-maintain-law-and-order-1638801",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-e3ccc98caa7e3929",
+      "category": "bd",
+      "date": "2026-12-21",
+      "title": "BGB deploys 135 platoons in 11 districts",
+      "title_bn": "বিজিবি ১১টি জেলায় ১৩৫টি প্লাটুনের বাহিনী মোতায়েন করেছে",
+      "summary": "The BGB headquarters&#039; monitoring cell is maintaining technology-based surveillance to closely monitor the field situation and ensure coordination.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/bangladesh/bgb-deploys-135-platoons-11-districts-1638801",
       "language": "en",
       "verified": false,
       "recordType": "publisher-headline"

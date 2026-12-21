@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-21T06:26:20Z",
+  "checkedAt": "2026-12-21T06:27:56Z",
   "purpose": "availability-only; not proof of a current vacancy",
   "sources": [
     {
@@ -99,7 +99,7 @@
       "httpStatus": 200,
       "finalUrl": "https://bjsc.gov.bd",
       "contentType": "text/html",
-      "bytesRead": 48977,
+      "bytesRead": 45343,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -647,7 +647,7 @@
       "httpStatus": 200,
       "finalUrl": "https://jobshathi.com/sources",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 444816,
+      "bytesRead": 445080,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
