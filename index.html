@@ -348,7 +348,7 @@ function rNews(a){var c0=h('div','card hero');c0.appendChild(h('h2','','📰 '+(
 function rLive(a){
   var c=h('div','card hero');
   c.appendChild(h('h2','','⚡ '+(L==='en'?'Live News Feed':'লাইভ নিউজ ফিড')));
-  c.appendChild(h('p','',L==='en'?'Latest headlines collected from publisher RSS feeds. Publisher wording stays in its original language; translations are not automatically verified. New items are published to the shared database on the scheduled collector run.':'সংবাদমাধ্যমের RSS feed থেকে সংগৃহীত সর্বশেষ শিরোনাম। প্রকাশকের লেখা মূল ভাষায় রাখা হয়; স্বয়ংক্রিয় অনুবাদ যাচাই করা হয় না। Collector নির্ধারিত সময়ে shared database-এ নতুন খবর প্রকাশ করে।'));
+  c.appendChild(h('p','',L==='en'?'Latest headlines collected from publisher RSS feeds. Publisher wording stays in its original language; translations are not automatically verified. RSS headlines update only when the background collector is run; the scheduled priority collector focuses on Current Affairs leads and job circulars.':'সংবাদমাধ্যমের RSS feed থেকে সংগৃহীত শিরোনাম। প্রকাশকের লেখা মূল ভাষায় রাখা হয়; স্বয়ংক্রিয় অনুবাদ যাচাই করা হয় না। RSS headlines কেবল background collector চালালে আপডেট হয়; নির্ধারিত priority collector Current Affairs সূত্র ও চাকরির বিজ্ঞপ্তিতে গুরুত্ব দেয়।'));
   c.appendChild(h('div','src',L==='en'?'Priority collector: every 2 hours (Asia/Dhaka) • Home RSS headlines are not included in this priority update.':'Priority collector প্রতি ২ ঘণ্টায় চলে (বাংলাদেশ সময়) • এই আপডেটে Home RSS headlines অন্তর্ভুক্ত নয়।'));
   c.appendChild(h('p','',L==='en'?'↻ Refresh reloads the latest published Home headlines and other background data. ⚡ Update prioritises Current Affairs source updates and Government/Private Job circulars; it does not spend time refreshing Home headlines or archive sections. For full source-checked bilingual affairs and MCQs, use the ChatGPT research handoff below.':'↻ Refresh Home-এর সর্বশেষ শিরোনাম ও অন্যান্য সাধারণ তথ্য reload করে। ⚡ Update-এর প্রধান কাজ হলো Current Affairs-এর নতুন সংবাদসূত্র এবং সরকারি/বেসরকারি চাকরির বিজ্ঞপ্তি আপডেট করা; Home headlines বা archive refresh করা এর কাজ নয়। পূর্ণাঙ্গ যাচাইকৃত বাংলা-ইংরেজি Current Affairs ও MCQ-এর জন্য নিচের ChatGPT Research বাটন ব্যবহার করুন।'));
   var aiActions=h('div','row');aiActions.style.marginTop='10px';aiActions.appendChild(chatResearchLink('btn','🤖 '+(L==='en'?'Open ChatGPT research':'ChatGPT দিয়ে Research করুন')));c.appendChild(aiActions);
@@ -367,7 +367,7 @@ function rLive(a){
   var h0=h('div','card');
   h0.appendChild(h('b','',(L==='en'?'Collected headlines: ':'সংগৃহীত শিরোনাম: ')+N(rows.length)));
   if(!rows.length){
-    h0.appendChild(h('p','',L==='en'?'The collector has not published its first RSS batch yet. The scheduled GitHub workflow will add available recent headlines here.':'Collector এখনো প্রথম RSS batch প্রকাশ করেনি। নির্ধারিত GitHub workflow চালু হলে পাওয়া সাম্প্রতিক শিরোনাম এখানে যোগ হবে।'));
+    h0.appendChild(h('p','',L==='en'?'The background collector has not published an RSS batch yet. Run the background collector to add available recent headlines; the scheduled priority workflow does not refresh Home RSS headlines.':'Background collector এখনো RSS batch প্রকাশ করেনি। সাম্প্রতিক শিরোনাম যোগ করতে background collector চালাতে হবে; নির্ধারিত priority workflow Home RSS headlines আপডেট করে না।'));
     h0.appendChild(link('src',L==='en'?'Open RSS collector status':'RSS Collector-এর GitHub ফাইল','https://github.com/Tanin2001/current-affairs-bd/blob/main/.github/workflows/live-updates.yml'));
     a.appendChild(h0);
     return;
