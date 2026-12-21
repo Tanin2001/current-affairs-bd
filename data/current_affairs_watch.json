@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-21T12:29:38+06:00",
+  "checkedAt": "2026-12-21T12:47:15+06:00",
   "status": "warning",
   "feedSuccess": 8,
   "feedTotal": 10,
-  "newItems": 0,
+  "newItems": 2,
   "translatedTitles": 0,
   "feeds": [
     {
@@ -16,7 +16,7 @@
     {
       "source": "Prothom Alo",
       "status": "ok",
-      "items": 0
+      "items": 1
     },
     {
       "source": "bdnews24",
@@ -26,7 +26,7 @@
     {
       "source": "The Business Standard",
       "status": "ok",
-      "items": 4
+      "items": 5
     },
     {
       "source": "The Daily Star",
@@ -61,6 +61,19 @@
     }
   ],
   "items": [
+    {
+      "id": "watch-f6e6bc9763d2daa5",
+      "category": "bd",
+      "date": "2026-12-21",
+      "title": "Up to 53% of eligible poor families miss out on social safety net benefits: Survey",
+      "title_bn": "",
+      "summary": "The survey also identified errors in beneficiary selection, with many people receiving benefits despite not meeting the eligibility criteria.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/bangladesh/53-eligible-poor-families-miss-out-social-safety-net-benefits-survey-1638871",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
     {
       "id": "watch-f431173765973dc5",
       "category": "bd",
@@ -123,6 +136,19 @@
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/bangladesh/bgb-deploys-135-platoons-11-districts-1638801",
       "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-a8639e5dc6da6ae2",
+      "category": "bd",
+      "date": "2026-12-21",
+      "title": "চ্যাটজিপিটির সঙ্গে কথোপকথনের তথ্য কতটা নিরাপদ",
+      "title_bn": "",
+      "summary": "পুলিশ সূত্র জানিয়েছে, ইন্টারপোলের মাধ্যমে সম্ভাব্য হামলার বিষয়ে বাংলাদেশকে সতর্ক করেছিল প্রতিষ্ঠানটি।",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/bangladesh/0kid9h7r1m",
+      "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
     },
