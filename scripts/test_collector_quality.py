@@ -185,6 +185,21 @@ class CollectorQualityTests(unittest.TestCase):
             "bd",
         )
 
+    def test_watch_filter_excludes_low_value_sports_entertainment_and_incident_leads(self):
+        self.assertFalse(watch.watch_relevance("Cash crisis as Brazil, Uruguay and Panama friendlies leave India with unpaid dues", ""))
+        self.assertFalse(watch.watch_relevance("Vance calls out hecklers at key conservative event", "The vice president spoke at an event."))
+        self.assertFalse(watch.watch_relevance("রায়হান রাফীর সিনেমার শুটিং শুরু", ""))
+        self.assertFalse(watch.watch_relevance("বৈরুতে হিজবুল্লাহর বড় বিক্ষোভ, গুলিতে নিহত ১", ""))
+        self.assertFalse(watch.watch_relevance("আজকের বিনিময় হার", ""))
+        self.assertTrue(watch.watch_relevance("Bangladesh's export growth stalls at 1%", ""))
+        self.assertTrue(watch.watch_relevance("World Bank allocates funds for secondary education", ""))
+
+    def test_malaysia_government_story_is_classified_as_international(self):
+        self.assertEqual(
+            watch.category_for("The Business Standard", "en", "Malaysia's Barisan Nasional coalition withdraws support for PM", ""),
+            "intl",
+        )
+
     def test_local_and_global_institution_markers_override_local_publisher_default(self):
         self.assertEqual(
             watch.category_for("The Business Standard", "en", "G20 government debt-to-GDP ratios: IMF projections", ""),
