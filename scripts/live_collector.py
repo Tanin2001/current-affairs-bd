@@ -683,9 +683,10 @@ def collect_jagojobs_private(old_by_id=None):
                 # Some current JagoJobs posts expose a publication date but omit
                 # a deadline. Keep only recent (45-day) posts in that case and
                 # make the missing deadline explicit in the card note.
-                if deadline and dt.date.fromisoformat(deadline) < TODAY:
-                    return None
-                if not published or dt.date.fromisoformat(published) < TODAY - dt.timedelta(days=45):
+                if deadline:
+                    if dt.date.fromisoformat(deadline) < TODAY:
+                        return None
+                elif not published or dt.date.fromisoformat(published) < TODAY - dt.timedelta(days=45):
                     return None
                 ident = "jagojobs-" + entry["id"]
                 old = old_by_id.get(ident, {})
