@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-21T12:22:51+06:00",
+  "checkedAt": "2026-12-21T12:23:50+06:00",
   "status": "warning",
   "feedSuccess": 8,
-  "feedTotal": 12,
-  "newItems": 1,
-  "translatedTitles": 1,
+  "feedTotal": 10,
+  "newItems": 0,
+  "translatedTitles": 0,
   "feeds": [
     {
-      "source": "Bangla News 24",
+      "source": "Dhaka Post",
       "status": "error",
       "items": 0,
-      "message": "Request failed after 2 attempts: HTTP Error 403: Forbidden"
+      "message": "Request failed after 2 attempts: HTTP Error 404: Not Found"
     },
     {
       "source": "Prothom Alo",
@@ -34,7 +34,7 @@
       "items": 0
     },
     {
-      "source": "Jugantor",
+      "source": "New Age",
       "status": "error",
       "items": 0,
       "message": "Request failed after 2 attempts: HTTP Error 403: Forbidden"
@@ -43,18 +43,6 @@
       "source": "Jago News 24",
       "status": "ok",
       "items": 2
-    },
-    {
-      "source": "Bangla Tribune",
-      "status": "error",
-      "items": 0,
-      "message": "Request failed after 2 attempts: HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "Kaler Kantho",
-      "status": "error",
-      "items": 0,
-      "message": "Request failed after 2 attempts: HTTP Error 403: Forbidden"
     },
     {
       "source": "BBC News বাংলা",
@@ -113,19 +101,6 @@
       "recordType": "publisher-headline"
     },
     {
-      "id": "watch-b494c5e41dadadf6",
-      "category": "bd",
-      "date": "2026-12-21",
-      "title": "132 BGB platoons deployed across 11 districts to maintain law and order",
-      "title_bn": "আইন-শৃঙ্খলা বজায় রাখার জন্য 11টি জেলায় 132টি BGB প্লাটুনের মোতায়েন",
-      "summary": "The BGB headquarters&#039; monitoring cell is maintaining technology-based surveillance to closely monitor the field situation and ensure coordination.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/bangladesh/132-bgb-platoons-deployed-across-11-districts-maintain-law-and-order-1638801",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
       "id": "watch-e3ccc98caa7e3929",
       "category": "bd",
       "date": "2026-12-21",
@@ -134,6 +109,19 @@
       "summary": "The BGB headquarters&#039; monitoring cell is maintaining technology-based surveillance to closely monitor the field situation and ensure coordination.",
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/bangladesh/bgb-deploys-135-platoons-11-districts-1638801",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-b494c5e41dadadf6",
+      "category": "bd",
+      "date": "2026-12-21",
+      "title": "132 BGB platoons deployed across 11 districts to maintain law and order",
+      "title_bn": "আইন-শৃঙ্খলা বজায় রাখার জন্য 11টি জেলায় 132টি BGB প্লাটুনের মোতায়েন",
+      "summary": "The BGB headquarters&#039; monitoring cell is maintaining technology-based surveillance to closely monitor the field situation and ensure coordination.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/bangladesh/132-bgb-platoons-deployed-across-11-districts-maintain-law-and-order-1638801",
       "language": "en",
       "verified": false,
       "recordType": "publisher-headline"
