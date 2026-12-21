@@ -637,6 +637,18 @@ def parse_jagojobs_detail_dates(page: str) -> tuple[str, str]:
     return published, deadline
 
 
+def is_valid_jagojobs_job_record(item: dict) -> bool:
+    """Reject employer blog/article links accidentally retained as job cards."""
+    title = clean(item.get("title_en") or item.get("title_bn") or "").casefold()
+    link = item.get("link") or item.get("url") or ""
+    path_parts = [part.casefold() for part in urlparse(link).path.split("/") if part]
+    if any(part in {"blog", "blogs", "article", "articles", "news"} for part in path_parts):
+        return False
+    if title.startswith(("বিস্তারিত", "details", "read more", "view details")):
+        return False
+    return bool(title and len(title) >= 5)
+
+
 def collect_jagojobs_private(old_by_id=None):
     """Collect a small set of public private-sector listings from JagoJobs.
 
@@ -651,6 +663,7 @@ def collect_jagojobs_private(old_by_id=None):
         and item.get("sector") == "private"
         and item.get("status") == "open"
         and (not item.get("end") or item.get("end") >= TODAY.isoformat())
+        and is_valid_jagojobs_job_record(item)
     ]
     # Respect the latest robots check; a missing/denied policy means no scraping.
     try:
