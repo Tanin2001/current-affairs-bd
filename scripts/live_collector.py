@@ -717,7 +717,7 @@ def collect_jagojobs_private(old_by_id=None):
                     "cat": "other",
                     "start": published,
                     "end": deadline,
-                    "note": "Listed publicly by JagoJobs. " + (deadline ? "The deadline is shown as reported by the source." : "The source did not publish an application deadline; verify it on the original listing/employer page.") + " Confirm eligibility and all instructions on the original listing and employer page.",
+                    "note": "Listed publicly by JagoJobs. " + ("The deadline is shown as reported by the source." if deadline else "The source did not publish an application deadline; verify it on the original listing/employer page.") + " Confirm eligibility and all instructions on the original listing and employer page.",
                     "link": entry["url"],
                     "added": old.get("added", TODAY.isoformat()),
                     "status": "open",
