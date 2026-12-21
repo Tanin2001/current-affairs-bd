@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-21T12:47:15+06:00",
+  "checkedAt": "2026-12-21T21:39:51+06:00",
   "status": "warning",
   "feedSuccess": 8,
   "feedTotal": 10,
-  "newItems": 2,
-  "translatedTitles": 0,
+  "newItems": 15,
+  "translatedTitles": 8,
   "feeds": [
     {
       "source": "Dhaka Post",
@@ -16,7 +16,7 @@
     {
       "source": "Prothom Alo",
       "status": "ok",
-      "items": 1
+      "items": 3
     },
     {
       "source": "bdnews24",
@@ -26,12 +26,12 @@
     {
       "source": "The Business Standard",
       "status": "ok",
-      "items": 5
+      "items": 3
     },
     {
       "source": "The Daily Star",
       "status": "ok",
-      "items": 0
+      "items": 1
     },
     {
       "source": "Dhaka Tribune",
@@ -42,7 +42,7 @@
     {
       "source": "Jago News 24",
       "status": "ok",
-      "items": 2
+      "items": 5
     },
     {
       "source": "BBC News বাংলা",
@@ -52,21 +52,73 @@
     {
       "source": "BBC World",
       "status": "ok",
-      "items": 0
+      "items": 3
     },
     {
       "source": "UN News",
       "status": "ok",
-      "items": 4
+      "items": 0
     }
   ],
   "items": [
+    {
+      "id": "watch-2e71b7d34ad4100f",
+      "category": "bd",
+      "date": "2026-12-21",
+      "title": "Petrobangla asked to submit documents over Tk 4,597 crore audit objection",
+      "title_bn": "পেট্রোবাংলাকে ৪,৫৯৭ কোটি টাকার অডিট আপত্তি সংক্রান্ত নথি জমা দেওয়ার জন্য বলা হয়েছে",
+      "summary": "Parliamentary committee sets 15-day deadline for submission",
+      "source": "The Daily Star",
+      "url": "https://www.thedailystar.net/news/power-and-energy/news/petrobangla-asked-submit-documents-over-tk-4597-crore-audit-objection-4366306",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-4f620fa3f79bd31e",
+      "category": "bd",
+      "date": "2026-12-21",
+      "title": "Bangladesh seeks to deepen tax, customs cooperation with Pakistan",
+      "title_bn": "বাংলাদেশ পাকিস্তানের সাথে কর ও শুল্ক সংক্রান্ত সহযোগিতা জোরদার করতে চায়",
+      "summary": "NBR officials discussed sharing best practices and updating the 1981 double taxation avoidance agreement to address emerging issues, including digital taxation.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/foreign-policy/bangladesh-seeks-deepen-tax-customs-cooperation-pakistan-1639426",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-fb9718d5115f2763",
+      "category": "bd",
+      "date": "2026-12-21",
+      "title": "Bangladeshi women keep Western clothes affordable; buyers must ensure win-win deals: Titumir",
+      "title_bn": "বাংলাদেশের নারীরা পশ্চিমা পোশাকের দাম সাশ্রয়ী রাখে; ক্রেতাদের অবশ্যই পারস্পরিক লাভজনক চুক্তি নিশ্চিত করতে হবে: তিতুমীর",
+      "summary": "Titumir calls on global buyers and lenders to jointly finance renewable energy in supplier factories, saying Bangladesh&#039;s garment workers help keep clothing prices and inflation low in Western markets.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/economy/rmg/bangladeshi-women-keep-western-clothes-affordable-buyers-must-ensure-win-win-deals",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-08eeff123c81be3b",
+      "category": "bd",
+      "date": "2026-12-21",
+      "title": "Cenbank orders suspension of transactions in unverified KYC accounts",
+      "title_bn": "কেন্দ্রীয় ব্যাঙ্ক যাচাই-অসাক্ষাৎ করা হয়নি এমন কেওয়াইসি অ্যাকাউন্টগুলিতে লেনদেন স্থগিত করার নির্দেশ দিয়েছে",
+      "summary": "The central bank has reiterated the directive amid rising cybersecurity risks in the banking sector, warning of punitive action against banks that fail to comply.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/economy/banking/cenbank-orders-suspension-transactions-unverified-kyc-accounts-1639321",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
     {
       "id": "watch-f6e6bc9763d2daa5",
       "category": "bd",
       "date": "2026-12-21",
       "title": "Up to 53% of eligible poor families miss out on social safety net benefits: Survey",
-      "title_bn": "",
+      "title_bn": "যোগ্য দরিদ্র পরিবারের মধ্যে 53% পর্যন্ত পরিবার সামাজিক সুরক্ষা ব্যবস্থার সুবিধাগুলি থেকে বঞ্চিত হয়: সমীক্ষা",
       "summary": "The survey also identified errors in beneficiary selection, with many people receiving benefits despite not meeting the eligibility criteria.",
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/bangladesh/53-eligible-poor-families-miss-out-social-safety-net-benefits-survey-1638871",
@@ -140,6 +192,45 @@
       "recordType": "publisher-headline"
     },
     {
+      "id": "watch-341e5a0b0613c3b3",
+      "category": "bd",
+      "date": "2026-12-21",
+      "title": "সময়ের সীমানা পেরিয়ে: মোহাম্মদ আসাফ্উদ্দৌলাহ",
+      "title_bn": "",
+      "summary": "",
+      "source": "Prothom Alo",
+      "url": "https://nagorik.prothomalo.com/ib6i160sgo",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-04d6345de96e5e2b",
+      "category": "bd",
+      "date": "2026-12-21",
+      "title": "বিজেপি জোটে নাম লেখাচ্ছেন শামি, প্রার্থী হতে পারেন বিধানসভা নির্বাচনে",
+      "title_bn": "",
+      "summary": "",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/sports/cricket/4r4cj5c3m2",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-45c7a488327345db",
+      "category": "bd",
+      "date": "2026-12-21",
+      "title": "মুক্তিযুদ্ধ বিজয় বইমেলায় রোবটের সঙ্গে খেলায় মেতেছিল শিশুরা",
+      "title_bn": "",
+      "summary": "মেলায় স্পাইডার রোবট, মিতু বট, সকার বট, ইলেকট্রোফ্রিকস রোবট ও মিনি ডেস্ক বাডিসহ কয়েকটি রোবট প্রদর্শন করা হয়।",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/technology/iizkyr25v1",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
       "id": "watch-a8639e5dc6da6ae2",
       "category": "bd",
       "date": "2026-12-21",
@@ -148,6 +239,71 @@
       "summary": "পুলিশ সূত্র জানিয়েছে, ইন্টারপোলের মাধ্যমে সম্ভাব্য হামলার বিষয়ে বাংলাদেশকে সতর্ক করেছিল প্রতিষ্ঠানটি।",
       "source": "Prothom Alo",
       "url": "https://www.prothomalo.com/bangladesh/0kid9h7r1m",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-e75e4499df8858bf",
+      "category": "bd",
+      "date": "2026-12-21",
+      "title": "মিরপুরে নিয়ন্ত্রণ হারিয়ে শাড়ির দোকানে প্রাইভেটকার, তরুণী নিহত",
+      "title_bn": "",
+      "summary": "রাজধানীর মিরপুরের পল্লবী এলাকায় নিয়ন্ত্রণ হারিয়ে শাড়ির দোকানে ঢুকে পড়েছে একটি প্রাইভেটকার। এতে এক পথচরী তরুণী নিহত এবং দুজন আহত...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/national/news/1192560",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-4ac8d58be173d56c",
+      "category": "bd",
+      "date": "2026-12-21",
+      "title": "প্রথমবার বিদেশে যাচ্ছে বাদামি ডিম, খুলছে রপ্তানির নতুন দুয়ার",
+      "title_bn": "",
+      "summary": "দেশের গণ্ডি পেরিয়ে প্রথমবারের মতো বিদেশের বাজারে যাচ্ছে বাংলাদেশের বাদামি খোসার মুরগির ডিম (ব্রাউন এগ)। প্রাথমিকভাবে ৩ লাখ ১৫ হাজার ডিমের একটি চালান যাচ্ছে ভুটানে...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/economy/news/1192558",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-58f185fb9c4edd8e",
+      "category": "bd",
+      "date": "2026-12-21",
+      "title": "দক্ষ কর্মী পাঠাতে আই এম জাপানের সঙ্গে সরকারের সমঝোতা",
+      "title_bn": "",
+      "summary": "জাপানে দক্ষ বাংলাদেশি কর্মী পাঠাতে আই এম জাপানের সঙ্গে সরকারের সমঝোতা স্মারক ও বিএমইটির চারটি চুক্তি সই হয়েছে। এতে জাপানে বাড়বে কর্মসংস্থানের...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/national/news/1192554",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-3d77b2200b76b469",
+      "category": "bd",
+      "date": "2026-12-21",
+      "title": "অসম্পূর্ণ কেওয়াইসি থাকা সব ব্যাংক হিসাবে লেনদেন বন্ধের নির্দেশ",
+      "title_bn": "",
+      "summary": "অসম্পূর্ণ ও অযাচাইকৃত কেওয়াইসি থাকা সব ব্যাংক হিসাবের লেনদেন অবিলম্বে বন্ধের নির্দেশ দিয়েছে বাংলাদেশ ব্যাংক। সাইবার নিরাপত্তা জোরদারে এ কঠোর পদক্ষেপ নেওয়া হয়েছে।",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/economy/news/1192548",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-1653c3e4bab9e555",
+      "category": "bd",
+      "date": "2026-12-21",
+      "title": "পররাষ্ট্র মন্ত্রণালয়ের পরামর্শ ছাড়া পররাষ্ট্রনীতি নিয়ে বক্তব্য নয়",
+      "title_bn": "",
+      "summary": "পররাষ্ট্র মন্ত্রণালয়ের পরামর্শ ছাড়া পররাষ্ট্রনীতি নিয়ে বক্তব্য নয়",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/national/news/1192540",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
@@ -188,6 +344,45 @@
       "source": "Jago News 24",
       "url": "https://www.jagonews24.com/national/news/1192236",
       "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-45656f7c2d2a9e0f",
+      "category": "intl",
+      "date": "2026-12-21",
+      "title": "China vows measures against US laws to restrict AI chip exports",
+      "title_bn": "AI চিপ রপ্তানি সীমাবদ্ধ করার মার্কিন আইনের বিরুদ্ধে চীন ব্যবস্থা নেওয়ার অঙ্গীকার করেছে",
+      "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-bf5c0c59e6ada8c4",
+      "category": "intl",
+      "date": "2026-12-21",
+      "title": "Aliens and Terminator actor Lance Henriksen dies at 86",
+      "title_bn": "'এলিয়েনস' এবং 'টার্মিনেটর'-এর অভিনেতা ল্যান্স হেনরিকসেন ৮৬ বছর বয়সে মারা গেছেন",
+      "summary": "The US actor also starred in Steven Spielberg's Close Encounters of the Third Kind in 1977.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cmr44019er32o?at_medium=RSS&at_campaign=rss",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-9d63b499f6a0d16e",
+      "category": "intl",
+      "date": "2026-12-21",
+      "title": "Equatorial Guinea president's son freed after repaying money for plane sale",
+      "title_bn": "বিমান বিক্রির অর্থ ফেরত দেওয়ার পর ইকুয়েটোরিয়াল গিনির প্রেসিডেন্টের পুত্র মুক্তি পেলেন",
+      "summary": "Several members of President Mbasogo's family have faced embezzlement trials in recent years.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cw800exm3ldzo?at_medium=RSS&at_campaign=rss",
+      "language": "en",
       "verified": false,
       "recordType": "publisher-headline"
     },
