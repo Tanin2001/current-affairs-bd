@@ -194,6 +194,8 @@ class CollectorQualityTests(unittest.TestCase):
         self.assertFalse(watch.watch_relevance("'I feel unsafe': Cox's Bazar Bar president alleges assault, abduction attempt", "Lawyers announce a two-hour work stoppage."))
         self.assertFalse(watch.watch_relevance("'Could he bowl slow?': Rubel sees no brakes", ""))
         self.assertFalse(watch.watch_relevance("DSE approves transfer of 8.2 lakh shares in Navana CNG", ""))
+        self.assertFalse(watch.watch_relevance("JS body recommends affordable Ramadan prices", "রমজানে পণ্যের দাম সাশ্রয়ী রাখার সুপারিশ"))
+        self.assertFalse(watch.watch_relevance("Historical feature", "জারাশ নগরী: নবীজির দুই বাণিজ্য সফরের খোঁজে"))
         self.assertFalse(watch.watch_relevance("স্থানীয় সরকার নির্বাচন অবাধ, সুষ্ঠু ও উৎসবমুখর করার আহ্বান রাষ্ট্রপতির", ""))
         self.assertTrue(watch.watch_relevance("Bangladesh's export growth stalls at 1%", ""))
         self.assertTrue(watch.watch_relevance("World Bank allocates funds for secondary education", ""))
