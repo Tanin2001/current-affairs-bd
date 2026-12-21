@@ -15,7 +15,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: current-affairs-archive-refresh
+  group: live-content-update-primary
   cancel-in-progress: false
 
 jobs:
