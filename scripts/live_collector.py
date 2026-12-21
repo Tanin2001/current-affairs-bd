@@ -7,6 +7,7 @@ and explicitly labelled; this script does not pretend to translate or verify art
 from __future__ import annotations
 import datetime as dt
 import concurrent.futures
+from html import unescape
 import json
 import re
 import sys
@@ -544,28 +545,90 @@ def is_private_jagojobs_employer(name: str) -> bool:
 
 
 def parse_jagojobs_detail_dates(page: str) -> tuple[str, str]:
-    """Extract published/deadline dates from a public job-detail page."""
-    text = clean(page)
-    deadline_match = re.search(
-        r"Deadline\s*:?\s*(\d{1,2}\s+[A-Za-z]{3,12}\s+20\d{2})",
-        text, re.I,
-    )
-    published_match = re.search(
-        r"Published\s*:?\s*(\d{1,2}\s+[A-Za-z]{3,12}\s+20\d{2})",
-        text, re.I,
-    )
+    """Extract published/deadline dates from visible text or JobPosting JSON-LD."""
+    bengali_digits = str.maketrans("০১২৩৪৫৬৭৮৯", "0123456789")
+    bengali_months = {
+        "জানুয়ারি": 1, "জানুয়ারি": 1, "ফেব্রুয়ারি": 2, "ফেব্রুয়ারি": 2,
+        "মার্চ": 3, "এপ্রিল": 4, "মে": 5, "জুন": 6, "জুলাই": 7,
+        "আগস্ট": 8, "সেপ্টেম্বর": 9, "অক্টোবর": 10, "নভেম্বর": 11, "ডিসেম্বর": 12,
+    }
 
-    def normalize(match):
-        if not match:
+    def normalize(value):
+        if not value:
             return ""
-        for fmt in ("%d %b %Y", "%d %B %Y"):
+        value = unescape(str(value)).strip().translate(bengali_digits)
+        value = re.sub(r"\s+", " ", value).strip(" .,:;")
+        try:
+            if re.match(r"^20\d{2}-\d{2}-\d{2}", value):
+                return dt.date.fromisoformat(value[:10]).isoformat()
+        except Exception:
+            pass
+        for fmt in ("%d %b %Y", "%d %B %Y", "%B %d %Y", "%b %d %Y",
+                    "%d-%m-%Y", "%d/%m/%Y", "%Y/%m/%d"):
             try:
-                return dt.datetime.strptime(match.group(1), fmt).date().isoformat()
+                return dt.datetime.strptime(value.replace(",", ""), fmt).date().isoformat()
             except Exception:
                 continue
+        match = re.search(r"(\d{1,2})\s+([\u0980-\u09FF]+)\s+(20\d{2})", value)
+        if match:
+            month = bengali_months.get(match.group(2))
+            if month:
+                try:
+                    return dt.date(int(match.group(3)), month, int(match.group(1))).isoformat()
+                except Exception:
+                    pass
         return ""
 
-    return normalize(published_match), normalize(deadline_match)
+    def find_job_posting(node):
+        if isinstance(node, dict):
+            kind = node.get("@type", "")
+            kinds = kind if isinstance(kind, list) else [kind]
+            if any(str(x).casefold() == "jobposting" for x in kinds):
+                return node
+            for value in node.values():
+                found = find_job_posting(value)
+                if found:
+                    return found
+        elif isinstance(node, list):
+            for value in node:
+                found = find_job_posting(value)
+                if found:
+                    return found
+        return None
+
+    published = ""
+    deadline = ""
+    for match in re.finditer(
+        r"<script[^>]+type=[\\"']application/ld\\+json[\\"'][^>]*>(.*?)</script>",
+        page or "", re.I | re.S,
+    ):
+        try:
+            posting = find_job_posting(json.loads(match.group(1)))
+            if posting:
+                published = normalize(posting.get("datePosted"))
+                deadline = normalize(posting.get("validThrough"))
+                if published or deadline:
+                    break
+        except Exception:
+            continue
+
+    text = clean(page)
+    date_pattern = r"(\d{1,2}\s+[A-Za-z]{3,12}\s+20\d{2}|20\d{2}-\d{2}-\d{2}(?:T[^ ]+)?|\d{1,2}[/-]\d{1,2}[/-]20\d{2}|[A-Za-z]{3,12}\s+\d{1,2},?\s+20\d{2}|[০-৯]{1,2}\s+[\u0980-\u09FF]+\s+[০-৯]{4})"
+    if not deadline:
+        deadline_match = re.search(
+            r"(?:Application\s+)?(?:Deadline|Last\s+Date|Closing\s+Date|আবেদনের\s*শেষ\s*তারিখ)\s*:?\s*" + date_pattern,
+            text, re.I,
+        )
+        if deadline_match:
+            deadline = normalize(deadline_match.group(1))
+    if not published:
+        published_match = re.search(
+            r"(?:Published|Posted|Date\s+Posted|প্রকাশিত)\s*:?\s*" + date_pattern,
+            text, re.I,
+        )
+        if published_match:
+            published = normalize(published_match.group(1))
+    return published, deadline
 
 
 def collect_jagojobs_private(old_by_id=None):
@@ -611,7 +674,7 @@ def collect_jagojobs_private(old_by_id=None):
         unique = {}
         for entry in parser.entries:
             unique[entry["id"]] = entry
-        candidates = list(unique.values())[:8]
+        candidates = list(unique.values())[:12]
 
         def enrich(entry):
             try:
