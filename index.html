@@ -567,7 +567,7 @@ async function runFullUpdate(btn){
       if(response.status===429)throw new Error(L==='en'?'An update was requested recently. Please wait a moment.':'সম্প্রতি একটি আপডেট চালু হয়েছে। কিছুক্ষণ অপেক্ষা করুন।');
       throw new Error(result.message||result.error||('Update request failed ('+response.status+').'));
     }
-    toast(L==='en'?'Priority update started: Current Affairs source leads and Government/Private Jobs first; other news and archives are secondary. Waiting for results…':'Priority update শুরু হয়েছে: Current Affairs-এর নতুন সূত্র, বেসরকারি ও সরকারি চাকরি, তারপর খবর ও আর্কাইভ। ফলাফলের অপেক্ষা করছি…');
+    toast(L==='en'?'Priority update started: Current Affairs source leads and Government/Private Jobs. Home headlines and archives are skipped in this run. Waiting for results…':'Priority update শুরু হয়েছে: Current Affairs-এর নতুন সূত্র, বেসরকারি ও সরকারি চাকরি। এই run-এ Home headlines ও archive আপডেট হবে না। ফলাফলের অপেক্ষা করছি…');
     var completed=false,contentChanged=false,curatedChanged=false;
     for(var attempt=0;attempt<60;attempt++){
       await new Promise(function(resolve){setTimeout(resolve,10000)});
