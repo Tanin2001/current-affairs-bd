@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-21T11:59:48+06:00",
+  "checkedAt": "2026-12-21T12:04:37+06:00",
   "status": "warning",
   "feedSuccess": 8,
   "feedTotal": 10,
-  "newItems": 18,
+  "newItems": 1,
   "translatedTitles": 0,
   "feeds": [
     {
@@ -16,7 +16,7 @@
     {
       "source": "Prothom Alo",
       "status": "ok",
-      "items": 2
+      "items": 0
     },
     {
       "source": "bdnews24",
@@ -26,12 +26,12 @@
     {
       "source": "The Business Standard",
       "status": "ok",
-      "items": 6
+      "items": 4
     },
     {
       "source": "The Daily Star",
       "status": "ok",
-      "items": 1
+      "items": 0
     },
     {
       "source": "Jugantor",
@@ -42,12 +42,12 @@
     {
       "source": "Jago News 24",
       "status": "ok",
-      "items": 4
+      "items": 2
     },
     {
       "source": "BBC News বাংলা",
       "status": "ok",
-      "items": 2
+      "items": 0
     },
     {
       "source": "BBC World",
@@ -57,23 +57,10 @@
     {
       "source": "UN News",
       "status": "ok",
-      "items": 4
+      "items": 0
     }
   ],
   "items": [
-    {
-      "id": "watch-f817cb6946b9dd93",
-      "category": "intl",
-      "date": "2026-12-21",
-      "title": "Cash crisis as Brazil, Uruguay and Panama friendlies leave India with Rs 51.8 crore in unpaid dues",
-      "title_bn": "",
-      "summary": "Newly-elected All India Football Federation president Praful Patel said the governing body owed 518 million rupees ($5.61 million) in unpaid liabilities from three international friendlies against Brazil, Uruguay and Panama this year.",
-      "source": "The Daily Star",
-      "url": "https://www.thedailystar.net/sports/football/news/cash-crisis-brazil-uruguay-and-panama-friendlies-leave-india-rs-518-crore-unpaid-dues-4365881",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
     {
       "id": "watch-f431173765973dc5",
       "category": "bd",
@@ -89,7 +76,7 @@
     },
     {
       "id": "watch-61c59f47d3e1517c",
-      "category": "bd",
+      "category": "intl",
       "date": "2026-12-21",
       "title": "Malaysia&#039;s Barisan Nasional coalition withdraws support for PM, ministers to resign",
       "title_bn": "",
@@ -127,79 +114,14 @@
       "recordType": "publisher-headline"
     },
     {
-      "id": "watch-a2f26a79aeef402d",
-      "category": "intl",
-      "date": "2026-12-21",
-      "title": "Vance calls out hecklers at key conservative event",
-      "title_bn": "",
-      "summary": "US Vice-President JD Vance faced heckling and boos at a major gathering of young conservatives in Phoenix, exposing divisions within the Republican Party over the Iran war and his political vision ahead of the 2028 presidential election.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/worldbiz/usa/vance-calls-out-hecklers-key-conservative-event-1638751",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-e5a63d5244ef311a",
-      "category": "intl",
-      "date": "2026-12-21",
-      "title": "French prosecutors say €220 million estimate for Credit Mutuel Arkea cyber heist not final",
-      "title_bn": "",
-      "summary": "Les Echos said hackers had exploited a flaw at an IT services provider ​to enter Arkea&#039;s systems, with funds diverted from ​the ⁠bank between November 1 and November 3 passing through accounts at other European banks and being converted into cryptocurrency.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/worldbiz/europe/french-prosecutors-say-eu220-million-estimate-credit-mutuel-arkea-cyber-heist-not",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-99b6758b29478855",
-      "category": "intl",
-      "date": "2026-12-21",
-      "title": "বৈরুতে হিজবুল্লাহর বড় বিক্ষোভ, গুলিতে নিহত ১",
-      "title_bn": "",
-      "summary": "চলতি বছরের শুরুতে যুক্তরাষ্ট্রের মধ্যস্থতায় লেবানন ও ইসরায়েলের মধ্যে একটি চুক্তি হয়। এ চুক্তিকে ‘আত্মসমর্পণ’ বলে নিন্দা জানিয়েছে হিজবুল্লাহ।",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/world/middle-east/qfyr99s2s3",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-b6e7b489eb9b0f00",
-      "category": "intl",
-      "date": "2026-12-21",
-      "title": "ইরান যুদ্ধের প্রেক্ষিতে ইসরায়েলে আইজেনকটের উত্থান ও মধ্যপ্রাচ্যের ভবিষ্যৎ",
-      "title_bn": "",
-      "summary": "আইজেনকটের নির্বাচন ইরানের সঙ্গে আমেরিকা ও ইসরায়েলের যুদ্ধ প্রশমনের সম্ভাবনা বাড়াবে কি না, অনুধাবনের লক্ষ্যে দেশ তিনটির অভ্যন্তরীণ রাজনীতির ডাইনামিকস ও কূটাভাস বোঝা দরকার।",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/onnoalo/treatise/gwzfd29i08",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
       "id": "watch-1eef61277c343236",
-      "category": "bd",
+      "category": "intl",
       "date": "2026-12-21",
       "title": "মালয়েশিয়ায় ক্ষমতাসীন জোটে ভাঙন, মন্ত্রিসভা ছাড়ছেন বিএন-এর সদস্যরা",
       "title_bn": "",
       "summary": "মালয়েশিয়ার প্রধানমন্ত্রী আনোয়ার ইব্রাহিমের নেতৃত্বাধীন ঐক্য সরকার থেকে সমর্থন প্রত্যাহারের ঘোষণা দিয়েছে দেশটির প্রধান রাজনৈতিক জোট বারিসান ন্যাশনাল...",
       "source": "Jago News 24",
       "url": "https://www.jagonews24.com/probash/news/1192306",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-9904fdf1fc203035",
-      "category": "bd",
-      "date": "2026-12-21",
-      "title": "রায়হান রাফীর ‘প্রেমিক’ সিনেমার শুটিং শুরু",
-      "title_bn": "",
-      "summary": "পরিচালক রায়হান রাফীর নতুন সিনেমা ‘প্রেমিক’-এর শুটিং শুরু হয়েছে। প্রযোজনা প্রতিষ্ঠান চরকি সিনেমা সামাজিক যোগাযোগমাধ্যমে শুটিংয়ের কয়েকটি স্থিরচিত্র প্রকাশ করে...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/entertainment/news/1192304",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
@@ -213,19 +135,6 @@
       "summary": "দেশের মাধ্যমিক শিক্ষা খাতের মানোন্নয়ন, শিক্ষার্থীদের ঝরে পড়া রোধ ও শিখনফলের গতি বাড়াতে ৬ কোটি মার্কিন ডলার...",
       "source": "Jago News 24",
       "url": "https://www.jagonews24.com/economy/news/1192297",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-044ad6bccd47d882",
-      "category": "intl",
-      "date": "2026-12-21",
-      "title": "বিশ্বজুড়ে সাইবার হামলার শঙ্কা, হাতে নগদ অর্থ রাখার পরামর্শ",
-      "title_bn": "",
-      "summary": "কৃত্রিম বুদ্ধিমত্তার ব্যবহার বাড়ায় বিশ্বজুড়ে ব্যাংক ও আর্থিক প্রতিষ্ঠানে সাইবার হামলার ঝুঁকি বাড়ছে। সম্ভাব্য বিপর্যয় এড়াতে হাতে নগদ অর্থ রাখার পরামর্শ দিচ্ছেন কেন্দ্রীয় ব্যাংকাররা।",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/international/news/1192295",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
@@ -252,32 +161,6 @@
       "summary": "দেশের মধ্যে চিকিৎসা ও শিক্ষাসহ অন্যান্য নাগরিক সুযোগ-সুবিধা সবচেয়ে বেশি মিলে রাজধানী ঢাকায়। প্রশাসন ও অর্থনীতিরও প্রধান কেন্দ্র এই শহর। কিন্তু এসব সুবিধার...",
       "source": "Jago News 24",
       "url": "https://www.jagonews24.com/national/news/1192236",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-27f6bc7f1bacdad0",
-      "category": "intl",
-      "date": "2026-12-21",
-      "title": "ধর্ষণে অভিযুক্ত দুই কূটনীতিক গোপনে দেশছাড়ার পর সৌদি আরবকে সতর্ক করেছে যুক্তরাজ্য",
-      "title_bn": "",
-      "summary": "যুক্তরাজ্যে অবস্থিত সৌদি দূতাবাসের দু'জন কূটনীতিকের বিরুদ্ধে ধর্ষণের অভিযোগ ওঠার পর সম্প্রতি তারা গোপনে দেশত্যাগ করেছেন। এই ঘটনায় সৌদি আরবকে সতর্ক করে যুক্তরাজ্যের পররাষ্ট্র দপ্তর স্পষ্টভাবে জানিয়েছে দিয়েছে যে, সেখানে দায়িত্ব পালন করতে আসা কূটনীতিকদের সবাইকে অবশ্যই দেশটির আইন মেনে চলতে হবে।",
-      "source": "BBC News বাংলা",
-      "url": "https://www.bbc.com/bengali/articles/ckm22ned7em0o?at_medium=RSS&at_campaign=rss",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-642d2fa85bda012a",
-      "category": "bd",
-      "date": "2026-12-21",
-      "title": "বর্ষাকাল যেভাবে মুক্তিযুদ্ধের মোড় ঘুরিয়ে দিয়েছিল",
-      "title_bn": "",
-      "summary": "'হিট অ্যান্ড রান' বা হামলা চালিয়েই সটকে পড়ো- প্রথমদিকে এটাই ছিল মুক্তিবাহিনীর রণকৌশল। সাধারণত গেরিলা যোদ্ধারাই এ ধরনের হামলা বেশি চালাতেন। এর মধ্যেই প্রকৃতিতে আসে বর্ষাকাল, ধীরে ধীরে পাল্টে যেতে থাকে যুদ্ধের গতিবেগ।",
-      "source": "BBC News বাংলা",
-      "url": "https://www.bbc.com/bengali/articles/cmjwjj99xqj3o?at_medium=RSS&at_campaign=rss",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
@@ -517,19 +400,6 @@
       "recordType": "publisher-headline"
     },
     {
-      "id": "watch-a5c0ebabaaa656c1",
-      "category": "bd",
-      "date": "2026-12-20",
-      "title": "দুই লাখ টাকা জরিমানার বিষয়টি তদন্ত ও আদায় করা অর্থ ফেরত চেয়ে আবেদন নিষ্পত্তির নির্দেশ",
-      "title_bn": "",
-      "summary": "বেআইনিভাবে জরিমানা আরোপ ও তা আদায়ের অভিযোগের নিরপেক্ষ তদন্ত ও প্রযোজ্য ক্ষেত্রে বিভাগীয় ব্যবস্থা গ্রহণ ও আদায় করা ওই অর্থ ফেরত চেয়ে একটি ব্যবসাপ্রতিষ্ঠানের করা আবেদন নিষ্পত্তি করতে নির্দেশ দিয়েছেন হাইকোর্ট।",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/bangladesh/9lanobqjm3",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
       "id": "watch-2876cf5b52edfc0e",
       "category": "bd",
       "date": "2026-12-20",
@@ -538,32 +408,6 @@
       "summary": "",
       "source": "Prothom Alo",
       "url": "https://www.prothomalo.com/bangladesh/district/9f79v97gp8",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-b755a4e0934af3ff",
-      "category": "bd",
-      "date": "2026-12-20",
-      "title": "বন্ধুত্বের তথ্য প্রকাশ না করায় কানাডার প্রধানমন্ত্রীকে ১০০ ডলার জরিমানা",
-      "title_bn": "",
-      "summary": "",
-      "source": "Prothom Alo",
-      "url": "https://nagorik.prothomalo.com/durporobash/ayw1vhshky",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-dadecf57ee3a6072",
-      "category": "bd",
-      "date": "2026-12-20",
-      "title": "রামদা হাতে সাবেক সংসদ সদস্যের মেয়ের ছড়িয়ে পড়া ভিডিও নিয়ে আলোচনা",
-      "title_bn": "",
-      "summary": "",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/video/bangladesh/zu3ejxsug4",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
@@ -590,19 +434,6 @@
       "summary": "",
       "source": "Prothom Alo",
       "url": "https://www.prothomalo.com/world/middle-east/vwq4ahajkq",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-fd683c49d1574c6f",
-      "category": "bd",
-      "date": "2026-12-20",
-      "title": "হাসপাতাল পরিদর্শনে গেলে হান্নান মাসউদের সঙ্গে আরএমওর বাগ্‌বিতণ্ডা, পরে মারামারিতে আহত ১৫",
-      "title_bn": "",
-      "summary": "আকস্মিক নোয়াখালীর হাতিয়া উপজেলা স্বাস্থ্য কমপ্লেক্স পরিদর্শনে যান সংসদ সদস্য আবদুল হান্নান মাসউদ।",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/bangladesh/district/6nvlcwvq1w",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
@@ -660,19 +491,6 @@
       "recordType": "publisher-headline"
     },
     {
-      "id": "watch-5d86e05d7acc6e09",
-      "category": "bd",
-      "date": "2026-12-20",
-      "title": "আজকের বিনিময় হার",
-      "title_bn": "",
-      "summary": "বাংলাদেশ ব্যাংকের প্রকাশিত তথ্য অনুসারে, ডলারের দাম কিছুটা বেড়েছে। বাজারে ডলারের গড় দাম হয়েছে ১২৪ টাকা ৯৯ পয়সা।",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/business/bank/xmsqicabrg",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
       "id": "watch-557cfa6f68587ecb",
       "category": "bd",
       "date": "2026-12-20",
@@ -681,32 +499,6 @@
       "summary": "শহীদদের স্মরণে মুক্তিযুদ্ধের স্মৃতিস্তম্ভে শ্রদ্ধা নিবেদন করে ফেনী বন্ধুসভা। এ উপলক্ষে ১৬ ডিসেম্বর সকালে শহরের পুরোনো জেল রোড এলাকায় মুক্তিযুদ্ধের স্মৃতিস্তম্ভে পুষ্পস্তবক অর্পণ করেন বন্ধুরা।",
       "source": "Prothom Alo",
       "url": "https://www.bondhushava.com/activities/7i9pdz0ken",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-d691e1c25120d330",
-      "category": "bd",
-      "date": "2026-12-20",
-      "title": "নতুন বইয়ে নতুন আঙ্গিকে মুক্তিযুদ্ধভিত্তিক বর্ণনা, কী আছে তাতে, আগে কী ছিল",
-      "title_bn": "",
-      "summary": "নবম-দশম শ্রেণির ‘বাংলাদেশের ইতিহাস ও বিশ্বসভ্যতা’ বইয়ে মুক্তিযুদ্ধের ইতিহাস বিস্তৃতভাবে বর্ণনা করা হয়েছে।",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/education/74ob8pi6dm",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-c6345c4cd4954680",
-      "category": "bd",
-      "date": "2026-12-20",
-      "title": "স্যার ফজলে হাসান আবেদের শিল্প-সাহিত্যের ভুবন",
-      "title_bn": "",
-      "summary": "ব্র্যাকের প্রতিষ্ঠাতা স্যার ফজলে হাসান আবেদের সপ্তম মৃত্যুবার্ষিকী আজ। তিনি মৃত্যুবরণ করেন ২০১৯ সালের এই দিনে ৮৩ বছর বয়সে।",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/onnoalo/treatise/8ihfrusn2j",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
@@ -733,32 +525,6 @@
       "summary": "সাবেক সংসদ সদস্য ও কার্যক্রম নিষিদ্ধ আওয়ামী লীগ নেতা এম এ জাহেরের ওই ইটভাটা এখন পরিচালনা করছেন বিএনপি নেতা মোরশেদ আলম।",
       "source": "Prothom Alo",
       "url": "https://www.prothomalo.com/bangladesh/district/pq6yo867yt",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-1e47d77543e84ab3",
-      "category": "intl",
-      "date": "2026-12-20",
-      "title": "কৃষি বিশ্ববিদ্যালয়ে বৃক্ষরোপণের টাকা ব্যয়ে গরমিলের অভিযোগ",
-      "title_bn": "",
-      "summary": "রাজধানীর শেরেবাংলা কৃষি বিশ্ববিদ্যালয়ের (শেকৃবি) পুরোনো গবেষণা মাঠে বৃক্ষরোপণের জন্য প্রাণিসম্পদ অধিদপ্তরের দেওয়া তিন লাখ টাকা ব্যয়ের হিসাবে...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/campus/news/1192228",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-f8b189f030af57fa",
-      "category": "bd",
-      "date": "2026-12-20",
-      "title": "যশোরে সেচ প্রকল্পের ৩ ট্রান্সফরমার চুরি",
-      "title_bn": "",
-      "summary": "যশোরের কেশবপুর উপজেলার মজিদপুর গ্রামের সৌর বিদ্যুৎচালিত কৃষি সেচ প্রকল্পের পাঁচ কেভির তিনটি বৈদ্যুতিক ট্রান্সফরমার চুরি হয়েছে...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/country/news/1192227",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
@@ -816,28 +582,15 @@
       "recordType": "publisher-headline"
     },
     {
-      "id": "watch-9e8c3f51b9c4bb8b",
-      "category": "bd",
-      "date": "2026-12-20",
-      "title": "হাসপাতালে এমপি হান্নান মাসউদের সঙ্গে আরএমওর তর্ক, হাতাহাতিতে আহত ১২",
-      "title_bn": "",
-      "summary": "নোয়াখালী-৬ (হাতিয়া) আসনের সংসদ সদস্য (এমপি) আবদুল হান্নান মাসউদের সঙ্গে হাতিয়া উপজেলা স্বাস্থ্য কমপ্লেক্সের আবাসিক চিকিৎসা...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/country/news/1192160",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-a5b8a33eddbc3d0c",
+      "id": "watch-3b6da5659d9c9e90",
       "category": "intl",
       "date": "2026-12-20",
-      "title": "ইস্ট ওয়েস্টে আন্তর্জাতিক সম্মেলন, অংশ নিলো ৩৭ বিশ্ববিদ্যালয়",
+      "title": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
       "title_bn": "",
-      "summary": "দেশ-বিদেশের শিক্ষাবিদ, গবেষক ও শিল্প খাতের শীর্ষস্থানীয় ব্যক্তিদের অংশগ্রহণে ইস্ট ওয়েস্ট ইউনিভার্সিটিতে অনুষ্ঠিত হয়েছে সাপ্লাই চেইন বিষয়ক আন্তর্জাতিক সম্মেলন। দুই দিনব্যাপী এ সম্মেলনে ৩৭টি বিশ্ববিদ্যালয়, ১০টি গবেষণা প্রতিষ্ঠান ও ছয়টি পেশাজীবী...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/education/news/1192158",
-      "language": "bn",
+      "summary": "Ousted Prime Minister Benjamin Netanyahu has called for nationwide protests to bring down the newly elected Gadi Eisenkot.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss",
+      "language": "en",
       "verified": false,
       "recordType": "publisher-headline"
     }
