@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-21T06:27:56Z",
+  "checkedAt": "2026-12-21T06:29:58Z",
   "purpose": "availability-only; not proof of a current vacancy",
   "sources": [
     {
@@ -99,7 +99,7 @@
       "httpStatus": 200,
       "finalUrl": "https://bjsc.gov.bd",
       "contentType": "text/html",
-      "bytesRead": 45343,
+      "bytesRead": 42997,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -681,28 +681,14 @@
       "name": "Youth Opportunities robots policy",
       "url": "https://www.youthop.com/robots.txt",
       "category": "robots-policy",
-      "status": "ok",
-      "httpStatus": 200,
-      "finalUrl": "https://www.youthop.com/robots.txt",
-      "contentType": "text/plain; charset=utf-8",
-      "bytesRead": 67,
-      "robotsPolicy": {
-        "collectorAllowed": true,
-        "checkedUrl": "https://www.youthop.com/robots.txt",
-        "note": "Conservative check of all wildcard robots groups; not a vacancy feed."
-      },
-      "signals": {
-        "jobPostingJsonLd": false,
-        "rssOrAtom": false,
-        "deadlineTerms": false,
-        "jobTerms": false
-      }
+      "status": "error",
+      "message": "The read operation timed out"
     }
   ],
   "summary": {
     "total": 45,
-    "reachable": 32,
+    "reachable": 31,
     "httpErrors": 1,
-    "errors": 12
+    "errors": 13
   }
 }

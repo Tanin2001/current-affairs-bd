@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-21T12:27:39+06:00",
+  "checkedAt": "2026-12-21T12:29:38+06:00",
   "status": "warning",
   "feedSuccess": 8,
   "feedTotal": 10,
@@ -57,7 +57,7 @@
     {
       "source": "UN News",
       "status": "ok",
-      "items": 0
+      "items": 4
     }
   ],
   "items": [
