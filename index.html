@@ -141,7 +141,7 @@ window.StaticDB={
     privateJobStatus=raw.privateJobStatus||null;
     affairsWatchFeedSuccess=raw.currentAffairsWatchFeedSuccess||0;affairsWatchFeedTotal=raw.currentAffairsWatchFeedTotal||0;
     window.CA_PRIORITY_REFRESH_STATUS=raw.priorityRefreshStatus||null;
-    S.daily={};S.monthly={};S.yearly={};D={};P={};J={};A=data.currentAffairs||[];AW=data.currentAffairsWatch||[];affairsWatchCheckedAt=raw.currentAffairsWatchCheckedAt||'';privateJobStatus=null;JCHK='';
+    S.daily={};S.monthly={};S.yearly={};D={};P={};J={};A=data.currentAffairs||[];AW=data.currentAffairsWatch||[];affairsWatchCheckedAt=raw.currentAffairsWatchCheckedAt||'';JCHK='';
     (data.editions||[]).forEach(function(v){if(v&&v.date)S.daily[v.date]=v});
     (data.months||[]).forEach(function(v){if(v&&v.date)S.monthly[v.date]=v});
     (data.years||[]).forEach(function(v){if(v&&v.date)S.yearly[v.date]=v});
