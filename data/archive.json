@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T21:05:15Z",
+  "updatedAt": "2026-12-21T03:57:35Z",
   "language": "bn",
   "description": "২০২৪ থেকে ১৪ ডিসেম্বর ২০২৬ পর্যন্ত বাছাই করা, উৎস-সংযুক্ত গুরুত্বপূর্ণ পরিবর্তন। এটি প্রাথমিক সংস্করণ; আরও যাচাই করা ঘটনা ধাপে ধাপে যোগ হবে।",
   "categories": [
@@ -10,6 +10,16 @@
       "subtitle": "রাজনীতি, সরকার, প্রশাসন, কূটনীতি, অর্থনীতি, আইন ও জাতীয় পরিবর্তন",
       "icon": "🇧🇩",
       "events": [
+        {
+          "date": "2026-12-21",
+          "category": "বাংলাদেশ",
+          "text": "বর্ষাকাল যেভাবে মুক্তিযুদ্ধের মোড় ঘুরিয়ে দিয়েছিল",
+          "source": "BBC News বাংলা",
+          "url": "https://www.bbc.com/bengali/articles/cmjwjj99xqj3o?at_medium=RSS&at_campaign=rss",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
         {
           "date": "2026-12-20",
           "category": "অর্থনীতি ও পরিসংখ্যান",
@@ -1175,7 +1185,7 @@
     }
   ],
   "lastAutomaticCheck": {
-    "checkedAt": "2026-12-20T21:05:15Z",
+    "checkedAt": "2026-12-21T03:57:35Z",
     "feedsOk": 8,
     "feedsTotal": 10,
     "newHeadlines": 1,
@@ -1188,7 +1198,7 @@
       {
         "source": "Prothom Alo",
         "status": "ok",
-        "newItems": 1
+        "newItems": 0
       },
       {
         "source": "bdnews24",
@@ -1218,7 +1228,7 @@
       {
         "source": "BBC News বাংলা",
         "status": "ok",
-        "newItems": 0
+        "newItems": 1
       },
       {
         "source": "BBC World",
