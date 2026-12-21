@@ -271,6 +271,21 @@ def translate_text(text: str, source_lang: str, target_lang: str) -> str:
             except Exception as exc:
                 errors.append(str(exc)[:120])
         if not result:
+            # Last-resort no-key translation for short titles. MyMemory has public
+            # daily limits, so it is used only after the three Google endpoints fail.
+            try:
+                fallback_url = "https://api.mymemory.translated.net/get?" + urlencode({
+                    "q": part[:500], "langpair": source_lang + "|" + target_lang
+                })
+                fallback = json.loads(fetch(fallback_url, timeout=12, retries=1).decode("utf-8"))
+                response_data = fallback.get("responseData") or {}
+                candidate = clean(str(response_data.get("translatedText") or ""))
+                if fallback.get("responseStatus") == 200 and candidate and candidate.casefold() != part.casefold():
+                    result = candidate
+                    print("Translation used public MyMemory fallback for a short source title.")
+            except Exception as exc:
+                errors.append("MyMemory fallback: " + str(exc)[:120])
+        if not result:
             print("Translation " + source_lang + "->" + target_lang + " unavailable: " + "; ".join(errors), file=sys.stderr)
             return ""
         translated.append(result)
