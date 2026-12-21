@@ -29,6 +29,19 @@ class CollectorQualityTests(unittest.TestCase):
         self.assertEqual(published, "2026-11-28")
         self.assertEqual(deadline, "2026-12-30")
 
+    def test_jagojobs_dates_support_jsonld_iso_and_bangla_formats(self):
+        published, deadline = collector.parse_jagojobs_detail_dates(
+            '<script type="application/ld+json">{"@type":"JobPosting","datePosted":"2026-12-20","validThrough":"2026-12-23T23:59:00+06:00"}</script>'
+        )
+        self.assertEqual(published, "2026-12-20")
+        self.assertEqual(deadline, "2026-12-23")
+
+        published, deadline = collector.parse_jagojobs_detail_dates(
+            "<div>প্রকাশিত: ২০ ডিসেম্বর ২০২৬</div><div>আবেদনের শেষ তারিখ: ২৩ ডিসেম্বর ২০২৬</div>"
+        )
+        self.assertEqual(published, "2026-12-20")
+        self.assertEqual(deadline, "2026-12-23")
+
     def test_jagojobs_private_employer_filter_excludes_government_offices(self):
         self.assertTrue(collector.is_private_jagojobs_employer("PRAN Group"))
         self.assertTrue(collector.is_private_jagojobs_employer("RFL Group"))
