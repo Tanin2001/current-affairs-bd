@@ -39,6 +39,8 @@ FEEDS = [
     ("The Daily Star", "https://www.thedailystar.net/taxonomy/term/1/rss.xml", "en"),
     ("Jugantor", "https://www.jugantor.com/feed/rss.xml", "bn"),
     ("Jago News 24", "https://www.jagonews24.com/rss/rss.xml", "bn"),
+    ("Bangla Tribune", "https://www.banglatribune.com/feed/", "bn"),
+    ("Kaler Kantho", "https://www.kalerkantho.com/rss.xml", "bn"),
     ("BBC News বাংলা", "https://feeds.bbci.co.uk/bengali/rss.xml", "bn"),
     # International sources
     ("BBC World", "https://feeds.bbci.co.uk/news/world/rss.xml", "en"),
