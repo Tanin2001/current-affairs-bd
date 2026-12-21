@@ -704,7 +704,7 @@ def collect_jagojobs_private(old_by_id=None):
                 if deadline:
                     if dt.date.fromisoformat(deadline) < TODAY:
                         return None
-                elif not published or dt.date.fromisoformat(published) < TODAY - dt.timedelta(days=45):
+                elif published and dt.date.fromisoformat(published) < TODAY - dt.timedelta(days=45):
                     return None
                 ident = "jagojobs-" + entry["id"]
                 old = old_by_id.get(ident, {})
