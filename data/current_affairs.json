@@ -5045,5 +5045,127 @@
         "url": "https://www.bssnews.net/news-flash/458232"
       }
     ]
+  },
+  {
+    "id": "2026-12-19-syria-nepal-undof-un-led-investigation",
+    "date": "2026-12-19",
+    "eventDate": "১৯ ডিসেম্বর ২০২৬",
+    "publishedDate": "2026-12-19",
+    "category_bn": "আন্তর্জাতিক বিষয়াবলি",
+    "category_en": "International Affairs",
+    "title_bn": "সিরিয়া ও নেপাল UNDOF এলাকায় শান্তিরক্ষীদের মৃত্যুর ঘটনায় জাতিসংঘের নেতৃত্বে স্বাধীন তদন্তের আহ্বান জানায়",
+    "title_en": "Syria and Nepal call for an independent UN-led investigation into an incident involving UNDOF peacekeepers",
+    "place_bn": "দামেস্ক, সিরিয়া; গোলান মালভূমি অঞ্চল",
+    "details_bn": "১৯ ডিসেম্বর ২০২৬ সিরিয়া ও নেপালের পররাষ্ট্রমন্ত্রীরা গোলান অঞ্চলে জাতিসংঘের Disengagement Observer Force (UNDOF)-এর একটি অবস্থানকে ঘিরে ঘটে যাওয়া ঘটনায় স্বাধীন, জাতিসংঘ-নেতৃত্বাধীন তদন্তের আহ্বান জানান। UNDOF ইসরায়েল ও সিরিয়ার মধ্যে ১৯৭৪ সালের Disengagement Agreement বাস্তবায়ন তদারক এবং দুই পক্ষের মধ্যে যুদ্ধবিরতি বজায় রাখার দায়িত্ব পালন করে। জাতিসংঘ নিরাপত্তা পরিষদ ৩১ মে ১৯৭৪ তারিখে Resolution 350 (1974) গ্রহণ করে UNDOF প্রতিষ্ঠা করে। ঘটনাটির তদন্ত ও জবাবদিহি নিয়ে কূটনৈতিক আলোচনা চলমান; UNDOF-এর মূল দায়িত্ব হলো যুদ্ধবিরতি পর্যবেক্ষণ এবং নির্ধারিত separation ও limitation area তদারক করা।",
+    "details_en": "On 19 December 2026, the foreign ministers of Syria and Nepal called for an independent, United Nations-led investigation into an incident involving a position of the UN Disengagement Observer Force (UNDOF) in the Golan area. UNDOF supervises implementation of the 1974 Disengagement Agreement between Israel and Syria and helps maintain the ceasefire between the two sides. The UN Security Council established UNDOF on 31 May 1974 through Resolution 350 (1974). Diplomatic discussions on the investigation and accountability were continuing. The mission’s core mandate is to monitor the ceasefire and supervise the designated areas of separation and limitation.",
+    "why_bn": "UNDOF, জাতিসংঘ শান্তিরক্ষা কার্যক্রম, গোলান মালভূমি, ইসরায়েল-সিরিয়া Disengagement Agreement এবং নিরাপত্তা পরিষদের Resolution 350 (1974)—আন্তর্জাতিক সম্পর্ক ও সাধারণ জ্ঞানভিত্তিক পরীক্ষায় গুরুত্বপূর্ণ।",
+    "source_url": "https://www.reuters.com/world/asia-pacific/syria-nepal-push-independent-un-probe-israeli-fire-that-killed-four-peacekeepers-2026-12-19/",
+    "source_name": "Reuters; United Nations Peacekeeping (UNDOF Fact Sheet)",
+    "facts": [
+      {
+        "label_bn": "জাতিসংঘ মিশনের নাম",
+        "value_bn": "United Nations Disengagement Observer Force (UNDOF)"
+      },
+      {
+        "label_bn": "UNDOF প্রতিষ্ঠা",
+        "value_bn": "৩১ মে ১৯৭৪"
+      },
+      {
+        "label_bn": "প্রতিষ্ঠার নিরাপত্তা পরিষদ প্রস্তাব",
+        "value_bn": "Resolution 350 (1974)"
+      },
+      {
+        "label_bn": "মূল দায়িত্ব",
+        "value_bn": "ইসরায়েল-সিরিয়া যুদ্ধবিরতি বজায় রাখা এবং Disengagement Agreement তদারক"
+      },
+      {
+        "label_bn": "তদন্তের আহ্বান জানায়",
+        "value_bn": "সিরিয়া ও নেপাল"
+      }
+    ],
+    "mcqs": [
+      {
+        "q_bn": "জাতিসংঘ নিরাপত্তা পরিষদের কোন প্রস্তাবের মাধ্যমে UNDOF প্রতিষ্ঠিত হয়?",
+        "q_en": "Which UN Security Council resolution established UNDOF?",
+        "opts_bn": [
+          "Resolution 350 (1974)",
+          "Resolution 242 (1967)",
+          "Resolution 338 (1973)",
+          "Resolution 2793 (2025)"
+        ],
+        "opts_en": [
+          "Resolution 350 (1974)",
+          "Resolution 242 (1967)",
+          "Resolution 338 (1973)",
+          "Resolution 2793 (2025)"
+        ],
+        "ans": 0,
+        "exp_bn": "নিরাপত্তা পরিষদ ৩১ মে ১৯৭৪ তারিখে Resolution 350 (1974) গ্রহণ করে United Nations Disengagement Observer Force (UNDOF) প্রতিষ্ঠা করে।",
+        "exp_en": "The Security Council established the United Nations Disengagement Observer Force on 31 May 1974 through Resolution 350 (1974).",
+        "cat": "intl",
+        "src": "Reuters; UN Peacekeeping",
+        "date": "2026-12-19",
+        "url": "https://www.reuters.com/world/asia-pacific/syria-nepal-push-independent-un-probe-israeli-fire-that-killed-four-peacekeepers-2026-12-19/"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-20-bangladesh-bank-resolution-financial-sector-reform",
+    "date": "2026-12-20",
+    "eventDate": "২০ ডিসেম্বর ২০২৬",
+    "publishedDate": "2026-12-20",
+    "category_bn": "বাংলাদেশ বিষয়াবলি",
+    "category_en": "Bangladesh Affairs",
+    "title_bn": "ব্যাংক খাতে অনিয়ম রোধ ও আর্থিক শাসন জোরদারে সংস্কার পদক্ষেপের ঘোষণা",
+    "title_en": "Bangladesh announces further reforms to curb banking irregularities and strengthen financial-sector governance",
+    "place_bn": "ঢাকা, বাংলাদেশ",
+    "details_bn": "২০ ডিসেম্বর ২০২৬ ঢাকায় ‘Dissecting the Reform Experience in Bangladesh’ শীর্ষক জাতীয় সংলাপে প্রধানমন্ত্রীর অর্থ ও পরিকল্পনা উপদেষ্টা ড. রাশেদ আল মাহমুদ তিতুমীর ব্যাংক খাতের শাসনব্যবস্থা সংস্কারের বিষয়ে বক্তব্য দেন। তিনি বলেন, ডিসেম্বরের পর ব্যাংক খাতে নিয়ন্ত্রক সংস্থার অতিরিক্ত ছাড় ও তদারকির শিথিলতা বন্ধ করা হবে। ভবিষ্যতে ঋণ পুনঃতফসিল বা তারল্য সহায়তা দেওয়া হলে তা লক্ষ্যভিত্তিক, শর্তসাপেক্ষ, নির্দিষ্ট সময়সীমার মধ্যে এবং স্বচ্ছভাবে করতে হবে। প্রকৃত ব্যবসায়িক ক্ষতি ও ইচ্ছাকৃত আর্থিক জালিয়াতিকে একইভাবে বিবেচনা না করার ওপরও তিনি গুরুত্ব দেন। তাঁর বক্তব্যে Bank Resolution Act, Money Loan Court Act এবং Bank Company Act-সংক্রান্ত আইনগত সংস্কারের কথা উঠে আসে। এগুলোকে উপদেষ্টার ঘোষিত সংস্কার-পরিকল্পনা হিসেবে বুঝতে হবে; বক্তব্যটি নিজে আইনগুলো কার্যকর হওয়ার প্রমাণ নয়।",
+    "details_en": "At the national dialogue “Dissecting the Reform Experience in Bangladesh” in Dhaka on 20 December 2026, Prime Minister’s Adviser on Finance and Planning Dr Rashed Al Mahmud Titumir outlined plans to strengthen governance in the banking sector. He said regulatory forbearance and supervisory leniency would end after December. Any future debt rescheduling or liquidity assistance, he said, should be targeted, conditional, time-bound and transparent. He also stressed that genuine business failures should be distinguished from deliberate financial fraud. His remarks referred to proposed legal reforms involving the Bank Resolution Act, the Money Loan Court Act and the Bank Company Act. These should be treated as announced reform measures, not as confirmation that every proposed legal change had already taken effect.",
+    "why_bn": "ব্যাংক খাতের নিয়ন্ত্রণ, খেলাপি ঋণ, আর্থিক অনিয়ম, Bank Resolution Act ও Bank Company Act—বাংলাদেশের অর্থনীতি, ব্যাংকিং ও প্রশাসনবিষয়ক BCS, ব্যাংক এবং অন্যান্য নিয়োগ পরীক্ষায় গুরুত্বপূর্ণ।",
+    "source_url": "https://www.bssnews.net/news-flash/458572",
+    "source_name": "Bangladesh Sangbad Sangstha (BSS); corroborating report: The Business Standard",
+    "facts": [
+      {
+        "label_bn": "বক্তব্যের তারিখ",
+        "value_bn": "২০ ডিসেম্বর ২০২৬"
+      },
+      {
+        "label_bn": "বক্তা",
+        "value_bn": "ড. রাশেদ আল মাহমুদ তিতুমীর; প্রধানমন্ত্রীর অর্থ ও পরিকল্পনা উপদেষ্টা"
+      },
+      {
+        "label_bn": "ভবিষ্যৎ ঋণ পুনঃতফসিল/তারল্য সহায়তার নীতি",
+        "value_bn": "লক্ষ্যভিত্তিক, শর্তসাপেক্ষ, সময়সীমাবদ্ধ ও স্বচ্ছ"
+      },
+      {
+        "label_bn": "সংস্কার আলোচনায় থাকা আইন",
+        "value_bn": "Bank Resolution Act, Money Loan Court Act ও Bank Company Act"
+      }
+    ],
+    "mcqs": [
+      {
+        "q_bn": "২০ ডিসেম্বর ২০২৬-এ অর্থ ও পরিকল্পনা উপদেষ্টা ভবিষ্যৎ ঋণ পুনঃতফসিল ও তারল্য সহায়তার ক্ষেত্রে কোন নীতির কথা বলেন?",
+        "q_en": "Which principles did the finance and planning adviser set out for future debt rescheduling and liquidity assistance?",
+        "opts_bn": [
+          "লক্ষ্যভিত্তিক, শর্তসাপেক্ষ, সময়সীমাবদ্ধ ও স্বচ্ছ",
+          "সবার জন্য একই শর্তে ও সীমাহীন",
+          "শুধু রাজনৈতিক বিবেচনায়",
+          "কোনো তদারকি ছাড়াই"
+        ],
+        "opts_en": [
+          "Targeted, conditional, time-bound and transparent",
+          "Uniform and unlimited for all",
+          "Based only on political considerations",
+          "Without any supervision"
+        ],
+        "ans": 0,
+        "exp_bn": "উপদেষ্টা বলেন, ভবিষ্যৎ ঋণ পুনঃতফসিল বা তারল্য সহায়তা লক্ষ্যভিত্তিক, শর্তসাপেক্ষ, সময়সীমাবদ্ধ ও স্বচ্ছ হতে হবে।",
+        "exp_en": "The adviser said future debt rescheduling or liquidity support should be targeted, conditional, time-bound and transparent.",
+        "cat": "bd",
+        "src": "BSS",
+        "date": "2026-12-20",
+        "url": "https://www.bssnews.net/news-flash/458572"
+      }
+    ]
   }
 ]
