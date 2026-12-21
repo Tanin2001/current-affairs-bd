@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-21T05:01:06+06:00",
+  "checkedAt": "2026-12-21T08:01:06+06:00",
   "status": "warning",
   "feedSuccess": 8,
   "feedTotal": 10,
-  "newItems": 7,
-  "translatedTitles": 4,
+  "newItems": 11,
+  "translatedTitles": 0,
   "feeds": [
     {
       "source": "Bangla News 24",
@@ -31,7 +31,7 @@
     {
       "source": "The Daily Star",
       "status": "ok",
-      "items": 1
+      "items": 2
     },
     {
       "source": "Jugantor",
@@ -42,12 +42,12 @@
     {
       "source": "Jago News 24",
       "status": "ok",
-      "items": 3
+      "items": 4
     },
     {
       "source": "BBC News বাংলা",
       "status": "ok",
-      "items": 0
+      "items": 1
     },
     {
       "source": "BBC World",
@@ -61,6 +61,58 @@
     }
   ],
   "items": [
+    {
+      "id": "watch-f817cb6946b9dd93",
+      "category": "intl",
+      "date": "2026-12-21",
+      "title": "Cash crisis as Brazil, Uruguay and Panama friendlies leave India with Rs 51.8 crore in unpaid dues",
+      "title_bn": "",
+      "summary": "Newly-elected All India Football Federation president Praful Patel said the governing body owed 518 million rupees ($5.61 million) in unpaid liabilities from three international friendlies against Brazil, Uruguay and Panama this year.",
+      "source": "The Daily Star",
+      "url": "https://www.thedailystar.net/sports/football/news/cash-crisis-brazil-uruguay-and-panama-friendlies-leave-india-rs-518-crore-unpaid-dues-4365881",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-db40d590bc269f63",
+      "category": "intl",
+      "date": "2026-12-21",
+      "title": "ভারতের সঙ্গে সামরিক ক্রয়চুক্তি বাতিল করা হোক: নাসীরুদ্দীন পাটওয়ারী",
+      "title_bn": "",
+      "summary": "ভারতের সঙ্গে সামরিক ক্রয়চুক্তি বাতিল করার দাবি জানিয়েছেন জাতীয় নাগরিক পার্টির (এনসিপি) সিনিয়র যুগ্ম আহ্বায়ক নাসীরুদ্দীন পাটওয়ারী...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/politics/news/1192237",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-ffc5131c7825d1bc",
+      "category": "bd",
+      "date": "2026-12-21",
+      "title": "ঢাকায় সুযোগ বেশি, তবু সেবা পাওয়ায় পিছিয়ে মা ও শিশুরা",
+      "title_bn": "",
+      "summary": "দেশের মধ্যে চিকিৎসা ও শিক্ষাসহ অন্যান্য নাগরিক সুযোগ-সুবিধা সবচেয়ে বেশি মিলে রাজধানী ঢাকায়। প্রশাসন ও অর্থনীতিরও প্রধান কেন্দ্র এই শহর। কিন্তু এসব সুবিধার...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/national/news/1192236",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-642d2fa85bda012a",
+      "category": "bd",
+      "date": "2026-12-21",
+      "title": "বর্ষাকাল যেভাবে মুক্তিযুদ্ধের মোড় ঘুরিয়ে দিয়েছিল",
+      "title_bn": "",
+      "summary": "'হিট অ্যান্ড রান' বা হামলা চালিয়েই সটকে পড়ো- প্রথমদিকে এটাই ছিল মুক্তিবাহিনীর রণকৌশল। সাধারণত গেরিলা যোদ্ধারাই এ ধরনের হামলা বেশি চালাতেন। এর মধ্যেই প্রকৃতিতে আসে বর্ষাকাল, ধীরে ধীরে পাল্টে যেতে থাকে যুদ্ধের গতিবেগ।",
+      "source": "BBC News বাংলা",
+      "url": "https://www.bbc.com/bengali/articles/cmjwjj99xqj3o?at_medium=RSS&at_campaign=rss",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
     {
       "id": "watch-b7d52799b4c2a68a",
       "category": "bd",
@@ -786,58 +838,6 @@
       "source": "Jago News 24",
       "url": "https://www.jagonews24.com/national/news/1192013",
       "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-cc71f39238355ec2",
-      "category": "bd",
-      "date": "2026-12-20",
-      "title": "নির্বাচন বাদ দেওয়ার পরিস্থিতি নেই, আইনশৃঙ্খলার দায় ইসির নয়: সিইসি",
-      "title_bn": "",
-      "summary": "ইউনিয়ন পরিষদ নির্বাচন পুরোপুরি বাদ দেওয়ার পরিস্থিতি নেই বলে জানিয়েছেন সিইসি এ এম এম নাসির উদ্দিন। তবে সুষ্ঠু পরিবেশ না থাকলে ভোট স্থগিত করা হবে বলেও জানান তিনি।",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/national/news/1192011",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-d4c282f3bb8f5c56",
-      "category": "bd",
-      "date": "2026-12-20",
-      "title": "আজকের মুদ্রার বিনিময় হার: ইউরো-পাউন্ডের দাম বেড়েছে",
-      "title_bn": "",
-      "summary": "আজকের মুদ্রার বিনিময় হার: ইউরো-পাউন্ডের দাম বেড়েছে",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/economy/news/1191979",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-36a92ddbc7824aaf",
-      "category": "intl",
-      "date": "2026-12-20",
-      "title": "ইরানের সরকার পতনের আশা ছেড়ে নতুন কৌশলে ইসরায়েলের নতুন প্রধানমন্ত্রী",
-      "title_bn": "",
-      "summary": "ইরানের সরকার পতনের আশা ছেড়ে নতুন কৌশলে ইসরায়েলের নতুন প্রধানমন্ত্রী",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/international/news/1191917",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-97497cf92b3aea16",
-      "category": "intl",
-      "date": "2026-12-20",
-      "title": "Vance calls out hecklers as he's booed at conservative conference",
-      "title_bn": "ভ্যান্স রক্ষণশীল সম্মেলনে হেকলারদের ডাকে",
-      "summary": "The vice-president hits out at \"ankle-biters\" as protesters in the crowd chant against the Iran war.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
-      "language": "en",
       "verified": false,
       "recordType": "publisher-headline"
     }

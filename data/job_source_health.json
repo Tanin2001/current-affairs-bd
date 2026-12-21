@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-20T23:01:25Z",
+  "checkedAt": "2026-12-21T02:01:36Z",
   "purpose": "availability-only; not proof of a current vacancy",
   "sources": [
     {
@@ -44,7 +44,7 @@
       "httpStatus": 200,
       "finalUrl": "https://bpsc.gov.bd",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 95026,
+      "bytesRead": 95013,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -64,18 +64,8 @@
       "name": "Bangladesh Bank e-Recruitment",
       "url": "https://erecruitment.bb.org.bd",
       "category": "official-bank",
-      "status": "ok",
-      "httpStatus": 200,
-      "finalUrl": "https://erecruitment.bb.org.bd",
-      "contentType": "text/html; charset=utf-8",
-      "bytesRead": 246,
-      "robotsPolicy": null,
-      "signals": {
-        "jobPostingJsonLd": false,
-        "rssOrAtom": false,
-        "deadlineTerms": false,
-        "jobTerms": false
-      }
+      "status": "error",
+      "message": "<urlopen error timed out>"
     },
     {
       "name": "DPE",
@@ -89,7 +79,7 @@
       "url": "https://ntrca.gov.bd",
       "category": "official-education",
       "status": "error",
-      "message": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
+      "message": "<urlopen error timed out>"
     },
     {
       "name": "BJSC",
@@ -99,7 +89,7 @@
       "httpStatus": 200,
       "finalUrl": "https://bjsc.gov.bd",
       "contentType": "text/html",
-      "bytesRead": 47257,
+      "bytesRead": 45906,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -257,7 +247,7 @@
       "httpStatus": 200,
       "finalUrl": "https://bangladesh.gov.bd/",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 133995,
+      "bytesRead": 133946,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -333,22 +323,8 @@
       "name": "DhakaCareers robots policy",
       "url": "https://dhakacareers.com/robots.txt",
       "category": "robots-policy",
-      "status": "ok",
-      "httpStatus": 200,
-      "finalUrl": "https://dhakacareers.com/robots.txt",
-      "contentType": "text/plain; charset=utf-8",
-      "bytesRead": 173,
-      "robotsPolicy": {
-        "collectorAllowed": true,
-        "checkedUrl": "https://dhakacareers.com/jobs/",
-        "note": "Conservative check of all wildcard robots groups; not a vacancy feed."
-      },
-      "signals": {
-        "jobPostingJsonLd": false,
-        "rssOrAtom": false,
-        "deadlineTerms": false,
-        "jobTerms": true
-      }
+      "status": "error",
+      "message": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "name": "The CV Guy robots policy",
@@ -460,7 +436,7 @@
       "url": "https://myjobs.com.bd/robots.txt",
       "category": "robots-policy",
       "status": "error",
-      "message": "The read operation timed out"
+      "message": "<urlopen error timed out>"
     },
     {
       "name": "Niyog robots policy",
@@ -592,7 +568,7 @@
       "url": "https://myjobs.com.bd/posted-jobs",
       "category": "discovery-private",
       "status": "error",
-      "message": "The read operation timed out"
+      "message": "<urlopen error timed out>"
     },
     {
       "name": "Niyog jobs page",
@@ -670,28 +646,14 @@
       "name": "Youth Opportunities robots policy",
       "url": "https://www.youthop.com/robots.txt",
       "category": "robots-policy",
-      "status": "ok",
-      "httpStatus": 200,
-      "finalUrl": "https://www.youthop.com/robots.txt",
-      "contentType": "text/plain; charset=utf-8",
-      "bytesRead": 67,
-      "robotsPolicy": {
-        "collectorAllowed": true,
-        "checkedUrl": "https://www.youthop.com/robots.txt",
-        "note": "Conservative check of all wildcard robots groups; not a vacancy feed."
-      },
-      "signals": {
-        "jobPostingJsonLd": false,
-        "rssOrAtom": false,
-        "deadlineTerms": false,
-        "jobTerms": false
-      }
+      "status": "error",
+      "message": "The read operation timed out"
     }
   ],
   "summary": {
     "total": 45,
-    "reachable": 31,
+    "reachable": 28,
     "httpErrors": 0,
-    "errors": 14
+    "errors": 17
   }
 }
