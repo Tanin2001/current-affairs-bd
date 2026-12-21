@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-21T15:40:09Z",
+  "checkedAt": "2026-12-21T23:05:34Z",
   "purpose": "availability-only; not proof of a current vacancy",
   "sources": [
     {
@@ -44,7 +44,7 @@
       "httpStatus": 200,
       "finalUrl": "https://bpsc.gov.bd",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 94985,
+      "bytesRead": 94983,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -89,7 +89,7 @@
       "url": "https://ntrca.gov.bd",
       "category": "official-education",
       "status": "error",
-      "message": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
+      "message": "<urlopen error timed out>"
     },
     {
       "name": "BJSC",
@@ -99,7 +99,7 @@
       "httpStatus": 200,
       "finalUrl": "https://bjsc.gov.bd",
       "contentType": "text/html",
-      "bytesRead": 48192,
+      "bytesRead": 44595,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -216,7 +216,7 @@
       "httpStatus": 200,
       "finalUrl": "https://mopa.gov.bd/",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 188464,
+      "bytesRead": 185638,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -233,7 +233,7 @@
       "httpStatus": 200,
       "finalUrl": "https://railway.gov.bd/",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 150253,
+      "bytesRead": 150243,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -257,7 +257,7 @@
       "httpStatus": 200,
       "finalUrl": "https://bangladesh.gov.bd/",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 136639,
+      "bytesRead": 136251,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -291,8 +291,22 @@
       "name": "CV Bazar robots policy",
       "url": "https://cvbazar.com/robots.txt",
       "category": "robots-policy",
-      "status": "error",
-      "message": "The read operation timed out"
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://cvbazar.com/robots.txt",
+      "contentType": "text/plain",
+      "bytesRead": 129,
+      "robotsPolicy": {
+        "collectorAllowed": true,
+        "checkedUrl": "https://cvbazar.com/jobs/",
+        "note": "Conservative check of all wildcard robots groups; not a vacancy feed."
+      },
+      "signals": {
+        "jobPostingJsonLd": false,
+        "rssOrAtom": false,
+        "deadlineTerms": false,
+        "jobTerms": false
+      }
     },
     {
       "name": "CircularBD robots policy",
@@ -565,7 +579,7 @@
       "httpStatus": 200,
       "finalUrl": "https://www.worklybd.com/jobs",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 194097,
+      "bytesRead": 194116,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -616,7 +630,7 @@
       "httpStatus": 200,
       "finalUrl": "https://jagojobs.com/",
       "contentType": "text/html; charset=UTF-8",
-      "bytesRead": 403298,
+      "bytesRead": 395707,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -633,7 +647,7 @@
       "httpStatus": 200,
       "finalUrl": "https://jobshathi.com/sources",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 446238,
+      "bytesRead": 446669,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -687,8 +701,8 @@
   ],
   "summary": {
     "total": 45,
-    "reachable": 31,
+    "reachable": 32,
     "httpErrors": 1,
-    "errors": 13
+    "errors": 12
   }
 }

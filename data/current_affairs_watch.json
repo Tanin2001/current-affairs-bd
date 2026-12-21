@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-21T21:39:51+06:00",
+  "checkedAt": "2026-12-22T05:05:16+06:00",
   "status": "warning",
   "feedSuccess": 8,
   "feedTotal": 10,
-  "newItems": 15,
-  "translatedTitles": 8,
+  "newItems": 20,
+  "translatedTitles": 9,
   "feeds": [
     {
       "source": "Dhaka Post",
@@ -16,7 +16,7 @@
     {
       "source": "Prothom Alo",
       "status": "ok",
-      "items": 3
+      "items": 5
     },
     {
       "source": "bdnews24",
@@ -42,7 +42,7 @@
     {
       "source": "Jago News 24",
       "status": "ok",
-      "items": 5
+      "items": 6
     },
     {
       "source": "BBC News বাংলা",
@@ -52,15 +52,67 @@
     {
       "source": "BBC World",
       "status": "ok",
-      "items": 3
+      "items": 2
     },
     {
       "source": "UN News",
       "status": "ok",
-      "items": 0
+      "items": 5
     }
   ],
   "items": [
+    {
+      "id": "watch-6a3759e0aa926c8a",
+      "category": "intl",
+      "date": "2026-12-21",
+      "title": "Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
+      "title_bn": "নিরাপত্তা পরিষদ ক্যাথরিন পোলার্ডকে জাতিসংঘের তত্ত্বাবধায়ক মহাসচিব হিসেবে সুপারিশ করেছে",
+      "summary": "The UN&nbsp;Security Council has adopted a resolution recommending that the General Assembly appoint&nbsp;Catherine Pollard&nbsp;as Caretaker&nbsp;Secretary-General, as the process to select a successor to António Guterres continues.",
+      "source": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169042",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-1f105dc2f5e58753",
+      "category": "intl",
+      "date": "2026-12-21",
+      "title": "‘Real’ risk of security vacuum as UN peacekeepers prepare to leave Lebanon",
+      "title_bn": "জাতিসংঘ শান্তিরক্ষীরা লেবানন ত্যাগ করার প্রস্তুতি নেওয়ায় নিরাপত্তা শূন্যতার 'প্রকৃত' ঝুঁকি",
+      "summary": "The risk of a security vacuum in Lebanon once UN peacekeepers withdraw “is real”, the UN’s peacekeeping chief said on Monday, with the mandate of the UN Interim Force in Lebanon (UNIFIL) due to run out at the end of this month.",
+      "source": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169041",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-e80049cc91593c78",
+      "category": "intl",
+      "date": "2026-12-21",
+      "title": "More than a game: How basketball is helping young people find hope, belonging and a future",
+      "title_bn": "একটি খেলার চেয়েও বেশি: বাস্কেটবল কীভাবে তরুণদের আশা, আত্মীয়তা এবং ভবিষ্যত খুঁজে পেতে সহায়তা করছে৷",
+      "summary": "From the streets of Brooklyn to basketball courts around the world, the sport is offering young people something that can be hard to find: a sense of belonging, purpose and the confidence to face life&#039;s challenges. On World Basketball Day, the United Nations and basketball’s global governing body are joining forces to take that promise further.",
+      "source": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169036",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-de639f90dce99015",
+      "category": "bd",
+      "date": "2026-12-21",
+      "title": "Railway authorities asked to address empty seats on sold-out trains",
+      "title_bn": "রেলওয়ে কর্তৃপক্ষ বিক্রি হয়ে যাওয়া ট্রেনগুলিতে খালি আসনগুলির ঠিকানা দিতে বলেছে",
+      "summary": "Parliamentary committee seeks 12-month report, directs authorities to strengthen surveillance along vulnerable routes",
+      "source": "The Daily Star",
+      "url": "https://www.thedailystar.net/news/transport/news/railway-authorities-asked-address-empty-seats-sold-out-trains-4366396",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
     {
       "id": "watch-2e71b7d34ad4100f",
       "category": "bd",
@@ -70,6 +122,45 @@
       "summary": "Parliamentary committee sets 15-day deadline for submission",
       "source": "The Daily Star",
       "url": "https://www.thedailystar.net/news/power-and-energy/news/petrobangla-asked-submit-documents-over-tk-4597-crore-audit-objection-4366306",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-16ab97b09e8a2683",
+      "category": "bd",
+      "date": "2026-12-21",
+      "title": "&#039;Hacker&#039; claims to have stolen NBR, DMP data; authorities reject breach claims",
+      "title_bn": "'হ্যাকার' দাবি করেছেন যে তিনি এনবিআর, ডিএমপি-র ডেটা চুরি করেছেন; কর্তৃপক্ষ লঙ্ঘনের দাবি অস্বীকার করেছেন",
+      "summary": "The alleged attacker has demanded $2,000 in cryptocurrency for the NBR taxpayer database and offered more than 60 lakh DMP tenant and resident records for sale.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/bangladesh/hacker-claims-have-stolen-nbr-dmp-data-authorities-reject-breach-claims-1639616",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-23325359d3d7ba0f",
+      "category": "bd",
+      "date": "2026-12-21",
+      "title": "Kurmali Pathshala: The school keeping Mahato tongue alive",
+      "title_bn": "কুড়মালি পাঠশালা: মাহাতো জিহ্বাকে বাঁচিয়ে রাখে স্কুল",
+      "summary": "Founded in 2022, this small Sirajganj school teaches Mahato children to read, speak and sing in Kurmali, striving to preserve not just their mother tongue, but their community&#039;s history, traditions and sense of identity",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/features/panorama/kurmali-pathshala-school-keeping-mahato-tongue-alive-1639606",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-9768c1a922dc0ac3",
+      "category": "intl",
+      "date": "2026-12-21",
+      "title": "&#039;Stop use of military force at once&#039;: China warns US amid talk of military action in Cuba",
+      "title_bn": "'এখনই সামরিক শক্তির ব্যবহার বন্ধ করুন': কিউবায় সামরিক পদক্ষেপের আলোচনার মধ্যে যুক্তরাষ্ট্রকে সতর্ক করেছে চীন",
+      "summary": "Beijing pledges to support Havana in defending its sovereignty as Donald Trump hints at a “dramatic” development on the island and Cuban President Miguel Diaz-Canel vows fierce resistance to any invasion.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/world/stop-use-military-force-once-china-warns-us-amid-talk-military-action-cuba-1639596",
       "language": "en",
       "verified": false,
       "recordType": "publisher-headline"
@@ -192,6 +283,71 @@
       "recordType": "publisher-headline"
     },
     {
+      "id": "watch-869fb6c87fdc4a45",
+      "category": "bd",
+      "date": "2026-12-21",
+      "title": "ডিজিটাল লেনদেনে বড় ধাক্কা",
+      "title_bn": "",
+      "summary": "সোনালী ও কৃষি ব্যাংক থেকেও অর্থ চুরির ঘটনা ঘটেছে। বাংলাদেশ ব্যাংকে দফায় দফায় বৈঠক।",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/business/economics/pkhwz0ol5b",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-a48bb45148936631",
+      "category": "bd",
+      "date": "2026-12-21",
+      "title": "ছাত্রদলের প্রতিষ্ঠাবার্ষিকী উপলক্ষে কনটেন্ট আহ্বান, সেরা ১০ জন পাবেন প্রধানমন্ত্রীর উপহার",
+      "title_bn": "",
+      "summary": "সংগঠনটির পক্ষ থেকে জানানো হয়েছে, নির্বাচিত সেরা ১০ জন ২০২৭ সালের ১ জানুয়ারি প্রতিষ্ঠাবার্ষিকীর অনুষ্ঠানে ছাত্রদলের সাংগঠনিক অভিভাবক ও প্রধানমন্ত্রী তারেক রহমানের হাত থেকে বিশেষ উপহার পাবেন।",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/politics/mlocewlfy2",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-c3d3839833ef2a4a",
+      "category": "bd",
+      "date": "2026-12-21",
+      "title": "জলবায়ুজনিত বাস্তুচ্যুতি মোকাবিলায় সমন্বিত ও দুর্নীতিমুক্ত উদ্যোগের সুপারিশ",
+      "title_bn": "",
+      "summary": "সভাপতির বক্তব্যে গিয়াস উদ্দিন কাদের চৌধুরী দুর্যোগপ্রবণ এলাকায় দুর্যোগের ঝুঁকি চিহ্নিত করা এবং কার্যক্রমের অগ্রগতি বাড়াতে আন্তমন্ত্রণালয় সমন্বয়ের ওপর গুরুত্বারোপ করেন।",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/bangladesh/environment/ox49pxbe9k",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-d994f10980584ebb",
+      "category": "bd",
+      "date": "2026-12-21",
+      "title": "দেশের গান, নৃত্য আর স্মৃতিচারণায় প্রবাসে বিজয় উদ্‌যাপন",
+      "title_bn": "",
+      "summary": "অনুষ্ঠানে বিজয় দিবস উপলক্ষে বাংলাদেশের রাষ্ট্রপতি ও প্রধানমন্ত্রীর দেওয়া বাণী পাঠ ও মুক্তিযুদ্ধের ওপর নির্মিত একটি প্রামাণ্যচিত্র প্রদর্শন করা হয়।",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/bangladesh/9e7dwbpigu",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-594fb886ea872c33",
+      "category": "bd",
+      "date": "2026-12-21",
+      "title": "জলবায়ু সংকট মোকাবিলায় তরুণ নেতৃত্ব: শ্বেতপত্র ছাপিয়ে সরেজমিনে",
+      "title_bn": "",
+      "summary": "সম্প্রতি তরুণ নেতৃত্বাধীন স্বেচ্ছাসেবী সংগঠন গিভ বাংলাদেশ ফাউন্ডেশন তাদের ‘মিশন ওয়ান মিলিয়ন ট্রিস’ উদ্যোগের মাধ্যমে উপকূলীয় অঞ্চলে জলবায়ু অভিযোজন ও প্রশমনে ম্যানগ্রোভ বনায়ন কার্যক্রম পরিচালনা করছে।",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/opinion/column/lfelmk22tr",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
       "id": "watch-341e5a0b0613c3b3",
       "category": "bd",
       "date": "2026-12-21",
@@ -239,6 +395,84 @@
       "summary": "পুলিশ সূত্র জানিয়েছে, ইন্টারপোলের মাধ্যমে সম্ভাব্য হামলার বিষয়ে বাংলাদেশকে সতর্ক করেছিল প্রতিষ্ঠানটি।",
       "source": "Prothom Alo",
       "url": "https://www.prothomalo.com/bangladesh/0kid9h7r1m",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-52324ba0023d70d6",
+      "category": "bd",
+      "date": "2026-12-21",
+      "title": "ইউপি নির্বাচন নিরপেক্ষ করতে ইসির একাধিক নির্দেশনা, পরিপত্র জারি",
+      "title_bn": "",
+      "summary": "আসন্ন ইউনিয়ন পরিষদ (ইউপি) নির্বাচন অবাধ, সুষ্ঠু, নিরপেক্ষ ও গ্রহণযোগ্যভাবে অনুষ্ঠানের লক্ষ্যে নির্দেশনা দিয়েছে নির্বাচন কমিশন (ইসি)...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/national/news/1192586",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-beae44a243f5deb3",
+      "category": "bd",
+      "date": "2026-12-21",
+      "title": "বগুড়ার শিবগঞ্জ ও মোকামতলার ৫ ইউনিয়নে বিএনপির প্রার্থী ঘোষণা",
+      "title_bn": "",
+      "summary": "বগুড়া-২ (শিবগঞ্জ ও মোকামতলা) আসনের পাঁচটি ইউনিয়ন পরিষদ (ইউপি) নির্বাচনে চেয়ারম্যান পদে দল সমর্থিত একক প্রার্থীর নাম ঘোষণা করেছে বিএনপি...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/country/news/1192582",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-403182128acdcb93",
+      "category": "bd",
+      "date": "2026-12-21",
+      "title": "সাইবার হামলা মোকাবিলায় ব্যাংক ও আর্থিক প্রতিষ্ঠানকে ৮ দফা নির্দেশনা",
+      "title_bn": "",
+      "summary": "সাইবার হামলা মোকাবিলায় ব্যাংক ও আর্থিক প্রতিষ্ঠানকে ৮ দফা নির্দেশনা",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/economy/news/1192576",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-702a84f90279c7f2",
+      "category": "bd",
+      "date": "2026-12-21",
+      "title": "ঈদের দিন থেকে ছুটি! শিক্ষাপ্রতিষ্ঠানের ছুটির তালিকা নিয়ে ক্ষোভ",
+      "title_bn": "",
+      "summary": "ঈদের দিন থেকে ছুটি! শিক্ষাপ্রতিষ্ঠানের ছুটির তালিকা নিয়ে ক্ষোভ",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/education/news/1192571",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-46d6bf00f4956cb6",
+      "category": "bd",
+      "date": "2026-12-21",
+      "title": "মধ্যমেয়াদি বাজেট কাঠামো হালনাগাদে সময় ২১ জানুয়ারি পর্যন্ত",
+      "title_bn": "",
+      "summary": "মধ্যমেয়াদি বাজেট কাঠামো হালনাগাদে সময় ২১ জানুয়ারি পর্যন্ত",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/economy/news/1192569",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-2fe58e012d9e896c",
+      "category": "bd",
+      "date": "2026-12-21",
+      "title": "এআই দিয়ে দ্রুত হচ্ছে সাইবার হামলা, ঠেকাতে হিমশিম খাচ্ছে প্রতিষ্ঠানগুলো",
+      "title_bn": "",
+      "summary": "এআই দিয়ে দ্রুত হচ্ছে সাইবার হামলা, ঠেকাতে হিমশিম খাচ্ছে প্রতিষ্ঠানগুলো",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/international/news/1192567",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
@@ -348,27 +582,14 @@
       "recordType": "publisher-headline"
     },
     {
-      "id": "watch-45656f7c2d2a9e0f",
+      "id": "watch-28af88f3c6dd26b8",
       "category": "intl",
       "date": "2026-12-21",
-      "title": "China vows measures against US laws to restrict AI chip exports",
-      "title_bn": "AI চিপ রপ্তানি সীমাবদ্ধ করার মার্কিন আইনের বিরুদ্ধে চীন ব্যবস্থা নেওয়ার অঙ্গীকার করেছে",
-      "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "title_bn": "মার্কিন কংগ্রেস এনভিডিয়া কেলেঙ্কারির পরিপ্রেক্ষিতে এআই চিপ রপ্তানি নিষেধাজ্ঞা পাস করেছে",
+      "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-bf5c0c59e6ada8c4",
-      "category": "intl",
-      "date": "2026-12-21",
-      "title": "Aliens and Terminator actor Lance Henriksen dies at 86",
-      "title_bn": "'এলিয়েনস' এবং 'টার্মিনেটর'-এর অভিনেতা ল্যান্স হেনরিকসেন ৮৬ বছর বয়সে মারা গেছেন",
-      "summary": "The US actor also starred in Steven Spielberg's Close Encounters of the Third Kind in 1977.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cmr44019er32o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
       "language": "en",
       "verified": false,
       "recordType": "publisher-headline"
@@ -382,6 +603,32 @@
       "summary": "Several members of President Mbasogo's family have faced embezzlement trials in recent years.",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cw800exm3ldzo?at_medium=RSS&at_campaign=rss",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-45656f7c2d2a9e0f",
+      "category": "intl",
+      "date": "2026-12-21",
+      "title": "China vows measures against US laws to restrict AI chip exports",
+      "title_bn": "AI চিপ রপ্তানি সীমাবদ্ধ করার মার্কিন আইনের বিরুদ্ধে চীন ব্যবস্থা নেওয়ার অঙ্গীকার করেছে",
+      "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-f54d8346bcaef949",
+      "category": "intl",
+      "date": "2026-12-20",
+      "title": "‘We need peace to stop Ebola’: WHO chief warns of violence in DR Congo",
+      "title_bn": "'ইবোলা বন্ধ করতে আমাদের শান্তি দরকার': ডব্লিউএইচও প্রধান DR কঙ্গোতে সহিংসতার সতর্ক করেছেন",
+      "summary": "Violence in eastern Democratic Republic of the Congo (DRC) is putting lives at risk and undermining efforts to contain the Ebola outbreak, the head of the UN World Health Organization (WHO) warned earlier on Sunday, calling for an urgent halt to fighting so health workers can reach affected communities.",
+      "source": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169037",
       "language": "en",
       "verified": false,
       "recordType": "publisher-headline"
@@ -591,71 +838,6 @@
       "source": "Prothom Alo",
       "url": "https://www.prothomalo.com/world/middle-east/aoqkwnjnvc",
       "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-7829a5e1b1c14cfa",
-      "category": "bd",
-      "date": "2026-12-20",
-      "title": "২০৩০ সালের মধ্যেই সংসদ হবে পেপারলেস, ব্যয় ৯৪২ কোটি টাকা",
-      "title_bn": "",
-      "summary": "২০৩০ সালের মধ্যেই সংসদ হবে পেপারলেস, ব্যয় ৯৪২ কোটি টাকা",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/national/news/1192156",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-e9e4a574636fdc65",
-      "category": "intl",
-      "date": "2026-12-19",
-      "title": "Deepfakes: When proving the truth becomes harder than creating a lie",
-      "title_bn": "ডিপফেক: যখন সত্য প্রমাণ করা মিথ্যা তৈরি করার চেয়ে কঠিন হয়ে পড়ে",
-      "summary": "A schoolgirl in a sexually explicit photograph she never took. Parents watching a video of a kidnapping that never happened. A foreign minister apparently speaking words he never uttered. Welcome to the world of deepfakes, where even the evidence of our own eyes and ears can no longer be taken for granted.",
-      "source": "UN News",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169022",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-aa3605cad12537cd",
-      "category": "intl",
-      "date": "2026-12-18",
-      "title": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
-      "title_bn": "গাজায় বাস্তুচ্যুতদের আশ্রয়স্থলগুলিতে ঝড়-বৃষ্টির তাণ্ডবের মধ্যে তীব্র ঠান্ডায় নবজাতকের মৃত্যু",
-      "summary": "The UN aid coordination office (OCHA) on Friday reported the death of an 11-day-old baby, who passed away from exposure to extreme cold in Gaza on 10 December – the second such child death so far this winter.",
-      "source": "UN News",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169035",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-63e8d607258fb591",
-      "category": "intl",
-      "date": "2026-12-18",
-      "title": "Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave",
-      "title_bn": "জাতিসংঘের শান্তিরক্ষীরা চলে যাওয়ার প্রস্তুতি নিলে লেবানন 'আমাদের এড়াতে হবে এমন শূন্যতার' বিষয়ে সতর্ক করে",
-      "summary": "UN&nbsp;peacekeepers will be allowed to keep clearing explosives and supporting the Lebanese Navy as they leave southern Lebanon over the coming year, after the&nbsp;Security Council voted on Friday to shape the final phase of a mission that began in 1978.",
-      "source": "UN News",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169034",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-d1188c4fcc127c12",
-      "category": "intl",
-      "date": "2026-12-18",
-      "title": "Guterres urges continued UN reform as he presents final UN80 progress report",
-      "title_bn": "গুটেরেস চূড়ান্ত UN80 অগ্রগতি প্রতিবেদন পেশ করার সময় জাতিসংঘের সংস্কার অব্যাহত রাখার আহ্বান জানিয়েছেন",
-      "summary": "As he prepares to leave office, Secretary-General António Guterres urged Member States on Friday to sustain efforts to make the United Nations more effective, warning that the Organization cannot afford to let successive crises dictate its future.",
-      "source": "UN News",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169031",
-      "language": "en",
       "verified": false,
       "recordType": "publisher-headline"
     }
