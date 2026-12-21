@@ -505,7 +505,7 @@ class JagoJobsHomepageParser(HTMLParser):
         href = urljoin("https://jagojobs.com/", self.anchor.get("href", ""))
         label = clean(" ".join(self.anchor.get("text", [])))
         self.anchor = None
-        if not href or not label:
+        if not href or not label or label.casefold() in {"\u09ac\u09bf\u09b8\u09cd\u09a4\u09be\u09b0\u09bf\u09a4", "details", "view all", "view all jobs"}:
             return
         path = urlparse(href).path
         parts = [part for part in path.split("/") if part]
