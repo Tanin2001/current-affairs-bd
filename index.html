@@ -393,7 +393,6 @@ function rCurrentAffairs(a){
   head.appendChild(h('h2','',L==='en'?'📚 Current Affairs':'📚 কারেন্ট অ্যাফেয়ার্স'));
   head.appendChild(h('p','',L==='en'?'Exam-focused Bangladesh and international affairs, with expandable Bangla explanations.':'চাকরির পরীক্ষার উপযোগী বাংলাদেশ ও আন্তর্জাতিক সাম্প্রতিক বিষয়াবলি—বিস্তারিত জানতে প্রতিটি তথ্য খুলুন।'));
   head.appendChild(h('div','src',N(all.length)+(L==='en'?' curated affairs':'টি বাছাইকৃত তথ্য')));
-  if(affairsWatchCheckedAt)head.appendChild(h('div','src',(L==='en'?'Latest source check: ':'সর্বশেষ সূত্র পরীক্ষা: ')+new Date(affairsWatchCheckedAt).toLocaleString(L==='en'?'en-GB':'bn-BD')+' • '+N(affairsWatchFeedSuccess)+'/'+N(affairsWatchFeedTotal)+(L==='en'?' feeds OK':'টি feed সচল')));
   var latestCuratedDate=all.length?String(all[0].date||''):'';
   head.appendChild(h('div','src',(L==='en'?'Latest curated event date: ':'সর্বশেষ সংযোজিত ঘটনার তারিখ: ')+(latestCuratedDate||'—')));
   head.appendChild(h('p','src',L==='en'?'This section changes only when source-checked bilingual entries are committed to data/current_affairs.json. The automatic source-watch collects publisher leads but does not promote them into this curated list.':'এই বিভাগে কেবল মূল সূত্র যাচাই করে বাংলা-ইংরেজি তথ্য data/current_affairs.json-এ Commit হলেই নতুন তথ্য আসে। স্বয়ংক্রিয় source-watch সংবাদসূত্রের শিরোনাম সংগ্রহ করে, কিন্তু সেগুলো নিজে থেকে এই বাছাইকৃত তালিকায় যোগ করে না।'));
@@ -405,24 +404,7 @@ function rCurrentAffairs(a){
   });
   a.appendChild(regions);
   if(years.length){var yr=h('div','chips');var opts=[['all',L==='en'?'All years':'সব বছর']].concat(years.map(function(y){return [y,y]}));opts.forEach(function(x){var b=h('button','chip'+(year===x[0]?' on':''),x[1]);b.onclick=function(){window.CA_AFFAIR_YEAR=x[0];render()};yr.appendChild(b)});a.appendChild(yr)}
-  var recentLeads=(AW||[]).filter(function(x){return (x.category||'intl')===region&&(year==='all'||String(x.date||'').slice(0,4)===year)}).sort(function(x,y){return String(y.date||'').localeCompare(String(x.date||''))});
-  if(recentLeads.length){
-    var watch=h('div','card');watch.appendChild(h('h3','sh',L==='en'?'⚡ Latest Current Affairs source updates':'⚡ সর্বশেষ Current Affairs সূত্র'));
-    watch.appendChild(h('p','src',L==='en'?'Fresh exam-relevant publisher leads. These are not independently fact-checked and are not yet full curated affairs or MCQs. Open the original source before relying on a claim.':'নতুন পরীক্ষাসংশ্লিষ্ট সংবাদসূত্রের শিরোনাম। এগুলো এখনো স্বাধীনভাবে যাচাই করা পূর্ণাঙ্গ Current Affairs বা MCQ নয়। কোনো তথ্য ব্যবহারের আগে মূল সংবাদসূত্র খুলে যাচাই করুন।'));
-    watch.appendChild(h('div','src',N(recentLeads.length)+(L==='en'?' recent source leads':'টি সাম্প্রতিক সূত্র')));
-    recentLeads.slice(0,20).forEach(function(x){
-      var row=h('div','it');
-      var titleText=L==='en'?(x.title||x.title_bn||''):(x.title_bn||x.title||'');
-      row.appendChild(h('b','',titleText));
-      if(L==='both'&&x.title&&x.title_bn&&x.title!==x.title_bn)row.appendChild(h('div','e',x.title));
-      row.appendChild(h('div','src','📅 '+(x.date||'')+' • '+(x.source||'Publisher')));
-      if(x.summary)row.appendChild(h('p','src',x.summary));
-      if(x.url)row.appendChild(link('src',L==='en'?'Open original report ↗':'মূল সংবাদ পড়ুন ↗',x.url));
-      watch.appendChild(row);
-    });
-    a.appendChild(watch);
-  }
-  if(!list.length&&!recentLeads.length){var empty=h('div','card empty');empty.appendChild(h('div','big','📖'));empty.appendChild(h('h3','',L==='en'?'No affairs in this filter yet':'এই বিভাগে এখনো কোনো তথ্য নেই'));empty.appendChild(h('p','',L==='en'?'The historical archive is being expanded. Only source-supported exam-relevant facts should be added.':'পুরোনো বছরের আর্কাইভ সম্প্রসারণ করা হচ্ছে। কেবল নির্ভরযোগ্য সূত্রে যাচাইকৃত ও পরীক্ষার উপযোগী তথ্যই যোগ করা হবে।'));a.appendChild(empty);return}
+  if(!list.length){var empty=h('div','card empty');empty.appendChild(h('div','big','📖'));empty.appendChild(h('h3','',L==='en'?'No affairs in this filter yet':'এই বিভাগে এখনো কোনো তথ্য নেই'));empty.appendChild(h('p','',L==='en'?'The historical archive is being expanded. Only source-supported exam-relevant facts should be added.':'পুরোনো বছরের আর্কাইভ সম্প্রসারণ করা হচ্ছে। কেবল নির্ভরযোগ্য সূত্রে যাচাইকৃত ও পরীক্ষার উপযোগী তথ্যই যোগ করা হবে।'));a.appendChild(empty);return}
   list.forEach(function(item,idx){
     var card=h('div','card sec'),title=h('div','pt');title.appendChild(h('div','n',N(idx+1)));var tw=h('div','tx');
     if(L==='en')tw.appendChild(h('div','e',item.title_en||item.title_bn||''));else{tw.appendChild(h('div','b',item.title_bn||item.title_en||''));if(L==='both'&&item.title_en)tw.appendChild(h('div','e',item.title_en))}
