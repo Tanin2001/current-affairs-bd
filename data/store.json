@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T12:16:53+06:00",
+  "updatedAt": "2026-12-21T12:17:35+06:00",
   "note": "Historical archives use up to 30 linked newspaper clippings per month from the Bangladesh Parliament Library e-Clipping service for 2025 and 2026; these are selected linked headlines, not full-text newspaper reproductions. Curated exam-focused Current Affairs are maintained separately in data/current_affairs.json, with Bangladesh and International categories and related MCQs in Quiz Center. The live RSS/Teletalk collector runs on an approximate 15-minute GitHub Actions schedule.",
   "editions": [
     {
@@ -269746,17 +269746,17 @@
     "source": "Alljobs by Teletalk API + JagoJobs public listings",
     "status": "ok",
     "activeJobs": 11,
-    "checkedAt": "2026-12-21T12:16:53+06:00",
-    "changed": true,
+    "checkedAt": "2026-12-21T12:17:35+06:00",
+    "changed": false,
     "message": ""
   },
   "priorityRefreshStatus": {
-    "checkedAt": "2026-12-21T12:16:53+06:00",
+    "checkedAt": "2026-12-21T12:17:35+06:00",
     "mode": "priority-only",
     "currentAffairs": {
       "status": "warning",
-      "items": 27,
-      "newItems": 0,
+      "items": 28,
+      "newItems": 1,
       "feedSuccess": 8,
       "feedTotal": 12,
       "latestSourceDate": "2026-12-21"
@@ -269771,7 +269771,7 @@
       ],
       "governmentOpen": 20,
       "privateOpen": 11,
-      "changed": true
+      "changed": false
     },
     "result": "published",
     "note": "Priority-only update: Current Affairs publisher leads and official job listings. General RSS/Home headlines and archive editions were not modified."

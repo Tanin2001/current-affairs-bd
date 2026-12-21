@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-21T12:16:29+06:00",
+  "checkedAt": "2026-12-21T12:17:16+06:00",
   "status": "warning",
   "feedSuccess": 8,
   "feedTotal": 12,
-  "newItems": 0,
+  "newItems": 1,
   "translatedTitles": 0,
   "feeds": [
     {
@@ -42,7 +42,7 @@
     {
       "source": "Jago News 24",
       "status": "ok",
-      "items": 1
+      "items": 2
     },
     {
       "source": "Bangla Tribune",
@@ -122,6 +122,19 @@
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/bangladesh/bgb-deploys-135-platoons-11-districts-1638801",
       "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-373376ff6ad62fe3",
+      "category": "bd",
+      "date": "2026-12-21",
+      "title": "যোগ্য হয়েও দুই সামাজিক সুরক্ষা কর্মসূচির বাইরে বহু দরিদ্র পরিবার",
+      "title_bn": "",
+      "summary": "বাংলাদেশ পরিসংখ্যান ব্যুরো (বিবিএস) ও জাতিসংঘের বিশ্ব খাদ্য কর্মসূচির (ডব্লিউএফপি) যৌথ উদ্যোগে পরিচালিত ‘সোশিও-ইকোনমিক ভালনারেবিলিটি অ্যাসেসমেন্ট সার্ভে (এসভিএএস)’ প্রতিবেদনে...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/national/news/1192316",
+      "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
     },
