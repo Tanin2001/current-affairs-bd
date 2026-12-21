@@ -28,7 +28,11 @@ def main() -> int:
     store.setdefault("jobs", [])
 
     group = next((g for g in store["jobs"] if g.get("id") == "teletalk-live-circulars"), None)
-    previous_items = {x.get("id"): x for x in (group or {}).get("items", []) if isinstance(x, dict) and x.get("id")}
+    previous_items = {
+        x.get("id"): x for x in (group or {}).get("items", [])
+        if isinstance(x, dict) and x.get("id")
+        and (x.get("source") != "JagoJobs public listing" or collector.is_valid_jagojobs_job_record(x))
+    }
 
     fresh_jobs = collector.collect_jobs()
     job_changed = False
