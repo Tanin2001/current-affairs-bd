@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T00:03:26Z",
+  "updatedAt": "2026-12-22T13:29:22Z",
   "language": "bn",
   "description": "২০২৪ থেকে ১৪ ডিসেম্বর ২০২৬ পর্যন্ত বাছাই করা, উৎস-সংযুক্ত গুরুত্বপূর্ণ পরিবর্তন। এটি প্রাথমিক সংস্করণ; আরও যাচাই করা ঘটনা ধাপে ধাপে যোগ হবে।",
   "categories": [
@@ -10,6 +10,46 @@
       "subtitle": "রাজনীতি, সরকার, প্রশাসন, কূটনীতি, অর্থনীতি, আইন ও জাতীয় পরিবর্তন",
       "icon": "🇧🇩",
       "events": [
+        {
+          "date": "2026-12-22",
+          "category": "বাংলাদেশ",
+          "text": "যে ১৪ ব্যাংক ও আর্থিক প্রতিষ্ঠানে সাইবার হামলা",
+          "source": "Prothom Alo",
+          "url": "https://www.prothomalo.com/business/bank/kjvhhm5at0",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-22",
+          "category": "আন্তর্জাতিক",
+          "text": "&#039;Amar Desh&#039; a voice for Bangladesh&#039;s independence, sovereignty: Salahuddin",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/amar-desh-voice-bangladeshs-independence-sovereignty-salahuddin-1640306",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-22",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "Malaysia PM Anwar rejects calls to dissolve parliament",
+          "source": "The Daily Star",
+          "url": "https://www.thedailystar.net/business/global-economy/south-east-asia/news/malaysia-pm-anwar-rejects-calls-dissolve-parliament-4367071",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-22",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "প্রধানমন্ত্রীর সভাপতিত্বে একনেক সভা চলছে",
+          "source": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1192889",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
         {
           "date": "2026-12-21",
           "category": "বাংলাদেশ",
@@ -760,6 +800,26 @@
       "icon": "🌍",
       "events": [
         {
+          "date": "2026-12-22",
+          "category": "আন্তর্জাতিক",
+          "text": "Singapore jails man who punched passenger for reclining seat on flight",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo?at_medium=RSS&at_campaign=rss",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-22",
+          "category": "বাংলাদেশ",
+          "text": "তারেক রহমানের ভারত সফর প্রশ্নে যা বললেন রণধীর জয়সওয়াল",
+          "source": "Jago News 24",
+          "url": "https://www.jagonews24.com/international/news/1192890",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
           "date": "2026-12-21",
           "category": "আইন ও বিচার",
           "text": "China threatens measures against US laws to restrict AI chip exports",
@@ -1335,10 +1395,10 @@
     }
   ],
   "lastAutomaticCheck": {
-    "checkedAt": "2026-12-22T00:03:26Z",
+    "checkedAt": "2026-12-22T13:29:22Z",
     "feedsOk": 8,
     "feedsTotal": 10,
-    "newHeadlines": 10,
+    "newHeadlines": 6,
     "feeds": [
       {
         "source": "Dhaka Post",
@@ -1348,7 +1408,7 @@
       {
         "source": "Prothom Alo",
         "status": "ok",
-        "newItems": 3
+        "newItems": 1
       },
       {
         "source": "bdnews24",
@@ -1358,12 +1418,12 @@
       {
         "source": "The Business Standard",
         "status": "ok",
-        "newItems": 0
+        "newItems": 1
       },
       {
         "source": "The Daily Star",
         "status": "ok",
-        "newItems": 0
+        "newItems": 1
       },
       {
         "source": "Dhaka Tribune",
@@ -1373,7 +1433,7 @@
       {
         "source": "Jago News 24",
         "status": "ok",
-        "newItems": 3
+        "newItems": 2
       },
       {
         "source": "BBC News বাংলা",
@@ -1388,7 +1448,7 @@
       {
         "source": "UN News",
         "status": "ok",
-        "newItems": 3
+        "newItems": 0
       }
     ]
   },
