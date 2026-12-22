@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T14:14:38Z",
+  "updatedAt": "2026-12-22T00:03:26Z",
   "language": "bn",
   "description": "২০২৪ থেকে ১৪ ডিসেম্বর ২০২৬ পর্যন্ত বাছাই করা, উৎস-সংযুক্ত গুরুত্বপূর্ণ পরিবর্তন। এটি প্রাথমিক সংস্করণ; আরও যাচাই করা ঘটনা ধাপে ধাপে যোগ হবে।",
   "categories": [
@@ -36,6 +36,66 @@
           "text": "নতুন শিক্ষাবর্ষে শিক্ষাপ্রতিষ্ঠানের জন্য মন্ত্রণালয়ের ৯ নির্দেশনা",
           "source": "Jago News 24",
           "url": "https://www.jagonews24.com/education/news/1192520",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-21",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "ছাত্রদলের প্রতিষ্ঠাবার্ষিকী উপলক্ষে কনটেন্ট আহ্বান, সেরা ১০ জন পাবেন প্রধানমন্ত্রীর উপহার",
+          "source": "Prothom Alo",
+          "url": "https://www.prothomalo.com/politics/mlocewlfy2",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-21",
+          "category": "জলবায়ু ও পরিবেশ",
+          "text": "জলবায়ুজনিত বাস্তুচ্যুতি মোকাবিলায় সমন্বিত ও দুর্নীতিমুক্ত উদ্যোগের সুপারিশ",
+          "source": "Prothom Alo",
+          "url": "https://www.prothomalo.com/bangladesh/environment/ox49pxbe9k",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-21",
+          "category": "জলবায়ু ও পরিবেশ",
+          "text": "জলবায়ু সংকট মোকাবিলায় তরুণ নেতৃত্ব: শ্বেতপত্র ছাপিয়ে সরেজমিনে",
+          "source": "Prothom Alo",
+          "url": "https://www.prothomalo.com/opinion/column/lfelmk22tr",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-21",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "ইউপি নির্বাচনে কারা ভোটগ্রহণ কর্মকর্তা হতে পারবেন, নীতিমালা প্রকাশ",
+          "source": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1192596",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-21",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "ইউপি নির্বাচনে জামায়াত প্রার্থীকে সমর্থন দেওয়ায় বিএনপি নেতা বহিষ্কার",
+          "source": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1192594",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-21",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "ইউপি নির্বাচন নিরপেক্ষ করতে ইসির একাধিক নির্দেশনা, পরিপত্র জারি",
+          "source": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1192586",
           "verified": false,
           "recordType": "publisher-headline",
           "language": "bn"
@@ -730,6 +790,46 @@
           "language": "en"
         },
         {
+          "date": "2026-12-21",
+          "category": "শিক্ষা ও বিজ্ঞান",
+          "text": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-21",
+          "category": "আন্তর্জাতিক",
+          "text": "Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169042",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-21",
+          "category": "আন্তর্জাতিক",
+          "text": "Security Council LIVE: Drones, displacement and a widening war in Sudan",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169038",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-20",
+          "category": "আন্তর্জাতিক",
+          "text": "‘We need peace to stop Ebola’: WHO chief warns of violence in DR Congo",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169037",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
           "date": "2026-12-19",
           "category": "নির্বাচন ও রাজনীতি",
           "text": "G20 government debt-to-GDP ratios: IMF&#039;s 2026 projections",
@@ -1235,10 +1335,10 @@
     }
   ],
   "lastAutomaticCheck": {
-    "checkedAt": "2026-12-21T14:14:38Z",
+    "checkedAt": "2026-12-22T00:03:26Z",
     "feedsOk": 8,
     "feedsTotal": 10,
-    "newHeadlines": 5,
+    "newHeadlines": 10,
     "feeds": [
       {
         "source": "Dhaka Post",
@@ -1248,7 +1348,7 @@
       {
         "source": "Prothom Alo",
         "status": "ok",
-        "newItems": 0
+        "newItems": 3
       },
       {
         "source": "bdnews24",
@@ -1258,7 +1358,7 @@
       {
         "source": "The Business Standard",
         "status": "ok",
-        "newItems": 1
+        "newItems": 0
       },
       {
         "source": "The Daily Star",
@@ -1273,7 +1373,7 @@
       {
         "source": "Jago News 24",
         "status": "ok",
-        "newItems": 1
+        "newItems": 3
       },
       {
         "source": "BBC News বাংলা",
@@ -1283,12 +1383,12 @@
       {
         "source": "BBC World",
         "status": "ok",
-        "newItems": 3
+        "newItems": 1
       },
       {
         "source": "UN News",
         "status": "ok",
-        "newItems": 0
+        "newItems": 3
       }
     ]
   },
