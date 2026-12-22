@@ -28,14 +28,25 @@ def main() -> int:
     store.setdefault("jobs", [])
 
     group = next((g for g in store["jobs"] if g.get("id") == "teletalk-live-circulars"), None)
+    # Remove stale/undated JagoJobs cards even when the source is down;
+    # preserve other last-known-good government/private records.
+    original_items = list((group or {}).get("items", []))
+    retained_items = [
+        x for x in original_items
+        if not (isinstance(x, dict) and x.get("source") == "JagoJobs public listing"
+                and (not collector.is_valid_jagojobs_job_record(x)
+                     or not collector.jagojobs_listing_is_current(x.get("start", ""), x.get("end", ""))))
+    ]
+    pruned_stale_private = len(retained_items) != len(original_items)
+    if group is not None and pruned_stale_private:
+        group["items"] = retained_items
     previous_items = {
-        x.get("id"): x for x in (group or {}).get("items", [])
+        x.get("id"): x for x in retained_items
         if isinstance(x, dict) and x.get("id")
-        and (x.get("source") != "JagoJobs public listing" or collector.is_valid_jagojobs_job_record(x))
     }
 
     fresh_jobs = collector.collect_jobs()
-    job_changed = False
+    job_changed = pruned_stale_private
     if fresh_jobs is not None:
         if group is None:
             group = {"id": "teletalk-live-circulars", "items": []}
@@ -54,7 +65,7 @@ def main() -> int:
             if ident not in incoming_ids and old.get("status") in ("open", "live"):
                 old["status"] = "not-listed"
         new_items = list(merged.values())
-        job_changed = json.dumps(new_items, ensure_ascii=False, sort_keys=True) != json.dumps((group or {}).get("items", []), ensure_ascii=False, sort_keys=True)
+        job_changed = job_changed or job_changed = json.dumps(new_items, ensure_ascii=False, sort_keys=True) != json.dumps((group or {}).get("items", []), ensure_ascii=False, sort_keys=True)
         group["items"] = new_items
         group["checked"] = dt.datetime.now(TZ).date().isoformat()
         group["source"] = collector.TELETALK_STATUS.get("source", "Alljobs by Teletalk")

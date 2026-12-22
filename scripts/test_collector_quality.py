@@ -42,6 +42,15 @@ class CollectorQualityTests(unittest.TestCase):
         self.assertEqual(published, "2026-12-20")
         self.assertEqual(deadline, "2026-12-23")
 
+    def test_jagojobs_requires_deadline_or_recent_publication_date(self):
+        today = collector.dt.date(2026, 12, 22)
+        self.assertFalse(collector.jagojobs_listing_is_current("", "", today))
+        self.assertFalse(collector.jagojobs_listing_is_current("2026-10-01", "", today))
+        self.assertTrue(collector.jagojobs_listing_is_current("2026-12-01", "", today))
+        self.assertTrue(collector.jagojobs_listing_is_current("", "2026-12-23", today))
+        self.assertFalse(collector.jagojobs_listing_is_current("", "2026-12-21", today))
+        self.assertFalse(collector.jagojobs_listing_is_current("not-a-date", "", today))
+
     def test_jagojobs_cached_records_reject_blog_and_details_links(self):
         self.assertFalse(collector.is_valid_jagojobs_job_record({
             "title_en": "বিস্তারিত",

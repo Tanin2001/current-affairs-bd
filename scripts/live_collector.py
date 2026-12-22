@@ -637,6 +637,22 @@ def parse_jagojobs_detail_dates(page: str) -> tuple[str, str]:
     return published, deadline
 
 
+def jagojobs_listing_is_current(published: str, deadline: str, today=None) -> bool:
+    """Require a future deadline or recent publication date; never keep undated jobs."""
+    today = today or TODAY
+    if deadline:
+        try:
+            return dt.date.fromisoformat(str(deadline)[:10]) >= today
+        except Exception:
+            return False
+    if published:
+        try:
+            return dt.date.fromisoformat(str(published)[:10]) >= today - dt.timedelta(days=45)
+        except Exception:
+            return False
+    return False
+
+
 def is_valid_jagojobs_job_record(item: dict) -> bool:
     """Reject employer blog/article links accidentally retained as job cards."""
     title = clean(item.get("title_en") or item.get("title_bn") or "").casefold()
@@ -662,7 +678,7 @@ def collect_jagojobs_private(old_by_id=None):
         if item.get("source") == "JagoJobs public listing"
         and item.get("sector") == "private"
         and item.get("status") == "open"
-        and (not item.get("end") or item.get("end") >= TODAY.isoformat())
+        and jagojobs_listing_is_current(item.get("start", ""), item.get("end", ""))
         and is_valid_jagojobs_job_record(item)
     ]
     # Respect the latest robots check; a missing/denied policy means no scraping.
@@ -720,10 +736,7 @@ def collect_jagojobs_private(old_by_id=None):
                 # Some current JagoJobs posts expose a publication date but omit
                 # a deadline. Keep only recent (45-day) posts in that case and
                 # make the missing deadline explicit in the card note.
-                if deadline:
-                    if dt.date.fromisoformat(deadline) < TODAY:
-                        return None
-                elif published and dt.date.fromisoformat(published) < TODAY - dt.timedelta(days=45):
+                if not jagojobs_listing_is_current(published, deadline):
                     return None
                 ident = "jagojobs-" + entry["id"]
                 old = old_by_id.get(ident, {})
