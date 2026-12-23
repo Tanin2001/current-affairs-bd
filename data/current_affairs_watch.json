@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-23T17:35:44+06:00",
+  "checkedAt": "2026-12-24T01:05:16+06:00",
   "status": "warning",
   "feedSuccess": 8,
   "feedTotal": 10,
-  "newItems": 24,
-  "translatedTitles": 13,
+  "newItems": 18,
+  "translatedTitles": 9,
   "feeds": [
     {
       "source": "Dhaka Post",
@@ -16,7 +16,7 @@
     {
       "source": "Prothom Alo",
       "status": "ok",
-      "items": 5
+      "items": 4
     },
     {
       "source": "bdnews24",
@@ -26,12 +26,12 @@
     {
       "source": "The Business Standard",
       "status": "ok",
-      "items": 3
+      "items": 5
     },
     {
       "source": "The Daily Star",
       "status": "ok",
-      "items": 2
+      "items": 3
     },
     {
       "source": "Dhaka Tribune",
@@ -42,22 +42,22 @@
     {
       "source": "Jago News 24",
       "status": "ok",
-      "items": 4
+      "items": 5
     },
     {
       "source": "BBC News বাংলা",
       "status": "ok",
-      "items": 3
+      "items": 2
     },
     {
       "source": "BBC World",
       "status": "ok",
-      "items": 10
+      "items": 8
     },
     {
       "source": "UN News",
       "status": "ok",
-      "items": 7
+      "items": 6
     }
   ],
   "items": [
@@ -67,9 +67,48 @@
       "date": "2026-12-23",
       "title": "WHO congratulates Kenya on ending Ebola, but upholds need for vigilance",
       "title_bn": "কেन्याয় ইবোলা নির্মূলের জন্য WHO কেन्याকে অভিনন্দন জানাচ্ছে, কিন্তু সতর্ক থাকার প্রয়োজনীয়তার কথা জোর দিয়ে জানাচ্ছে",
-      "summary": "The World Health Organization (WHO) on Wednesday commended Kenya for being free of Ebola after completing 42 days without a confirmed case while underlining the need to remain alert.",
+      "summary": "The World Health Organization (WHO) on Wednesday commended Kenya for being free of Ebola after completing 42 days without a confirmed case while underlining the need to remain alert amid ongoing transmission in the region.",
       "source": "UN News",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169060",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-fd56d65908a49e34",
+      "category": "bd",
+      "date": "2026-12-23",
+      "title": "Govt committed to trials for genocide, crimes against humanity: Law minister",
+      "title_bn": "গণহত্যা, মানবতাবিরোধী অপরাধের বিচারে সরকার অঙ্গীকারবদ্ধ: আইনমন্ত্রী",
+      "summary": "Asaduzzaman says all those who facilitated fascism must face justice through proper investigations and legal procedures",
+      "source": "The Daily Star",
+      "url": "https://www.thedailystar.net/news/news/govt-committed-trials-genocide-crimes-against-humanity-law-minister-4368036",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-f3afbf4c280f9720",
+      "category": "bd",
+      "date": "2026-12-23",
+      "title": "Bangladesh Bank offers special loans for RMG wage payments",
+      "title_bn": "বাংলাদেশ ব্যাংক RMG মজুরি প্রদানের জন্য বিশেষ ঋণ প্রদান করে",
+      "summary": "Export-oriented factories can borrow up to two months' salaries",
+      "source": "The Daily Star",
+      "url": "https://www.thedailystar.net/business/news/bangladesh-bank-offers-special-loans-rmg-wage-payments-4368006",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-3881aa95bfea1fb9",
+      "category": "bd",
+      "date": "2026-12-23",
+      "title": "Farmers exempt from source tax on direct paddy sales: NBR",
+      "title_bn": "কৃষকরা সরাসরি ধান বিক্রির উপর উৎস কর থেকে অব্যাহতি: এনবিআর",
+      "summary": "Farmers who sell paddy directly to the government under its domestic procurement programme will not have tax deducted at source from their payments",
+      "source": "The Daily Star",
+      "url": "https://www.thedailystar.net/business/news/farmers-exempt-source-tax-direct-paddy-sales-nbr-4367996",
       "language": "en",
       "verified": false,
       "recordType": "publisher-headline"
@@ -96,6 +135,71 @@
       "summary": "First consignment of 3.10 lakh eggs headed for Bhutan",
       "source": "The Daily Star",
       "url": "https://www.thedailystar.net/business/news/pran-begins-bangladeshs-first-commercial-egg-exports-4367781",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-60a097a5ad7dc30d",
+      "category": "bd",
+      "date": "2026-12-23",
+      "title": "NCP says caretaker govt proposal deviates from July Charter consensus",
+      "title_bn": "এনসিপি বলেছে যে তত্ত্বাবধায়ক সরকারের প্রস্তাব জুলাই সনদের ঐকমত্য থেকে বিচ্যুত হয়েছে",
+      "summary": "The NCP said the formation of a special committee instead of a Constitution Reform Council and its reported attempts to alter provisions agreed upon under the July Charter constituted a clear departure from the national consensus.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/bangladesh/politics/ncp-says-caretaker-govt-proposal-deviates-july-charter-consensus-1641591",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-fe4bfa3452bdbd08",
+      "category": "bd",
+      "date": "2026-12-23",
+      "title": "BB sells $98.5m to banks through auction",
+      "title_bn": "BB নিলামের মাধ্যমে ব্যাঙ্কের কাছে $98.5m বিক্রি করে৷",
+      "summary": "Central bank offered $100m, with lowest bid at Tk124.81",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/economy/banking/bb-sells-985m-banks-through-auction-1641556",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-2ab6d6e081ade75c",
+      "category": "bd",
+      "date": "2026-12-23",
+      "title": "Hasina cannot expect red-carpet welcome if she returns: Rizvi",
+      "title_bn": "হাসিনা ফিরলে লাল গালিচা অভ্যর্থনা আশা করা যায় না: রিজভী",
+      "summary": "The BNP leader says the former prime minister must be brought back under the Bangladesh-India extradition treaty and cannot return through the same path of violence that led to her ouster",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/bangladesh/hasina-cannot-expect-red-carpet-welcome-if-she-returns-rizvi-1641496",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-f85d6bb1de92aab5",
+      "category": "bd",
+      "date": "2026-12-23",
+      "title": "Bangladesh Bank offers 7% loans to RMG factories for two months&#039; wages",
+      "title_bn": "আরএমজি কারখানাগুলোকে দুই মাসের মজুরিতে ৭ শতাংশ ঋণ দেয় বাংলাদেশ ব্যাংক",
+      "summary": "Export-oriented garment factories can borrow from a Tk20,000 crore fund to pay workers for December-January or January-February.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/economy/rmg/bangladesh-bank-offers-7-loans-rmg-factories-two-months-wages-1641401",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-219d092e2320bb1c",
+      "category": "bd",
+      "date": "2026-12-23",
+      "title": "Policy rate cut &#039;unrealistic&#039;, &#039;premature&#039;",
+      "title_bn": "পলিসি রেট কমানো 'অবাস্তব', 'অকালের'",
+      "summary": "Two economists warn of inflation and credit risks, while a bank MD says lower rates could support economic recovery.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/economy/banking/policy-rate-cut-unrealistic-premature-1641396",
       "language": "en",
       "verified": false,
       "recordType": "publisher-headline"
@@ -149,6 +253,58 @@
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/economy/banking/open-market-dollar-crosses-tk131-bb-curb-squeezes-cash-supply-1640591",
       "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-8365f1d638646073",
+      "category": "bd",
+      "date": "2026-12-23",
+      "title": "কাতার থেকে এসেছেন প্রার্থী হতে, মনোনয়নপত্র জমা দিতে যাওয়ার সময় অপহৃত",
+      "title_bn": "",
+      "summary": "নরসিংদী সদর উপজেলার চরদিঘলদী ইউনিয়নে আসন্ন ইউপি নির্বাচনে চেয়ারম্যান পদে মনোনয়ন জমা দিতে যাওয়ার পথে নাজমুল মুন্সি নামের একজনকে তুলে নেওয়ার অভিযোগ উঠেছে।",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/bangladesh/district/t86k33w1lj",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-b271bf614cc1a680",
+      "category": "bd",
+      "date": "2026-12-23",
+      "title": "নাবিল গ্রুপের এমডিসহ ৩০ জনের বিরুদ্ধে মামলার অনুমোদন",
+      "title_bn": "",
+      "summary": "‘কাগুজে’ দুটি প্রতিষ্ঠানের নামে ১ হাজার ৭৩৫ কোটি টাকা আত্মসাৎ ও অর্থ পাচারের অভিযোগে দুটি মামলা করার অনুমোদন দিয়েছে দুর্নীতি দমন কমিশন (দুদক)। আজ এই তথ্য জানানো হয়।",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/business/jvznpobdex",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-9e57ac3d4f335ac2",
+      "category": "bd",
+      "date": "2026-12-23",
+      "title": "পোশাকশ্রমিকদের দুই মাসের বেতন দিতে বিশেষ ঋণসুবিধা",
+      "title_bn": "",
+      "summary": "আজ বুধবার এ-সংক্রান্ত একটি প্রজ্ঞাপন জারি করেছে বাংলাদেশ ব্যাংক।",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/business/l4nyeysu6n",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-334c9f43f8ebc852",
+      "category": "bd",
+      "date": "2026-12-23",
+      "title": "বাংলাদেশকে প্রায় ৩৮ কোটি ডলার দিচ্ছে বিশ্বব্যাংক, খরচ কোথায় হবে",
+      "title_bn": "",
+      "summary": "",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/business/economics/iwjgrdpwmw",
+      "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
     },
@@ -226,6 +382,71 @@
       "summary": "",
       "source": "Prothom Alo",
       "url": "https://www.prothomalo.com/bangladesh/district/1robcctw9f",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-70cf9c0fb6c8f6dd",
+      "category": "bd",
+      "date": "2026-12-23",
+      "title": "বাংলা একাডেমি, জাতীয় জাদুঘরসহ চার প্রতিষ্ঠানে নতুন প্রধান",
+      "title_bn": "",
+      "summary": "বাংলা একাডেমি, বাংলাদেশ জাতীয় জাদুঘর, কবি নজরুল ইনস্টিটিউট ও জাতীয় গ্রন্থকেন্দ্র—দেশের চারটি গুরুত্বপূর্ণ সাংস্কৃতিক ও সাহিত্যিক প্রতিষ্ঠানে নতুন প্রধান নিয়োগ দিয়েছে সরকার...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/national/news/1193294",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-f1ada993def466c3",
+      "category": "bd",
+      "date": "2026-12-23",
+      "title": "কবি নজরুল ইনস্টিটিউটের নির্বাহী পরিচালক হলেন কনক চাঁপা",
+      "title_bn": "",
+      "summary": "কবি নজরুল ইনস্টিটিউটের নির্বাহী পরিচালক পদে নিয়োগ পেয়েছেন নন্দিত সংগীতশিল্পী কনক চাঁপা। এক বছরের জন্য তাকে চুক্তিভিত্তিক নিয়োগ দিয়েছে সরকার...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/entertainment/news/1193293",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-f109ed8d4ea343a3",
+      "category": "bd",
+      "date": "2026-12-23",
+      "title": "এসএমই খাতে ১২০ মিলিয়ন ডলারের পুনঃঅর্থায়ন তহবিল গঠন",
+      "title_bn": "",
+      "summary": "দেশের কুটির, মাইক্রো, ক্ষুদ্র ও মাঝারি (সিএমএসএমই) শিল্পের বিকাশে ১২০ মিলিয়ন মার্কিন ডলারের পুনঃঅর্থায়ন তহবিল গঠন করেছে বাংলাদেশ ব্যাংক...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/economy/news/1193290",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-e826e9dac1c592f5",
+      "category": "bd",
+      "date": "2026-12-23",
+      "title": "সাইবার হামলায় ক্ষতির হিসাব দিতে ব্যাংকগুলোকে দুই দিনের সময়",
+      "title_bn": "",
+      "summary": "সাইবার হামলায় আর্থিক ক্ষয়ক্ষতি, হামলার উৎস, নিরাপত্তাব্যবস্থার দুর্বলতা এবং ভবিষ্যতে এ ধরনের আক্রমণ প্রতিরোধে নেওয়া উদ্যোগের বিস্তারিত প্রতিবেদন চেয়েছে বাংলাদেশ ব্যাংক...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/economy/news/1193286",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-fb1da011f2fe4426",
+      "category": "bd",
+      "date": "2026-12-23",
+      "title": "শেখ হাসিনার দেশে ফেরার নতুন সময়সীমা জানালেন মুখপাত্র: এনডিটিভি",
+      "title_bn": "",
+      "summary": "২৭ ডিসেম্বর (রোববার) ঢাকায় ফেরার জন্য বিমানের টিকিট বুক করছেন বাংলাদেশের ক্ষমতাচ্যুত সাবেক প্রধানমন্ত্রী শেখ হাসিনা ও আওয়ামী লীগের নেতারা",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/international/news/1193280",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
@@ -322,14 +543,14 @@
       "recordType": "publisher-headline"
     },
     {
-      "id": "watch-fe594be57f76d838",
+      "id": "watch-447b35fdf77f894b",
       "category": "intl",
       "date": "2026-12-23",
-      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-      "title_bn": "ইরানে আরও সামরিক অভিযানের কোনও তাৎক্ষণিক পরিকল্পনা নেই, আইজেনকটের সাথে বৈঠকের পর ট্রাম্প জানালেন",
-      "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+      "title": "Deadly Russian strike on Kyiv damages residential buildings and a school",
+      "title_bn": "কিয়েভে মারাত্মক রাশিয়ান হামলা আবাসিক ভবন এবং একটি স্কুলকে ক্ষতিগ্রস্ত করেছে",
+      "summary": "The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten.",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
       "language": "en",
       "verified": false,
       "recordType": "publisher-headline"
@@ -387,19 +608,6 @@
       "recordType": "publisher-headline"
     },
     {
-      "id": "watch-024209124182987f",
-      "category": "bd",
-      "date": "2026-12-23",
-      "title": "পত্রিকা: 'হাসিনার ফেরার পরিকল্পনা ঘিরে সীমান্তে কঠোর সতর্কতা'",
-      "title_bn": "",
-      "summary": "২০২৭ সালের জানুয়ারি মাসে ভারত সফরে যেতে পারেন প্রধানমন্ত্রী তারেক রহমান। ক্ষমতাচ্যুত প্রধানমন্ত্রী শেখ হাসিনার দেশে ফেরা নিয়ে দেশের রাজনীতিতে উত্তাপ। দেশের ১৪টি ব্যাংক ও আর্থিক প্রতিষ্ঠানে সাইবার হামলার ঘটনা ঘটেছে। ঢাকা থেকে প্রকাশিত বুধবারের সংবাদপত্রে এসব খবর গুরুত্ব পেয়েছে।",
-      "source": "BBC News বাংলা",
-      "url": "https://www.bbc.com/bengali/articles/cwvggl1pvx77o?at_medium=RSS&at_campaign=rss",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
       "id": "watch-b19dcb82e21b6fb8",
       "category": "bd",
       "date": "2026-12-23",
@@ -408,6 +616,19 @@
       "summary": "গত প্রায় আড়াই বছর ধরে ভারতে আশ্রয় নেওয়া, বাংলাদেশের ক্ষমতাচ্যুত প্রধানমন্ত্রী শেখ হাসিনা চলতি মাসের মধ্যেই শেষ পর্যন্ত বাংলাদেশে ফিরতে পারবেন কি না - তা নিয়ে জটিলতা, বিভ্রান্তি ও সংশয় আরও ঘনীভূত হয়েছে।",
       "source": "BBC News বাংলা",
       "url": "https://www.bbc.com/bengali/articles/c3kggv524egno?at_medium=RSS&at_campaign=rss",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-024209124182987f",
+      "category": "bd",
+      "date": "2026-12-23",
+      "title": "পত্রিকা: 'হাসিনার ফেরার পরিকল্পনা ঘিরে সীমান্তে কঠোর সতর্কতা'",
+      "title_bn": "",
+      "summary": "২০২৭ সালের জানুয়ারি মাসে ভারত সফরে যেতে পারেন প্রধানমন্ত্রী তারেক রহমান। ক্ষমতাচ্যুত প্রধানমন্ত্রী শেখ হাসিনার দেশে ফেরা নিয়ে দেশের রাজনীতিতে উত্তাপ। দেশের ১৪টি ব্যাংক ও আর্থিক প্রতিষ্ঠানে সাইবার হামলার ঘটনা ঘটেছে। ঢাকা থেকে প্রকাশিত বুধবারের সংবাদপত্রে এসব খবর গুরুত্ব পেয়েছে।",
+      "source": "BBC News বাংলা",
+      "url": "https://www.bbc.com/bengali/articles/cwvggl1pvx77o?at_medium=RSS&at_campaign=rss",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
@@ -608,32 +829,6 @@
       "recordType": "publisher-headline"
     },
     {
-      "id": "watch-d9292bc82eb44b90",
-      "category": "intl",
-      "date": "2026-12-22",
-      "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
-      "title_bn": "জোহানেসবার্গের মেয়র অবৈতনিক বিলের জন্য নাইজেরিয়ার কূটনৈতিক মিশনের পরিষেবাগুলি কেটে দিয়েছেন",
-      "summary": "The cash-strapped city faces pressure to raise revenue as it has less than 14 days operating cash.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-7045ade976b0b808",
-      "category": "intl",
-      "date": "2026-12-22",
-      "title": "Houthis and Yemen government trade blame after strike kills 17",
-      "title_bn": "হামলায় ১৭ জন নিহত হওয়ার পর হুথি ও ইয়েমেন সরকার বাণিজ্যকে দায়ী করেছে",
-      "summary": "The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
       "id": "watch-e0c8521d03ec8e21",
       "category": "intl",
       "date": "2026-12-22",
@@ -642,201 +837,6 @@
       "summary": "Dr Geraldine O'Hara, who specialises in infectious diseases has been helping tackle the outbreak of the virus.",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/videos/cqm22nj0zl2no?at_medium=RSS&at_campaign=rss",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-28af88f3c6dd26b8",
-      "category": "intl",
-      "date": "2026-12-22",
-      "title": "China and EU criticise US move to restrict AI chip exports",
-      "title_bn": "মার্কিন কংগ্রেস এনভিডিয়া কেলেঙ্কারির পরিপ্রেক্ষিতে এআই চিপ রপ্তানি নিষেধাজ্ঞা পাস করেছে",
-      "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-604fa17ee517678c",
-      "category": "intl",
-      "date": "2026-12-22",
-      "title": "Singapore jails man who punched passenger for reclining seat on flight",
-      "title_bn": "সিঙ্গাপুর ফ্লাইটে সিট বসার জন্য যাত্রীকে ঘুষি মেরে জেলে দিয়েছে",
-      "summary": "Inbaraj punched a passenger in the right eye and on his head after he refused to put his seat upright.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo?at_medium=RSS&at_campaign=rss",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-6a3759e0aa926c8a",
-      "category": "intl",
-      "date": "2026-12-21",
-      "title": "Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
-      "title_bn": "নিরাপত্তা পরিষদ ক্যাথরিন পোলার্ডকে জাতিসংঘের তত্ত্বাবধায়ক মহাসচিব হিসেবে সুপারিশ করেছে",
-      "summary": "The UN&nbsp;Security Council has adopted a resolution recommending that the General Assembly appoint&nbsp;Catherine Pollard&nbsp;as Caretaker&nbsp;Secretary-General, as the process to select a successor to António Guterres continues.",
-      "source": "UN News",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169042",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-1f105dc2f5e58753",
-      "category": "intl",
-      "date": "2026-12-21",
-      "title": "‘Real’ risk of security vacuum as UN peacekeepers prepare to leave Lebanon",
-      "title_bn": "জাতিসংঘ শান্তিরক্ষীরা লেবানন ত্যাগ করার প্রস্তুতি নেওয়ায় নিরাপত্তা শূন্যতার 'প্রকৃত' ঝুঁকি",
-      "summary": "The risk of a security vacuum in Lebanon once UN peacekeepers withdraw “is real”, the UN’s peacekeeping chief said on Monday, with the mandate of the UN Interim Force in Lebanon (UNIFIL) due to run out at the end of this month.",
-      "source": "UN News",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169041",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-e80049cc91593c78",
-      "category": "intl",
-      "date": "2026-12-21",
-      "title": "More than a game: How basketball is helping young people find hope, belonging and a future",
-      "title_bn": "একটি খেলার চেয়েও বেশি: বাস্কেটবল কীভাবে তরুণদের আশা, আত্মীয়তা এবং ভবিষ্যত খুঁজে পেতে সহায়তা করছে৷",
-      "summary": "From the streets of Brooklyn to basketball courts around the world, the sport is offering young people something that can be hard to find: a sense of belonging, purpose and the confidence to face life&#039;s challenges. On World Basketball Day, the United Nations and basketball’s global governing body are joining forces to take that promise further.",
-      "source": "UN News",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169036",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-de639f90dce99015",
-      "category": "bd",
-      "date": "2026-12-21",
-      "title": "Railway authorities asked to address empty seats on sold-out trains",
-      "title_bn": "রেলওয়ে কর্তৃপক্ষ বিক্রি হয়ে যাওয়া ট্রেনগুলিতে খালি আসনগুলির ঠিকানা দিতে বলেছে",
-      "summary": "Parliamentary committee seeks 12-month report, directs authorities to strengthen surveillance along vulnerable routes",
-      "source": "The Daily Star",
-      "url": "https://www.thedailystar.net/news/transport/news/railway-authorities-asked-address-empty-seats-sold-out-trains-4366396",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-2e71b7d34ad4100f",
-      "category": "bd",
-      "date": "2026-12-21",
-      "title": "Petrobangla asked to submit documents over Tk 4,597 crore audit objection",
-      "title_bn": "পেট্রোবাংলাকে ৪,৫৯৭ কোটি টাকার অডিট আপত্তি সংক্রান্ত নথি জমা দেওয়ার জন্য বলা হয়েছে",
-      "summary": "Parliamentary committee sets 15-day deadline for submission",
-      "source": "The Daily Star",
-      "url": "https://www.thedailystar.net/news/power-and-energy/news/petrobangla-asked-submit-documents-over-tk-4597-crore-audit-objection-4366306",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-16ab97b09e8a2683",
-      "category": "bd",
-      "date": "2026-12-21",
-      "title": "&#039;Hacker&#039; claims to have stolen NBR, DMP data; authorities reject breach claims",
-      "title_bn": "'হ্যাকার' দাবি করেছেন যে তিনি এনবিআর, ডিএমপি-র ডেটা চুরি করেছেন; কর্তৃপক্ষ লঙ্ঘনের দাবি অস্বীকার করেছেন",
-      "summary": "The alleged attacker has demanded $2,000 in cryptocurrency for the NBR taxpayer database and offered more than 60 lakh DMP tenant and resident records for sale.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/bangladesh/hacker-claims-have-stolen-nbr-dmp-data-authorities-reject-breach-claims-1639616",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-23325359d3d7ba0f",
-      "category": "bd",
-      "date": "2026-12-21",
-      "title": "Kurmali Pathshala: The school keeping Mahato tongue alive",
-      "title_bn": "কুড়মালি পাঠশালা: মাহাতো জিহ্বাকে বাঁচিয়ে রাখে স্কুল",
-      "summary": "Founded in 2022, this small Sirajganj school teaches Mahato children to read, speak and sing in Kurmali, striving to preserve not just their mother tongue, but their community&#039;s history, traditions and sense of identity",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/features/panorama/kurmali-pathshala-school-keeping-mahato-tongue-alive-1639606",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-9768c1a922dc0ac3",
-      "category": "intl",
-      "date": "2026-12-21",
-      "title": "&#039;Stop use of military force at once&#039;: China warns US amid talk of military action in Cuba",
-      "title_bn": "'এখনই সামরিক শক্তির ব্যবহার বন্ধ করুন': কিউবায় সামরিক পদক্ষেপের আলোচনার মধ্যে যুক্তরাষ্ট্রকে সতর্ক করেছে চীন",
-      "summary": "Beijing pledges to support Havana in defending its sovereignty as Donald Trump hints at a “dramatic” development on the island and Cuban President Miguel Diaz-Canel vows fierce resistance to any invasion.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/world/stop-use-military-force-once-china-warns-us-amid-talk-military-action-cuba-1639596",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-4f620fa3f79bd31e",
-      "category": "bd",
-      "date": "2026-12-21",
-      "title": "Bangladesh seeks to deepen tax, customs cooperation with Pakistan",
-      "title_bn": "বাংলাদেশ পাকিস্তানের সাথে কর ও শুল্ক সংক্রান্ত সহযোগিতা জোরদার করতে চায়",
-      "summary": "NBR officials discussed sharing best practices and updating the 1981 double taxation avoidance agreement to address emerging issues, including digital taxation.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/foreign-policy/bangladesh-seeks-deepen-tax-customs-cooperation-pakistan-1639426",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-fb9718d5115f2763",
-      "category": "bd",
-      "date": "2026-12-21",
-      "title": "Bangladeshi women keep Western clothes affordable; buyers must ensure win-win deals: Titumir",
-      "title_bn": "বাংলাদেশের নারীরা পশ্চিমা পোশাকের দাম সাশ্রয়ী রাখে; ক্রেতাদের অবশ্যই পারস্পরিক লাভজনক চুক্তি নিশ্চিত করতে হবে: তিতুমীর",
-      "summary": "Titumir calls on global buyers and lenders to jointly finance renewable energy in supplier factories, saying Bangladesh&#039;s garment workers help keep clothing prices and inflation low in Western markets.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/economy/rmg/bangladeshi-women-keep-western-clothes-affordable-buyers-must-ensure-win-win-deals",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-08eeff123c81be3b",
-      "category": "bd",
-      "date": "2026-12-21",
-      "title": "Cenbank orders suspension of transactions in unverified KYC accounts",
-      "title_bn": "কেন্দ্রীয় ব্যাঙ্ক যাচাই-অসাক্ষাৎ করা হয়নি এমন কেওয়াইসি অ্যাকাউন্টগুলিতে লেনদেন স্থগিত করার নির্দেশ দিয়েছে",
-      "summary": "The central bank has reiterated the directive amid rising cybersecurity risks in the banking sector, warning of punitive action against banks that fail to comply.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/economy/banking/cenbank-orders-suspension-transactions-unverified-kyc-accounts-1639321",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-f6e6bc9763d2daa5",
-      "category": "bd",
-      "date": "2026-12-21",
-      "title": "Up to 53% of eligible poor families miss out on social safety net benefits: Survey",
-      "title_bn": "যোগ্য দরিদ্র পরিবারের মধ্যে 53% পর্যন্ত পরিবার সামাজিক সুরক্ষা ব্যবস্থার সুবিধাগুলি থেকে বঞ্চিত হয়: সমীক্ষা",
-      "summary": "The survey also identified errors in beneficiary selection, with many people receiving benefits despite not meeting the eligibility criteria.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/bangladesh/53-eligible-poor-families-miss-out-social-safety-net-benefits-survey-1638871",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-f431173765973dc5",
-      "category": "bd",
-      "date": "2026-12-21",
-      "title": "Bangladesh&#039;s export growth stalls at 1%, three of top 10 markets record declines",
-      "title_bn": "বাংলাদেশের রপ্তানি প্রবৃদ্ধি ১% -এ স্থবির, শীর্ষ ১০টি বাজারের মধ্যে তিনটি বাজারে রপ্তানি হ্রাস পেয়েছে",
-      "summary": "The US remained Bangladesh’s largest export destination, accounting for 18.8% of total earnings. Exports to the market rose 6.5% to Tk1.12 lakh crore.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/bangladesh/bangladeshs-export-growth-stalls-1-three-top-10-markets-record-declines-1638771",
       "language": "en",
       "verified": false,
       "recordType": "publisher-headline"
