@@ -65,7 +65,7 @@ def main() -> int:
             if ident not in incoming_ids and old.get("status") in ("open", "live"):
                 old["status"] = "not-listed"
         new_items = list(merged.values())
-        job_changed = job_changed or job_changed = json.dumps(new_items, ensure_ascii=False, sort_keys=True) != json.dumps((group or {}).get("items", []), ensure_ascii=False, sort_keys=True)
+        job_changed = job_changed or json.dumps(new_items, ensure_ascii=False, sort_keys=True) != json.dumps((group or {}).get("items", []), ensure_ascii=False, sort_keys=True)
         group["items"] = new_items
         group["checked"] = dt.datetime.now(TZ).date().isoformat()
         group["source"] = collector.TELETALK_STATUS.get("source", "Alljobs by Teletalk")
