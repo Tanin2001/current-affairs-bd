@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T22:44:21Z",
+  "updatedAt": "2026-12-23T04:48:25Z",
   "language": "bn",
   "description": "২০২৪ থেকে ১৪ ডিসেম্বর ২০২৬ পর্যন্ত বাছাই করা, উৎস-সংযুক্ত গুরুত্বপূর্ণ পরিবর্তন। এটি প্রাথমিক সংস্করণ; আরও যাচাই করা ঘটনা ধাপে ধাপে যোগ হবে।",
   "categories": [
@@ -10,6 +10,26 @@
       "subtitle": "রাজনীতি, সরকার, প্রশাসন, কূটনীতি, অর্থনীতি, আইন ও জাতীয় পরিবর্তন",
       "icon": "🇧🇩",
       "events": [
+        {
+          "date": "2026-12-23",
+          "category": "আইন ও বিচার",
+          "text": "States must act &#039;right now&#039; to protect ICC from US sanctions, top court official says",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/world/states-must-act-right-now-protect-icc-us-sanctions-top-court-official-says-1640636",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-23",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "ডিএসসিএসসি কোর্সের সমাপনী অনুষ্ঠানে প্রধানমন্ত্রী",
+          "source": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1193020",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
         {
           "date": "2026-12-22",
           "category": "বাংলাদেশ",
@@ -1495,10 +1515,10 @@
     }
   ],
   "lastAutomaticCheck": {
-    "checkedAt": "2026-12-22T22:44:21Z",
+    "checkedAt": "2026-12-23T04:48:25Z",
     "feedsOk": 8,
     "feedsTotal": 10,
-    "newHeadlines": 10,
+    "newHeadlines": 2,
     "feeds": [
       {
         "source": "Dhaka Post",
@@ -1508,7 +1528,7 @@
       {
         "source": "Prothom Alo",
         "status": "ok",
-        "newItems": 2
+        "newItems": 0
       },
       {
         "source": "bdnews24",
@@ -1518,7 +1538,7 @@
       {
         "source": "The Business Standard",
         "status": "ok",
-        "newItems": 4
+        "newItems": 1
       },
       {
         "source": "The Daily Star",
@@ -1543,12 +1563,12 @@
       {
         "source": "BBC World",
         "status": "ok",
-        "newItems": 2
+        "newItems": 0
       },
       {
         "source": "UN News",
         "status": "ok",
-        "newItems": 1
+        "newItems": 0
       }
     ]
   },
