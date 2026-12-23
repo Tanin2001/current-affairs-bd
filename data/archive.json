@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T13:06:34Z",
+  "updatedAt": "2026-12-23T22:34:37Z",
   "language": "bn",
   "description": "২০২৪ থেকে ১৪ ডিসেম্বর ২০২৬ পর্যন্ত বাছাই করা, উৎস-সংযুক্ত গুরুত্বপূর্ণ পরিবর্তন। এটি প্রাথমিক সংস্করণ; আরও যাচাই করা ঘটনা ধাপে ধাপে যোগ হবে।",
   "categories": [
@@ -56,6 +56,36 @@
           "text": "ডিএসসিএসসির ৩৪৮ কর্মকর্তাকে গ্র্যাজুয়েশন সনদ দিলেন প্রধানমন্ত্রী",
           "source": "Jago News 24",
           "url": "https://www.jagonews24.com/national/news/1193195",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-23",
+          "category": "বাংলাদেশ",
+          "text": "সাইবার হামলায় ক্ষতির হিসাব চেয়ে বাংলাদেশ ব্যাংকের চিঠি",
+          "source": "Prothom Alo",
+          "url": "https://www.prothomalo.com/business/jx4rgau75o",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-23",
+          "category": "আন্তর্জাতিক",
+          "text": "As Dhaka runs short of playgrounds, Aftabnagar’s turf industry boom",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/features/panorama/dhaka-runs-short-playgrounds-aftabnagars-turf-industry-boom-1641626",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-23",
+          "category": "বাংলাদেশ",
+          "text": "বাংলা একাডেমি, জাতীয় জাদুঘরসহ চার প্রতিষ্ঠানে নতুন প্রধান",
+          "source": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1193294",
           "verified": false,
           "recordType": "publisher-headline",
           "language": "bn"
@@ -1555,10 +1585,10 @@
     }
   ],
   "lastAutomaticCheck": {
-    "checkedAt": "2026-12-23T13:06:34Z",
+    "checkedAt": "2026-12-23T22:34:37Z",
     "feedsOk": 8,
     "feedsTotal": 10,
-    "newHeadlines": 4,
+    "newHeadlines": 3,
     "feeds": [
       {
         "source": "Dhaka Post",
@@ -1568,7 +1598,7 @@
       {
         "source": "Prothom Alo",
         "status": "ok",
-        "newItems": 0
+        "newItems": 1
       },
       {
         "source": "bdnews24",
@@ -1583,7 +1613,7 @@
       {
         "source": "The Daily Star",
         "status": "ok",
-        "newItems": 1
+        "newItems": 0
       },
       {
         "source": "Dhaka Tribune",
@@ -1603,7 +1633,7 @@
       {
         "source": "BBC World",
         "status": "ok",
-        "newItems": 1
+        "newItems": 0
       },
       {
         "source": "UN News",
