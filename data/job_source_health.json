@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-21T23:05:34Z",
+  "checkedAt": "2026-12-23T02:13:45Z",
   "purpose": "availability-only; not proof of a current vacancy",
   "sources": [
     {
@@ -44,7 +44,7 @@
       "httpStatus": 200,
       "finalUrl": "https://bpsc.gov.bd",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 94983,
+      "bytesRead": 94993,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -99,7 +99,7 @@
       "httpStatus": 200,
       "finalUrl": "https://bjsc.gov.bd",
       "contentType": "text/html",
-      "bytesRead": 44595,
+      "bytesRead": 45024,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -216,7 +216,7 @@
       "httpStatus": 200,
       "finalUrl": "https://mopa.gov.bd/",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 185638,
+      "bytesRead": 188006,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -233,7 +233,7 @@
       "httpStatus": 200,
       "finalUrl": "https://railway.gov.bd/",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 150243,
+      "bytesRead": 150249,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -257,7 +257,7 @@
       "httpStatus": 200,
       "finalUrl": "https://bangladesh.gov.bd/",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 136251,
+      "bytesRead": 136540,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -459,9 +459,8 @@
       "name": "MyJobs robots policy",
       "url": "https://myjobs.com.bd/robots.txt",
       "category": "robots-policy",
-      "status": "http_error",
-      "httpStatus": 404,
-      "message": "HTTP Error 404: Not Found"
+      "status": "error",
+      "message": "The read operation timed out"
     },
     {
       "name": "Niyog robots policy",
@@ -562,7 +561,7 @@
       "httpStatus": 200,
       "finalUrl": "https://jobbangla.bd/en/jobs",
       "contentType": "text/html",
-      "bytesRead": 31911,
+      "bytesRead": 31915,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -579,7 +578,7 @@
       "httpStatus": 200,
       "finalUrl": "https://www.worklybd.com/jobs",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 194116,
+      "bytesRead": 195105,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -592,18 +591,8 @@
       "name": "MyJobs listings page",
       "url": "https://myjobs.com.bd/posted-jobs",
       "category": "discovery-private",
-      "status": "ok",
-      "httpStatus": 200,
-      "finalUrl": "https://myjobs.com.bd/posted-jobs",
-      "contentType": "text/html; charset=utf-8",
-      "bytesRead": 101042,
-      "robotsPolicy": null,
-      "signals": {
-        "jobPostingJsonLd": false,
-        "rssOrAtom": false,
-        "deadlineTerms": true,
-        "jobTerms": true
-      }
+      "status": "error",
+      "message": "The read operation timed out"
     },
     {
       "name": "Niyog jobs page",
@@ -630,7 +619,7 @@
       "httpStatus": 200,
       "finalUrl": "https://jagojobs.com/",
       "contentType": "text/html; charset=UTF-8",
-      "bytesRead": 395707,
+      "bytesRead": 418344,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -647,7 +636,7 @@
       "httpStatus": 200,
       "finalUrl": "https://jobshathi.com/sources",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 446669,
+      "bytesRead": 446264,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -681,28 +670,14 @@
       "name": "Youth Opportunities robots policy",
       "url": "https://www.youthop.com/robots.txt",
       "category": "robots-policy",
-      "status": "ok",
-      "httpStatus": 200,
-      "finalUrl": "https://www.youthop.com/robots.txt",
-      "contentType": "text/plain; charset=utf-8",
-      "bytesRead": 67,
-      "robotsPolicy": {
-        "collectorAllowed": true,
-        "checkedUrl": "https://www.youthop.com/robots.txt",
-        "note": "Conservative check of all wildcard robots groups; not a vacancy feed."
-      },
-      "signals": {
-        "jobPostingJsonLd": false,
-        "rssOrAtom": false,
-        "deadlineTerms": false,
-        "jobTerms": false
-      }
+      "status": "error",
+      "message": "The read operation timed out"
     }
   ],
   "summary": {
     "total": 45,
-    "reachable": 32,
-    "httpErrors": 1,
-    "errors": 12
+    "reachable": 30,
+    "httpErrors": 0,
+    "errors": 15
   }
 }

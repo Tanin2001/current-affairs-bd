@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T05:05:38+06:00",
+  "updatedAt": "2026-12-23T08:13:50+06:00",
   "note": "Historical archives use up to 30 linked newspaper clippings per month from the Bangladesh Parliament Library e-Clipping service for 2025 and 2026; these are selected linked headlines, not full-text newspaper reproductions. Curated exam-focused Current Affairs are maintained separately in data/current_affairs.json, with Bangladesh and International categories and related MCQs in Quiz Center. The live RSS/Teletalk collector runs on an approximate 15-minute GitHub Actions schedule.",
   "editions": [
     {
@@ -267856,7 +267856,7 @@
   "jobs": [
     {
       "id": "teletalk-live-circulars",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "items": [
         {
           "id": "teletalk-dcfeni-2027-01-17",
@@ -269425,54 +269425,6 @@
           "source": "Alljobs by Teletalk official published-jobs API",
           "primaryId": "15848",
           "vac": "06"
-        },
-        {
-          "id": "jagojobs-212118",
-          "sourceCheckedAt": "2026-12-22T05:05:34+06:00",
-          "org_en": "PRAN Group",
-          "title_en": "Sales Executive for DITF -2027",
-          "title_bn": "",
-          "cat": "other",
-          "start": "",
-          "end": "",
-          "note": "Listed publicly by JagoJobs. The source did not publish an application deadline; verify it on the original listing/employer page. Confirm eligibility and all instructions on the original listing and employer page.",
-          "link": "https://jagojobs.com/sales-marketing/212118",
-          "added": "2026-12-21",
-          "status": "open",
-          "sector": "private",
-          "source": "JagoJobs public listing"
-        },
-        {
-          "id": "jagojobs-211377",
-          "sourceCheckedAt": "2026-12-22T05:05:34+06:00",
-          "org_en": "RFL Group",
-          "title_en": "Sales Representative (SR)",
-          "title_bn": "",
-          "cat": "other",
-          "start": "",
-          "end": "",
-          "note": "Listed publicly by JagoJobs. The source did not publish an application deadline; verify it on the original listing/employer page. Confirm eligibility and all instructions on the original listing and employer page.",
-          "link": "https://jagojobs.com/sales-marketing/211377",
-          "added": "2026-12-21",
-          "status": "open",
-          "sector": "private",
-          "source": "JagoJobs public listing"
-        },
-        {
-          "id": "jagojobs-211376",
-          "sourceCheckedAt": "2026-12-22T05:05:34+06:00",
-          "org_en": "RFL Group",
-          "title_en": "Sales Executive (Showroom/ Retail Chain)",
-          "title_bn": "",
-          "cat": "other",
-          "start": "",
-          "end": "",
-          "note": "Listed publicly by JagoJobs. The source did not publish an application deadline; verify it on the original listing/employer page. Confirm eligibility and all instructions on the original listing and employer page.",
-          "link": "https://jagojobs.com/sales-marketing/211376",
-          "added": "2026-12-21",
-          "status": "open",
-          "sector": "private",
-          "source": "JagoJobs public listing"
         }
       ],
       "source": "Alljobs by Teletalk public published-jobs API",
@@ -269616,33 +269568,33 @@
   },
   "privateJobStatus": {
     "source": "Alljobs by Teletalk API + JagoJobs public listings",
-    "status": "ok",
-    "activeJobs": 3,
-    "checkedAt": "2026-12-22T05:05:38+06:00",
-    "changed": false,
-    "message": ""
+    "status": "no-current-listings",
+    "activeJobs": 0,
+    "checkedAt": "2026-12-23T08:13:50+06:00",
+    "changed": true,
+    "message": "No verifiable current private-sector listings with source-reported deadlines were returned by the checked public sources."
   },
   "priorityRefreshStatus": {
-    "checkedAt": "2026-12-22T05:05:38+06:00",
+    "checkedAt": "2026-12-23T08:13:50+06:00",
     "mode": "priority-only",
     "currentAffairs": {
       "status": "warning",
       "items": 60,
-      "newItems": 20,
+      "newItems": 21,
       "feedSuccess": 8,
       "feedTotal": 10,
-      "latestSourceDate": "2026-12-21"
+      "latestSourceDate": "2026-12-23"
     },
     "jobs": {
       "source": "Alljobs by Teletalk public published-jobs API",
       "status": "ok",
       "activeJobs": 20,
-      "privateJobs": 3,
+      "privateJobs": 0,
       "privateSources": [
         "JagoJobs public listings"
       ],
       "governmentOpen": 20,
-      "privateOpen": 3,
+      "privateOpen": 0,
       "changed": true
     },
     "result": "published",
