@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T04:48:25Z",
+  "updatedAt": "2026-12-23T13:06:34Z",
   "language": "bn",
   "description": "২০২৪ থেকে ১৪ ডিসেম্বর ২০২৬ পর্যন্ত বাছাই করা, উৎস-সংযুক্ত গুরুত্বপূর্ণ পরিবর্তন। এটি প্রাথমিক সংস্করণ; আরও যাচাই করা ঘটনা ধাপে ধাপে যোগ হবে।",
   "categories": [
@@ -26,6 +26,36 @@
           "text": "ডিএসসিএসসি কোর্সের সমাপনী অনুষ্ঠানে প্রধানমন্ত্রী",
           "source": "Jago News 24",
           "url": "https://www.jagonews24.com/national/news/1193020",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-23",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "Evil forces trying to create anarchy to disrupt rebuilding efforts: President",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/evil-forces-trying-create-anarchy-disrupt-rebuilding-efforts-president-1641146",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-23",
+          "category": "আন্তর্জাতিক",
+          "text": "PRAN begins Bangladesh's first commercial egg exports",
+          "source": "The Daily Star",
+          "url": "https://www.thedailystar.net/business/news/pran-begins-bangladeshs-first-commercial-egg-exports-4367781",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-23",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "ডিএসসিএসসির ৩৪৮ কর্মকর্তাকে গ্র্যাজুয়েশন সনদ দিলেন প্রধানমন্ত্রী",
+          "source": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1193195",
           "verified": false,
           "recordType": "publisher-headline",
           "language": "bn"
@@ -870,6 +900,16 @@
       "icon": "🌍",
       "events": [
         {
+          "date": "2026-12-23",
+          "category": "আন্তর্জাতিক",
+          "text": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
           "date": "2026-12-22",
           "category": "আন্তর্জাতিক",
           "text": "Singapore jails man who punched passenger for reclining seat on flight",
@@ -1515,10 +1555,10 @@
     }
   ],
   "lastAutomaticCheck": {
-    "checkedAt": "2026-12-23T04:48:25Z",
+    "checkedAt": "2026-12-23T13:06:34Z",
     "feedsOk": 8,
     "feedsTotal": 10,
-    "newHeadlines": 2,
+    "newHeadlines": 4,
     "feeds": [
       {
         "source": "Dhaka Post",
@@ -1543,7 +1583,7 @@
       {
         "source": "The Daily Star",
         "status": "ok",
-        "newItems": 0
+        "newItems": 1
       },
       {
         "source": "Dhaka Tribune",
@@ -1563,7 +1603,7 @@
       {
         "source": "BBC World",
         "status": "ok",
-        "newItems": 0
+        "newItems": 1
       },
       {
         "source": "UN News",
