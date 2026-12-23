@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-23T08:13:21+06:00",
+  "checkedAt": "2026-12-23T08:30:45+06:00",
   "status": "warning",
   "feedSuccess": 8,
   "feedTotal": 10,
-  "newItems": 21,
-  "translatedTitles": 14,
+  "newItems": 4,
+  "translatedTitles": 1,
   "feeds": [
     {
       "source": "Dhaka Post",
@@ -16,7 +16,7 @@
     {
       "source": "Prothom Alo",
       "status": "ok",
-      "items": 0
+      "items": 1
     },
     {
       "source": "bdnews24",
@@ -42,7 +42,7 @@
     {
       "source": "Jago News 24",
       "status": "ok",
-      "items": 6
+      "items": 5
     },
     {
       "source": "BBC News বাংলা",
@@ -71,6 +71,45 @@
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/economy/banking/open-market-dollar-crosses-tk131-bb-curb-squeezes-cash-supply-1640591",
       "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-8362d8219b36d709",
+      "category": "bd",
+      "date": "2026-12-23",
+      "title": "বাবার দেওয়া একটি গাভি থেকে খামার, জয়পুরহাটের সাথী পেলেন জাতীয় পুরস্কার",
+      "title_bn": "",
+      "summary": "",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/bangladesh/district/1robcctw9f",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-885332ccf5057045",
+      "category": "bd",
+      "date": "2026-12-23",
+      "title": "প্রথম ধাপের ইউপি নির্বাচনের মনোনয়নপত্র জমার শেষ দিন বৃহস্পতিবার",
+      "title_bn": "",
+      "summary": "আগামী ২১ জানুয়ারি প্রথম ধাপে অনুষ্ঠেয় ইউনিয়ন পরিষদ (ইউপি) নির্বাচনে মনোনয়নপত্র জমা দেওয়ার শেষ দিন ২৪ ডিসেম্বর",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/national/news/1192986",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-8ae09ec236c6b346",
+      "category": "bd",
+      "date": "2026-12-23",
+      "title": "কচুয়ায় ইউপি চেয়ারম্যান প্রার্থীর কাগজপত্র ছিনিয়ে নেওয়ার অভিযোগ",
+      "title_bn": "",
+      "summary": "বাগেরহাটের কচুয়া উপজেলার গোপালপুর ইউনিয়ন পরিষদ (ইউপি) নির্বাচনে চেয়ারম্যান পদে মনোনয়নপত্র সংগ্রহ করতে গিয়ে হামলা-কাগজপত্র ছিনিয়ে নেওয়া...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/country/news/1192985",
+      "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
     },
@@ -184,22 +223,9 @@
       "date": "2026-12-22",
       "title": "সুদ-মূল্যস্ফীতিতে নতুন যুগে বিশ্ববাজার, শেয়ারের তুলনায় বন্ডে আগ্রহ",
       "title_bn": "",
-      "summary": "বিশ্লেষকদের ধারণা, অন্তত ২০৩০ সাল পর্যন্ত ঋণের ব্যয় উচ্চ পর্যায়ে থাকতে পারে...",
+      "summary": "সুদ-মূল্যস্ফীতিতে নতুন যুগে বিশ্ববাজার, শেয়ারের তুলনায় বন্ডে আগ্রহ",
       "source": "Jago News 24",
       "url": "https://www.jagonews24.com/economy/news/1192973",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-9007a198013da0f1",
-      "category": "intl",
-      "date": "2026-12-22",
-      "title": "গাজায় ইসরায়েলি হামলায় প্রাণহানি ৭৫ হাজার ছুঁইছুঁই, তাঁবুতে ১৪ লাখ",
-      "title_bn": "",
-      "summary": "গাজার ফিলিস্তিনিরা ‘বিপর্যয়কর পরিস্থিতির মধ্যে বেঁচে থাকার সংগ্রাম করছে’ বলে সতর্ক করেছে জাতিসংঘ। এমন দুর্ভোগ লাঘবে...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/international/news/1192969",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
@@ -213,6 +239,19 @@
       "summary": "জাতিসংঘের ‘ভারপ্রাপ্ত’ মহাসচিব হচ্ছেন ক্যাথরিন পোলার্ড",
       "source": "Jago News 24",
       "url": "https://www.jagonews24.com/international/news/1192965",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-9007a198013da0f1",
+      "category": "intl",
+      "date": "2026-12-22",
+      "title": "গাজায় ইসরায়েলি হামলায় প্রাণহানি ৭৫ হাজার ছুঁইছুঁই, তাঁবুতে ১৪ লাখ",
+      "title_bn": "",
+      "summary": "গাজার ফিলিস্তিনিরা ‘বিপর্যয়কর পরিস্থিতির মধ্যে বেঁচে থাকার সংগ্রাম করছে’ বলে সতর্ক করেছে জাতিসংঘ। এমন দুর্ভোগ লাঘবে...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/international/news/1192969",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
@@ -798,45 +837,6 @@
       "summary": "অসম্পূর্ণ ও অযাচাইকৃত কেওয়াইসি থাকা সব ব্যাংক হিসাবের লেনদেন অবিলম্বে বন্ধের নির্দেশ দিয়েছে বাংলাদেশ ব্যাংক। সাইবার নিরাপত্তা জোরদারে এ কঠোর পদক্ষেপ নেওয়া হয়েছে।",
       "source": "Jago News 24",
       "url": "https://www.jagonews24.com/economy/news/1192548",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-1653c3e4bab9e555",
-      "category": "bd",
-      "date": "2026-12-21",
-      "title": "পররাষ্ট্র মন্ত্রণালয়ের পরামর্শ ছাড়া পররাষ্ট্রনীতি নিয়ে বক্তব্য নয়",
-      "title_bn": "",
-      "summary": "পররাষ্ট্র মন্ত্রণালয়ের পরামর্শ ছাড়া পররাষ্ট্রনীতি নিয়ে বক্তব্য নয়",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/national/news/1192540",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-373376ff6ad62fe3",
-      "category": "bd",
-      "date": "2026-12-21",
-      "title": "যোগ্য হয়েও দুই সামাজিক সুরক্ষা কর্মসূচির বাইরে বহু দরিদ্র পরিবার",
-      "title_bn": "",
-      "summary": "বাংলাদেশ পরিসংখ্যান ব্যুরো (বিবিএস) ও জাতিসংঘের বিশ্ব খাদ্য কর্মসূচির (ডব্লিউএফপি) যৌথ উদ্যোগে পরিচালিত ‘সোশিও-ইকোনমিক ভালনারেবিলিটি অ্যাসেসমেন্ট সার্ভে (এসভিএএস)’ প্রতিবেদনে...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/national/news/1192316",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-d4bad3c3d2029c8d",
-      "category": "intl",
-      "date": "2026-12-21",
-      "title": "মাধ্যমিক শিক্ষা খাতে ৭৫০ কোটি টাকা অতিরিক্ত দিচ্ছে বিশ্বব্যাংক",
-      "title_bn": "",
-      "summary": "মাধ্যমিক শিক্ষা খাতে ৭৫০ কোটি টাকা অতিরিক্ত দিচ্ছে বিশ্বব্যাংক",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/economy/news/1192297",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
