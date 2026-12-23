@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-23T08:30:45+06:00",
+  "checkedAt": "2026-12-23T17:35:44+06:00",
   "status": "warning",
   "feedSuccess": 8,
   "feedTotal": 10,
-  "newItems": 4,
-  "translatedTitles": 1,
+  "newItems": 24,
+  "translatedTitles": 13,
   "feeds": [
     {
       "source": "Dhaka Post",
@@ -16,7 +16,7 @@
     {
       "source": "Prothom Alo",
       "status": "ok",
-      "items": 1
+      "items": 5
     },
     {
       "source": "bdnews24",
@@ -26,12 +26,12 @@
     {
       "source": "The Business Standard",
       "status": "ok",
-      "items": 5
+      "items": 3
     },
     {
       "source": "The Daily Star",
       "status": "ok",
-      "items": 1
+      "items": 2
     },
     {
       "source": "Dhaka Tribune",
@@ -42,25 +42,103 @@
     {
       "source": "Jago News 24",
       "status": "ok",
-      "items": 5
+      "items": 4
     },
     {
       "source": "BBC News বাংলা",
       "status": "ok",
-      "items": 1
+      "items": 3
     },
     {
       "source": "BBC World",
       "status": "ok",
-      "items": 9
+      "items": 10
     },
     {
       "source": "UN News",
       "status": "ok",
-      "items": 0
+      "items": 7
     }
   ],
   "items": [
+    {
+      "id": "watch-cb201eb7d68525b9",
+      "category": "intl",
+      "date": "2026-12-23",
+      "title": "WHO congratulates Kenya on ending Ebola, but upholds need for vigilance",
+      "title_bn": "কেन्याয় ইবোলা নির্মূলের জন্য WHO কেन्याকে অভিনন্দন জানাচ্ছে, কিন্তু সতর্ক থাকার প্রয়োজনীয়তার কথা জোর দিয়ে জানাচ্ছে",
+      "summary": "The World Health Organization (WHO) on Wednesday commended Kenya for being free of Ebola after completing 42 days without a confirmed case while underlining the need to remain alert.",
+      "source": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169060",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-537561c6333402d7",
+      "category": "bd",
+      "date": "2026-12-23",
+      "title": "Malware campaign uses fake official files to target Bangladesh: experts",
+      "title_bn": "ম্যালওয়্যার প্রচারাভিযান বাংলাদেশে লক্ষ্যবস্তু করতে ভুয়ো সরকারি ফাইল ব্যবহার করছে: বিশেষজ্ঞরা",
+      "summary": "BGD e-GOV CIRT rated the threat “high” and alerted government offices, defence organisations, diplomatic missions and others",
+      "source": "The Daily Star",
+      "url": "https://www.thedailystar.net/business/news/malware-campaign-uses-fake-official-files-target-bangladesh-experts-4367786",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-2d0d802d420e27bc",
+      "category": "bd",
+      "date": "2026-12-23",
+      "title": "PRAN begins Bangladesh's first commercial egg exports",
+      "title_bn": "প্রান বাংলাদেশ থেকে প্রথম বাণিজ্যিক ডিম রপ্তানি শুরু করেছে",
+      "summary": "First consignment of 3.10 lakh eggs headed for Bhutan",
+      "source": "The Daily Star",
+      "url": "https://www.thedailystar.net/business/news/pran-begins-bangladeshs-first-commercial-egg-exports-4367781",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-03a2625e7edaf580",
+      "category": "bd",
+      "date": "2026-12-23",
+      "title": "World Bank approves $378 million to support Bangladesh&#039;s health, digital sectors",
+      "title_bn": "বাংলাদেশের স্বাস্থ্য, ডিজিটাল খাতকে সহায়তা করতে ওয়ার্ল্ড ব্যাংক ৩৭৮ মিলিয়ন ডলার অনুমোদন করেছে",
+      "summary": "The projects are also expected to create employment opportunities, particularly for women and young people.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/bangladesh/world-bank-approves-378-million-support-bangladeshs-health-digital-sectors-1640986",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-397fef7fea7bb425",
+      "category": "bd",
+      "date": "2026-12-23",
+      "title": "Bangladesh Bank finds 13 cyberattack-hit banks&#039; servers non-functional",
+      "title_bn": "বাংলাদেশ ব্যাঙ্ক সাইবার-হামলায় আক্রান্ত ১৩টি ব্যাঙ্কের সার্ভার অকেজো অবস্থায় পেয়েছে",
+      "summary": "Bangladesh Bank spokesperson Arief Hossain Khan shared the findings while briefing journalists at the central bank&#039;s head office.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/bangladesh/bangladesh-bank-finds-13-cyberattack-hit-banks-servers-non-functional-1640976",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-71febabe41cb2c9e",
+      "category": "bd",
+      "date": "2026-12-23",
+      "title": "Bangladesh inflation snapshot: November 2026",
+      "title_bn": "বাংলাদেশের মুদ্রাস্ফীতির সংক্ষিপ্ত চিত্র: নভেম্বর 2026",
+      "summary": "Point-to-Point changes in Consumer Price Index",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/infograph/numbers/bangladesh-inflation-snapshot-november-2026-1640941",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
     {
       "id": "watch-fe136464814818f1",
       "category": "bd",
@@ -75,6 +153,71 @@
       "recordType": "publisher-headline"
     },
     {
+      "id": "watch-1b331c0d4d19e4ea",
+      "category": "bd",
+      "date": "2026-12-23",
+      "title": "সিস্টেমের ত্রুটিতে গ্রাহকের টাকা খোয়া গেলে ব্যাংককে ক্ষতিপূরণ দিতে হবে: বাংলাদেশ ব্যাংক",
+      "title_bn": "",
+      "summary": "",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/business/bank/eaumovvf52",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-33dac23a6ff4b9e9",
+      "category": "bd",
+      "date": "2026-12-23",
+      "title": "প্রাথমিক বৃত্তি পরীক্ষা ২০২৬। গণিতের ৩৫টি বহুনির্বাচনি প্রশ্ন, উত্তর দাও",
+      "title_bn": "",
+      "summary": "মডেল টেস্ট: বহুনির্বাচনি প্রশ্ন",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/education/study/lk93q17gs4",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-f416098f7f9c25c8",
+      "category": "bd",
+      "date": "2026-12-23",
+      "title": "রেডক্রসের সদর দপ্তর কিনতে চায় ট্রাম্প প্রশাসন, কী করবেন ভবনটি",
+      "title_bn": "",
+      "summary": "",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/video/international/1xdto22glb",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-86fd00a2c1c48145",
+      "category": "bd",
+      "date": "2026-12-23",
+      "title": "রেডক্রসের সদর দপ্তর কিনতে চায় ট্রাম্প প্রশাসন, কী করবেন ভবনটি",
+      "title_bn": "",
+      "summary": "",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/video/international/noykvzvj74",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-fa56de3e585b94b1",
+      "category": "bd",
+      "date": "2026-12-23",
+      "title": "২০২৭ সালের শিক্ষাপ্রতিষ্ঠানের ছুটির তালিকায় সংশোধনী",
+      "title_bn": "",
+      "summary": "২০২৭ সালের শিক্ষাপ্রতিষ্ঠানের ছুটির তালিকায় সংশোধনী",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/education/2027-saaler-shikssaaprtisstthaaner-chuttir-taalikaayy-snshodhnii",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
       "id": "watch-8362d8219b36d709",
       "category": "bd",
       "date": "2026-12-23",
@@ -83,6 +226,58 @@
       "summary": "",
       "source": "Prothom Alo",
       "url": "https://www.prothomalo.com/bangladesh/district/1robcctw9f",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-5a710761df9996aa",
+      "category": "bd",
+      "date": "2026-12-23",
+      "title": "শিক্ষাপ্রতিষ্ঠানের ছুটির তালিকা সংশোধন, এগিয়ে এলো ঈদের ছুটি",
+      "title_bn": "",
+      "summary": "ঈদুল আজহার দিন থেকে শিক্ষাপ্রতিষ্ঠানে ছুটি শুরু হওয়া নিয়ে শিক্ষক-শিক্ষার্থীদের মধ্যে ক্ষোভ ও সমালোচনার মুখে ২০২৭ শিক্ষাবর্ষের ছুটির তালিকায় সংশোধন এনেছে শিক্ষা মন্ত্রণালয়...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/education/news/1193171",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-dc18263174932ac0",
+      "category": "bd",
+      "date": "2026-12-23",
+      "title": "দেশে ফেরার গুঞ্জনের মধ্যেই শেখ হাসিনাকে নিয়ে ভারতের নতুন তথ্য",
+      "title_bn": "",
+      "summary": "বাংলাদেশের ক্ষমতাচ্যুত সাবেক প্রধানমন্ত্রী শেখ হাসিনা এখনো ভারতেই অবস্থান করছেন। তিনি বাংলাদেশে প্রবেশের জন্য সীমান্ত পার হওয়ার কোনো চেষ্টা করেননি। ভারতের সরকারি সূত্রের বরাত দিয়ে এ তথ্য জানিয়েছে দেশটির সংবাদমাধ্যম এনডিটিভি...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/international/news/1193164",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-559b9d2c22d1ae40",
+      "category": "bd",
+      "date": "2026-12-23",
+      "title": "সাইবার হামলার শিকার ১৪ প্রতিষ্ঠানের ১৩টির সার্ভার অচল: বাংলাদেশ ব্যাংক",
+      "title_bn": "",
+      "summary": "সাইবার হামলার শিকার ১৪ প্রতিষ্ঠানের ১৩টির সার্ভার অচল: বাংলাদেশ ব্যাংক",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/economy/news/1193145",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-697123298769c4e2",
+      "category": "bd",
+      "date": "2026-12-23",
+      "title": "জিয়াউর রহমানের স্মৃতিবিজড়িত উদ্বোধনী ফলক পরিদর্শন প্রধানমন্ত্রীর",
+      "title_bn": "",
+      "summary": "জিয়াউর রহমানের স্মৃতিবিজড়িত উদ্বোধনী ফলক পরিদর্শন প্রধানমন্ত্রীর",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/national/news/1193141",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
@@ -127,15 +322,80 @@
       "recordType": "publisher-headline"
     },
     {
+      "id": "watch-fe594be57f76d838",
+      "category": "intl",
+      "date": "2026-12-23",
+      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "title_bn": "ইরানে আরও সামরিক অভিযানের কোনও তাৎক্ষণিক পরিকল্পনা নেই, আইজেনকটের সাথে বৈঠকের পর ট্রাম্প জানালেন",
+      "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
       "id": "watch-86c8e4a9b3652d1e",
       "category": "intl",
       "date": "2026-12-23",
       "title": "Trump confirms deal to sell historic property near White House to his library foundation",
       "title_bn": "ট্রাম্প তার লাইব্রেরি ফাউন্ডেশনের কাছে হোয়াইট হাউসের কাছে ঐতিহাসিক সম্পত্তি বিক্রির চুক্তি নিশ্চিত করেছেন",
-      "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+      "summary": "Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law.",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
       "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-25ac2556c1a89057",
+      "category": "intl",
+      "date": "2026-12-23",
+      "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
+      "title_bn": "ভুচিচকে ক্ষমতাচ্যুত করার দুই মাস পর সার্বিয়ার ছাত্র আন্দোলন অবশেষে প্রধানমন্ত্রীর জন্য পছন্দ নির্ধারণে সম্মত হয়",
+      "summary": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-efd7df4e14be5ff1",
+      "category": "bd",
+      "date": "2026-12-23",
+      "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
+      "title_bn": "হাসিনা ফেরার ইঙ্গিত দিলে ভারত-বাংলাদেশের মধ্যে উত্তেজনা চরমে ওঠে",
+      "summary": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-a08059bfd0bc3317",
+      "category": "bd",
+      "date": "2026-12-23",
+      "title": "শেখ হাসিনার ফেরার ঘোষণায় আশা দেখছেন লীগের নেতাকর্মীরা, বাস্তবতা আসলে কী?",
+      "title_bn": "",
+      "summary": "চব্বিশের গণঅভ্যুত্থানে বাংলাদেশের ক্ষমতাচ্যুত প্রধানমন্ত্রী শেখ হাসিনা বাংলাদেশে ফেরার নতুন একটি তারিখ ঘোষণার পর দলটির নেতাকর্মীদের মধ্যে এক ধরনের আশা লক্ষ্য করা গেছে। কিন্তু শেখ হাসিনা কোন পথ কিংবা কী উপায়ে ফিরবেন সেটি নেতাকর্মীদের কাছে এখনো স্পষ্ট নয়।",
+      "source": "BBC News বাংলা",
+      "url": "https://www.bbc.com/bengali/articles/cmwyyex0zr24o?at_medium=RSS&at_campaign=rss",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-024209124182987f",
+      "category": "bd",
+      "date": "2026-12-23",
+      "title": "পত্রিকা: 'হাসিনার ফেরার পরিকল্পনা ঘিরে সীমান্তে কঠোর সতর্কতা'",
+      "title_bn": "",
+      "summary": "২০২৭ সালের জানুয়ারি মাসে ভারত সফরে যেতে পারেন প্রধানমন্ত্রী তারেক রহমান। ক্ষমতাচ্যুত প্রধানমন্ত্রী শেখ হাসিনার দেশে ফেরা নিয়ে দেশের রাজনীতিতে উত্তাপ। দেশের ১৪টি ব্যাংক ও আর্থিক প্রতিষ্ঠানে সাইবার হামলার ঘটনা ঘটেছে। ঢাকা থেকে প্রকাশিত বুধবারের সংবাদপত্রে এসব খবর গুরুত্ব পেয়েছে।",
+      "source": "BBC News বাংলা",
+      "url": "https://www.bbc.com/bengali/articles/cwvggl1pvx77o?at_medium=RSS&at_campaign=rss",
+      "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
     },
@@ -149,6 +409,32 @@
       "source": "BBC News বাংলা",
       "url": "https://www.bbc.com/bengali/articles/c3kggv524egno?at_medium=RSS&at_campaign=rss",
       "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-035eab082e58340c",
+      "category": "intl",
+      "date": "2026-12-22",
+      "title": "Catherine Pollard: A career behind the scenes at the United Nations",
+      "title_bn": "ক্যাথরিন পোলার্ড: জাতিসংঘের পর্দার অন্তরালে একটি কর্মজীবন",
+      "summary": "Catherine Pollard, a veteran UN official with decades of experience in the Organization, has been recommended by the UN Security Council to serve as caretaker Secretary-General, a position that would make her the first woman to lead the United Nations if appointed by the General Assembly.",
+      "source": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169057",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-aa1da4cbcaddf8b8",
+      "category": "intl",
+      "date": "2026-12-22",
+      "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
+      "title_bn": "গাজা, পশ্চিম তীরে পরিস্থিতি খারাপ হওয়ার কারণে $4.6 বিলিয়ন সহায়তা প্রয়োজন: জাতিসংঘ",
+      "summary": "Conditions are worsening and needs climbing sharply in war-ravaged Gaza and the West Bank, Ramiz Alakbarov, acting UN Special Coordinator for the Middle East Peace Process, warned on Tuesday in Geneva at the launch a 2027 humanitarian needs and response plan.",
+      "source": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169046",
+      "language": "en",
       "verified": false,
       "recordType": "publisher-headline"
     },
@@ -283,6 +569,19 @@
       "recordType": "publisher-headline"
     },
     {
+      "id": "watch-58063a5a4540213c",
+      "category": "intl",
+      "date": "2026-12-22",
+      "title": "Inside Trump's $25m deal to buy American Red Cross building",
+      "title_bn": "আমেরিকান রেড ক্রস বিল্ডিং কেনার জন্য ট্রাম্পের $25 মিলিয়ন ডলারের চুক্তির ভেতরের খবর",
+      "summary": "The Trump administration has agreed to sell the historic American Red Cross headquarters in Washington to the Trump presidential library foundation. BBC's Daniel Bush explains what this means and the pushback Trump is receiving.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo?at_medium=RSS&at_campaign=rss",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
       "id": "watch-c012248e1c96d7b2",
       "category": "intl",
       "date": "2026-12-22",
@@ -335,6 +634,19 @@
       "recordType": "publisher-headline"
     },
     {
+      "id": "watch-e0c8521d03ec8e21",
+      "category": "intl",
+      "date": "2026-12-22",
+      "title": "Inside the fight to stop Ebola spreading in DR Congo",
+      "title_bn": "ডিআর কঙ্গোতে ইবোলা ছড়িয়ে পড়া বন্ধ করার লড়াইয়ের ভিতরে",
+      "summary": "Dr Geraldine O'Hara, who specialises in infectious diseases has been helping tackle the outbreak of the virus.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/videos/cqm22nj0zl2no?at_medium=RSS&at_campaign=rss",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
       "id": "watch-28af88f3c6dd26b8",
       "category": "intl",
       "date": "2026-12-22",
@@ -356,19 +668,6 @@
       "summary": "Inbaraj punched a passenger in the right eye and on his head after he refused to put his seat upright.",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo?at_medium=RSS&at_campaign=rss",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-e0c8521d03ec8e21",
-      "category": "intl",
-      "date": "2026-12-22",
-      "title": "Inside the fight to stop Ebola spreading in DR Congo",
-      "title_bn": "ডিআর কঙ্গোতে ইবোলা ছড়িয়ে পড়া বন্ধ করার লড়াইয়ের ভিতরে",
-      "summary": "Dr Geraldine O'Hara, who specialises in infectious diseases has been helping tackle the outbreak of the virus.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/videos/cqm22nj0zl2no?at_medium=RSS&at_campaign=rss",
       "language": "en",
       "verified": false,
       "recordType": "publisher-headline"
@@ -539,305 +838,6 @@
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/bangladesh/bangladeshs-export-growth-stalls-1-three-top-10-markets-record-declines-1638771",
       "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-61c59f47d3e1517c",
-      "category": "intl",
-      "date": "2026-12-21",
-      "title": "Malaysia&#039;s Barisan Nasional coalition withdraws support for PM, ministers to resign",
-      "title_bn": "মালয়েশিয়ার বারিসান ন্যাশনাল জোট প্রধানমন্ত্রীর প্রতি সমর্থন প্রত্যাহার করে নিয়েছে, মন্ত্রীরা পদত্যাগ করবেন",
-      "summary": "The withdrawal of the bloc would leave Anwar with a slim parliamentary majority.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/worldbiz/asia/malaysias-barisan-nasional-coalition-withdraws-support-pm-ministers-resign-1638816",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-9297db006e9e9aed",
-      "category": "intl",
-      "date": "2026-12-21",
-      "title": "Govt panels to assess World Bank&#039;s $10b programme with $3b for banking reform",
-      "title_bn": "ব্যাঙ্কিং সংস্কারের জন্য $3 বিলিয়ন সহ ওয়ার্ল্ড ব্যাঙ্কের $10 বিলিয়ন কর্মসূচির মূল্যায়ন করবে সরকারি প্যানেলগুলি",
-      "summary": "The proposed financing programme comprises four windows with a potential financing of $10 billion in total.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/economy/banking/govt-panels-assess-world-banks-10b-programme-3b-banking-reform-1638746",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-b494c5e41dadadf6",
-      "category": "bd",
-      "date": "2026-12-21",
-      "title": "132 BGB platoons deployed across 11 districts to maintain law and order",
-      "title_bn": "আইন-শৃঙ্খলা বজায় রাখার জন্য 11টি জেলায় 132টি BGB প্লাটুনের মোতায়েন",
-      "summary": "The BGB headquarters&#039; monitoring cell is maintaining technology-based surveillance to closely monitor the field situation and ensure coordination.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/bangladesh/132-bgb-platoons-deployed-across-11-districts-maintain-law-and-order-1638801",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-e3ccc98caa7e3929",
-      "category": "bd",
-      "date": "2026-12-21",
-      "title": "BGB deploys 135 platoons in 11 districts",
-      "title_bn": "বিজিবি ১১টি জেলায় ১৩৫টি প্লাটুনের বাহিনী মোতায়েন করেছে",
-      "summary": "The BGB headquarters&#039; monitoring cell is maintaining technology-based surveillance to closely monitor the field situation and ensure coordination.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/bangladesh/bgb-deploys-135-platoons-11-districts-1638801",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-869fb6c87fdc4a45",
-      "category": "bd",
-      "date": "2026-12-21",
-      "title": "ডিজিটাল লেনদেনে বড় ধাক্কা",
-      "title_bn": "",
-      "summary": "সোনালী ও কৃষি ব্যাংক থেকেও অর্থ চুরির ঘটনা ঘটেছে। বাংলাদেশ ব্যাংকে দফায় দফায় বৈঠক।",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/business/economics/pkhwz0ol5b",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-a48bb45148936631",
-      "category": "bd",
-      "date": "2026-12-21",
-      "title": "ছাত্রদলের প্রতিষ্ঠাবার্ষিকী উপলক্ষে কনটেন্ট আহ্বান, সেরা ১০ জন পাবেন প্রধানমন্ত্রীর উপহার",
-      "title_bn": "",
-      "summary": "সংগঠনটির পক্ষ থেকে জানানো হয়েছে, নির্বাচিত সেরা ১০ জন ২০২৭ সালের ১ জানুয়ারি প্রতিষ্ঠাবার্ষিকীর অনুষ্ঠানে ছাত্রদলের সাংগঠনিক অভিভাবক ও প্রধানমন্ত্রী তারেক রহমানের হাত থেকে বিশেষ উপহার পাবেন।",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/politics/mlocewlfy2",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-c3d3839833ef2a4a",
-      "category": "bd",
-      "date": "2026-12-21",
-      "title": "জলবায়ুজনিত বাস্তুচ্যুতি মোকাবিলায় সমন্বিত ও দুর্নীতিমুক্ত উদ্যোগের সুপারিশ",
-      "title_bn": "",
-      "summary": "সভাপতির বক্তব্যে গিয়াস উদ্দিন কাদের চৌধুরী দুর্যোগপ্রবণ এলাকায় দুর্যোগের ঝুঁকি চিহ্নিত করা এবং কার্যক্রমের অগ্রগতি বাড়াতে আন্তমন্ত্রণালয় সমন্বয়ের ওপর গুরুত্বারোপ করেন।",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/bangladesh/environment/ox49pxbe9k",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-d994f10980584ebb",
-      "category": "bd",
-      "date": "2026-12-21",
-      "title": "দেশের গান, নৃত্য আর স্মৃতিচারণায় প্রবাসে বিজয় উদ্‌যাপন",
-      "title_bn": "",
-      "summary": "অনুষ্ঠানে বিজয় দিবস উপলক্ষে বাংলাদেশের রাষ্ট্রপতি ও প্রধানমন্ত্রীর দেওয়া বাণী পাঠ ও মুক্তিযুদ্ধের ওপর নির্মিত একটি প্রামাণ্যচিত্র প্রদর্শন করা হয়।",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/bangladesh/9e7dwbpigu",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-594fb886ea872c33",
-      "category": "bd",
-      "date": "2026-12-21",
-      "title": "জলবায়ু সংকট মোকাবিলায় তরুণ নেতৃত্ব: শ্বেতপত্র ছাপিয়ে সরেজমিনে",
-      "title_bn": "",
-      "summary": "সম্প্রতি তরুণ নেতৃত্বাধীন স্বেচ্ছাসেবী সংগঠন গিভ বাংলাদেশ ফাউন্ডেশন তাদের ‘মিশন ওয়ান মিলিয়ন ট্রিস’ উদ্যোগের মাধ্যমে উপকূলীয় অঞ্চলে জলবায়ু অভিযোজন ও প্রশমনে ম্যানগ্রোভ বনায়ন কার্যক্রম পরিচালনা করছে।",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/opinion/column/lfelmk22tr",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-341e5a0b0613c3b3",
-      "category": "bd",
-      "date": "2026-12-21",
-      "title": "সময়ের সীমানা পেরিয়ে: মোহাম্মদ আসাফ্উদ্দৌলাহ",
-      "title_bn": "",
-      "summary": "",
-      "source": "Prothom Alo",
-      "url": "https://nagorik.prothomalo.com/ib6i160sgo",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-04d6345de96e5e2b",
-      "category": "bd",
-      "date": "2026-12-21",
-      "title": "বিজেপি জোটে নাম লেখাচ্ছেন শামি, প্রার্থী হতে পারেন বিধানসভা নির্বাচনে",
-      "title_bn": "",
-      "summary": "",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/sports/cricket/4r4cj5c3m2",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-45c7a488327345db",
-      "category": "bd",
-      "date": "2026-12-21",
-      "title": "মুক্তিযুদ্ধ বিজয় বইমেলায় রোবটের সঙ্গে খেলায় মেতেছিল শিশুরা",
-      "title_bn": "",
-      "summary": "মেলায় স্পাইডার রোবট, মিতু বট, সকার বট, ইলেকট্রোফ্রিকস রোবট ও মিনি ডেস্ক বাডিসহ কয়েকটি রোবট প্রদর্শন করা হয়।",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/technology/iizkyr25v1",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-a8639e5dc6da6ae2",
-      "category": "bd",
-      "date": "2026-12-21",
-      "title": "চ্যাটজিপিটির সঙ্গে কথোপকথনের তথ্য কতটা নিরাপদ",
-      "title_bn": "",
-      "summary": "পুলিশ সূত্র জানিয়েছে, ইন্টারপোলের মাধ্যমে সম্ভাব্য হামলার বিষয়ে বাংলাদেশকে সতর্ক করেছিল প্রতিষ্ঠানটি।",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/bangladesh/0kid9h7r1m",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-52324ba0023d70d6",
-      "category": "bd",
-      "date": "2026-12-21",
-      "title": "ইউপি নির্বাচন নিরপেক্ষ করতে ইসির একাধিক নির্দেশনা, পরিপত্র জারি",
-      "title_bn": "",
-      "summary": "আসন্ন ইউনিয়ন পরিষদ (ইউপি) নির্বাচন অবাধ, সুষ্ঠু, নিরপেক্ষ ও গ্রহণযোগ্যভাবে অনুষ্ঠানের লক্ষ্যে নির্দেশনা দিয়েছে নির্বাচন কমিশন (ইসি)...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/national/news/1192586",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-beae44a243f5deb3",
-      "category": "bd",
-      "date": "2026-12-21",
-      "title": "বগুড়ার শিবগঞ্জ ও মোকামতলার ৫ ইউনিয়নে বিএনপির প্রার্থী ঘোষণা",
-      "title_bn": "",
-      "summary": "বগুড়া-২ (শিবগঞ্জ ও মোকামতলা) আসনের পাঁচটি ইউনিয়ন পরিষদ (ইউপি) নির্বাচনে চেয়ারম্যান পদে দল সমর্থিত একক প্রার্থীর নাম ঘোষণা করেছে বিএনপি...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/country/news/1192582",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-403182128acdcb93",
-      "category": "bd",
-      "date": "2026-12-21",
-      "title": "সাইবার হামলা মোকাবিলায় ব্যাংক ও আর্থিক প্রতিষ্ঠানকে ৮ দফা নির্দেশনা",
-      "title_bn": "",
-      "summary": "সাইবার হামলা মোকাবিলায় ব্যাংক ও আর্থিক প্রতিষ্ঠানকে ৮ দফা নির্দেশনা",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/economy/news/1192576",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-702a84f90279c7f2",
-      "category": "bd",
-      "date": "2026-12-21",
-      "title": "ঈদের দিন থেকে ছুটি! শিক্ষাপ্রতিষ্ঠানের ছুটির তালিকা নিয়ে ক্ষোভ",
-      "title_bn": "",
-      "summary": "ঈদের দিন থেকে ছুটি! শিক্ষাপ্রতিষ্ঠানের ছুটির তালিকা নিয়ে ক্ষোভ",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/education/news/1192571",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-46d6bf00f4956cb6",
-      "category": "bd",
-      "date": "2026-12-21",
-      "title": "মধ্যমেয়াদি বাজেট কাঠামো হালনাগাদে সময় ২১ জানুয়ারি পর্যন্ত",
-      "title_bn": "",
-      "summary": "মধ্যমেয়াদি বাজেট কাঠামো হালনাগাদে সময় ২১ জানুয়ারি পর্যন্ত",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/economy/news/1192569",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-2fe58e012d9e896c",
-      "category": "bd",
-      "date": "2026-12-21",
-      "title": "এআই দিয়ে দ্রুত হচ্ছে সাইবার হামলা, ঠেকাতে হিমশিম খাচ্ছে প্রতিষ্ঠানগুলো",
-      "title_bn": "",
-      "summary": "এআই দিয়ে দ্রুত হচ্ছে সাইবার হামলা, ঠেকাতে হিমশিম খাচ্ছে প্রতিষ্ঠানগুলো",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/international/news/1192567",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-e75e4499df8858bf",
-      "category": "bd",
-      "date": "2026-12-21",
-      "title": "মিরপুরে নিয়ন্ত্রণ হারিয়ে শাড়ির দোকানে প্রাইভেটকার, তরুণী নিহত",
-      "title_bn": "",
-      "summary": "রাজধানীর মিরপুরের পল্লবী এলাকায় নিয়ন্ত্রণ হারিয়ে শাড়ির দোকানে ঢুকে পড়েছে একটি প্রাইভেটকার। এতে এক পথচরী তরুণী নিহত এবং দুজন আহত...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/national/news/1192560",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-4ac8d58be173d56c",
-      "category": "bd",
-      "date": "2026-12-21",
-      "title": "প্রথমবার বিদেশে যাচ্ছে বাদামি ডিম, খুলছে রপ্তানির নতুন দুয়ার",
-      "title_bn": "",
-      "summary": "দেশের গণ্ডি পেরিয়ে প্রথমবারের মতো বিদেশের বাজারে যাচ্ছে বাংলাদেশের বাদামি খোসার মুরগির ডিম (ব্রাউন এগ)। প্রাথমিকভাবে ৩ লাখ ১৫ হাজার ডিমের একটি চালান যাচ্ছে ভুটানে...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/economy/news/1192558",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-58f185fb9c4edd8e",
-      "category": "bd",
-      "date": "2026-12-21",
-      "title": "দক্ষ কর্মী পাঠাতে আই এম জাপানের সঙ্গে সরকারের সমঝোতা",
-      "title_bn": "",
-      "summary": "জাপানে দক্ষ বাংলাদেশি কর্মী পাঠাতে আই এম জাপানের সঙ্গে সরকারের সমঝোতা স্মারক ও বিএমইটির চারটি চুক্তি সই হয়েছে। এতে জাপানে বাড়বে কর্মসংস্থানের...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/national/news/1192554",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-3d77b2200b76b469",
-      "category": "bd",
-      "date": "2026-12-21",
-      "title": "অসম্পূর্ণ কেওয়াইসি থাকা সব ব্যাংক হিসাবে লেনদেন বন্ধের নির্দেশ",
-      "title_bn": "",
-      "summary": "অসম্পূর্ণ ও অযাচাইকৃত কেওয়াইসি থাকা সব ব্যাংক হিসাবের লেনদেন অবিলম্বে বন্ধের নির্দেশ দিয়েছে বাংলাদেশ ব্যাংক। সাইবার নিরাপত্তা জোরদারে এ কঠোর পদক্ষেপ নেওয়া হয়েছে।",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/economy/news/1192548",
-      "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
     }
