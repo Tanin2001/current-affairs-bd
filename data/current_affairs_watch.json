@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-24T01:05:16+06:00",
+  "checkedAt": "2026-12-24T06:28:30+06:00",
   "status": "warning",
   "feedSuccess": 8,
   "feedTotal": 10,
-  "newItems": 18,
-  "translatedTitles": 9,
+  "newItems": 12,
+  "translatedTitles": 7,
   "feeds": [
     {
       "source": "Dhaka Post",
@@ -16,7 +16,7 @@
     {
       "source": "Prothom Alo",
       "status": "ok",
-      "items": 4
+      "items": 2
     },
     {
       "source": "bdnews24",
@@ -26,12 +26,12 @@
     {
       "source": "The Business Standard",
       "status": "ok",
-      "items": 5
+      "items": 4
     },
     {
       "source": "The Daily Star",
       "status": "ok",
-      "items": 3
+      "items": 1
     },
     {
       "source": "Dhaka Tribune",
@@ -57,10 +57,23 @@
     {
       "source": "UN News",
       "status": "ok",
-      "items": 6
+      "items": 7
     }
   ],
   "items": [
+    {
+      "id": "watch-8896d5482f4e7d62",
+      "category": "intl",
+      "date": "2026-12-23",
+      "title": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General",
+      "title_bn": "জাতিসংঘের সাধারণ পরিষদ ক্যাথরিন পোলার্ডকে অস্থায়ী মহাসচিব হিসেবে নিযুক্ত করেছে",
+      "summary": "Catherine Pollard has become the first woman to lead the United Nations, following her appointment by the General Assembly as Caretaker Secretary-General for a two-month period beginning on 1 January 2027.",
+      "source": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169065",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
     {
       "id": "watch-cb201eb7d68525b9",
       "category": "intl",
@@ -75,14 +88,14 @@
       "recordType": "publisher-headline"
     },
     {
-      "id": "watch-fd56d65908a49e34",
+      "id": "watch-852966df98b21430",
       "category": "bd",
       "date": "2026-12-23",
-      "title": "Govt committed to trials for genocide, crimes against humanity: Law minister",
-      "title_bn": "গণহত্যা, মানবতাবিরোধী অপরাধের বিচারে সরকার অঙ্গীকারবদ্ধ: আইনমন্ত্রী",
-      "summary": "Asaduzzaman says all those who facilitated fascism must face justice through proper investigations and legal procedures",
+      "title": "Constitution’s core principles up for revision",
+      "title_bn": "সংবিধানের মূল নীতিগুলি সংশোধনের জন্য প্রস্তুত",
+      "summary": "The special parliamentary committee on constitutional amendments has proposed changes to the preamble and fundamental principles of the constitution in its draft recommendations, including the restoration of “absolute trust and faith in Almighty Allah”.",
       "source": "The Daily Star",
-      "url": "https://www.thedailystar.net/news/news/govt-committed-trials-genocide-crimes-against-humanity-law-minister-4368036",
+      "url": "https://www.thedailystar.net/news/bangladesh/news/constitutions-core-principles-revision-4368141",
       "language": "en",
       "verified": false,
       "recordType": "publisher-headline"
@@ -96,19 +109,6 @@
       "summary": "Export-oriented factories can borrow up to two months' salaries",
       "source": "The Daily Star",
       "url": "https://www.thedailystar.net/business/news/bangladesh-bank-offers-special-loans-rmg-wage-payments-4368006",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-3881aa95bfea1fb9",
-      "category": "bd",
-      "date": "2026-12-23",
-      "title": "Farmers exempt from source tax on direct paddy sales: NBR",
-      "title_bn": "কৃষকরা সরাসরি ধান বিক্রির উপর উৎস কর থেকে অব্যাহতি: এনবিআর",
-      "summary": "Farmers who sell paddy directly to the government under its domestic procurement programme will not have tax deducted at source from their payments",
-      "source": "The Daily Star",
-      "url": "https://www.thedailystar.net/business/news/farmers-exempt-source-tax-direct-paddy-sales-nbr-4367996",
       "language": "en",
       "verified": false,
       "recordType": "publisher-headline"
@@ -135,6 +135,19 @@
       "summary": "First consignment of 3.10 lakh eggs headed for Bhutan",
       "source": "The Daily Star",
       "url": "https://www.thedailystar.net/business/news/pran-begins-bangladeshs-first-commercial-egg-exports-4367781",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-05761a5c9e8c264b",
+      "category": "bd",
+      "date": "2026-12-23",
+      "title": "As Dhaka runs short of playgrounds, Aftabnagar’s turf industry boom",
+      "title_bn": "ঢাকার খেলার মাঠের সংখ্যা কম হওয়ায় আফতাবনগরের টার্ফ শিল্পের দ্রুত বিকাশ ঘটছে",
+      "summary": "Over the last couple of years, around 15 turfs have sprung up across the Aftabnagar area, offering residents recreational spaces. But with access dependent on paid bookings and the land earmarked for future development, this alternative to playgrounds remains exclusive and temporary",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/features/panorama/dhaka-runs-short-playgrounds-aftabnagars-turf-industry-boom-1641626",
       "language": "en",
       "verified": false,
       "recordType": "publisher-headline"
@@ -253,6 +266,32 @@
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/economy/banking/open-market-dollar-crosses-tk131-bb-curb-squeezes-cash-supply-1640591",
       "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-6c39075d06c9ddfd",
+      "category": "bd",
+      "date": "2026-12-23",
+      "title": "জাপানের শিল্পনগরী নাগোইয়া যেভাবে হয়ে উঠছে স্টার্টআপের কেন্দ্র, সুযোগ বাংলাদেশেরও",
+      "title_bn": "",
+      "summary": "টয়োটা, মিতসুবিশির মতো বড় শিল্পপ্রতিষ্ঠানের সঙ্গে নতুন উদ্যোক্তাদের কাজের সুযোগ করে দিচ্ছে জাপানের নাগোইয়া। বিশ্ববিদ্যালয়ের গবেষণাকে ব্যবসায়ে রূপ দিতেও মিলছে নানা সহায়তা। এসব সুযোগ কাজে লাগাতে পারেন বাংলাদেশের উদ্যোক্তারাও",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/world/vj1smbeyj0",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-c9e029021c8fa6ab",
+      "category": "bd",
+      "date": "2026-12-23",
+      "title": "সাইবার হামলায় ক্ষতির হিসাব চেয়ে বাংলাদেশ ব্যাংকের চিঠি",
+      "title_bn": "",
+      "summary": "ব্যাংকগুলোর আর্থিক ক্ষতি হয়েছে কি না, হয়ে থাকলে পরিমাণ কত, কেন হামলা ঠেকানো যায়নি এবং ভবিষ্যতে হামলা প্রতিরোধে করণীয় নির্ধারণ করতে হবে।",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/business/jx4rgau75o",
+      "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
     },
@@ -382,6 +421,45 @@
       "summary": "",
       "source": "Prothom Alo",
       "url": "https://www.prothomalo.com/bangladesh/district/1robcctw9f",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-206133eb46497766",
+      "category": "intl",
+      "date": "2026-12-23",
+      "title": "কায়রো বিমানবন্দরে যাত্রীসেবা ফি বাড়ছে, ১ জানুয়ারি থেকে ৩০ ডলার",
+      "title_bn": "",
+      "summary": "মিশরের রাজধানী কায়রোর আন্তর্জাতিক বিমানবন্দর দিয়ে দেশত্যাগকারী যাত্রীদের যাত্রীসেবা ফি বাড়ানোর সিদ্ধান্ত নিয়েছে দেশটির বেসামরিক বিমান চলাচল মন্ত্রণালয়...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/probash/news/1193306",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-b5c6a193ca635ff6",
+      "category": "bd",
+      "date": "2026-12-23",
+      "title": "বাংলাদেশের শীতার্তদের জন্য ডেনমার্ক প্রবাসীদের ব্যাডমিন্টন টুর্নামেন্ট",
+      "title_bn": "",
+      "summary": "বাংলাদেশের শীতার্ত মানুষের পাশে দাঁড়াতে ডেনমার্কের রাজধানী কোপেনহেগেনে প্রবাসী বাংলাদেশিদের অংশগ্রহণে আয়োজন করা হয়েছে ‘চ্যারিটি ব্যাডমিন্টন টুর্নামেন্ট অ্যান্ড উইন্টার অ্যাপিল...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/probash/news/1193304",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-77ced8cf85b07600",
+      "category": "bd",
+      "date": "2026-12-23",
+      "title": "শেখ হাসিনা শনিবার স্থলসীমান্ত দিয়ে দেশে ফিরবেন",
+      "title_bn": "",
+      "summary": "বাংলাদেশের সাবেক প্রধানমন্ত্রী শেখ হাসিনা আগামী শনিবার (২৬ ডিসেম্বর) ভারতের স্থলসীমান্ত দিয়ে বাংলাদেশে ফিরবেন বলে দাবি করেছেন তার ঘনিষ্ঠ রাজনৈতিক সহযোগী আবু ওবায়দা আরিন...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/international/news/1193297",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
@@ -543,14 +621,14 @@
       "recordType": "publisher-headline"
     },
     {
-      "id": "watch-447b35fdf77f894b",
+      "id": "watch-fe594be57f76d838",
       "category": "intl",
       "date": "2026-12-23",
-      "title": "Deadly Russian strike on Kyiv damages residential buildings and a school",
-      "title_bn": "কিয়েভে মারাত্মক রাশিয়ান হামলা আবাসিক ভবন এবং একটি স্কুলকে ক্ষতিগ্রস্ত করেছে",
-      "summary": "The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten.",
+      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "title_bn": "ইরানে আরও সামরিক অভিযানের কোনও তাৎক্ষণিক পরিকল্পনা নেই, আইজেনকটের সঙ্গে বৈঠকের পর ট্রাম্প জানালেন",
+      "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
       "language": "en",
       "verified": false,
       "recordType": "publisher-headline"
@@ -590,6 +668,19 @@
       "summary": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-447b35fdf77f894b",
+      "category": "intl",
+      "date": "2026-12-23",
+      "title": "Deadly Russian strike on Kyiv damages residential buildings and a school",
+      "title_bn": "কিয়েভে মারাত্মক রাশিয়ান হামলা আবাসিক ভবন এবং একটি স্কুলকে ক্ষতিগ্রস্ত করেছে",
+      "summary": "The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
       "language": "en",
       "verified": false,
       "recordType": "publisher-headline"
@@ -639,7 +730,7 @@
       "date": "2026-12-22",
       "title": "Catherine Pollard: A career behind the scenes at the United Nations",
       "title_bn": "ক্যাথরিন পোলার্ড: জাতিসংঘের পর্দার অন্তরালে একটি কর্মজীবন",
-      "summary": "Catherine Pollard, a veteran UN official with decades of experience in the Organization, has been recommended by the UN Security Council to serve as caretaker Secretary-General, a position that would make her the first woman to lead the United Nations if appointed by the General Assembly.",
+      "summary": "Catherine Pollard, a veteran official with nearly four decades of experience inside the United Nations, has made history by becoming the first woman to lead the Organization.",
       "source": "UN News",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169057",
       "language": "en",
@@ -747,97 +838,6 @@
       "source": "Jago News 24",
       "url": "https://www.jagonews24.com/international/news/1192965",
       "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-9007a198013da0f1",
-      "category": "intl",
-      "date": "2026-12-22",
-      "title": "গাজায় ইসরায়েলি হামলায় প্রাণহানি ৭৫ হাজার ছুঁইছুঁই, তাঁবুতে ১৪ লাখ",
-      "title_bn": "",
-      "summary": "গাজার ফিলিস্তিনিরা ‘বিপর্যয়কর পরিস্থিতির মধ্যে বেঁচে থাকার সংগ্রাম করছে’ বলে সতর্ক করেছে জাতিসংঘ। এমন দুর্ভোগ লাঘবে...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/international/news/1192969",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-dfc3805ddc10a74f",
-      "category": "bd",
-      "date": "2026-12-22",
-      "title": "নিষিদ্ধ হাইড্রোজ বিক্রির দায়ে প্রতিষ্ঠানকে ৫০ হাজার টাকা জরিমানা",
-      "title_bn": "",
-      "summary": "নিষিদ্ধ হাইড্রোজ বিক্রির দায়ে প্রতিষ্ঠানকে ৫০ হাজার টাকা জরিমানা",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/country/news/1192957",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-37db04df62c4af1c",
-      "category": "bd",
-      "date": "2026-12-22",
-      "title": "সরকারি প্রতিষ্ঠানে চাকরির সুযোগ, আবেদন ফি ১১২ টাকা",
-      "title_bn": "",
-      "summary": "সরকারি প্রতিষ্ঠানে চাকরির সুযোগ, আবেদন ফি ১১২ টাকা",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/jago-jobs/news/1192954",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-58063a5a4540213c",
-      "category": "intl",
-      "date": "2026-12-22",
-      "title": "Inside Trump's $25m deal to buy American Red Cross building",
-      "title_bn": "আমেরিকান রেড ক্রস বিল্ডিং কেনার জন্য ট্রাম্পের $25 মিলিয়ন ডলারের চুক্তির ভেতরের খবর",
-      "summary": "The Trump administration has agreed to sell the historic American Red Cross headquarters in Washington to the Trump presidential library foundation. BBC's Daniel Bush explains what this means and the pushback Trump is receiving.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo?at_medium=RSS&at_campaign=rss",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-c012248e1c96d7b2",
-      "category": "intl",
-      "date": "2026-12-22",
-      "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
-      "title_bn": "নতুন ইসরায়েলি প্রধানমন্ত্রী আইসেনকোট প্রথমবারের মতো ট্রাম্পের সাথে সাক্ষাত করেছেন, ইরানের সাথে শীর্ষ এজেন্ডা রয়েছে",
-      "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-0a1cca981b13e090",
-      "category": "intl",
-      "date": "2026-12-22",
-      "title": "What we know about Ukraine's new ballistic missile",
-      "title_bn": "ইউক্রেনের নতুন ব্যালিস্টিক মিসাইল সম্পর্কে আমরা যা জানি",
-      "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-e0c8521d03ec8e21",
-      "category": "intl",
-      "date": "2026-12-22",
-      "title": "Inside the fight to stop Ebola spreading in DR Congo",
-      "title_bn": "ডিআর কঙ্গোতে ইবোলা ছড়িয়ে পড়া বন্ধ করার লড়াইয়ের ভিতরে",
-      "summary": "Dr Geraldine O'Hara, who specialises in infectious diseases has been helping tackle the outbreak of the virus.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/videos/cqm22nj0zl2no?at_medium=RSS&at_campaign=rss",
-      "language": "en",
       "verified": false,
       "recordType": "publisher-headline"
     }
