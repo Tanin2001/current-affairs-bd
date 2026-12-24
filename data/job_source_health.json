@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-24T02:25:55Z",
+  "checkedAt": "2026-12-24T08:58:26Z",
   "purpose": "availability-only; not proof of a current vacancy",
   "sources": [
     {
@@ -44,7 +44,7 @@
       "httpStatus": 200,
       "finalUrl": "https://bpsc.gov.bd",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 93231,
+      "bytesRead": 93243,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -99,7 +99,7 @@
       "httpStatus": 200,
       "finalUrl": "https://bjsc.gov.bd",
       "contentType": "text/html",
-      "bytesRead": 45087,
+      "bytesRead": 44536,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -130,7 +130,7 @@
       "httpStatus": 200,
       "finalUrl": "https://hris.pwd.gov.bd/",
       "contentType": "text/html; charset=UTF-8",
-      "bytesRead": 78,
+      "bytesRead": 41658,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -184,14 +184,14 @@
       "status": "ok",
       "httpStatus": 200,
       "finalUrl": "https://job.bsc.gov.bd/",
-      "contentType": "text/html; charset=UTF-8",
-      "bytesRead": 91845,
+      "contentType": "text/html",
+      "bytesRead": 12179,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
         "rssOrAtom": false,
         "deadlineTerms": false,
-        "jobTerms": true
+        "jobTerms": false
       }
     },
     {
@@ -216,7 +216,7 @@
       "httpStatus": 200,
       "finalUrl": "https://mopa.gov.bd/",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 188880,
+      "bytesRead": 188893,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -233,7 +233,7 @@
       "httpStatus": 200,
       "finalUrl": "https://railway.gov.bd/",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 149362,
+      "bytesRead": 149097,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -257,7 +257,7 @@
       "httpStatus": 200,
       "finalUrl": "https://bangladesh.gov.bd/",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 133134,
+      "bytesRead": 134817,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -378,8 +378,8 @@
       "status": "ok",
       "httpStatus": 200,
       "finalUrl": "https://jobbangla.bd/robots.txt",
-      "contentType": "text/plain",
-      "bytesRead": 3234,
+      "contentType": "text/html",
+      "bytesRead": 12180,
       "robotsPolicy": {
         "collectorAllowed": true,
         "checkedUrl": "https://jobbangla.bd/en/jobs",
@@ -441,8 +441,8 @@
       "status": "ok",
       "httpStatus": 200,
       "finalUrl": "https://circularbd.net/robots.txt",
-      "contentType": "text/plain",
-      "bytesRead": 100,
+      "contentType": "text/html",
+      "bytesRead": 12026,
       "robotsPolicy": {
         "collectorAllowed": true,
         "checkedUrl": "https://circularbd.net/",
@@ -529,8 +529,9 @@
       "name": "Job.com.bd robots policy",
       "url": "https://www.job.com.bd/robots.txt",
       "category": "robots-policy",
-      "status": "error",
-      "message": "<urlopen error timed out>"
+      "status": "http_error",
+      "httpStatus": 404,
+      "message": "HTTP Error 404: Not Found"
     },
     {
       "name": "JobShathi robots policy",
@@ -561,13 +562,13 @@
       "httpStatus": 200,
       "finalUrl": "https://jobbangla.bd/en/jobs",
       "contentType": "text/html",
-      "bytesRead": 31915,
+      "bytesRead": 12173,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
         "rssOrAtom": false,
         "deadlineTerms": false,
-        "jobTerms": true
+        "jobTerms": false
       }
     },
     {
@@ -578,7 +579,7 @@
       "httpStatus": 200,
       "finalUrl": "https://www.worklybd.com/jobs",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 194329,
+      "bytesRead": 194600,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -619,7 +620,7 @@
       "httpStatus": 200,
       "finalUrl": "https://jagojobs.com/",
       "contentType": "text/html; charset=UTF-8",
-      "bytesRead": 410897,
+      "bytesRead": 428420,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -636,7 +637,7 @@
       "httpStatus": 200,
       "finalUrl": "https://jobshathi.com/sources",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 453259,
+      "bytesRead": 466634,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -670,28 +671,14 @@
       "name": "Youth Opportunities robots policy",
       "url": "https://www.youthop.com/robots.txt",
       "category": "robots-policy",
-      "status": "ok",
-      "httpStatus": 200,
-      "finalUrl": "https://www.youthop.com/robots.txt",
-      "contentType": "text/plain; charset=utf-8",
-      "bytesRead": 67,
-      "robotsPolicy": {
-        "collectorAllowed": true,
-        "checkedUrl": "https://www.youthop.com/robots.txt",
-        "note": "Conservative check of all wildcard robots groups; not a vacancy feed."
-      },
-      "signals": {
-        "jobPostingJsonLd": false,
-        "rssOrAtom": false,
-        "deadlineTerms": false,
-        "jobTerms": false
-      }
+      "status": "error",
+      "message": "The read operation timed out"
     }
   ],
   "summary": {
     "total": 45,
-    "reachable": 31,
-    "httpErrors": 0,
+    "reachable": 30,
+    "httpErrors": 1,
     "errors": 14
   }
 }
