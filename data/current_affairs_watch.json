@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-24T23:20:01+06:00",
+  "checkedAt": "2026-12-25T05:02:16+06:00",
   "status": "warning",
   "feedSuccess": 8,
   "feedTotal": 10,
-  "newItems": 15,
-  "translatedTitles": 16,
+  "newItems": 18,
+  "translatedTitles": 4,
   "feeds": [
     {
       "source": "Dhaka Post",
@@ -16,7 +16,7 @@
     {
       "source": "Prothom Alo",
       "status": "ok",
-      "items": 2
+      "items": 5
     },
     {
       "source": "bdnews24",
@@ -26,12 +26,12 @@
     {
       "source": "The Business Standard",
       "status": "ok",
-      "items": 2
+      "items": 3
     },
     {
       "source": "The Daily Star",
       "status": "ok",
-      "items": 2
+      "items": 4
     },
     {
       "source": "Dhaka Tribune",
@@ -42,7 +42,7 @@
     {
       "source": "Jago News 24",
       "status": "ok",
-      "items": 4
+      "items": 8
     },
     {
       "source": "BBC News বাংলা",
@@ -52,7 +52,7 @@
     {
       "source": "BBC World",
       "status": "ok",
-      "items": 2
+      "items": 1
     },
     {
       "source": "UN News",
@@ -61,6 +61,32 @@
     }
   ],
   "items": [
+    {
+      "id": "watch-51c84c966f9fbe68",
+      "category": "bd",
+      "date": "2026-12-24",
+      "title": "Libya reopens Tripoli airport after 12-year closure",
+      "title_bn": "লিবিয়া 12 বছর বন্ধ থাকার পর ত্রিপোলি বিমানবন্দর পুনরায় চালু করেছে",
+      "summary": "Prime Minister Abdulhamid Dbeibah inaugurates the fully rebuilt airport",
+      "source": "The Daily Star",
+      "url": "https://www.thedailystar.net/news/world/middle-east/news/libya-reopens-tripoli-airport-after-12-year-closure-4369126",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-bfaa88180e9b4cdc",
+      "category": "intl",
+      "date": "2026-12-24",
+      "title": "Kishan’s 82 leads India to T20 series win over Sri Lanka",
+      "title_bn": "কিষানের 82 রান ভারতকে শ্রীলঙ্কার বিরুদ্ধে টি-টোয়েন্টি সিরিজ জয়ে নিয়ে যায়",
+      "summary": "Left-handed Kishan's 54-ball knock, laced with seven fours and two sixes, guided India to 191-8 after being invited to bat in Cuttack. Sri Lanka managed just 161-7 despite a late push by Tharindu Ratnayake, who hit an unbeaten 50, as India took an unassailable 2-0 lead in the three-match series.",
+      "source": "The Daily Star",
+      "url": "https://www.thedailystar.net/sports/cricket/news/kishans-82-leads-india-t20-series-win-over-sri-lanka-4368906",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
     {
       "id": "watch-2943603b9084b1e5",
       "category": "bd",
@@ -101,19 +127,6 @@
       "recordType": "publisher-headline"
     },
     {
-      "id": "watch-1b96c011379d4d6e",
-      "category": "intl",
-      "date": "2026-12-24",
-      "title": "India should arrest fugitive AL leaders under Foreigners Act, send them back: ICT prosecutor",
-      "title_bn": "ভারতের উচিত ফরেনার্স অ্যাক্টের অধীনে পলাতক আওয়ামী লীগ নেতাদের গ্রেপ্তার করা, তাদের ফেরত পাঠানো: আইসিটি প্রসিকিউটর",
-      "summary": "Md Aminul Islam says allowing convicted or fugitive accused to remain at large in India could hamper bilateral relations",
-      "source": "The Daily Star",
-      "url": "https://www.thedailystar.net/news/crime-justice/news/india-should-arrest-fugitive-al-leaders-under-foreigners-act-send-them-back-ict-prosecutor-4368496",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
       "id": "watch-60168e27b89374b4",
       "category": "bd",
       "date": "2026-12-24",
@@ -127,6 +140,32 @@
       "recordType": "publisher-headline"
     },
     {
+      "id": "watch-79bae094d63294a0",
+      "category": "bd",
+      "date": "2026-12-24",
+      "title": "Army chief calls for faster research to make Bangladesh self-reliant in arms production",
+      "title_bn": "বাংলাদেশকে অস্ত্র উৎপাদনে স্বনির্ভর করতে দ্রুত গবেষণার আহ্বান জানিয়েছেন সেনাপ্রধান",
+      "summary": "He praises the Bangladesh Ordnance Factories&#039; ongoing efforts to expand production capacity.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/bangladesh/army-chief-calls-faster-research-make-bangladesh-self-reliant-arms-production-1642616",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-e9d7f6c5cc89143b",
+      "category": "bd",
+      "date": "2026-12-24",
+      "title": "Tarique, Zubaida greet Runa Laila, Sabina Yasmin",
+      "title_bn": "তারেক, জুবাইদাকে শুভেচ্ছা জানিয়েছেন রুনা লায়লা, সাবিনা ইয়াসমিন",
+      "summary": "The prime minister arrived at the BTV headquarters at 6:30pm.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/bangladesh/tarique-zubaida-greet-runa-laila-sabina-yasmin-1642576",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
       "id": "watch-c107c1926e921e32",
       "category": "intl",
       "date": "2026-12-24",
@@ -135,19 +174,6 @@
       "summary": "Train services are expected to resume by midnight as 60% of track repair work has been completed; all tickets for the 17 cancelled services will be refunded.",
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/bangladesh/17-train-trips-cancelled-after-drutojan-express-derailment-shuts-main-line-natore-1642526",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-93546991b2f125e3",
-      "category": "bd",
-      "date": "2026-12-24",
-      "title": "ASM Abdur Rab, who hoisted first flag of independent Bangladesh, dies at 81",
-      "title_bn": "স্বাধীন বাংলাদেশের প্রথম পতাকা উত্তোলনকারী আ স ম আবদুর রব ৮১ বছর বয়সে মারা গেছেন",
-      "summary": "The former DUCSU vice-president died while undergoing treatment in the ICU of a Dhaka hospital.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/bangladesh/obituary/asm-abdur-rab-who-hoisted-first-flag-independent-bangladesh-dies-81-1642456",
       "language": "en",
       "verified": false,
       "recordType": "publisher-headline"
@@ -240,6 +266,71 @@
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/world/saudi-led-coalition-intercepts-houthi-missile-group-claims-attacks-kingdom-1641791",
       "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-ecc67d01b6168433",
+      "category": "bd",
+      "date": "2026-12-24",
+      "title": "স্কুলের প্রধান শিক্ষকের প্রত্যয়ন ছাড়া খাল পরিষ্কারের বিল নয়: আবদুস সালাম",
+      "title_bn": "",
+      "summary": "বৃহস্পতিবার রাজধানীর কুতুবখালী উচ্চবিদ্যালয়ের বার্ষিক পরীক্ষার মেধাতালিকায় স্থান পাওয়া শিক্ষার্থীদের পুরস্কার ও ২০২৭ সালের নতুন বই বিতরণ অনুষ্ঠানে প্রধান অতিথির বক্তব্যে আবদুস সালাম এসব কথা বলেন।",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/bangladesh/capital/sdauz0hfbz",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-aac1b336e5143083",
+      "category": "bd",
+      "date": "2026-12-24",
+      "title": "১০২৪ ইউপি নির্বাচনে মোট ৫৭ হাজার ১৪৫ মনোনয়ন জমা",
+      "title_bn": "",
+      "summary": "নির্বাচন কমিশন সারা দেশে মনোনয়নপত্র জমার এ তথ্য জানিয়েছে। আগামী ২১ জানুয়ারি প্রথম ধাপের ভোট গ্রহণ করা হবে।",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/bangladesh/ceb2w0brhn",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-0176d8c17daf67ab",
+      "category": "intl",
+      "date": "2026-12-24",
+      "title": "বিরল স্নায়ুরোগ গুলেন ব্যারি সিনড্রোমে জগন্নাথ বিশ্ববিদ্যালয়ের শিক্ষার্থীর মৃত্যু",
+      "title_bn": "",
+      "summary": "দীর্ঘ দুই মাস রাজধানীর ন্যাশনাল ইনস্টিটিউট অব নিউরোসায়েন্সেস ও হাসপাতালে চিকিৎসাধীন থাকার পর বুধবার সন্ধ্যায় সামিয়ার মৃত্যু হয়।",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/bangladesh/xnb2b5bbw0",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-88694e2c0a0fadbe",
+      "category": "bd",
+      "date": "2026-12-24",
+      "title": "রাজধানীতে যানজট নিরসনে নতুন প্রযুক্তি, প্রশিক্ষণ কার্যক্রম শুরু ডিএমপির",
+      "title_bn": "",
+      "summary": "এই প্রযুক্তি ব্যবহারে পুলিশ সদস্যদের প্রশিক্ষণ কার্যক্রম শুরু হয়েছে। বুয়েটের শিক্ষকদের সহযোগিতায় এ প্রশিক্ষণ দেওয়া হবে।",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/bangladesh/capital/yfh50twj6l",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-52a439a7cb08b2e9",
+      "category": "intl",
+      "date": "2026-12-24",
+      "title": "তদন্তের মুখে ট্রাম্প পরিবারের ক্রিপ্টো ব্যবসা, মালিকানা দান করল আমিরাতি প্রতিষ্ঠান",
+      "title_bn": "",
+      "summary": "মার্কিন কংগ্রেসের নিয়ন্ত্রণ ডেমোক্র্যাটদের হাতে যাওয়ার কয়েক সপ্তাহ আগে একটি দাতব্য ট্রাস্টকে এই মালিকানা দান করল আমিরাতের জাতীয় নিরাপত্তা উপদেষ্টার সমর্থনপুষ্ট একটি প্রতিষ্ঠান।",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/world/middle-east/lttmw6ztuh",
+      "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
     },
@@ -348,12 +439,103 @@
       "recordType": "publisher-headline"
     },
     {
+      "id": "watch-3cbd96f5c03b4c62",
+      "category": "bd",
+      "date": "2026-12-24",
+      "title": "আ স ম আবদুর রবের মৃত্যুতে এনসিপির শোক",
+      "title_bn": "",
+      "summary": "স্বাধীন বাংলার প্রথম মানচিত্রখচিত পতাকা উত্তোলক, মুক্তিযুদ্ধের অন্যতম সংগঠক, ডাকসুর সাবেক ভিপি",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/politics/news/1193648",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-fe805baeacc1840c",
+      "category": "bd",
+      "date": "2026-12-24",
+      "title": "ইউপি নির্বাচন চলাকালেও এনআইডি সেবা চালু থাকবে",
+      "title_bn": "",
+      "summary": "জরুরি চিকিৎসা, বিদেশযাত্রা, উচ্চশিক্ষা, পাসপোর্ট ও চাকরিসহ বিশেষ প্রয়োজনে নাগরিকদের জন্য এসব সেবা চালু রাখতে মাঠ কর্মকর্তাদের নির্দেশনা দিয়েছে নির্বাচন কমিশন (ইসি)।",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/national/news/1193646",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-0983faa59106bfa0",
+      "category": "bd",
+      "date": "2026-12-24",
+      "title": "রুনা লায়লা ও সাবিনা ইয়াসমিনের সঙ্গে প্রধানমন্ত্রীর কুশল বিনিময়",
+      "title_bn": "",
+      "summary": "দেশের দুই কিংবদন্তি কণ্ঠশিল্পী রুনা লায়লা ও সাবিনা ইয়াসমিনের সঙ্গে কুশল বিনিময় করেছেন প্রধানমন্ত্রী...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/national/news/1193642",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-bf6cd7fb698587f4",
+      "category": "bd",
+      "date": "2026-12-24",
+      "title": "শেখ হাসিনার ফেরার ঘোষণায় বেনাপোলে উত্তেজনা, তবুও সচল আমদানি-রপ্তানি",
+      "title_bn": "",
+      "summary": "ক্ষমতাচ্যুত প্রধানমন্ত্রী শেখ হাসিনার দেশে ফেরার ঘোষণার পর থেকেই যশোরের বেনাপোল স্থলবন্দর ঘিরে বিজিবি, আইনশৃঙ্খলা বাহিনী ও রাজনৈতিক দলগুলো ব্যাপক তৎপর রয়েছে...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/country/news/1193640",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-cef9d12cc72a8b9c",
+      "category": "bd",
+      "date": "2026-12-24",
+      "title": "শেখ হাসিনাকে যথাযথ প্রক্রিয়ায় দেশে ফিরতে হবে: শামা ওবায়েদ",
+      "title_bn": "",
+      "summary": "সাবেক প্রধানমন্ত্রী শেখ হাসিনাকে যথাযথ প্রক্রিয়ায় বাংলাদেশে ফিরতে হবে বলে মন্তব্য করেছেন পররাষ্ট্র প্রতিমন্ত্রী শামা ওবায়েদ ইসলাম",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/national/news/1193638",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-1361e77c0a6d7c95",
+      "category": "bd",
+      "date": "2026-12-24",
+      "title": "শিক্ষাপ্রতিষ্ঠানে অতিরিক্ত ফি আদায় করলেই ব্যবস্থা: ডিসি জাহিদ",
+      "title_bn": "",
+      "summary": "সরকারি নির্দেশনা অমান্য করে কোনো শিক্ষাপ্রতিষ্ঠানে অতিরিক্ত ফি আদায় করা হলে সংশ্লিষ্টদের বিরুদ্ধে ব্যবস্থা নেওয়া হবে..",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/national/news/1193637",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-6a6713fd1cb4d147",
+      "category": "bd",
+      "date": "2026-12-24",
+      "title": "মুক্তিযুদ্ধ ও গণতন্ত্রে আ স ম রবের অবদান চিরস্মরণীয়: রাষ্ট্রপতি",
+      "title_bn": "",
+      "summary": "রাষ্ট্রপতি বলেন, আ স ম আবদুর রব ছিলেন বাংলাদেশের স্বাধীনতা সংগ্রামের এক সাহসী ও অগ্রণী সংগঠক। স্বাধীনতার প্রাক্কালে তার নেতৃত্বে স্বাধীন বাংলাদেশের পতাকা...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/national/news/1193635",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
       "id": "watch-eb965fd843343dcb",
       "category": "bd",
       "date": "2026-12-24",
       "title": "আ স ম আবদুর রবের শূন্যতা সহজে পূরণ হওয়ার নয়: প্রধানমন্ত্রী",
       "title_bn": "",
-      "summary": "স্বাধীন বাংলাদেশের মানচিত্রখচিত প্রথম জাতীয় পতাকার উত্তোলক, জাতীয় সমাজতান্ত্রিক দল-জেএসডির সভাপতি...",
+      "summary": "আ স ম আবদুর রবের শূন্যতা সহজে পূরণ হওয়ার নয়: প্রধানমন্ত্রী",
       "source": "Jago News 24",
       "url": "https://www.jagonews24.com/national/news/1193631",
       "language": "bn",
@@ -535,7 +717,7 @@
       "date": "2026-12-24",
       "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
       "title_bn": "জেলেনস্কি এবং পুতিন বলেছেন যে ইউক্রেন এবং মিত্ররা বর্ধিত করার আহ্বান জানিয়ে যুদ্ধবিরতি মূলত ধরে রেখেছে",
-      "summary": "Russian President Vladimir Putin said there were \"some minor violations, but they are of no significant consequence\".",
+      "summary": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
       "language": "en",
@@ -656,188 +838,6 @@
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/bangladesh/politics/ncp-says-caretaker-govt-proposal-deviates-july-charter-consensus-1641591",
       "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-fe4bfa3452bdbd08",
-      "category": "bd",
-      "date": "2026-12-23",
-      "title": "BB sells $98.5m to banks through auction",
-      "title_bn": "BB নিলামের মাধ্যমে ব্যাঙ্কের কাছে $98.5m বিক্রি করে৷",
-      "summary": "Central bank offered $100m, with lowest bid at Tk124.81",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/economy/banking/bb-sells-985m-banks-through-auction-1641556",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-2ab6d6e081ade75c",
-      "category": "bd",
-      "date": "2026-12-23",
-      "title": "Hasina cannot expect red-carpet welcome if she returns: Rizvi",
-      "title_bn": "হাসিনা ফিরলে লাল গালিচা অভ্যর্থনা আশা করা যায় না: রিজভী",
-      "summary": "The BNP leader says the former prime minister must be brought back under the Bangladesh-India extradition treaty and cannot return through the same path of violence that led to her ouster",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/bangladesh/hasina-cannot-expect-red-carpet-welcome-if-she-returns-rizvi-1641496",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-f85d6bb1de92aab5",
-      "category": "bd",
-      "date": "2026-12-23",
-      "title": "Bangladesh Bank offers 7% loans to RMG factories for two months&#039; wages",
-      "title_bn": "আরএমজি কারখানাগুলোকে দুই মাসের মজুরিতে ৭ শতাংশ ঋণ দেয় বাংলাদেশ ব্যাংক",
-      "summary": "Export-oriented garment factories can borrow from a Tk20,000 crore fund to pay workers for December-January or January-February.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/economy/rmg/bangladesh-bank-offers-7-loans-rmg-factories-two-months-wages-1641401",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-219d092e2320bb1c",
-      "category": "bd",
-      "date": "2026-12-23",
-      "title": "Policy rate cut &#039;unrealistic&#039;, &#039;premature&#039;",
-      "title_bn": "পলিসি রেট কমানো 'অবাস্তব', 'অকালের'",
-      "summary": "Two economists warn of inflation and credit risks, while a bank MD says lower rates could support economic recovery.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/economy/banking/policy-rate-cut-unrealistic-premature-1641396",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-03a2625e7edaf580",
-      "category": "bd",
-      "date": "2026-12-23",
-      "title": "World Bank approves $378 million to support Bangladesh&#039;s health, digital sectors",
-      "title_bn": "বাংলাদেশের স্বাস্থ্য, ডিজিটাল খাতকে সহায়তা করতে ওয়ার্ল্ড ব্যাংক ৩৭৮ মিলিয়ন ডলার অনুমোদন করেছে",
-      "summary": "The projects are also expected to create employment opportunities, particularly for women and young people.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/bangladesh/world-bank-approves-378-million-support-bangladeshs-health-digital-sectors-1640986",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-397fef7fea7bb425",
-      "category": "bd",
-      "date": "2026-12-23",
-      "title": "Bangladesh Bank finds 13 cyberattack-hit banks&#039; servers non-functional",
-      "title_bn": "বাংলাদেশ ব্যাঙ্ক সাইবার-হামলায় আক্রান্ত ১৩টি ব্যাঙ্কের সার্ভার অকেজো অবস্থায় পেয়েছে",
-      "summary": "Bangladesh Bank spokesperson Arief Hossain Khan shared the findings while briefing journalists at the central bank&#039;s head office.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/bangladesh/bangladesh-bank-finds-13-cyberattack-hit-banks-servers-non-functional-1640976",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-71febabe41cb2c9e",
-      "category": "bd",
-      "date": "2026-12-23",
-      "title": "Bangladesh inflation snapshot: November 2026",
-      "title_bn": "বাংলাদেশের মুদ্রাস্ফীতির সংক্ষিপ্ত চিত্র: নভেম্বর 2026",
-      "summary": "Point-to-Point changes in Consumer Price Index",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/infograph/numbers/bangladesh-inflation-snapshot-november-2026-1640941",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-fe136464814818f1",
-      "category": "bd",
-      "date": "2026-12-23",
-      "title": "Open market dollar crosses Tk131 as BB curb squeezes cash supply",
-      "title_bn": "খোলা বাজারে ডলার 131 টাকা ছাড়িয়েছে কারণ BB কার্ব নগদ সরবরাহ কমিয়ে দিয়েছে",
-      "summary": "On 9 November 2026, the Bangladesh Bank issued a circular making customs declarations mandatory for depositing foreign currency brought from abroad into RFCD accounts, irrespective of the amount.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/economy/banking/open-market-dollar-crosses-tk131-bb-curb-squeezes-cash-supply-1640591",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-6c39075d06c9ddfd",
-      "category": "bd",
-      "date": "2026-12-23",
-      "title": "জাপানের শিল্পনগরী নাগোইয়া যেভাবে হয়ে উঠছে স্টার্টআপের কেন্দ্র, সুযোগ বাংলাদেশেরও",
-      "title_bn": "",
-      "summary": "টয়োটা, মিতসুবিশির মতো বড় শিল্পপ্রতিষ্ঠানের সঙ্গে নতুন উদ্যোক্তাদের কাজের সুযোগ করে দিচ্ছে জাপানের নাগোইয়া। বিশ্ববিদ্যালয়ের গবেষণাকে ব্যবসায়ে রূপ দিতেও মিলছে নানা সহায়তা। এসব সুযোগ কাজে লাগাতে পারেন বাংলাদেশের উদ্যোক্তারাও",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/world/vj1smbeyj0",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-c9e029021c8fa6ab",
-      "category": "bd",
-      "date": "2026-12-23",
-      "title": "সাইবার হামলায় ক্ষতির হিসাব চেয়ে বাংলাদেশ ব্যাংকের চিঠি",
-      "title_bn": "",
-      "summary": "ব্যাংকগুলোর আর্থিক ক্ষতি হয়েছে কি না, হয়ে থাকলে পরিমাণ কত, কেন হামলা ঠেকানো যায়নি এবং ভবিষ্যতে হামলা প্রতিরোধে করণীয় নির্ধারণ করতে হবে।",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/business/jx4rgau75o",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-8365f1d638646073",
-      "category": "bd",
-      "date": "2026-12-23",
-      "title": "কাতার থেকে এসেছেন প্রার্থী হতে, মনোনয়নপত্র জমা দিতে যাওয়ার সময় অপহৃত",
-      "title_bn": "",
-      "summary": "নরসিংদী সদর উপজেলার চরদিঘলদী ইউনিয়নে আসন্ন ইউপি নির্বাচনে চেয়ারম্যান পদে মনোনয়ন জমা দিতে যাওয়ার পথে নাজমুল মুন্সি নামের একজনকে তুলে নেওয়ার অভিযোগ উঠেছে।",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/bangladesh/district/t86k33w1lj",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-b271bf614cc1a680",
-      "category": "bd",
-      "date": "2026-12-23",
-      "title": "নাবিল গ্রুপের এমডিসহ ৩০ জনের বিরুদ্ধে মামলার অনুমোদন",
-      "title_bn": "",
-      "summary": "‘কাগুজে’ দুটি প্রতিষ্ঠানের নামে ১ হাজার ৭৩৫ কোটি টাকা আত্মসাৎ ও অর্থ পাচারের অভিযোগে দুটি মামলা করার অনুমোদন দিয়েছে দুর্নীতি দমন কমিশন (দুদক)। আজ এই তথ্য জানানো হয়।",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/business/jvznpobdex",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-9e57ac3d4f335ac2",
-      "category": "bd",
-      "date": "2026-12-23",
-      "title": "পোশাকশ্রমিকদের দুই মাসের বেতন দিতে বিশেষ ঋণসুবিধা",
-      "title_bn": "",
-      "summary": "আজ বুধবার এ-সংক্রান্ত একটি প্রজ্ঞাপন জারি করেছে বাংলাদেশ ব্যাংক।",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/business/l4nyeysu6n",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-334c9f43f8ebc852",
-      "category": "bd",
-      "date": "2026-12-23",
-      "title": "বাংলাদেশকে প্রায় ৩৮ কোটি ডলার দিচ্ছে বিশ্বব্যাংক, খরচ কোথায় হবে",
-      "title_bn": "",
-      "summary": "",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/business/economics/iwjgrdpwmw",
-      "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
     }
