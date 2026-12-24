@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T04:53:11Z",
+  "updatedAt": "2026-12-24T13:15:13Z",
   "language": "bn",
   "description": "২০২৪ থেকে ১৪ ডিসেম্বর ২০২৬ পর্যন্ত বাছাই করা, উৎস-সংযুক্ত গুরুত্বপূর্ণ পরিবর্তন। এটি প্রাথমিক সংস্করণ; আরও যাচাই করা ঘটনা ধাপে ধাপে যোগ হবে।",
   "categories": [
@@ -19,6 +19,66 @@
           "verified": false,
           "recordType": "publisher-headline",
           "language": "en"
+        },
+        {
+          "date": "2026-12-24",
+          "category": "বাংলাদেশ",
+          "text": "তারেক রহমানের ভারত সফরে ঢাকা-দিল্লির প্রত্যাশা কী?",
+          "source": "Prothom Alo",
+          "url": "https://www.prothomalo.com/video/bangladesh/gop32fi0h2",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-24",
+          "category": "বাংলাদেশ",
+          "text": "চীন থেকে যুদ্ধবিমান কিনতে চুক্তি সই করেছে বাংলাদেশ",
+          "source": "Prothom Alo",
+          "url": "https://www.prothomalo.com/video/bangladesh/8yvjldq6ft",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-24",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "EC announces election schedule for 1,076 union parishads in 2nd phase",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/ec-announces-election-schedule-1076-union-parishads-2nd-phase-1642256",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-24",
+          "category": "আন্তর্জাতিক",
+          "text": "Jute exporters to get cash incentives even if proceeds come from third countries: BB",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/economy/jute-exporters-get-cash-incentives-even-if-proceeds-come-third-countries-bb-1642211",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-24",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "Second phase of UP elections in 1,076 unions on February 4",
+          "source": "The Daily Star",
+          "url": "https://www.thedailystar.net/news/politics/election/news/second-phase-elections-1076-unions-february-4-4368611",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-24",
+          "category": "বাংলাদেশ",
+          "text": "১৫ ব্যাংকে পর্যবেক্ষক নিয়োগ দিলো বাংলাদেশ ব্যাংক",
+          "source": "Jago News 24",
+          "url": "https://www.jagonews24.com/economy/news/1193563",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
         },
         {
           "date": "2026-12-23",
@@ -930,6 +990,16 @@
           "source": "আল জাজিরা",
           "url": "https://www.aljazeera.com/news/2026/2/8/timeline-of-past-bangladesh-elections-and-the-countrys-leaders",
           "verified": true
+        },
+        {
+          "date": "2026-12-24",
+          "category": "বাংলাদেশ",
+          "text": "বুড়িমারী দিয়ে প্রথমবার ভুটানে ডিম রপ্তানি",
+          "source": "Prothom Alo",
+          "url": "https://www.prothomalo.com/bangladesh/district/8l32zsylht",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
         }
       ]
     },
@@ -1635,10 +1705,10 @@
     }
   ],
   "lastAutomaticCheck": {
-    "checkedAt": "2026-12-24T04:53:11Z",
+    "checkedAt": "2026-12-24T13:15:13Z",
     "feedsOk": 8,
     "feedsTotal": 10,
-    "newHeadlines": 5,
+    "newHeadlines": 7,
     "feeds": [
       {
         "source": "Dhaka Post",
@@ -1648,7 +1718,7 @@
       {
         "source": "Prothom Alo",
         "status": "ok",
-        "newItems": 1
+        "newItems": 3
       },
       {
         "source": "bdnews24",
@@ -1663,7 +1733,7 @@
       {
         "source": "The Daily Star",
         "status": "ok",
-        "newItems": 0
+        "newItems": 1
       },
       {
         "source": "Dhaka Tribune",
@@ -1688,7 +1758,7 @@
       {
         "source": "UN News",
         "status": "ok",
-        "newItems": 1
+        "newItems": 0
       }
     ]
   },
