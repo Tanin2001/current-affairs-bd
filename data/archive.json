@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T22:34:37Z",
+  "updatedAt": "2026-12-24T04:53:11Z",
   "language": "bn",
   "description": "২০২৪ থেকে ১৪ ডিসেম্বর ২০২৬ পর্যন্ত বাছাই করা, উৎস-সংযুক্ত গুরুত্বপূর্ণ পরিবর্তন। এটি প্রাথমিক সংস্করণ; আরও যাচাই করা ঘটনা ধাপে ধাপে যোগ হবে।",
   "categories": [
@@ -10,6 +10,16 @@
       "subtitle": "রাজনীতি, সরকার, প্রশাসন, কূটনীতি, অর্থনীতি, আইন ও জাতীয় পরিবর্তন",
       "icon": "🇧🇩",
       "events": [
+        {
+          "date": "2026-12-24",
+          "category": "কূটনীতি ও আন্তর্জাতিক সম্পর্ক",
+          "text": "Envoy in Kathmandu highlights untapped potential for Bangladesh–Nepal bilateral trade and investment",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/envoy-kathmandu-highlights-untapped-potential-bangladesh-nepal-bilateral-trade-and",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
         {
           "date": "2026-12-23",
           "category": "আইন ও বিচার",
@@ -930,11 +940,51 @@
       "icon": "🌍",
       "events": [
         {
+          "date": "2026-12-24",
+          "category": "কূটনীতি ও আন্তর্জাতিক সম্পর্ক",
+          "text": "জাতিসংঘের প্রথম অন্তর্বর্তী নারী মহাসচিব কে এই পোলার্ড, নতুন প্রধান না পেলে কী হবে",
+          "source": "Prothom Alo",
+          "url": "https://www.prothomalo.com/world/usa/pz5c7i7hsp",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-24",
+          "category": "আন্তর্জাতিক",
+          "text": "5 coaches of train derail as miscreants uproot rail tracks in Natore",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/five-coaches-dhaka-panchagarh-train-derail-natore-1641731",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-24",
+          "category": "বাংলাদেশ",
+          "text": "ইউক্রেন-রাশিয়ার মধ্যে দুদিনের যুদ্ধবিরতি শুরু",
+          "source": "Jago News 24",
+          "url": "https://www.jagonews24.com/international/news/1193344",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
           "date": "2026-12-23",
           "category": "আন্তর্জাতিক",
           "text": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
           "source": "BBC World",
           "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-23",
+          "category": "আন্তর্জাতিক",
+          "text": "WHO congratulates Kenya on ending Ebola, but upholds need for vigilance",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169060",
           "verified": false,
           "recordType": "publisher-headline",
           "language": "en"
@@ -1585,10 +1635,10 @@
     }
   ],
   "lastAutomaticCheck": {
-    "checkedAt": "2026-12-23T22:34:37Z",
+    "checkedAt": "2026-12-24T04:53:11Z",
     "feedsOk": 8,
     "feedsTotal": 10,
-    "newHeadlines": 3,
+    "newHeadlines": 5,
     "feeds": [
       {
         "source": "Dhaka Post",
@@ -1608,7 +1658,7 @@
       {
         "source": "The Business Standard",
         "status": "ok",
-        "newItems": 1
+        "newItems": 2
       },
       {
         "source": "The Daily Star",
@@ -1638,7 +1688,7 @@
       {
         "source": "UN News",
         "status": "ok",
-        "newItems": 0
+        "newItems": 1
       }
     ]
   },
