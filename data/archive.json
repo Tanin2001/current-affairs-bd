@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T13:15:13Z",
+  "updatedAt": "2026-12-24T22:28:59Z",
   "language": "bn",
   "description": "২০২৪ থেকে ১৪ ডিসেম্বর ২০২৬ পর্যন্ত বাছাই করা, উৎস-সংযুক্ত গুরুত্বপূর্ণ পরিবর্তন। এটি প্রাথমিক সংস্করণ; আরও যাচাই করা ঘটনা ধাপে ধাপে যোগ হবে।",
   "categories": [
@@ -76,6 +76,126 @@
           "text": "১৫ ব্যাংকে পর্যবেক্ষক নিয়োগ দিলো বাংলাদেশ ব্যাংক",
           "source": "Jago News 24",
           "url": "https://www.jagonews24.com/economy/news/1193563",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-24",
+          "category": "বাংলাদেশ",
+          "text": "বুড়িমারী দিয়ে প্রথমবার ভুটানে ডিম রপ্তানি",
+          "source": "Prothom Alo",
+          "url": "https://www.prothomalo.com/bangladesh/district/8l32zsylht",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-24",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "১০২৪ ইউপি নির্বাচনে মোট ৫৭ হাজার ১৪৫ মনোনয়ন জমা",
+          "source": "Prothom Alo",
+          "url": "https://www.prothomalo.com/bangladesh/ceb2w0brhn",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-24",
+          "category": "শিক্ষা ও বিজ্ঞান",
+          "text": "রাজধানীতে যানজট নিরসনে নতুন প্রযুক্তি, প্রশিক্ষণ কার্যক্রম শুরু ডিএমপির",
+          "source": "Prothom Alo",
+          "url": "https://www.prothomalo.com/bangladesh/capital/yfh50twj6l",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-24",
+          "category": "বাংলাদেশ",
+          "text": "তদন্তের মুখে ট্রাম্প পরিবারের ক্রিপ্টো ব্যবসা, মালিকানা দান করল আমিরাতি প্রতিষ্ঠান",
+          "source": "Prothom Alo",
+          "url": "https://www.prothomalo.com/world/middle-east/lttmw6ztuh",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-24",
+          "category": "প্রতিরক্ষা ও নিরাপত্তা",
+          "text": "Army chief calls for faster research to make Bangladesh self-reliant in arms production",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/army-chief-calls-faster-research-make-bangladesh-self-reliant-arms-production-1642616",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-24",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "President mourns ASM Abdur Rob’s death",
+          "source": "The Daily Star",
+          "url": "https://www.thedailystar.net/news/news/president-mourns-asm-abdur-robs-death-4368886",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-24",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "ইউপি নির্বাচন চলাকালেও এনআইডি সেবা চালু থাকবে",
+          "source": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1193646",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-24",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "রুনা লায়লা ও সাবিনা ইয়াসমিনের সঙ্গে প্রধানমন্ত্রীর কুশল বিনিময়",
+          "source": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1193642",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-24",
+          "category": "বাংলাদেশ",
+          "text": "শেখ হাসিনার ফেরার ঘোষণায় বেনাপোলে উত্তেজনা, তবুও সচল আমদানি-রপ্তানি",
+          "source": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1193640",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-24",
+          "category": "শিক্ষা ও বিজ্ঞান",
+          "text": "শিক্ষাপ্রতিষ্ঠানে অতিরিক্ত ফি আদায় করলেই ব্যবস্থা: ডিসি জাহিদ",
+          "source": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1193637",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-24",
+          "category": "বাংলাদেশ",
+          "text": "মুক্তিযুদ্ধ ও গণতন্ত্রে আ স ম রবের অবদান চিরস্মরণীয়: রাষ্ট্রপতি",
+          "source": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1193635",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-24",
+          "category": "বাংলাদেশ",
+          "text": "চীনের কাছ থেকে ২০টি জে-১০ সি ই যুদ্ধবিমান কেনার চুক্তি করল বাংলাদেশ",
+          "source": "BBC News বাংলা",
+          "url": "https://www.bbc.com/bengali/articles/c64ggp3yjl2yo?at_medium=RSS&at_campaign=rss",
           "verified": false,
           "recordType": "publisher-headline",
           "language": "bn"
@@ -990,16 +1110,6 @@
           "source": "আল জাজিরা",
           "url": "https://www.aljazeera.com/news/2026/2/8/timeline-of-past-bangladesh-elections-and-the-countrys-leaders",
           "verified": true
-        },
-        {
-          "date": "2026-12-24",
-          "category": "বাংলাদেশ",
-          "text": "বুড়িমারী দিয়ে প্রথমবার ভুটানে ডিম রপ্তানি",
-          "source": "Prothom Alo",
-          "url": "https://www.prothomalo.com/bangladesh/district/8l32zsylht",
-          "verified": false,
-          "recordType": "publisher-headline",
-          "language": "bn"
         }
       ]
     },
@@ -1038,6 +1148,26 @@
           "verified": false,
           "recordType": "publisher-headline",
           "language": "bn"
+        },
+        {
+          "date": "2026-12-24",
+          "category": "আন্তর্জাতিক",
+          "text": "17 train trips cancelled after Drutojan Express derailment shuts main line in Natore",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/17-train-trips-cancelled-after-drutojan-express-derailment-shuts-main-line-natore-1642526",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-24",
+          "category": "আন্তর্জাতিক",
+          "text": "17 train journeys cancelled after Natore derailment",
+          "source": "The Daily Star",
+          "url": "https://www.thedailystar.net/news/transport/news/17-train-journeys-cancelled-after-natore-derailment-4368881",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
         },
         {
           "date": "2026-12-23",
@@ -1705,10 +1835,10 @@
     }
   ],
   "lastAutomaticCheck": {
-    "checkedAt": "2026-12-24T13:15:13Z",
+    "checkedAt": "2026-12-24T22:28:59Z",
     "feedsOk": 8,
     "feedsTotal": 10,
-    "newHeadlines": 7,
+    "newHeadlines": 13,
     "feeds": [
       {
         "source": "Dhaka Post",
@@ -1733,7 +1863,7 @@
       {
         "source": "The Daily Star",
         "status": "ok",
-        "newItems": 1
+        "newItems": 2
       },
       {
         "source": "Dhaka Tribune",
@@ -1743,12 +1873,12 @@
       {
         "source": "Jago News 24",
         "status": "ok",
-        "newItems": 1
+        "newItems": 5
       },
       {
         "source": "BBC News বাংলা",
         "status": "ok",
-        "newItems": 0
+        "newItems": 1
       },
       {
         "source": "BBC World",
