@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-24T06:28:30+06:00",
+  "checkedAt": "2026-12-24T08:25:37+06:00",
   "status": "warning",
   "feedSuccess": 8,
   "feedTotal": 10,
-  "newItems": 12,
-  "translatedTitles": 7,
+  "newItems": 7,
+  "translatedTitles": 3,
   "feeds": [
     {
       "source": "Dhaka Post",
@@ -16,7 +16,7 @@
     {
       "source": "Prothom Alo",
       "status": "ok",
-      "items": 2
+      "items": 1
     },
     {
       "source": "bdnews24",
@@ -26,7 +26,7 @@
     {
       "source": "The Business Standard",
       "status": "ok",
-      "items": 4
+      "items": 3
     },
     {
       "source": "The Daily Star",
@@ -42,7 +42,7 @@
     {
       "source": "Jago News 24",
       "status": "ok",
-      "items": 5
+      "items": 7
     },
     {
       "source": "BBC News বাংলা",
@@ -52,15 +52,67 @@
     {
       "source": "BBC World",
       "status": "ok",
-      "items": 8
+      "items": 6
     },
     {
       "source": "UN News",
       "status": "ok",
-      "items": 7
+      "items": 0
     }
   ],
   "items": [
+    {
+      "id": "watch-bc3e2ab50e95dc16",
+      "category": "bd",
+      "date": "2026-12-24",
+      "title": "এবার শিক্ষাবর্ষ শুরুর আগেই নতুন বই পাচ্ছে শিক্ষার্থীরা",
+      "title_bn": "",
+      "summary": "চতুর্থ ও ষষ্ঠ শ্রেণিতে যুক্ত হলো নতুন চারটি বই। এবার মুক্তিযুদ্ধ ও ইতিহাসের বিভিন্ন বিষয়ে পরিবর্তন এনেছে এনসিটিবি।",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/education/1pfaw2qhqw",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-2774fd35ad2535cd",
+      "category": "intl",
+      "date": "2026-12-24",
+      "title": "যুক্তরাষ্ট্র-চীনের বাণিজ্য চুক্তির মেয়াদ আরও ৬ মাস বাড়লো",
+      "title_bn": "",
+      "summary": "চিপ রপ্তানি নিয়ে নতুন করে উত্তেজনা তৈরি হলেও যুক্তরাষ্ট্র ও চীন তাদের বর্তমান বিদ্যমান বাণিজ্য চুক্তির মেয়াদ আরও ছয় মাস বাড়ানোর বিষয়ে একমত হয়েছে...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/international/news/1193310",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-5cdc59e51b07c03a",
+      "category": "bd",
+      "date": "2026-12-24",
+      "title": "রাজনৈতিক পরিস্থিতি ও নিরাপত্তা নিয়ে কূটনীতিকদের যা জানালো সরকার",
+      "title_bn": "",
+      "summary": "ঢাকায় অবস্থানরত কূটনীতিকদের দেশের সর্বশেষ রাজনৈতিক পরিস্থিতি, সার্বিক অবস্থা এবং নিরাপত্তা সংক্রান্ত বিষয় অবহিত করেছে পররাষ্ট্র মন্ত্রণালয়...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/national/news/1193309",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-91925706ee28d66a",
+      "category": "bd",
+      "date": "2026-12-24",
+      "title": "নতুন বছরে করজাল বাড়ানোয় নজর এনবিআরের",
+      "title_bn": "",
+      "summary": "চলতি (২০২৬-২৭) অর্থবছরে রাজস্ব আদায়ের লক্ষ্যমাত্রা ছয় লাখ চার হাজার কোটি টাকা, যা আগের অর্থবছরের তুলনায় প্রায় ৪৬ শতাংশ বেশি। চলতি মেয়াদে ক্ষমতাসীন দল বিএনপির প্রথম বাজেটের...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/economy/news/1193307",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
     {
       "id": "watch-8896d5482f4e7d62",
       "category": "intl",
@@ -470,7 +522,7 @@
       "date": "2026-12-23",
       "title": "বাংলা একাডেমি, জাতীয় জাদুঘরসহ চার প্রতিষ্ঠানে নতুন প্রধান",
       "title_bn": "",
-      "summary": "বাংলা একাডেমি, বাংলাদেশ জাতীয় জাদুঘর, কবি নজরুল ইনস্টিটিউট ও জাতীয় গ্রন্থকেন্দ্র—দেশের চারটি গুরুত্বপূর্ণ সাংস্কৃতিক ও সাহিত্যিক প্রতিষ্ঠানে নতুন প্রধান নিয়োগ দিয়েছে সরকার...",
+      "summary": "বাংলা একাডেমি, জাতীয় জাদুঘরসহ চার প্রতিষ্ঠানে নতুন প্রধান",
       "source": "Jago News 24",
       "url": "https://www.jagonews24.com/national/news/1193294",
       "language": "bn",
@@ -617,19 +669,6 @@
       "source": "Jago News 24",
       "url": "https://www.jagonews24.com/economy/news/1192983",
       "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-fe594be57f76d838",
-      "category": "intl",
-      "date": "2026-12-23",
-      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-      "title_bn": "ইরানে আরও সামরিক অভিযানের কোনও তাৎক্ষণিক পরিকল্পনা নেই, আইজেনকটের সঙ্গে বৈঠকের পর ট্রাম্প জানালেন",
-      "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-      "language": "en",
       "verified": false,
       "recordType": "publisher-headline"
     },
@@ -799,45 +838,6 @@
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/economy/lack-invoices-middlemen-hurdles-ramadan-price-control-traders-1640516",
       "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-1c7ff9c0b1670b43",
-      "category": "bd",
-      "date": "2026-12-22",
-      "title": "Experts call for comprehensive agreement on all 54 transboundary rivers",
-      "title_bn": "বিশেষজ্ঞরা সকল 54টি আন্তঃসীমান্ত নদীর উপর ব্যাপক চুক্তির আহ্বান জানিয়েছেন",
-      "summary": "Speakers at a Chattogram discussion stress equitable water-sharing, environmental justice and regional cooperation to protect river ecosystems and the livelihoods of dependent communities.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/bangladesh/experts-call-comprehensive-agreement-all-54-transboundary-rivers-1640481",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-aec0a5e89c23f874",
-      "category": "intl",
-      "date": "2026-12-22",
-      "title": "সুদ-মূল্যস্ফীতিতে নতুন যুগে বিশ্ববাজার, শেয়ারের তুলনায় বন্ডে আগ্রহ",
-      "title_bn": "",
-      "summary": "সুদ-মূল্যস্ফীতিতে নতুন যুগে বিশ্ববাজার, শেয়ারের তুলনায় বন্ডে আগ্রহ",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/economy/news/1192973",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-889fb7e57cae1132",
-      "category": "intl",
-      "date": "2026-12-22",
-      "title": "জাতিসংঘের ‘ভারপ্রাপ্ত’ মহাসচিব হচ্ছেন ক্যাথরিন পোলার্ড",
-      "title_bn": "",
-      "summary": "জাতিসংঘের ‘ভারপ্রাপ্ত’ মহাসচিব হচ্ছেন ক্যাথরিন পোলার্ড",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/international/news/1192965",
-      "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
     }
