@@ -8,6 +8,36 @@ import current_affairs_watch as watch
 
 
 class CollectorQualityTests(unittest.TestCase):
+    def test_alljobs_normalizer_preserves_employer_salary_location_and_dates(self):
+        item = collector._normalize_alljobs_record({
+            "job_primary_id": "test-1",
+            "job_title": "Assistant Officer",
+            "job_title_bn": "সহকারী কর্মকর্তা",
+            "org_name": "Example Public Authority",
+            "org_name_bn": "উদাহরণ কর্তৃপক্ষ",
+            "published_date": "2026-12-20",
+            "application_start_date": "2026-12-22",
+            "deadline_date": "2027-01-10",
+            "salary": "Tk. 22,000-53,060",
+            "job_location": "Dhaka",
+            "job_type": "Full Time",
+            "application_site_url": "https://example.teletalk.com.bd/",
+            "vacancy": "5",
+        }, "government", {})
+        self.assertEqual(item["org_en"], "Example Public Authority")
+        self.assertEqual(item["title_en"], "Assistant Officer")
+        self.assertEqual(item["salary"], "Tk. 22,000-53,060")
+        self.assertEqual(item["location"], "Dhaka")
+        self.assertEqual(item["publishedAt"], "2026-12-20")
+        self.assertEqual(item["jobType"], "Full Time")
+        self.assertEqual(item["end"], "2027-01-10")
+
+    def test_alljobs_normalizer_rejects_rows_without_employer_or_title(self):
+        base = {"job_primary_id": "test-2", "job_title": "Assistant", "deadline_date": "2027-01-10"}
+        self.assertIsNone(collector._normalize_alljobs_record(base, "government", {}))
+        base["org_name"] = "Example Authority"
+        base["job_title"] = ""
+        self.assertIsNone(collector._normalize_alljobs_record(base, "government", {}))
     def test_jagojobs_home_parser_keeps_only_private_employers(self):
         page = """
         <a href="/company-jobs/358">RFL Group</a>
