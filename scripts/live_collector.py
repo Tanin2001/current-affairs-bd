@@ -843,6 +843,14 @@ def _normalize_alljobs_record(record, sector, old_by_id):
     org_bn = clean(str(_api_value(record, "org_name_bn", "orgNameBn", "organization_name_bn", "company_name_bn")))
     deadline = parse_api_date(_api_value(record, "deadline_date", "deadlineDate", "application_end_date", "applicationEndDate", "end_date", "last_date", "lastDate"))
     start = parse_api_date(_api_value(record, "application_start_date", "applicationStartDate", "start_date", "startDate"))
+    published = parse_api_date(_api_value(record, "published_date", "publishedDate", "date_posted", "datePosted"))
+    salary_value = _api_value(record, "salary", "salary_range", "salaryRange", "salary_text", "salaryText")
+    location_value = _api_value(record, "job_location", "jobLocation", "location", "job_location_name", "jobLocationName")
+    job_type = clean(str(_api_value(record, "job_type", "jobType", "employment_type", "employmentType")))
+    def display_value(value):
+        if isinstance(value, (dict, list)):
+            return clean(json.dumps(value, ensure_ascii=False))
+        return clean(str(value)) if value not in (None, "") else ""
     status_raw = str(_api_value(record, "status", "job_status", "jobStatus", "application_status")).casefold()
     # Do not reject unfamiliar status labels: the public API may use values
     # such as "ongoing" or numeric codes. Reject only explicit terminal states.
@@ -850,7 +858,9 @@ def _normalize_alljobs_record(record, sector, old_by_id):
         return None
     if deadline and dt.date.fromisoformat(deadline) < TODAY:
         return None
-    if not (title_en or title_bn or org_en or org_bn) or not primary_id:
+    # Do not disguise an employer name as a job title (or vice versa).
+    # Skip incomplete API rows instead of publishing misleading job cards.
+    if not (title_en or title_bn) or not (org_en or org_bn) or not primary_id:
         return None
     detail_url = str(_api_value(record, "job_detail_url", "jobDetailUrl", "detail_url", "detailUrl", "job_url", "jobUrl", "url"))
     apply_url = str(_api_value(record, "application_site_url", "applicationSiteUrl", "application_url", "applicationUrl", "apply_url", "applyUrl"))
@@ -865,13 +875,15 @@ def _normalize_alljobs_record(record, sector, old_by_id):
     item = {
         "id": ident,
         "org_bn": org_bn,
-        "org_en": org_en or title_en or title_bn,
+        "org_en": org_en,
         "title_en": title_en or title_bn,
         "title_bn": title_bn or title_en,
         "cat": "other",
         "start": start,
+        "publishedAt": published,
         "end": deadline,
-        "note": "Alljobs by Teletalk published-jobs API. Verify the official circular for eligibility, fee, post count and final application instructions.",
+        "note": "Alljobs by Teletalk published-jobs API. Check the linked official circular for eligibility, grade, fee and final instructions; the API does not supply full eligibility criteria.",
+
         "link": link,
         "added": old.get("added", TODAY.isoformat()),
         "status": "open",
@@ -879,6 +891,16 @@ def _normalize_alljobs_record(record, sector, old_by_id):
         "source": "Alljobs by Teletalk official published-jobs API",
         "primaryId": str(primary_id),
     }
+    if org_bn:
+        item["org_bn"] = org_bn
+    salary = display_value(salary_value)
+    location = display_value(location_value)
+    if salary:
+        item["salary"] = salary
+    if location:
+        item["location"] = location
+    if job_type:
+        item["jobType"] = job_type
     if vacancy not in (None, ""):
         item["vac"] = clean(str(vacancy))
     return item
