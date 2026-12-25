@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-25T05:02:16+06:00",
+  "checkedAt": "2026-12-25T08:21:23+06:00",
   "status": "warning",
   "feedSuccess": 8,
   "feedTotal": 10,
-  "newItems": 18,
-  "translatedTitles": 4,
+  "newItems": 12,
+  "translatedTitles": 5,
   "feeds": [
     {
       "source": "Dhaka Post",
@@ -16,7 +16,7 @@
     {
       "source": "Prothom Alo",
       "status": "ok",
-      "items": 5
+      "items": 0
     },
     {
       "source": "bdnews24",
@@ -26,12 +26,12 @@
     {
       "source": "The Business Standard",
       "status": "ok",
-      "items": 3
+      "items": 4
     },
     {
       "source": "The Daily Star",
       "status": "ok",
-      "items": 4
+      "items": 2
     },
     {
       "source": "Dhaka Tribune",
@@ -42,12 +42,12 @@
     {
       "source": "Jago News 24",
       "status": "ok",
-      "items": 8
+      "items": 11
     },
     {
       "source": "BBC News বাংলা",
       "status": "ok",
-      "items": 3
+      "items": 4
     },
     {
       "source": "BBC World",
@@ -57,10 +57,114 @@
     {
       "source": "UN News",
       "status": "ok",
-      "items": 0
+      "items": 6
     }
   ],
   "items": [
+    {
+      "id": "watch-0c3b3aff9cf7dd61",
+      "category": "intl",
+      "date": "2026-12-25",
+      "title": "Trump to sign bill restricting China&#039;s access to AI chips; Beijing threatens retaliation",
+      "title_bn": "ট্রাম্প এআই চিপে চীনের অ্যাক্সেস সীমাবদ্ধ করার বিল স্বাক্ষর করবেন; বেইজিং প্রতিশোধ নেওয়ার হুমকি দিচ্ছে",
+      "summary": "The legislation strengthens US export controls on advanced chips and chipmaking equipment amid heightened scrutiny of AI chip leader Nvidia&#039;s (NVDA.O), dealings with China.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/world/trump-sign-bill-restricting-chinas-access-ai-chips-beijing-threatens-retaliation-1642626",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-9b3bf2ed2d63e739",
+      "category": "bd",
+      "date": "2026-12-25",
+      "title": "শুভ বড়দিন আজ",
+      "title_bn": "",
+      "summary": "খ্রিস্টান ধর্মাবলম্বীদের সবচেয়ে বড় উৎসব শুভ বড়দিন আজ ২৫ ডিসেম্বর। দিনটি উপলক্ষে সরকারি ছুটি ঘোষণা করা হয়েছে এবং রাষ্ট্রপতি ও প্রধানমন্ত্রী পৃথক বাণী দিয়েছেন।",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/national/news/1193656",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-469e61f89da32478",
+      "category": "bd",
+      "date": "2026-12-25",
+      "title": "আইডিয়াল স্কুলে তিন শ্রেণির ভর্তি পরীক্ষার ফল প্রকাশ",
+      "title_bn": "",
+      "summary": "রাজধানীর মতিঝিল আইডিয়াল স্কুল অ্যান্ড কলেজের ২০২৭ শিক্ষাবর্ষে চতুর্থ, পঞ্চম ও ষষ্ঠ শ্রেণির ভর্তি পরীক্ষার ফল প্রকাশ করা হয়েছে...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/education/news/1193654",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-1dfd39f8b5b0fd48",
+      "category": "bd",
+      "date": "2026-12-25",
+      "title": "ইউপি নির্বাচন: প্রথম ধাপে ৫৭ হাজার ১৪৫ মনোনয়নপত্র দাখিল",
+      "title_bn": "",
+      "summary": "এর মধ্যে চেয়ারম্যান পদে ৬ হাজার ৩৬৫টি, সংরক্ষিত নারী সদস্য পদে ১০ হাজার ৯১৫টি এবং সাধারণ সদস্য পদে ৩৯ হাজার ৮৬৫টি মনোনয়নপত্র জমা পড়েছে",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/national/news/1193653",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-06b475170cbe3dc5",
+      "category": "bd",
+      "date": "2026-12-25",
+      "title": "বিটিভিকে দেশের এক নম্বর চ্যানেল হিসেবে গড়ে তুলতে হবে: প্রতিমন্ত্রী",
+      "title_bn": "",
+      "summary": "তথ্য ও সম্প্রচার প্রতিমন্ত্রী ইয়াসের খান চৌধুরী বলেছেন, বাংলাদেশ টেলিভিশনকে (বিটিভি) দেশের এক নম্বর টেলিভিশন চ্যানেল হিসেবে প্রতিষ্ঠিত করতে হবে।",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/national/news/1193652",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-8e39a25804547725",
+      "category": "bd",
+      "date": "2026-12-25",
+      "title": "শেখ হাসিনার ভারতে যাওয়া থেকে এখন পর্যন্ত যা যা ঘটেছে",
+      "title_bn": "",
+      "summary": "দেশ ছাড়ার প্রায় আড়াই বছরে কখনও ফেরার ঘোষণা, কখনও আদালতে বিচারের রায় আবার কখনও প্রত্যর্পণ ইস্যুতে আলোচনায় বাংলাদেশের ক্ষমতাচ্যুত সাবেক প্রধানমন্ত্রী শেখ হাসিনা। তিনি আসলেই দেশে ফিরতে চান, নাকি রাজনৈতিকভাবে আওয়ামী লীগের কর্মী-সমর্থকদের সক্রিয় রাখতেই তার এই কৌশল, এমন আলোচনাও রয়েছে।",
+      "source": "BBC News বাংলা",
+      "url": "https://www.bbc.com/bengali/articles/cqx22kze3928o?at_medium=RSS&at_campaign=rss",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-1172a9602ffd6bce",
+      "category": "intl",
+      "date": "2026-12-24",
+      "title": "UN rights chief ‘appalled’ by US plan to deport Somali refugees",
+      "title_bn": "সোমালীয় শরণার্থীদের বহিষ্কারের মার্কিন পরিকল্পনায় জাতিসংঘের মানবাধিকার প্রধান 'বিস্মিত'",
+      "summary": "UN human rights chief Volker Türk said on Thursday he was “appalled” by a United States decision to remove Somali refugees who have not obtained permanent resident status, urging the US Administration to drop the plan.",
+      "source": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169073",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-5b8b42226a137422",
+      "category": "intl",
+      "date": "2026-12-24",
+      "title": "WHO supports national emergency medical teams in conflict-ravaged Yemen",
+      "title_bn": "বিশ্ব স্বাস্থ্য সংস্থা সংঘাত-বিধ্বস্ত ইয়েমেনে জাতীয় জরুরি চিকিৎসা দলগুলিকে সহায়তা করছে",
+      "summary": "As the conflict in Yemen grinds on, struggling healthcare services are to continue receiving urgently needed expert medical support across three governorates from the UN World Health Organization (WHO), the UN agency announced on Thursday.",
+      "source": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169071",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
     {
       "id": "watch-51c84c966f9fbe68",
       "category": "bd",
@@ -470,7 +574,7 @@
       "date": "2026-12-24",
       "title": "রুনা লায়লা ও সাবিনা ইয়াসমিনের সঙ্গে প্রধানমন্ত্রীর কুশল বিনিময়",
       "title_bn": "",
-      "summary": "দেশের দুই কিংবদন্তি কণ্ঠশিল্পী রুনা লায়লা ও সাবিনা ইয়াসমিনের সঙ্গে কুশল বিনিময় করেছেন প্রধানমন্ত্রী...",
+      "summary": "রুনা লায়লা ও সাবিনা ইয়াসমিনের সঙ্গে প্রধানমন্ত্রীর কুশল বিনিময়",
       "source": "Jago News 24",
       "url": "https://www.jagonews24.com/national/news/1193642",
       "language": "bn",
@@ -483,22 +587,9 @@
       "date": "2026-12-24",
       "title": "শেখ হাসিনার ফেরার ঘোষণায় বেনাপোলে উত্তেজনা, তবুও সচল আমদানি-রপ্তানি",
       "title_bn": "",
-      "summary": "ক্ষমতাচ্যুত প্রধানমন্ত্রী শেখ হাসিনার দেশে ফেরার ঘোষণার পর থেকেই যশোরের বেনাপোল স্থলবন্দর ঘিরে বিজিবি, আইনশৃঙ্খলা বাহিনী ও রাজনৈতিক দলগুলো ব্যাপক তৎপর রয়েছে...",
+      "summary": "শেখ হাসিনার ফেরার ঘোষণায় বেনাপোলে উত্তেজনা, তবুও সচল আমদানি-রপ্তানি",
       "source": "Jago News 24",
       "url": "https://www.jagonews24.com/country/news/1193640",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-cef9d12cc72a8b9c",
-      "category": "bd",
-      "date": "2026-12-24",
-      "title": "শেখ হাসিনাকে যথাযথ প্রক্রিয়ায় দেশে ফিরতে হবে: শামা ওবায়েদ",
-      "title_bn": "",
-      "summary": "সাবেক প্রধানমন্ত্রী শেখ হাসিনাকে যথাযথ প্রক্রিয়ায় বাংলাদেশে ফিরতে হবে বলে মন্তব্য করেছেন পররাষ্ট্র প্রতিমন্ত্রী শামা ওবায়েদ ইসলাম",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/national/news/1193638",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
@@ -509,7 +600,7 @@
       "date": "2026-12-24",
       "title": "শিক্ষাপ্রতিষ্ঠানে অতিরিক্ত ফি আদায় করলেই ব্যবস্থা: ডিসি জাহিদ",
       "title_bn": "",
-      "summary": "সরকারি নির্দেশনা অমান্য করে কোনো শিক্ষাপ্রতিষ্ঠানে অতিরিক্ত ফি আদায় করা হলে সংশ্লিষ্টদের বিরুদ্ধে ব্যবস্থা নেওয়া হবে..",
+      "summary": "শিক্ষাপ্রতিষ্ঠানে অতিরিক্ত ফি আদায় করলেই ব্যবস্থা: ডিসি জাহিদ",
       "source": "Jago News 24",
       "url": "https://www.jagonews24.com/national/news/1193637",
       "language": "bn",
@@ -522,7 +613,7 @@
       "date": "2026-12-24",
       "title": "মুক্তিযুদ্ধ ও গণতন্ত্রে আ স ম রবের অবদান চিরস্মরণীয়: রাষ্ট্রপতি",
       "title_bn": "",
-      "summary": "রাষ্ট্রপতি বলেন, আ স ম আবদুর রব ছিলেন বাংলাদেশের স্বাধীনতা সংগ্রামের এক সাহসী ও অগ্রণী সংগঠক। স্বাধীনতার প্রাক্কালে তার নেতৃত্বে স্বাধীন বাংলাদেশের পতাকা...",
+      "summary": "মুক্তিযুদ্ধ ও গণতন্ত্রে আ স ম রবের অবদান চিরস্মরণীয়: রাষ্ট্রপতি",
       "source": "Jago News 24",
       "url": "https://www.jagonews24.com/national/news/1193635",
       "language": "bn",
@@ -538,6 +629,19 @@
       "summary": "আ স ম আবদুর রবের শূন্যতা সহজে পূরণ হওয়ার নয়: প্রধানমন্ত্রী",
       "source": "Jago News 24",
       "url": "https://www.jagonews24.com/national/news/1193631",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-cef9d12cc72a8b9c",
+      "category": "bd",
+      "date": "2026-12-24",
+      "title": "শেখ হাসিনাকে যথাযথ প্রক্রিয়ায় দেশে ফিরতে হবে: শামা ওবায়েদ",
+      "title_bn": "",
+      "summary": "সাবেক প্রধানমন্ত্রী শেখ হাসিনাকে যথাযথ প্রক্রিয়ায় বাংলাদেশে ফিরতে হবে বলে মন্তব্য করেছেন পররাষ্ট্র প্রতিমন্ত্রী শামা ওবায়েদ ইসলাম",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/national/news/1193638",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
@@ -734,110 +838,6 @@
       "source": "BBC News বাংলা",
       "url": "https://www.bbc.com/bengali/articles/c64ggp3yjl2yo?at_medium=RSS&at_campaign=rss",
       "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-8896d5482f4e7d62",
-      "category": "intl",
-      "date": "2026-12-23",
-      "title": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General",
-      "title_bn": "জাতিসংঘের সাধারণ পরিষদ ক্যাথরিন পোলার্ডকে অস্থায়ী মহাসচিব হিসেবে নিযুক্ত করেছে",
-      "summary": "Catherine Pollard has become the first woman to lead the United Nations, following her appointment by the General Assembly as Caretaker Secretary-General for a two-month period beginning on 1 January 2027.",
-      "source": "UN News",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169065",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-cb201eb7d68525b9",
-      "category": "intl",
-      "date": "2026-12-23",
-      "title": "WHO congratulates Kenya on ending Ebola, but upholds need for vigilance",
-      "title_bn": "কেन्याয় ইবোলা নির্মূলের জন্য WHO কেन्याকে অভিনন্দন জানাচ্ছে, কিন্তু সতর্ক থাকার প্রয়োজনীয়তার কথা জোর দিয়ে জানাচ্ছে",
-      "summary": "The World Health Organization (WHO) on Wednesday commended Kenya for being free of Ebola after completing 42 days without a confirmed case while underlining the need to remain alert amid ongoing transmission in the region.",
-      "source": "UN News",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169060",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-852966df98b21430",
-      "category": "bd",
-      "date": "2026-12-23",
-      "title": "Constitution’s core principles up for revision",
-      "title_bn": "সংবিধানের মূল নীতিগুলি সংশোধনের জন্য প্রস্তুত",
-      "summary": "The special parliamentary committee on constitutional amendments has proposed changes to the preamble and fundamental principles of the constitution in its draft recommendations, including the restoration of “absolute trust and faith in Almighty Allah”.",
-      "source": "The Daily Star",
-      "url": "https://www.thedailystar.net/news/bangladesh/news/constitutions-core-principles-revision-4368141",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-f3afbf4c280f9720",
-      "category": "bd",
-      "date": "2026-12-23",
-      "title": "Bangladesh Bank offers special loans for RMG wage payments",
-      "title_bn": "বাংলাদেশ ব্যাংক RMG মজুরি প্রদানের জন্য বিশেষ ঋণ প্রদান করে",
-      "summary": "Export-oriented factories can borrow up to two months' salaries",
-      "source": "The Daily Star",
-      "url": "https://www.thedailystar.net/business/news/bangladesh-bank-offers-special-loans-rmg-wage-payments-4368006",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-537561c6333402d7",
-      "category": "bd",
-      "date": "2026-12-23",
-      "title": "Malware campaign uses fake official files to target Bangladesh: experts",
-      "title_bn": "ম্যালওয়্যার প্রচারাভিযান বাংলাদেশে লক্ষ্যবস্তু করতে ভুয়ো সরকারি ফাইল ব্যবহার করছে: বিশেষজ্ঞরা",
-      "summary": "BGD e-GOV CIRT rated the threat “high” and alerted government offices, defence organisations, diplomatic missions and others",
-      "source": "The Daily Star",
-      "url": "https://www.thedailystar.net/business/news/malware-campaign-uses-fake-official-files-target-bangladesh-experts-4367786",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-2d0d802d420e27bc",
-      "category": "bd",
-      "date": "2026-12-23",
-      "title": "PRAN begins Bangladesh's first commercial egg exports",
-      "title_bn": "প্রান বাংলাদেশ থেকে প্রথম বাণিজ্যিক ডিম রপ্তানি শুরু করেছে",
-      "summary": "First consignment of 3.10 lakh eggs headed for Bhutan",
-      "source": "The Daily Star",
-      "url": "https://www.thedailystar.net/business/news/pran-begins-bangladeshs-first-commercial-egg-exports-4367781",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-05761a5c9e8c264b",
-      "category": "bd",
-      "date": "2026-12-23",
-      "title": "As Dhaka runs short of playgrounds, Aftabnagar’s turf industry boom",
-      "title_bn": "ঢাকার খেলার মাঠের সংখ্যা কম হওয়ায় আফতাবনগরের টার্ফ শিল্পের দ্রুত বিকাশ ঘটছে",
-      "summary": "Over the last couple of years, around 15 turfs have sprung up across the Aftabnagar area, offering residents recreational spaces. But with access dependent on paid bookings and the land earmarked for future development, this alternative to playgrounds remains exclusive and temporary",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/features/panorama/dhaka-runs-short-playgrounds-aftabnagars-turf-industry-boom-1641626",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-60a097a5ad7dc30d",
-      "category": "bd",
-      "date": "2026-12-23",
-      "title": "NCP says caretaker govt proposal deviates from July Charter consensus",
-      "title_bn": "এনসিপি বলেছে যে তত্ত্বাবধায়ক সরকারের প্রস্তাব জুলাই সনদের ঐকমত্য থেকে বিচ্যুত হয়েছে",
-      "summary": "The NCP said the formation of a special committee instead of a Constitution Reform Council and its reported attempts to alter provisions agreed upon under the July Charter constituted a clear departure from the national consensus.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/bangladesh/politics/ncp-says-caretaker-govt-proposal-deviates-july-charter-consensus-1641591",
-      "language": "en",
       "verified": false,
       "recordType": "publisher-headline"
     }
