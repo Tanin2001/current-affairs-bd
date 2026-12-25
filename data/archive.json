@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T04:39:51Z",
+  "updatedAt": "2026-12-25T13:03:31Z",
   "language": "bn",
   "description": "২০২৪ থেকে ১৪ ডিসেম্বর ২০২৬ পর্যন্ত বাছাই করা, উৎস-সংযুক্ত গুরুত্বপূর্ণ পরিবর্তন। এটি প্রাথমিক সংস্করণ; আরও যাচাই করা ঘটনা ধাপে ধাপে যোগ হবে।",
   "categories": [
@@ -26,6 +26,26 @@
           "text": "চট্টগ্রামে ৩৮ ইউপি নির্বাচনে মনোনয়ন জমা দিয়েছেন ১৯৫৬ প্রার্থী",
           "source": "Jago News 24",
           "url": "https://www.jagonews24.com/national/news/1193670",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-25",
+          "category": "জলবায়ু ও পরিবেশ",
+          "text": "কঙ্গোর রাজধানীতে ভয়াবহ বন্যায় ১১৫ জনের মৃত্যু, ক্ষতিগ্রস্ত ৫ হাজার ৬০০ পরিবার",
+          "source": "Prothom Alo",
+          "url": "https://www.prothomalo.com/world/africa/vie7jz2ep8",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-25",
+          "category": "বাংলাদেশ",
+          "text": "ফিনল্যান্ডে রুশ ক্ষেপণাস্ত্র ভূপাতিত, ন্যাটো সীমান্তে বাড়ছে উদ্বেগ",
+          "source": "Jago News 24",
+          "url": "https://www.jagonews24.com/international/news/1193826",
           "verified": false,
           "recordType": "publisher-headline",
           "language": "bn"
@@ -1130,6 +1150,16 @@
           "source": "আল জাজিরা",
           "url": "https://www.aljazeera.com/news/2026/2/8/timeline-of-past-bangladesh-elections-and-the-countrys-leaders",
           "verified": true
+        },
+        {
+          "date": "2026-12-25",
+          "category": "আন্তর্জাতিক",
+          "text": "Trump says will not veto US chip export control bill",
+          "source": "The Daily Star",
+          "url": "https://www.thedailystar.net/news/world/news/trump-says-will-not-veto-us-chip-export-control-bill-4369416",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
         }
       ]
     },
@@ -1139,6 +1169,16 @@
       "subtitle": "আন্তর্জাতিক রাজনীতি, সংস্থা, চুক্তি, সম্মেলন, বিজ্ঞান ও বৈশ্বিক পরিবর্তন",
       "icon": "🌍",
       "events": [
+        {
+          "date": "2026-12-25",
+          "category": "আন্তর্জাতিক",
+          "text": "Another train derails in Natore, disrupting rail links to 10 northern districts",
+          "source": "The Daily Star",
+          "url": "https://www.thedailystar.net/news/transport/news/another-train-derails-natore-disrupting-rail-links-10-northern-districts-4369391",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
         {
           "date": "2026-12-24",
           "category": "কূটনীতি ও আন্তর্জাতিক সম্পর্ক",
@@ -1875,7 +1915,7 @@
     }
   ],
   "lastAutomaticCheck": {
-    "checkedAt": "2026-12-25T04:39:51Z",
+    "checkedAt": "2026-12-25T13:03:31Z",
     "feedsOk": 8,
     "feedsTotal": 10,
     "newHeadlines": 4,
@@ -1903,7 +1943,7 @@
       {
         "source": "The Daily Star",
         "status": "ok",
-        "newItems": 0
+        "newItems": 2
       },
       {
         "source": "Dhaka Tribune",
@@ -1928,7 +1968,7 @@
       {
         "source": "UN News",
         "status": "ok",
-        "newItems": 2
+        "newItems": 0
       }
     ]
   },
