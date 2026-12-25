@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T22:28:59Z",
+  "updatedAt": "2026-12-25T04:39:51Z",
   "language": "bn",
   "description": "২০২৪ থেকে ১৪ ডিসেম্বর ২০২৬ পর্যন্ত বাছাই করা, উৎস-সংযুক্ত গুরুত্বপূর্ণ পরিবর্তন। এটি প্রাথমিক সংস্করণ; আরও যাচাই করা ঘটনা ধাপে ধাপে যোগ হবে।",
   "categories": [
@@ -10,6 +10,26 @@
       "subtitle": "রাজনীতি, সরকার, প্রশাসন, কূটনীতি, অর্থনীতি, আইন ও জাতীয় পরিবর্তন",
       "icon": "🇧🇩",
       "events": [
+        {
+          "date": "2026-12-25",
+          "category": "বাংলাদেশ",
+          "text": "গঙ্গা চুক্তি নিয়ে আসিফ নজরুলের লেখা: পুরোনো বিরোধ, নতুন চিন্তা",
+          "source": "Prothom Alo",
+          "url": "https://www.prothomalo.com/onnoalo/treatise/p8vqo0opxp",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-25",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "চট্টগ্রামে ৩৮ ইউপি নির্বাচনে মনোনয়ন জমা দিয়েছেন ১৯৫৬ প্রার্থী",
+          "source": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1193670",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
         {
           "date": "2026-12-24",
           "category": "কূটনীতি ও আন্তর্জাতিক সম্পর্ক",
@@ -1170,6 +1190,26 @@
           "language": "en"
         },
         {
+          "date": "2026-12-24",
+          "category": "আন্তর্জাতিক",
+          "text": "WHO supports national emergency medical teams in conflict-ravaged Yemen",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169071",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-24",
+          "category": "আন্তর্জাতিক",
+          "text": "UN urges ratification of cybercrime treaty as threat grows",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169069",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
           "date": "2026-12-23",
           "category": "আন্তর্জাতিক",
           "text": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
@@ -1835,10 +1875,10 @@
     }
   ],
   "lastAutomaticCheck": {
-    "checkedAt": "2026-12-24T22:28:59Z",
+    "checkedAt": "2026-12-25T04:39:51Z",
     "feedsOk": 8,
     "feedsTotal": 10,
-    "newHeadlines": 13,
+    "newHeadlines": 4,
     "feeds": [
       {
         "source": "Dhaka Post",
@@ -1848,7 +1888,7 @@
       {
         "source": "Prothom Alo",
         "status": "ok",
-        "newItems": 3
+        "newItems": 1
       },
       {
         "source": "bdnews24",
@@ -1858,12 +1898,12 @@
       {
         "source": "The Business Standard",
         "status": "ok",
-        "newItems": 2
+        "newItems": 0
       },
       {
         "source": "The Daily Star",
         "status": "ok",
-        "newItems": 2
+        "newItems": 0
       },
       {
         "source": "Dhaka Tribune",
@@ -1873,12 +1913,12 @@
       {
         "source": "Jago News 24",
         "status": "ok",
-        "newItems": 5
+        "newItems": 1
       },
       {
         "source": "BBC News বাংলা",
         "status": "ok",
-        "newItems": 1
+        "newItems": 0
       },
       {
         "source": "BBC World",
@@ -1888,7 +1928,7 @@
       {
         "source": "UN News",
         "status": "ok",
-        "newItems": 0
+        "newItems": 2
       }
     ]
   },
