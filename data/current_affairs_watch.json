@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-25T08:21:23+06:00",
+  "checkedAt": "2026-12-25T12:18:36+06:00",
   "status": "warning",
   "feedSuccess": 8,
   "feedTotal": 10,
-  "newItems": 12,
-  "translatedTitles": 5,
+  "newItems": 4,
+  "translatedTitles": 2,
   "feeds": [
     {
       "source": "Dhaka Post",
@@ -26,12 +26,12 @@
     {
       "source": "The Business Standard",
       "status": "ok",
-      "items": 4
+      "items": 3
     },
     {
       "source": "The Daily Star",
       "status": "ok",
-      "items": 2
+      "items": 1
     },
     {
       "source": "Dhaka Tribune",
@@ -42,7 +42,7 @@
     {
       "source": "Jago News 24",
       "status": "ok",
-      "items": 11
+      "items": 0
     },
     {
       "source": "BBC News বাংলা",
@@ -52,15 +52,41 @@
     {
       "source": "BBC World",
       "status": "ok",
-      "items": 1
+      "items": 0
     },
     {
       "source": "UN News",
       "status": "ok",
-      "items": 6
+      "items": 0
     }
   ],
   "items": [
+    {
+      "id": "watch-c9c4317c9907ff0c",
+      "category": "bd",
+      "date": "2026-12-25",
+      "title": "Money, family and future: Marsh opens up on blockbuster PSL move",
+      "title_bn": "অর্থ, পরিবার এবং ভবিষ্যত: মার্শ ব্লকবাস্টার পিএসএল পদক্ষেপের বিষয়ে খোলেন",
+      "summary": "The Australian all-rounder recently signed a three-year deal worth USD 8.4 million with the Kingsmen, making him the highest-paid player in PSL history. The agreement, worth USD 2.8 million per season, is also among the most lucrative contracts in franchise T20 cricket.",
+      "source": "The Daily Star",
+      "url": "https://www.thedailystar.net/sports/cricket/news/money-family-and-future-marsh-opens-blockbuster-psl-move-4369266",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-c750cd41f671f035",
+      "category": "bd",
+      "date": "2026-12-25",
+      "title": "First anniversary of Tarique Rahman&#039;s homecoming: A journey from exile to responsibility",
+      "title_bn": "তারেক রহমানের স্বদেশ প্রত্যাবর্তনের প্রথম বার্ষিকী: প্রবাস থেকে দায়িত্বে যাত্রা",
+      "summary": "His journey from exile to the highest office in the country is an extraordinary chapter in Bangladesh&#039;s political history.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/bangladesh/politics/first-anniversary-tarique-rahmans-homecoming-journey-exile-responsibility",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
     {
       "id": "watch-0c3b3aff9cf7dd61",
       "category": "intl",
@@ -127,10 +153,23 @@
       "recordType": "publisher-headline"
     },
     {
+      "id": "watch-076e0ae27b8b3b91",
+      "category": "bd",
+      "date": "2026-12-25",
+      "title": "পত্রিকা: 'শেখ হাসিনার ঘোষণা নিয়ে সরকারের শক্ত প্রস্তুতি'",
+      "title_bn": "",
+      "summary": "আজ ঢাকা থেকে প্রকাশিত পত্রিকায় ক্ষমতাচ্যুত সাবেক প্রধানমন্ত্রী শেখ হাসিনার দেশে ফেরার ঘোষণাকে কেন্দ্র করে নাশকতা ও সরকারের প্রস্তুতি; সাইবার হামলায় ব্যাংক থেকে অর্থ চুরি ও উদ্ধার; চীনের জে-১০সিই যুদ্ধবিমান কিনতে চুক্তি সই করেছে ঢাকা - এসব খবর গুরুত্ব পেয়েছে।",
+      "source": "BBC News বাংলা",
+      "url": "https://www.bbc.com/bengali/articles/c6d99nwy4z1eo?at_medium=RSS&at_campaign=rss",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
       "id": "watch-8e39a25804547725",
       "category": "bd",
       "date": "2026-12-25",
-      "title": "শেখ হাসিনার ভারতে যাওয়া থেকে এখন পর্যন্ত যা যা ঘটেছে",
+      "title": "ক্ষমতাচ্যুত হয়ে শেখ হাসিনার ভারতে যাওয়া থেকে এখন পর্যন্ত যা যা ঘটেছে",
       "title_bn": "",
       "summary": "দেশ ছাড়ার প্রায় আড়াই বছরে কখনও ফেরার ঘোষণা, কখনও আদালতে বিচারের রায় আবার কখনও প্রত্যর্পণ ইস্যুতে আলোচনায় বাংলাদেশের ক্ষমতাচ্যুত সাবেক প্রধানমন্ত্রী শেখ হাসিনা। তিনি আসলেই দেশে ফিরতে চান, নাকি রাজনৈতিকভাবে আওয়ামী লীগের কর্মী-সমর্থকদের সক্রিয় রাখতেই তার এই কৌশল, এমন আলোচনাও রয়েছে।",
       "source": "BBC News বাংলা",
@@ -798,45 +837,6 @@
       "summary": "ঢাকায় অবস্থানরত কূটনীতিকদের দেশের সর্বশেষ রাজনৈতিক পরিস্থিতি, সার্বিক অবস্থা এবং নিরাপত্তা সংক্রান্ত বিষয় অবহিত করেছে পররাষ্ট্র মন্ত্রণালয়...",
       "source": "Jago News 24",
       "url": "https://www.jagonews24.com/national/news/1193309",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-91925706ee28d66a",
-      "category": "bd",
-      "date": "2026-12-24",
-      "title": "নতুন বছরে করজাল বাড়ানোয় নজর এনবিআরের",
-      "title_bn": "",
-      "summary": "চলতি (২০২৬-২৭) অর্থবছরে রাজস্ব আদায়ের লক্ষ্যমাত্রা ছয় লাখ চার হাজার কোটি টাকা, যা আগের অর্থবছরের তুলনায় প্রায় ৪৬ শতাংশ বেশি। চলতি মেয়াদে ক্ষমতাসীন দল বিএনপির প্রথম বাজেটের...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/economy/news/1193307",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-1ca409d9d5c12926",
-      "category": "intl",
-      "date": "2026-12-24",
-      "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
-      "title_bn": "জেলেনস্কি এবং পুতিন বলেছেন যে ইউক্রেন এবং মিত্ররা বর্ধিত করার আহ্বান জানিয়ে যুদ্ধবিরতি মূলত ধরে রেখেছে",
-      "summary": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-00e8d12e203e58e1",
-      "category": "bd",
-      "date": "2026-12-24",
-      "title": "চীনের কাছ থেকে ২০টি জে-১০ সি ই যুদ্ধবিমান কেনার চুক্তি করল বাংলাদেশ",
-      "title_bn": "",
-      "summary": "বিএনপি সরকারের সময় চুক্তিটি সই হলেও এর কাজ শুরু হয়েছিল সাবেক অন্তর্বর্তী সরকারের মেয়াদে।",
-      "source": "BBC News বাংলা",
-      "url": "https://www.bbc.com/bengali/articles/c64ggp3yjl2yo?at_medium=RSS&at_campaign=rss",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
