@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-25T15:48:19Z",
+  "checkedAt": "2026-12-25T21:22:04Z",
   "purpose": "availability-only; not proof of a current vacancy",
   "sources": [
     {
@@ -44,7 +44,7 @@
       "httpStatus": 200,
       "finalUrl": "https://bpsc.gov.bd",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 94999,
+      "bytesRead": 95002,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -99,7 +99,7 @@
       "httpStatus": 200,
       "finalUrl": "https://bjsc.gov.bd",
       "contentType": "text/html",
-      "bytesRead": 47429,
+      "bytesRead": 45265,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -216,7 +216,7 @@
       "httpStatus": 200,
       "finalUrl": "https://mopa.gov.bd/",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 190929,
+      "bytesRead": 189173,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -233,7 +233,7 @@
       "httpStatus": 200,
       "finalUrl": "https://railway.gov.bd/",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 149973,
+      "bytesRead": 149975,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -257,7 +257,7 @@
       "httpStatus": 200,
       "finalUrl": "https://bangladesh.gov.bd/",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 136630,
+      "bytesRead": 136282,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -578,7 +578,7 @@
       "httpStatus": 200,
       "finalUrl": "https://www.worklybd.com/jobs",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 194621,
+      "bytesRead": 194849,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -636,7 +636,7 @@
       "httpStatus": 200,
       "finalUrl": "https://jobshathi.com/sources",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 467079,
+      "bytesRead": 466660,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,

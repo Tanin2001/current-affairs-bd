@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-25T21:47:59+06:00",
+  "checkedAt": "2026-12-26T03:21:45+06:00",
   "status": "warning",
   "feedSuccess": 8,
   "feedTotal": 10,
-  "newItems": 20,
-  "translatedTitles": 10,
+  "newItems": 8,
+  "translatedTitles": 5,
   "feeds": [
     {
       "source": "Dhaka Post",
@@ -16,7 +16,7 @@
     {
       "source": "Prothom Alo",
       "status": "ok",
-      "items": 0
+      "items": 1
     },
     {
       "source": "bdnews24",
@@ -26,12 +26,12 @@
     {
       "source": "The Business Standard",
       "status": "ok",
-      "items": 3
+      "items": 6
     },
     {
       "source": "The Daily Star",
       "status": "ok",
-      "items": 4
+      "items": 1
     },
     {
       "source": "Dhaka Tribune",
@@ -42,12 +42,12 @@
     {
       "source": "Jago News 24",
       "status": "ok",
-      "items": 6
+      "items": 4
     },
     {
       "source": "BBC News বাংলা",
       "status": "ok",
-      "items": 4
+      "items": 3
     },
     {
       "source": "BBC World",
@@ -127,6 +127,45 @@
       "recordType": "publisher-headline"
     },
     {
+      "id": "watch-94bf5ee035fcc736",
+      "category": "bd",
+      "date": "2026-12-25",
+      "title": "Maharashtra onion farmers threaten protest, seek reopening of Bangladesh market",
+      "title_bn": "মহারাষ্ট্রের পেঁয়াজ চাষীরা বিক্ষোভের হুমকি দিয়ে বাংলাদেশের বাজারের পুনরায় খোলার দাবি জানালেন",
+      "summary": "Growers demand Rs40/kg minimum price as export restrictions and falling rates squeeze earnings.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/world/south-asia/maharashtra-onion-farmers-threaten-protest-seek-reopening-bangladesh-market-1643011",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-edaf8a6a38fe7921",
+      "category": "bd",
+      "date": "2026-12-25",
+      "title": "Household budgets strained as food prices remain high",
+      "title_bn": "খাবারের দাম এখনও বেশি থাকায় পরিবারের বাজেট টানটান",
+      "summary": "Vegetables, fish and meat continue to strain household budgets.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/bangladesh/household-budgets-strained-food-prices-remain-high-1643016",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-3b8f96163d9779b5",
+      "category": "bd",
+      "date": "2026-12-25",
+      "title": "High interest rates, soaring costs among four challenges facing housing sector: REHAB",
+      "title_bn": "আবাসন শিল্পে চারটি চ্যালেঞ্জের মধ্যে উচ্চ সুদের হার, ক্রমবর্ধমান খরচ: রিয়াব",
+      "summary": "Bangladesh&#039;s housing shortfall could reach 2.21 crore units by 2047 from the current 60 lakh, REHAB says, urging long-term policy support for high-rise housing.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/bangladesh/high-interest-rates-soaring-costs-among-four-challenges-facing-housing-sector-rehab",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
       "id": "watch-76312ae31b94d94b",
       "category": "bd",
       "date": "2026-12-25",
@@ -192,6 +231,71 @@
       "recordType": "publisher-headline"
     },
     {
+      "id": "watch-83f1f849dca8702c",
+      "category": "bd",
+      "date": "2026-12-25",
+      "title": "‘নাগরিক সংহতি পরিষদ’ নামের নতুন প্ল্যাটফর্মের আত্মপ্রকাশ",
+      "title_bn": "",
+      "summary": "সংগঠনটির পক্ষ থেকে জানানো হয়েছে, এটি কোনো রাজনৈতিক দল নয়। সংগঠনটি নির্বাচনে অংশ নেবে না কিংবা কোনো রাজনৈতিক দলের পক্ষে বা বিপক্ষে প্রচারণা চালাবে না।",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/bangladesh/nerd5nnlef",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-1c189fc2d900c75f",
+      "category": "bd",
+      "date": "2026-12-25",
+      "title": "ইআরএফের সভাপতি রাশিদুল, সাধারণ সম্পাদক মিজানুর",
+      "title_bn": "",
+      "summary": "ইকোনমিক রিপোর্টার্স ফোরামের (ইআরএফ) ২০২৭-২৮ মেয়াদের কার্যনির্বাহী কমিটির নির্বাচনে সভাপতি নির্বাচিত হয়েছেন বাংলাদেশ সংবাদ সংস্থার (বাসস) বিজনেস এডিটর এস এম রাশিদুল ইসলাম। সাধারণ সম্পাদক নির্বাচিত হয়েছেন...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/mass-media/news/1193879",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-4bdf74dd6cab285a",
+      "category": "bd",
+      "date": "2026-12-25",
+      "title": "মুক্তিযুদ্ধের রণকৌশল বদলে দেওয়া সেই তেলিয়াপাড়া বৈঠক এবার পাঠ্যবইয়ে",
+      "title_bn": "",
+      "summary": "মুক্তিযুদ্ধের রণকৌশল বদলে দেওয়া সেই তেলিয়াপাড়া বৈঠক এবার পাঠ্যবইয়ে",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/country/news/1193873",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-7e62a0ee0f401cc9",
+      "category": "bd",
+      "date": "2026-12-25",
+      "title": "সরকারের নির্বাচনি ইশতেহার বাস্তবায়ন কর্মকর্তাদের রাষ্ট্রীয় দায়িত্ব",
+      "title_bn": "",
+      "summary": "সরকারের নির্বাচনি ইশতেহার বাস্তবায়ন কর্মকর্তাদের রাষ্ট্রীয় দায়িত্ব",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/national/news/1193869",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-3089a2b8e1619acd",
+      "category": "intl",
+      "date": "2026-12-25",
+      "title": "মালয়েশিয়ার মন্ত্রিসভা বহালে রাজার নির্দেশ মানার ঘোষণা প্রধানমন্ত্রীর",
+      "title_bn": "",
+      "summary": "মালয়েশিয়ার মন্ত্রিসভা বহালে রাজার নির্দেশ মানার ঘোষণা প্রধানমন্ত্রীর",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/probash/news/1193862",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
       "id": "watch-d10061111abfb1bc",
       "category": "bd",
       "date": "2026-12-25",
@@ -205,32 +309,6 @@
       "recordType": "publisher-headline"
     },
     {
-      "id": "watch-4bdf74dd6cab285a",
-      "category": "bd",
-      "date": "2026-12-25",
-      "title": "মুক্তিযুদ্ধের রণকৌশল বদলে দেওয়া সেই তেলিয়াপাড়া বৈঠক এবার পাঠ্যবইয়ে",
-      "title_bn": "",
-      "summary": "হবিগঞ্জের মাধবপুর উপজেলার ঐতিহাসিক তেলিয়াপাড়া বৈঠক ও মুক্তিযুদ্ধের ইতিহাস এবার পাঠ্যবইয়ে যুক্ত হয়েছে.....",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/country/news/1193873",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-7e62a0ee0f401cc9",
-      "category": "bd",
-      "date": "2026-12-25",
-      "title": "সরকারের নির্বাচনি ইশতেহার বাস্তবায়ন কর্মকর্তাদের রাষ্ট্রীয় দায়িত্ব",
-      "title_bn": "",
-      "summary": "জনগণের ভোটে নির্বাচিত সরকারের নির্বাচনি ইশতেহার বাস্তবায়ন কর্মকর্তাদের রাষ্ট্রীয় দায়িত্ব। জনগণের কাছে দেওয়া প্রতিশ্রুতি বাস্তবায়নে প্রশাসনের প্রতিটি স্তরের কর্মকর্তাকে...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/national/news/1193869",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
       "id": "watch-e974324fa0159014",
       "category": "bd",
       "date": "2026-12-25",
@@ -239,19 +317,6 @@
       "summary": "বাংলাদেশের ক্ষমতাচ্যুত সাবেক প্রধানমন্ত্রী শেখ হাসিনার দেশে ফেরার ঘোষণার পর ভারতের পশ্চিমবঙ্গের পেট্রাপোল সীমান্তে সতর্কতা ও নজরদারি বাড়ানো হয়েছে...",
       "source": "Jago News 24",
       "url": "https://www.jagonews24.com/international/news/1193866",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-3089a2b8e1619acd",
-      "category": "intl",
-      "date": "2026-12-25",
-      "title": "মালয়েশিয়ার মন্ত্রিসভা বহালে রাজার নির্দেশ মানার ঘোষণা প্রধানমন্ত্রীর",
-      "title_bn": "",
-      "summary": "মালয়েশিয়ার উপপ্রধানমন্ত্রী দাতুক সেরি ড. আহমাদ জাহিদ হামিদির পদত্যাগপত্র গ্রহণের জন্য দেশটির রাজা সুলতান ইব্রাহিমের কাছে আনুষ্ঠানিকভাবে পরামর্শ দিয়েছেন প্রধানমন্ত্রী দাতুক সেরি আনোয়ার ইব্রাহিম। একই সঙ্গে মন্ত্রিসভার সব মন্ত্রী ও উপমন্ত্রীকে...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/probash/news/1193862",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
@@ -772,71 +837,6 @@
       "summary": "আজ বৃহস্পতিবার সকাল ১০টা ৩৫ মিনিটে রূপপুর পারমাণবিক বিদ্যুৎকেন্দ্র থেকে জাতীয় গ্রিডে পরীক্ষামূলকভাবে বিদ্যুৎ সরবরাহ শুরু হয়। এবার ৩১ ডিসেম্বর পর্যন্ত পরীক্ষামূলক বিদ্যুৎ সরবরাহ অব্যাহত থাকবে।",
       "source": "Prothom Alo",
       "url": "https://www.prothomalo.com/bangladesh/djqsh3m4hc",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-bc3e2ab50e95dc16",
-      "category": "bd",
-      "date": "2026-12-24",
-      "title": "এবার শিক্ষাবর্ষ শুরুর আগেই নতুন বই পাচ্ছে শিক্ষার্থীরা",
-      "title_bn": "",
-      "summary": "চতুর্থ ও ষষ্ঠ শ্রেণিতে যুক্ত হলো নতুন চারটি বই। এবার মুক্তিযুদ্ধ ও ইতিহাসের বিভিন্ন বিষয়ে পরিবর্তন এনেছে এনসিটিবি।",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/education/1pfaw2qhqw",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-3cbd96f5c03b4c62",
-      "category": "bd",
-      "date": "2026-12-24",
-      "title": "আ স ম আবদুর রবের মৃত্যুতে এনসিপির শোক",
-      "title_bn": "",
-      "summary": "স্বাধীন বাংলার প্রথম মানচিত্রখচিত পতাকা উত্তোলক, মুক্তিযুদ্ধের অন্যতম সংগঠক, ডাকসুর সাবেক ভিপি",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/politics/news/1193648",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-fe805baeacc1840c",
-      "category": "bd",
-      "date": "2026-12-24",
-      "title": "ইউপি নির্বাচন চলাকালেও এনআইডি সেবা চালু থাকবে",
-      "title_bn": "",
-      "summary": "জরুরি চিকিৎসা, বিদেশযাত্রা, উচ্চশিক্ষা, পাসপোর্ট ও চাকরিসহ বিশেষ প্রয়োজনে নাগরিকদের জন্য এসব সেবা চালু রাখতে মাঠ কর্মকর্তাদের নির্দেশনা দিয়েছে নির্বাচন কমিশন (ইসি)।",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/national/news/1193646",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-0983faa59106bfa0",
-      "category": "bd",
-      "date": "2026-12-24",
-      "title": "রুনা লায়লা ও সাবিনা ইয়াসমিনের সঙ্গে প্রধানমন্ত্রীর কুশল বিনিময়",
-      "title_bn": "",
-      "summary": "রুনা লায়লা ও সাবিনা ইয়াসমিনের সঙ্গে প্রধানমন্ত্রীর কুশল বিনিময়",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/national/news/1193642",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-bf6cd7fb698587f4",
-      "category": "bd",
-      "date": "2026-12-24",
-      "title": "শেখ হাসিনার ফেরার ঘোষণায় বেনাপোলে উত্তেজনা, তবুও সচল আমদানি-রপ্তানি",
-      "title_bn": "",
-      "summary": "শেখ হাসিনার ফেরার ঘোষণায় বেনাপোলে উত্তেজনা, তবুও সচল আমদানি-রপ্তানি",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/country/news/1193640",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
