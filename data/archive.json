@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T13:03:31Z",
+  "updatedAt": "2026-12-25T22:29:36Z",
   "language": "bn",
   "description": "২০২৪ থেকে ১৪ ডিসেম্বর ২০২৬ পর্যন্ত বাছাই করা, উৎস-সংযুক্ত গুরুত্বপূর্ণ পরিবর্তন। এটি প্রাথমিক সংস্করণ; আরও যাচাই করা ঘটনা ধাপে ধাপে যোগ হবে।",
   "categories": [
@@ -49,6 +49,56 @@
           "verified": false,
           "recordType": "publisher-headline",
           "language": "bn"
+        },
+        {
+          "date": "2026-12-25",
+          "category": "আন্তর্জাতিক",
+          "text": "Trump says will not veto US chip export control bill",
+          "source": "The Daily Star",
+          "url": "https://www.thedailystar.net/news/world/news/trump-says-will-not-veto-us-chip-export-control-bill-4369416",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-25",
+          "category": "বাংলাদেশ",
+          "text": "রূপপুর পারমাণবিক বিদ্যুৎকেন্দ্রে রুশ কর্মীদের মৃত্যুর পেছনে কী",
+          "source": "Prothom Alo",
+          "url": "https://www.prothomalo.com/bangladesh/j5jj3nhrq7",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-25",
+          "category": "অর্থনীতি ও পরিসংখ্যান",
+          "text": "Household budgets strained as food prices remain high",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/household-budgets-strained-food-prices-remain-high-1643016",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-25",
+          "category": "আন্তর্জাতিক",
+          "text": "High interest rates, soaring costs among four challenges facing housing sector: REHAB",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/high-interest-rates-soaring-costs-among-four-challenges-facing-housing-sector-rehab",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-25",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "President urges better use of health budget to expand access to care",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/president-urges-better-use-health-budget-expand-access-care-1642966",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
         },
         {
           "date": "2026-12-24",
@@ -1150,16 +1200,6 @@
           "source": "আল জাজিরা",
           "url": "https://www.aljazeera.com/news/2026/2/8/timeline-of-past-bangladesh-elections-and-the-countrys-leaders",
           "verified": true
-        },
-        {
-          "date": "2026-12-25",
-          "category": "আন্তর্জাতিক",
-          "text": "Trump says will not veto US chip export control bill",
-          "source": "The Daily Star",
-          "url": "https://www.thedailystar.net/news/world/news/trump-says-will-not-veto-us-chip-export-control-bill-4369416",
-          "verified": false,
-          "recordType": "publisher-headline",
-          "language": "en"
         }
       ]
     },
@@ -1915,7 +1955,7 @@
     }
   ],
   "lastAutomaticCheck": {
-    "checkedAt": "2026-12-25T13:03:31Z",
+    "checkedAt": "2026-12-25T22:29:36Z",
     "feedsOk": 8,
     "feedsTotal": 10,
     "newHeadlines": 4,
@@ -1938,12 +1978,12 @@
       {
         "source": "The Business Standard",
         "status": "ok",
-        "newItems": 0
+        "newItems": 3
       },
       {
         "source": "The Daily Star",
         "status": "ok",
-        "newItems": 2
+        "newItems": 0
       },
       {
         "source": "Dhaka Tribune",
@@ -1953,7 +1993,7 @@
       {
         "source": "Jago News 24",
         "status": "ok",
-        "newItems": 1
+        "newItems": 0
       },
       {
         "source": "BBC News বাংলা",
