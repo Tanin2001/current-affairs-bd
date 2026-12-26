@@ -858,6 +858,10 @@ def _normalize_alljobs_record(record, sector, old_by_id):
         return None
     if deadline and dt.date.fromisoformat(deadline) < TODAY:
         return None
+    # Private-sector cards must carry a source-reported, future deadline.
+    # A missing deadline is not evidence that an application is still open.
+    if sector == "private" and not deadline:
+        return None
     # Do not disguise an employer name as a job title (or vice versa).
     # Skip incomplete API rows instead of publishing misleading job cards.
     if not (title_en or title_bn) or not (org_en or org_bn) or not primary_id:
@@ -951,7 +955,7 @@ def collect_jobs():
         if api_items:
             private_items = collect_jagojobs_private(old_by_id)
             api_items.extend(private_items)
-            private_open = [x for x in api_items if x.get("sector") == "private" and x.get("status") in (None, "open", "live") and (not x.get("end") or x.get("end") >= TODAY.isoformat())]
+            private_open = [x for x in api_items if x.get("sector") == "private" and x.get("status") in (None, "open", "live") and x.get("end") and x.get("end") >= TODAY.isoformat()]
             old_private_ids = {x.get("id") for x in old_by_id.values() if x.get("sector") == "private" and x.get("status") in (None, "open", "live")}
             new_private_ids = {x.get("id") for x in private_open}
             PRIVATE_JOB_STATUS = {
