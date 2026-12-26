@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-26T17:03:05+06:00",
+  "checkedAt": "2026-12-26T23:43:29+06:00",
   "status": "warning",
   "feedSuccess": 8,
   "feedTotal": 10,
-  "newItems": 14,
-  "translatedTitles": 5,
+  "newItems": 8,
+  "translatedTitles": 0,
   "feeds": [
     {
       "source": "Dhaka Post",
@@ -16,7 +16,7 @@
     {
       "source": "Prothom Alo",
       "status": "ok",
-      "items": 4
+      "items": 1
     },
     {
       "source": "bdnews24",
@@ -31,7 +31,7 @@
     {
       "source": "The Daily Star",
       "status": "ok",
-      "items": 0
+      "items": 1
     },
     {
       "source": "Dhaka Tribune",
@@ -42,12 +42,12 @@
     {
       "source": "Jago News 24",
       "status": "ok",
-      "items": 4
+      "items": 2
     },
     {
       "source": "BBC News বাংলা",
       "status": "ok",
-      "items": 2
+      "items": 0
     },
     {
       "source": "BBC World",
@@ -57,10 +57,75 @@
     {
       "source": "UN News",
       "status": "ok",
-      "items": 4
+      "items": 3
     }
   ],
   "items": [
+    {
+      "id": "watch-003c090fb7ab8d58",
+      "category": "intl",
+      "date": "2026-12-26",
+      "title": "‘It is never the same work’: The field veterans behind the UN’s biggest emergency aid hub",
+      "title_bn": "",
+      "summary": "The 22 people who run the largest of the UN’s five emergency aid depots, located in Dubai, include veterans of field operations around the world.",
+      "source": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169068",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-2371f35629f182a3",
+      "category": "bd",
+      "date": "2026-12-26",
+      "title": "Where have the runs gone in D3 T20?",
+      "title_bn": "",
+      "summary": "Shortly after Saturday's match, in which Citizens Bank suffered a crushing 75-run defeat, Bangladesh Cricket Board (BCB) president Tamim Iqbal inspected the wicket alongside Seven Rings captain Mushfiqur Rahim and head curator Tony Hemming. The inspection came amid growing scrutiny of the playing surfaces, which have become one of the major talking points of the inaugural tournament.",
+      "source": "The Daily Star",
+      "url": "https://www.thedailystar.net/sports/cricket/news/where-have-the-runs-gone-d3-t20-4370266",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-b0515735df407817",
+      "category": "bd",
+      "date": "2026-12-26",
+      "title": "Teachers won&#039;t have to take to streets to realise legitimate their demands: Milon",
+      "title_bn": "",
+      "summary": "He says more than 1,000 teachers and employees who had missed their retirement and welfare benefits between 2012 and 2023 have also received their payments.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/bangladesh/education/teachers-wont-have-take-streets-realise-legitimate-their-demands-milon-1643621",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-2724e33ea89e51ea",
+      "category": "bd",
+      "date": "2026-12-26",
+      "title": "Import-export via Benapole to remain suspended for two days",
+      "title_bn": "",
+      "summary": "The C&F Agents Association announces the closure for 27-28 December, citing the prevailing situation in the country.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/economy/import-export-benapole-remain-suspended-two-days-1643526",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-55e289d88901e36a",
+      "category": "bd",
+      "date": "2026-12-26",
+      "title": "Group checks passengers&#039; phones, assaults some at Dhaleshwari toll plaza near Padma Bridge: Eyewitness account",
+      "title_bn": "",
+      "summary": "An eyewitness account by a TBS journalist describes how a group of around 300-400 people stopped vehicles coming from the Faridpur-Bhanga direction, searched passengers&#039; phones and allegedly beat some after finding photographs linked to the AL.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/bangladesh/group-checks-passengers-phones-assaults-some-dhaleshwari-toll-plaza-near-padma-bridge",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
     {
       "id": "watch-5f2ad009627a7266",
       "category": "bd",
@@ -110,6 +175,19 @@
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/features/panorama/rebel-rival-minister-many-lives-asm-abdur-rab-1643056",
       "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-551ef901da1db1f5",
+      "category": "bd",
+      "date": "2026-12-26",
+      "title": "বেনাপোল স্থলবন্দরে আমদানি-রপ্তানি বন্ধের ঘোষণা সিঅ্যান্ডএফ অ্যাসোসিয়েশনের, জানে না কর্তৃপক্ষ",
+      "title_bn": "",
+      "summary": "",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/bangladesh/district/ocmjnjby68",
+      "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
     },
@@ -192,6 +270,32 @@
       "recordType": "publisher-headline"
     },
     {
+      "id": "watch-eb53e49a5b0b4376",
+      "category": "intl",
+      "date": "2026-12-26",
+      "title": "দিল্লিতে গৃহবন্দি হাসিনা: আসিফ মাহমুদ",
+      "title_bn": "",
+      "summary": "ক্ষমতাচ্যুত সাবেক প্রধানমন্ত্রী ও আওয়ামী লীগের (কার্যক্রম নিষিদ্ধ) সভাপতি শেখ হাসিনা ভারতের রাজধানী নয়াদিল্লিতে গৃহবন্দি অবস্থায় রয়েছেন বলে দাবি করেছেন জাতীয় নাগরিক পার্টির (এনসিপি) সিনিয়র যুগ্ম সদস্য সচিব আসিফ মাহমুদ সজীব ভূঁইয়া...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/politics/news/1194204",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-2b1dd6207f7ce58d",
+      "category": "bd",
+      "date": "2026-12-26",
+      "title": "আ’লীগের নৈরাজ্যের প্রতিবাদে রাজধানীর বিভিন্ন এলাকায় জামায়াতের বিক্ষোভ",
+      "title_bn": "",
+      "summary": "আ’লীগের নৈরাজ্যের প্রতিবাদে রাজধানীর বিভিন্ন এলাকায় জামায়াতের বিক্ষোভ",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/politics/news/1194192",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
       "id": "watch-98b891423bee5e32",
       "category": "bd",
       "date": "2026-12-26",
@@ -266,6 +370,19 @@
       "source": "Jago News 24",
       "url": "https://www.jagonews24.com/country/news/1193893",
       "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-a1b356672d5c2536",
+      "category": "intl",
+      "date": "2026-12-26",
+      "title": "Why are tensions high between the US and Cuba right now?",
+      "title_bn": "কেন মার্কিন যুক্তরাষ্ট্র এবং কিউবার মধ্যে উত্তেজনা এই মুহূর্তে উচ্চ?",
+      "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+      "language": "en",
       "verified": false,
       "recordType": "publisher-headline"
     },
@@ -621,19 +738,6 @@
       "recordType": "publisher-headline"
     },
     {
-      "id": "watch-a1b356672d5c2536",
-      "category": "intl",
-      "date": "2026-12-25",
-      "title": "Why are tensions high between the US and Cuba right now?",
-      "title_bn": "কেন মার্কিন যুক্তরাষ্ট্র এবং কিউবার মধ্যে উত্তেজনা এই মুহূর্তে উচ্চ?",
-      "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
       "id": "watch-32ec5de9047fa41f",
       "category": "bd",
       "date": "2026-12-25",
@@ -733,110 +837,6 @@
       "summary": "Left-handed Kishan's 54-ball knock, laced with seven fours and two sixes, guided India to 191-8 after being invited to bat in Cuttack. Sri Lanka managed just 161-7 despite a late push by Tharindu Ratnayake, who hit an unbeaten 50, as India took an unassailable 2-0 lead in the three-match series.",
       "source": "The Daily Star",
       "url": "https://www.thedailystar.net/sports/cricket/news/kishans-82-leads-india-t20-series-win-over-sri-lanka-4368906",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-2943603b9084b1e5",
-      "category": "bd",
-      "date": "2026-12-24",
-      "title": "President mourns ASM Abdur Rob’s death",
-      "title_bn": "আ স ম আবদুর রবের মৃত্যুতে শোক প্রকাশ করেছেন রাষ্ট্রপতি মো",
-      "summary": "Fakhrul Islam Alamgir extends condolences to the bereaved family",
-      "source": "The Daily Star",
-      "url": "https://www.thedailystar.net/news/news/president-mourns-asm-abdur-robs-death-4368886",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-9278ff64f3b0ed9a",
-      "category": "bd",
-      "date": "2026-12-24",
-      "title": "17 train journeys cancelled after Natore derailment",
-      "title_bn": "নাটোরে লাইনচ্যুত হওয়ায় ১৭টি ট্রেন যাত্রা বাতিল করা হয়েছে",
-      "summary": "Passengers will get full refunds for tickets bought for the cancelled journeys, says Bangladesh Railway",
-      "source": "The Daily Star",
-      "url": "https://www.thedailystar.net/news/transport/news/17-train-journeys-cancelled-after-natore-derailment-4368881",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-107e00d97b7e788d",
-      "category": "bd",
-      "date": "2026-12-24",
-      "title": "PM hands out chocolates with new textbooks at distribution festival",
-      "title_bn": "বিতরণ উৎসবে নতুন পাঠ্যপুস্তকসহ চকলেট তুলে দেন প্রধানমন্ত্রী",
-      "summary": "The prime minister launched the nationwide distribution of free textbooks for the 2027 academic year at a Dhaka school",
-      "source": "The Daily Star",
-      "url": "https://www.thedailystar.net/news/news/pm-hands-out-chocolates-new-textbooks-distribution-festival-4368506",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-60168e27b89374b4",
-      "category": "bd",
-      "date": "2026-12-24",
-      "title": "Rooppur Unit 1 re-synchronised with national grid for third time",
-      "title_bn": "রূপপুর ইউনিট 1 তৃতীয়বারের মতো জাতীয় গ্রিডের সাথে পুনরায় সিঙ্ক্রোনাইজ করা হয়েছে",
-      "summary": "The reactor is scheduled to operate continuously until December 31, supplying an average of 300-350MW to the grid",
-      "source": "The Daily Star",
-      "url": "https://www.thedailystar.net/news/power-and-energy/news/rooppur-unit-1-re-synchronised-national-grid-third-time-4368481",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-79bae094d63294a0",
-      "category": "bd",
-      "date": "2026-12-24",
-      "title": "Army chief calls for faster research to make Bangladesh self-reliant in arms production",
-      "title_bn": "বাংলাদেশকে অস্ত্র উৎপাদনে স্বনির্ভর করতে দ্রুত গবেষণার আহ্বান জানিয়েছেন সেনাপ্রধান",
-      "summary": "He praises the Bangladesh Ordnance Factories&#039; ongoing efforts to expand production capacity.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/bangladesh/army-chief-calls-faster-research-make-bangladesh-self-reliant-arms-production-1642616",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-e9d7f6c5cc89143b",
-      "category": "bd",
-      "date": "2026-12-24",
-      "title": "Tarique, Zubaida greet Runa Laila, Sabina Yasmin",
-      "title_bn": "তারেক, জুবাইদাকে শুভেচ্ছা জানিয়েছেন রুনা লায়লা, সাবিনা ইয়াসমিন",
-      "summary": "The prime minister arrived at the BTV headquarters at 6:30pm.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/bangladesh/tarique-zubaida-greet-runa-laila-sabina-yasmin-1642576",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-c107c1926e921e32",
-      "category": "intl",
-      "date": "2026-12-24",
-      "title": "17 train trips cancelled after Drutojan Express derailment shuts main line in Natore",
-      "title_bn": "নাটোরে দ্রুতোজান এক্সপ্রেস লাইনচ্যুত হয়ে ১৭টি ট্রেনের ট্রিপ বাতিল করা হয়েছে।",
-      "summary": "Train services are expected to resume by midnight as 60% of track repair work has been completed; all tickets for the 17 cancelled services will be refunded.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/bangladesh/17-train-trips-cancelled-after-drutojan-express-derailment-shuts-main-line-natore-1642526",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-31c97d66dac25d39",
-      "category": "intl",
-      "date": "2026-12-24",
-      "title": "After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions",
-      "title_bn": "এনভিডিয়া কেলেঙ্কারির পরে, ট্রাম্পকে অবশ্যই স্বাক্ষর করতে হবে, ভেটো করতে হবে বা এআই চিপ রপ্তানি নিষেধাজ্ঞা উপেক্ষা করতে হবে",
-      "summary": "The legislation gained momentum after reports emerged that Nvidia CEO Jensen Huang had an affair with Alice Huang, whom some US officials have accused of having ties to Chinese intelligence.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/worldbiz/usa/after-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions-1641916",
       "language": "en",
       "verified": false,
       "recordType": "publisher-headline"
