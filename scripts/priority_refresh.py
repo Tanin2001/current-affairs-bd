@@ -23,6 +23,18 @@ sys.path.insert(0, str(ROOT / "scripts"))
 import live_collector as collector
 
 
+def is_current_job_record(item: dict, today=None) -> bool:
+    """Keep only job cards with a parseable, non-expired application deadline."""
+    today = today or dt.datetime.now(TZ).date()
+    end = item.get("end")
+    if not end:
+        return False
+    try:
+        return dt.date.fromisoformat(str(end)[:10]) >= today
+    except Exception:
+        return False
+
+
 def main() -> int:
     store = json.loads(STORE.read_text(encoding="utf-8"))
     store.setdefault("jobs", [])
@@ -33,9 +45,9 @@ def main() -> int:
     original_items = list((group or {}).get("items", []))
     retained_items = [
         x for x in original_items
-        if not (isinstance(x, dict) and x.get("source") == "JagoJobs public listing"
-                and (not collector.is_valid_jagojobs_job_record(x)
-                     or not collector.jagojobs_listing_is_current(x.get("start", ""), x.get("end", ""))))
+        if isinstance(x, dict)
+        and is_current_job_record(x)
+        and not (x.get("source") == "JagoJobs public listing" and not collector.is_valid_jagojobs_job_record(x))
     ]
     pruned_stale_private = len(retained_items) != len(original_items)
     if group is not None and pruned_stale_private:
