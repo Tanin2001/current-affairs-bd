@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-26T03:21:45+06:00",
+  "checkedAt": "2026-12-26T08:23:47+06:00",
   "status": "warning",
   "feedSuccess": 8,
   "feedTotal": 10,
-  "newItems": 8,
-  "translatedTitles": 5,
+  "newItems": 5,
+  "translatedTitles": 2,
   "feeds": [
     {
       "source": "Dhaka Post",
@@ -16,7 +16,7 @@
     {
       "source": "Prothom Alo",
       "status": "ok",
-      "items": 1
+      "items": 0
     },
     {
       "source": "bdnews24",
@@ -26,7 +26,7 @@
     {
       "source": "The Business Standard",
       "status": "ok",
-      "items": 6
+      "items": 5
     },
     {
       "source": "The Daily Star",
@@ -42,12 +42,12 @@
     {
       "source": "Jago News 24",
       "status": "ok",
-      "items": 4
+      "items": 5
     },
     {
       "source": "BBC News বাংলা",
       "status": "ok",
-      "items": 3
+      "items": 2
     },
     {
       "source": "BBC World",
@@ -61,6 +61,32 @@
     }
   ],
   "items": [
+    {
+      "id": "watch-5e5ff6bcdb6a2af6",
+      "category": "bd",
+      "date": "2026-12-26",
+      "title": "১০ হাজার শিক্ষাপ্রতিষ্ঠানে সিসিটিভি, নজরদারি বাড়াচ্ছে মাউশি",
+      "title_bn": "",
+      "summary": "শিক্ষকরা নিয়মিত শ্রেণিকক্ষে যাচ্ছেন কি না, শিক্ষার্থীদের কী পড়ানো হচ্ছে কিংবা বিদ্যালয়ের প্রশাসনিক কার্যক্রম কীভাবে চলছে- এসব পর্যবেক্ষণে প্রযুক্তির...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/education/news/1193896",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-2e3876f9742c7e91",
+      "category": "bd",
+      "date": "2026-12-26",
+      "title": "নির্বাচনে প্রার্থী হতে স্ত্রীর নামে সারের ডিলারশিপ ছাড়ছেন বিএনপি নেতা",
+      "title_bn": "",
+      "summary": "আসন্ন প্রথম ধাপের ইউনিয়ন পরিষদ নির্বাচনে চেয়ারম্যান পদে প্রার্থী। তাই স্ত্রীর নামে থাকা বিসিআইসি সার ডিলারশিপ বাতিলের আবেদন করেছেন জামালপুরের মেলান্দহ...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/country/news/1193893",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
     {
       "id": "watch-01395fc0efadc78e",
       "category": "bd",
@@ -244,14 +270,14 @@
       "recordType": "publisher-headline"
     },
     {
-      "id": "watch-1c189fc2d900c75f",
+      "id": "watch-9621d5921d1362b1",
       "category": "bd",
       "date": "2026-12-25",
-      "title": "ইআরএফের সভাপতি রাশিদুল, সাধারণ সম্পাদক মিজানুর",
+      "title": "২১ হাজার শিক্ষকের ১৯৪২ কোটি টাকার পাওনা মেটাচ্ছে সরকার",
       "title_bn": "",
-      "summary": "ইকোনমিক রিপোর্টার্স ফোরামের (ইআরএফ) ২০২৭-২৮ মেয়াদের কার্যনির্বাহী কমিটির নির্বাচনে সভাপতি নির্বাচিত হয়েছেন বাংলাদেশ সংবাদ সংস্থার (বাসস) বিজনেস এডিটর এস এম রাশিদুল ইসলাম। সাধারণ সম্পাদক নির্বাচিত হয়েছেন...",
+      "summary": "চাকরি থেকে অবসরে যাওয়ার পর বছরের পর বছর অপেক্ষা করেও প্রাপ্য অর্থ পাননি বেসরকারি শিক্ষাপ্রতিষ্ঠানের হাজারও এমপিওভুক্ত শিক্ষক-কর্মচারী...",
       "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/mass-media/news/1193879",
+      "url": "https://www.jagonews24.com/education/news/1193892",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
@@ -278,6 +304,19 @@
       "summary": "সরকারের নির্বাচনি ইশতেহার বাস্তবায়ন কর্মকর্তাদের রাষ্ট্রীয় দায়িত্ব",
       "source": "Jago News 24",
       "url": "https://www.jagonews24.com/national/news/1193869",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-1c189fc2d900c75f",
+      "category": "bd",
+      "date": "2026-12-25",
+      "title": "ইআরএফের সভাপতি রাশিদুল, সাধারণ সম্পাদক মিজানুর",
+      "title_bn": "",
+      "summary": "ইকোনমিক রিপোর্টার্স ফোরামের (ইআরএফ) ২০২৭-২৮ মেয়াদের কার্যনির্বাহী কমিটির নির্বাচনে সভাপতি নির্বাচিত হয়েছেন বাংলাদেশ সংবাদ সংস্থার (বাসস) বিজনেস এডিটর এস এম রাশিদুল ইসলাম। সাধারণ সম্পাদক নির্বাচিত হয়েছেন...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/mass-media/news/1193879",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
@@ -798,45 +837,6 @@
       "summary": "সারা দেশের শিক্ষাপ্রতিষ্ঠানগুলোতেই উৎসবের আমেজে শিক্ষার্থীদের হাতে তুলে দেওয়া হচ্ছে বিনা মূল্যের নতুন পাঠ্যবই।",
       "source": "Prothom Alo",
       "url": "https://www.prothomalo.com/education/nkxk1zfoi1",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-a9d2136a9569e5ef",
-      "category": "intl",
-      "date": "2026-12-24",
-      "title": "নেতানিয়াহুকে ছুড়ে ফেলে দিতে প্রস্তুত ট্রাম্প, আইজেনকটের সঙ্গে বৈঠকে ইঙ্গিত",
-      "title_bn": "",
-      "summary": "ইসরায়েলের নির্বাচনে সাবেক প্রধানমন্ত্রী নেতানিয়াহুকে সমর্থন দিয়েছিলেন ট্রাম্প। আর এখন মার-এ-লাগোয় সেই আইজেনকটকে আতিথেয়তা দিতে গিয়ে নেতানিয়াহুকে নিয়ে এমনভাবে কথা বললেন, যেন তিনি অতীত।",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/world/middle-east/tmd2pqwi7u",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-d6b593e466edcefb",
-      "category": "intl",
-      "date": "2026-12-24",
-      "title": "জোটের বড় শরিক চলে গেলেও এ যাত্রায় ক্ষমতায় টিকে গেলেন আনোয়ার ইব্রাহিম",
-      "title_bn": "",
-      "summary": "বিশ্লেষকদের মতে, ২০২৮ সালের ফেব্রুয়ারির মধ্যে অনুষ্ঠেয় মালয়েশিয়ার পরবর্তী সাধারণ নির্বাচনে বিজয়ী হওয়া আনোয়ার ইব্রাহিমের জন্য আরও কঠিন হয়ে উঠতে পারে।",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/world/asia/pfomav52vr",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-e2279be54dc01395",
-      "category": "bd",
-      "date": "2026-12-24",
-      "title": "গ্রিডে আবার পারমাণবিক বিদ্যুৎ সরবরাহ শুরু করেছে রূপপুর, পাওয়া যাবে কত মেগাওয়াট",
-      "title_bn": "",
-      "summary": "আজ বৃহস্পতিবার সকাল ১০টা ৩৫ মিনিটে রূপপুর পারমাণবিক বিদ্যুৎকেন্দ্র থেকে জাতীয় গ্রিডে পরীক্ষামূলকভাবে বিদ্যুৎ সরবরাহ শুরু হয়। এবার ৩১ ডিসেম্বর পর্যন্ত পরীক্ষামূলক বিদ্যুৎ সরবরাহ অব্যাহত থাকবে।",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/bangladesh/djqsh3m4hc",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"

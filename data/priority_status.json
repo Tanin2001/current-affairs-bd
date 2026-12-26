@@ -1,13 +1,13 @@
 {
-  "checkedAt": "2026-12-26T03:22:10+06:00",
+  "checkedAt": "2026-12-26T08:24:13+06:00",
   "mode": "priority-only",
   "currentAffairs": {
     "status": "warning",
     "items": 60,
-    "newItems": 8,
+    "newItems": 5,
     "feedSuccess": 8,
     "feedTotal": 10,
-    "latestSourceDate": "2026-12-25"
+    "latestSourceDate": "2026-12-26"
   },
   "jobs": {
     "source": "Alljobs by Teletalk public published-jobs API",
