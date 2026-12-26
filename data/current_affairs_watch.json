@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-26T08:59:27+06:00",
+  "checkedAt": "2026-12-26T17:03:05+06:00",
   "status": "warning",
   "feedSuccess": 8,
   "feedTotal": 10,
-  "newItems": 5,
-  "translatedTitles": 3,
+  "newItems": 14,
+  "translatedTitles": 5,
   "feeds": [
     {
       "source": "Dhaka Post",
@@ -16,7 +16,7 @@
     {
       "source": "Prothom Alo",
       "status": "ok",
-      "items": 2
+      "items": 4
     },
     {
       "source": "bdnews24",
@@ -26,7 +26,7 @@
     {
       "source": "The Business Standard",
       "status": "ok",
-      "items": 5
+      "items": 3
     },
     {
       "source": "The Daily Star",
@@ -42,7 +42,7 @@
     {
       "source": "Jago News 24",
       "status": "ok",
-      "items": 3
+      "items": 4
     },
     {
       "source": "BBC News বাংলা",
@@ -62,6 +62,45 @@
   ],
   "items": [
     {
+      "id": "watch-5f2ad009627a7266",
+      "category": "bd",
+      "date": "2026-12-26",
+      "title": "President, PM pay last respects to ASM Abdur Rob",
+      "title_bn": "আ স ম আবদুর রবের প্রতি শেষ শ্রদ্ধা জানিয়েছেন রাষ্ট্রপতি ও প্রধানমন্ত্রী",
+      "summary": "Earlier in the morning, people from all walks of life paid their last tributes to Rob at the Central Shaheed Minar.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/bangladesh/president-pm-pay-last-respects-asm-abdur-rob-1643416",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-23432d12824f59ba",
+      "category": "bd",
+      "date": "2026-12-26",
+      "title": "Fakhrul to make first Chattogram visit as president tomorrow",
+      "title_bn": "রাষ্ট্রপতি হিসেবে আগামীকাল প্রথম চট্টগ্রাম সফরে আসছেন ফখরুল",
+      "summary": "Speaking about the visit, Sayeed Al Noman said the president&#039;s first visit to Chattogram since assuming office and his participation in the university&#039;s second convocation are matters of great honour and pride for the university community.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/bangladesh/fakhrul-make-first-chattogram-visit-president-tomorrow-1643316",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-2963cdffbf07ea12",
+      "category": "bd",
+      "date": "2026-12-26",
+      "title": "&#039;Citizens&#039; Memorial Event&#039; to be held Monday in honour of ex-PM Khaleda Zia",
+      "title_bn": "সাবেক প্রধানমন্ত্রী খালেদা জিয়ার স্মরণে সোমবার অনুষ্ঠিত হবে ‘নাগরিক স্মরণ অনুষ্ঠান’।",
+      "summary": "The Prime Minister, representatives of different religious and ethnic minority communities, members of civil society, and invited foreign dignitaries are expected to speak at the event.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/bangladesh/citizens-memorial-event-be-held-monday-honour-ex-pm-khaleda-zia-1643311",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
       "id": "watch-f16bfbd6698917ca",
       "category": "bd",
       "date": "2026-12-26",
@@ -71,6 +110,58 @@
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/features/panorama/rebel-rival-minister-many-lives-asm-abdur-rab-1643056",
       "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-409bdac0fee1e530",
+      "category": "bd",
+      "date": "2026-12-26",
+      "title": "নির্বাচন নিয়ে জামায়াতের অবস্থান কি ‘স্ববিরোধী’",
+      "title_bn": "",
+      "summary": "১২ ফেব্রুয়ারির নির্বাচনের দিন থেকেই জামায়াতের নেতৃত্বাধীন ১১-দলীয় জোট ভোট গ্রহণের বিভিন্ন অনিয়ম নিয়ে অভিযোগ করতে শুরু করেছিল।",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/opinion/column/kr7ay8a4gr",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-1ffcc62934a41fe2",
+      "category": "bd",
+      "date": "2026-12-26",
+      "title": "কেবল এক দেশেই কেন মাংস রপ্তানি করতে পারছে বাংলাদেশ",
+      "title_bn": "",
+      "summary": "রপ্তানিকারকেরা বলেন, গরু, খাসি, মুরগির মাংসসহ বার্গার ফিলারের মতো মাংসের প্রক্রিয়াজাত পণ্য (ভ্যালু অ্যাডেড) রপ্তানি করে থাকেন তাঁরা।",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/bangladesh/m19vai6sv7",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-00943de28c319522",
+      "category": "intl",
+      "date": "2026-12-26",
+      "title": "কিউবার উপকূলে যুক্তরাষ্ট্রের যুদ্ধজাহাজ, বাড়ছে হামলার আশঙ্কা",
+      "title_bn": "",
+      "summary": "ভিডিওতে দেখা যায়, যুদ্ধজাহাজটি কিউবার প্লায়া কোভাররুবিয়াস উপকূল থেকে প্রায় ১২ কিলোমিটার দূরে অবস্থান করছে। সেখান থেকে রাজধানী হাভানায় গাড়িতে যেতে প্রায় ১০ ঘণ্টা লাগে।",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/world/usa/1707gxqp33",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-2f6b7aadcfc85c9c",
+      "category": "bd",
+      "date": "2026-12-26",
+      "title": "কামরুল হাসানের রেখার ছন্দে বাংলার প্রকৃতি ও জীবন",
+      "title_bn": "",
+      "summary": "বিপুল সংখ্যায় রেখাচিত্র সৃজন করেছিলেন পটুয়া কামরুল হাসান। সেগুলো বিভিন্ন প্রতিষ্ঠান ও ব্যক্তিগত সংগ্রাহকেরা সংগ্রহ করেছেন।",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/bangladesh/ke3lf1jfsd",
+      "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
     },
@@ -101,6 +192,58 @@
       "recordType": "publisher-headline"
     },
     {
+      "id": "watch-98b891423bee5e32",
+      "category": "bd",
+      "date": "2026-12-26",
+      "title": "আমিনবাজারে বর্জ্য থেকে উৎপাদন হবে ৪২.৫ মেগাওয়াট বিদ্যুৎ",
+      "title_bn": "",
+      "summary": "রাজধানীর বর্জ্য ব্যবস্থাপনাকে আধুনিক ও পরিবেশবান্ধব করার পাশাপাশি বর্জ্যকে সম্পদে রূপান্তরের উদ্যোগ নিয়েছে ঢাকা উত্তর সিটি কর্পোরেশন...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/national/news/1194087",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-59625f5aa6a6a090",
+      "category": "bd",
+      "date": "2026-12-26",
+      "title": "শিক্ষকদের অবসর ও কল্যাণ সুবিধার অর্থ প্রদান অনুষ্ঠানে প্রধানমন্ত্রী",
+      "title_bn": "",
+      "summary": "শিক্ষকদের অবসর ও কল্যাণ সুবিধার অর্থ প্রদান অনুষ্ঠানে প্রধানমন্ত্রী",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/education/news/1194073",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-7e57bb94a7449c34",
+      "category": "bd",
+      "date": "2026-12-26",
+      "title": "সীমান্তের ২ স্থলবন্দর দিয়ে অবাধে চলছে আমদানি-রপ্তানি ও যাত্রী পারাপার",
+      "title_bn": "",
+      "summary": "সীমান্তের ২ স্থলবন্দর দিয়ে অবাধে চলছে আমদানি-রপ্তানি ও যাত্রী পারাপার",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/international/news/1194061",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-275fdac6f80b18d6",
+      "category": "bd",
+      "date": "2026-12-26",
+      "title": "ভোমরা বন্দরে নিরাপত্তা জোরদার, স্বাভাবিক আমদানি-রপ্তানি",
+      "title_bn": "",
+      "summary": "ভোমরা বন্দরে নিরাপত্তা জোরদার, স্বাভাবিক আমদানি-রপ্তানি",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/country/news/1194058",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
       "id": "watch-5e5ff6bcdb6a2af6",
       "category": "bd",
       "date": "2026-12-26",
@@ -122,6 +265,19 @@
       "summary": "আসন্ন প্রথম ধাপের ইউনিয়ন পরিষদ নির্বাচনে চেয়ারম্যান পদে প্রার্থী। তাই স্ত্রীর নামে থাকা বিসিআইসি সার ডিলারশিপ বাতিলের আবেদন করেছেন জামালপুরের মেলান্দহ...",
       "source": "Jago News 24",
       "url": "https://www.jagonews24.com/country/news/1193893",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-12a85b5136001b85",
+      "category": "bd",
+      "date": "2026-12-26",
+      "title": "পত্রিকা: 'শেখ হাসিনা দেশে ফেরার সিদ্ধান্ত নেবেন কলকাতায়!'",
+      "title_bn": "",
+      "summary": "শেখ হাসিনার দেশে ফেরার চেষ্টা নিয়ে নতুন তারিখ ঘোষণা ও ফেরার বাস্তবতা নিয়ে প্রশ্ন; বেনাপোল সীমান্তে কঠোর নজরদারি; সংবিধান বড় ধরনের পরিবর্তন আনার উদ্যোগ - আজ পত্রিকার পাতাজুড়ে আরো যেসব খবর রয়েছে।",
+      "source": "BBC News বাংলা",
+      "url": "https://www.bbc.com/bengali/articles/cmn44xlw3wpdo?at_medium=RSS&at_campaign=rss",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
@@ -478,19 +634,6 @@
       "recordType": "publisher-headline"
     },
     {
-      "id": "watch-ac3bd28fd83bf9fc",
-      "category": "intl",
-      "date": "2026-12-25",
-      "title": "গোপালগঞ্জ ও বেনাপোল-পেট্রাপোলে পরিস্থিতি কী?",
-      "title_bn": "",
-      "summary": "ক্ষমতাচ্যুত প্রধানমন্ত্রী শেখ হাসিনার ভারত থেকে ফিরে আসার ঘোষণা ঘিরে এক দিকে যেমন চলছে আলোচনা, একইসঙ্গে কৌতুহল তৈরি হয়েছে বেনাপোল সীমান্তের দুই দিকের পরিস্থিতি নিয়েও।",
-      "source": "BBC News বাংলা",
-      "url": "https://www.bbc.com/bengali/articles/c64gg2lz2l4po?at_medium=RSS&at_campaign=rss",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
       "id": "watch-32ec5de9047fa41f",
       "category": "bd",
       "date": "2026-12-25",
@@ -499,6 +642,19 @@
       "summary": "ক্ষমতাচ্যুত প্রধানমন্ত্রী শেখ হাসিনার বাংলাদেশে আসার চেষ্টার দিন আবারও পরিবর্তন করা হয়েছে এবং এবারই প্রথম কার্যক্রম নিষিদ্ধ আওয়ামী লীগ সুনির্দিষ্ট দিন ও স্থানের কথা জানিয়েছে।",
       "source": "BBC News বাংলা",
       "url": "https://www.bbc.com/bengali/articles/crz99gxkkydxo?at_medium=RSS&at_campaign=rss",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-ac3bd28fd83bf9fc",
+      "category": "intl",
+      "date": "2026-12-25",
+      "title": "গোপালগঞ্জ ও বেনাপোল-পেট্রাপোলে পরিস্থিতি কী?",
+      "title_bn": "",
+      "summary": "ক্ষমতাচ্যুত প্রধানমন্ত্রী শেখ হাসিনার ভারত থেকে ফিরে আসার ঘোষণা ঘিরে এক দিকে যেমন চলছে আলোচনা, একইসঙ্গে কৌতুহল তৈরি হয়েছে বেনাপোল সীমান্তের দুই দিকের পরিস্থিতি নিয়েও।",
+      "source": "BBC News বাংলা",
+      "url": "https://www.bbc.com/bengali/articles/c64gg2lz2l4po?at_medium=RSS&at_campaign=rss",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
@@ -682,162 +838,6 @@
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/worldbiz/usa/after-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions-1641916",
       "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-7398695253a72f2a",
-      "category": "intl",
-      "date": "2026-12-24",
-      "title": "France advances 2027 presidential election by a week",
-      "title_bn": "ফ্রান্স 2027 সালের রাষ্ট্রপতি নির্বাচন এক সপ্তাহ এগিয়েছে",
-      "summary": "After convening political parties earlier this month, Interior Minister Laurent Nunez said a majority supported changing the calendar.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/worldbiz/europe/france-advances-2027-presidential-election-week-1641911",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-95731345b1755555",
-      "category": "bd",
-      "date": "2026-12-24",
-      "title": "Rooppur NPP synchronised with national grid again, to run at 300-350MW until 31 December",
-      "title_bn": "রূপপুর এনপিপি আবার জাতীয় গ্রিডের সাথে সিঙ্ক্রোনাইজ করা হয়েছে, ৩১ ডিসেম্বর পর্যন্ত চলবে ৩০০-৩৫০ মেগাওয়াট",
-      "summary": "The first unit was initially synchronised with the national grid on 17 November 2026 and began supplying around 350MW of electricity on a trial basis.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/bangladesh/rooppur-npp-synchronised-national-grid-again-run-300-350mw-until-31-december-1641896",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-65655f425f65610f",
-      "category": "intl",
-      "date": "2026-12-24",
-      "title": "CPA invites global firms for Bay Terminal breakwater, dredging consultation",
-      "title_bn": "CPA বে টার্মিনাল ব্রেকওয়াটার, ড্রেজিং পরামর্শের জন্য বিশ্বব্যাপী সংস্থাগুলিকে আমন্ত্রণ জানিয়েছে৷",
-      "summary": "World Bank-backed project records just 2.43% progress in 18 months amid land and tender delays, raising concerns over its 2030 operational target",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/bangladesh/cpa-invites-global-firms-bay-terminal-breakwater-dredging-consultation-1641881",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-9c00eef1826cff66",
-      "category": "bd",
-      "date": "2026-12-24",
-      "title": "Bangladesh inks deal with China to procure J-10CE fighter jets",
-      "title_bn": "J-10CE যুদ্ধবিমান কেনার জন্য বাংলাদেশ চীনের সাথে চুক্তি করেছে",
-      "summary": "Although the government initially planned to buy 20 jets at an estimated cost of $2.20 billion, the ISPR press release did not disclose the number of aircraft covered by the agreement or its final financial value.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/bangladesh/bangladesh-inks-deal-china-buy-j-10ce-fighter-jets-1641871",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-de8547ce835983b5",
-      "category": "intl",
-      "date": "2026-12-24",
-      "title": "2027: The year of unfinished wars?",
-      "title_bn": "2027: অসমাপ্ত যুদ্ধের বছর?",
-      "summary": "The coming year will test whether US President ‌Donald Trump can turn military pressure into diplomatic breakthroughs, or sees his presidency become defined by conflicts that neither force nor negotiation can settle.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/world/2027-year-unfinished-wars-1641811",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-7e276166d3364340",
-      "category": "intl",
-      "date": "2026-12-24",
-      "title": "Saudi-led coalition intercepts Houthi missile as group claims attacks on kingdom",
-      "title_bn": "সৌদি নেতৃত্বাধীন জোট হুথি ক্ষেপণাস্ত্র বাধা দেয় কারণ গোষ্ঠী রাজ্যে হামলার দাবি করেছে",
-      "summary": "The interception comes amid renewed cross-border hostilities, with the Iran-aligned Houthis claiming attacks on Saudi energy infrastructure, including a power station and oil refinery.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/world/saudi-led-coalition-intercepts-houthi-missile-group-claims-attacks-kingdom-1641791",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-ecc67d01b6168433",
-      "category": "bd",
-      "date": "2026-12-24",
-      "title": "স্কুলের প্রধান শিক্ষকের প্রত্যয়ন ছাড়া খাল পরিষ্কারের বিল নয়: আবদুস সালাম",
-      "title_bn": "",
-      "summary": "বৃহস্পতিবার রাজধানীর কুতুবখালী উচ্চবিদ্যালয়ের বার্ষিক পরীক্ষার মেধাতালিকায় স্থান পাওয়া শিক্ষার্থীদের পুরস্কার ও ২০২৭ সালের নতুন বই বিতরণ অনুষ্ঠানে প্রধান অতিথির বক্তব্যে আবদুস সালাম এসব কথা বলেন।",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/bangladesh/capital/sdauz0hfbz",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-aac1b336e5143083",
-      "category": "bd",
-      "date": "2026-12-24",
-      "title": "১০২৪ ইউপি নির্বাচনে মোট ৫৭ হাজার ১৪৫ মনোনয়ন জমা",
-      "title_bn": "",
-      "summary": "নির্বাচন কমিশন সারা দেশে মনোনয়নপত্র জমার এ তথ্য জানিয়েছে। আগামী ২১ জানুয়ারি প্রথম ধাপের ভোট গ্রহণ করা হবে।",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/bangladesh/ceb2w0brhn",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-0176d8c17daf67ab",
-      "category": "intl",
-      "date": "2026-12-24",
-      "title": "বিরল স্নায়ুরোগ গুলেন ব্যারি সিনড্রোমে জগন্নাথ বিশ্ববিদ্যালয়ের শিক্ষার্থীর মৃত্যু",
-      "title_bn": "",
-      "summary": "দীর্ঘ দুই মাস রাজধানীর ন্যাশনাল ইনস্টিটিউট অব নিউরোসায়েন্সেস ও হাসপাতালে চিকিৎসাধীন থাকার পর বুধবার সন্ধ্যায় সামিয়ার মৃত্যু হয়।",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/bangladesh/xnb2b5bbw0",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-88694e2c0a0fadbe",
-      "category": "bd",
-      "date": "2026-12-24",
-      "title": "রাজধানীতে যানজট নিরসনে নতুন প্রযুক্তি, প্রশিক্ষণ কার্যক্রম শুরু ডিএমপির",
-      "title_bn": "",
-      "summary": "এই প্রযুক্তি ব্যবহারে পুলিশ সদস্যদের প্রশিক্ষণ কার্যক্রম শুরু হয়েছে। বুয়েটের শিক্ষকদের সহযোগিতায় এ প্রশিক্ষণ দেওয়া হবে।",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/bangladesh/capital/yfh50twj6l",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-52a439a7cb08b2e9",
-      "category": "intl",
-      "date": "2026-12-24",
-      "title": "তদন্তের মুখে ট্রাম্প পরিবারের ক্রিপ্টো ব্যবসা, মালিকানা দান করল আমিরাতি প্রতিষ্ঠান",
-      "title_bn": "",
-      "summary": "মার্কিন কংগ্রেসের নিয়ন্ত্রণ ডেমোক্র্যাটদের হাতে যাওয়ার কয়েক সপ্তাহ আগে একটি দাতব্য ট্রাস্টকে এই মালিকানা দান করল আমিরাতের জাতীয় নিরাপত্তা উপদেষ্টার সমর্থনপুষ্ট একটি প্রতিষ্ঠান।",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/world/middle-east/lttmw6ztuh",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-1235f589417251b8",
-      "category": "bd",
-      "date": "2026-12-24",
-      "title": "রুনা লায়লা ও সাবিনা ইয়াসমীনের সঙ্গে কুশল বিনিময় প্রধানমন্ত্রীর",
-      "title_bn": "",
-      "summary": "",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/entertainment/song/00o59smlvn",
-      "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
     }

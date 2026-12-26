@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-26T02:59:46Z",
+  "checkedAt": "2026-12-26T11:03:23Z",
   "purpose": "availability-only; not proof of a current vacancy",
   "sources": [
     {
@@ -44,7 +44,7 @@
       "httpStatus": 200,
       "finalUrl": "https://bpsc.gov.bd",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 95002,
+      "bytesRead": 95000,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -89,7 +89,7 @@
       "url": "https://ntrca.gov.bd",
       "category": "official-education",
       "status": "error",
-      "message": "<urlopen error timed out>"
+      "message": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
     },
     {
       "name": "BJSC",
@@ -99,7 +99,7 @@
       "httpStatus": 200,
       "finalUrl": "https://bjsc.gov.bd",
       "contentType": "text/html",
-      "bytesRead": 47794,
+      "bytesRead": 51390,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -216,7 +216,7 @@
       "httpStatus": 200,
       "finalUrl": "https://mopa.gov.bd/",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 189171,
+      "bytesRead": 189173,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -233,7 +233,7 @@
       "httpStatus": 200,
       "finalUrl": "https://railway.gov.bd/",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 149969,
+      "bytesRead": 149975,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -257,7 +257,7 @@
       "httpStatus": 200,
       "finalUrl": "https://bangladesh.gov.bd/",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 136604,
+      "bytesRead": 136633,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -579,7 +579,7 @@
       "httpStatus": 200,
       "finalUrl": "https://www.worklybd.com/jobs",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 194680,
+      "bytesRead": 194408,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -630,7 +630,7 @@
       "httpStatus": 200,
       "finalUrl": "https://jagojobs.com/",
       "contentType": "text/html; charset=UTF-8",
-      "bytesRead": 436040,
+      "bytesRead": 448854,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
