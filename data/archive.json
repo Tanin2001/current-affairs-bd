@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T04:37:20Z",
+  "updatedAt": "2026-12-26T12:26:48Z",
   "language": "bn",
   "description": "২০২৪ থেকে ১৪ ডিসেম্বর ২০২৬ পর্যন্ত বাছাই করা, উৎস-সংযুক্ত গুরুত্বপূর্ণ পরিবর্তন। এটি প্রাথমিক সংস্করণ; আরও যাচাই করা ঘটনা ধাপে ধাপে যোগ হবে।",
   "categories": [
@@ -29,6 +29,66 @@
           "verified": false,
           "recordType": "publisher-headline",
           "language": "en"
+        },
+        {
+          "date": "2026-12-26",
+          "category": "বাংলাদেশ",
+          "text": "একটি দেশেই কেন মাংস রপ্তানি করে বাংলাদেশ",
+          "source": "Prothom Alo",
+          "url": "https://www.prothomalo.com/bangladesh/ektti-deshei-ken-maans-rptaani-kre-baanlaadesh",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-26",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "President, PM pay last respects to ASM Abdur Rob",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/president-pm-pay-last-respects-asm-abdur-rob-1643416",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-26",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "Fakhrul to make first Chattogram visit as president tomorrow",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/fakhrul-make-first-chattogram-visit-president-tomorrow-1643316",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-26",
+          "category": "বাংলাদেশ",
+          "text": "বেনাপোলে মাইকিংয়ে করে দুই দিন আমদানি-রপ্তানি বন্ধের ঘোষণা",
+          "source": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1194131",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-26",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "ইউপি নির্বাচন: প্রথম ধাপে মনোনয়নপত্র বাছাইয়ের শেষ দিন রোববার",
+          "source": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1194119",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-26",
+          "category": "বাংলাদেশ",
+          "text": "রাষ্ট্রপতি হিসেবে প্রথম চট্টগ্রাম সফরে যাচ্ছেন মির্জা ফখরুল",
+          "source": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1194118",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
         },
         {
           "date": "2026-12-25",
@@ -1240,6 +1300,16 @@
           "language": "bn"
         },
         {
+          "date": "2026-12-26",
+          "category": "বাংলাদেশ",
+          "text": "বড়দিনের যুদ্ধবিরতি শেষ হতে না হতেই ইউক্রেনে ফের রুশ হামলা শুরু",
+          "source": "Jago News 24",
+          "url": "https://www.jagonews24.com/international/news/1194121",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
           "date": "2026-12-25",
           "category": "আন্তর্জাতিক",
           "text": "Another train derails in Natore, disrupting rail links to 10 northern districts",
@@ -1985,10 +2055,10 @@
     }
   ],
   "lastAutomaticCheck": {
-    "checkedAt": "2026-12-26T04:37:20Z",
+    "checkedAt": "2026-12-26T12:26:48Z",
     "feedsOk": 8,
     "feedsTotal": 10,
-    "newHeadlines": 3,
+    "newHeadlines": 7,
     "feeds": [
       {
         "source": "Dhaka Post",
@@ -1998,7 +2068,7 @@
       {
         "source": "Prothom Alo",
         "status": "ok",
-        "newItems": 2
+        "newItems": 1
       },
       {
         "source": "bdnews24",
@@ -2008,7 +2078,7 @@
       {
         "source": "The Business Standard",
         "status": "ok",
-        "newItems": 1
+        "newItems": 2
       },
       {
         "source": "The Daily Star",
@@ -2023,7 +2093,7 @@
       {
         "source": "Jago News 24",
         "status": "ok",
-        "newItems": 0
+        "newItems": 4
       },
       {
         "source": "BBC News বাংলা",
