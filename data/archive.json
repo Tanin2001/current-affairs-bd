@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T12:26:48Z",
+  "updatedAt": "2026-12-26T21:23:48Z",
   "language": "bn",
   "description": "২০২৪ থেকে ১৪ ডিসেম্বর ২০২৬ পর্যন্ত বাছাই করা, উৎস-সংযুক্ত গুরুত্বপূর্ণ পরিবর্তন। এটি প্রাথমিক সংস্করণ; আরও যাচাই করা ঘটনা ধাপে ধাপে যোগ হবে।",
   "categories": [
@@ -86,6 +86,16 @@
           "text": "রাষ্ট্রপতি হিসেবে প্রথম চট্টগ্রাম সফরে যাচ্ছেন মির্জা ফখরুল",
           "source": "Jago News 24",
           "url": "https://www.jagonews24.com/national/news/1194118",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-26",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "অপসারণের দাবি জানান হেফাজত আমির, ছয় ঘণ্টা পর ক্ষমা চেয়ে সংসদ সদস্যের পোস্ট",
+          "source": "Prothom Alo",
+          "url": "https://www.prothomalo.com/bangladesh/district/ubplww5pez",
           "verified": false,
           "recordType": "publisher-headline",
           "language": "bn"
@@ -2055,10 +2065,10 @@
     }
   ],
   "lastAutomaticCheck": {
-    "checkedAt": "2026-12-26T12:26:48Z",
+    "checkedAt": "2026-12-26T21:23:48Z",
     "feedsOk": 8,
     "feedsTotal": 10,
-    "newHeadlines": 7,
+    "newHeadlines": 1,
     "feeds": [
       {
         "source": "Dhaka Post",
@@ -2078,7 +2088,7 @@
       {
         "source": "The Business Standard",
         "status": "ok",
-        "newItems": 2
+        "newItems": 0
       },
       {
         "source": "The Daily Star",
@@ -2093,7 +2103,7 @@
       {
         "source": "Jago News 24",
         "status": "ok",
-        "newItems": 4
+        "newItems": 0
       },
       {
         "source": "BBC News বাংলা",
