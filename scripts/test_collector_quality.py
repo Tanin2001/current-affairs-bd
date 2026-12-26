@@ -58,6 +58,17 @@ class CollectorQualityTests(unittest.TestCase):
             "deadline_date": "2026-12-25",
         }
         self.assertIsNone(collector._normalize_alljobs_record(base, "private", {}))
+
+    def test_priority_job_retention_requires_a_valid_future_deadline(self):
+        import priority_refresh
+        today = collector.TODAY
+        self.assertTrue(priority_refresh.is_current_job_record(
+            {"sector": "government", "end": (today + __import__("datetime").timedelta(days=1)).isoformat()}, today
+        ))
+        self.assertFalse(priority_refresh.is_current_job_record({"sector": "private"}, today))
+        self.assertFalse(priority_refresh.is_current_job_record(
+            {"sector": "government", "end": (today - __import__("datetime").timedelta(days=1)).isoformat()}, today
+        ))
     def test_jagojobs_home_parser_keeps_only_private_employers(self):
         page = """
         <a href="/company-jobs/358">RFL Group</a>
