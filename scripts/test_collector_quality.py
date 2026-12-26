@@ -38,6 +38,26 @@ class CollectorQualityTests(unittest.TestCase):
         base["org_name"] = "Example Authority"
         base["job_title"] = ""
         self.assertIsNone(collector._normalize_alljobs_record(base, "government", {}))
+
+    def test_private_alljobs_listing_requires_a_future_deadline(self):
+        base = {
+            "job_primary_id": "private-test-1",
+            "job_title": "Accounts Officer",
+            "org_name": "Example Ltd",
+        }
+        self.assertIsNone(collector._normalize_alljobs_record(base, "private", {}))
+        base["deadline_date"] = "2027-01-10"
+        item = collector._normalize_alljobs_record(base, "private", {})
+        self.assertEqual(item["end"], "2027-01-10")
+
+    def test_private_alljobs_listing_rejects_expired_deadline(self):
+        base = {
+            "job_primary_id": "private-test-2",
+            "job_title": "Accounts Officer",
+            "org_name": "Example Ltd",
+            "deadline_date": "2026-12-25",
+        }
+        self.assertIsNone(collector._normalize_alljobs_record(base, "private", {}))
     def test_jagojobs_home_parser_keeps_only_private_employers(self):
         page = """
         <a href="/company-jobs/358">RFL Group</a>
