@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-26T17:43:48Z",
+  "checkedAt": "2026-12-26T21:59:00Z",
   "purpose": "availability-only; not proof of a current vacancy",
   "sources": [
     {
@@ -44,7 +44,7 @@
       "httpStatus": 200,
       "finalUrl": "https://bpsc.gov.bd",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 95002,
+      "bytesRead": 93242,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -64,18 +64,8 @@
       "name": "Bangladesh Bank e-Recruitment",
       "url": "https://erecruitment.bb.org.bd",
       "category": "official-bank",
-      "status": "ok",
-      "httpStatus": 200,
-      "finalUrl": "https://erecruitment.bb.org.bd",
-      "contentType": "text/html; charset=utf-8",
-      "bytesRead": 246,
-      "robotsPolicy": null,
-      "signals": {
-        "jobPostingJsonLd": false,
-        "rssOrAtom": false,
-        "deadlineTerms": false,
-        "jobTerms": false
-      }
+      "status": "error",
+      "message": "<urlopen error [Errno 111] Connection refused>"
     },
     {
       "name": "DPE",
@@ -99,7 +89,7 @@
       "httpStatus": 200,
       "finalUrl": "https://bjsc.gov.bd",
       "contentType": "text/html",
-      "bytesRead": 48674,
+      "bytesRead": 46065,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -216,7 +206,7 @@
       "httpStatus": 200,
       "finalUrl": "https://mopa.gov.bd/",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 189173,
+      "bytesRead": 185876,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -233,7 +223,7 @@
       "httpStatus": 200,
       "finalUrl": "https://railway.gov.bd/",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 149960,
+      "bytesRead": 149082,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -257,7 +247,7 @@
       "httpStatus": 200,
       "finalUrl": "https://bangladesh.gov.bd/",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 136620,
+      "bytesRead": 134887,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -530,8 +520,9 @@
       "name": "Job.com.bd robots policy",
       "url": "https://www.job.com.bd/robots.txt",
       "category": "robots-policy",
-      "status": "error",
-      "message": "<urlopen error timed out>"
+      "status": "http_error",
+      "httpStatus": 404,
+      "message": "HTTP Error 404: Not Found"
     },
     {
       "name": "JobShathi robots policy",
@@ -579,7 +570,7 @@
       "httpStatus": 200,
       "finalUrl": "https://www.worklybd.com/jobs",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 194272,
+      "bytesRead": 193870,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -630,7 +621,7 @@
       "httpStatus": 200,
       "finalUrl": "https://jagojobs.com/",
       "contentType": "text/html; charset=UTF-8",
-      "bytesRead": 451020,
+      "bytesRead": 445679,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -647,7 +638,7 @@
       "httpStatus": 200,
       "finalUrl": "https://jobshathi.com/sources",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 475736,
+      "bytesRead": 476654,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -701,8 +692,8 @@
   ],
   "summary": {
     "total": 45,
-    "reachable": 32,
-    "httpErrors": 1,
+    "reachable": 31,
+    "httpErrors": 2,
     "errors": 12
   }
 }

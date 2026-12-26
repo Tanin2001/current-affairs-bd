@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-26T23:43:29+06:00",
+  "checkedAt": "2026-12-27T03:58:45+06:00",
   "status": "warning",
   "feedSuccess": 8,
   "feedTotal": 10,
-  "newItems": 8,
-  "translatedTitles": 0,
+  "newItems": 5,
+  "translatedTitles": 8,
   "feeds": [
     {
       "source": "Dhaka Post",
@@ -42,7 +42,7 @@
     {
       "source": "Jago News 24",
       "status": "ok",
-      "items": 2
+      "items": 1
     },
     {
       "source": "BBC News বাংলা",
@@ -52,7 +52,7 @@
     {
       "source": "BBC World",
       "status": "ok",
-      "items": 1
+      "items": 2
     },
     {
       "source": "UN News",
@@ -66,7 +66,7 @@
       "category": "intl",
       "date": "2026-12-26",
       "title": "‘It is never the same work’: The field veterans behind the UN’s biggest emergency aid hub",
-      "title_bn": "",
+      "title_bn": "'এটি কখনই একই কাজ নয়': জাতিসংঘের বৃহত্তম জরুরি সহায়তা কেন্দ্রের পিছনে মাঠের অভিজ্ঞরা",
       "summary": "The 22 people who run the largest of the UN’s five emergency aid depots, located in Dubai, include veterans of field operations around the world.",
       "source": "UN News",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169068",
@@ -79,10 +79,36 @@
       "category": "bd",
       "date": "2026-12-26",
       "title": "Where have the runs gone in D3 T20?",
-      "title_bn": "",
+      "title_bn": "D3 টি-টোয়েন্টিতে রান কোথায় গেল?",
       "summary": "Shortly after Saturday's match, in which Citizens Bank suffered a crushing 75-run defeat, Bangladesh Cricket Board (BCB) president Tamim Iqbal inspected the wicket alongside Seven Rings captain Mushfiqur Rahim and head curator Tony Hemming. The inspection came amid growing scrutiny of the playing surfaces, which have become one of the major talking points of the inaugural tournament.",
       "source": "The Daily Star",
       "url": "https://www.thedailystar.net/sports/cricket/news/where-have-the-runs-gone-d3-t20-4370266",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-c20944e9c3b5b3e2",
+      "category": "bd",
+      "date": "2026-12-26",
+      "title": "21 AL, Chhatra League leaders and activists held over torch procession attempt in Ctg",
+      "title_bn": "২১ চট্টগ্রামে মশাল মিছিলের চেষ্টার প্রতিবাদে আ.লীগ, ছাত্রলীগের নেতাকর্মীরা",
+      "summary": "Those detained include two former Chattogram City Corporation councillors, who were handed over to police by BNP activists after their car was stopped near the CEPZ main gate.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/bangladesh/crime/21-al-chhatra-league-leaders-and-activists-held-over-torch-procession-attempt-ctg",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-107bc448bde2b96b",
+      "category": "bd",
+      "date": "2026-12-26",
+      "title": "Police ask guests to vacate hotels near Benapole port, journalists relocated",
+      "title_bn": "পুলিশ অতিথিদের বেনাপোল বন্দরের কাছে হোটেল খালি করতে বলে, সাংবাদিকরা স্থানান্তরিত",
+      "summary": "TBS Photojournalist Rajib Dhar, who was staying at one of the hotels, said they learned about the police instructions on Friday evening.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/bangladesh/police-ask-guests-vacate-hotels-near-benapole-port-journalists-relocated-1643716",
       "language": "en",
       "verified": false,
       "recordType": "publisher-headline"
@@ -92,7 +118,7 @@
       "category": "bd",
       "date": "2026-12-26",
       "title": "Teachers won&#039;t have to take to streets to realise legitimate their demands: Milon",
-      "title_bn": "",
+      "title_bn": "ন্যায্য দাবি আদায়ে শিক্ষকদের রাস্তায় নামতে হবে না: মিলন",
       "summary": "He says more than 1,000 teachers and employees who had missed their retirement and welfare benefits between 2012 and 2023 have also received their payments.",
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/bangladesh/education/teachers-wont-have-take-streets-realise-legitimate-their-demands-milon-1643621",
@@ -105,7 +131,7 @@
       "category": "bd",
       "date": "2026-12-26",
       "title": "Import-export via Benapole to remain suspended for two days",
-      "title_bn": "",
+      "title_bn": "বেনাপোল দিয়ে আমদানি-রপ্তানি বন্ধ থাকবে দুই দিন",
       "summary": "The C&F Agents Association announces the closure for 27-28 December, citing the prevailing situation in the country.",
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/economy/import-export-benapole-remain-suspended-two-days-1643526",
@@ -118,7 +144,7 @@
       "category": "bd",
       "date": "2026-12-26",
       "title": "Group checks passengers&#039; phones, assaults some at Dhaleshwari toll plaza near Padma Bridge: Eyewitness account",
-      "title_bn": "",
+      "title_bn": "পদ্মা সেতুর কাছে ধলেশ্বরী টোল প্লাজায় গ্রুপ যাত্রীদের ফোন চেক করে, কয়েকজনকে লাঞ্ছিত: প্রত্যক্ষদর্শীর বর্ণনা",
       "summary": "An eyewitness account by a TBS journalist describes how a group of around 300-400 people stopped vehicles coming from the Faridpur-Bhanga direction, searched passengers&#039; phones and allegedly beat some after finding photographs linked to the AL.",
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/bangladesh/group-checks-passengers-phones-assaults-some-dhaleshwari-toll-plaza-near-padma-bridge",
@@ -175,6 +201,19 @@
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/features/panorama/rebel-rival-minister-many-lives-asm-abdur-rab-1643056",
       "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-6a0958aa6decb6d3",
+      "category": "bd",
+      "date": "2026-12-26",
+      "title": "অপসারণের দাবি জানান হেফাজত আমির, ছয় ঘণ্টা পর ক্ষমা চেয়ে সংসদ সদস্যের পোস্ট",
+      "title_bn": "",
+      "summary": "",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/bangladesh/district/ubplww5pez",
+      "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
     },
@@ -265,6 +304,19 @@
       "summary": "একটি জাতির ইতিহাস নির্মিত হয় তার দীর্ঘ রাজনৈতিক সংগ্রাম, সামাজিক বিবর্তন, সাংস্কৃতিক আত্মপরিচয় ও ঐতিহাসিক ঘটনাপ্রবাহের মধ্য দিয়ে। বাংলাদেশের ইতিহাসে একাত্তরের মুক্তিযুদ্ধ তেমনই এক অবিস্মরণীয় অধ্যায়",
       "source": "Prothom Alo",
       "url": "https://www.prothomalo.com/onnoalo/books/bwq8n9ggha",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-b25bfc89de730bf0",
+      "category": "bd",
+      "date": "2026-12-26",
+      "title": "২৯ ডিসেম্বর বরিশালে বিকেএসপির ভর্তি পরীক্ষা স্থগিত",
+      "title_bn": "",
+      "summary": "বাংলাদেশ ক্রীড়া শিক্ষা প্রতিষ্ঠান (বিকেএসপি) ২০২৭ সালের জন্য শিক্ষার্থী ভর্তি কার্যক্রম পরিচালনা করছে। এ লক্ষ্যে বিকেএসপির আঞ্চলিক প্রশিক্ষণ কেন্দ্র বা বিভাগীয় শহরগুলোতে অনুষ্ঠিত হচ্ছে ভর্তি পরীক্ষা...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/sports/news/1194223",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
@@ -370,6 +422,19 @@
       "source": "Jago News 24",
       "url": "https://www.jagonews24.com/country/news/1193893",
       "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-e65a359e98d9ac83",
+      "category": "intl",
+      "date": "2026-12-26",
+      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "title_bn": "বিমান হামলায় হিজবুল্লাহর শীর্ষ সামরিক কমান্ডারকে লক্ষ্য করে ইসরায়েল বলেছে",
+      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "language": "en",
       "verified": false,
       "recordType": "publisher-headline"
     },
@@ -773,71 +838,6 @@
       "source": "BBC News বাংলা",
       "url": "https://www.bbc.com/bengali/articles/c6d99nwy4z1eo?at_medium=RSS&at_campaign=rss",
       "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-8e39a25804547725",
-      "category": "bd",
-      "date": "2026-12-25",
-      "title": "ক্ষমতাচ্যুত হয়ে শেখ হাসিনার ভারতে যাওয়া থেকে এখন পর্যন্ত যা যা ঘটেছে",
-      "title_bn": "",
-      "summary": "দেশ ছাড়ার প্রায় আড়াই বছরে কখনও ফেরার ঘোষণা, কখনও আদালতে বিচারের রায় আবার কখনও প্রত্যর্পণ ইস্যুতে আলোচনায় বাংলাদেশের ক্ষমতাচ্যুত সাবেক প্রধানমন্ত্রী শেখ হাসিনা। তিনি আসলেই দেশে ফিরতে চান, নাকি রাজনৈতিকভাবে আওয়ামী লীগের কর্মী-সমর্থকদের সক্রিয় রাখতেই তার এই কৌশল, এমন আলোচনাও রয়েছে।",
-      "source": "BBC News বাংলা",
-      "url": "https://www.bbc.com/bengali/articles/cqx22kze3928o?at_medium=RSS&at_campaign=rss",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-1172a9602ffd6bce",
-      "category": "intl",
-      "date": "2026-12-24",
-      "title": "UN rights chief ‘appalled’ by US plan to deport Somali refugees",
-      "title_bn": "সোমালীয় শরণার্থীদের বহিষ্কারের মার্কিন পরিকল্পনায় জাতিসংঘের মানবাধিকার প্রধান 'বিস্মিত'",
-      "summary": "UN human rights chief Volker Türk said on Thursday he was “appalled” by a United States decision to remove Somali refugees who have not obtained permanent resident status, urging the US Administration to drop the plan.",
-      "source": "UN News",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169073",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-5b8b42226a137422",
-      "category": "intl",
-      "date": "2026-12-24",
-      "title": "WHO supports national emergency medical teams in conflict-ravaged Yemen",
-      "title_bn": "বিশ্ব স্বাস্থ্য সংস্থা সংঘাত-বিধ্বস্ত ইয়েমেনে জাতীয় জরুরি চিকিৎসা দলগুলিকে সহায়তা করছে",
-      "summary": "As the conflict in Yemen grinds on, struggling healthcare services are to continue receiving urgently needed expert medical support across three governorates from the UN World Health Organization (WHO), the UN agency announced on Thursday.",
-      "source": "UN News",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169071",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-51c84c966f9fbe68",
-      "category": "bd",
-      "date": "2026-12-24",
-      "title": "Libya reopens Tripoli airport after 12-year closure",
-      "title_bn": "লিবিয়া 12 বছর বন্ধ থাকার পর ত্রিপোলি বিমানবন্দর পুনরায় চালু করেছে",
-      "summary": "Prime Minister Abdulhamid Dbeibah inaugurates the fully rebuilt airport",
-      "source": "The Daily Star",
-      "url": "https://www.thedailystar.net/news/world/middle-east/news/libya-reopens-tripoli-airport-after-12-year-closure-4369126",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-bfaa88180e9b4cdc",
-      "category": "intl",
-      "date": "2026-12-24",
-      "title": "Kishan’s 82 leads India to T20 series win over Sri Lanka",
-      "title_bn": "কিষানের 82 রান ভারতকে শ্রীলঙ্কার বিরুদ্ধে টি-টোয়েন্টি সিরিজ জয়ে নিয়ে যায়",
-      "summary": "Left-handed Kishan's 54-ball knock, laced with seven fours and two sixes, guided India to 191-8 after being invited to bat in Cuttack. Sri Lanka managed just 161-7 despite a late push by Tharindu Ratnayake, who hit an unbeaten 50, as India took an unassailable 2-0 lead in the three-match series.",
-      "source": "The Daily Star",
-      "url": "https://www.thedailystar.net/sports/cricket/news/kishans-82-leads-india-t20-series-win-over-sri-lanka-4368906",
-      "language": "en",
       "verified": false,
       "recordType": "publisher-headline"
     }
