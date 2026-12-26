@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-26T02:24:08Z",
+  "checkedAt": "2026-12-26T02:59:46Z",
   "purpose": "availability-only; not proof of a current vacancy",
   "sources": [
     {
@@ -99,7 +99,7 @@
       "httpStatus": 200,
       "finalUrl": "https://bjsc.gov.bd",
       "contentType": "text/html",
-      "bytesRead": 52264,
+      "bytesRead": 47794,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -216,7 +216,7 @@
       "httpStatus": 200,
       "finalUrl": "https://mopa.gov.bd/",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 189170,
+      "bytesRead": 189171,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -233,7 +233,7 @@
       "httpStatus": 200,
       "finalUrl": "https://railway.gov.bd/",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 149973,
+      "bytesRead": 149969,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -257,7 +257,7 @@
       "httpStatus": 200,
       "finalUrl": "https://bangladesh.gov.bd/",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 136541,
+      "bytesRead": 136604,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -459,8 +459,9 @@
       "name": "MyJobs robots policy",
       "url": "https://myjobs.com.bd/robots.txt",
       "category": "robots-policy",
-      "status": "error",
-      "message": "The read operation timed out"
+      "status": "http_error",
+      "httpStatus": 404,
+      "message": "HTTP Error 404: Not Found"
     },
     {
       "name": "Niyog robots policy",
@@ -591,8 +592,18 @@
       "name": "MyJobs listings page",
       "url": "https://myjobs.com.bd/posted-jobs",
       "category": "discovery-private",
-      "status": "error",
-      "message": "The read operation timed out"
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://myjobs.com.bd/posted-jobs",
+      "contentType": "text/html; charset=utf-8",
+      "bytesRead": 100996,
+      "robotsPolicy": null,
+      "signals": {
+        "jobPostingJsonLd": false,
+        "rssOrAtom": false,
+        "deadlineTerms": true,
+        "jobTerms": true
+      }
     },
     {
       "name": "Niyog jobs page",
@@ -690,8 +701,8 @@
   ],
   "summary": {
     "total": 45,
-    "reachable": 31,
-    "httpErrors": 0,
-    "errors": 14
+    "reachable": 32,
+    "httpErrors": 1,
+    "errors": 12
   }
 }

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-26T08:23:47+06:00",
+  "checkedAt": "2026-12-26T08:59:27+06:00",
   "status": "warning",
   "feedSuccess": 8,
   "feedTotal": 10,
   "newItems": 5,
-  "translatedTitles": 2,
+  "translatedTitles": 3,
   "feeds": [
     {
       "source": "Dhaka Post",
@@ -16,7 +16,7 @@
     {
       "source": "Prothom Alo",
       "status": "ok",
-      "items": 0
+      "items": 2
     },
     {
       "source": "bdnews24",
@@ -31,7 +31,7 @@
     {
       "source": "The Daily Star",
       "status": "ok",
-      "items": 1
+      "items": 0
     },
     {
       "source": "Dhaka Tribune",
@@ -42,7 +42,7 @@
     {
       "source": "Jago News 24",
       "status": "ok",
-      "items": 5
+      "items": 3
     },
     {
       "source": "BBC News বাংলা",
@@ -61,6 +61,45 @@
     }
   ],
   "items": [
+    {
+      "id": "watch-f16bfbd6698917ca",
+      "category": "bd",
+      "date": "2026-12-26",
+      "title": "Rebel, rival, minister: the many lives of ASM Abdur Rab",
+      "title_bn": "বিদ্রোহী, প্রতিদ্বন্দ্বী, মন্ত্রী: আ স ম আবদুর রবের বহু প্রাণ",
+      "summary": "A S M Abdur Rab helped organise the independence movement, broke with the Awami League after the war and later served in an Awami League government",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/features/panorama/rebel-rival-minister-many-lives-asm-abdur-rab-1643056",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-b2e928dd82e9c899",
+      "category": "bd",
+      "date": "2026-12-26",
+      "title": "প্রশ্নবিদ্ধ কার্যক্রম থেকে বেরিয়ে আসতে পারবে কি বিএবি, আজ নির্বাচন",
+      "title_bn": "",
+      "summary": "৩৩ বছরের পুরোনো এ সংগঠনের কার্যক্রম নিয়ে আলোচনার চেয়ে সমালোচনা বেশি। খাতসংশ্লিষ্ট ব্যক্তিদের প্রত্যাশা, নতুন নেতৃত্বের হাত ধরে ঘুরে দাঁড়াক সংগঠনটি।",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/business/bank/px870hklmf",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-28ba2b3d1dd54d98",
+      "category": "bd",
+      "date": "2026-12-26",
+      "title": "ইতিহাসের প্রতিদিন, প্রতিদিনের ইতিহাস",
+      "title_bn": "",
+      "summary": "একটি জাতির ইতিহাস নির্মিত হয় তার দীর্ঘ রাজনৈতিক সংগ্রাম, সামাজিক বিবর্তন, সাংস্কৃতিক আত্মপরিচয় ও ঐতিহাসিক ঘটনাপ্রবাহের মধ্য দিয়ে। বাংলাদেশের ইতিহাসে একাত্তরের মুক্তিযুদ্ধ তেমনই এক অবিস্মরণীয় অধ্যায়",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/onnoalo/books/bwq8n9ggha",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
     {
       "id": "watch-5e5ff6bcdb6a2af6",
       "category": "bd",
@@ -798,45 +837,6 @@
       "summary": "",
       "source": "Prothom Alo",
       "url": "https://www.prothomalo.com/entertainment/song/00o59smlvn",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-70aba398e5802705",
-      "category": "bd",
-      "date": "2026-12-24",
-      "title": "ভারত ও বাংলাদেশ সুপ্রতিবেশীর মানসিকতা নিয়ে সমাধান করুক, চায় জাতিসংঘ ও অন্যান্য খবর",
-      "title_bn": "",
-      "summary": "",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/video/bangladesh/42lvlzv5g9",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-7d5d3ac788d7427c",
-      "category": "bd",
-      "date": "2026-12-24",
-      "title": "শিক্ষার্থীদের প্রতি প্রধানমন্ত্রী: নিজেকে গড়ে তোলো, দেশের জন্য কাজ করো",
-      "title_bn": "",
-      "summary": "শিক্ষার্থীদের উদ্দেশে প্রধানমন্ত্রী বলেন, ‘ছোট বন্ধুরা, এই বাংলাদেশ তোমাদের। তোমাদেরই বাংলাদেশকে গড়ে তুলতে হবে।’",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/bangladesh/zvmmxh9h6l",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-d6929a93b79cd8d7",
-      "category": "bd",
-      "date": "2026-12-24",
-      "title": "বার্ষিক পরীক্ষায় প্রথম হওয়া ছেলেটির হাতে নতুন বই, মুখে হাসি",
-      "title_bn": "",
-      "summary": "সারা দেশের শিক্ষাপ্রতিষ্ঠানগুলোতেই উৎসবের আমেজে শিক্ষার্থীদের হাতে তুলে দেওয়া হচ্ছে বিনা মূল্যের নতুন পাঠ্যবই।",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/education/nkxk1zfoi1",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
