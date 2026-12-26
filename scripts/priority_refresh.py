@@ -85,6 +85,9 @@ def main() -> int:
         if item.get("status") not in (None, "open", "live"):
             return False
         end = item.get("end")
+        # Private listings require an explicit source-reported deadline.
+        if item.get("sector") == "private" and not end:
+            return False
         if not end:
             return True
         try:
