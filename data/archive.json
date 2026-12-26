@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T22:29:36Z",
+  "updatedAt": "2026-12-26T04:37:20Z",
   "language": "bn",
   "description": "২০২৪ থেকে ১৪ ডিসেম্বর ২০২৬ পর্যন্ত বাছাই করা, উৎস-সংযুক্ত গুরুত্বপূর্ণ পরিবর্তন। এটি প্রাথমিক সংস্করণ; আরও যাচাই করা ঘটনা ধাপে ধাপে যোগ হবে।",
   "categories": [
@@ -10,6 +10,26 @@
       "subtitle": "রাজনীতি, সরকার, প্রশাসন, কূটনীতি, অর্থনীতি, আইন ও জাতীয় পরিবর্তন",
       "icon": "🇧🇩",
       "events": [
+        {
+          "date": "2026-12-26",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "কুমিল্লায় কারাগারে থেকেও ইউপি নির্বাচনের ভোটে মাঠে লড়তে চান ১৬ প্রার্থী",
+          "source": "Prothom Alo",
+          "url": "https://www.prothomalo.com/bangladesh/district/boowph80qw",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-26",
+          "category": "শিক্ষা ও বিজ্ঞান",
+          "text": "AI Race: who will win the $790b spending bet?",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/videos/tbs-world/ai-race-who-will-win-790-billion-spending-bet-1642791",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
         {
           "date": "2026-12-25",
           "category": "বাংলাদেশ",
@@ -1210,6 +1230,16 @@
       "icon": "🌍",
       "events": [
         {
+          "date": "2026-12-26",
+          "category": "বাংলাদেশ",
+          "text": "২৪ ঘণ্টায় ইউক্রেন ‘৩ হাজারবার’ যুদ্ধবিরতির শর্ত ভেঙেছে, রাশিয়া ‘১ হাজার’",
+          "source": "Prothom Alo",
+          "url": "https://www.prothomalo.com/world/europe/6t7hdwa5cm",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
           "date": "2026-12-25",
           "category": "আন্তর্জাতিক",
           "text": "Another train derails in Natore, disrupting rail links to 10 northern districts",
@@ -1955,10 +1985,10 @@
     }
   ],
   "lastAutomaticCheck": {
-    "checkedAt": "2026-12-25T22:29:36Z",
+    "checkedAt": "2026-12-26T04:37:20Z",
     "feedsOk": 8,
     "feedsTotal": 10,
-    "newHeadlines": 4,
+    "newHeadlines": 3,
     "feeds": [
       {
         "source": "Dhaka Post",
@@ -1968,7 +1998,7 @@
       {
         "source": "Prothom Alo",
         "status": "ok",
-        "newItems": 1
+        "newItems": 2
       },
       {
         "source": "bdnews24",
@@ -1978,7 +2008,7 @@
       {
         "source": "The Business Standard",
         "status": "ok",
-        "newItems": 3
+        "newItems": 1
       },
       {
         "source": "The Daily Star",
