@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-27T03:58:45+06:00",
+  "checkedAt": "2026-12-27T07:38:38+06:00",
   "status": "warning",
   "feedSuccess": 8,
   "feedTotal": 10,
-  "newItems": 5,
-  "translatedTitles": 8,
+  "newItems": 2,
+  "translatedTitles": 2,
   "feeds": [
     {
       "source": "Dhaka Post",
@@ -16,7 +16,7 @@
     {
       "source": "Prothom Alo",
       "status": "ok",
-      "items": 1
+      "items": 0
     },
     {
       "source": "bdnews24",
@@ -61,6 +61,19 @@
     }
   ],
   "items": [
+    {
+      "id": "watch-e65a359e98d9ac83",
+      "category": "intl",
+      "date": "2026-12-27",
+      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "title_bn": "বিমান হামলায় হিজবুল্লাহর শীর্ষ সামরিক কমান্ডারকে লক্ষ্য করে ইসরায়েল বলেছে",
+      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
     {
       "id": "watch-003c090fb7ab8d58",
       "category": "intl",
@@ -422,19 +435,6 @@
       "source": "Jago News 24",
       "url": "https://www.jagonews24.com/country/news/1193893",
       "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-e65a359e98d9ac83",
-      "category": "intl",
-      "date": "2026-12-26",
-      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
-      "title_bn": "বিমান হামলায় হিজবুল্লাহর শীর্ষ সামরিক কমান্ডারকে লক্ষ্য করে ইসরায়েল বলেছে",
-      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "language": "en",
       "verified": false,
       "recordType": "publisher-headline"
     },

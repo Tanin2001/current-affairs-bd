@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-26T21:59:00Z",
+  "checkedAt": "2026-12-27T01:38:58Z",
   "purpose": "availability-only; not proof of a current vacancy",
   "sources": [
     {
@@ -44,7 +44,7 @@
       "httpStatus": 200,
       "finalUrl": "https://bpsc.gov.bd",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 93242,
+      "bytesRead": 93246,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -89,7 +89,7 @@
       "httpStatus": 200,
       "finalUrl": "https://bjsc.gov.bd",
       "contentType": "text/html",
-      "bytesRead": 46065,
+      "bytesRead": 46247,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -206,7 +206,7 @@
       "httpStatus": 200,
       "finalUrl": "https://mopa.gov.bd/",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 185876,
+      "bytesRead": 185883,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -223,7 +223,7 @@
       "httpStatus": 200,
       "finalUrl": "https://railway.gov.bd/",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 149082,
+      "bytesRead": 149077,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -247,7 +247,7 @@
       "httpStatus": 200,
       "finalUrl": "https://bangladesh.gov.bd/",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 134887,
+      "bytesRead": 134807,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -520,9 +520,8 @@
       "name": "Job.com.bd robots policy",
       "url": "https://www.job.com.bd/robots.txt",
       "category": "robots-policy",
-      "status": "http_error",
-      "httpStatus": 404,
-      "message": "HTTP Error 404: Not Found"
+      "status": "error",
+      "message": "<urlopen error timed out>"
     },
     {
       "name": "JobShathi robots policy",
@@ -693,7 +692,7 @@
   "summary": {
     "total": 45,
     "reachable": 31,
-    "httpErrors": 2,
-    "errors": 12
+    "httpErrors": 1,
+    "errors": 13
   }
 }
