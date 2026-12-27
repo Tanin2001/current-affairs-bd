@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T04:20:40Z",
+  "updatedAt": "2026-12-27T12:40:26Z",
   "language": "bn",
   "description": "২০২৪ থেকে ১৪ ডিসেম্বর ২০২৬ পর্যন্ত বাছাই করা, উৎস-সংযুক্ত গুরুত্বপূর্ণ পরিবর্তন। এটি প্রাথমিক সংস্করণ; আরও যাচাই করা ঘটনা ধাপে ধাপে যোগ হবে।",
   "categories": [
@@ -36,6 +36,66 @@
           "text": "জাতীয় প্রেস ক্লাবের নির্বাচনে ভোটগ্রহণ চলছে",
           "source": "Jago News 24",
           "url": "https://www.jagonews24.com/economy/news/1194254",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-27",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "চট্টগ্রামে সংসদ সদস্যের গাড়িবহরে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের হামলা, ওসির গাড়ি ভাঙচুর",
+          "source": "Prothom Alo",
+          "url": "https://www.prothomalo.com/bangladesh/district/vvg1r1g8to",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-27",
+          "category": "আন্তর্জাতিক",
+          "text": "Dhaka rules out alternative; says Hasina, others must return through extradition treaty",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/dhaka-rules-out-alternative-says-hasina-others-must-return-through-extradition-treaty",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-27",
+          "category": "আন্তর্জাতিক",
+          "text": "All trains via Padma Bridge suspended until 31 Dec amid security concerns",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/transport/all-trains-padma-bridge-suspended-until-31-december-amid-security-concerns",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-27",
+          "category": "আন্তর্জাতিক",
+          "text": "'Indian media is keeping someone relevant who is no longer relevant to Bangladesh’s politics'",
+          "source": "The Daily Star",
+          "url": "https://www.thedailystar.net/news/bangladesh/diplomacy/news/indian-media-keeping-someone-relevant-who-no-longer-relevant-bangladeshs-politics-4370936",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-27",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "সরকারি দপ্তরে শূন্য পদ দ্রুত পূরণের সুপারিশ সংসদীয় কমিটির",
+          "source": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1194507",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-27",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "সরকারি দপ্তর-সংস্থার শূন্যপদের তালিকা চাইলো সংসদীয় কমিটি",
+          "source": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1194504",
           "verified": false,
           "recordType": "publisher-headline",
           "language": "bn"
@@ -1320,6 +1380,16 @@
           "source": "আল জাজিরা",
           "url": "https://www.aljazeera.com/news/2026/2/8/timeline-of-past-bangladesh-elections-and-the-countrys-leaders",
           "verified": true
+        },
+        {
+          "date": "2026-12-27",
+          "category": "বাংলাদেশ",
+          "text": "প্রত্যর্পণ চুক্তিই অনলি ওয়ে, নো আদার ওয়ে: হাসিনার ফেরা প্রসঙ্গে শামা ওবায়েদ",
+          "source": "Prothom Alo",
+          "url": "https://www.prothomalo.com/bangladesh/mijkla9kjl",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
         }
       ]
     },
@@ -1338,6 +1408,16 @@
           "verified": false,
           "recordType": "publisher-headline",
           "language": "bn"
+        },
+        {
+          "date": "2026-12-27",
+          "category": "আন্তর্জাতিক",
+          "text": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
         },
         {
           "date": "2026-12-26",
@@ -2105,10 +2185,10 @@
     }
   ],
   "lastAutomaticCheck": {
-    "checkedAt": "2026-12-27T04:20:40Z",
+    "checkedAt": "2026-12-27T12:40:26Z",
     "feedsOk": 8,
     "feedsTotal": 10,
-    "newHeadlines": 4,
+    "newHeadlines": 8,
     "feeds": [
       {
         "source": "Dhaka Post",
@@ -2118,7 +2198,7 @@
       {
         "source": "Prothom Alo",
         "status": "ok",
-        "newItems": 0
+        "newItems": 2
       },
       {
         "source": "bdnews24",
@@ -2128,7 +2208,7 @@
       {
         "source": "The Business Standard",
         "status": "ok",
-        "newItems": 0
+        "newItems": 2
       },
       {
         "source": "The Daily Star",
@@ -2148,12 +2228,12 @@
       {
         "source": "BBC News বাংলা",
         "status": "ok",
-        "newItems": 1
+        "newItems": 0
       },
       {
         "source": "BBC World",
         "status": "ok",
-        "newItems": 0
+        "newItems": 1
       },
       {
         "source": "UN News",
