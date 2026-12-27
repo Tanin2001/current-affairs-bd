@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-27T08:57:29Z",
+  "checkedAt": "2026-12-27T17:00:21Z",
   "purpose": "availability-only; not proof of a current vacancy",
   "sources": [
     {
@@ -23,8 +23,18 @@
       "name": "National Job Portal beta",
       "url": "https://sqtc.jobs.gov.bd/",
       "category": "official-government",
-      "status": "error",
-      "message": "<urlopen error [Errno 104] Connection reset by peer>"
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://sqtc.jobs.gov.bd/",
+      "contentType": "text/html",
+      "bytesRead": 4216,
+      "robotsPolicy": null,
+      "signals": {
+        "jobPostingJsonLd": false,
+        "rssOrAtom": false,
+        "deadlineTerms": false,
+        "jobTerms": false
+      }
     },
     {
       "name": "BPSC notices",
@@ -34,7 +44,7 @@
       "httpStatus": 200,
       "finalUrl": "https://bpsc.gov.bd",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 93246,
+      "bytesRead": 94985,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -79,7 +89,7 @@
       "url": "https://ntrca.gov.bd",
       "category": "official-education",
       "status": "error",
-      "message": "<urlopen error timed out>"
+      "message": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
     },
     {
       "name": "BJSC",
@@ -89,7 +99,7 @@
       "httpStatus": 200,
       "finalUrl": "https://bjsc.gov.bd",
       "contentType": "text/html",
-      "bytesRead": 43311,
+      "bytesRead": 44335,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -120,7 +130,7 @@
       "httpStatus": 200,
       "finalUrl": "https://hris.pwd.gov.bd/",
       "contentType": "text/html; charset=UTF-8",
-      "bytesRead": 41658,
+      "bytesRead": 78,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -174,14 +184,14 @@
       "status": "ok",
       "httpStatus": 200,
       "finalUrl": "https://job.bsc.gov.bd/",
-      "contentType": "text/html; charset=UTF-8",
-      "bytesRead": 91845,
+      "contentType": "text/html",
+      "bytesRead": 12165,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
         "rssOrAtom": false,
         "deadlineTerms": false,
-        "jobTerms": true
+        "jobTerms": false
       }
     },
     {
@@ -206,7 +216,7 @@
       "httpStatus": 200,
       "finalUrl": "https://mopa.gov.bd/",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 185866,
+      "bytesRead": 189375,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -223,7 +233,7 @@
       "httpStatus": 200,
       "finalUrl": "https://railway.gov.bd/",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 149094,
+      "bytesRead": 149969,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -247,7 +257,7 @@
       "httpStatus": 200,
       "finalUrl": "https://bangladesh.gov.bd/",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 134775,
+      "bytesRead": 136608,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -368,8 +378,8 @@
       "status": "ok",
       "httpStatus": 200,
       "finalUrl": "https://jobbangla.bd/robots.txt",
-      "contentType": "text/plain",
-      "bytesRead": 3234,
+      "contentType": "text/html",
+      "bytesRead": 12154,
       "robotsPolicy": {
         "collectorAllowed": true,
         "checkedUrl": "https://jobbangla.bd/en/jobs",
@@ -431,8 +441,8 @@
       "status": "ok",
       "httpStatus": 200,
       "finalUrl": "https://circularbd.net/robots.txt",
-      "contentType": "text/plain",
-      "bytesRead": 100,
+      "contentType": "text/html",
+      "bytesRead": 12081,
       "robotsPolicy": {
         "collectorAllowed": true,
         "checkedUrl": "https://circularbd.net/",
@@ -520,8 +530,9 @@
       "name": "Job.com.bd robots policy",
       "url": "https://www.job.com.bd/robots.txt",
       "category": "robots-policy",
-      "status": "error",
-      "message": "<urlopen error timed out>"
+      "status": "http_error",
+      "httpStatus": 404,
+      "message": "HTTP Error 404: Not Found"
     },
     {
       "name": "JobShathi robots policy",
@@ -552,13 +563,13 @@
       "httpStatus": 200,
       "finalUrl": "https://jobbangla.bd/en/jobs",
       "contentType": "text/html",
-      "bytesRead": 31915,
+      "bytesRead": 12220,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
         "rssOrAtom": false,
         "deadlineTerms": false,
-        "jobTerms": true
+        "jobTerms": false
       }
     },
     {
@@ -569,7 +580,7 @@
       "httpStatus": 200,
       "finalUrl": "https://www.worklybd.com/jobs",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 194672,
+      "bytesRead": 194307,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -637,7 +648,7 @@
       "httpStatus": 200,
       "finalUrl": "https://jobshathi.com/sources",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 476241,
+      "bytesRead": 476245,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -691,8 +702,8 @@
   ],
   "summary": {
     "total": 45,
-    "reachable": 31,
-    "httpErrors": 1,
-    "errors": 13
+    "reachable": 32,
+    "httpErrors": 2,
+    "errors": 11
   }
 }

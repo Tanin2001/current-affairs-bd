@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-27T14:57:08+06:00",
+  "checkedAt": "2026-12-27T23:00:06+06:00",
   "status": "warning",
   "feedSuccess": 8,
   "feedTotal": 10,
-  "newItems": 13,
-  "translatedTitles": 5,
+  "newItems": 12,
+  "translatedTitles": 0,
   "feeds": [
     {
       "source": "Dhaka Post",
@@ -16,7 +16,7 @@
     {
       "source": "Prothom Alo",
       "status": "ok",
-      "items": 2
+      "items": 3
     },
     {
       "source": "bdnews24",
@@ -26,7 +26,7 @@
     {
       "source": "The Business Standard",
       "status": "ok",
-      "items": 2
+      "items": 3
     },
     {
       "source": "The Daily Star",
@@ -42,7 +42,7 @@
     {
       "source": "Jago News 24",
       "status": "ok",
-      "items": 6
+      "items": 2
     },
     {
       "source": "BBC News বাংলা",
@@ -52,15 +52,28 @@
     {
       "source": "BBC World",
       "status": "ok",
-      "items": 1
+      "items": 4
     },
     {
       "source": "UN News",
       "status": "ok",
-      "items": 3
+      "items": 0
     }
   ],
   "items": [
+    {
+      "id": "watch-7a903f2a9b8ffc67",
+      "category": "bd",
+      "date": "2026-12-27",
+      "title": "Chief justice concerned over blasts at courts, judges’ homes",
+      "title_bn": "",
+      "summary": "Supreme Court asks police and other authorities to step up security across the country",
+      "source": "The Daily Star",
+      "url": "https://www.thedailystar.net/news/news/chief-justice-concerned-over-blasts-courts-judges-homes-4371171",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
     {
       "id": "watch-4038a153e7137111",
       "category": "bd",
@@ -70,6 +83,45 @@
       "summary": "Unit 1 to undergo 10 months of technical tests; power output to be raised in stages from 40% to full capacity",
       "source": "The Daily Star",
       "url": "https://www.thedailystar.net/news/power-and-energy/news/rooppur-nuclear-plant-gets-licence-trial-operation-4370836",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-5881f5e14238e2f3",
+      "category": "bd",
+      "date": "2026-12-27",
+      "title": "Bangladesh receives 69% of Maldives&#039; outward remittances in 2025",
+      "title_bn": "",
+      "summary": "High commissioner highlights migrant workers&#039; contribution and welfare.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/economy/bangladesh-receives-69-maldives-outward-remittances-2025-1644791",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-77b9dde156a61fa7",
+      "category": "bd",
+      "date": "2026-12-27",
+      "title": "Hasina becomes &#039;uninvited and irritant guest&#039; as Bangladesh-India ties improve: Humaiun",
+      "title_bn": "",
+      "summary": "In August this year, Bangladesh urged India to act expeditiously on its request and help create a &#039;propitious environment&#039; for Prime Minister Tarique Rahman to make a bilateral visit to India.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/bangladesh/hasina-becomes-uninvited-and-irritant-guest-bangladesh-india-ties-improve-humaiun-1644671",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-6c9c2127a4738dbd",
+      "category": "bd",
+      "date": "2026-12-27",
+      "title": "Audit dept flags Wasa&#039;s non-cooperation during Taqsem&#039;s 15-year tenure",
+      "title_bn": "",
+      "summary": "The parliamentary committee reviewed audit objections, alleged financial irregularities and Dhaka Wasa’s 25% system loss rate, while calling for stronger oversight of water quality and the Gandharbpur treatment plant project.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/bangladesh/audit-dept-flags-wasas-non-cooperation-during-taqsems-15-year-tenure-1644661",
       "language": "en",
       "verified": false,
       "recordType": "publisher-headline"
@@ -149,6 +201,45 @@
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/features/panorama/economic-democracy-essential-bangladesh-1643426",
       "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-ce8914bfca3c816f",
+      "category": "bd",
+      "date": "2026-12-27",
+      "title": "গণতন্ত্র পুনরুদ্ধারে খালেদা জিয়ার সবচেয়ে বড় অবদান মানুষকে জাগিয়ে তোলা: রাষ্ট্রপতি",
+      "title_bn": "",
+      "summary": "",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/video/bangladesh/jeik11cij7",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-8795df081aedd336",
+      "category": "bd",
+      "date": "2026-12-27",
+      "title": "জাতীয় প্রেসক্লাবের নির্বাচনে সভাপতি কাদের গনি, সাধারণ সম্পাদক আইয়ুব ভুঁইয়া",
+      "title_bn": "",
+      "summary": "",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/bangladesh/capital/1malm6wk79",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-10683616f979f09c",
+      "category": "bd",
+      "date": "2026-12-27",
+      "title": "বিসিএস পশুসম্পদ ক্যাডারের নাম পরিবর্তন হচ্ছে",
+      "title_bn": "",
+      "summary": "আজ রোববার সচিবালয়ে প্রধানমন্ত্রী তারেক রহমানের সভাপতিত্বে মন্ত্রিসভার বৈঠক অনুষ্ঠিত হয়। পরে সন্ধ্যায় সংবাদ সম্মেলন করে বৈঠকের সিদ্ধান্ত জানান মন্ত্রিপরিষদ সচিব নাসিমুল গনি।",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/bangladesh/t17kc00d9s",
+      "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
     },
@@ -257,6 +348,32 @@
       "recordType": "publisher-headline"
     },
     {
+      "id": "watch-935f71599be09fde",
+      "category": "bd",
+      "date": "2026-12-27",
+      "title": "শেখ হাসিনার ফেরা ঘিরে ৪ পরিস্থিতির আশঙ্কা",
+      "title_bn": "",
+      "summary": "বাংলাদেশের ক্ষমতাচ্যুত সাবেক প্রধানমন্ত্রী শেখ হাসিনা পশ্চিমবঙ্গের পেট্রাপোল সীমান্ত হয়ে বেনাপোল দিয়ে দেশে প্রবেশের চেষ্টা করতে পারেন। সোমবার (২৮ ডিসেম্বর) সকালে তার সীমান্তে পৌঁছানোর কথা রয়েছে",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/international/news/1194591",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-683bea88ed02a43b",
+      "category": "bd",
+      "date": "2026-12-27",
+      "title": "ঢাকার প্রবেশপথ-চেকপোস্টে সর্বোচ্চ সতর্ক থাকার নির্দেশ ডিএমপি কমিশনারের",
+      "title_bn": "",
+      "summary": "রাজধানীতে নাশকতা প্রতিরোধ, জননিরাপত্তা নিশ্চিতকরণ এবং আইনশৃঙ্খলা পরিস্থিতি স্বাভাবিক রাখতে",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/national/news/1194584",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
       "id": "watch-8102162c5301d01c",
       "category": "bd",
       "date": "2026-12-27",
@@ -357,6 +474,45 @@
       "source": "Jago News 24",
       "url": "https://www.jagonews24.com/national/news/1194294",
       "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-8bf0e6b5492dfb1e",
+      "category": "intl",
+      "date": "2026-12-27",
+      "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+      "title_bn": "",
+      "summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-3aa262f6a63592c5",
+      "category": "intl",
+      "date": "2026-12-27",
+      "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+      "title_bn": "",
+      "summary": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-d035011e31ae5686",
+      "category": "intl",
+      "date": "2026-12-27",
+      "title": "Police use stun grenades and water cannon on Tel Aviv protesters",
+      "title_bn": "",
+      "summary": "Former Israeli Prime Minister Benjamin Netanyahu said rallies would continue until Gadi Eisenkot's new government was ousted.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&at_campaign=rss",
+      "language": "en",
       "verified": false,
       "recordType": "publisher-headline"
     },
@@ -682,162 +838,6 @@
       "source": "Jago News 24",
       "url": "https://www.jagonews24.com/politics/news/1194192",
       "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-98b891423bee5e32",
-      "category": "bd",
-      "date": "2026-12-26",
-      "title": "আমিনবাজারে বর্জ্য থেকে উৎপাদন হবে ৪২.৫ মেগাওয়াট বিদ্যুৎ",
-      "title_bn": "",
-      "summary": "রাজধানীর বর্জ্য ব্যবস্থাপনাকে আধুনিক ও পরিবেশবান্ধব করার পাশাপাশি বর্জ্যকে সম্পদে রূপান্তরের উদ্যোগ নিয়েছে ঢাকা উত্তর সিটি কর্পোরেশন...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/national/news/1194087",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-59625f5aa6a6a090",
-      "category": "bd",
-      "date": "2026-12-26",
-      "title": "শিক্ষকদের অবসর ও কল্যাণ সুবিধার অর্থ প্রদান অনুষ্ঠানে প্রধানমন্ত্রী",
-      "title_bn": "",
-      "summary": "শিক্ষকদের অবসর ও কল্যাণ সুবিধার অর্থ প্রদান অনুষ্ঠানে প্রধানমন্ত্রী",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/education/news/1194073",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-7e57bb94a7449c34",
-      "category": "bd",
-      "date": "2026-12-26",
-      "title": "সীমান্তের ২ স্থলবন্দর দিয়ে অবাধে চলছে আমদানি-রপ্তানি ও যাত্রী পারাপার",
-      "title_bn": "",
-      "summary": "সীমান্তের ২ স্থলবন্দর দিয়ে অবাধে চলছে আমদানি-রপ্তানি ও যাত্রী পারাপার",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/international/news/1194061",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-275fdac6f80b18d6",
-      "category": "bd",
-      "date": "2026-12-26",
-      "title": "ভোমরা বন্দরে নিরাপত্তা জোরদার, স্বাভাবিক আমদানি-রপ্তানি",
-      "title_bn": "",
-      "summary": "ভোমরা বন্দরে নিরাপত্তা জোরদার, স্বাভাবিক আমদানি-রপ্তানি",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/country/news/1194058",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-5e5ff6bcdb6a2af6",
-      "category": "bd",
-      "date": "2026-12-26",
-      "title": "১০ হাজার শিক্ষাপ্রতিষ্ঠানে সিসিটিভি, নজরদারি বাড়াচ্ছে মাউশি",
-      "title_bn": "",
-      "summary": "শিক্ষকরা নিয়মিত শ্রেণিকক্ষে যাচ্ছেন কি না, শিক্ষার্থীদের কী পড়ানো হচ্ছে কিংবা বিদ্যালয়ের প্রশাসনিক কার্যক্রম কীভাবে চলছে- এসব পর্যবেক্ষণে প্রযুক্তির...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/education/news/1193896",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-2e3876f9742c7e91",
-      "category": "bd",
-      "date": "2026-12-26",
-      "title": "নির্বাচনে প্রার্থী হতে স্ত্রীর নামে সারের ডিলারশিপ ছাড়ছেন বিএনপি নেতা",
-      "title_bn": "",
-      "summary": "আসন্ন প্রথম ধাপের ইউনিয়ন পরিষদ নির্বাচনে চেয়ারম্যান পদে প্রার্থী। তাই স্ত্রীর নামে থাকা বিসিআইসি সার ডিলারশিপ বাতিলের আবেদন করেছেন জামালপুরের মেলান্দহ...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/country/news/1193893",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-a1b356672d5c2536",
-      "category": "intl",
-      "date": "2026-12-26",
-      "title": "Why are tensions high between the US and Cuba right now?",
-      "title_bn": "কেন মার্কিন যুক্তরাষ্ট্র এবং কিউবার মধ্যে উত্তেজনা এই মুহূর্তে উচ্চ?",
-      "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-12a85b5136001b85",
-      "category": "bd",
-      "date": "2026-12-26",
-      "title": "পত্রিকা: 'শেখ হাসিনা দেশে ফেরার সিদ্ধান্ত নেবেন কলকাতায়!'",
-      "title_bn": "",
-      "summary": "শেখ হাসিনার দেশে ফেরার চেষ্টা নিয়ে নতুন তারিখ ঘোষণা ও ফেরার বাস্তবতা নিয়ে প্রশ্ন; বেনাপোল সীমান্তে কঠোর নজরদারি; সংবিধান বড় ধরনের পরিবর্তন আনার উদ্যোগ - আজ পত্রিকার পাতাজুড়ে আরো যেসব খবর রয়েছে।",
-      "source": "BBC News বাংলা",
-      "url": "https://www.bbc.com/bengali/articles/cmn44xlw3wpdo?at_medium=RSS&at_campaign=rss",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-01395fc0efadc78e",
-      "category": "bd",
-      "date": "2026-12-25",
-      "title": "Thousands attend ASM Abdur Rob’s first janaza in Lakshmipur",
-      "title_bn": "লক্ষ্মীপুরে আ স ম আবদুর রবের প্রথম জানাজায় হাজার হাজার মানুষ অংশ নেয়",
-      "summary": "Another funeral prayer to be held at parliament’s South Plaza tomorrow",
-      "source": "The Daily Star",
-      "url": "https://www.thedailystar.net/news/news/thousands-attend-asm-abdur-robs-first-janaza-lakshmipur-4369446",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-14d3a3856a94473b",
-      "category": "intl",
-      "date": "2026-12-25",
-      "title": "Trump says will not veto US chip export control bill",
-      "title_bn": "ট্রাম্প বলেছেন মার্কিন চিপ রপ্তানি নিয়ন্ত্রণ বিল ভেটো দেবেন না",
-      "summary": "China warns of countermeasures, says curbs threaten bilateral ties",
-      "source": "The Daily Star",
-      "url": "https://www.thedailystar.net/news/world/news/trump-says-will-not-veto-us-chip-export-control-bill-4369416",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-220b232ac6649379",
-      "category": "bd",
-      "date": "2026-12-25",
-      "title": "Topu strike keeps Kings on top as Police, Mohammedan win",
-      "title_bn": "টপু স্ট্রাইক কিংসকে শীর্ষে রাখে পুলিশ, মোহামেডানের জয়",
-      "summary": "Kings maintained their two-point lead over Bangladesh Police FC, who thrashed Dhaka Wanderers Club 6-0 in Chandpur, while Mohammedan Sporting Club scored twice late on to beat Chattogram City FC 2-0 in Munshiganj.",
-      "source": "The Daily Star",
-      "url": "https://www.thedailystar.net/sports/football/news/topu-strike-keeps-kings-top-police-mohammedan-win-4369401",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-a47568ec9ebd5c1f",
-      "category": "intl",
-      "date": "2026-12-25",
-      "title": "Another train derails in Natore, disrupting rail links to 10 northern districts",
-      "title_bn": "নাটোরে আরেকটি ট্রেন লাইনচ্যুত হয়ে উত্তরাঞ্চলের ১০টি জেলার সঙ্গে রেল যোগাযোগ বিচ্ছিন্ন করেছে",
-      "summary": "Newly repaired track suspected to have caused fresh derailment",
-      "source": "The Daily Star",
-      "url": "https://www.thedailystar.net/news/transport/news/another-train-derails-natore-disrupting-rail-links-10-northern-districts-4369391",
-      "language": "en",
       "verified": false,
       "recordType": "publisher-headline"
     }
