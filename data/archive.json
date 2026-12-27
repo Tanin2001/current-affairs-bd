@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T12:40:26Z",
+  "updatedAt": "2026-12-27T21:52:51Z",
   "language": "bn",
   "description": "২০২৪ থেকে ১৪ ডিসেম্বর ২০২৬ পর্যন্ত বাছাই করা, উৎস-সংযুক্ত গুরুত্বপূর্ণ পরিবর্তন। এটি প্রাথমিক সংস্করণ; আরও যাচাই করা ঘটনা ধাপে ধাপে যোগ হবে।",
   "categories": [
@@ -96,6 +96,96 @@
           "text": "সরকারি দপ্তর-সংস্থার শূন্যপদের তালিকা চাইলো সংসদীয় কমিটি",
           "source": "Jago News 24",
           "url": "https://www.jagonews24.com/national/news/1194504",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-27",
+          "category": "বাংলাদেশ",
+          "text": "প্রত্যর্পণ চুক্তিই অনলি ওয়ে, নো আদার ওয়ে: হাসিনার ফেরা প্রসঙ্গে শামা ওবায়েদ",
+          "source": "Prothom Alo",
+          "url": "https://www.prothomalo.com/bangladesh/mijkla9kjl",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-27",
+          "category": "বাংলাদেশ",
+          "text": "নাশকতা প্রতিরোধে রাজধানীতে পুলিশের দুই শর বেশি চেকপোস্ট",
+          "source": "Prothom Alo",
+          "url": "https://www.prothomalo.com/bangladesh/capital/w06r9d5hds",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-27",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "আজ সব রাজনৈতিক দলের সঙ্গে বৈঠক ডেকেছেন প্রধানমন্ত্রী তারেক রহমান",
+          "source": "Prothom Alo",
+          "url": "https://www.prothomalo.com/politics/n05los23fh",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-27",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "যশোরে জামায়াতের সংসদ সদস্যের ভাই গুলিবিদ্ধ, এমপি বললেন নিষিদ্ধ ছাত্রলীগ–যুবলীগ জড়িত",
+          "source": "Prothom Alo",
+          "url": "https://www.prothomalo.com/bangladesh/district/amq51560hn",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-27",
+          "category": "অর্থনীতি ও পরিসংখ্যান",
+          "text": "Inflation cuts old age allowance&#039;s real value by 35%, Tk700 now worth Tk453: Sanem",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/economy/inflation-cuts-old-age-allowances-real-value-35-tk700-now-worth-tk453-sanem-1644866",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-27",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "Kader Gani Chowdhury elected Press Club president, Ayub Bhuiyan general secretary",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/kader-gani-chowdhury-elected-press-club-president-ayub-bhuiyan-general-secretary-1644821",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-27",
+          "category": "আন্তর্জাতিক",
+          "text": "Bangladesh receives 69% of Maldives&#039; outward remittances in 2025",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/economy/bangladesh-receives-69-maldives-outward-remittances-2025-1644791",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-27",
+          "category": "আইন ও বিচার",
+          "text": "Chief justice concerned over blasts at courts, judges’ homes",
+          "source": "The Daily Star",
+          "url": "https://www.thedailystar.net/news/news/chief-justice-concerned-over-blasts-courts-judges-homes-4371171",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-27",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "সোমবার সর্বদলীয় বৈঠক ডেকেছেন প্রধানমন্ত্রী",
+          "source": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1194614",
           "verified": false,
           "recordType": "publisher-headline",
           "language": "bn"
@@ -1380,16 +1470,6 @@
           "source": "আল জাজিরা",
           "url": "https://www.aljazeera.com/news/2026/2/8/timeline-of-past-bangladesh-elections-and-the-countrys-leaders",
           "verified": true
-        },
-        {
-          "date": "2026-12-27",
-          "category": "বাংলাদেশ",
-          "text": "প্রত্যর্পণ চুক্তিই অনলি ওয়ে, নো আদার ওয়ে: হাসিনার ফেরা প্রসঙ্গে শামা ওবায়েদ",
-          "source": "Prothom Alo",
-          "url": "https://www.prothomalo.com/bangladesh/mijkla9kjl",
-          "verified": false,
-          "recordType": "publisher-headline",
-          "language": "bn"
         }
       ]
     },
@@ -1415,6 +1495,36 @@
           "text": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
           "source": "BBC World",
           "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-27",
+          "category": "বাংলাদেশ",
+          "text": "আগের চেয়ে আরও শক্তিশালীভাবে পারমাণবিক কর্মসূচি চালাবে ইরান",
+          "source": "Jago News 24",
+          "url": "https://www.jagonews24.com/international/news/1194615",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-27",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "Serbia's student-led movement declares victory in presidential election",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-27",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "El Niño-linked heatwave in Bolivia kills 13, president says",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
           "verified": false,
           "recordType": "publisher-headline",
           "language": "en"
@@ -2185,10 +2295,10 @@
     }
   ],
   "lastAutomaticCheck": {
-    "checkedAt": "2026-12-27T12:40:26Z",
+    "checkedAt": "2026-12-27T21:52:51Z",
     "feedsOk": 8,
     "feedsTotal": 10,
-    "newHeadlines": 8,
+    "newHeadlines": 11,
     "feeds": [
       {
         "source": "Dhaka Post",
@@ -2198,7 +2308,7 @@
       {
         "source": "Prothom Alo",
         "status": "ok",
-        "newItems": 2
+        "newItems": 3
       },
       {
         "source": "bdnews24",
@@ -2208,7 +2318,7 @@
       {
         "source": "The Business Standard",
         "status": "ok",
-        "newItems": 2
+        "newItems": 3
       },
       {
         "source": "The Daily Star",
@@ -2233,7 +2343,7 @@
       {
         "source": "BBC World",
         "status": "ok",
-        "newItems": 1
+        "newItems": 2
       },
       {
         "source": "UN News",
