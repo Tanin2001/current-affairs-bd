@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-27T23:00:06+06:00",
+  "checkedAt": "2026-12-28T04:24:35+06:00",
   "status": "warning",
   "feedSuccess": 8,
   "feedTotal": 10,
-  "newItems": 12,
-  "translatedTitles": 0,
+  "newItems": 11,
+  "translatedTitles": 11,
   "feeds": [
     {
       "source": "Dhaka Post",
@@ -16,7 +16,7 @@
     {
       "source": "Prothom Alo",
       "status": "ok",
-      "items": 3
+      "items": 4
     },
     {
       "source": "bdnews24",
@@ -42,7 +42,7 @@
     {
       "source": "Jago News 24",
       "status": "ok",
-      "items": 2
+      "items": 3
     },
     {
       "source": "BBC News বাংলা",
@@ -52,12 +52,12 @@
     {
       "source": "BBC World",
       "status": "ok",
-      "items": 4
+      "items": 5
     },
     {
       "source": "UN News",
       "status": "ok",
-      "items": 0
+      "items": 1
     }
   ],
   "items": [
@@ -66,7 +66,7 @@
       "category": "bd",
       "date": "2026-12-27",
       "title": "Chief justice concerned over blasts at courts, judges’ homes",
-      "title_bn": "",
+      "title_bn": "আদালত, বিচারকদের বাড়িতে বিস্ফোরণ নিয়ে উদ্বিগ্ন প্রধান বিচারপতি",
       "summary": "Supreme Court asks police and other authorities to step up security across the country",
       "source": "The Daily Star",
       "url": "https://www.thedailystar.net/news/news/chief-justice-concerned-over-blasts-courts-judges-homes-4371171",
@@ -88,11 +88,37 @@
       "recordType": "publisher-headline"
     },
     {
+      "id": "watch-34725d3aad547a87",
+      "category": "bd",
+      "date": "2026-12-27",
+      "title": "Inflation cuts old age allowance&#039;s real value by 35%, Tk700 now worth Tk453: Sanem",
+      "title_bn": "মুদ্রাস্ফীতি বার্ধক্য ভাতার প্রকৃত মূল্য ৩৫% কমিয়েছে, ৭০০ টাকা এখন মূল্য ৪৫৩ টাকা: সানেম",
+      "summary": "Experts call for inflation-linked benefits, better targeting and integrated social protection.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/economy/inflation-cuts-old-age-allowances-real-value-35-tk700-now-worth-tk453-sanem-1644866",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-f5fb3df1d5be1462",
+      "category": "bd",
+      "date": "2026-12-27",
+      "title": "Kader Gani Chowdhury elected Press Club president, Ayub Bhuiyan general secretary",
+      "title_bn": "প্রেসক্লাবের সভাপতি নির্বাচিত হয়েছেন কাদের গণি চৌধুরী, সাধারণ সম্পাদক আইয়ুব ভূঁইয়া",
+      "summary": "Kader Gani Chowdhury secured the presidency with 938 votes, while Ayub Bhuiyan won the general secretary post with 736 votes.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/bangladesh/kader-gani-chowdhury-elected-press-club-president-ayub-bhuiyan-general-secretary-1644821",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
       "id": "watch-5881f5e14238e2f3",
       "category": "bd",
       "date": "2026-12-27",
       "title": "Bangladesh receives 69% of Maldives&#039; outward remittances in 2025",
-      "title_bn": "",
+      "title_bn": "2025 সালে মালদ্বীপের বহির্মুখী রেমিটেন্সের 69% বাংলাদেশ পেয়েছে",
       "summary": "High commissioner highlights migrant workers&#039; contribution and welfare.",
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/economy/bangladesh-receives-69-maldives-outward-remittances-2025-1644791",
@@ -105,7 +131,7 @@
       "category": "bd",
       "date": "2026-12-27",
       "title": "Hasina becomes &#039;uninvited and irritant guest&#039; as Bangladesh-India ties improve: Humaiun",
-      "title_bn": "",
+      "title_bn": "বাংলাদেশ-ভারত সম্পর্কের উন্নতি হওয়ায় হাসিনা 'আমন্ত্রিত ও বিরক্তিকর অতিথি' হয়েছেন: হুমায়ুন",
       "summary": "In August this year, Bangladesh urged India to act expeditiously on its request and help create a &#039;propitious environment&#039; for Prime Minister Tarique Rahman to make a bilateral visit to India.",
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/bangladesh/hasina-becomes-uninvited-and-irritant-guest-bangladesh-india-ties-improve-humaiun-1644671",
@@ -118,7 +144,7 @@
       "category": "bd",
       "date": "2026-12-27",
       "title": "Audit dept flags Wasa&#039;s non-cooperation during Taqsem&#039;s 15-year tenure",
-      "title_bn": "",
+      "title_bn": "তাকসেমের ১৫ বছরের মেয়াদে ওয়াসার অসহযোগিতার নিরীক্ষা বিভাগ",
       "summary": "The parliamentary committee reviewed audit objections, alleged financial irregularities and Dhaka Wasa’s 25% system loss rate, while calling for stronger oversight of water quality and the Gandharbpur treatment plant project.",
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/bangladesh/audit-dept-flags-wasas-non-cooperation-during-taqsems-15-year-tenure-1644661",
@@ -201,6 +227,58 @@
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/features/panorama/economic-democracy-essential-bangladesh-1643426",
       "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-a72db847891cd930",
+      "category": "bd",
+      "date": "2026-12-27",
+      "title": "কালনা সেতুতেই হাসিনার সমর্থকদের ঠেকাতে সর্বোচ্চ প্রস্তুতি",
+      "title_bn": "",
+      "summary": "ক্ষমতাচ্যুত সাবেক প্রধানমন্ত্রী শেখ হাসিনার দেশে ফেরার ঘোষণাকে কেন্দ্র করে এবার উত্তেজনার কেন্দ্রে গোপালগঞ্জ ও নড়াইলের সংযোগস্থল কালনা সেতু।",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/politics/zz7ab7ksjj",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-a2ca0af110d5ddd9",
+      "category": "bd",
+      "date": "2026-12-27",
+      "title": "নাশকতা প্রতিরোধে রাজধানীতে পুলিশের দুই শর বেশি চেকপোস্ট",
+      "title_bn": "",
+      "summary": "ডিএমপি জানিয়েছে, সন্দেহভাজন ব্যক্তি ও যানবাহনে তল্লাশির পাশাপাশি চলছে টহল, গোয়েন্দা নজরদারি ও সাইবার পর্যবেক্ষণ।",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/bangladesh/capital/w06r9d5hds",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-73b3087a3895fdef",
+      "category": "bd",
+      "date": "2026-12-27",
+      "title": "আজ সব রাজনৈতিক দলের সঙ্গে বৈঠক ডেকেছেন প্রধানমন্ত্রী তারেক রহমান",
+      "title_bn": "",
+      "summary": "আজ বেলা ১১টায় রাষ্ট্রীয় অতিথি ভবন যমুনায় এ বৈঠক অনুষ্ঠিত হওয়ার কথা।",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/politics/n05los23fh",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-aecf1ae1cc55dae4",
+      "category": "bd",
+      "date": "2026-12-27",
+      "title": "যশোরে জামায়াতের সংসদ সদস্যের ভাই গুলিবিদ্ধ, এমপি বললেন নিষিদ্ধ ছাত্রলীগ–যুবলীগ জড়িত",
+      "title_bn": "",
+      "summary": "সরকারি মাইকেল মধুসূদন কলেজের পুরোনো ছাত্রাবাসে হামলার খবর পেয়ে জামায়াতের কয়েকজন সেখানে যান। পরে বের হওয়ার সময় তাঁদের ওপর বোমা ও গুলি ছোড়া হয়।",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/bangladesh/district/amq51560hn",
+      "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
     },
@@ -348,6 +426,45 @@
       "recordType": "publisher-headline"
     },
     {
+      "id": "watch-1c3754e44c652c94",
+      "category": "bd",
+      "date": "2026-12-27",
+      "title": "ময়মনসিংহে এনসিপির কেন্দ্রীয় নেতার বাসা ও মার্কেটে হামলা-ভাঙচুর",
+      "title_bn": "",
+      "summary": "ময়মনসিংহের মুক্তাগাছায় জাতীয় নাগরিক পার্টির (এনসিপি) কেন্দ্রীয় সাংগঠনিক সম্পাদক মিয়াজ মেহরাব তালুকদারের বাসভবন ও পারিবারিক ব্যবসাপ্রতিষ্ঠানে হামলা, ভাঙচুর, লুটপাট ও অগ্নিসংযোগের ঘটনা ঘটেছে...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/country/news/1194620",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-59efdaec24438781",
+      "category": "intl",
+      "date": "2026-12-27",
+      "title": "আগের চেয়ে আরও শক্তিশালীভাবে পারমাণবিক কর্মসূচি চালাবে ইরান",
+      "title_bn": "",
+      "summary": "আগের চেয়ে আরও শক্তিশালীভাবে পারমাণবিক কার্যক্রম চালিয়ে যাওয়ার ঘোষণা দিয়েছে ইরান। দেশটির পরমাণু শক্তি সংস্থার প্রধান মোহাম্মদ এসলামি জানিয়েছেন...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/international/news/1194615",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-cdb68529200c2606",
+      "category": "bd",
+      "date": "2026-12-27",
+      "title": "সোমবার সর্বদলীয় বৈঠক ডেকেছেন প্রধানমন্ত্রী",
+      "title_bn": "",
+      "summary": "ক্ষমতাচ্যুত প্রধানমন্ত্রী শেখ হাসিনার দেশে ফেরার ঘোষণাকে কেন্দ্র করে সৃষ্ট রাজনৈতিক পরিস্থিতিতে সোমবার সর্বদলীয় বৈঠক ডেকেছেন প্রধানমন্ত্রী তারেক রহমান...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/national/news/1194614",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
       "id": "watch-935f71599be09fde",
       "category": "bd",
       "date": "2026-12-27",
@@ -478,11 +595,24 @@
       "recordType": "publisher-headline"
     },
     {
+      "id": "watch-0552aa4dedd2717c",
+      "category": "intl",
+      "date": "2026-12-27",
+      "title": "Serbia's student-led movement declares victory in presidential election",
+      "title_bn": "সার্বিয়ার ছাত্র-নেতৃত্বাধীন আন্দোলন প্রেসিডেন্ট নির্বাচনে বিজয় ঘোষণা করেছে",
+      "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
       "id": "watch-8bf0e6b5492dfb1e",
       "category": "intl",
       "date": "2026-12-27",
       "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
-      "title_bn": "",
+      "title_bn": "বলিভিয়ায় এল নিনোর সাথে যুক্ত তাপপ্রবাহে ১৩ জনের মৃত্যু হয়েছে, প্রেসিডেন্ট বলেছেন",
       "summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
@@ -495,7 +625,7 @@
       "category": "intl",
       "date": "2026-12-27",
       "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-      "title_bn": "",
+      "title_bn": "রিয়াদে হুথি ক্ষেপণাস্ত্রের ধ্বংসস্তূপে আটকে পড়া দুই নারী নিহত হয়েছেন, কর্মকর্তারা বলছেন",
       "summary": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
@@ -508,7 +638,7 @@
       "category": "intl",
       "date": "2026-12-27",
       "title": "Police use stun grenades and water cannon on Tel Aviv protesters",
-      "title_bn": "",
+      "title_bn": "তেল আবিব বিক্ষোভকারীদের ওপর পুলিশ স্টান গ্রেনেড ও জলকামান ব্যবহার করছে",
       "summary": "Former Israeli Prime Minister Benjamin Netanyahu said rallies would continue until Gadi Eisenkot's new government was ousted.",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&at_campaign=rss",
@@ -707,136 +837,6 @@
       "summary": "",
       "source": "Prothom Alo",
       "url": "https://www.prothomalo.com/bangladesh/district/ubplww5pez",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-551ef901da1db1f5",
-      "category": "bd",
-      "date": "2026-12-26",
-      "title": "বেনাপোল স্থলবন্দরে আমদানি-রপ্তানি বন্ধের ঘোষণা সিঅ্যান্ডএফ অ্যাসোসিয়েশনের, জানে না কর্তৃপক্ষ",
-      "title_bn": "",
-      "summary": "",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/bangladesh/district/ocmjnjby68",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-409bdac0fee1e530",
-      "category": "bd",
-      "date": "2026-12-26",
-      "title": "নির্বাচন নিয়ে জামায়াতের অবস্থান কি ‘স্ববিরোধী’",
-      "title_bn": "",
-      "summary": "১২ ফেব্রুয়ারির নির্বাচনের দিন থেকেই জামায়াতের নেতৃত্বাধীন ১১-দলীয় জোট ভোট গ্রহণের বিভিন্ন অনিয়ম নিয়ে অভিযোগ করতে শুরু করেছিল।",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/opinion/column/kr7ay8a4gr",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-1ffcc62934a41fe2",
-      "category": "bd",
-      "date": "2026-12-26",
-      "title": "কেবল এক দেশেই কেন মাংস রপ্তানি করতে পারছে বাংলাদেশ",
-      "title_bn": "",
-      "summary": "রপ্তানিকারকেরা বলেন, গরু, খাসি, মুরগির মাংসসহ বার্গার ফিলারের মতো মাংসের প্রক্রিয়াজাত পণ্য (ভ্যালু অ্যাডেড) রপ্তানি করে থাকেন তাঁরা।",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/bangladesh/m19vai6sv7",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-00943de28c319522",
-      "category": "intl",
-      "date": "2026-12-26",
-      "title": "কিউবার উপকূলে যুক্তরাষ্ট্রের যুদ্ধজাহাজ, বাড়ছে হামলার আশঙ্কা",
-      "title_bn": "",
-      "summary": "ভিডিওতে দেখা যায়, যুদ্ধজাহাজটি কিউবার প্লায়া কোভাররুবিয়াস উপকূল থেকে প্রায় ১২ কিলোমিটার দূরে অবস্থান করছে। সেখান থেকে রাজধানী হাভানায় গাড়িতে যেতে প্রায় ১০ ঘণ্টা লাগে।",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/world/usa/1707gxqp33",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-2f6b7aadcfc85c9c",
-      "category": "bd",
-      "date": "2026-12-26",
-      "title": "কামরুল হাসানের রেখার ছন্দে বাংলার প্রকৃতি ও জীবন",
-      "title_bn": "",
-      "summary": "বিপুল সংখ্যায় রেখাচিত্র সৃজন করেছিলেন পটুয়া কামরুল হাসান। সেগুলো বিভিন্ন প্রতিষ্ঠান ও ব্যক্তিগত সংগ্রাহকেরা সংগ্রহ করেছেন।",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/bangladesh/ke3lf1jfsd",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-b2e928dd82e9c899",
-      "category": "bd",
-      "date": "2026-12-26",
-      "title": "প্রশ্নবিদ্ধ কার্যক্রম থেকে বেরিয়ে আসতে পারবে কি বিএবি, আজ নির্বাচন",
-      "title_bn": "",
-      "summary": "৩৩ বছরের পুরোনো এ সংগঠনের কার্যক্রম নিয়ে আলোচনার চেয়ে সমালোচনা বেশি। খাতসংশ্লিষ্ট ব্যক্তিদের প্রত্যাশা, নতুন নেতৃত্বের হাত ধরে ঘুরে দাঁড়াক সংগঠনটি।",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/business/bank/px870hklmf",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-28ba2b3d1dd54d98",
-      "category": "bd",
-      "date": "2026-12-26",
-      "title": "ইতিহাসের প্রতিদিন, প্রতিদিনের ইতিহাস",
-      "title_bn": "",
-      "summary": "একটি জাতির ইতিহাস নির্মিত হয় তার দীর্ঘ রাজনৈতিক সংগ্রাম, সামাজিক বিবর্তন, সাংস্কৃতিক আত্মপরিচয় ও ঐতিহাসিক ঘটনাপ্রবাহের মধ্য দিয়ে। বাংলাদেশের ইতিহাসে একাত্তরের মুক্তিযুদ্ধ তেমনই এক অবিস্মরণীয় অধ্যায়",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/onnoalo/books/bwq8n9ggha",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-b25bfc89de730bf0",
-      "category": "bd",
-      "date": "2026-12-26",
-      "title": "২৯ ডিসেম্বর বরিশালে বিকেএসপির ভর্তি পরীক্ষা স্থগিত",
-      "title_bn": "",
-      "summary": "বাংলাদেশ ক্রীড়া শিক্ষা প্রতিষ্ঠান (বিকেএসপি) ২০২৭ সালের জন্য শিক্ষার্থী ভর্তি কার্যক্রম পরিচালনা করছে। এ লক্ষ্যে বিকেএসপির আঞ্চলিক প্রশিক্ষণ কেন্দ্র বা বিভাগীয় শহরগুলোতে অনুষ্ঠিত হচ্ছে ভর্তি পরীক্ষা...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/sports/news/1194223",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-eb53e49a5b0b4376",
-      "category": "intl",
-      "date": "2026-12-26",
-      "title": "দিল্লিতে গৃহবন্দি হাসিনা: আসিফ মাহমুদ",
-      "title_bn": "",
-      "summary": "ক্ষমতাচ্যুত সাবেক প্রধানমন্ত্রী ও আওয়ামী লীগের (কার্যক্রম নিষিদ্ধ) সভাপতি শেখ হাসিনা ভারতের রাজধানী নয়াদিল্লিতে গৃহবন্দি অবস্থায় রয়েছেন বলে দাবি করেছেন জাতীয় নাগরিক পার্টির (এনসিপি) সিনিয়র যুগ্ম সদস্য সচিব আসিফ মাহমুদ সজীব ভূঁইয়া...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/politics/news/1194204",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-2b1dd6207f7ce58d",
-      "category": "bd",
-      "date": "2026-12-26",
-      "title": "আ’লীগের নৈরাজ্যের প্রতিবাদে রাজধানীর বিভিন্ন এলাকায় জামায়াতের বিক্ষোভ",
-      "title_bn": "",
-      "summary": "আ’লীগের নৈরাজ্যের প্রতিবাদে রাজধানীর বিভিন্ন এলাকায় জামায়াতের বিক্ষোভ",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/politics/news/1194192",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
