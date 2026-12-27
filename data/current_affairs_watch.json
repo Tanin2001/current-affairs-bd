@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-27T07:38:38+06:00",
+  "checkedAt": "2026-12-27T08:21:28+06:00",
   "status": "warning",
   "feedSuccess": 8,
   "feedTotal": 10,
-  "newItems": 2,
-  "translatedTitles": 2,
+  "newItems": 3,
+  "translatedTitles": 3,
   "feeds": [
     {
       "source": "Dhaka Post",
@@ -26,7 +26,7 @@
     {
       "source": "The Business Standard",
       "status": "ok",
-      "items": 3
+      "items": 4
     },
     {
       "source": "The Daily Star",
@@ -61,6 +61,19 @@
     }
   ],
   "items": [
+    {
+      "id": "watch-600330e9c818cd81",
+      "category": "bd",
+      "date": "2026-12-27",
+      "title": "Economic democracy is essential for Bangladesh",
+      "title_bn": "বাংলাদেশের জন্য অর্থনৈতিক গণতন্ত্র অপরিহার্য",
+      "summary": "Economic democracy requires equal access to services and resources, a meaningful voice in decision-making and a fairer distribution of national benefits",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/features/panorama/economic-democracy-essential-bangladesh-1643426",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
     {
       "id": "watch-e65a359e98d9ac83",
       "category": "intl",
@@ -824,19 +837,6 @@
       "summary": "ক্ষমতাচ্যুত প্রধানমন্ত্রী শেখ হাসিনার ভারত থেকে ফিরে আসার ঘোষণা ঘিরে এক দিকে যেমন চলছে আলোচনা, একইসঙ্গে কৌতুহল তৈরি হয়েছে বেনাপোল সীমান্তের দুই দিকের পরিস্থিতি নিয়েও।",
       "source": "BBC News বাংলা",
       "url": "https://www.bbc.com/bengali/articles/c64gg2lz2l4po?at_medium=RSS&at_campaign=rss",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-076e0ae27b8b3b91",
-      "category": "bd",
-      "date": "2026-12-25",
-      "title": "পত্রিকা: 'শেখ হাসিনার ঘোষণা নিয়ে সরকারের শক্ত প্রস্তুতি'",
-      "title_bn": "",
-      "summary": "আজ ঢাকা থেকে প্রকাশিত পত্রিকায় ক্ষমতাচ্যুত সাবেক প্রধানমন্ত্রী শেখ হাসিনার দেশে ফেরার ঘোষণাকে কেন্দ্র করে নাশকতা ও সরকারের প্রস্তুতি; সাইবার হামলায় ব্যাংক থেকে অর্থ চুরি ও উদ্ধার; চীনের জে-১০সিই যুদ্ধবিমান কিনতে চুক্তি সই করেছে ঢাকা - এসব খবর গুরুত্ব পেয়েছে।",
-      "source": "BBC News বাংলা",
-      "url": "https://www.bbc.com/bengali/articles/c6d99nwy4z1eo?at_medium=RSS&at_campaign=rss",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
