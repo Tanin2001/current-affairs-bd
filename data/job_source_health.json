@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-27T05:42:35Z",
+  "checkedAt": "2026-12-27T08:57:29Z",
   "purpose": "availability-only; not proof of a current vacancy",
   "sources": [
     {
@@ -23,18 +23,8 @@
       "name": "National Job Portal beta",
       "url": "https://sqtc.jobs.gov.bd/",
       "category": "official-government",
-      "status": "ok",
-      "httpStatus": 200,
-      "finalUrl": "https://sqtc.jobs.gov.bd/",
-      "contentType": "text/html",
-      "bytesRead": 4216,
-      "robotsPolicy": null,
-      "signals": {
-        "jobPostingJsonLd": false,
-        "rssOrAtom": false,
-        "deadlineTerms": false,
-        "jobTerms": false
-      }
+      "status": "error",
+      "message": "<urlopen error [Errno 104] Connection reset by peer>"
     },
     {
       "name": "BPSC notices",
@@ -99,7 +89,7 @@
       "httpStatus": 200,
       "finalUrl": "https://bjsc.gov.bd",
       "contentType": "text/html",
-      "bytesRead": 48361,
+      "bytesRead": 43311,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -216,7 +206,7 @@
       "httpStatus": 200,
       "finalUrl": "https://mopa.gov.bd/",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 185864,
+      "bytesRead": 185866,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -233,7 +223,7 @@
       "httpStatus": 200,
       "finalUrl": "https://railway.gov.bd/",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 149075,
+      "bytesRead": 149094,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -257,7 +247,7 @@
       "httpStatus": 200,
       "finalUrl": "https://bangladesh.gov.bd/",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 134817,
+      "bytesRead": 134775,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -579,7 +569,7 @@
       "httpStatus": 200,
       "finalUrl": "https://www.worklybd.com/jobs",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 194153,
+      "bytesRead": 194672,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -647,7 +637,7 @@
       "httpStatus": 200,
       "finalUrl": "https://jobshathi.com/sources",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 476654,
+      "bytesRead": 476241,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -681,8 +671,22 @@
       "name": "Youth Opportunities robots policy",
       "url": "https://www.youthop.com/robots.txt",
       "category": "robots-policy",
-      "status": "error",
-      "message": "The read operation timed out"
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.youthop.com/robots.txt",
+      "contentType": "text/plain; charset=utf-8",
+      "bytesRead": 67,
+      "robotsPolicy": {
+        "collectorAllowed": true,
+        "checkedUrl": "https://www.youthop.com/robots.txt",
+        "note": "Conservative check of all wildcard robots groups; not a vacancy feed."
+      },
+      "signals": {
+        "jobPostingJsonLd": false,
+        "rssOrAtom": false,
+        "deadlineTerms": false,
+        "jobTerms": false
+      }
     }
   ],
   "summary": {

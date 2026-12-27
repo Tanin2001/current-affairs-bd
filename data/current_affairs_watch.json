@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-27T11:42:12+06:00",
+  "checkedAt": "2026-12-27T14:57:08+06:00",
   "status": "warning",
   "feedSuccess": 8,
   "feedTotal": 10,
-  "newItems": 15,
+  "newItems": 13,
   "translatedTitles": 5,
   "feeds": [
     {
@@ -16,7 +16,7 @@
     {
       "source": "Prothom Alo",
       "status": "ok",
-      "items": 6
+      "items": 2
     },
     {
       "source": "bdnews24",
@@ -26,12 +26,12 @@
     {
       "source": "The Business Standard",
       "status": "ok",
-      "items": 3
+      "items": 2
     },
     {
       "source": "The Daily Star",
       "status": "ok",
-      "items": 0
+      "items": 1
     },
     {
       "source": "Dhaka Tribune",
@@ -42,7 +42,7 @@
     {
       "source": "Jago News 24",
       "status": "ok",
-      "items": 2
+      "items": 6
     },
     {
       "source": "BBC News বাংলা",
@@ -61,6 +61,45 @@
     }
   ],
   "items": [
+    {
+      "id": "watch-4038a153e7137111",
+      "category": "bd",
+      "date": "2026-12-27",
+      "title": "Rooppur nuclear plant gets licence for trial operation",
+      "title_bn": "ট্রায়াল অপারেশনের লাইসেন্স পেয়েছে রূপপুর পারমাণবিক কেন্দ্র",
+      "summary": "Unit 1 to undergo 10 months of technical tests; power output to be raised in stages from 40% to full capacity",
+      "source": "The Daily Star",
+      "url": "https://www.thedailystar.net/news/power-and-energy/news/rooppur-nuclear-plant-gets-licence-trial-operation-4370836",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-20f5f1e7700f656d",
+      "category": "bd",
+      "date": "2026-12-27",
+      "title": "Rooppur Nuclear Power Plant’s first unit in Pabna receives licence for trial operation",
+      "title_bn": "পাবনার রূপপুর পারমাণবিক বিদ্যুৎ কেন্দ্রের প্রথম ইউনিট ট্রায়াল অপারেশনের লাইসেন্স পেয়েছে",
+      "summary": "The unit achieved first criticality on 11 October and first supplied around 350MW to the national grid on a trial basis on 17 November.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/economy/energy/rooppur-nuclear-power-plants-first-unit-pabna-receives-licence-trial-operation",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-61a8b6ae4b08d887",
+      "category": "bd",
+      "date": "2026-12-27",
+      "title": "Hasina can return only through extradition process, Dhaka writes to Delhi",
+      "title_bn": "প্রত্যর্পণ প্রক্রিয়ার মাধ্যমেই হাসিনা ফিরতে পারবেন, ঢাকা দিল্লিকে চিঠি দিয়েছে",
+      "summary": "The extradition issue has remained a major point of contention in Bangladesh-India relations, with Dhaka pressing New Delhi to return the former prime minister to face the judicial process in Bangladesh.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/bangladesh/hasina-can-return-only-through-extradition-process-dhaka-tells-delhi-1644091",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
     {
       "id": "watch-fb9b0fc8a7db8cb4",
       "category": "intl",
@@ -110,6 +149,32 @@
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/features/panorama/economic-democracy-essential-bangladesh-1643426",
       "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-3f8b83f6b07812e0",
+      "category": "bd",
+      "date": "2026-12-27",
+      "title": "খালেদা জিয়াকে নিয়ে ড্যাবের আলোকচিত্র প্রদর্শনী, উদ্বোধন করলেন জুবাইদা রহমান",
+      "title_bn": "",
+      "summary": "আজ রোববার সকাল সাড়ে ১০টার দিকে রাজধানীর শাহবাগে শহীদ আবু সাঈদ ইন্টারন্যাশনাল কনভেনশন সেন্টারে জুবাইদা রহমান এই প্রদর্শনীর উদ্বোধন করেন।",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/politics/0umpfntms4",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-c9aeaa5752e54d17",
+      "category": "bd",
+      "date": "2026-12-27",
+      "title": "খালেদা জিয়ার স্মরণে নাগরিক স্মরণসভা কাল, উপস্থিত থাকবেন প্রধানমন্ত্রী",
+      "title_bn": "",
+      "summary": "আয়োজকেরা জানান, আগামীকাল বেলা আড়াইটায় অনুষ্ঠান শুরু হবে। বেলা সোয়া দুইটার মধ্যে অতিথিদের আসন গ্রহণ করতে অনুরোধ জানানো হয়েছে।",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/politics/m0mrdmsblz",
+      "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
     },
@@ -192,6 +257,84 @@
       "recordType": "publisher-headline"
     },
     {
+      "id": "watch-8102162c5301d01c",
+      "category": "bd",
+      "date": "2026-12-27",
+      "title": "আ’লীগের অনুপ্রবেশ ঠেকাতে শার্শার সাড়ে ৪ লাখ মানুষ ঐক্যবদ্ধ",
+      "title_bn": "",
+      "summary": "যশোরের বেনাপোল সীমান্ত দিয়ে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতাকর্মীদের দেশে প্রবেশের কোনো আশঙ্কা দেখছেন না যশোর-১ (শার্শা) আসনের সংসদ সদস্য (এমপি) মুহাম্মাদ আজীজুর রহমান...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/politics/news/1194378",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-7e9bf61240df142f",
+      "category": "bd",
+      "date": "2026-12-27",
+      "title": "শিল্পের চাহিদা অনুযায়ী দক্ষ জনশক্তি গড়তে চায় সরকার: শিক্ষামন্ত্রী",
+      "title_bn": "",
+      "summary": "শিল্প ও কর্মসংস্থানের সঙ্গে শিক্ষার কার্যকর সংযোগ স্থাপনে কারিগরি শিক্ষার আধুনিকায়ন ও পাঁচ বছরে শিক্ষা খাতে ব্যয় জিডিপির ৫ শতাংশে নেওয়ার কথা জানিয়েছেন শিক্ষামন্ত্রী।",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/education/news/1194375",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-32a8e0ea7c98f05b",
+      "category": "bd",
+      "date": "2026-12-27",
+      "title": "বাণিজ্যিক উৎপাদনের পথে রূপপুর, প্রথম ইউনিট পেল ট্রায়াল লাইসেন্স",
+      "title_bn": "",
+      "summary": "পাবনার ঈশ্বরদীতে নির্মাণাধীন দেশের প্রথম পারমাণবিক বিদ্যুৎকেন্দ্র রূপপুরের প্রথম ইউনিটের ট্রায়াল অপারেশন বা পরীক্ষামূলক পরিচালনার লাইসেন্স দিয়েছে...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/country/news/1194372",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-df0278cdcff9089a",
+      "category": "bd",
+      "date": "2026-12-27",
+      "title": "পররাষ্ট্র প্রতিমন্ত্রীর মাকে দেখতে সিএমএইচে প্রধানমন্ত্রীর চিকিৎসক",
+      "title_bn": "",
+      "summary": "ঢাকার সম্মিলিত সামরিক হাসপাতালের (সিএমএইচ) নিবিড় পরিচর্যা কেন্দ্রে (আইসিইউ) চিকিৎসাধীন পররাষ্ট্র প্রতিমন্ত্রী হুমায়ুন কবীরের মায়ের শারীরিক অবস্থার খোঁজখবর নিয়েছেন প্রধানমন্ত্রীর সহকারী ব্যক্তিগত চিকিৎসক ডা. আ. ন. ম. মনোয়ারুল কাদির বিটু...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/politics/news/1194369",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-00ccbce038c8c0c4",
+      "category": "bd",
+      "date": "2026-12-27",
+      "title": "ফ্যাসিবাদ যেন আর ফিরে না আসে, সজাগ থাকতে হবে: রাষ্ট্রপতি",
+      "title_bn": "",
+      "summary": "ফ্যাসিবাদ যেন আর ফিরে না আসে, সজাগ থাকতে হবে: রাষ্ট্রপতি",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/national/news/1194358",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-96fa490dc6c3506b",
+      "category": "bd",
+      "date": "2026-12-27",
+      "title": "বাংলাদেশ ব্যাংকে প্রথমবারের মতো ‘থ্যাংক ইউ উইক’ আয়োজন",
+      "title_bn": "",
+      "summary": "বাংলাদেশ ব্যাংকে প্রথমবারের মতো ‘থ্যাংক ইউ উইক’ আয়োজন",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/economy/news/1194354",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
       "id": "watch-4efa8f3df5c1100b",
       "category": "bd",
       "date": "2026-12-27",
@@ -234,7 +377,7 @@
       "id": "watch-2c3a4d2bf6092c28",
       "category": "intl",
       "date": "2026-12-27",
-      "title": "হেজবুল্লাহর শীর্ষ সামরিক কমান্ডারকে লক্ষ্য করে ইসরায়েলের বিমান হামলা",
+      "title": "ইসরায়েলের হামলায় হেজবুল্লাহর শীর্ষ সামরিক কমান্ডার নিহত",
       "title_bn": "",
       "summary": "চলতি মাসে বেনিয়ামিন নেতানিয়াহুর স্থলাভিষিক্ত হয়ে গাদি আইজেনকোট প্রধানমন্ত্রী হওয়ার পর হেজবুল্লাহর ওপর এটিই ইসরায়েলের সবচেয়ে বড় ধরনের হামলা।",
       "source": "BBC News বাংলা",
@@ -695,149 +838,6 @@
       "source": "The Daily Star",
       "url": "https://www.thedailystar.net/news/transport/news/another-train-derails-natore-disrupting-rail-links-10-northern-districts-4369391",
       "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-c9c4317c9907ff0c",
-      "category": "bd",
-      "date": "2026-12-25",
-      "title": "Money, family and future: Marsh opens up on blockbuster PSL move",
-      "title_bn": "অর্থ, পরিবার এবং ভবিষ্যত: মার্শ ব্লকবাস্টার পিএসএল পদক্ষেপের বিষয়ে খোলেন",
-      "summary": "The Australian all-rounder recently signed a three-year deal worth USD 8.4 million with the Kingsmen, making him the highest-paid player in PSL history. The agreement, worth USD 2.8 million per season, is also among the most lucrative contracts in franchise T20 cricket.",
-      "source": "The Daily Star",
-      "url": "https://www.thedailystar.net/sports/cricket/news/money-family-and-future-marsh-opens-blockbuster-psl-move-4369266",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-94bf5ee035fcc736",
-      "category": "bd",
-      "date": "2026-12-25",
-      "title": "Maharashtra onion farmers threaten protest, seek reopening of Bangladesh market",
-      "title_bn": "মহারাষ্ট্রের পেঁয়াজ চাষীরা বিক্ষোভের হুমকি দিয়ে বাংলাদেশের বাজারের পুনরায় খোলার দাবি জানালেন",
-      "summary": "Growers demand Rs40/kg minimum price as export restrictions and falling rates squeeze earnings.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/world/south-asia/maharashtra-onion-farmers-threaten-protest-seek-reopening-bangladesh-market-1643011",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-edaf8a6a38fe7921",
-      "category": "bd",
-      "date": "2026-12-25",
-      "title": "Household budgets strained as food prices remain high",
-      "title_bn": "খাবারের দাম এখনও বেশি থাকায় পরিবারের বাজেট টানটান",
-      "summary": "Vegetables, fish and meat continue to strain household budgets.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/bangladesh/household-budgets-strained-food-prices-remain-high-1643016",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-3b8f96163d9779b5",
-      "category": "bd",
-      "date": "2026-12-25",
-      "title": "High interest rates, soaring costs among four challenges facing housing sector: REHAB",
-      "title_bn": "আবাসন শিল্পে চারটি চ্যালেঞ্জের মধ্যে উচ্চ সুদের হার, ক্রমবর্ধমান খরচ: রিয়াব",
-      "summary": "Bangladesh&#039;s housing shortfall could reach 2.21 crore units by 2047 from the current 60 lakh, REHAB says, urging long-term policy support for high-rise housing.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/bangladesh/high-interest-rates-soaring-costs-among-four-challenges-facing-housing-sector-rehab",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-76312ae31b94d94b",
-      "category": "bd",
-      "date": "2026-12-25",
-      "title": "President urges better use of health budget to expand access to care",
-      "title_bn": "রাষ্ট্রপতি যত্নের অ্যাক্সেস বাড়ানোর জন্য স্বাস্থ্য বাজেটের আরও ভাল ব্যবহারের আহ্বান জানিয়েছেন",
-      "summary": "He also calls for establishing a surgery institute and equipping hospitals with skilled doctors and modern technology to make them safe and trusted institutions for patients.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/bangladesh/president-urges-better-use-health-budget-expand-access-care-1642966",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-10b0ebb7a7deee3b",
-      "category": "intl",
-      "date": "2026-12-25",
-      "title": "Train derails again at damaged track in Natore; rail communication suspended",
-      "title_bn": "নাটোরে ক্ষতিগ্রস্ত ট্র্যাকে আবারও ট্রেন লাইনচ্যুত; রেল যোগাযোগ বন্ধ",
-      "summary": "The latest derailment occurred just 11 hours after train services resumed following a 24-hour suspension over an earlier derailment at the same location.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/bangladesh/train-derails-again-damaged-track-natore-rail-communication-suspended-1642916",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-c1437becc8c7b040",
-      "category": "bd",
-      "date": "2026-12-25",
-      "title": "Thousands attend Rab&#039;s first janaza in Lakshmipur; PM to join second at parliament tomorrow",
-      "title_bn": "লক্ষ্মীপুরে র‌্যাবের প্রথম জানাজায় হাজার হাজার অংশগ্রহণকারী; আগামীকাল সংসদে দ্বিতীয়বার যোগ দেবেন প্রধানমন্ত্রী",
-      "summary": "Veteran freedom fighter to be laid to rest at Mirpur graveyard.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/bangladesh/thousands-attend-rabs-first-janaza-lakshmipur-pm-join-second-parliament-tomorrow-1642896",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-c750cd41f671f035",
-      "category": "bd",
-      "date": "2026-12-25",
-      "title": "First anniversary of Tarique Rahman&#039;s homecoming: A journey from exile to responsibility",
-      "title_bn": "তারেক রহমানের স্বদেশ প্রত্যাবর্তনের প্রথম বার্ষিকী: প্রবাস থেকে দায়িত্বে যাত্রা",
-      "summary": "His journey from exile to the highest office in the country is an extraordinary chapter in Bangladesh&#039;s political history.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/bangladesh/politics/first-anniversary-tarique-rahmans-homecoming-journey-exile-responsibility",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-0c3b3aff9cf7dd61",
-      "category": "intl",
-      "date": "2026-12-25",
-      "title": "Trump to sign bill restricting China&#039;s access to AI chips; Beijing threatens retaliation",
-      "title_bn": "ট্রাম্প এআই চিপে চীনের অ্যাক্সেস সীমাবদ্ধ করার বিল স্বাক্ষর করবেন; বেইজিং প্রতিশোধ নেওয়ার হুমকি দিচ্ছে",
-      "summary": "The legislation strengthens US export controls on advanced chips and chipmaking equipment amid heightened scrutiny of AI chip leader Nvidia&#039;s (NVDA.O), dealings with China.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/world/trump-sign-bill-restricting-chinas-access-ai-chips-beijing-threatens-retaliation-1642626",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-83f1f849dca8702c",
-      "category": "bd",
-      "date": "2026-12-25",
-      "title": "‘নাগরিক সংহতি পরিষদ’ নামের নতুন প্ল্যাটফর্মের আত্মপ্রকাশ",
-      "title_bn": "",
-      "summary": "সংগঠনটির পক্ষ থেকে জানানো হয়েছে, এটি কোনো রাজনৈতিক দল নয়। সংগঠনটি নির্বাচনে অংশ নেবে না কিংবা কোনো রাজনৈতিক দলের পক্ষে বা বিপক্ষে প্রচারণা চালাবে না।",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/bangladesh/nerd5nnlef",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-9621d5921d1362b1",
-      "category": "bd",
-      "date": "2026-12-25",
-      "title": "২১ হাজার শিক্ষকের ১৯৪২ কোটি টাকার পাওনা মেটাচ্ছে সরকার",
-      "title_bn": "",
-      "summary": "চাকরি থেকে অবসরে যাওয়ার পর বছরের পর বছর অপেক্ষা করেও প্রাপ্য অর্থ পাননি বেসরকারি শিক্ষাপ্রতিষ্ঠানের হাজারও এমপিওভুক্ত শিক্ষক-কর্মচারী...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/education/news/1193892",
-      "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
     }
