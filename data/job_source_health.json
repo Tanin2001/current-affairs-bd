@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-27T02:21:47Z",
+  "checkedAt": "2026-12-27T05:42:35Z",
   "purpose": "availability-only; not proof of a current vacancy",
   "sources": [
     {
@@ -89,7 +89,7 @@
       "url": "https://ntrca.gov.bd",
       "category": "official-education",
       "status": "error",
-      "message": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
+      "message": "<urlopen error timed out>"
     },
     {
       "name": "BJSC",
@@ -99,7 +99,7 @@
       "httpStatus": 200,
       "finalUrl": "https://bjsc.gov.bd",
       "contentType": "text/html",
-      "bytesRead": 47467,
+      "bytesRead": 48361,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -216,7 +216,7 @@
       "httpStatus": 200,
       "finalUrl": "https://mopa.gov.bd/",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 185878,
+      "bytesRead": 185864,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -233,7 +233,7 @@
       "httpStatus": 200,
       "finalUrl": "https://railway.gov.bd/",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 149082,
+      "bytesRead": 149075,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -257,7 +257,7 @@
       "httpStatus": 200,
       "finalUrl": "https://bangladesh.gov.bd/",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 134777,
+      "bytesRead": 134817,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -579,7 +579,7 @@
       "httpStatus": 200,
       "finalUrl": "https://www.worklybd.com/jobs",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 193870,
+      "bytesRead": 194153,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -681,28 +681,14 @@
       "name": "Youth Opportunities robots policy",
       "url": "https://www.youthop.com/robots.txt",
       "category": "robots-policy",
-      "status": "ok",
-      "httpStatus": 200,
-      "finalUrl": "https://www.youthop.com/robots.txt",
-      "contentType": "text/plain; charset=utf-8",
-      "bytesRead": 67,
-      "robotsPolicy": {
-        "collectorAllowed": true,
-        "checkedUrl": "https://www.youthop.com/robots.txt",
-        "note": "Conservative check of all wildcard robots groups; not a vacancy feed."
-      },
-      "signals": {
-        "jobPostingJsonLd": false,
-        "rssOrAtom": false,
-        "deadlineTerms": false,
-        "jobTerms": false
-      }
+      "status": "error",
+      "message": "The read operation timed out"
     }
   ],
   "summary": {
     "total": 45,
-    "reachable": 32,
+    "reachable": 31,
     "httpErrors": 1,
-    "errors": 12
+    "errors": 13
   }
 }

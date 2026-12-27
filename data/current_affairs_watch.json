@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-27T08:21:28+06:00",
+  "checkedAt": "2026-12-27T11:42:12+06:00",
   "status": "warning",
   "feedSuccess": 8,
   "feedTotal": 10,
-  "newItems": 3,
-  "translatedTitles": 3,
+  "newItems": 15,
+  "translatedTitles": 5,
   "feeds": [
     {
       "source": "Dhaka Post",
@@ -16,7 +16,7 @@
     {
       "source": "Prothom Alo",
       "status": "ok",
-      "items": 0
+      "items": 6
     },
     {
       "source": "bdnews24",
@@ -26,12 +26,12 @@
     {
       "source": "The Business Standard",
       "status": "ok",
-      "items": 4
+      "items": 3
     },
     {
       "source": "The Daily Star",
       "status": "ok",
-      "items": 1
+      "items": 0
     },
     {
       "source": "Dhaka Tribune",
@@ -42,17 +42,17 @@
     {
       "source": "Jago News 24",
       "status": "ok",
-      "items": 1
+      "items": 2
     },
     {
       "source": "BBC News বাংলা",
       "status": "ok",
-      "items": 0
+      "items": 2
     },
     {
       "source": "BBC World",
       "status": "ok",
-      "items": 2
+      "items": 1
     },
     {
       "source": "UN News",
@@ -61,6 +61,45 @@
     }
   ],
   "items": [
+    {
+      "id": "watch-fb9b0fc8a7db8cb4",
+      "category": "intl",
+      "date": "2026-12-27",
+      "title": "Netherlands court orders Meta to stop selling smart glasses over privacy concerns",
+      "title_bn": "নেদারল্যান্ডসের আদালত মেটাকে গোপনীয়তার উদ্বেগের কারণে স্মার্ট চশমা বিক্রি বন্ধ করার নির্দেশ দিয়েছে",
+      "summary": "In a statement, Meta said its glasses had been developed with privacy protections exceeding those offered by smartphones and complied with applicable regulations, including the European Union&#039;s General Data Protection Regulation (GDPR).",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/tech/netherlands-court-orders-meta-stop-selling-smart-glasses-over-privacy-concerns-1643861",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-81b14f7cd6eb0336",
+      "category": "intl",
+      "date": "2026-12-27",
+      "title": "Finland accuses Russia of airspace breach after suspected missile incident",
+      "title_bn": "সন্দেহভাজন ক্ষেপণাস্ত্র ঘটনার পর রাশিয়াকে আকাশসীমা লঙ্ঘনের অভিযোগ এনেছে ফিনল্যান্ড",
+      "summary": "Defence Minister Antti Hakkanen said the suspected territorial violation was being taken seriously and that an investigation had been launched immediately.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/world/finland-accuses-russia-airspace-breach-after-suspected-missile-incident-1643856",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-586f8f1c2d645e2c",
+      "category": "bd",
+      "date": "2026-12-27",
+      "title": "How roadside blood drives help thalassaemia patients get regular transfusions",
+      "title_bn": "রাস্তার ধারে রক্ত ​​চলাচল কিভাবে থ্যালাসেমিয়া রোগীদের নিয়মিত ট্রান্সফিউশন পেতে সাহায্য করে",
+      "summary": "By bringing blood donation drives to busy streets and university campuses, the Bangladesh Thalassaemia Samity and Hospital is making it easier for donors to support patients who need regular transfusions",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/features/panorama/how-roadside-blood-drives-help-thalassaemia-patients-get-regular-transfusions",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
     {
       "id": "watch-600330e9c818cd81",
       "category": "bd",
@@ -75,6 +114,110 @@
       "recordType": "publisher-headline"
     },
     {
+      "id": "watch-892a81a3578fa722",
+      "category": "bd",
+      "date": "2026-12-27",
+      "title": "বাংলাদেশ-মালদ্বীপ বদলে দিতে পারবে দক্ষিণ এশিয়ার ভূরাজনীতি?",
+      "title_bn": "",
+      "summary": "মালদ্বীপের জনসংখ্যা ও অভ্যন্তরীণ বাজার ছোট হলেও এর অর্থনীতির প্রকৃতি বাংলাদেশের জন্য গুরুত্বপূর্ণ।",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/opinion/column/lhxxq9xc8j",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-2184e1259657f26f",
+      "category": "bd",
+      "date": "2026-12-27",
+      "title": "দুপুরে বাংলামোটরে এনসিপির অবস্থান কর্মসূচি, পরে উত্তর-দক্ষিণে যাবেন পাটওয়ারী ও আসিফ",
+      "title_bn": "",
+      "summary": "বাংলামোটরে এনসিপির অবস্থান কর্মসূচি শুরু হবে দুপুর ১২টায়। দলের আহ্বায়ক ও জাতীয় সংসদের বিরোধীদলীয় চিফ হুইপ নাহিদ ইসলাম এই কর্মসূচিতে বক্তব্য দেবেন।",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/politics/8uh51w8gjy",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-7a8c301d752cebcd",
+      "category": "bd",
+      "date": "2026-12-27",
+      "title": "‘অসম্মানজনকভাবে’ সরানো হলো চার প্রতিষ্ঠানের প্রধানকে, প্রতিক্রিয়া",
+      "title_bn": "",
+      "summary": "‘অসম্মানজনকভাবে’ সরানো হলো চার প্রতিষ্ঠানের প্রধানকে, প্রতিক্রিয়া",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/bangladesh/asmmaanjnkbhaabe-sraano-hlo-caar-prtisstthaaner-prdhaanke-prtikriyyaa",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-116a0d39d414a46f",
+      "category": "bd",
+      "date": "2026-12-27",
+      "title": "‘অসম্মানজনকভাবে’ সরানো হলো বাংলা একাডেমি–জাদুঘর–গ্রন্থকেন্দ্র–নজরুল ইনস্টিটিউটের প্রধানকে, প্রতিক্রিয়া",
+      "title_bn": "",
+      "summary": "প্রতিষ্ঠান চারটি হলো বাংলা একাডেমি, জাতীয় জাদুঘর, জাতীয় গ্রন্থকেন্দ্র ও কবি নজরুল ইনস্টিটিউট।",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/bangladesh/1mokb5yfxx",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-4be2c97d3409c2b7",
+      "category": "intl",
+      "date": "2026-12-27",
+      "title": "হিজবুল্লাহর সামরিক প্রধানকে নিশানা করে বিমান হামলা চালানোর দাবি ইসরায়েলের",
+      "title_bn": "",
+      "summary": "চলতি মাসের শুরুর দিকে বেনিয়ামিন নেতানিয়াহুর স্থলাভিষিক্ত হয়ে গাদি আইজেনকট ইসরায়েলের প্রধানমন্ত্রী হন। আইজেনকট প্রধানমন্ত্রী হওয়ার পর হিজবুল্লাহর ওপর এটিই ইসরায়েলের সবচেয়ে বড় হামলা।",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/world/middle-east/8kw97b269h",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-cb6d789f5d04067e",
+      "category": "intl",
+      "date": "2026-12-27",
+      "title": "কত্থকের ছন্দে মুখর ছায়ানট",
+      "title_bn": "",
+      "summary": "নাচের মুদ্রার সঙ্গে শিল্পীর অভিব্যক্তি—গল্প বলার ছলে উপস্থাপিত ভারতীয় এ নৃত্যধারার নিরলস চর্চা করছেন অনেকেই।",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/photo/bangladesh/2ax8x7r1ad",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-4efa8f3df5c1100b",
+      "category": "bd",
+      "date": "2026-12-27",
+      "title": "ইউপি নির্বাচন: ভোটের আগে ডিসি, এসপি ও ইউএনওদের বদলিতে নিষেধাজ্ঞা",
+      "title_bn": "",
+      "summary": "ইউনিয়ন পরিষদ (ইউপি) নির্বাচন চলাকালে জেলা প্রশাসক (ডিসি), পুলিশ সুপার (এসপি) ও উপজেলা নির্বাহী কর্মকর্তাদের (ইউএনও) বদলির ক্ষেত্রে নির্বাচন কমিশনের (ইসি) সঙ্গে পরামর্শ করার নির্দেশনা দিয়েছে মন্ত্রিপরিষদ বিভাগ। নির্বাচনের তফসিল ঘোষণার পর...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/national/news/1194295",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-c5cffc4c032a7e48",
+      "category": "bd",
+      "date": "2026-12-27",
+      "title": "রাওয়ার চেয়ারম্যান হলেন সৈয়দ ফাতেমী আহমেদ রুমি",
+      "title_bn": "",
+      "summary": "রাওয়ার কার্যনির্বাহী কমিটির নির্বাচনে ১ হাজার ৮৫৪ ভোট পেয়ে চেয়ারম্যান নির্বাচিত হয়েছেন এসএসএফের সাবেক মহাপরিচালক অবসরপ্রাপ্ত মেজর জেনারেল সৈয়দ ফাতেমী আহমেদ রুমি।",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/national/news/1194294",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
       "id": "watch-e65a359e98d9ac83",
       "category": "intl",
       "date": "2026-12-27",
@@ -84,6 +227,32 @@
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
       "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-2c3a4d2bf6092c28",
+      "category": "intl",
+      "date": "2026-12-27",
+      "title": "হেজবুল্লাহর শীর্ষ সামরিক কমান্ডারকে লক্ষ্য করে ইসরায়েলের বিমান হামলা",
+      "title_bn": "",
+      "summary": "চলতি মাসে বেনিয়ামিন নেতানিয়াহুর স্থলাভিষিক্ত হয়ে গাদি আইজেনকোট প্রধানমন্ত্রী হওয়ার পর হেজবুল্লাহর ওপর এটিই ইসরায়েলের সবচেয়ে বড় ধরনের হামলা।",
+      "source": "BBC News বাংলা",
+      "url": "https://www.bbc.com/bengali/articles/cwddd6d16ev7o?at_medium=RSS&at_campaign=rss",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-add1bfb20fd63377",
+      "category": "bd",
+      "date": "2026-12-27",
+      "title": "পত্রিকা: 'ভারতে হাসিনার কর্মকাণ্ডে আবারও বাধাগ্রস্ত হতে পারে তারেকের দিল্লি সফর'",
+      "title_bn": "",
+      "summary": "আজ রোববার ২৭শে ডিসেম্বর ঢাকা থেকে প্রকাশিত পত্রিকাগুলোয় ক্ষমতাচ্যুত প্রধানমন্ত্রী শেখ হাসিনার দেশে ফেরার চেষ্টার বিষয়ে খবর প্রাধান্য পেয়েছে। এই ইস্যুতেই নানা আঙ্গিকে খবর প্রকাশ হয়েছে।",
+      "source": "BBC News বাংলা",
+      "url": "https://www.bbc.com/bengali/articles/cw1lln000m6no?at_medium=RSS&at_campaign=rss",
+      "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
     },
@@ -668,175 +837,6 @@
       "summary": "চাকরি থেকে অবসরে যাওয়ার পর বছরের পর বছর অপেক্ষা করেও প্রাপ্য অর্থ পাননি বেসরকারি শিক্ষাপ্রতিষ্ঠানের হাজারও এমপিওভুক্ত শিক্ষক-কর্মচারী...",
       "source": "Jago News 24",
       "url": "https://www.jagonews24.com/education/news/1193892",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-4bdf74dd6cab285a",
-      "category": "bd",
-      "date": "2026-12-25",
-      "title": "মুক্তিযুদ্ধের রণকৌশল বদলে দেওয়া সেই তেলিয়াপাড়া বৈঠক এবার পাঠ্যবইয়ে",
-      "title_bn": "",
-      "summary": "মুক্তিযুদ্ধের রণকৌশল বদলে দেওয়া সেই তেলিয়াপাড়া বৈঠক এবার পাঠ্যবইয়ে",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/country/news/1193873",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-7e62a0ee0f401cc9",
-      "category": "bd",
-      "date": "2026-12-25",
-      "title": "সরকারের নির্বাচনি ইশতেহার বাস্তবায়ন কর্মকর্তাদের রাষ্ট্রীয় দায়িত্ব",
-      "title_bn": "",
-      "summary": "সরকারের নির্বাচনি ইশতেহার বাস্তবায়ন কর্মকর্তাদের রাষ্ট্রীয় দায়িত্ব",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/national/news/1193869",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-1c189fc2d900c75f",
-      "category": "bd",
-      "date": "2026-12-25",
-      "title": "ইআরএফের সভাপতি রাশিদুল, সাধারণ সম্পাদক মিজানুর",
-      "title_bn": "",
-      "summary": "ইকোনমিক রিপোর্টার্স ফোরামের (ইআরএফ) ২০২৭-২৮ মেয়াদের কার্যনির্বাহী কমিটির নির্বাচনে সভাপতি নির্বাচিত হয়েছেন বাংলাদেশ সংবাদ সংস্থার (বাসস) বিজনেস এডিটর এস এম রাশিদুল ইসলাম। সাধারণ সম্পাদক নির্বাচিত হয়েছেন...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/mass-media/news/1193879",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-3089a2b8e1619acd",
-      "category": "intl",
-      "date": "2026-12-25",
-      "title": "মালয়েশিয়ার মন্ত্রিসভা বহালে রাজার নির্দেশ মানার ঘোষণা প্রধানমন্ত্রীর",
-      "title_bn": "",
-      "summary": "মালয়েশিয়ার মন্ত্রিসভা বহালে রাজার নির্দেশ মানার ঘোষণা প্রধানমন্ত্রীর",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/probash/news/1193862",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-d10061111abfb1bc",
-      "category": "bd",
-      "date": "2026-12-25",
-      "title": "সেন্টমার্টিনের চারপাশে ৩০০ কোটি টাকা ব্যয়ে সড়ক নির্মাণের পরিকল্পনা",
-      "title_bn": "",
-      "summary": "সেন্টমার্টিন দ্বীপ ঘিরে ২৫০ থেকে ৩০০ কোটি টাকা ব্যয়ে ইনার সার্কুলার রোড নির্মাণের পরিকল্পনা নিয়েছে সরকার.....",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/country/news/1193874",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-e974324fa0159014",
-      "category": "bd",
-      "date": "2026-12-25",
-      "title": "হাসিনার ফেরা ঘিরে জল্পনা: পেট্রাপোলে বিএসএফের উচ্চপর্যায়ের বৈঠক",
-      "title_bn": "",
-      "summary": "বাংলাদেশের ক্ষমতাচ্যুত সাবেক প্রধানমন্ত্রী শেখ হাসিনার দেশে ফেরার ঘোষণার পর ভারতের পশ্চিমবঙ্গের পেট্রাপোল সীমান্তে সতর্কতা ও নজরদারি বাড়ানো হয়েছে...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/international/news/1193866",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-d9720f6c1bae4257",
-      "category": "bd",
-      "date": "2026-12-25",
-      "title": "শেখ হাসিনার দেশে ফেরার তারিখ পেছালো",
-      "title_bn": "",
-      "summary": "দুই বছরের বেশি সময় ভারতে থাকার পর আগামী ২৮ ডিসেম্বর বাংলাদেশে ফিরতে চান ক্ষমতাচ্যুত সাবেক প্রধানমন্ত্রী শেখ হাসিনা। শুক্রবার (২৫ ডিসেম্বর) কার্যক্রম নিষিদ্ধ আওয়ামী লীগের বরাত দিয়ে সংবাদমাধ্যম রয়টার্স জানায়...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/international/news/1193861",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-9b3bf2ed2d63e739",
-      "category": "bd",
-      "date": "2026-12-25",
-      "title": "শুভ বড়দিন আজ",
-      "title_bn": "",
-      "summary": "খ্রিস্টান ধর্মাবলম্বীদের সবচেয়ে বড় উৎসব শুভ বড়দিন আজ ২৫ ডিসেম্বর। দিনটি উপলক্ষে সরকারি ছুটি ঘোষণা করা হয়েছে এবং রাষ্ট্রপতি ও প্রধানমন্ত্রী পৃথক বাণী দিয়েছেন।",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/national/news/1193656",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-469e61f89da32478",
-      "category": "bd",
-      "date": "2026-12-25",
-      "title": "আইডিয়াল স্কুলে তিন শ্রেণির ভর্তি পরীক্ষার ফল প্রকাশ",
-      "title_bn": "",
-      "summary": "রাজধানীর মতিঝিল আইডিয়াল স্কুল অ্যান্ড কলেজের ২০২৭ শিক্ষাবর্ষে চতুর্থ, পঞ্চম ও ষষ্ঠ শ্রেণির ভর্তি পরীক্ষার ফল প্রকাশ করা হয়েছে...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/education/news/1193654",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-1dfd39f8b5b0fd48",
-      "category": "bd",
-      "date": "2026-12-25",
-      "title": "ইউপি নির্বাচন: প্রথম ধাপে ৫৭ হাজার ১৪৫ মনোনয়নপত্র দাখিল",
-      "title_bn": "",
-      "summary": "এর মধ্যে চেয়ারম্যান পদে ৬ হাজার ৩৬৫টি, সংরক্ষিত নারী সদস্য পদে ১০ হাজার ৯১৫টি এবং সাধারণ সদস্য পদে ৩৯ হাজার ৮৬৫টি মনোনয়নপত্র জমা পড়েছে",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/national/news/1193653",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-06b475170cbe3dc5",
-      "category": "bd",
-      "date": "2026-12-25",
-      "title": "বিটিভিকে দেশের এক নম্বর চ্যানেল হিসেবে গড়ে তুলতে হবে: প্রতিমন্ত্রী",
-      "title_bn": "",
-      "summary": "তথ্য ও সম্প্রচার প্রতিমন্ত্রী ইয়াসের খান চৌধুরী বলেছেন, বাংলাদেশ টেলিভিশনকে (বিটিভি) দেশের এক নম্বর টেলিভিশন চ্যানেল হিসেবে প্রতিষ্ঠিত করতে হবে।",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/national/news/1193652",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-32ec5de9047fa41f",
-      "category": "bd",
-      "date": "2026-12-25",
-      "title": "বেনাপোল দিয়ে শেখ হাসিনার ফেরার চেষ্টার নতুন আরেকটি তারিখ",
-      "title_bn": "",
-      "summary": "ক্ষমতাচ্যুত প্রধানমন্ত্রী শেখ হাসিনার বাংলাদেশে আসার চেষ্টার দিন আবারও পরিবর্তন করা হয়েছে এবং এবারই প্রথম কার্যক্রম নিষিদ্ধ আওয়ামী লীগ সুনির্দিষ্ট দিন ও স্থানের কথা জানিয়েছে।",
-      "source": "BBC News বাংলা",
-      "url": "https://www.bbc.com/bengali/articles/crz99gxkkydxo?at_medium=RSS&at_campaign=rss",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-ac3bd28fd83bf9fc",
-      "category": "intl",
-      "date": "2026-12-25",
-      "title": "গোপালগঞ্জ ও বেনাপোল-পেট্রাপোলে পরিস্থিতি কী?",
-      "title_bn": "",
-      "summary": "ক্ষমতাচ্যুত প্রধানমন্ত্রী শেখ হাসিনার ভারত থেকে ফিরে আসার ঘোষণা ঘিরে এক দিকে যেমন চলছে আলোচনা, একইসঙ্গে কৌতুহল তৈরি হয়েছে বেনাপোল সীমান্তের দুই দিকের পরিস্থিতি নিয়েও।",
-      "source": "BBC News বাংলা",
-      "url": "https://www.bbc.com/bengali/articles/c64gg2lz2l4po?at_medium=RSS&at_campaign=rss",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
