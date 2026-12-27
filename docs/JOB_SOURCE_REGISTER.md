@@ -1,6 +1,6 @@
 # Bangladesh Job Circular Source Register
 
-Last reviewed: 2026-12-19 (expanded private portal research)
+Last reviewed: 2026-12-27 (Shomvob and published-job quality audit)
 
 This register separates **official recruitment publishers** from **discovery portals**. A third-party listing is a lead only; the original employer circular and application portal remain authoritative.
 
@@ -234,3 +234,37 @@ The latest published `data/store.json` still reports the DhakaCareers private co
 - **Bdjobs**: the current probe reports the general jobs path disallowed in its robots policy. Do not automate collection without an approved API/feed or written permission. Search-engine indexed job-detail pages may be used for human research, not as authorization for scheduled crawling.
 - **The CV Guy**: public detail pages can expose employer, title, salary, location, deadline and a direct employer/ATS application route. The source's automation/reuse terms have not yet been confirmed. Keep it as manual discovery only until permission is established; do not treat a robots allow result alone as a reuse license.
 - A source page being publicly readable, searchable, or robots-allowed is not enough to publish a recurring scraper. Any future collector must use a documented feed/API or written permission, retain the original employer application URL, and validate the employer's own notice and deadline.
+
+
+## 12. Shomvob and latest published-data audit (2026-12-27)
+
+### Shomvob private-job discovery
+
+- Public listing index: https://app.shomvob.co/all-jobs/
+- Public category examples: https://app.shomvob.co/all-jobs/?job_type=299 (software/IT category), https://app.shomvob.co/all-jobs/?job_type=331 (retail sales), and https://app.shomvob.co/all-jobs/?job_type=336 (customer-service category).
+- The public index exposes employer, title, location, employment type, salary where supplied, experience, vacancy count and deadline. Current search-indexed examples include Lead Soft IT BD (Merchant Officer, deadline 29 Dec 2026), AR Travel Agency (Executive Officer, deadline 28 Dec 2026), and Omega Foods (Telesales Executive, deadline 15 Jan 2027). These are discovery leads only; verify each detail page, employer and application route before any publication.
+- Terms: https://shomvob.com/terms-of-service . The reviewed terms explain job-posting responsibility and user-content licensing, but do not provide a clear public licence for bulk extraction/republication of employer job advertisements. No documented public jobs API/feed or explicit reuse permission was established in this review.
+- Decision: add/retain Shomvob as a manual Private Jobs discovery link only. Do not build a scheduled scraper or copy its listing content until Shomvob confirms an authorised feed/API or grants written permission. Contact: https://shomvob.com/contact .
+
+### Published government-job quality audit
+
+The latest successful priority run on 2026-12-27 published a Teletalk group containing 81 source records. Of these, 20 were marked open and 61 not-listed; no expired record was marked open on the publication date. This is a status snapshot, not proof that all 81 notices have complete circular details.
+
+A field audit of those 81 source records found:
+- 81 salary values were absent or represented as zero by the source API.
+- 54 records had no separate circular PDF URL (the official application portal URL was still present).
+- Employer and post title were present for all 81 records, and all had an end date.
+- The source API note explicitly directs applicants to the linked official circular for grade, eligibility, fees and final instructions. Therefore those fields must not be invented or represented as independently verified by the collector.
+
+The collector should continue to publish only source-provided values, preserve the official application portal, and attach a separate circular URL only when the official notice is discoverable. Missing salary/eligibility/circular fields should remain visibly unavailable rather than be guessed. The next safe enrichment step is to resolve official circular PDFs for currently open Teletalk employers, in bounded batches, and extract post-specific grade/pay scale and eligibility from those PDFs without changing unrelated records.
+
+### Current publication snapshot
+
+- Priority workflow: https://github.com/Tanin2001/current-affairs-bd/actions/runs/52039151963 (run 361, scheduled, success).
+- Publication commit: a9017629ed54175b0bd8a4011011620690ded90a.
+- Published data timestamp: 2026-12-27T07:39:05+06:00.
+- Curated archive: 91 records (2024: 11; 2025: 27; 2026: 53), exactly the two English categories Bangladesh Affairs and International Affairs, 99 bilingual MCQs.
+- 13 curated records still have empty facts arrays; structural validation currently permits this and editorial enrichment remains unfinished.
+- Private collector status: no verifiable current private listings with source-reported deadlines; zero private records published. This is preferable to publishing deadline-free listings as active.
+- Pages deployment: https://github.com/Tanin2001/current-affairs-bd/actions/runs/52039252059 (success). The canonical GitHub Pages URL is https://tanin2001.github.io/current-affairs-bd/; independent browser verification was not completed in this run.
+
