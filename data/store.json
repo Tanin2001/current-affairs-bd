@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T04:25:10+06:00",
+  "updatedAt": "2026-12-28T12:51:37+06:00",
   "note": "Historical archives use up to 30 linked newspaper clippings per month from the Bangladesh Parliament Library e-Clipping service for 2025 and 2026; these are selected linked headlines, not full-text newspaper reproductions. Curated exam-focused Current Affairs are maintained separately in data/current_affairs.json, with Bangladesh and International categories and related MCQs in Quiz Center. The live RSS/Teletalk collector runs on an approximate 15-minute GitHub Actions schedule.",
   "editions": [
     {
@@ -268783,7 +268783,7 @@
           "note": "Alljobs by Teletalk published-jobs API. Check the linked official circular for eligibility, grade, fee and final instructions; the API does not supply full eligibility criteria.",
           "link": "https://biwta.teletalk.com.bd/",
           "added": "2026-12-21",
-          "status": "open",
+          "status": "not-listed",
           "sector": "government",
           "source": "Alljobs by Teletalk official published-jobs API",
           "primaryId": "15864",
@@ -269290,7 +269290,7 @@
           "note": "Alljobs by Teletalk published-jobs API. Check the linked official circular for eligibility, grade, fee and final instructions; the API does not supply full eligibility criteria.",
           "link": "https://dcsylhet.teletalk.com.bd/",
           "added": "2026-12-23",
-          "status": "open",
+          "status": "not-listed",
           "sector": "government",
           "source": "Alljobs by Teletalk official published-jobs API",
           "primaryId": "15865",
@@ -269507,6 +269507,48 @@
           "salary": "0",
           "jobType": "1",
           "vac": "01"
+        },
+        {
+          "id": "alljobs-15885",
+          "org_bn": "বাংলাদেশ অভ্যন্তরীণ নৌ-পরিবহন করপোরেশন",
+          "org_en": "Bangladesh Inland Water Transport Corporation BIWTC",
+          "title_en": "Security Guard",
+          "title_bn": "নিরাপত্তা প্রহরী",
+          "cat": "other",
+          "start": "",
+          "publishedAt": "2026-12-29",
+          "end": "2027-01-28",
+          "note": "Alljobs by Teletalk published-jobs API. Check the linked official circular for eligibility, grade, fee and final instructions; the API does not supply full eligibility criteria.",
+          "link": "https://biwtc.teletalk.com.bd/",
+          "added": "2026-12-28",
+          "status": "open",
+          "sector": "government",
+          "source": "Alljobs by Teletalk official published-jobs API",
+          "primaryId": "15885",
+          "salary": "0",
+          "jobType": "1",
+          "vac": "124"
+        },
+        {
+          "id": "alljobs-15884",
+          "org_bn": "বাংলাদেশ অভ্যন্তরীণ নৌ-পরিবহন করপোরেশন",
+          "org_en": "Bangladesh Inland Water Transport Corporation BIWTC",
+          "title_en": "Driver",
+          "title_bn": "গাড়ি চালক",
+          "cat": "other",
+          "start": "",
+          "publishedAt": "2026-12-29",
+          "end": "2027-01-28",
+          "note": "Alljobs by Teletalk published-jobs API. Check the linked official circular for eligibility, grade, fee and final instructions; the API does not supply full eligibility criteria.",
+          "link": "https://biwtc.teletalk.com.bd/",
+          "added": "2026-12-28",
+          "status": "open",
+          "sector": "government",
+          "source": "Alljobs by Teletalk official published-jobs API",
+          "primaryId": "15884",
+          "salary": "0",
+          "jobType": "1",
+          "vac": "08"
         }
       ],
       "source": "Alljobs by Teletalk public published-jobs API",
@@ -269652,20 +269694,20 @@
     "source": "Alljobs by Teletalk API + JagoJobs public listings",
     "status": "no-current-listings",
     "activeJobs": 0,
-    "checkedAt": "2026-12-28T04:25:10+06:00",
+    "checkedAt": "2026-12-28T12:51:37+06:00",
     "changed": false,
     "message": "No verifiable current private-sector listings with source-reported deadlines were returned by the checked public sources."
   },
   "priorityRefreshStatus": {
-    "checkedAt": "2026-12-28T04:25:10+06:00",
+    "checkedAt": "2026-12-28T12:51:37+06:00",
     "mode": "priority-only",
     "currentAffairs": {
       "status": "warning",
       "items": 60,
-      "newItems": 11,
+      "newItems": 20,
       "feedSuccess": 8,
       "feedTotal": 10,
-      "latestSourceDate": "2026-12-27"
+      "latestSourceDate": "2026-12-28"
     },
     "jobs": {
       "source": "Alljobs by Teletalk public published-jobs API",
@@ -269677,7 +269719,7 @@
       ],
       "governmentOpen": 20,
       "privateOpen": 0,
-      "changed": false
+      "changed": true
     },
     "result": "published",
     "note": "Priority-only update: Current Affairs publisher leads and official job listings. General RSS/Home headlines and archive editions were not modified."

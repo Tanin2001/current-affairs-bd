@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-27T22:25:00Z",
+  "checkedAt": "2026-12-28T06:51:31Z",
   "purpose": "availability-only; not proof of a current vacancy",
   "sources": [
     {
@@ -44,7 +44,7 @@
       "httpStatus": 200,
       "finalUrl": "https://bpsc.gov.bd",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 94983,
+      "bytesRead": 94985,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -65,7 +65,7 @@
       "url": "https://erecruitment.bb.org.bd",
       "category": "official-bank",
       "status": "error",
-      "message": "<urlopen error [Errno 111] Connection refused>"
+      "message": "<urlopen error [Errno -3] Temporary failure in name resolution>"
     },
     {
       "name": "DPE",
@@ -79,7 +79,7 @@
       "url": "https://ntrca.gov.bd",
       "category": "official-education",
       "status": "error",
-      "message": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
+      "message": "<urlopen error timed out>"
     },
     {
       "name": "BJSC",
@@ -89,7 +89,7 @@
       "httpStatus": 200,
       "finalUrl": "https://bjsc.gov.bd",
       "contentType": "text/html",
-      "bytesRead": 48933,
+      "bytesRead": 47292,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -120,7 +120,7 @@
       "httpStatus": 200,
       "finalUrl": "https://hris.pwd.gov.bd/",
       "contentType": "text/html; charset=UTF-8",
-      "bytesRead": 78,
+      "bytesRead": 41658,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -206,7 +206,7 @@
       "httpStatus": 200,
       "finalUrl": "https://mopa.gov.bd/",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 188246,
+      "bytesRead": 188245,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -223,7 +223,7 @@
       "httpStatus": 200,
       "finalUrl": "https://railway.gov.bd/",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 149969,
+      "bytesRead": 149962,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -247,7 +247,7 @@
       "httpStatus": 200,
       "finalUrl": "https://bangladesh.gov.bd/",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 136574,
+      "bytesRead": 136585,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -569,7 +569,7 @@
       "httpStatus": 200,
       "finalUrl": "https://www.worklybd.com/jobs",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 193936,
+      "bytesRead": 194431,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -637,7 +637,7 @@
       "httpStatus": 200,
       "finalUrl": "https://jobshathi.com/sources",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 477698,
+      "bytesRead": 475989,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
