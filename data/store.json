@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T12:51:37+06:00",
+  "updatedAt": "2026-12-29T01:12:02+06:00",
   "note": "Historical archives use up to 30 linked newspaper clippings per month from the Bangladesh Parliament Library e-Clipping service for 2025 and 2026; these are selected linked headlines, not full-text newspaper reproductions. Curated exam-focused Current Affairs are maintained separately in data/current_affairs.json, with Bangladesh and International categories and related MCQs in Quiz Center. The live RSS/Teletalk collector runs on an approximate 15-minute GitHub Actions schedule.",
   "editions": [
     {
@@ -267856,7 +267856,7 @@
   "jobs": [
     {
       "id": "teletalk-live-circulars",
-      "checked": "2026-12-28",
+      "checked": "2026-12-29",
       "items": [
         {
           "id": "teletalk-dcfeni-2027-01-17",
@@ -268076,22 +268076,6 @@
           "status": "not-listed",
           "source": "Teletalk official live jobs list",
           "circularUrl": "https://tax8.teletalk.com.bd/docs/TAX820261207.pdf"
-        },
-        {
-          "id": "teletalk-sylvat-2026-12-28",
-          "org_bn": "কাস্টমস, এক্সাইজ ও ভ্যাট কমিশনারেট, সিলেট",
-          "org_en": "Customs, Excise & VAT Commissionerate, Sylhet",
-          "title_en": "Recruitment circular — Customs, Excise & VAT Commissionerate, Sylhet",
-          "title_bn": "নিয়োগ বিজ্ঞপ্তি — কাস্টমস, এক্সাইজ ও ভ্যাট কমিশনারেট, সিলেট",
-          "cat": "other",
-          "start": "2026-12-06",
-          "end": "2026-12-28",
-          "note": "Teletalk-এর সরকারি All Government/Semi-Government/Autonomous Jobs তালিকায় LIVE হিসেবে পাওয়া গেছে। পদসংখ্যা, যোগ্যতা, ফি ও সময়সীমার সঠিক বিবরণ অফিসিয়াল বিজ্ঞপ্তি/পোর্টালে যাচাই করুন।",
-          "link": "https://sylvat.teletalk.com.bd/",
-          "added": "2026-12-14",
-          "status": "not-listed",
-          "source": "Teletalk official live jobs list",
-          "circularUrl": "https://sylvat.teletalk.com.bd/docs/SYLVAT202612.pdf"
         },
         {
           "id": "teletalk-rnpl-2027-01-13",
@@ -269694,17 +269678,17 @@
     "source": "Alljobs by Teletalk API + JagoJobs public listings",
     "status": "no-current-listings",
     "activeJobs": 0,
-    "checkedAt": "2026-12-28T12:51:37+06:00",
+    "checkedAt": "2026-12-29T01:12:02+06:00",
     "changed": false,
     "message": "No verifiable current private-sector listings with source-reported deadlines were returned by the checked public sources."
   },
   "priorityRefreshStatus": {
-    "checkedAt": "2026-12-28T12:51:37+06:00",
+    "checkedAt": "2026-12-29T01:12:02+06:00",
     "mode": "priority-only",
     "currentAffairs": {
       "status": "warning",
       "items": 60,
-      "newItems": 20,
+      "newItems": 19,
       "feedSuccess": 8,
       "feedTotal": 10,
       "latestSourceDate": "2026-12-28"

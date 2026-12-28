@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-28T12:51:10+06:00",
+  "checkedAt": "2026-12-29T01:11:27+06:00",
   "status": "warning",
   "feedSuccess": 8,
   "feedTotal": 10,
-  "newItems": 20,
-  "translatedTitles": 9,
+  "newItems": 19,
+  "translatedTitles": 0,
   "feeds": [
     {
       "source": "Dhaka Post",
@@ -16,7 +16,7 @@
     {
       "source": "Prothom Alo",
       "status": "ok",
-      "items": 3
+      "items": 1
     },
     {
       "source": "bdnews24",
@@ -26,12 +26,12 @@
     {
       "source": "The Business Standard",
       "status": "ok",
-      "items": 5
+      "items": 6
     },
     {
       "source": "The Daily Star",
       "status": "ok",
-      "items": 1
+      "items": 2
     },
     {
       "source": "Dhaka Tribune",
@@ -42,7 +42,7 @@
     {
       "source": "Jago News 24",
       "status": "ok",
-      "items": 7
+      "items": 4
     },
     {
       "source": "BBC News বাংলা",
@@ -62,6 +62,32 @@
   ],
   "items": [
     {
+      "id": "watch-69d44b953eefdc80",
+      "category": "bd",
+      "date": "2026-12-28",
+      "title": "Hasina’s Petrapole appearance: The facts and the claims",
+      "title_bn": "",
+      "summary": "The diplomatic, legal and political dimensions of her failed return bid",
+      "source": "The Daily Star",
+      "url": "https://www.thedailystar.net/news/world/south-asia/news/hasinas-petrapole-appearance-the-facts-and-the-claims-4372081",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-e5a2366886432b7e",
+      "category": "intl",
+      "date": "2026-12-28",
+      "title": "Cuba breaks off diplomatic ties with US: Foreign minister",
+      "title_bn": "",
+      "summary": "Denies any talks with Washington",
+      "source": "The Daily Star",
+      "url": "https://www.thedailystar.net/news/world/news/cuba-breaks-diplomatic-ties-us-foreign-minister-4372046",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
       "id": "watch-9ab041fe42465788",
       "category": "intl",
       "date": "2026-12-28",
@@ -75,14 +101,79 @@
       "recordType": "publisher-headline"
     },
     {
-      "id": "watch-f9c6863e50a7c4c2",
+      "id": "watch-850b1b20f2ed22c8",
       "category": "intl",
       "date": "2026-12-28",
-      "title": "Israel launches wave of strikes on eastern Lebanon after killing Hezbollah military commander",
-      "title_bn": "হিজবুল্লাহ সামরিক কমান্ডারকে হত্যার পর ইসরাইল পূর্ব লেবাননে হামলা শুরু করেছে",
-      "summary": "The strikes mark an escalation in Israeli military action in Lebanon since Prime Minister Gadi Eisenkot took office earlier this month. Israel said its actions were intended to remove immediate threats to its civilians and forces.",
+      "title": "Trump calls Cuba &#039;direct threat&#039; to US after ordering overnight attacks on Havana",
+      "title_bn": "",
+      "summary": "Cuba, which for decades has withstood severe US economic sanctions, condemned the attack as illegal \"aggression\" a position backed by Russia, China and Iran, as well as French President Emmanuel Macron and United Nations Secretary-General Antonio Guterres.",
       "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/worldbiz/middle-east/israel-launches-wave-strikes-eastern-lebanon-after-killing-hezbollah-military",
+      "url": "https://www.tbsnews.net/worldbiz/usa/trump-calls-cuba-direct-threat-us-after-ordering-overnight-attacks-havana-1645751",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-6eb44a22e262f017",
+      "category": "bd",
+      "date": "2026-12-28",
+      "title": "We honour Khaleda Zia as regional stateswoman with genuine goodwill towards Nepal: Minister",
+      "title_bn": "",
+      "summary": "On behalf of the government and people of Nepal, Neesha expressed deep condolences and sympathies to Prime Minister Tarique Rahman, his family, and the government and people of Bangladesh.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/foreign-policy/we-honour-khaleda-zia-regional-stateswoman-genuine-goodwill-towards-nepal-minister",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-10f7576c4ba14ded",
+      "category": "bd",
+      "date": "2026-12-28",
+      "title": "Khaleda Zia remembered for patriotism and uncompromising stance on democracy",
+      "title_bn": "",
+      "summary": "They urged every citizen to uphold the kind of steadfast patriotism demonstrated by the former prime minister.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/bangladesh/khaleda-zia-remembered-patriotism-and-uncompromising-stance-democracy-1645666",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-fa458cef5f96d504",
+      "category": "bd",
+      "date": "2026-12-28",
+      "title": "Five South Asian ministers meet PM, honour Begum Khaleda Zia",
+      "title_bn": "",
+      "summary": "According to a Foreign Ministry press release, the five ministers attended the memorial event and paid tribute to the late prime minister, demonstrating solidarity with Bangladesh on the occasion of her first death anniversary.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/foreign-policy/five-south-asian-ministers-meet-pm-honour-begum-khaleda-zia-1645606",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-f84b33ad56dbc111",
+      "category": "intl",
+      "date": "2026-12-28",
+      "title": "&#039;India is directly challenging a government that came to power through an election&#039;",
+      "title_bn": "",
+      "summary": "Shakhawat Liton, executive editor of The Business Standard, speaks with former ambassador M Humayun Kabir, a veteran diplomat.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/features/panorama/india-directly-challenging-government-came-power-through-election-1645611",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-54e3656e4ff93303",
+      "category": "bd",
+      "date": "2026-12-28",
+      "title": "Bangladesh, Nepal to strengthen bilateral cooperation in health sector",
+      "title_bn": "",
+      "summary": "During the meeting, the two ministers exchanged views on expanding mutual cooperation in different areas of the health sector to further strengthen bilateral relations between the neighbouring countries.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/bangladesh/health/bangladesh-nepal-strengthen-bilateral-cooperation-health-sector-1645576",
       "language": "en",
       "verified": false,
       "recordType": "publisher-headline"
@@ -140,6 +231,19 @@
       "recordType": "publisher-headline"
     },
     {
+      "id": "watch-63bbdc0fea16adc6",
+      "category": "bd",
+      "date": "2026-12-28",
+      "title": "বাংলাদেশের পাটপণ্য রপ্তানিকারকদের ওপর ভারতের নতুন শুল্ক, বহাল থাকছে আগেরটিও",
+      "title_bn": "",
+      "summary": "",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/business/industry/3lia117z17",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
       "id": "watch-8d1a2cff35baacc3",
       "category": "bd",
       "date": "2026-12-28",
@@ -174,6 +278,58 @@
       "summary": "আবহাওয়াবিদ এ কে এম নাজমুল ইসলাম আজ প্রথম আলোকে বলেন, গতকালের চেয়ে দেশের প্রায় সব স্টেশনে এক ডিগ্রি সেলসিয়াস বা এর বেশি সর্বনিম্ন তাপমাত্রা বেড়েছে।",
       "source": "Prothom Alo",
       "url": "https://www.prothomalo.com/bangladesh/environment/pkevg0td8a",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-8c7e411a2e34ef5c",
+      "category": "bd",
+      "date": "2026-12-28",
+      "title": "মসজিদভিত্তিক গণশিক্ষার মাস্টার ট্রেইনারদের দশম গ্রেড দেওয়ার সুপারিশ",
+      "title_bn": "",
+      "summary": "ইসলামিক ফাউন্ডেশনের মসজিদভিত্তিক নৈতিক ও গণশিক্ষা কেন্দ্রের মাস্টার ট্রেইনারদের বেতন গ্রেড ১৩তম থেকে ১০ম গ্রেডে উন্নীত করার সুপারিশ করেছে ধর্ম বিষয়ক মন্ত্রণালয় সম্পর্কিত সংসদীয় স্থায়ী কমিটি...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/education/news/1195000",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-a120f627af733454",
+      "category": "bd",
+      "date": "2026-12-28",
+      "title": "সন্ত্রাসী কর্মকাণ্ড করতে গোপালগঞ্জ গিয়েছিলেন মাশরাফি: ডিবি",
+      "title_bn": "",
+      "summary": "রাজধানীর মিরপুর-১২ এলাকার একটি বাসা থেকে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সাবেক সংসদ সদস্য (এমপি) ও বাংলাদেশের সাবেক ক্রিকেটার মাশরাফি বিন মর্তুজা সন্ত্রাসী কর্মকাণ্ড করার জন্য গোপালগঞ্জ গিয়েছিলেন...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/national/news/1194998",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-223eb679f2affb26",
+      "category": "bd",
+      "date": "2026-12-28",
+      "title": "আওয়ামী লীগ আমলে এক রাতেই ১২০০ হজ লাইসেন্স, তথ্য চায় সংসদীয় কমিটি",
+      "title_bn": "",
+      "summary": "বিগত আওয়ামী লীগ সরকারের সময়ে এক রাতেই অনুমোদন দেওয়া হয়েছিল এক হাজার ২০০ হজ লাইসেন্স। এসব লাইসেন্সের আওতায় কতটি প্রতিষ্ঠানের কার্যক্রম সন্তোষজনকভাবে পরিচালিত হচ্ছে, সে বিষয়ে তথ্য চেয়েছে...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/national/news/1194997",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-5e20864b38554ce4",
+      "category": "bd",
+      "date": "2026-12-28",
+      "title": "মাশরাফি ও তার বাবার ১০ দিনের রিমান্ড চাইবে ডিবি",
+      "title_bn": "",
+      "summary": "আওয়ামী লীগের সাবেক সংসদ সদস্য (এমপি) ও সাবেক ক্রিকেটার মাশরাফি বিন মর্তুজাকে আদালতে হাজির করা হচ্ছে সন্ত্রাসবিরোধী ও বিস্ফোরক আইনের একটি মামলায়...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/law-courts/news/1194996",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
@@ -283,6 +439,19 @@
       "recordType": "publisher-headline"
     },
     {
+      "id": "watch-c0564a673be30d21",
+      "category": "intl",
+      "date": "2026-12-28",
+      "title": "Japan executes man who stabbed 19 people in a care home",
+      "title_bn": "",
+      "summary": "Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
       "id": "watch-0552aa4dedd2717c",
       "category": "intl",
       "date": "2026-12-28",
@@ -292,6 +461,19 @@
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
       "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-ec34ca9c4d18dd33",
+      "category": "bd",
+      "date": "2026-12-28",
+      "title": "শেখ হাসিনার বাংলাদেশে ফেরার চেষ্টা ঘিরে সোমবার সারাদিন যা ঘটেছে",
+      "title_bn": "",
+      "summary": "শেখ হাসিনা জানিয়েছেন, দলের নেতাদের সঙ্গে আলোচনা করার পর তিনি দেশে ফেরার নতুন আরেকটি তারিখ ঘোষণা করবেন। ওদিকে প্রধানমন্ত্রী তারেক রহমানের সাথে রাজনৈতিক দলগুলোর বৈঠকের পর ভারতের বিরুদ্ধে নিন্দা ও ক্ষোভ প্রকাশ করা হয়েছে। ঢাকায় ভাংচুর হয়েছে আওয়ামী লীগের কেন্দ্রীয় কার্যালয়।",
+      "source": "BBC News বাংলা",
+      "url": "https://www.bbc.com/bengali/articles/c65yy7z43kvzo?at_medium=RSS&at_campaign=rss",
+      "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
     },
@@ -655,188 +837,6 @@
       "summary": "চলতি মাসের শুরুর দিকে বেনিয়ামিন নেতানিয়াহুর স্থলাভিষিক্ত হয়ে গাদি আইজেনকট ইসরায়েলের প্রধানমন্ত্রী হন। আইজেনকট প্রধানমন্ত্রী হওয়ার পর হিজবুল্লাহর ওপর এটিই ইসরায়েলের সবচেয়ে বড় হামলা।",
       "source": "Prothom Alo",
       "url": "https://www.prothomalo.com/world/middle-east/8kw97b269h",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-cb6d789f5d04067e",
-      "category": "intl",
-      "date": "2026-12-27",
-      "title": "কত্থকের ছন্দে মুখর ছায়ানট",
-      "title_bn": "",
-      "summary": "নাচের মুদ্রার সঙ্গে শিল্পীর অভিব্যক্তি—গল্প বলার ছলে উপস্থাপিত ভারতীয় এ নৃত্যধারার নিরলস চর্চা করছেন অনেকেই।",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/photo/bangladesh/2ax8x7r1ad",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-1c3754e44c652c94",
-      "category": "bd",
-      "date": "2026-12-27",
-      "title": "ময়মনসিংহে এনসিপির কেন্দ্রীয় নেতার বাসা ও মার্কেটে হামলা-ভাঙচুর",
-      "title_bn": "",
-      "summary": "ময়মনসিংহের মুক্তাগাছায় জাতীয় নাগরিক পার্টির (এনসিপি) কেন্দ্রীয় সাংগঠনিক সম্পাদক মিয়াজ মেহরাব তালুকদারের বাসভবন ও পারিবারিক ব্যবসাপ্রতিষ্ঠানে হামলা, ভাঙচুর, লুটপাট ও অগ্নিসংযোগের ঘটনা ঘটেছে...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/country/news/1194620",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-59efdaec24438781",
-      "category": "intl",
-      "date": "2026-12-27",
-      "title": "আগের চেয়ে আরও শক্তিশালীভাবে পারমাণবিক কর্মসূচি চালাবে ইরান",
-      "title_bn": "",
-      "summary": "আগের চেয়ে আরও শক্তিশালীভাবে পারমাণবিক কার্যক্রম চালিয়ে যাওয়ার ঘোষণা দিয়েছে ইরান। দেশটির পরমাণু শক্তি সংস্থার প্রধান মোহাম্মদ এসলামি জানিয়েছেন...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/international/news/1194615",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-cdb68529200c2606",
-      "category": "bd",
-      "date": "2026-12-27",
-      "title": "সোমবার সর্বদলীয় বৈঠক ডেকেছেন প্রধানমন্ত্রী",
-      "title_bn": "",
-      "summary": "ক্ষমতাচ্যুত প্রধানমন্ত্রী শেখ হাসিনার দেশে ফেরার ঘোষণাকে কেন্দ্র করে সৃষ্ট রাজনৈতিক পরিস্থিতিতে সোমবার সর্বদলীয় বৈঠক ডেকেছেন প্রধানমন্ত্রী তারেক রহমান...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/national/news/1194614",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-935f71599be09fde",
-      "category": "bd",
-      "date": "2026-12-27",
-      "title": "শেখ হাসিনার ফেরা ঘিরে ৪ পরিস্থিতির আশঙ্কা",
-      "title_bn": "",
-      "summary": "বাংলাদেশের ক্ষমতাচ্যুত সাবেক প্রধানমন্ত্রী শেখ হাসিনা পশ্চিমবঙ্গের পেট্রাপোল সীমান্ত হয়ে বেনাপোল দিয়ে দেশে প্রবেশের চেষ্টা করতে পারেন। সোমবার (২৮ ডিসেম্বর) সকালে তার সীমান্তে পৌঁছানোর কথা রয়েছে",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/international/news/1194591",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-683bea88ed02a43b",
-      "category": "bd",
-      "date": "2026-12-27",
-      "title": "ঢাকার প্রবেশপথ-চেকপোস্টে সর্বোচ্চ সতর্ক থাকার নির্দেশ ডিএমপি কমিশনারের",
-      "title_bn": "",
-      "summary": "রাজধানীতে নাশকতা প্রতিরোধ, জননিরাপত্তা নিশ্চিতকরণ এবং আইনশৃঙ্খলা পরিস্থিতি স্বাভাবিক রাখতে",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/national/news/1194584",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-8102162c5301d01c",
-      "category": "bd",
-      "date": "2026-12-27",
-      "title": "আ’লীগের অনুপ্রবেশ ঠেকাতে শার্শার সাড়ে ৪ লাখ মানুষ ঐক্যবদ্ধ",
-      "title_bn": "",
-      "summary": "যশোরের বেনাপোল সীমান্ত দিয়ে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতাকর্মীদের দেশে প্রবেশের কোনো আশঙ্কা দেখছেন না যশোর-১ (শার্শা) আসনের সংসদ সদস্য (এমপি) মুহাম্মাদ আজীজুর রহমান...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/politics/news/1194378",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-7e9bf61240df142f",
-      "category": "bd",
-      "date": "2026-12-27",
-      "title": "শিল্পের চাহিদা অনুযায়ী দক্ষ জনশক্তি গড়তে চায় সরকার: শিক্ষামন্ত্রী",
-      "title_bn": "",
-      "summary": "শিল্প ও কর্মসংস্থানের সঙ্গে শিক্ষার কার্যকর সংযোগ স্থাপনে কারিগরি শিক্ষার আধুনিকায়ন ও পাঁচ বছরে শিক্ষা খাতে ব্যয় জিডিপির ৫ শতাংশে নেওয়ার কথা জানিয়েছেন শিক্ষামন্ত্রী।",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/education/news/1194375",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-32a8e0ea7c98f05b",
-      "category": "bd",
-      "date": "2026-12-27",
-      "title": "বাণিজ্যিক উৎপাদনের পথে রূপপুর, প্রথম ইউনিট পেল ট্রায়াল লাইসেন্স",
-      "title_bn": "",
-      "summary": "পাবনার ঈশ্বরদীতে নির্মাণাধীন দেশের প্রথম পারমাণবিক বিদ্যুৎকেন্দ্র রূপপুরের প্রথম ইউনিটের ট্রায়াল অপারেশন বা পরীক্ষামূলক পরিচালনার লাইসেন্স দিয়েছে...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/country/news/1194372",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-df0278cdcff9089a",
-      "category": "bd",
-      "date": "2026-12-27",
-      "title": "পররাষ্ট্র প্রতিমন্ত্রীর মাকে দেখতে সিএমএইচে প্রধানমন্ত্রীর চিকিৎসক",
-      "title_bn": "",
-      "summary": "ঢাকার সম্মিলিত সামরিক হাসপাতালের (সিএমএইচ) নিবিড় পরিচর্যা কেন্দ্রে (আইসিইউ) চিকিৎসাধীন পররাষ্ট্র প্রতিমন্ত্রী হুমায়ুন কবীরের মায়ের শারীরিক অবস্থার খোঁজখবর নিয়েছেন প্রধানমন্ত্রীর সহকারী ব্যক্তিগত চিকিৎসক ডা. আ. ন. ম. মনোয়ারুল কাদির বিটু...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/politics/news/1194369",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-00ccbce038c8c0c4",
-      "category": "bd",
-      "date": "2026-12-27",
-      "title": "ফ্যাসিবাদ যেন আর ফিরে না আসে, সজাগ থাকতে হবে: রাষ্ট্রপতি",
-      "title_bn": "",
-      "summary": "ফ্যাসিবাদ যেন আর ফিরে না আসে, সজাগ থাকতে হবে: রাষ্ট্রপতি",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/national/news/1194358",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-96fa490dc6c3506b",
-      "category": "bd",
-      "date": "2026-12-27",
-      "title": "বাংলাদেশ ব্যাংকে প্রথমবারের মতো ‘থ্যাংক ইউ উইক’ আয়োজন",
-      "title_bn": "",
-      "summary": "বাংলাদেশ ব্যাংকে প্রথমবারের মতো ‘থ্যাংক ইউ উইক’ আয়োজন",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/economy/news/1194354",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-4efa8f3df5c1100b",
-      "category": "bd",
-      "date": "2026-12-27",
-      "title": "ইউপি নির্বাচন: ভোটের আগে ডিসি, এসপি ও ইউএনওদের বদলিতে নিষেধাজ্ঞা",
-      "title_bn": "",
-      "summary": "ইউনিয়ন পরিষদ (ইউপি) নির্বাচন চলাকালে জেলা প্রশাসক (ডিসি), পুলিশ সুপার (এসপি) ও উপজেলা নির্বাহী কর্মকর্তাদের (ইউএনও) বদলির ক্ষেত্রে নির্বাচন কমিশনের (ইসি) সঙ্গে পরামর্শ করার নির্দেশনা দিয়েছে মন্ত্রিপরিষদ বিভাগ। নির্বাচনের তফসিল ঘোষণার পর...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/national/news/1194295",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-c5cffc4c032a7e48",
-      "category": "bd",
-      "date": "2026-12-27",
-      "title": "রাওয়ার চেয়ারম্যান হলেন সৈয়দ ফাতেমী আহমেদ রুমি",
-      "title_bn": "",
-      "summary": "রাওয়ার কার্যনির্বাহী কমিটির নির্বাচনে ১ হাজার ৮৫৪ ভোট পেয়ে চেয়ারম্যান নির্বাচিত হয়েছেন এসএসএফের সাবেক মহাপরিচালক অবসরপ্রাপ্ত মেজর জেনারেল সৈয়দ ফাতেমী আহমেদ রুমি।",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/national/news/1194294",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
