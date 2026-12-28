@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T04:48:23Z",
+  "updatedAt": "2026-12-28T15:35:58Z",
   "language": "bn",
   "description": "২০২৪ থেকে ১৪ ডিসেম্বর ২০২৬ পর্যন্ত বাছাই করা, উৎস-সংযুক্ত গুরুত্বপূর্ণ পরিবর্তন। এটি প্রাথমিক সংস্করণ; আরও যাচাই করা ঘটনা ধাপে ধাপে যোগ হবে।",
   "categories": [
@@ -69,6 +69,46 @@
           "verified": false,
           "recordType": "publisher-headline",
           "language": "bn"
+        },
+        {
+          "date": "2026-12-28",
+          "category": "বাংলাদেশ",
+          "text": "এআই চিপ রপ্তানি নিয়ন্ত্রণের বিলে সই করব না: ট্রাম্প",
+          "source": "Prothom Alo",
+          "url": "https://www.prothomalo.com/world/usa/knxvlq56h8",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-28",
+          "category": "কূটনীতি ও আন্তর্জাতিক সম্পর্ক",
+          "text": "Bangladesh, Nepal to strengthen bilateral cooperation in health sector",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/health/bangladesh-nepal-strengthen-bilateral-cooperation-health-sector-1645576",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-28",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "Cuba breaks off diplomatic ties with US: Foreign minister",
+          "source": "The Daily Star",
+          "url": "https://www.thedailystar.net/news/world/news/cuba-breaks-diplomatic-ties-us-foreign-minister-4372046",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-28",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "BOA secretary general, vice-president tender resignation",
+          "source": "The Daily Star",
+          "url": "https://www.thedailystar.net/sports/more-sports/news/boa-secretary-general-vice-president-resign-4371996",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
         },
         {
           "date": "2026-12-27",
@@ -1540,16 +1580,6 @@
           "source": "আল জাজিরা",
           "url": "https://www.aljazeera.com/news/2026/2/8/timeline-of-past-bangladesh-elections-and-the-countrys-leaders",
           "verified": true
-        },
-        {
-          "date": "2026-12-28",
-          "category": "বাংলাদেশ",
-          "text": "এআই চিপ রপ্তানি নিয়ন্ত্রণের বিলে সই করব না: ট্রাম্প",
-          "source": "Prothom Alo",
-          "url": "https://www.prothomalo.com/world/usa/knxvlq56h8",
-          "verified": false,
-          "recordType": "publisher-headline",
-          "language": "bn"
         }
       ]
     },
@@ -1559,6 +1589,26 @@
       "subtitle": "আন্তর্জাতিক রাজনীতি, সংস্থা, চুক্তি, সম্মেলন, বিজ্ঞান ও বৈশ্বিক পরিবর্তন",
       "icon": "🌍",
       "events": [
+        {
+          "date": "2026-12-28",
+          "category": "আন্তর্জাতিক",
+          "text": "Japan executes man who stabbed 19 people in a care home",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-28",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "হাসিনা স্বেচ্ছায় ফিরতে চেয়েছেন, পররাষ্ট্রসচিবকে চিঠিও লিখেছেন: ভারতের সরকারি সূত্রের দাবি",
+          "source": "Prothom Alo",
+          "url": "https://www.prothomalo.com/world/india/okr58jofiz",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
         {
           "date": "2026-12-27",
           "category": "বাংলাদেশ",
@@ -2395,10 +2445,10 @@
     }
   ],
   "lastAutomaticCheck": {
-    "checkedAt": "2026-12-28T04:48:23Z",
+    "checkedAt": "2026-12-28T15:35:58Z",
     "feedsOk": 8,
     "feedsTotal": 10,
-    "newHeadlines": 10,
+    "newHeadlines": 5,
     "feeds": [
       {
         "source": "Dhaka Post",
@@ -2408,7 +2458,7 @@
       {
         "source": "Prothom Alo",
         "status": "ok",
-        "newItems": 5
+        "newItems": 1
       },
       {
         "source": "bdnews24",
@@ -2423,7 +2473,7 @@
       {
         "source": "The Daily Star",
         "status": "ok",
-        "newItems": 1
+        "newItems": 2
       },
       {
         "source": "Dhaka Tribune",
@@ -2433,7 +2483,7 @@
       {
         "source": "Jago News 24",
         "status": "ok",
-        "newItems": 1
+        "newItems": 0
       },
       {
         "source": "BBC News বাংলা",
@@ -2443,7 +2493,7 @@
       {
         "source": "BBC World",
         "status": "ok",
-        "newItems": 2
+        "newItems": 1
       },
       {
         "source": "UN News",
