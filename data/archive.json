@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T21:52:51Z",
+  "updatedAt": "2026-12-28T04:48:23Z",
   "language": "bn",
   "description": "২০২৪ থেকে ১৪ ডিসেম্বর ২০২৬ পর্যন্ত বাছাই করা, উৎস-সংযুক্ত গুরুত্বপূর্ণ পরিবর্তন। এটি প্রাথমিক সংস্করণ; আরও যাচাই করা ঘটনা ধাপে ধাপে যোগ হবে।",
   "categories": [
@@ -10,6 +10,66 @@
       "subtitle": "রাজনীতি, সরকার, প্রশাসন, কূটনীতি, অর্থনীতি, আইন ও জাতীয় পরিবর্তন",
       "icon": "🇧🇩",
       "events": [
+        {
+          "date": "2026-12-28",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "যমুনায় প্রধানমন্ত্রীর ডাকা বৈঠকে যাচ্ছেন জামায়াত–এনসিপিসহ বিভিন্ন দলের নেতারা",
+          "source": "Prothom Alo",
+          "url": "https://www.prothomalo.com/politics/8k5xeyihtx",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-28",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "সর্বদলীয় বৈঠক ডেকেছেন প্রধানমন্ত্রী",
+          "source": "Prothom Alo",
+          "url": "https://www.prothomalo.com/politics/srbdliiyy-baitthk-ddekechen-prdhaanmntrii",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-28",
+          "category": "বাংলাদেশ",
+          "text": "অর্থবছরের প্রথম প্রান্তিকে পোশাক রপ্তানিতে মূল্য সংয়োজন বেড়েছে",
+          "source": "Prothom Alo",
+          "url": "https://www.prothomalo.com/business/industry/mfzwc57o3t",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-28",
+          "category": "প্রতিরক্ষা ও নিরাপত্তা",
+          "text": "ব্যাংক খাতের নিরাপত্তা জোরদারে কঠোর হচ্ছে বাংলাদেশ ব্যাংক",
+          "source": "Prothom Alo",
+          "url": "https://www.prothomalo.com/business/economics/6ki3flmn52",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-28",
+          "category": "শিক্ষা ও বিজ্ঞান",
+          "text": "World’s second-largest zipper maker SBS begins export from Mirsarai factory",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/economy/worlds-second-largest-zipper-maker-sbs-begins-export-mirsarai-factory-1644876",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-28",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "প্রধানমন্ত্রীর সঙ্গে সর্বদলীয় বৈঠকে যাচ্ছেন এনসিপির নাহিদ-আখতার",
+          "source": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1194668",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
         {
           "date": "2026-12-27",
           "category": "নির্বাচন ও রাজনীতি",
@@ -189,6 +249,16 @@
           "verified": false,
           "recordType": "publisher-headline",
           "language": "bn"
+        },
+        {
+          "date": "2026-12-27",
+          "category": "আন্তর্জাতিক",
+          "text": "When pregnancy is not a choice",
+          "source": "The Daily Star",
+          "url": "https://www.thedailystar.net/news/bangladesh/news/when-pregnancy-not-choice-4371531",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
         },
         {
           "date": "2026-12-26",
@@ -1470,6 +1540,16 @@
           "source": "আল জাজিরা",
           "url": "https://www.aljazeera.com/news/2026/2/8/timeline-of-past-bangladesh-elections-and-the-countrys-leaders",
           "verified": true
+        },
+        {
+          "date": "2026-12-28",
+          "category": "বাংলাদেশ",
+          "text": "এআই চিপ রপ্তানি নিয়ন্ত্রণের বিলে সই করব না: ট্রাম্প",
+          "source": "Prothom Alo",
+          "url": "https://www.prothomalo.com/world/usa/knxvlq56h8",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
         }
       ]
     },
@@ -1525,6 +1605,26 @@
           "text": "El Niño-linked heatwave in Bolivia kills 13, president says",
           "source": "BBC World",
           "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-27",
+          "category": "আন্তর্জাতিক",
+          "text": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-27",
+          "category": "শিক্ষা ও বিজ্ঞান",
+          "text": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
           "verified": false,
           "recordType": "publisher-headline",
           "language": "en"
@@ -2295,10 +2395,10 @@
     }
   ],
   "lastAutomaticCheck": {
-    "checkedAt": "2026-12-27T21:52:51Z",
+    "checkedAt": "2026-12-28T04:48:23Z",
     "feedsOk": 8,
     "feedsTotal": 10,
-    "newHeadlines": 11,
+    "newHeadlines": 10,
     "feeds": [
       {
         "source": "Dhaka Post",
@@ -2308,7 +2408,7 @@
       {
         "source": "Prothom Alo",
         "status": "ok",
-        "newItems": 3
+        "newItems": 5
       },
       {
         "source": "bdnews24",
@@ -2318,7 +2418,7 @@
       {
         "source": "The Business Standard",
         "status": "ok",
-        "newItems": 3
+        "newItems": 1
       },
       {
         "source": "The Daily Star",
@@ -2333,7 +2433,7 @@
       {
         "source": "Jago News 24",
         "status": "ok",
-        "newItems": 2
+        "newItems": 1
       },
       {
         "source": "BBC News বাংলা",
