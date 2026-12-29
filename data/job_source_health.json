@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-28T19:11:56Z",
+  "checkedAt": "2026-12-29T03:02:15Z",
   "purpose": "availability-only; not proof of a current vacancy",
   "sources": [
     {
@@ -44,7 +44,7 @@
       "httpStatus": 200,
       "finalUrl": "https://bpsc.gov.bd",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 94978,
+      "bytesRead": 94985,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -64,8 +64,18 @@
       "name": "Bangladesh Bank e-Recruitment",
       "url": "https://erecruitment.bb.org.bd",
       "category": "official-bank",
-      "status": "error",
-      "message": "<urlopen error [Errno 111] Connection refused>"
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://erecruitment.bb.org.bd",
+      "contentType": "text/html; charset=utf-8",
+      "bytesRead": 246,
+      "robotsPolicy": null,
+      "signals": {
+        "jobPostingJsonLd": false,
+        "rssOrAtom": false,
+        "deadlineTerms": false,
+        "jobTerms": false
+      }
     },
     {
       "name": "DPE",
@@ -85,18 +95,8 @@
       "name": "BJSC",
       "url": "https://bjsc.gov.bd",
       "category": "official-judicial",
-      "status": "ok",
-      "httpStatus": 200,
-      "finalUrl": "https://bjsc.gov.bd",
-      "contentType": "text/html",
-      "bytesRead": 52424,
-      "robotsPolicy": null,
-      "signals": {
-        "jobPostingJsonLd": false,
-        "rssOrAtom": false,
-        "deadlineTerms": false,
-        "jobTerms": false
-      }
+      "status": "error",
+      "message": "<urlopen error [Errno -3] Temporary failure in name resolution>"
     },
     {
       "name": "BWDB Jobs",
@@ -174,14 +174,14 @@
       "status": "ok",
       "httpStatus": 200,
       "finalUrl": "https://job.bsc.gov.bd/",
-      "contentType": "text/html",
-      "bytesRead": 12114,
+      "contentType": "text/html; charset=UTF-8",
+      "bytesRead": 91845,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
         "rssOrAtom": false,
         "deadlineTerms": false,
-        "jobTerms": false
+        "jobTerms": true
       }
     },
     {
@@ -247,7 +247,7 @@
       "httpStatus": 200,
       "finalUrl": "https://bangladesh.gov.bd/",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 136639,
+      "bytesRead": 136348,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -323,8 +323,22 @@
       "name": "DhakaCareers robots policy",
       "url": "https://dhakacareers.com/robots.txt",
       "category": "robots-policy",
-      "status": "error",
-      "message": "<urlopen error [Errno 101] Network is unreachable>"
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://dhakacareers.com/robots.txt",
+      "contentType": "text/plain; charset=utf-8",
+      "bytesRead": 173,
+      "robotsPolicy": {
+        "collectorAllowed": true,
+        "checkedUrl": "https://dhakacareers.com/jobs/",
+        "note": "Conservative check of all wildcard robots groups; not a vacancy feed."
+      },
+      "signals": {
+        "jobPostingJsonLd": false,
+        "rssOrAtom": false,
+        "deadlineTerms": false,
+        "jobTerms": true
+      }
     },
     {
       "name": "The CV Guy robots policy",
@@ -354,8 +368,8 @@
       "status": "ok",
       "httpStatus": 200,
       "finalUrl": "https://jobbangla.bd/robots.txt",
-      "contentType": "text/html",
-      "bytesRead": 12231,
+      "contentType": "text/plain",
+      "bytesRead": 3234,
       "robotsPolicy": {
         "collectorAllowed": true,
         "checkedUrl": "https://jobbangla.bd/en/jobs",
@@ -417,8 +431,8 @@
       "status": "ok",
       "httpStatus": 200,
       "finalUrl": "https://circularbd.net/robots.txt",
-      "contentType": "text/html",
-      "bytesRead": 12041,
+      "contentType": "text/plain",
+      "bytesRead": 100,
       "robotsPolicy": {
         "collectorAllowed": true,
         "checkedUrl": "https://circularbd.net/",
@@ -435,8 +449,9 @@
       "name": "MyJobs robots policy",
       "url": "https://myjobs.com.bd/robots.txt",
       "category": "robots-policy",
-      "status": "error",
-      "message": "<urlopen error timed out>"
+      "status": "http_error",
+      "httpStatus": 404,
+      "message": "HTTP Error 404: Not Found"
     },
     {
       "name": "Niyog robots policy",
@@ -505,9 +520,8 @@
       "name": "Job.com.bd robots policy",
       "url": "https://www.job.com.bd/robots.txt",
       "category": "robots-policy",
-      "status": "http_error",
-      "httpStatus": 404,
-      "message": "HTTP Error 404: Not Found"
+      "status": "error",
+      "message": "<urlopen error timed out>"
     },
     {
       "name": "JobShathi robots policy",
@@ -538,13 +552,13 @@
       "httpStatus": 200,
       "finalUrl": "https://jobbangla.bd/en/jobs",
       "contentType": "text/html",
-      "bytesRead": 12057,
+      "bytesRead": 31915,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
         "rssOrAtom": false,
         "deadlineTerms": false,
-        "jobTerms": false
+        "jobTerms": true
       }
     },
     {
@@ -555,7 +569,7 @@
       "httpStatus": 200,
       "finalUrl": "https://www.worklybd.com/jobs",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 194215,
+      "bytesRead": 194291,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -568,8 +582,18 @@
       "name": "MyJobs listings page",
       "url": "https://myjobs.com.bd/posted-jobs",
       "category": "discovery-private",
-      "status": "error",
-      "message": "<urlopen error timed out>"
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://myjobs.com.bd/posted-jobs",
+      "contentType": "text/html; charset=utf-8",
+      "bytesRead": 100996,
+      "robotsPolicy": null,
+      "signals": {
+        "jobPostingJsonLd": false,
+        "rssOrAtom": false,
+        "deadlineTerms": true,
+        "jobTerms": true
+      }
     },
     {
       "name": "Niyog jobs page",
@@ -613,7 +637,7 @@
       "httpStatus": 200,
       "finalUrl": "https://jobshathi.com/sources",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 475989,
+      "bytesRead": 475981,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -667,8 +691,8 @@
   ],
   "summary": {
     "total": 45,
-    "reachable": 29,
+    "reachable": 31,
     "httpErrors": 1,
-    "errors": 15
+    "errors": 13
   }
 }
