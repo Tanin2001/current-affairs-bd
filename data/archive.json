@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T01:29:07Z",
+  "updatedAt": "2026-12-29T14:33:25Z",
   "language": "bn",
   "description": "২০২৪ থেকে ১৪ ডিসেম্বর ২০২৬ পর্যন্ত বাছাই করা, উৎস-সংযুক্ত গুরুত্বপূর্ণ পরিবর্তন। এটি প্রাথমিক সংস্করণ; আরও যাচাই করা ঘটনা ধাপে ধাপে যোগ হবে।",
   "categories": [
@@ -10,6 +10,46 @@
       "subtitle": "রাজনীতি, সরকার, প্রশাসন, কূটনীতি, অর্থনীতি, আইন ও জাতীয় পরিবর্তন",
       "icon": "🇧🇩",
       "events": [
+        {
+          "date": "2026-12-29",
+          "category": "প্রতিরক্ষা ও নিরাপত্তা",
+          "text": "African Union voices deep concern over US military strikes against Cuba",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/worldbiz/africa/african-union-voices-deep-concern-over-us-military-strikes-against-cuba-1646421",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-29",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "President, PM attend Selima Rahman&#039;s Janaza, pay tribute",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/president-pm-attend-selima-rahmans-janaza-pay-tribute-1646396",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-29",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "Govt forms election tribunals in 64 districts for UP polls",
+          "source": "The Daily Star",
+          "url": "https://www.thedailystar.net/news/politics/election/news/govt-forms-election-tribunals-64-districts-polls-4372866",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-29",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "বিদেশে নয়, রাসিক প্রশাসককে দেশে চিকিৎসার পরামর্শ প্রধানমন্ত্রীর",
+          "source": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1195343",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
         {
           "date": "2026-12-28",
           "category": "নির্বাচন ও রাজনীতি",
@@ -119,6 +159,16 @@
           "verified": false,
           "recordType": "publisher-headline",
           "language": "bn"
+        },
+        {
+          "date": "2026-12-28",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "Cuban president attends protest outside US Havana embassy: AFP",
+          "source": "The Daily Star",
+          "url": "https://www.thedailystar.net/news/world/news/cuban-president-attends-protest-outside-us-havana-embassy-afp-4372226",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
         },
         {
           "date": "2026-12-27",
@@ -1590,16 +1640,6 @@
           "source": "আল জাজিরা",
           "url": "https://www.aljazeera.com/news/2026/2/8/timeline-of-past-bangladesh-elections-and-the-countrys-leaders",
           "verified": true
-        },
-        {
-          "date": "2026-12-28",
-          "category": "নির্বাচন ও রাজনীতি",
-          "text": "Cuban president attends protest outside US Havana embassy: AFP",
-          "source": "The Daily Star",
-          "url": "https://www.thedailystar.net/news/world/news/cuban-president-attends-protest-outside-us-havana-embassy-afp-4372226",
-          "verified": false,
-          "recordType": "publisher-headline",
-          "language": "en"
         }
       ]
     },
@@ -1609,6 +1649,36 @@
       "subtitle": "আন্তর্জাতিক রাজনীতি, সংস্থা, চুক্তি, সম্মেলন, বিজ্ঞান ও বৈশ্বিক পরিবর্তন",
       "icon": "🌍",
       "events": [
+        {
+          "date": "2026-12-29",
+          "category": "বাংলাদেশ",
+          "text": "মোংলা ইপিজেডে ২৫০ কোটি টাকা বিনিয়োগ করবে চীনা প্রতিষ্ঠান, কী বানাবে",
+          "source": "Prothom Alo",
+          "url": "https://www.prothomalo.com/business/industry/l2mugyrxk9",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-29",
+          "category": "আন্তর্জাতিক",
+          "text": "Russia, Ukraine to exchange 700 prisoners of war as Kyiv warns of major missile attack",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/world/russia-ukraine-exchange-700-prisoners-war-kyiv-warns-major-missile-attack-1646406",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-29",
+          "category": "কূটনীতি ও আন্তর্জাতিক সম্পর্ক",
+          "text": "কিউবায় মার্কিন হামলার প্রতিবাদে বিশ্বজুড়ে বিক্ষোভ, জরুরি বৈঠক ডেকেছে জাতিসংঘ",
+          "source": "BBC News বাংলা",
+          "url": "https://www.bbc.com/bengali/articles/c9zrrnle8zn8o?at_medium=RSS&at_campaign=rss",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
         {
           "date": "2026-12-28",
           "category": "আন্তর্জাতিক",
@@ -1628,6 +1698,16 @@
           "verified": false,
           "recordType": "publisher-headline",
           "language": "bn"
+        },
+        {
+          "date": "2026-12-28",
+          "category": "আন্তর্জাতিক",
+          "text": "Putin admits Russian cruise missile entered Finnish airspace",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
         },
         {
           "date": "2026-12-27",
@@ -2465,10 +2545,10 @@
     }
   ],
   "lastAutomaticCheck": {
-    "checkedAt": "2026-12-29T01:29:07Z",
+    "checkedAt": "2026-12-29T14:33:25Z",
     "feedsOk": 8,
     "feedsTotal": 10,
-    "newHeadlines": 2,
+    "newHeadlines": 8,
     "feeds": [
       {
         "source": "Dhaka Post",
@@ -2478,7 +2558,7 @@
       {
         "source": "Prothom Alo",
         "status": "ok",
-        "newItems": 0
+        "newItems": 1
       },
       {
         "source": "bdnews24",
@@ -2488,7 +2568,7 @@
       {
         "source": "The Business Standard",
         "status": "ok",
-        "newItems": 0
+        "newItems": 3
       },
       {
         "source": "The Daily Star",
@@ -2508,12 +2588,12 @@
       {
         "source": "BBC News বাংলা",
         "status": "ok",
-        "newItems": 0
+        "newItems": 1
       },
       {
         "source": "BBC World",
         "status": "ok",
-        "newItems": 0
+        "newItems": 1
       },
       {
         "source": "UN News",
