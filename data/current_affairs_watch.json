@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-29T09:01:56+06:00",
+  "checkedAt": "2026-12-29T18:43:24+06:00",
   "status": "warning",
   "feedSuccess": 8,
   "feedTotal": 10,
-  "newItems": 14,
-  "translatedTitles": 18,
+  "newItems": 15,
+  "translatedTitles": 6,
   "feeds": [
     {
       "source": "Dhaka Post",
@@ -16,7 +16,7 @@
     {
       "source": "Prothom Alo",
       "status": "ok",
-      "items": 0
+      "items": 5
     },
     {
       "source": "bdnews24",
@@ -26,12 +26,12 @@
     {
       "source": "The Business Standard",
       "status": "ok",
-      "items": 6
+      "items": 3
     },
     {
       "source": "The Daily Star",
       "status": "ok",
-      "items": 5
+      "items": 1
     },
     {
       "source": "Dhaka Tribune",
@@ -42,25 +42,38 @@
     {
       "source": "Jago News 24",
       "status": "ok",
-      "items": 5
+      "items": 2
     },
     {
       "source": "BBC News বাংলা",
       "status": "ok",
-      "items": 3
+      "items": 5
     },
     {
       "source": "BBC World",
       "status": "ok",
-      "items": 6
+      "items": 3
     },
     {
       "source": "UN News",
       "status": "ok",
-      "items": 1
+      "items": 0
     }
   ],
   "items": [
+    {
+      "id": "watch-6701ba25356455c8",
+      "category": "bd",
+      "date": "2026-12-29",
+      "title": "Bangladesh-Bhutan keen to sign FTA",
+      "title_bn": "বাংলাদেশ-ভুটান এফটিএ স্বাক্ষর করতে আগ্রহী",
+      "summary": "Bhutan's minister of industry, commerce and employment meets Bangladesh’s commerce ministry",
+      "source": "The Daily Star",
+      "url": "https://www.thedailystar.net/business/news/bangladesh-bhutan-keen-sign-fta-4372766",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
     {
       "id": "watch-00559a9b79ae2a22",
       "category": "intl",
@@ -97,6 +110,136 @@
       "source": "The Daily Star",
       "url": "https://www.thedailystar.net/news/world/news/top-us-diplomat-rubio-central-figure-cuba-strikes-4372421",
       "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-48bf442fb8505b15",
+      "category": "intl",
+      "date": "2026-12-29",
+      "title": "Pakistan planning minister meets opposition leader Shafiqur Rahman",
+      "title_bn": "পাকিস্তানের পরিকল্পনা মন্ত্রী বিরোধী দলের নেতা শফিকুর রহমানের সঙ্গে সাক্ষাৎ করেন",
+      "summary": "The meeting focuses on expanding bilateral trade, investment, educational and technological cooperation, as well as strengthening regional ties.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/foreign-policy/pakistan-planning-minister-meets-opposition-leader-shafiqur-rahman-1646336",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-627849a194e9dd23",
+      "category": "bd",
+      "date": "2026-12-29",
+      "title": "Is the US attack on Cuba legal?",
+      "title_bn": "কিউবার ওপর মার্কিন যুক্তরাষ্ট্রের আক্রমণ কি বৈধ?",
+      "summary": "Under the US Constitution, the power to declare war belongs to Congress, which can also authorize the use of military force.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/world/us-attack-cuba-legal-1646221",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-4fb0e244ec6814d2",
+      "category": "bd",
+      "date": "2026-12-29",
+      "title": "Govt taking steps to modernise Ansar-VDP, establish new headquarters: Home Minister",
+      "title_bn": "সরকার আনসার-ভিডিপিকে আধুনিকীকরণের জন্য পদক্ষেপ নিচ্ছে, নতুন সদর দফতর স্থাপন করছে: স্বরাষ্ট্রমন্ত্রী",
+      "summary": "The government is also working to consolidate the three existing laws governing the force into a single law to improve transparency and operational efficiency.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/bangladesh/govt-taking-steps-modernise-ansar-vdp-establish-new-headquarters-home-minister-1646161",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-8dd2aef51259b1ca",
+      "category": "bd",
+      "date": "2026-12-29",
+      "title": "যশোরের এসপি রফিকুল ইসলামকে দায়িত্ব থেকে সরানো হলো",
+      "title_bn": "",
+      "summary": "যশোর জেলা পুলিশের পরবর্তী জ্যেষ্ঠ কর্মকর্তার কাছে দায়িত্বভার অর্পন করে তাঁকে পুলিশ সদর দপ্তরে রিপোর্ট করার নির্দেশ দেওয়া হয়েছে।",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/bangladesh/n3hjtxy2jz",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-16b3c8160dbcb29b",
+      "category": "bd",
+      "date": "2026-12-29",
+      "title": "বেনাপোলে যাত্রী পারাপার বন্ধ থাকায় লম্বা লাইন, আমদানি–রপ্তানি বাণিজ্য শুরু",
+      "title_bn": "",
+      "summary": "",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/video/bangladesh/t0s3c5ewyt",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-c4ad3344cad2ca7a",
+      "category": "intl",
+      "date": "2026-12-29",
+      "title": "এআই যখন আত্মবিশ্বাসের সঙ্গে ভুল বলে...",
+      "title_bn": "",
+      "summary": "গবেষণাপ্রতিষ্ঠান গার্টনারের হিসাব বলছে, অপরীক্ষিত তথ্যে চলা এআইয়ের প্রায় ৫২ শতাংশ উত্তরেই কোনো না কোনো বানানো অংশ থাকতে পারে।",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/technology/artificial-intelligence/ixtxleuus9",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-f11cdc8b6b2cc764",
+      "category": "bd",
+      "date": "2026-12-29",
+      "title": "প্রত্যর্পণ চুক্তির ব্যবস্থা ছাড়া সন্ত্রাসী শেখ হাসিনাকে ফিরিয়ে নেব না: হুমায়ুন কবির",
+      "title_bn": "",
+      "summary": "",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/video/bangladesh/5rm62n2w7x",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-2cdbfc0a8bfdcc39",
+      "category": "bd",
+      "date": "2026-12-29",
+      "title": "সাবেক প্রতিমন্ত্রী সেলিমা রহমানের জানাজায় অংশ নিলেন রাষ্ট্রপতি ও প্রধানমন্ত্রী",
+      "title_bn": "",
+      "summary": "",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/video/bangladesh/csw5mg3kb5",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-5f733d643c1e5067",
+      "category": "bd",
+      "date": "2026-12-29",
+      "title": "শেখ হাসিনার ফেরা নিয়ে উত্তেজনা, সীমান্ত বন্ধে ক্ষতি ২ কোটি রুপি",
+      "title_bn": "",
+      "summary": "শেখ হাসিনার ফেরা নিয়ে উত্তেজনার জেরে দুই দিন বন্ধ থাকার পর পেট্রাপোল ও ঘোজাডাঙ্গা সীমান্তে আমদানি-রপ্তানি শুরু হয়েছে। এতে ১-২ কোটি রুপি ক্ষতি হয়েছে।",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/international/news/1195294",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-53a90d901d91d299",
+      "category": "bd",
+      "date": "2026-12-29",
+      "title": "শেখ হাসিনা ফিরে যেতেই স্বাভাবিক পেট্রাপোল, শুরু আমদানি-রপ্তানি",
+      "title_bn": "",
+      "summary": "শেখ হাসিনার দেশে ফেরার চেষ্টা ঘিরে দুদিন বন্ধ থাকার পর মঙ্গলবার সকাল থেকে পেট্রাপোল ও ঘোজাডাঙ্গা সীমান্ত দিয়ে ভারত-বাংলাদেশ আমদানি-রপ্তানি ফের শুরু হয়েছে।",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/international/news/1195291",
+      "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
     },
@@ -148,6 +291,32 @@
       "summary": "আর্থিক সক্ষমতার তথ্য ও আইন মন্ত্রণালয়ের ভেটিং ছাড়াই ১৯টি প্রতিষ্ঠান থেকে সরাসরি ক্রয় পদ্ধতিতে ডিজেল কেনার নীতিগত অনুমোদন পেয়েছে বিপিসি ও জ্বালানি বিভাগ।",
       "source": "Jago News 24",
       "url": "https://www.jagonews24.com/economy/news/1195011",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-d6a533b891cfc360",
+      "category": "bd",
+      "date": "2026-12-29",
+      "title": "শেখ হাসিনাকে নিয়ে ভারত এতো বড় জুয়া কেন খেলতে গেল?",
+      "title_bn": "",
+      "summary": "২৮শে ডিসেম্বর পুরোপুরি স্পষ্ট হয়ে গেল শেখ হাসিনার দেশে ফেরার ঘোষণায় ভারতের শুধু সায়ই ছিল না – তারা এ পদক্ষেপে সব ধরনের সক্রিয় সমর্থনও জুগিয়েছে। এখন প্রশ্ন হলো, বাংলাদেশের সঙ্গে দ্বিপাক্ষিক সম্পর্কে খুবই বিরূপ প্রভাব পড়তে পারে, এটা জেনেও ভারত কেন এত বড় একটা পদক্ষেপ নিতে গেল?",
+      "source": "BBC News বাংলা",
+      "url": "https://www.bbc.com/bengali/articles/cq7778nrj60go?at_medium=RSS&at_campaign=rss",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-936e5993ca825bad",
+      "category": "intl",
+      "date": "2026-12-29",
+      "title": "কিউবায় মার্কিন হামলার প্রতিবাদে বিশ্বজুড়ে বিক্ষোভ, জরুরি বৈঠক ডেকেছে জাতিসংঘ",
+      "title_bn": "",
+      "summary": "ক্যারিবীয় অঞ্চলের দ্বীপরাষ্ট্র কিউবার সামরিক স্থাপনার ওপর যুক্তরাষ্ট্রের হামলার প্রতিবাদে ইউরোপের বিভিন্ন শহরসহ বিশ্বের অনেক দেশে বিক্ষোভ হতে দেখা যাচ্ছে। এর মধ্যেই কিউবায় ফের হামলার হুমকি দিয়েছেন মার্কিন প্রেসিডেন্ট ডোনাল্ড ট্রাম্প।",
+      "source": "BBC News বাংলা",
+      "url": "https://www.bbc.com/bengali/articles/c9zrrnle8zn8o?at_medium=RSS&at_campaign=rss",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
@@ -556,27 +725,14 @@
       "recordType": "publisher-headline"
     },
     {
-      "id": "watch-67e489118aa8ed63",
+      "id": "watch-d26170a95ce76c93",
       "category": "intl",
       "date": "2026-12-28",
-      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "title_bn": "ট্রাম্প বলেছেন যে তিনি এআই চিপ রপ্তানির উপর কঠোর সীমাবদ্ধ বিলে স্বাক্ষর করবেন না",
-      "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+      "title": "Putin admits Russian cruise missile entered Finnish airspace",
+      "title_bn": "পুতিন স্বীকার করেছেন যে রাশিয়ার ক্রুজ মিসাইল ফিনল্যান্ডের আকাশসীমায় প্রবেশ করেছিল",
+      "summary": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-c0564a673be30d21",
-      "category": "intl",
-      "date": "2026-12-28",
-      "title": "Japan executes man who stabbed 19 people to death in a care home",
-      "title_bn": "জাপান একটি কেয়ার হোমে 19 জনকে ছুরিকাঘাতে হত্যাকারী ব্যক্তির মৃত্যুদণ্ড কার্যকর করেছে",
-      "summary": "Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
       "language": "en",
       "verified": false,
       "recordType": "publisher-headline"
@@ -590,6 +746,19 @@
       "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-67e489118aa8ed63",
+      "category": "intl",
+      "date": "2026-12-28",
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "title_bn": "ট্রাম্প বলেছেন যে তিনি এআই চিপ রপ্তানির উপর কঠোর সীমাবদ্ধ বিলে স্বাক্ষর করবেন না",
+      "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
       "language": "en",
       "verified": false,
       "recordType": "publisher-headline"
@@ -669,175 +838,6 @@
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/bangladesh/kader-gani-chowdhury-elected-press-club-president-ayub-bhuiyan-general-secretary-1644821",
       "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-5881f5e14238e2f3",
-      "category": "bd",
-      "date": "2026-12-27",
-      "title": "Bangladesh receives 69% of Maldives&#039; outward remittances in 2025",
-      "title_bn": "2025 সালে মালদ্বীপের বহির্মুখী রেমিটেন্সের 69% বাংলাদেশ পেয়েছে",
-      "summary": "High commissioner highlights migrant workers&#039; contribution and welfare.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/economy/bangladesh-receives-69-maldives-outward-remittances-2025-1644791",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-77b9dde156a61fa7",
-      "category": "bd",
-      "date": "2026-12-27",
-      "title": "Hasina becomes &#039;uninvited and irritant guest&#039; as Bangladesh-India ties improve: Humaiun",
-      "title_bn": "বাংলাদেশ-ভারত সম্পর্কের উন্নতি হওয়ায় হাসিনা 'আমন্ত্রিত ও বিরক্তিকর অতিথি' হয়েছেন: হুমায়ুন",
-      "summary": "In August this year, Bangladesh urged India to act expeditiously on its request and help create a &#039;propitious environment&#039; for Prime Minister Tarique Rahman to make a bilateral visit to India.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/bangladesh/hasina-becomes-uninvited-and-irritant-guest-bangladesh-india-ties-improve-humaiun-1644671",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-6c9c2127a4738dbd",
-      "category": "bd",
-      "date": "2026-12-27",
-      "title": "Audit dept flags Wasa&#039;s non-cooperation during Taqsem&#039;s 15-year tenure",
-      "title_bn": "তাকসেমের ১৫ বছরের মেয়াদে ওয়াসার অসহযোগিতার নিরীক্ষা বিভাগ",
-      "summary": "The parliamentary committee reviewed audit objections, alleged financial irregularities and Dhaka Wasa’s 25% system loss rate, while calling for stronger oversight of water quality and the Gandharbpur treatment plant project.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/bangladesh/audit-dept-flags-wasas-non-cooperation-during-taqsems-15-year-tenure-1644661",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-20f5f1e7700f656d",
-      "category": "bd",
-      "date": "2026-12-27",
-      "title": "Rooppur Nuclear Power Plant’s first unit in Pabna receives licence for trial operation",
-      "title_bn": "পাবনার রূপপুর পারমাণবিক বিদ্যুৎ কেন্দ্রের প্রথম ইউনিট ট্রায়াল অপারেশনের লাইসেন্স পেয়েছে",
-      "summary": "The unit achieved first criticality on 11 October and first supplied around 350MW to the national grid on a trial basis on 17 November.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/economy/energy/rooppur-nuclear-power-plants-first-unit-pabna-receives-licence-trial-operation",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-61a8b6ae4b08d887",
-      "category": "bd",
-      "date": "2026-12-27",
-      "title": "Hasina can return only through extradition process, Dhaka writes to Delhi",
-      "title_bn": "প্রত্যর্পণ প্রক্রিয়ার মাধ্যমেই হাসিনা ফিরতে পারবেন, ঢাকা দিল্লিকে চিঠি দিয়েছে",
-      "summary": "The extradition issue has remained a major point of contention in Bangladesh-India relations, with Dhaka pressing New Delhi to return the former prime minister to face the judicial process in Bangladesh.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/bangladesh/hasina-can-return-only-through-extradition-process-dhaka-tells-delhi-1644091",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-fb9b0fc8a7db8cb4",
-      "category": "intl",
-      "date": "2026-12-27",
-      "title": "Netherlands court orders Meta to stop selling smart glasses over privacy concerns",
-      "title_bn": "নেদারল্যান্ডসের আদালত মেটাকে গোপনীয়তার উদ্বেগের কারণে স্মার্ট চশমা বিক্রি বন্ধ করার নির্দেশ দিয়েছে",
-      "summary": "In a statement, Meta said its glasses had been developed with privacy protections exceeding those offered by smartphones and complied with applicable regulations, including the European Union&#039;s General Data Protection Regulation (GDPR).",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/tech/netherlands-court-orders-meta-stop-selling-smart-glasses-over-privacy-concerns-1643861",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-81b14f7cd6eb0336",
-      "category": "intl",
-      "date": "2026-12-27",
-      "title": "Finland accuses Russia of airspace breach after suspected missile incident",
-      "title_bn": "সন্দেহভাজন ক্ষেপণাস্ত্র ঘটনার পর রাশিয়াকে আকাশসীমা লঙ্ঘনের অভিযোগ এনেছে ফিনল্যান্ড",
-      "summary": "Defence Minister Antti Hakkanen said the suspected territorial violation was being taken seriously and that an investigation had been launched immediately.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/world/finland-accuses-russia-airspace-breach-after-suspected-missile-incident-1643856",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-586f8f1c2d645e2c",
-      "category": "bd",
-      "date": "2026-12-27",
-      "title": "How roadside blood drives help thalassaemia patients get regular transfusions",
-      "title_bn": "রাস্তার ধারে রক্ত ​​চলাচল কিভাবে থ্যালাসেমিয়া রোগীদের নিয়মিত ট্রান্সফিউশন পেতে সাহায্য করে",
-      "summary": "By bringing blood donation drives to busy streets and university campuses, the Bangladesh Thalassaemia Samity and Hospital is making it easier for donors to support patients who need regular transfusions",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/features/panorama/how-roadside-blood-drives-help-thalassaemia-patients-get-regular-transfusions",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-600330e9c818cd81",
-      "category": "bd",
-      "date": "2026-12-27",
-      "title": "Economic democracy is essential for Bangladesh",
-      "title_bn": "বাংলাদেশের জন্য অর্থনৈতিক গণতন্ত্র অপরিহার্য",
-      "summary": "Economic democracy requires equal access to services and resources, a meaningful voice in decision-making and a fairer distribution of national benefits",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/features/panorama/economic-democracy-essential-bangladesh-1643426",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-a72db847891cd930",
-      "category": "bd",
-      "date": "2026-12-27",
-      "title": "কালনা সেতুতেই হাসিনার সমর্থকদের ঠেকাতে সর্বোচ্চ প্রস্তুতি",
-      "title_bn": "",
-      "summary": "ক্ষমতাচ্যুত সাবেক প্রধানমন্ত্রী শেখ হাসিনার দেশে ফেরার ঘোষণাকে কেন্দ্র করে এবার উত্তেজনার কেন্দ্রে গোপালগঞ্জ ও নড়াইলের সংযোগস্থল কালনা সেতু।",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/politics/zz7ab7ksjj",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-a2ca0af110d5ddd9",
-      "category": "bd",
-      "date": "2026-12-27",
-      "title": "নাশকতা প্রতিরোধে রাজধানীতে পুলিশের দুই শর বেশি চেকপোস্ট",
-      "title_bn": "",
-      "summary": "ডিএমপি জানিয়েছে, সন্দেহভাজন ব্যক্তি ও যানবাহনে তল্লাশির পাশাপাশি চলছে টহল, গোয়েন্দা নজরদারি ও সাইবার পর্যবেক্ষণ।",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/bangladesh/capital/w06r9d5hds",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-73b3087a3895fdef",
-      "category": "bd",
-      "date": "2026-12-27",
-      "title": "আজ সব রাজনৈতিক দলের সঙ্গে বৈঠক ডেকেছেন প্রধানমন্ত্রী তারেক রহমান",
-      "title_bn": "",
-      "summary": "আজ বেলা ১১টায় রাষ্ট্রীয় অতিথি ভবন যমুনায় এ বৈঠক অনুষ্ঠিত হওয়ার কথা।",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/politics/n05los23fh",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-aecf1ae1cc55dae4",
-      "category": "bd",
-      "date": "2026-12-27",
-      "title": "যশোরে জামায়াতের সংসদ সদস্যের ভাই গুলিবিদ্ধ, এমপি বললেন নিষিদ্ধ ছাত্রলীগ–যুবলীগ জড়িত",
-      "title_bn": "",
-      "summary": "সরকারি মাইকেল মধুসূদন কলেজের পুরোনো ছাত্রাবাসে হামলার খবর পেয়ে জামায়াতের কয়েকজন সেখানে যান। পরে বের হওয়ার সময় তাঁদের ওপর বোমা ও গুলি ছোড়া হয়।",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/bangladesh/district/amq51560hn",
-      "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
     }
