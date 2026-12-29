@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T14:33:25Z",
+  "updatedAt": "2026-12-29T23:05:22Z",
   "language": "bn",
   "description": "২০২৪ থেকে ১৪ ডিসেম্বর ২০২৬ পর্যন্ত বাছাই করা, উৎস-সংযুক্ত গুরুত্বপূর্ণ পরিবর্তন। এটি প্রাথমিক সংস্করণ; আরও যাচাই করা ঘটনা ধাপে ধাপে যোগ হবে।",
   "categories": [
@@ -46,6 +46,36 @@
           "text": "বিদেশে নয়, রাসিক প্রশাসককে দেশে চিকিৎসার পরামর্শ প্রধানমন্ত্রীর",
           "source": "Jago News 24",
           "url": "https://www.jagonews24.com/national/news/1195343",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-29",
+          "category": "বাংলাদেশ",
+          "text": "খালেদা জিয়া গণতান্ত্রিক সংগ্রামের অবিস্মরণীয় ইতিহাস: রাষ্ট্রপতি",
+          "source": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1195388",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-29",
+          "category": "বাংলাদেশ",
+          "text": "স্মৃতিতে খালেদা জিয়া: প্রথম মৃত্যুবার্ষিকীতে তারেক রহমানের যত কর্মসূচি",
+          "source": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1195385",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-29",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "ভারতের বাংলাদেশ সফর: আশাবাদী সরকার, নিশ্চয়তা দিতে পারছে না বিসিবি",
+          "source": "Jago News 24",
+          "url": "https://www.jagonews24.com/sports/cricket/1195378",
           "verified": false,
           "recordType": "publisher-headline",
           "language": "bn"
@@ -1680,6 +1710,36 @@
           "language": "bn"
         },
         {
+          "date": "2026-12-29",
+          "category": "আন্তর্জাতিক",
+          "text": "Deputy Speaker accuses India of sheltering those who undermined democracy",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/deputy-speaker-accuses-india-sheltering-those-who-undermined-democracy-1646581",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-29",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-29",
+          "category": "আন্তর্জাতিক",
+          "text": "Security Council LIVE: US attack on Cuba",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169085",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
           "date": "2026-12-28",
           "category": "আন্তর্জাতিক",
           "text": "Japan executes man who stabbed 19 people in a care home",
@@ -2545,10 +2605,10 @@
     }
   ],
   "lastAutomaticCheck": {
-    "checkedAt": "2026-12-29T14:33:25Z",
+    "checkedAt": "2026-12-29T23:05:22Z",
     "feedsOk": 8,
     "feedsTotal": 10,
-    "newHeadlines": 8,
+    "newHeadlines": 6,
     "feeds": [
       {
         "source": "Dhaka Post",
@@ -2558,7 +2618,7 @@
       {
         "source": "Prothom Alo",
         "status": "ok",
-        "newItems": 1
+        "newItems": 0
       },
       {
         "source": "bdnews24",
@@ -2568,12 +2628,12 @@
       {
         "source": "The Business Standard",
         "status": "ok",
-        "newItems": 3
+        "newItems": 1
       },
       {
         "source": "The Daily Star",
         "status": "ok",
-        "newItems": 1
+        "newItems": 0
       },
       {
         "source": "Dhaka Tribune",
@@ -2583,12 +2643,12 @@
       {
         "source": "Jago News 24",
         "status": "ok",
-        "newItems": 1
+        "newItems": 3
       },
       {
         "source": "BBC News বাংলা",
         "status": "ok",
-        "newItems": 1
+        "newItems": 0
       },
       {
         "source": "BBC World",
@@ -2598,7 +2658,7 @@
       {
         "source": "UN News",
         "status": "ok",
-        "newItems": 0
+        "newItems": 1
       }
     ]
   },
