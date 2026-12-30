@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T17:58:17+06:00",
+  "updatedAt": "2026-12-31T01:41:05+06:00",
   "note": "Historical archives use up to 30 linked newspaper clippings per month from the Bangladesh Parliament Library e-Clipping service for 2025 and 2026; these are selected linked headlines, not full-text newspaper reproductions. Curated exam-focused Current Affairs are maintained separately in data/current_affairs.json, with Bangladesh and International categories and related MCQs in Quiz Center. The live RSS/Teletalk collector runs on an approximate 15-minute GitHub Actions schedule.",
   "editions": [
     {
@@ -267856,7 +267856,7 @@
   "jobs": [
     {
       "id": "teletalk-live-circulars",
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "items": [
         {
           "id": "teletalk-dcfeni-2027-01-17",
@@ -268044,38 +268044,6 @@
           "added": "2026-12-14",
           "status": "not-listed",
           "source": "Teletalk official live jobs list"
-        },
-        {
-          "id": "teletalk-pmgcc-2026-12-30",
-          "org_bn": "ডাক বিভাগের কেন্দ্রীয় সার্কেল",
-          "org_en": "Office of the Postmaster General, Central Circle",
-          "title_en": "Recruitment circular — Office of the Postmaster General, Central Circle",
-          "title_bn": "নিয়োগ বিজ্ঞপ্তি — ডাক বিভাগের কেন্দ্রীয় সার্কেল",
-          "cat": "other",
-          "start": "2026-11-30",
-          "end": "2026-12-30",
-          "note": "Teletalk-এর সরকারি All Government/Semi-Government/Autonomous Jobs তালিকায় LIVE হিসেবে পাওয়া গেছে। পদসংখ্যা, যোগ্যতা, ফি ও সময়সীমার সঠিক বিবরণ অফিসিয়াল বিজ্ঞপ্তি/পোর্টালে যাচাই করুন।",
-          "link": "https://pmgcc.teletalk.com.bd/",
-          "added": "2026-12-14",
-          "status": "not-listed",
-          "source": "Teletalk official live jobs list",
-          "circularUrl": "https://pmgcc.teletalk.com.bd/docs/PMGCC_final_14-16.pdf"
-        },
-        {
-          "id": "teletalk-tax8-2026-12-30",
-          "org_bn": "কর অঞ্চল-৮, ঢাকা",
-          "org_en": "Office of The Commissioner of Taxes Taxes Zone-8, Dhaka",
-          "title_en": "Recruitment circular — Office of The Commissioner of Taxes Taxes Zone-8, Dhaka",
-          "title_bn": "নিয়োগ বিজ্ঞপ্তি — কর অঞ্চল-৮, ঢাকা",
-          "cat": "other",
-          "start": "2026-12-10",
-          "end": "2026-12-30",
-          "note": "Teletalk-এর সরকারি All Government/Semi-Government/Autonomous Jobs তালিকায় LIVE হিসেবে পাওয়া গেছে। পদসংখ্যা, যোগ্যতা, ফি ও সময়সীমার সঠিক বিবরণ অফিসিয়াল বিজ্ঞপ্তি/পোর্টালে যাচাই করুন।",
-          "link": "https://tax8.teletalk.com.bd/",
-          "added": "2026-12-14",
-          "status": "not-listed",
-          "source": "Teletalk official live jobs list",
-          "circularUrl": "https://tax8.teletalk.com.bd/docs/TAX820261207.pdf"
         },
         {
           "id": "teletalk-rnpl-2027-01-13",
@@ -269909,12 +269877,12 @@
     "source": "Alljobs by Teletalk API + JagoJobs public listings",
     "status": "no-current-listings",
     "activeJobs": 0,
-    "checkedAt": "2026-12-30T17:58:17+06:00",
+    "checkedAt": "2026-12-31T01:41:05+06:00",
     "changed": false,
     "message": "No verifiable current private-sector listings with source-reported deadlines were returned by the checked public sources."
   },
   "priorityRefreshStatus": {
-    "checkedAt": "2026-12-30T17:58:17+06:00",
+    "checkedAt": "2026-12-31T01:41:05+06:00",
     "mode": "priority-only",
     "currentAffairs": {
       "status": "warning",
@@ -269934,7 +269902,7 @@
       ],
       "governmentOpen": 20,
       "privateOpen": 0,
-      "changed": false
+      "changed": true
     },
     "result": "published",
     "note": "Priority-only update: Current Affairs publisher leads and official job listings. General RSS/Home headlines and archive editions were not modified."

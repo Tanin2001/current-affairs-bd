@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-30T17:57:50+06:00",
+  "checkedAt": "2026-12-31T01:40:27+06:00",
   "status": "warning",
   "feedSuccess": 8,
   "feedTotal": 10,
   "newItems": 23,
-  "translatedTitles": 11,
+  "translatedTitles": 0,
   "feeds": [
     {
       "source": "Dhaka Post",
@@ -16,7 +16,7 @@
     {
       "source": "Prothom Alo",
       "status": "ok",
-      "items": 4
+      "items": 5
     },
     {
       "source": "bdnews24",
@@ -26,12 +26,12 @@
     {
       "source": "The Business Standard",
       "status": "ok",
-      "items": 4
+      "items": 5
     },
     {
       "source": "The Daily Star",
       "status": "ok",
-      "items": 2
+      "items": 1
     },
     {
       "source": "Dhaka Tribune",
@@ -42,25 +42,51 @@
     {
       "source": "Jago News 24",
       "status": "ok",
-      "items": 6
+      "items": 4
     },
     {
       "source": "BBC News বাংলা",
       "status": "ok",
-      "items": 5
+      "items": 4
     },
     {
       "source": "BBC World",
       "status": "ok",
-      "items": 6
+      "items": 4
     },
     {
       "source": "UN News",
       "status": "ok",
-      "items": 2
+      "items": 4
     }
   ],
   "items": [
+    {
+      "id": "watch-150a274c457803b6",
+      "category": "intl",
+      "date": "2026-12-30",
+      "title": "UN upholds commitment to Lebanon as peacekeeping force prepares to withdraw",
+      "title_bn": "",
+      "summary": "The United Nations will continue to support Lebanon after the upcoming departure of its decades-long peacekeeping mission there, a senior official with the world body said in an end of year message.&nbsp;",
+      "source": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169088",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-1aed239bcaf22059",
+      "category": "bd",
+      "date": "2026-12-30",
+      "title": "BCB observes Khaleda Zia’s first death anniversary",
+      "title_bn": "",
+      "summary": "The Bangladesh Cricket Board (BCB) Wednesday observed the first death anniversary of former Prime Minister Begum Khaleda Zia with a programme that included a dua mahfil and food distribution among madrasas and orphanages in Mirpur.",
+      "source": "The Daily Star",
+      "url": "https://www.thedailystar.net/sports/cricket/news/bcb-observes-khaleda-zias-first-death-anniversary-4373826",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
     {
       "id": "watch-0d67d497d1313154",
       "category": "bd",
@@ -83,6 +109,71 @@
       "summary": "He was travelling to the district headquarters for official work",
       "source": "The Daily Star",
       "url": "https://www.thedailystar.net/news/accidents-and-fires/news/police-sub-inspector-killed-truck-hits-his-motorcycle-jhenaidah-4373601",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-b56a322d5f1a8ecf",
+      "category": "bd",
+      "date": "2026-12-30",
+      "title": "Garment sector may rebound in second half of 2027 after tough year: BEF president",
+      "title_bn": "",
+      "summary": "He says political stability, banking reforms and energy security will be crucial to the sector&#039;s turnaround.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/economy/rmg/garment-sector-may-rebound-second-half-2027-after-tough-year-bef-president-1647631",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-26dfc9f50ad20a6a",
+      "category": "bd",
+      "date": "2026-12-30",
+      "title": "Bangladesh&#039;s other name is Khaleda Zia: Shama Obaed",
+      "title_bn": "",
+      "summary": "Speaking at a programme marking Khaleda Zia&#039;s first death anniversary in Faridpur&#039;s Nagarkanda, the state minister recalled the former prime minister&#039;s political struggle, contributions to women&#039;s education and calls for national unity despite imprisonment and illness.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/bangladesh/bangladeshs-other-name-khaleda-zia-shama-obaed-1647561",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-47253e1c7f64d769",
+      "category": "bd",
+      "date": "2026-12-30",
+      "title": "IGP orders tougher action against terrorists, saboteurs and extortionists",
+      "title_bn": "",
+      "summary": "He directs police to step up patrols and checkpoints and warns that officers found negligent will face legal and departmental action.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/bangladesh/igp-orders-tougher-action-against-terrorists-saboteurs-and-extortionists-1647451",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-79f4b1e24760ae9d",
+      "category": "bd",
+      "date": "2026-12-30",
+      "title": "Khaleda Zia was a true friend of garment sector: BGMEA",
+      "title_bn": "",
+      "summary": "Association recalls former prime minister’s contributions to the industry at first death anniversary commemoration.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/bangladesh/khaleda-zia-was-true-friend-garment-sector-bgmea-1647471",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-a2a036b40dc01408",
+      "category": "intl",
+      "date": "2026-12-30",
+      "title": "France, UK make rare break with NATO-ally US over Cuba strikes at UN",
+      "title_bn": "",
+      "summary": "France&#039;s envoy to the UN invoked criticism by French President Emmanuel Macron, saying Macron \"deplored the US&#039;s military action against Cuba, which was undertaken in violation of international law\".",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/worldbiz/europe/france-uk-make-rare-break-nato-ally-us-over-cuba-strikes-un-1647446",
       "language": "en",
       "verified": false,
       "recordType": "publisher-headline"
@@ -179,6 +270,71 @@
       "recordType": "publisher-headline"
     },
     {
+      "id": "watch-465f338bba8dff0a",
+      "category": "bd",
+      "date": "2026-12-30",
+      "title": "খালেদা জিয়ার মৃত্যুবার্ষিকীতে ঢাকা বিশ্ববিদ্যালয়ে দোয়া ও প্রার্থনা",
+      "title_bn": "",
+      "summary": "বক্তারা বলেন, বাংলাদেশে গণতন্ত্র প্রতিষ্ঠায় খালেদা জিয়া অনন্য অবদান রেখেছেন। মানবকল্যাণ ও জনগণের অধিকার প্রতিষ্ঠায় তিনি আজীবন সংগ্রাম করেছেন।",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/bangladesh/xw6vlxneyt",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-54a38b26bfda9e8f",
+      "category": "bd",
+      "date": "2026-12-30",
+      "title": "সংসদ নির্বাচনে কখনো হারেননি খালেদা জিয়া",
+      "title_bn": "",
+      "summary": "",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/video/bangladesh/089g5ajuht",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-3e6e715c933b82b6",
+      "category": "intl",
+      "date": "2026-12-30",
+      "title": "কেন এই নাটক করতে দেওয়া হলো, ভারত সরকারকে জবাব দিতে হবে: প্রতিমন্ত্রী শামা ওবায়েদ",
+      "title_bn": "",
+      "summary": "পররাষ্ট্র প্রতিমন্ত্রী বলেন, বৈধ পাসপোর্ট না থাকলে ভারত, ভারতের দিকে সে কীভাবে ইমিগ্রেশন ক্লিয়ার করল? ভারত সরকারকে সে জবাব দিতে হবে।’",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/bangladesh/district/wdab5tku8z",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-c6c62f8e04ec9a84",
+      "category": "bd",
+      "date": "2026-12-30",
+      "title": "ভারত প্রমাণ করেছে স্বৈরাচার হাসিনা বাংলাদেশে তাদের মুখ্যমন্ত্রী ছিল: প্রতিমন্ত্রী শাহে আলম",
+      "title_bn": "",
+      "summary": "বুধবার দুপুরে বগুড়ার শিবগঞ্জ সরকারি পাইলট উচ্চবিদ্যালয় মাঠে বিএনপির চেয়ারপারসন ও সাবেক প্রধানমন্ত্রী খালেদা জিয়ার মৃত্যুবার্ষিকীর অনুষ্ঠানে এ কথা বলেন স্থানীয় সরকার প্রতিমন্ত্রী মীর শাহে আলম।",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/bangladesh/district/g546zj3ml4",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-70c708c7c0981548",
+      "category": "bd",
+      "date": "2026-12-30",
+      "title": "বন্ধুসভার অনুমোদিত কার্যনির্বাহী কমিটি ২০২৭",
+      "title_bn": "",
+      "summary": "আজ ৩০ ডিসেম্বর ২০২৬, সন্ধ্যায় রাজধানীর কারওয়ান বাজারে প্রথম আলো কার্যালয়ের সভাকক্ষে ফেসবুক লাইভের মাধ্যমে সারা দেশে বন্ধুসভার কার্যনির্বাহী কমিটি ২০২৭ ঘোষণা করা হয়। প্রথম ধাপে এদিন ১০১টি বন্ধুসভা কমিটির অনুমোদন দেওয়া হয়েছে।",
+      "source": "Prothom Alo",
+      "url": "https://www.bondhushava.com/bs-committee/wy609vvffg",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
       "id": "watch-a15b194bc29e5828",
       "category": "bd",
       "date": "2026-12-30",
@@ -252,6 +408,58 @@
       "summary": "ভারতের হাইকমিশনার দীনেশ ত্রিবেদীকে তলব পররাষ্ট্র মন্ত্রণালয়ের। শেখ হাসিনাকে সীমান্তে যাওয়ার সুযোগ দেওয়ায় তীব্র নিন্দা ও উদ্বেগ।",
       "source": "Prothom Alo",
       "url": "https://www.prothomalo.com/bangladesh/0sp5ef2akr",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-f0d3cb452f77a8c5",
+      "category": "bd",
+      "date": "2026-12-30",
+      "title": "ক্ষমতা হারিয়েও সরকারি বাসভবন ছাড়তে চাইছেন না নেতানিয়াহু",
+      "title_bn": "",
+      "summary": "ক্ষমতা হারানোর পরও ব্যক্তিগত বাড়ির নিরাপত্তাব্যবস্থার উন্নয়নকাজ শেষ না হওয়া পর্যন্ত সরকারি বাসভবন ছাড়তে চাইছেন না বেঞ্জামিন নেতানিয়াহু। এতে নতুন প্রধানমন্ত্রী গাদি আইজেনকটের সেখানে ওঠা অনিশ্চিত হয়ে পড়েছে...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/international/news/1195774",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-105e23e3df95db74",
+      "category": "bd",
+      "date": "2026-12-30",
+      "title": "ডাকসুর কক্ষ দখল নিয়ে বাম সংগঠন ও ছাত্রশক্তির দুই দফা মারামারি",
+      "title_bn": "",
+      "summary": "ঢাকা বিশ্ববিদ্যালয় কেন্দ্রীয় ছাত্র সংসদ (ডাকসু) ভবনের নিচতলায় অবস্থিত প্রগতির পরিব্রাজক দলের (প্রপদ) কার্যালয় দখল নিয়ে বিভিন্ন বাম সংগঠন ও জাতীয় ছাত্রশক্তির নেতাকর্মীদের মধ্যে দুই দফায় হাতাহাতি ও মারামারির ঘটনা ঘটেছে...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/campus/news/1195769",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-78b5eba351d13d77",
+      "category": "bd",
+      "date": "2026-12-30",
+      "title": "জাতীয় চিড়িয়াখানার প্রবেশমূল্য বাড়লো",
+      "title_bn": "",
+      "summary": "রাজধানীর মিরপুরে অবস্থিত বাংলাদেশ জাতীয় চিড়িয়াখানায় প্রবেশের টিকিটের মূল্য ৫০ টাকা থেকে বাড়িয়ে ৭৫ টাকা করা হয়েছে। গত ১ ডিসেম্বর থেকে নতুন এ মূল্য কার্যকর হয়েছে...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/national/news/1195763",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-a4080dd089f895da",
+      "category": "bd",
+      "date": "2026-12-30",
+      "title": "ইউপি নির্বাচনে দায়িত্ব পালনে কর্মকর্তাদের নির্দেশ মন্ত্রিপরিষদ বিভাগের",
+      "title_bn": "",
+      "summary": "ইউপি নির্বাচনে দায়িত্ব পালনে কর্মকর্তাদের নির্দেশ মন্ত্রিপরিষদ বিভাগের",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/national/news/1195755",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
@@ -374,14 +582,27 @@
       "recordType": "publisher-headline"
     },
     {
-      "id": "watch-fd7484f4c0f2c7d2",
+      "id": "watch-16a3462eaf73f5a5",
       "category": "intl",
       "date": "2026-12-30",
-      "title": "Co-pilot who survived Nigeria plane crash dies in hospital",
-      "title_bn": "নাইজেরিয়ায় বিমান দুর্ঘটনায় বেঁচে যাওয়া সহ-পাইলট হাসপাতালে মারা গেছেন",
-      "summary": "All five crew members are now dead - investigators are trying to determine the cause of the crash.",
+      "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+      "title_bn": "",
+      "summary": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cmgee132pp40o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-4739e7a43ab14a0b",
+      "category": "intl",
+      "date": "2026-12-30",
+      "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+      "title_bn": "",
+      "summary": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
       "language": "en",
       "verified": false,
       "recordType": "publisher-headline"
@@ -413,6 +634,19 @@
       "recordType": "publisher-headline"
     },
     {
+      "id": "watch-fa53853df6ecddc8",
+      "category": "bd",
+      "date": "2026-12-30",
+      "title": "কীভাবে ট্রাম্পের কিউবা কৌশলের কেন্দ্রীয় চরিত্রে পরিণত হলেন কিউবান অভিবাসীদের সন্তান মার্কো রুবিও",
+      "title_bn": "",
+      "summary": "কিউবান অভিবাসীদের সন্তান মার্কো রুবিও একসময় প্রেসিডেন্ট ট্রাম্পের অন্যতম প্রধান সমালোচক ছিলেন। এখন পররাষ্ট্রমন্ত্রী হিসেবে তাকে কিউবার সঙ্গে আলোচনার দায়িত্ব দেওয়া হয়েছে।",
+      "source": "BBC News বাংলা",
+      "url": "https://www.bbc.com/bengali/articles/c6qxx05rd51eo?at_medium=RSS&at_campaign=rss",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
       "id": "watch-37a1c81a0fbc7668",
       "category": "intl",
       "date": "2026-12-30",
@@ -435,6 +669,19 @@
       "source": "BBC News বাংলা",
       "url": "https://www.bbc.com/bengali/articles/cmwyyd2gxw1no?at_medium=RSS&at_campaign=rss",
       "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-5dfe900b76adc3bd",
+      "category": "intl",
+      "date": "2026-12-29",
+      "title": "World News in Brief: More people displaced in Yemen, ‘dire’ conditions in rain-hit Gaza, WHO reports funding crisis",
+      "title_bn": "",
+      "summary": "The number of people displaced across Yemen since the beginning of August has risen to more than 450,000, an increase of over 53,000 in the past three weeks, according to the UN migration agency (IOM).&nbsp;",
+      "source": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169087",
+      "language": "en",
       "verified": false,
       "recordType": "publisher-headline"
     },
@@ -591,253 +838,6 @@
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/bangladesh/action-be-taken-against-police-personnel-guilty-misconduct-dhaka-post-journalist-dmp",
       "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-1a68a50018569c5e",
-      "category": "intl",
-      "date": "2026-12-29",
-      "title": "Deputy Speaker accuses India of sheltering those who undermined democracy",
-      "title_bn": "ডেপুটি স্পিকারের অভিযোগ, যারা গণতন্ত্রকে ক্ষুণ্ন করেছে তাদের আশ্রয় দিচ্ছে ভারত",
-      "summary": "Kayser Kamal said he hoped the government would take a firm stand to prevent such incidents from happening again.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/bangladesh/deputy-speaker-accuses-india-sheltering-those-who-undermined-democracy-1646581",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-48bf442fb8505b15",
-      "category": "intl",
-      "date": "2026-12-29",
-      "title": "Pakistan planning minister meets opposition leader Shafiqur Rahman",
-      "title_bn": "পাকিস্তানের পরিকল্পনা মন্ত্রী বিরোধী দলের নেতা শফিকুর রহমানের সঙ্গে সাক্ষাৎ করেন",
-      "summary": "The meeting focuses on expanding bilateral trade, investment, educational and technological cooperation, as well as strengthening regional ties.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/foreign-policy/pakistan-planning-minister-meets-opposition-leader-shafiqur-rahman-1646336",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-627849a194e9dd23",
-      "category": "bd",
-      "date": "2026-12-29",
-      "title": "Is the US attack on Cuba legal?",
-      "title_bn": "কিউবার ওপর মার্কিন যুক্তরাষ্ট্রের আক্রমণ কি বৈধ?",
-      "summary": "Under the US Constitution, the power to declare war belongs to Congress, which can also authorize the use of military force.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/world/us-attack-cuba-legal-1646221",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-4fb0e244ec6814d2",
-      "category": "bd",
-      "date": "2026-12-29",
-      "title": "Govt taking steps to modernise Ansar-VDP, establish new headquarters: Home Minister",
-      "title_bn": "সরকার আনসার-ভিডিপিকে আধুনিকীকরণের জন্য পদক্ষেপ নিচ্ছে, নতুন সদর দফতর স্থাপন করছে: স্বরাষ্ট্রমন্ত্রী",
-      "summary": "The government is also working to consolidate the three existing laws governing the force into a single law to improve transparency and operational efficiency.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/bangladesh/govt-taking-steps-modernise-ansar-vdp-establish-new-headquarters-home-minister-1646161",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-6f2f588bb1f7a900",
-      "category": "bd",
-      "date": "2026-12-29",
-      "title": "দুর্যোগে গর্ভকালীন জরুরি সেবা পান না প্রায় ৮০ শতাংশ নারী: গবেষণা",
-      "title_bn": "",
-      "summary": "জলবায়ু পরিবর্তনজনিত প্রভাব ও প্রাকৃতিক দুর্যোগের ঝুঁকিতে থাকা দেশের ছয়টি জেলায় পরিচালিত এক গবেষণায় এ চিত্র উঠে এসেছে।",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/bangladesh/txdg8q7ps2",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-de7e603128d97b08",
-      "category": "bd",
-      "date": "2026-12-29",
-      "title": "বাংলাদেশের তীব্র নিন্দা ও প্রতিবাদ, ভারত যা বলল",
-      "title_bn": "",
-      "summary": "মঙ্গলবার রাতে ভারতের পররাষ্ট্র মন্ত্রণালয়ের ওয়েবসাইটে প্রকাশিত এক বিবৃতিকে বিষয়টি নিয়ে ভারত সরকারের বক্তব্য তুলে ধরা হয়েছে।",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/bangladesh/lt9ymgb054",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-7b0aea0792220090",
-      "category": "bd",
-      "date": "2026-12-29",
-      "title": "বীর প্রতীক ক্যাপ্টেন (অব.) সিতারা বেগম আর নেই",
-      "title_bn": "",
-      "summary": "১৯৭১ সালে মুক্তিযুদ্ধের সময় ‘বাংলাদেশ হাসপাতালে’ অসাধ্য সাধনের মতো সব কাজ করতেন চিকিৎসক ও সেনা কর্মকর্তা সিতারা বেগম। আহত মুক্তিযোদ্ধাদের মনোবল চাঙা রাখতে তিনি ও তাঁর সহযোগীরা অসামান্য অবদান রাখেন।",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/bangladesh/district/8zafix9xzd",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-8dd2aef51259b1ca",
-      "category": "bd",
-      "date": "2026-12-29",
-      "title": "যশোরের এসপি রফিকুল ইসলামকে দায়িত্ব থেকে সরানো হলো",
-      "title_bn": "",
-      "summary": "যশোর জেলা পুলিশের পরবর্তী জ্যেষ্ঠ কর্মকর্তার কাছে দায়িত্বভার অর্পন করে তাঁকে পুলিশ সদর দপ্তরে রিপোর্ট করার নির্দেশ দেওয়া হয়েছে।",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/bangladesh/n3hjtxy2jz",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-16b3c8160dbcb29b",
-      "category": "bd",
-      "date": "2026-12-29",
-      "title": "বেনাপোলে যাত্রী পারাপার বন্ধ থাকায় লম্বা লাইন, আমদানি–রপ্তানি বাণিজ্য শুরু",
-      "title_bn": "",
-      "summary": "",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/video/bangladesh/t0s3c5ewyt",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-c4ad3344cad2ca7a",
-      "category": "intl",
-      "date": "2026-12-29",
-      "title": "এআই যখন আত্মবিশ্বাসের সঙ্গে ভুল বলে...",
-      "title_bn": "",
-      "summary": "গবেষণাপ্রতিষ্ঠান গার্টনারের হিসাব বলছে, অপরীক্ষিত তথ্যে চলা এআইয়ের প্রায় ৫২ শতাংশ উত্তরেই কোনো না কোনো বানানো অংশ থাকতে পারে।",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/technology/artificial-intelligence/ixtxleuus9",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-f11cdc8b6b2cc764",
-      "category": "bd",
-      "date": "2026-12-29",
-      "title": "প্রত্যর্পণ চুক্তির ব্যবস্থা ছাড়া সন্ত্রাসী শেখ হাসিনাকে ফিরিয়ে নেব না: হুমায়ুন কবির",
-      "title_bn": "",
-      "summary": "",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/video/bangladesh/5rm62n2w7x",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-2cdbfc0a8bfdcc39",
-      "category": "bd",
-      "date": "2026-12-29",
-      "title": "সাবেক প্রতিমন্ত্রী সেলিমা রহমানের জানাজায় অংশ নিলেন রাষ্ট্রপতি ও প্রধানমন্ত্রী",
-      "title_bn": "",
-      "summary": "",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/video/bangladesh/csw5mg3kb5",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-55ba32322922f110",
-      "category": "bd",
-      "date": "2026-12-29",
-      "title": "খালেদা জিয়া গণতান্ত্রিক সংগ্রামের অবিস্মরণীয় ইতিহাস: রাষ্ট্রপতি",
-      "title_bn": "",
-      "summary": "খালেদা জিয়া গণতান্ত্রিক সংগ্রামের অবিস্মরণীয় ইতিহাস: রাষ্ট্রপতি",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/national/news/1195388",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-79f1c58e75d9a867",
-      "category": "bd",
-      "date": "2026-12-29",
-      "title": "স্মৃতিতে খালেদা জিয়া: প্রথম মৃত্যুবার্ষিকীতে তারেক রহমানের যত কর্মসূচি",
-      "title_bn": "",
-      "summary": "স্মৃতিতে খালেদা জিয়া: প্রথম মৃত্যুবার্ষিকীতে তারেক রহমানের যত কর্মসূচি",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/national/news/1195385",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-032e5623c83e0cdd",
-      "category": "bd",
-      "date": "2026-12-29",
-      "title": "শেখ হাসিনার প্রত্যর্পণের বদলে স্বেচ্ছায় ফেরার পথেই জোর ভারতের",
-      "title_bn": "",
-      "summary": "গণ-অভ্যুত্থানে ক্ষমতাচ্যুত সাবেক প্রধানমন্ত্রী শেখ হাসিনাকে প্রত্যর্পণের পরিবর্তে স্বেচ্ছায় বাংলাদেশে ফেরার পথ অনুসরণের ওপর জোর দিয়েছে ভারত। প্রতিবেশী দেশটি বলছে, প্রত্যর্পণের জন্য বিচারিক পর্যায়সহ বিভিন্ন স্তরে পর্যালোচনার প্রয়োজন হয়...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/national/news/1195391",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-313a5b8bce97a9c3",
-      "category": "bd",
-      "date": "2026-12-29",
-      "title": "খুলনা প্রেসক্লাবের সভাপতি মিল্টন, সম্পাদক তরিক",
-      "title_bn": "",
-      "summary": "খুলনা প্রেসক্লাবের নির্বাচনে সভাপতি পদে মো. মিজানুর রহমান মিল্টন এবং সাধারণ সম্পাদক পদে মো. তরিকুল ইসলাম নির্বাচিত হয়েছেন...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/country/news/1195386",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-9b68a39a08b9d62e",
-      "category": "bd",
-      "date": "2026-12-29",
-      "title": "ভারতের বাংলাদেশ সফর: আশাবাদী সরকার, নিশ্চয়তা দিতে পারছে না বিসিবি",
-      "title_bn": "",
-      "summary": "২০২৪ সাল থেকেই বাংলাদেশ ও ভারতের মধ্যে রাজনৈতিক টানাপোড়েন চলছে। ওই বছরই ভারতীয় দলের বাংলাদেশ সফরের কথা থাকলেও তা এক বছর পিছিয়ে দেওয়া হয়। ২০২৫ সালেও সফরটি হয়নি। এরপর থেকেই ভারতীয় ...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/sports/cricket/1195378",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-d6eb15b2fa4f8a79",
-      "category": "bd",
-      "date": "2026-12-29",
-      "title": "দুই দিনে প্রায় ৩২ কোটি ডলার বিক্রি করলো বাংলাদেশ ব্যাংক",
-      "title_bn": "",
-      "summary": "দুই দিনে প্রায় ৩২ কোটি ডলার বিক্রি করলো বাংলাদেশ ব্যাংক",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/economy/news/1195367",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-5f733d643c1e5067",
-      "category": "bd",
-      "date": "2026-12-29",
-      "title": "শেখ হাসিনার ফেরা নিয়ে উত্তেজনা, সীমান্ত বন্ধে ক্ষতি ২ কোটি রুপি",
-      "title_bn": "",
-      "summary": "শেখ হাসিনার ফেরা নিয়ে উত্তেজনার জেরে দুই দিন বন্ধ থাকার পর পেট্রাপোল ও ঘোজাডাঙ্গা সীমান্তে আমদানি-রপ্তানি শুরু হয়েছে। এতে ১-২ কোটি রুপি ক্ষতি হয়েছে।",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/international/news/1195294",
-      "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
     }
