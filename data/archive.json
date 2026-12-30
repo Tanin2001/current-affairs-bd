@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T23:05:22Z",
+  "updatedAt": "2026-12-30T04:56:34Z",
   "language": "bn",
   "description": "২০২৪ থেকে ১৪ ডিসেম্বর ২০২৬ পর্যন্ত বাছাই করা, উৎস-সংযুক্ত গুরুত্বপূর্ণ পরিবর্তন। এটি প্রাথমিক সংস্করণ; আরও যাচাই করা ঘটনা ধাপে ধাপে যোগ হবে।",
   "categories": [
@@ -10,6 +10,86 @@
       "subtitle": "রাজনীতি, সরকার, প্রশাসন, কূটনীতি, অর্থনীতি, আইন ও জাতীয় পরিবর্তন",
       "icon": "🇧🇩",
       "events": [
+        {
+          "date": "2026-12-30",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "প্রথম মৃত্যুবার্ষিকীতে মায়ের কবরে প্রধানমন্ত্রীর শ্রদ্ধা",
+          "source": "Prothom Alo",
+          "url": "https://www.prothomalo.com/bangladesh/w5bdp08wiw",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-30",
+          "category": "অর্থনীতি ও পরিসংখ্যান",
+          "text": "রিজার্ভের ডলার দিয়ে দাম নিয়ন্ত্রণের চেষ্টা বাংলাদেশ ব্যাংকের",
+          "source": "Prothom Alo",
+          "url": "https://www.prothomalo.com/business/680cghou3s",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-30",
+          "category": "আন্তর্জাতিক",
+          "text": "PM pays homage at Khaleda Zia&#039;s grave on first death anniversary",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/pm-pays-homage-khaleda-zias-grave-first-death-anniversary-1646771",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-30",
+          "category": "আন্তর্জাতিক",
+          "text": "PM to attend daylong programmes marking Khaleda Zia&#039;s first death anniversary",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/pm-attend-daylong-programmes-marking-khaleda-zias-first-death-anniversary-1646741",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-30",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "১ কোটি ৩ লাখ শিক্ষার্থীর উপবৃত্তি কার্যক্রম উদ্বোধন প্রধানমন্ত্রীর",
+          "source": "Jago News 24",
+          "url": "https://www.jagonews24.com/politics/news/1195440",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-30",
+          "category": "বাংলাদেশ",
+          "text": "খালেদা জিয়ার প্রথম মৃত্যুবার্ষিকীতে বগুড়ায় কোরআন খতম-মেডিকেল ক্যাম্প",
+          "source": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1195434",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-30",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "উপবৃত্তি কার্যক্রমের উদ্বোধনী অনুষ্ঠানে প্রধানমন্ত্রী",
+          "source": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1195429",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-30",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "খালেদা জিয়ার সমাধিতে প্রধানমন্ত্রীর শ্রদ্ধা",
+          "source": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1195424",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
         {
           "date": "2026-12-29",
           "category": "প্রতিরক্ষা ও নিরাপত্তা",
@@ -79,6 +159,16 @@
           "verified": false,
           "recordType": "publisher-headline",
           "language": "bn"
+        },
+        {
+          "date": "2026-12-29",
+          "category": "আন্তর্জাতিক",
+          "text": "North Korea stole record $7 billion in cryptocurrency in 2026: Seoul",
+          "source": "The Daily Star",
+          "url": "https://www.thedailystar.net/news/world/news/north-korea-stole-record-7-billion-cryptocurrency-2026-seoul-4373301",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
         },
         {
           "date": "2026-12-28",
@@ -1680,6 +1770,16 @@
       "icon": "🌍",
       "events": [
         {
+          "date": "2026-12-30",
+          "category": "কূটনীতি ও আন্তর্জাতিক সম্পর্ক",
+          "text": "কিউবায় মার্কিন হামলা: জাতিসংঘে বিচ্ছিন্ন যুক্তরাষ্ট্র, সমর্থন দেয়নি মিত্র যুক্তরাজ্য ও ফ্রান্সও",
+          "source": "Prothom Alo",
+          "url": "https://www.prothomalo.com/world/usa/0ogjjkce0c",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
           "date": "2026-12-29",
           "category": "বাংলাদেশ",
           "text": "মোংলা ইপিজেডে ২৫০ কোটি টাকা বিনিয়োগ করবে চীনা প্রতিষ্ঠান, কী বানাবে",
@@ -2605,10 +2705,10 @@
     }
   ],
   "lastAutomaticCheck": {
-    "checkedAt": "2026-12-29T23:05:22Z",
+    "checkedAt": "2026-12-30T04:56:34Z",
     "feedsOk": 8,
     "feedsTotal": 10,
-    "newHeadlines": 6,
+    "newHeadlines": 10,
     "feeds": [
       {
         "source": "Dhaka Post",
@@ -2618,7 +2718,7 @@
       {
         "source": "Prothom Alo",
         "status": "ok",
-        "newItems": 0
+        "newItems": 3
       },
       {
         "source": "bdnews24",
@@ -2628,12 +2728,12 @@
       {
         "source": "The Business Standard",
         "status": "ok",
-        "newItems": 1
+        "newItems": 2
       },
       {
         "source": "The Daily Star",
         "status": "ok",
-        "newItems": 0
+        "newItems": 1
       },
       {
         "source": "Dhaka Tribune",
@@ -2643,7 +2743,7 @@
       {
         "source": "Jago News 24",
         "status": "ok",
-        "newItems": 3
+        "newItems": 4
       },
       {
         "source": "BBC News বাংলা",
@@ -2653,12 +2753,12 @@
       {
         "source": "BBC World",
         "status": "ok",
-        "newItems": 1
+        "newItems": 0
       },
       {
         "source": "UN News",
         "status": "ok",
-        "newItems": 1
+        "newItems": 0
       }
     ]
   },
