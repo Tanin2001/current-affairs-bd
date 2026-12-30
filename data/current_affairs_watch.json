@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-30T03:16:19+06:00",
+  "checkedAt": "2026-12-30T08:45:28+06:00",
   "status": "warning",
   "feedSuccess": 8,
   "feedTotal": 10,
-  "newItems": 17,
-  "translatedTitles": 6,
+  "newItems": 18,
+  "translatedTitles": 12,
   "feeds": [
     {
       "source": "Dhaka Post",
@@ -16,7 +16,7 @@
     {
       "source": "Prothom Alo",
       "status": "ok",
-      "items": 3
+      "items": 2
     },
     {
       "source": "bdnews24",
@@ -26,12 +26,12 @@
     {
       "source": "The Business Standard",
       "status": "ok",
-      "items": 3
+      "items": 6
     },
     {
       "source": "The Daily Star",
       "status": "ok",
-      "items": 0
+      "items": 4
     },
     {
       "source": "Dhaka Tribune",
@@ -42,12 +42,12 @@
     {
       "source": "Jago News 24",
       "status": "ok",
-      "items": 6
+      "items": 5
     },
     {
       "source": "BBC News বাংলা",
       "status": "ok",
-      "items": 6
+      "items": 5
     },
     {
       "source": "BBC World",
@@ -57,10 +57,192 @@
     {
       "source": "UN News",
       "status": "ok",
-      "items": 0
+      "items": 2
     }
   ],
   "items": [
+    {
+      "id": "watch-079a6e59e337e1f9",
+      "category": "intl",
+      "date": "2026-12-30",
+      "title": "Inside the Trump circle’s scramble for the spoils of Venezuela",
+      "title_bn": "ভেনেজুয়েলার লুণ্ঠনের জন্য ট্রাম্পের বৃত্তের ভিতরে",
+      "summary": "For millions of Venezuelans, US President Donald Trump’s intervention delivered what years of protests, negotiations and failed uprisings never could: the removal of Maduro, whose 2024 re-election was widely condemned as fraudulent.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/worldbiz/usa/inside-trump-circles-scramble-spoils-venezuela-1646681",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-6967b7c0a540f9ac",
+      "category": "bd",
+      "date": "2026-12-30",
+      "title": "EU calls for proportionate action by law enforcement in dealing with protests",
+      "title_bn": "ইইউ বিক্ষোভ মোকাবেলায় আইন প্রয়োগকারী সংস্থার দ্বারা আনুপাতিক পদক্ষেপের আহ্বান জানিয়েছে",
+      "summary": "Ambassador Miller said they condemn the recent acts of terror and politically motivated violence, including those targeting politicians, law enforcement personnel, journalists and the private sector.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/bangladesh/eu-calls-proportionate-action-law-enforcement-dealing-protests-1646676",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-86fb6e346ba7ab62",
+      "category": "bd",
+      "date": "2026-12-30",
+      "title": "Bangladesh remembers Khaleda Zia’s enduring democratic legacy",
+      "title_bn": "বাংলাদেশ খালেদা জিয়ার দীর্ঘস্থায়ী গণতান্ত্রিক উত্তরাধিকারকে স্মরণ করে",
+      "summary": "The anniversary unfolds amid solemn gatherings attended by political leaders, members of the government, family, diplomats, and ordinary citizens, a collective tribute to the enduring stature of the country’s first female prime minister.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/bangladesh/bangladesh-remembers-khaleda-zias-enduring-democratic-legacy-1646671",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-f26ed5aaed4968f4",
+      "category": "bd",
+      "date": "2026-12-30",
+      "title": "খালেদা জিয়ার প্রথম মৃত্যুবার্ষিকী আজ",
+      "title_bn": "",
+      "summary": "খালেদা জিয়ার মৃত্যুবার্ষিকী উপলক্ষে সারা দেশে বিএনপির কার্যালয়ে দলীয় পতাকা অর্ধনমিত রাখা হবে। উত্তোলন করা হবে কালো পতাকা।",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/politics/h7pi0r69hk",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-683289dec378f0ff",
+      "category": "bd",
+      "date": "2026-12-30",
+      "title": "প্রত্যর্পণ ছাড়া হাসিনাকে ফেরত নেবে না ঢাকা",
+      "title_bn": "",
+      "summary": "ভারতের হাইকমিশনার দীনেশ ত্রিবেদীকে তলব পররাষ্ট্র মন্ত্রণালয়ের। শেখ হাসিনাকে সীমান্তে যাওয়ার সুযোগ দেওয়ায় তীব্র নিন্দা ও উদ্বেগ।",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/bangladesh/0sp5ef2akr",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-baaaed83f5764870",
+      "category": "intl",
+      "date": "2026-12-30",
+      "title": "কিউবায় হামলা: যুক্তরাষ্ট্রের বিপক্ষে ফ্রান্স ও যুক্তরাজ্য",
+      "title_bn": "",
+      "summary": "কিউবায় যুক্তরাষ্ট্রের সামরিক হামলার ঘটনায় জাতিসংঘের নিরাপত্তা পরিষদের জরুরি বৈঠকে ওয়াশিংটনের অবস্থানকে সমর্থন করেনি ফ্রান্স ও যুক্তরাজ্য",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/international/news/1195403",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-ae5b12cfe7d036c1",
+      "category": "bd",
+      "date": "2026-12-30",
+      "title": "শিক্ষায় খালেদা জিয়ার যেসব যুগান্তকারী সিদ্ধান্ত আজও পথ দেখায়",
+      "title_bn": "",
+      "summary": "তিন দশকেরও বেশি সময় আগে বাংলাদেশের শিক্ষাব্যবস্থায় পরিবর্তনের যে সূচনা করেছিলেন সাবেক প্রধানমন্ত্রী বেগম খালেদা জিয়া, তার প্রভাব আজও দৃশ্যমান। প্রাথমিক বিদ্যালয়ে শিশুর উপস্থিতি থেকে উচ্চশিক্ষায়...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/education/news/1195400",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-24a466c67084241f",
+      "category": "bd",
+      "date": "2026-12-30",
+      "title": "খালেদা জিয়ার প্রথম মৃত্যুবার্ষিকী আজ",
+      "title_bn": "",
+      "summary": "খালেদা জিয়ার প্রথম মৃত্যুবার্ষিকী আজ",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/national/news/1195398",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-2af467eb67dd63db",
+      "category": "intl",
+      "date": "2026-12-29",
+      "title": "Security Council LIVE: US attack on Cuba",
+      "title_bn": "নিরাপত্তা পরিষদ লাইভ: কিউবায় মার্কিন হামলা",
+      "summary": "The “force of law must prevail over the law of force.” That’s what the UN Secretary-General António Guterres told the Security Council on Tuesday as it held an emergency debate on the missile attack by the United States on Cuba.",
+      "source": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169085",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-e643e46680192e54",
+      "category": "intl",
+      "date": "2026-12-29",
+      "title": "Haitians want ‘future with hope’: UN deputy chief",
+      "title_bn": "হাইতিয়ানরা 'আশা নিয়ে ভবিষ্যত' চায়: জাতিসংঘের উপপ্রধান",
+      "summary": "The United Nations Deputy Secretary-General has reaffirmed UN solidarity with Haiti and called for stability following a visit to the Caribbean country which continues to face a compounding security, political and humanitarian crisis.&nbsp;",
+      "source": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169084",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-ee49197ca86c9d5d",
+      "category": "intl",
+      "date": "2026-12-29",
+      "title": "World powers urge US not to strike Cuba again",
+      "title_bn": "কিউবায় আর হামলা না করার জন্য যুক্তরাষ্ট্রের প্রতি আহ্বান জানিয়েছে বিশ্বশক্তিগুলো",
+      "summary": "At an emergency UN Security Council meeting in New York, China and Russia led condemnation of the strike, but Trump's envoy to the body said the president had acted to protect the United States.",
+      "source": "The Daily Star",
+      "url": "https://www.thedailystar.net/news/world/news/world-powers-urge-us-not-strike-cuba-again-4373306",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-196727c854d263f6",
+      "category": "bd",
+      "date": "2026-12-29",
+      "title": "North Korea stole record $7 billion in cryptocurrency in 2026: Seoul",
+      "title_bn": "উত্তর কোরিয়া 2026 সালে রেকর্ড $7 বিলিয়ন ক্রিপ্টোকারেন্সি চুরি করেছে: সিউল",
+      "summary": "The amount, equivalent to 9.3 trillion won, marks North Korea's \"highest-ever cryptocurrency haul,\" it said in a statement released on Tuesday.",
+      "source": "The Daily Star",
+      "url": "https://www.thedailystar.net/news/world/news/north-korea-stole-record-7-billion-cryptocurrency-2026-seoul-4373301",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-fd78a1494423d536",
+      "category": "bd",
+      "date": "2026-12-29",
+      "title": "Effectiveness of the Judiciary in Combating Corruption",
+      "title_bn": "দুর্নীতি দমনে বিচার বিভাগের কার্যকারিতা",
+      "summary": "Bangladesh has developed a fairly comprehensive legal and institutional framework to combat corruption, broadly reflecting its obligations under international anti-corruption instruments, including the United Nations Convention against Corruption (UNCAC).",
+      "source": "The Daily Star",
+      "url": "https://www.thedailystar.net/ds/law-our-rights/news/effectiveness-the-judiciary-combating-corruption-4373246",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-356f006eb0bb25e4",
+      "category": "bd",
+      "date": "2026-12-29",
+      "title": "Extradite Hasina, stop repeat of border drama",
+      "title_bn": "হাসিনাকে হস্তান্তর করুন, সীমান্ত নাটকের পুনরাবৃত্তি বন্ধ করুন",
+      "summary": "Bangladesh has expressed grave concern to India over the carefully staged incident involving ousted prime minister Sheikh Hasina on the Indian side of the Benapole-Petrapole border.",
+      "source": "The Daily Star",
+      "url": "https://www.thedailystar.net/news/bangladesh/diplomacy/news/extradite-hasina-stop-repeat-border-drama-4373191",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
     {
       "id": "watch-6701ba25356455c8",
       "category": "bd",
@@ -296,6 +478,32 @@
       "recordType": "publisher-headline"
     },
     {
+      "id": "watch-55ba32322922f110",
+      "category": "bd",
+      "date": "2026-12-29",
+      "title": "খালেদা জিয়া গণতান্ত্রিক সংগ্রামের অবিস্মরণীয় ইতিহাস: রাষ্ট্রপতি",
+      "title_bn": "",
+      "summary": "খালেদা জিয়া গণতান্ত্রিক সংগ্রামের অবিস্মরণীয় ইতিহাস: রাষ্ট্রপতি",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/national/news/1195388",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-79f1c58e75d9a867",
+      "category": "bd",
+      "date": "2026-12-29",
+      "title": "স্মৃতিতে খালেদা জিয়া: প্রথম মৃত্যুবার্ষিকীতে তারেক রহমানের যত কর্মসূচি",
+      "title_bn": "",
+      "summary": "স্মৃতিতে খালেদা জিয়া: প্রথম মৃত্যুবার্ষিকীতে তারেক রহমানের যত কর্মসূচি",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/national/news/1195385",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
       "id": "watch-032e5623c83e0cdd",
       "category": "bd",
       "date": "2026-12-29",
@@ -309,19 +517,6 @@
       "recordType": "publisher-headline"
     },
     {
-      "id": "watch-55ba32322922f110",
-      "category": "bd",
-      "date": "2026-12-29",
-      "title": "খালেদা জিয়া গণতান্ত্রিক সংগ্রামের অবিস্মরণীয় ইতিহাস: রাষ্ট্রপতি",
-      "title_bn": "",
-      "summary": "বাংলাদেশের রাজনৈতিক অঙ্গনে বেগম খালেদা জিয়াকে প্রবাদপ্রতিম মহীয়সী জাতীয় নেত্রী হিসেবে অভিহিত করেছেন রাষ্ট্রপতি মির্জা ফখরুল ইসলাম আলমগীর...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/national/news/1195388",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
       "id": "watch-313a5b8bce97a9c3",
       "category": "bd",
       "date": "2026-12-29",
@@ -330,19 +525,6 @@
       "summary": "খুলনা প্রেসক্লাবের নির্বাচনে সভাপতি পদে মো. মিজানুর রহমান মিল্টন এবং সাধারণ সম্পাদক পদে মো. তরিকুল ইসলাম নির্বাচিত হয়েছেন...",
       "source": "Jago News 24",
       "url": "https://www.jagonews24.com/country/news/1195386",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-79f1c58e75d9a867",
-      "category": "bd",
-      "date": "2026-12-29",
-      "title": "স্মৃতিতে খালেদা জিয়া: প্রথম মৃত্যুবার্ষিকীতে তারেক রহমানের যত কর্মসূচি",
-      "title_bn": "",
-      "summary": "দেশের রাজনীতির ইতিহাসে একটি দীর্ঘ অধ্যায়ের নাম বেগম খালেদা জিয়া। গৃহবধূ থেকে রাজনীতির ময়দানে এসে দেশের তিনবারের প্রধানমন্ত্রী, বিএনপির দীর্ঘদিনের চেয়ারপারসন এবং গণতন্ত্র প্রতিষ্ঠার আন্দোলনের অন্যতম প্রধান নেতৃত্বে পরিণত হয়েছিলেন তিনি...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/national/news/1195385",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
@@ -656,188 +838,6 @@
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/features/panorama/india-directly-challenging-government-came-power-through-election-1645611",
       "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-54e3656e4ff93303",
-      "category": "bd",
-      "date": "2026-12-28",
-      "title": "Bangladesh, Nepal to strengthen bilateral cooperation in health sector",
-      "title_bn": "স্বাস্থ্য খাতে দ্বিপাক্ষিক সহযোগিতা জোরদার করতে বাংলাদেশ ও নেপাল",
-      "summary": "During the meeting, the two ministers exchanged views on expanding mutual cooperation in different areas of the health sector to further strengthen bilateral relations between the neighbouring countries.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/bangladesh/health/bangladesh-nepal-strengthen-bilateral-cooperation-health-sector-1645576",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-1972e833b408ab15",
-      "category": "intl",
-      "date": "2026-12-28",
-      "title": "Trump will not sign China AI chip bill but will let it become law",
-      "title_bn": "ট্রাম্প চায়না এআই চিপ বিলে স্বাক্ষর করবেন না তবে এটি আইনে পরিণত হতে দেবেন",
-      "summary": "In a post on his Truth Social network, Trump called the export-control legislation an unnecessary measure that would damage ties with China and reduce Chinese dependence on US technology.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/worldbiz/usa/trump-will-not-sign-china-ai-chip-bill-will-let-it-become-law-1645111",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-fd2116f6b345d20c",
-      "category": "bd",
-      "date": "2026-12-28",
-      "title": "Claims of directive asking police to move to safe places false: Police Association",
-      "title_bn": "পুলিশকে নিরাপদ স্থানে সরে যেতে নির্দেশনার দাবি মিথ্যা : পুলিশ সমিতি",
-      "summary": "The association said misleading posts using its president&#039;s photograph and designation had been circulating.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/bangladesh/claims-directive-asking-police-move-safe-places-false-police-association-1645106",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-b9e791ef8b19c067",
-      "category": "intl",
-      "date": "2026-12-28",
-      "title": "US asked Iran for direct talks, says senior Iranian official",
-      "title_bn": "যুক্তরাষ্ট্র ইরানকে সরাসরি আলোচনার জন্য বলেছে, ইরানের সিনিয়র কর্মকর্তা বলেছেন",
-      "summary": "The reported offer comes as President Donald Trump&#039;s administration and Tehran remain divided over Iran&#039;s nuclear programme and security guarantees",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/worldbiz/middle-east/us-asked-iran-direct-talks-says-senior-iranian-official-1645001",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-c775cf9d4079d315",
-      "category": "bd",
-      "date": "2026-12-28",
-      "title": "Dollar prices rise in formal, informal markets amid strong demand",
-      "title_bn": "শক্তিশালী চাহিদার মধ্যে আনুষ্ঠানিক, অনানুষ্ঠানিক বাজারে ডলারের দাম বেড়েছে",
-      "summary": "Remittance rate hits Tk126.30 through banks, Tk132 in open market",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/economy/dollar-prices-rise-formal-informal-markets-amid-strong-demand-1644886",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-63bbdc0fea16adc6",
-      "category": "bd",
-      "date": "2026-12-28",
-      "title": "বাংলাদেশের পাটপণ্য রপ্তানিকারকদের ওপর ভারতের নতুন শুল্ক, বহাল থাকছে আগেরটিও",
-      "title_bn": "",
-      "summary": "",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/business/industry/3lia117z17",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-8d1a2cff35baacc3",
-      "category": "bd",
-      "date": "2026-12-28",
-      "title": "কারিগরি শিক্ষাপ্রতিষ্ঠানে ২০২৭ সালের ছুটির তালিকা প্রকাশ, বন্ধ ৫৪ দিন",
-      "title_bn": "",
-      "summary": "কারিগরি শিক্ষাবর্ষ ২০২৭-এর ছুটির তালিকা প্রকাশিত; ১২ নির্দেশনা মানতে হবে, জাতীয় দিবসে শ্রেণি কার্যক্রম বন্ধ থাকবে।",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/education/qyik0utwn1",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-15be5545949a943a",
-      "category": "bd",
-      "date": "2026-12-28",
-      "title": "চেয়ার পাবেন চেয়ারম্যান, চাবির গোছা পাবেন কি",
-      "title_bn": "",
-      "summary": "সংবিধানের ৫৯ অনুচ্ছেদ স্থানীয় শাসনের ভার দিয়েছে নির্বাচিত ব্যক্তিদের নিয়ে গঠিত প্রতিষ্ঠানের ওপর।",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/opinion/column/kt85o2gtsh",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-8d8d6520bbd08af0",
-      "category": "bd",
-      "date": "2026-12-28",
-      "title": "রাজধানীসহ বিভিন্ন স্থানে তাপমাত্রা বাড়ল, শৈত্যপ্রবাহ এ মাসে আর কি হবে",
-      "title_bn": "",
-      "summary": "আবহাওয়াবিদ এ কে এম নাজমুল ইসলাম আজ প্রথম আলোকে বলেন, গতকালের চেয়ে দেশের প্রায় সব স্টেশনে এক ডিগ্রি সেলসিয়াস বা এর বেশি সর্বনিম্ন তাপমাত্রা বেড়েছে।",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/bangladesh/environment/pkevg0td8a",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-223eb679f2affb26",
-      "category": "bd",
-      "date": "2026-12-28",
-      "title": "আওয়ামী লীগ আমলে এক রাতেই ১২০০ হজ লাইসেন্স, তথ্য চায় সংসদীয় কমিটি",
-      "title_bn": "",
-      "summary": "আওয়ামী লীগ আমলে এক রাতেই ১২০০ হজ লাইসেন্স, তথ্য চায় সংসদীয় কমিটি",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/national/news/1194997",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-8c7e411a2e34ef5c",
-      "category": "bd",
-      "date": "2026-12-28",
-      "title": "মসজিদভিত্তিক গণশিক্ষার মাস্টার ট্রেইনারদের দশম গ্রেড দেওয়ার সুপারিশ",
-      "title_bn": "",
-      "summary": "ইসলামিক ফাউন্ডেশনের মসজিদভিত্তিক নৈতিক ও গণশিক্ষা কেন্দ্রের মাস্টার ট্রেইনারদের বেতন গ্রেড ১৩তম থেকে ১০ম গ্রেডে উন্নীত করার সুপারিশ করেছে ধর্ম বিষয়ক মন্ত্রণালয় সম্পর্কিত সংসদীয় স্থায়ী কমিটি...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/education/news/1195000",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-a120f627af733454",
-      "category": "bd",
-      "date": "2026-12-28",
-      "title": "সন্ত্রাসী কর্মকাণ্ড করতে গোপালগঞ্জ গিয়েছিলেন মাশরাফি: ডিবি",
-      "title_bn": "",
-      "summary": "রাজধানীর মিরপুর-১২ এলাকার একটি বাসা থেকে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সাবেক সংসদ সদস্য (এমপি) ও বাংলাদেশের সাবেক ক্রিকেটার মাশরাফি বিন মর্তুজা সন্ত্রাসী কর্মকাণ্ড করার জন্য গোপালগঞ্জ গিয়েছিলেন...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/national/news/1194998",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-5e20864b38554ce4",
-      "category": "bd",
-      "date": "2026-12-28",
-      "title": "মাশরাফি ও তার বাবার ১০ দিনের রিমান্ড চাইবে ডিবি",
-      "title_bn": "",
-      "summary": "আওয়ামী লীগের সাবেক সংসদ সদস্য (এমপি) ও সাবেক ক্রিকেটার মাশরাফি বিন মর্তুজাকে আদালতে হাজির করা হচ্ছে সন্ত্রাসবিরোধী ও বিস্ফোরক আইনের একটি মামলায়...",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/law-courts/news/1194996",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-27842bc30a374999",
-      "category": "bd",
-      "date": "2026-12-28",
-      "title": "পেট্রাপোলে ইমিগ্রেশন সেন্টারের দিকে নেওয়া হচ্ছে শেখ হাসিনাকে",
-      "title_bn": "",
-      "summary": "দুই বছর পর পেট্রাপোল সীমান্তে প্রকাশ্যে এসেছেন বাংলাদেশের সাবেক প্রধানমন্ত্রী শেখ হাসিনা। বাংলাদেশে ফেরার লক্ষ্যে তাকে ইমিগ্রেশন সেন্টারে নেওয়া হচ্ছে।",
-      "source": "Jago News 24",
-      "url": "https://www.jagonews24.com/international/news/1194734",
-      "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
     }
