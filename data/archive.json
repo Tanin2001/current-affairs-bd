@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T04:56:34Z",
+  "updatedAt": "2026-12-30T13:40:12Z",
   "language": "bn",
   "description": "২০২৪ থেকে ১৪ ডিসেম্বর ২০২৬ পর্যন্ত বাছাই করা, উৎস-সংযুক্ত গুরুত্বপূর্ণ পরিবর্তন। এটি প্রাথমিক সংস্করণ; আরও যাচাই করা ঘটনা ধাপে ধাপে যোগ হবে।",
   "categories": [
@@ -89,6 +89,26 @@
           "verified": false,
           "recordType": "publisher-headline",
           "language": "bn"
+        },
+        {
+          "date": "2026-12-30",
+          "category": "আন্তর্জাতিক",
+          "text": "Khaleda Zia never compromised on country&#039;s independence, sovereignty: Rizvi",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/khaleda-zia-never-compromised-countrys-independence-sovereignty-rizvi-1647246",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-30",
+          "category": "আন্তর্জাতিক",
+          "text": "Berti Vogts at 80: The Terrier who never gave up",
+          "source": "The Daily Star",
+          "url": "https://www.thedailystar.net/sports/football/news/berti-vogts-80-the-terrier-who-never-gave-4373746",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
         },
         {
           "date": "2026-12-29",
@@ -1780,6 +1800,26 @@
           "language": "bn"
         },
         {
+          "date": "2026-12-30",
+          "category": "কূটনীতি ও আন্তর্জাতিক সম্পর্ক",
+          "text": "জাতিসংঘের বৈঠকে চীন-রাশিয়ার তোপের মুখে যুক্তরাষ্ট্র",
+          "source": "BBC News বাংলা",
+          "url": "https://www.bbc.com/bengali/articles/cmy55ndr372wo?at_medium=RSS&at_campaign=rss",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-30",
+          "category": "আন্তর্জাতিক",
+          "text": "Co-pilot who survived Nigeria plane crash dies in hospital",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmgee132pp40o?at_medium=RSS&at_campaign=rss",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
           "date": "2026-12-29",
           "category": "বাংলাদেশ",
           "text": "মোংলা ইপিজেডে ২৫০ কোটি টাকা বিনিয়োগ করবে চীনা প্রতিষ্ঠান, কী বানাবে",
@@ -2705,10 +2745,10 @@
     }
   ],
   "lastAutomaticCheck": {
-    "checkedAt": "2026-12-30T04:56:34Z",
+    "checkedAt": "2026-12-30T13:40:12Z",
     "feedsOk": 8,
     "feedsTotal": 10,
-    "newHeadlines": 10,
+    "newHeadlines": 4,
     "feeds": [
       {
         "source": "Dhaka Post",
@@ -2718,7 +2758,7 @@
       {
         "source": "Prothom Alo",
         "status": "ok",
-        "newItems": 3
+        "newItems": 0
       },
       {
         "source": "bdnews24",
@@ -2728,7 +2768,7 @@
       {
         "source": "The Business Standard",
         "status": "ok",
-        "newItems": 2
+        "newItems": 1
       },
       {
         "source": "The Daily Star",
@@ -2743,17 +2783,17 @@
       {
         "source": "Jago News 24",
         "status": "ok",
-        "newItems": 4
+        "newItems": 0
       },
       {
         "source": "BBC News বাংলা",
         "status": "ok",
-        "newItems": 0
+        "newItems": 1
       },
       {
         "source": "BBC World",
         "status": "ok",
-        "newItems": 0
+        "newItems": 1
       },
       {
         "source": "UN News",
