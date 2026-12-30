@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-30T02:45:47Z",
+  "checkedAt": "2026-12-30T11:58:10Z",
   "purpose": "availability-only; not proof of a current vacancy",
   "sources": [
     {
@@ -44,7 +44,7 @@
       "httpStatus": 200,
       "finalUrl": "https://bpsc.gov.bd",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 95048,
+      "bytesRead": 95044,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -95,18 +95,8 @@
       "name": "BJSC",
       "url": "https://bjsc.gov.bd",
       "category": "official-judicial",
-      "status": "ok",
-      "httpStatus": 200,
-      "finalUrl": "https://bjsc.gov.bd",
-      "contentType": "text/html",
-      "bytesRead": 48105,
-      "robotsPolicy": null,
-      "signals": {
-        "jobPostingJsonLd": false,
-        "rssOrAtom": false,
-        "deadlineTerms": false,
-        "jobTerms": false
-      }
+      "status": "error",
+      "message": "<urlopen error [Errno -3] Temporary failure in name resolution>"
     },
     {
       "name": "BWDB Jobs",
@@ -130,7 +120,7 @@
       "httpStatus": 200,
       "finalUrl": "https://hris.pwd.gov.bd/",
       "contentType": "text/html; charset=UTF-8",
-      "bytesRead": 78,
+      "bytesRead": 41658,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -216,7 +206,7 @@
       "httpStatus": 200,
       "finalUrl": "https://mopa.gov.bd/",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 185943,
+      "bytesRead": 189601,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -233,7 +223,7 @@
       "httpStatus": 200,
       "finalUrl": "https://railway.gov.bd/",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 152270,
+      "bytesRead": 152266,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -257,7 +247,7 @@
       "httpStatus": 200,
       "finalUrl": "https://bangladesh.gov.bd/",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 136613,
+      "bytesRead": 136285,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -579,7 +569,7 @@
       "httpStatus": 200,
       "finalUrl": "https://www.worklybd.com/jobs",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 192677,
+      "bytesRead": 195110,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -630,7 +620,7 @@
       "httpStatus": 200,
       "finalUrl": "https://jagojobs.com/",
       "contentType": "text/html; charset=UTF-8",
-      "bytesRead": 459361,
+      "bytesRead": 487345,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -647,7 +637,7 @@
       "httpStatus": 200,
       "finalUrl": "https://jobshathi.com/sources",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 479837,
+      "bytesRead": 481038,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -701,8 +691,8 @@
   ],
   "summary": {
     "total": 45,
-    "reachable": 32,
+    "reachable": 31,
     "httpErrors": 1,
-    "errors": 12
+    "errors": 13
   }
 }
