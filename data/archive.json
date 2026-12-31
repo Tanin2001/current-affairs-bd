@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T13:54:19Z",
+  "updatedAt": "2026-12-31T23:09:52Z",
   "language": "bn",
   "description": "২০২৪ থেকে ১৪ ডিসেম্বর ২০২৬ পর্যন্ত বাছাই করা, উৎস-সংযুক্ত গুরুত্বপূর্ণ পরিবর্তন। এটি প্রাথমিক সংস্করণ; আরও যাচাই করা ঘটনা ধাপে ধাপে যোগ হবে।",
   "categories": [
@@ -96,6 +96,86 @@
           "text": "প্রধানমন্ত্রী দেশপ্রেমিক, তার ওপর ভরসা রাখা যায়: রুমন",
           "source": "Jago News 24",
           "url": "https://www.jagonews24.com/national/news/1196088",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-31",
+          "category": "অর্থনীতি ও পরিসংখ্যান",
+          "text": "প্রবাসী আয় কমায় ও ডলার বিক্রির কারণে রিজার্ভ কমে ২৮ বিলিয়ন ডলারের ঘরে",
+          "source": "Prothom Alo",
+          "url": "https://www.prothomalo.com/business/bank/ftgb70e8ks",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-31",
+          "category": "আন্তর্জাতিক",
+          "text": "Cenbank statement creates confusion over foreign currency deposits",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/economy/banking/cenbank-statement-creates-confusion-over-foreign-currency-deposits-1648551",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-31",
+          "category": "আন্তর্জাতিক",
+          "text": "PM sends New Year greetings, gifts to leaders of 6 Saarc countries",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/pm-sends-new-year-greetings-gifts-leaders-6-saarc-countries-1648541",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-31",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "No old syllabus for HSC, equivalent students who fail supplementary exams: Minister",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/no-old-syllabus-hsc-equivalent-students-who-fail-supplementary-exams-minister-1648486",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-31",
+          "category": "আন্তর্জাতিক",
+          "text": "PM urges exporters to diversify products, markets ahead of trade fair",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/economy/pm-urges-exporters-diversify-products-markets-ahead-trade-fair-1648476",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-31",
+          "category": "আন্তর্জাতিক",
+          "text": "A Shot at recognition",
+          "source": "The Daily Star",
+          "url": "https://www.thedailystar.net/sports/football/news/shot-recognition-4374856",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-31",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "Alauddin Arif, Sirajul Islam elected CRAB president, general secretary",
+          "source": "The Daily Star",
+          "url": "https://www.thedailystar.net/news/news/alauddin-arif-sirajul-islam-elected-crab-president-general-secretary-4374726",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-31",
+          "category": "অর্থনীতি ও পরিসংখ্যান",
+          "text": "২৮ বিলিয়ন ডলারের ঘরে নামলো বৈদেশিক মুদ্রার রিজার্ভ",
+          "source": "Jago News 24",
+          "url": "https://www.jagonews24.com/economy/news/1196146",
           "verified": false,
           "recordType": "publisher-headline",
           "language": "bn"
@@ -1890,6 +1970,16 @@
           "source": "আল জাজিরা",
           "url": "https://www.aljazeera.com/news/2026/2/8/timeline-of-past-bangladesh-elections-and-the-countrys-leaders",
           "verified": true
+        },
+        {
+          "date": "2026-12-31",
+          "category": "আন্তর্জাতিক",
+          "text": "PM sends new year gifts to six Saarc leaders",
+          "source": "The Daily Star",
+          "url": "https://www.thedailystar.net/news/world/south-asia/news/pm-sends-new-year-gifts-six-saarc-leaders-4374796",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
         }
       ]
     },
@@ -1925,6 +2015,26 @@
           "text": "Former Liberia vice-president ordered back to prison over drug charges",
           "source": "BBC World",
           "url": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-31",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "নতুন বছরের উপহার হিসেবে ভারতের প্রধানমন্ত্রী মোদিকে জামদানির কুর্তা পাঠালেন প্রধানমন্ত্রী তারেক রহমান",
+          "source": "Prothom Alo",
+          "url": "https://www.prothomalo.com/bangladesh/9enqipreqh",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-31",
+          "category": "অর্থনীতি ও পরিসংখ্যান",
+          "text": "General Assembly adopts trimmed $3.39 billion budget for 2027",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169093",
           "verified": false,
           "recordType": "publisher-headline",
           "language": "en"
@@ -2935,10 +3045,10 @@
     }
   ],
   "lastAutomaticCheck": {
-    "checkedAt": "2026-12-31T13:54:19Z",
+    "checkedAt": "2026-12-31T23:09:52Z",
     "feedsOk": 8,
     "feedsTotal": 10,
-    "newHeadlines": 9,
+    "newHeadlines": 11,
     "feeds": [
       {
         "source": "Dhaka Post",
@@ -2948,7 +3058,7 @@
       {
         "source": "Prothom Alo",
         "status": "ok",
-        "newItems": 1
+        "newItems": 2
       },
       {
         "source": "bdnews24",
@@ -2958,12 +3068,12 @@
       {
         "source": "The Business Standard",
         "status": "ok",
-        "newItems": 3
+        "newItems": 4
       },
       {
         "source": "The Daily Star",
         "status": "ok",
-        "newItems": 0
+        "newItems": 3
       },
       {
         "source": "Dhaka Tribune",
@@ -2973,22 +3083,22 @@
       {
         "source": "Jago News 24",
         "status": "ok",
-        "newItems": 3
+        "newItems": 1
       },
       {
         "source": "BBC News বাংলা",
         "status": "ok",
-        "newItems": 1
+        "newItems": 0
       },
       {
         "source": "BBC World",
         "status": "ok",
-        "newItems": 1
+        "newItems": 0
       },
       {
         "source": "UN News",
         "status": "ok",
-        "newItems": 0
+        "newItems": 1
       }
     ]
   },
