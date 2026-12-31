@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T23:15:52Z",
+  "updatedAt": "2026-12-31T04:59:41Z",
   "language": "bn",
   "description": "২০২৪ থেকে ১৪ ডিসেম্বর ২০২৬ পর্যন্ত বাছাই করা, উৎস-সংযুক্ত গুরুত্বপূর্ণ পরিবর্তন। এটি প্রাথমিক সংস্করণ; আরও যাচাই করা ঘটনা ধাপে ধাপে যোগ হবে।",
   "categories": [
@@ -10,6 +10,36 @@
       "subtitle": "রাজনীতি, সরকার, প্রশাসন, কূটনীতি, অর্থনীতি, আইন ও জাতীয় পরিবর্তন",
       "icon": "🇧🇩",
       "events": [
+        {
+          "date": "2026-12-31",
+          "category": "জলবায়ু ও পরিবেশ",
+          "text": "AI, nuclear war, and climate change: Why experts disagree on humanity&#039;s future",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/videos/ai-nuclear-war-and-climate-change-why-experts-disagree-humanitys-future-1647611",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-31",
+          "category": "বাংলাদেশ",
+          "text": "খালেদা জিয়া নোবেল পাওয়ার যোগ্য ছিলেন: প্রতিমন্ত্রী টুকু",
+          "source": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1195830",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2026-12-31",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "ক্র্যাব নির্বাচনে ভোটগ্রহণ চলছে",
+          "source": "Jago News 24",
+          "url": "https://www.jagonews24.com/mass-media/news/1195824",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
         {
           "date": "2026-12-30",
           "category": "নির্বাচন ও রাজনীতি",
@@ -2815,10 +2845,10 @@
     }
   ],
   "lastAutomaticCheck": {
-    "checkedAt": "2026-12-30T23:15:52Z",
+    "checkedAt": "2026-12-31T04:59:41Z",
     "feedsOk": 8,
     "feedsTotal": 10,
-    "newHeadlines": 7,
+    "newHeadlines": 3,
     "feeds": [
       {
         "source": "Dhaka Post",
@@ -2828,7 +2858,7 @@
       {
         "source": "Prothom Alo",
         "status": "ok",
-        "newItems": 1
+        "newItems": 0
       },
       {
         "source": "bdnews24",
@@ -2853,7 +2883,7 @@
       {
         "source": "Jago News 24",
         "status": "ok",
-        "newItems": 1
+        "newItems": 2
       },
       {
         "source": "BBC News বাংলা",
@@ -2863,12 +2893,12 @@
       {
         "source": "BBC World",
         "status": "ok",
-        "newItems": 2
+        "newItems": 0
       },
       {
         "source": "UN News",
         "status": "ok",
-        "newItems": 2
+        "newItems": 0
       }
     ]
   },
