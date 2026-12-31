@@ -1,10 +1,10 @@
 {
-  "checkedAt": "2026-12-31T23:57:40+06:00",
+  "checkedAt": "2027-01-01T05:41:38+06:00",
   "mode": "priority-only",
   "currentAffairs": {
     "status": "warning",
     "items": 60,
-    "newItems": 22,
+    "newItems": 13,
     "feedSuccess": 8,
     "feedTotal": 10,
     "latestSourceDate": "2026-12-31"
@@ -19,7 +19,7 @@
     ],
     "governmentOpen": 20,
     "privateOpen": 0,
-    "changed": false
+    "changed": true
   },
   "result": "published",
   "note": "Priority-only update: Current Affairs publisher leads and official job listings. General RSS/Home headlines and archive editions were not modified."

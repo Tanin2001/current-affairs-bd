@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-31T23:57:15+06:00",
+  "checkedAt": "2027-01-01T05:41:12+06:00",
   "status": "warning",
   "feedSuccess": 8,
   "feedTotal": 10,
-  "newItems": 22,
-  "translatedTitles": 16,
+  "newItems": 13,
+  "translatedTitles": 8,
   "feeds": [
     {
       "source": "Dhaka Post",
@@ -26,12 +26,12 @@
     {
       "source": "The Business Standard",
       "status": "ok",
-      "items": 8
+      "items": 6
     },
     {
       "source": "The Daily Star",
       "status": "ok",
-      "items": 1
+      "items": 3
     },
     {
       "source": "Dhaka Tribune",
@@ -42,7 +42,7 @@
     {
       "source": "Jago News 24",
       "status": "ok",
-      "items": 2
+      "items": 3
     },
     {
       "source": "BBC News বাংলা",
@@ -52,7 +52,7 @@
     {
       "source": "BBC World",
       "status": "ok",
-      "items": 3
+      "items": 4
     },
     {
       "source": "UN News",
@@ -70,6 +70,32 @@
       "summary": "Amid continued reform efforts and financial constraints, the UN General Assembly adopted late Wednesday night a trimmed $3.39 billion budget for 2027 after its&nbsp;budget committee reached consensus following many late nights and “gruelling negotiations”.",
       "source": "UN News",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169093",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-77eed1c229b460e6",
+      "category": "bd",
+      "date": "2026-12-31",
+      "title": "A Shot at recognition",
+      "title_bn": "স্বীকৃতি এ শট",
+      "summary": "On a small patch of land in Rangatungi village in Ranisankail, Thakurgaon, Tajul Islam has been training schoolchildren in football for more than a decade.",
+      "source": "The Daily Star",
+      "url": "https://www.thedailystar.net/sports/football/news/shot-recognition-4374856",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-e970feb13b6a7375",
+      "category": "intl",
+      "date": "2026-12-31",
+      "title": "PM sends new year gifts to six Saarc leaders",
+      "title_bn": "সার্কের ছয় নেতাকে নতুন বছরের উপহার পাঠালেন প্রধানমন্ত্রী",
+      "summary": "Recipients are the heads of government of Bhutan, India, the Maldives, Nepal, Pakistan and Sri Lanka",
+      "source": "The Daily Star",
+      "url": "https://www.thedailystar.net/news/world/south-asia/news/pm-sends-new-year-gifts-six-saarc-leaders-4374796",
       "language": "en",
       "verified": false,
       "recordType": "publisher-headline"
@@ -257,6 +283,58 @@
       "recordType": "publisher-headline"
     },
     {
+      "id": "watch-af814e841f7025b4",
+      "category": "intl",
+      "date": "2026-12-31",
+      "title": "প্রবাসী আয় কমায় ও ডলার বিক্রির কারণে রিজার্ভ কমে ২৮ বিলিয়ন ডলারের ঘরে",
+      "title_bn": "",
+      "summary": "আন্তর্জাতিক মুদ্রা তহবিলের (আইএমএফ) হিসাবপদ্ধতি বিপিএম৬ অনুযায়ী গত ২৪ ডিসেম্বর রিজার্ভের পরিমাণ ছিল ২ হাজার ৯২৫ কোটি মার্কিন ডলার।",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/business/bank/ftgb70e8ks",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-2b40a973baf4468a",
+      "category": "bd",
+      "date": "2026-12-31",
+      "title": "ক্র্যাবের সভাপতি আলাউদ্দিন, সাধারণ সম্পাদক সিরাজুল",
+      "title_bn": "",
+      "summary": "বৃহস্পতিবার নির্বাচনের ফল ঘোষণা করা হয়। এর আগে সকাল ৯টা থেকে বিকেল ৪টা পর্যন্ত ভোট গ্রহণ চলে।",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/bangladesh/n87obtljip",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-16ef54702f0e0a3b",
+      "category": "bd",
+      "date": "2026-12-31",
+      "title": "৪০ বছর পর ঢাকা বিশ্ববিদ্যালয়ে প্রথম বর্ষে ক্লাস করবেন বিএনপির এমপি কামরুজ্জামান রতন",
+      "title_bn": "",
+      "summary": "কামরুজ্জামান রতন মুন্সিগঞ্জ-৩ আসনের সংসদ সদস্য। ১৯৮৭ সালে এরশাদবিরোধী আন্দোলনের সময় বিশ্ববিদ্যালয় থেকে বহিষ্কার করা হয়েছিল তাঁকে।",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/bangladesh/zhkv7ik5pj",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-648c51d2ee444b4c",
+      "category": "intl",
+      "date": "2026-12-31",
+      "title": "নতুন বছরের উপহার হিসেবে ভারতের প্রধানমন্ত্রী মোদিকে জামদানির কুর্তা পাঠালেন প্রধানমন্ত্রী তারেক রহমান",
+      "title_bn": "",
+      "summary": "",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/bangladesh/9enqipreqh",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
       "id": "watch-05f59fdb38bc0f5b",
       "category": "bd",
       "date": "2026-12-31",
@@ -291,19 +369,6 @@
       "summary": "",
       "source": "Prothom Alo",
       "url": "https://www.prothomalo.com/politics/n9wz1x90ik",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-648c51d2ee444b4c",
-      "category": "intl",
-      "date": "2026-12-31",
-      "title": "নতুন বছরের উপহার হিসেবে ভারতের প্রধানমন্ত্রী মোদিকে জামদানির কুর্তা পাঠালেন প্রধানমন্ত্রী তারেক রহমান",
-      "title_bn": "",
-      "summary": "",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/bangladesh/9enqipreqh",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
@@ -374,6 +439,19 @@
       "recordType": "publisher-headline"
     },
     {
+      "id": "watch-86452286ad93023e",
+      "category": "bd",
+      "date": "2026-12-31",
+      "title": "ফটিকছড়িতে এমপি-হেফাজত বিরোধের অবসান, বক্তব্য প্রত্যাহার",
+      "title_bn": "",
+      "summary": "চট্টগ্রামের ফটিকছড়িতে মাদরাসা নিয়ে মন্তব্যের জেরে স্থানীয় সংসদ সদস্য (এমপি) সরোয়ার আলমগীর ও হেফাজতে ইসলাম বাংলাদেশের নেতাদের মধ্যে সৃষ্ট বিরোধের অবসান হয়েছে। ধর্মমন্ত্রীর মধ্যস্থতায় অনুষ্ঠিত বৈঠকে আগের বক্তব্য প্রত্যাহার করে...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/national/news/1196152",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
       "id": "watch-74b2c519a58dcb62",
       "category": "bd",
       "date": "2026-12-31",
@@ -382,6 +460,19 @@
       "summary": "দেশের বৈদেশিক মুদ্রার রিজার্ভে নিম্নমুখী প্রবণতা অব্যাহত রয়েছে। ডলারের চাহিদা মেটাতে কেন্দ্রীয় ব্যাংকের ধারাবাহিক বিক্রি এবং প্রবাসী আয়ে সাম্প্রতিক সময়ে ভাটা পড়ায় রিজার্ভ কমেছে...",
       "source": "Jago News 24",
       "url": "https://www.jagonews24.com/economy/news/1196146",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-e67ab2cde769b23e",
+      "category": "bd",
+      "date": "2026-12-31",
+      "title": "দাম ও ওজনে কারচুপি: ১৩ জেলায় ৩০ প্রতিষ্ঠানকে জরিমানা",
+      "title_bn": "",
+      "summary": "দাম ও ওজনে কারচুপি: ১৩ জেলায় ৩০ প্রতিষ্ঠানকে জরিমানা",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/economy/news/1196132",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
@@ -487,6 +578,19 @@
       "source": "Jago News 24",
       "url": "https://www.jagonews24.com/politics/news/1195789",
       "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-020514d7c3f972e1",
+      "category": "intl",
+      "date": "2026-12-31",
+      "title": "Trump says US working to get stranded Americans out of Cuba",
+      "title_bn": "ট্রাম্প বলেছেন যে মার্কিন যুক্তরাষ্ট্র কিউবা থেকে আটকে পড়া আমেরিকানদের বের করার জন্য কাজ করছে",
+      "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+      "language": "en",
       "verified": false,
       "recordType": "publisher-headline"
     },
@@ -734,110 +838,6 @@
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/worldbiz/usa/inside-trump-circles-scramble-spoils-venezuela-1646681",
       "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-6967b7c0a540f9ac",
-      "category": "bd",
-      "date": "2026-12-30",
-      "title": "EU calls for proportionate action by law enforcement in dealing with protests",
-      "title_bn": "ইইউ বিক্ষোভ মোকাবেলায় আইন প্রয়োগকারী সংস্থার দ্বারা আনুপাতিক পদক্ষেপের আহ্বান জানিয়েছে",
-      "summary": "Ambassador Miller said they condemn the recent acts of terror and politically motivated violence, including those targeting politicians, law enforcement personnel, journalists and the private sector.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/bangladesh/eu-calls-proportionate-action-law-enforcement-dealing-protests-1646676",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-86fb6e346ba7ab62",
-      "category": "bd",
-      "date": "2026-12-30",
-      "title": "Bangladesh remembers Khaleda Zia’s enduring democratic legacy",
-      "title_bn": "বাংলাদেশ খালেদা জিয়ার দীর্ঘস্থায়ী গণতান্ত্রিক উত্তরাধিকারকে স্মরণ করে",
-      "summary": "The anniversary unfolds amid solemn gatherings attended by political leaders, members of the government, family, diplomats, and ordinary citizens, a collective tribute to the enduring stature of the country’s first female prime minister.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/bangladesh/bangladesh-remembers-khaleda-zias-enduring-democratic-legacy-1646671",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-77ce9cff3565a7cf",
-      "category": "intl",
-      "date": "2026-12-30",
-      "title": "ইরান যুদ্ধ, এপস্টিন-আতঙ্ক আর নির্বাচনে ভরাডুবিতে ট্রাম্পের স্বপ্নভঙ্গ",
-      "title_bn": "",
-      "summary": "ক্ষমতার বাকি দুই বছরে ডেমোক্র্যাটদের সঙ্গে সমঝোতার চাপ বাড়বে ট্রাম্পের ওপর। একই সঙ্গে রিপাবলিকান শিবিরে শুরু হয়েছে তাঁর রাজনৈতিক উত্তরাধিকার বহন করা নিয়ে নতুন হিসাব-নিকাশ।",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/world/usa/aflnfnr1b8",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-465f338bba8dff0a",
-      "category": "bd",
-      "date": "2026-12-30",
-      "title": "খালেদা জিয়ার মৃত্যুবার্ষিকীতে ঢাকা বিশ্ববিদ্যালয়ে দোয়া ও প্রার্থনা",
-      "title_bn": "",
-      "summary": "বক্তারা বলেন, বাংলাদেশে গণতন্ত্র প্রতিষ্ঠায় খালেদা জিয়া অনন্য অবদান রেখেছেন। মানবকল্যাণ ও জনগণের অধিকার প্রতিষ্ঠায় তিনি আজীবন সংগ্রাম করেছেন।",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/bangladesh/xw6vlxneyt",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-54a38b26bfda9e8f",
-      "category": "bd",
-      "date": "2026-12-30",
-      "title": "সংসদ নির্বাচনে কখনো হারেননি খালেদা জিয়া",
-      "title_bn": "",
-      "summary": "",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/video/bangladesh/089g5ajuht",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-3e6e715c933b82b6",
-      "category": "intl",
-      "date": "2026-12-30",
-      "title": "কেন এই নাটক করতে দেওয়া হলো, ভারত সরকারকে জবাব দিতে হবে: প্রতিমন্ত্রী শামা ওবায়েদ",
-      "title_bn": "",
-      "summary": "পররাষ্ট্র প্রতিমন্ত্রী বলেন, বৈধ পাসপোর্ট না থাকলে ভারত, ভারতের দিকে সে কীভাবে ইমিগ্রেশন ক্লিয়ার করল? ভারত সরকারকে সে জবাব দিতে হবে।’",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/bangladesh/district/wdab5tku8z",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-c6c62f8e04ec9a84",
-      "category": "bd",
-      "date": "2026-12-30",
-      "title": "ভারত প্রমাণ করেছে স্বৈরাচার হাসিনা বাংলাদেশে তাদের মুখ্যমন্ত্রী ছিল: প্রতিমন্ত্রী শাহে আলম",
-      "title_bn": "",
-      "summary": "বুধবার দুপুরে বগুড়ার শিবগঞ্জ সরকারি পাইলট উচ্চবিদ্যালয় মাঠে বিএনপির চেয়ারপারসন ও সাবেক প্রধানমন্ত্রী খালেদা জিয়ার মৃত্যুবার্ষিকীর অনুষ্ঠানে এ কথা বলেন স্থানীয় সরকার প্রতিমন্ত্রী মীর শাহে আলম।",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/bangladesh/district/g546zj3ml4",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-70c708c7c0981548",
-      "category": "bd",
-      "date": "2026-12-30",
-      "title": "বন্ধুসভার অনুমোদিত কার্যনির্বাহী কমিটি ২০২৭",
-      "title_bn": "",
-      "summary": "আজ ৩০ ডিসেম্বর ২০২৬, সন্ধ্যায় রাজধানীর কারওয়ান বাজারে প্রথম আলো কার্যালয়ের সভাকক্ষে ফেসবুক লাইভের মাধ্যমে সারা দেশে বন্ধুসভার কার্যনির্বাহী কমিটি ২০২৭ ঘোষণা করা হয়। প্রথম ধাপে এদিন ১০১টি বন্ধুসভা কমিটির অনুমোদন দেওয়া হয়েছে।",
-      "source": "Prothom Alo",
-      "url": "https://www.bondhushava.com/bs-committee/wy609vvffg",
-      "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
     }

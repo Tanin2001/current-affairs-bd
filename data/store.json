@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T23:57:40+06:00",
+  "updatedAt": "2027-01-01T05:41:38+06:00",
   "note": "Historical archives use up to 30 linked newspaper clippings per month from the Bangladesh Parliament Library e-Clipping service for 2025 and 2026; these are selected linked headlines, not full-text newspaper reproductions. Curated exam-focused Current Affairs are maintained separately in data/current_affairs.json, with Bangladesh and International categories and related MCQs in Quiz Center. The live RSS/Teletalk collector runs on an approximate 15-minute GitHub Actions schedule.",
   "editions": [
     {
@@ -267856,7 +267856,7 @@
   "jobs": [
     {
       "id": "teletalk-live-circulars",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "items": [
         {
           "id": "teletalk-dcfeni-2027-01-17",
@@ -267966,84 +267966,6 @@
           "status": "not-listed",
           "source": "Teletalk official live jobs list",
           "circularUrl": "http://dckc.teletalk.com.bd/dckc_2024_2026/docs/circular_243.pdf"
-        },
-        {
-          "id": "teletalk-dcjashore-2026-12-31",
-          "org_bn": "জেলা প্রশাসকের কার্যালয়, যশোর",
-          "org_en": "DC Office Jashore",
-          "title_en": "Recruitment circular — DC Office Jashore",
-          "title_bn": "নিয়োগ বিজ্ঞপ্তি — জেলা প্রশাসকের কার্যালয়, যশোর",
-          "cat": "other",
-          "start": "2026-12-02",
-          "end": "2026-12-31",
-          "note": "Teletalk-এর সরকারি All Government/Semi-Government/Autonomous Jobs তালিকায় LIVE হিসেবে পাওয়া গেছে। পদসংখ্যা, যোগ্যতা, ফি ও সময়সীমার সঠিক বিবরণ অফিসিয়াল বিজ্ঞপ্তি/পোর্টালে যাচাই করুন।",
-          "link": "https://dcjashore.teletalk.com.bd/",
-          "added": "2026-12-14",
-          "status": "not-listed",
-          "source": "Teletalk official live jobs list"
-        },
-        {
-          "id": "teletalk-dcrajshahi-2026-12-31",
-          "org_bn": "জেলা প্রশাসকের কার্যালয়, রাজশাহী",
-          "org_en": "DC Office Rajshahi",
-          "title_en": "Recruitment circular — DC Office Rajshahi",
-          "title_bn": "নিয়োগ বিজ্ঞপ্তি — জেলা প্রশাসকের কার্যালয়, রাজশাহী",
-          "cat": "other",
-          "start": "2026-12-08",
-          "end": "2026-12-31",
-          "note": "Teletalk-এর সরকারি All Government/Semi-Government/Autonomous Jobs তালিকায় LIVE হিসেবে পাওয়া গেছে। পদসংখ্যা, যোগ্যতা, ফি ও সময়সীমার সঠিক বিবরণ অফিসিয়াল বিজ্ঞপ্তি/পোর্টালে যাচাই করুন।",
-          "link": "https://dcrajshahi.teletalk.com.bd/dcrajshahi202612/",
-          "added": "2026-12-14",
-          "status": "not-listed",
-          "source": "Teletalk official live jobs list",
-          "circularUrl": "https://dcrajshahi.teletalk.com.bd/dcrajshahi202612/docs/20261206.pdf"
-        },
-        {
-          "id": "teletalk-acc-2026-12-31",
-          "org_bn": "দুর্নীতি দমন কমিশন",
-          "org_en": "Anti-Corruption Commission",
-          "title_en": "Recruitment circular — Anti-Corruption Commission",
-          "title_bn": "নিয়োগ বিজ্ঞপ্তি — দুর্নীতি দমন কমিশন",
-          "cat": "other",
-          "start": "2026-12-09",
-          "end": "2026-12-31",
-          "note": "Teletalk-এর সরকারি All Government/Semi-Government/Autonomous Jobs তালিকায় LIVE হিসেবে পাওয়া গেছে। পদসংখ্যা, যোগ্যতা, ফি ও সময়সীমার সঠিক বিবরণ অফিসিয়াল বিজ্ঞপ্তি/পোর্টালে যাচাই করুন।",
-          "link": "https://acc.teletalk.com.bd/",
-          "added": "2026-12-14",
-          "status": "not-listed",
-          "source": "Teletalk official live jobs list",
-          "circularUrl": "https://acc.teletalk.com.bd/acc_2026/"
-        },
-        {
-          "id": "teletalk-hed-2026-12-31",
-          "org_bn": "স্বাস্থ্য প্রকৌশল অধিদপ্তর",
-          "org_en": "Health Engineering Department",
-          "title_en": "Recruitment circular — Health Engineering Department",
-          "title_bn": "নিয়োগ বিজ্ঞপ্তি — স্বাস্থ্য প্রকৌশল অধিদপ্তর",
-          "cat": "other",
-          "start": "2026-12-10",
-          "end": "2026-12-31",
-          "note": "Teletalk-এর সরকারি All Government/Semi-Government/Autonomous Jobs তালিকায় LIVE হিসেবে পাওয়া গেছে। পদসংখ্যা, যোগ্যতা, ফি ও সময়সীমার সঠিক বিবরণ অফিসিয়াল বিজ্ঞপ্তি/পোর্টালে যাচাই করুন।",
-          "link": "https://hed.teletalk.com.bd/",
-          "added": "2026-12-14",
-          "status": "not-listed",
-          "source": "Teletalk official live jobs list",
-          "circularUrl": "https://hed.teletalk.com.bd/hed2026/"
-        },
-        {
-          "id": "teletalk-dme-2026-12-31",
-          "org_bn": "মাদ্রাসা শিক্ষা অধিদপ্তর",
-          "org_en": "Directorate of Madrasha Education",
-          "title_en": "Recruitment circular — Directorate of Madrasha Education",
-          "title_bn": "নিয়োগ বিজ্ঞপ্তি — মাদ্রাসা শিক্ষা অধিদপ্তর",
-          "cat": "other",
-          "start": "2026-12-10",
-          "end": "2026-12-31",
-          "note": "Teletalk-এর সরকারি All Government/Semi-Government/Autonomous Jobs তালিকায় LIVE হিসেবে পাওয়া গেছে। পদসংখ্যা, যোগ্যতা, ফি ও সময়সীমার সঠিক বিবরণ অফিসিয়াল বিজ্ঞপ্তি/পোর্টালে যাচাই করুন।",
-          "link": "https://dme.teletalk.com.bd/dme_2026/",
-          "added": "2026-12-14",
-          "status": "not-listed",
-          "source": "Teletalk official live jobs list"
         },
         {
           "id": "teletalk-rnpl-2027-01-13",
@@ -268313,38 +268235,6 @@
           "added": "2026-12-20",
           "status": "not-listed",
           "source": "Teletalk official live jobs list"
-        },
-        {
-          "id": "teletalk-bbs-2026-12-31",
-          "org_bn": "",
-          "org_en": "Bangladesh Bureau of Statistics",
-          "title_en": "Recruitment circular — Bangladesh Bureau of Statistics",
-          "title_bn": "নিয়োগ বিজ্ঞপ্তি — Bangladesh Bureau of Statistics",
-          "cat": "other",
-          "start": "2026-12-17",
-          "end": "2026-12-31",
-          "note": "Teletalk-এর সরকারি All Government/Semi-Government/Autonomous Jobs তালিকায় LIVE হিসেবে পাওয়া গেছে। পদসংখ্যা, যোগ্যতা, ফি ও সময়সীমার সঠিক বিবরণ অফিসিয়াল বিজ্ঞপ্তি/পোর্টালে যাচাই করুন।",
-          "link": "https://bbs.teletalk.com.bd/",
-          "added": "2026-12-20",
-          "status": "not-listed",
-          "source": "Teletalk official live jobs list",
-          "circularUrl": "https://bbs.teletalk.com.bd/docs/20261214.pdf"
-        },
-        {
-          "id": "teletalk-csjashore-2026-12-31",
-          "org_bn": "",
-          "org_en": "Civil Surgeon Office, Jashore",
-          "title_en": "Recruitment circular — Civil Surgeon Office, Jashore",
-          "title_bn": "নিয়োগ বিজ্ঞপ্তি — Civil Surgeon Office, Jashore",
-          "cat": "other",
-          "start": "2026-12-17",
-          "end": "2026-12-31",
-          "note": "Teletalk-এর সরকারি All Government/Semi-Government/Autonomous Jobs তালিকায় LIVE হিসেবে পাওয়া গেছে। পদসংখ্যা, যোগ্যতা, ফি ও সময়সীমার সঠিক বিবরণ অফিসিয়াল বিজ্ঞপ্তি/পোর্টালে যাচাই করুন।",
-          "link": "http://csjashore.teletalk.com.bd/",
-          "added": "2026-12-20",
-          "status": "not-listed",
-          "source": "Teletalk official live jobs list",
-          "circularUrl": "http://csjashore.teletalk.com.bd/docs/CSJASHORE20261215.pdf"
         },
         {
           "id": "teletalk-djmu-2027-01-20",
@@ -270255,17 +270145,17 @@
     "source": "Alljobs by Teletalk API + JagoJobs public listings",
     "status": "no-current-listings",
     "activeJobs": 0,
-    "checkedAt": "2026-12-31T23:57:40+06:00",
+    "checkedAt": "2027-01-01T05:41:38+06:00",
     "changed": false,
     "message": "No verifiable current private-sector listings with source-reported deadlines were returned by the checked public sources."
   },
   "priorityRefreshStatus": {
-    "checkedAt": "2026-12-31T23:57:40+06:00",
+    "checkedAt": "2027-01-01T05:41:38+06:00",
     "mode": "priority-only",
     "currentAffairs": {
       "status": "warning",
       "items": 60,
-      "newItems": 22,
+      "newItems": 13,
       "feedSuccess": 8,
       "feedTotal": 10,
       "latestSourceDate": "2026-12-31"
@@ -270280,7 +270170,7 @@
       ],
       "governmentOpen": 20,
       "privateOpen": 0,
-      "changed": false
+      "changed": true
     },
     "result": "published",
     "note": "Priority-only update: Current Affairs publisher leads and official job listings. General RSS/Home headlines and archive editions were not modified."
