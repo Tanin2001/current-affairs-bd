@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2027-01-01T05:41:12+06:00",
+  "checkedAt": "2027-01-01T13:07:08+06:00",
   "status": "warning",
   "feedSuccess": 8,
   "feedTotal": 10,
-  "newItems": 13,
-  "translatedTitles": 8,
+  "newItems": 21,
+  "translatedTitles": 13,
   "feeds": [
     {
       "source": "Dhaka Post",
@@ -16,7 +16,7 @@
     {
       "source": "Prothom Alo",
       "status": "ok",
-      "items": 4
+      "items": 3
     },
     {
       "source": "bdnews24",
@@ -31,7 +31,7 @@
     {
       "source": "The Daily Star",
       "status": "ok",
-      "items": 3
+      "items": 2
     },
     {
       "source": "Dhaka Tribune",
@@ -42,17 +42,17 @@
     {
       "source": "Jago News 24",
       "status": "ok",
-      "items": 3
+      "items": 5
     },
     {
       "source": "BBC News বাংলা",
       "status": "ok",
-      "items": 2
+      "items": 1
     },
     {
       "source": "BBC World",
       "status": "ok",
-      "items": 4
+      "items": 3
     },
     {
       "source": "UN News",
@@ -61,6 +61,214 @@
     }
   ],
   "items": [
+    {
+      "id": "watch-5ef0a19e57524dad",
+      "category": "intl",
+      "date": "2027-01-01",
+      "title": "Trump urges federal probes using Cold War-era law that outlawed Communist Party",
+      "title_bn": "ট্রাম্প কমিউনিস্ট পার্টিকে অবৈধ ঘোষণাকারী ঠান্ডা যুদ্ধের যুগের আইন ব্যবহার করে ফেডারেল তদন্তের আহ্বান জানিয়েছেন",
+      "summary": "Cold War-era law was signed in 1954 by then-President Eisenhower",
+      "source": "The Daily Star",
+      "url": "https://www.thedailystar.net/news/world/news/trump-urges-federal-probes-using-cold-war-era-law-outlawed-communist-party-4375071",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-30f25141e7f49fd8",
+      "category": "intl",
+      "date": "2027-01-01",
+      "title": "Trump says no attacks imminent but Iran is 'misbehaving'",
+      "title_bn": "ট্রাম্প বলেছেন কোনো হামলা আসন্ন নয় কিন্তু ইরান 'দুর্ব্যবহার' করছে",
+      "summary": "President Donald Trump said late Thursday that Iran has been \"misbehaving\" but renewed US attacks are not imminent",
+      "source": "The Daily Star",
+      "url": "https://www.thedailystar.net/news/world/news/trump-says-no-attacks-imminent-iran-misbehaving-4375066",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-f2c0f9364955b198",
+      "category": "bd",
+      "date": "2027-01-01",
+      "title": "Chhatra Dal an exceptional fighting force for democracy: Rizvi",
+      "title_bn": "ছাত্রদল গণতন্ত্রের জন্য একটি ব্যতিক্রমী লড়াকু শক্তি: রিজভী",
+      "summary": "Speaking on the organisation&#039;s 48th founding anniversary, BNP acting secretary general Ruhul Kabir Rizvi says Chhatra Dal has played a significant role in the movement to restore democracy under the leadership of Khaleda Zia and Tarique Rahman.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/bangladesh/politics/chhatra-dal-exceptional-fighting-force-democracy-rizvi-1648731",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-3ae5b22b9141feef",
+      "category": "intl",
+      "date": "2027-01-01",
+      "title": "China&#039;s Xi calls for peaceful Taiwan ties as Trump remarks stir concern",
+      "title_bn": "চীনের শি তাইওয়ান সম্পর্কের জন্য শান্তির আহ্বান জানিয়েছেন কারণ ট্রাম্পের মন্তব্য উদ্বেগ সৃষ্টি করেছে",
+      "summary": "His remarks came amid concern in Taipei over recent comments by US president Trump that appeared to ​endorse Beijing&#039;s claims over the democratically governed island.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/world/chinas-xi-calls-peaceful-taiwan-ties-trump-remarks-stir-concern-1648691",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-01750438b1101927",
+      "category": "bd",
+      "date": "2027-01-01",
+      "title": "Brisk sales at BSCIC fair, entrepreneurs seek govt support to tap export markets",
+      "title_bn": "বিসিক মেলায় বেচাকেনা দ্রুত, রপ্তানি বাজার দখলে সরকারের সহায়তা চাইছেন উদ্যোক্তারা",
+      "summary": "Licensing hurdles, capital shortages cited as hindrance to access to overseas markets.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/bangladesh/brisk-sales-bscic-fair-entrepreneurs-seek-govt-support-tap-export-markets-1648671",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-93d1940bd6782e07",
+      "category": "bd",
+      "date": "2027-01-01",
+      "title": "Rebuilding public trust remains a key concern as Bangladesh enters 2027: Experts",
+      "title_bn": "বাংলাদেশ 2027 এ প্রবেশ করার সাথে সাথে জনগণের আস্থা পুনর্গঠন একটি মূল উদ্বেগের বিষয়: বিশেষজ্ঞরা",
+      "summary": "Humayun Kabir, a former ambassador and president of the Bangladesh Enterprise Institute, said the use of physical force and coercion had reached its peak following the 2024 political changeover.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/bangladesh/rebuilding-public-trust-remains-key-concern-bangladesh-enters-2027-experts-1648666",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-41e2a1c5f5a0168f",
+      "category": "bd",
+      "date": "2027-01-01",
+      "title": "Law and order will improve in new year, public confidence will return: Addl IGP",
+      "title_bn": "নতুন বছরে আইনশৃঙ্খলার উন্নতি ঘটবে, জনগণের আস্থা ফিরে আসবে: অতিরিক্ত আইজিপি",
+      "summary": "We expect the crises we faced last year will no longer persist. Even those prone to committing crimes will come to understand their circumstances and realise that crime brings them no benefit.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/bangladesh/law-order/law-and-order-will-improve-new-year-public-confidence-will-return-1648651",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-e7e6312cfa9828e1",
+      "category": "bd",
+      "date": "2027-01-01",
+      "title": "The long road to $1t economy",
+      "title_bn": "$1t অর্থনীতির দীর্ঘ পথ",
+      "summary": "To ease bottlenecks, the government is introducing a single-window clearance system, simplifying licensing and taxation, upgrading railways and ports, and reducing reliance on a single seaport, Prime Minister’s Finance and Planning Adviser Rashed Al Mahmud Titumir tells TBS in exclusive interview.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/economy/long-road-1t-economy-1648641",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-003b0b18159a7353",
+      "category": "bd",
+      "date": "2027-01-01",
+      "title": "১০০ বিলিয়ন ডলার: বাংলাদেশের রপ্তানির পরবর্তী অধ্যায়",
+      "title_bn": "",
+      "summary": "",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/business/economics/o2amclm91q",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-053516ba8b8f3a7d",
+      "category": "bd",
+      "date": "2027-01-01",
+      "title": "ধর্মমন্ত্রীর উপস্থিতিতে হেফাজত আমিরের কাছে ক্ষমা চাইলেন সংসদ সদস্য সরোয়ার আলমগীর",
+      "title_bn": "",
+      "summary": "সংসদ সদস্য সরোয়ার আলমগীর যখন বাবুনগর মাদ্রাসায় বৈঠকে বসার জন্য আসছিলেন, তখন হেফাজতে ইসলাম বাংলাদেশের কিছু কর্মী ‘ভুয়া’ ‘ভুয়া’ স্লোগান দিতে থাকেন।",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/bangladesh/district/84dlxw07vm",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-70f21c3c01fdd50e",
+      "category": "bd",
+      "date": "2027-01-01",
+      "title": "রাজধানীসহ বিভিন্ন স্থানে বেড়েছে শীত",
+      "title_bn": "",
+      "summary": "আবহাওয়াবিদ মো. ওমর ফারুক বলেন, আগামীকাল থেকে উত্তরাঞ্চলে তাপমাত্রা আরও বেড়ে যেতে পারে। তবে দক্ষিণ বা দক্ষিণ-পশ্চিমাঞ্চলে তা কমতে পারে।",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/bangladesh/environment/s0360pkei7",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-2db31d989adb3c1f",
+      "category": "intl",
+      "date": "2027-01-01",
+      "title": "এবার মহাকাশেই তৈরি হবে ডেটা সেন্টার, অনুমতি পেল মার্কিন কোম্পানি",
+      "title_bn": "",
+      "summary": "মহাকাশে সর্বোচ্চ ৮৮ হাজার ডেটা সেন্টার স্থাপন ও পরিচালনার অনুমতি পেয়েছে যুক্তরাষ্ট্রের কোম্পানি স্টারক্লাউড। এফসিসির অনুমোদন পাওয়া দ্বিতীয় প্রতিষ্ঠান এটি",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/international/news/1196232",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-3c8de70c43b497d6",
+      "category": "bd",
+      "date": "2027-01-01",
+      "title": "জামায়াতের সমাবেশে খুলনা থেকে যোগ দেবেন ১০ হাজার নেতাকর্মী",
+      "title_bn": "",
+      "summary": "জুলাই জাতীয় সনদ ও গণভোটের রায় বাস্তবায়নসহ চার দফা দাবিতে রাজধানীর সোহরাওয়ার্দী উদ্যানে আগামীকাল শনিবার (২ জানুয়ারি) জাতীয় সমাবেশ করবে বাংলাদেশ জামায়াতে ইসলামী...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/country/news/1196230",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-129962a6f00848f0",
+      "category": "intl",
+      "date": "2027-01-01",
+      "title": "শেখ হাসিনার বহরে তার পুত্র জয়ও ছিলেন: রাশেদ খাঁন",
+      "title_bn": "",
+      "summary": "প্রধানমন্ত্রীর রাজনৈতিক সহকারী মো. রাশেদ খাঁন বলেছেন, শেখ হাসিনার বহরে জয়ও ছিলেন এবং ভারতের ছয় মাসের পরিকল্পনা কালনা সেতুতেই ভেস্তে গেছে।",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/politics/news/1196227",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-154abfa12668a718",
+      "category": "bd",
+      "date": "2027-01-01",
+      "title": "শেখ হাসিনা কী কারণে দেশে আসতে সাহস পাননি, যা জানালেন রিজভী",
+      "title_bn": "",
+      "summary": "দেশে প্রবেশ না করে ক্ষমতাচ্যুত সাবেক প্রধানমন্ত্রী শেখ হাসিনার পেট্রাপোল থেকে দিল্লি ফিরে যাওয়ার কারণ জানিয়েছেন বিএনপির ভারপ্রাপ্ত মহাসচিব...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/politics/news/1196225",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-2b1b7f9636876ed0",
+      "category": "bd",
+      "date": "2027-01-01",
+      "title": "মোদিসহ ছয় রাষ্ট্রনেতাকে প্রধানমন্ত্রীর উপহার, পুনরুজ্জীবিত হবে সার্ক?",
+      "title_bn": "",
+      "summary": "মোদিসহ ছয় রাষ্ট্রনেতাকে প্রধানমন্ত্রীর উপহার, পুনরুজ্জীবিত হবে সার্ক?",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/national/news/1196212",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
     {
       "id": "watch-63a850376707ba7d",
       "category": "intl",
@@ -582,19 +790,6 @@
       "recordType": "publisher-headline"
     },
     {
-      "id": "watch-020514d7c3f972e1",
-      "category": "intl",
-      "date": "2026-12-31",
-      "title": "Trump says US working to get stranded Americans out of Cuba",
-      "title_bn": "ট্রাম্প বলেছেন যে মার্কিন যুক্তরাষ্ট্র কিউবা থেকে আটকে পড়া আমেরিকানদের বের করার জন্য কাজ করছে",
-      "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
       "id": "watch-943ac0a9338790de",
       "category": "intl",
       "date": "2026-12-31",
@@ -604,19 +799,6 @@
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
       "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-5bad6fcc6e52fe82",
-      "category": "intl",
-      "date": "2026-12-31",
-      "title": "ইউক্রেন-রাশিয়ার মধ্যে দ্বিতীয় দফায় ৪৮ ঘণ্টার যুদ্ধবিরতি কার্যকর",
-      "title_bn": "",
-      "summary": "রাশিয়া এবং ইউক্রেনের মধ্যে দ্বিতীয় দফায় যুদ্ধবিরতি কার্যকর হয়েছে এবং এটি পহেলা জানুয়ারি সন্ধ্যা পর্যন্ত চলবে। যদিও এই যুদ্ধবিরতিগুলো কতটা সুফল দিতে পারবে, সেটি নিয়ে প্রশ্ন উঠছে। কারণ, প্রথম দফার যুদ্ধবিরতি শেষ হতেই পাল্টাপাল্টি হামলা চালিয়েছিল দুই দেশ।",
-      "source": "BBC News বাংলা",
-      "url": "https://www.bbc.com/bengali/articles/cmg441rl10zzo?at_medium=RSS&at_campaign=rss",
-      "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
     },
@@ -634,6 +816,19 @@
       "recordType": "publisher-headline"
     },
     {
+      "id": "watch-5bad6fcc6e52fe82",
+      "category": "intl",
+      "date": "2026-12-31",
+      "title": "ইউক্রেন-রাশিয়ার মধ্যে দ্বিতীয় দফায় ৪৮ ঘণ্টার যুদ্ধবিরতি কার্যকর",
+      "title_bn": "",
+      "summary": "রাশিয়া এবং ইউক্রেনের মধ্যে দ্বিতীয় দফায় যুদ্ধবিরতি কার্যকর হয়েছে এবং এটি পহেলা জানুয়ারি সন্ধ্যা পর্যন্ত চলবে। যদিও এই যুদ্ধবিরতিগুলো কতটা সুফল দিতে পারবে, সেটি নিয়ে প্রশ্ন উঠছে। কারণ, প্রথম দফার যুদ্ধবিরতি শেষ হতেই পাল্টাপাল্টি হামলা চালিয়েছিল দুই দেশ।",
+      "source": "BBC News বাংলা",
+      "url": "https://www.bbc.com/bengali/articles/cmg441rl10zzo?at_medium=RSS&at_campaign=rss",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
       "id": "watch-c8ca7f27e77aeb92",
       "category": "intl",
       "date": "2026-12-30",
@@ -642,201 +837,6 @@
       "summary": "The outgoing UN Secretary-General has paid tribute to United Nations personnel who lost their lives in the line of duty and said goodbye to staff, as he prepared to end a decade at the helm of the Organization.",
       "source": "UN News",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169091",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-150a274c457803b6",
-      "category": "intl",
-      "date": "2026-12-30",
-      "title": "UN upholds commitment to Lebanon as peacekeeping force prepares to withdraw",
-      "title_bn": "শান্তিরক্ষী বাহিনী প্রত্যাহারের প্রস্তুতি নিচ্ছে বলে জাতিসংঘ লেবাননের প্রতি অঙ্গীকার বজায় রেখেছে",
-      "summary": "The United Nations will continue to support Lebanon after the upcoming departure of its decades-long peacekeeping mission there, a senior official with the world body said in an end of year message.&nbsp;",
-      "source": "UN News",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169088",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-e225a91e38adbfe9",
-      "category": "bd",
-      "date": "2026-12-30",
-      "title": "New Zealand cricket great Williamson knighted",
-      "title_bn": "নিউজিল্যান্ডের ক্রিকেট গ্রেট উইলিয়ামসন নাইট উপাধি পেয়েছেন",
-      "summary": "New Zealand Prime Minister Luxon, a cricket fan, said Williamson was \"one of New Zealand's greatest-ever cricketers, and one of the finest of his generation globally\".",
-      "source": "The Daily Star",
-      "url": "https://www.thedailystar.net/sports/cricket/news/new-zealand-cricket-great-williamson-knighted-4374176",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-1aed239bcaf22059",
-      "category": "bd",
-      "date": "2026-12-30",
-      "title": "BCB observes Khaleda Zia’s first death anniversary",
-      "title_bn": "খালেদা জিয়ার প্রথম মৃত্যুবার্ষিকী পালন করেছে বিসিবি",
-      "summary": "The Bangladesh Cricket Board (BCB) Wednesday observed the first death anniversary of former Prime Minister Begum Khaleda Zia with a programme that included a dua mahfil and food distribution among madrasas and orphanages in Mirpur.",
-      "source": "The Daily Star",
-      "url": "https://www.thedailystar.net/sports/cricket/news/bcb-observes-khaleda-zias-first-death-anniversary-4373826",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-0d67d497d1313154",
-      "category": "bd",
-      "date": "2026-12-30",
-      "title": "No fresh admission fees for students promoted to next class: Education ministry",
-      "title_bn": "পরবর্তী শ্রেণীতে উন্নীত শিক্ষার্থীদের জন্য নতুন ভর্তি ফি নেই: শিক্ষা মন্ত্রণালয়",
-      "summary": "Schools and colleges risk losing MPO status or academic recognition for violating fee rules",
-      "source": "The Daily Star",
-      "url": "https://www.thedailystar.net/news/bangladesh/education/news/no-fresh-admission-fees-students-promoted-next-class-education-ministry-4373611",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-c9854b11a194f050",
-      "category": "bd",
-      "date": "2026-12-30",
-      "title": "Police sub-inspector killed as truck hits his motorcycle in Jhenaidah",
-      "title_bn": "ঝিনাইদহে মোটরসাইকেলকে ট্রাকের ধাক্কায় পুলিশের উপ-পরিদর্শক নিহত হয়েছেন",
-      "summary": "He was travelling to the district headquarters for official work",
-      "source": "The Daily Star",
-      "url": "https://www.thedailystar.net/news/accidents-and-fires/news/police-sub-inspector-killed-truck-hits-his-motorcycle-jhenaidah-4373601",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-b56a322d5f1a8ecf",
-      "category": "bd",
-      "date": "2026-12-30",
-      "title": "Garment sector may rebound in second half of 2027 after tough year: BEF president",
-      "title_bn": "কঠিন বছরের পর 2027 সালের দ্বিতীয়ার্ধে গার্মেন্টস সেক্টর পুনরুজ্জীবিত হতে পারে: BEF সভাপতি",
-      "summary": "He says political stability, banking reforms and energy security will be crucial to the sector&#039;s turnaround.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/economy/rmg/garment-sector-may-rebound-second-half-2027-after-tough-year-bef-president-1647631",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-26dfc9f50ad20a6a",
-      "category": "bd",
-      "date": "2026-12-30",
-      "title": "Bangladesh&#039;s other name is Khaleda Zia: Shama Obaed",
-      "title_bn": "বাংলাদেশের অপর নাম খালেদা জিয়া: শামা ওবায়েদ",
-      "summary": "Speaking at a programme marking Khaleda Zia&#039;s first death anniversary in Faridpur&#039;s Nagarkanda, the state minister recalled the former prime minister&#039;s political struggle, contributions to women&#039;s education and calls for national unity despite imprisonment and illness.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/bangladesh/bangladeshs-other-name-khaleda-zia-shama-obaed-1647561",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-47253e1c7f64d769",
-      "category": "bd",
-      "date": "2026-12-30",
-      "title": "IGP orders tougher action against terrorists, saboteurs and extortionists",
-      "title_bn": "সন্ত্রাসী, নাশকতাকারী ও চাঁদাবাজদের বিরুদ্ধে কঠোর ব্যবস্থা নেওয়ার নির্দেশ দিয়েছেন আইজিপি",
-      "summary": "He directs police to step up patrols and checkpoints and warns that officers found negligent will face legal and departmental action.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/bangladesh/igp-orders-tougher-action-against-terrorists-saboteurs-and-extortionists-1647451",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-79f4b1e24760ae9d",
-      "category": "bd",
-      "date": "2026-12-30",
-      "title": "Khaleda Zia was a true friend of garment sector: BGMEA",
-      "title_bn": "গার্মেন্টস সেক্টরের সত্যিকারের বন্ধু খালেদা জিয়া: বিজিএমইএ",
-      "summary": "Association recalls former prime minister’s contributions to the industry at first death anniversary commemoration.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/bangladesh/khaleda-zia-was-true-friend-garment-sector-bgmea-1647471",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-a2a036b40dc01408",
-      "category": "intl",
-      "date": "2026-12-30",
-      "title": "France, UK make rare break with NATO-ally US over Cuba strikes at UN",
-      "title_bn": "ফ্রান্স, যুক্তরাজ্য জাতিসংঘে কিউবা হামলা নিয়ে ন্যাটো-মিত্র যুক্তরাষ্ট্রের সাথে বিরল বিরতি করেছে",
-      "summary": "France&#039;s envoy to the UN invoked criticism by French President Emmanuel Macron, saying Macron \"deplored the US&#039;s military action against Cuba, which was undertaken in violation of international law\".",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/worldbiz/europe/france-uk-make-rare-break-nato-ally-us-over-cuba-strikes-un-1647446",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-bc787a5b7e6b6de9",
-      "category": "bd",
-      "date": "2026-12-30",
-      "title": "Khaleda Zia never compromised on country&#039;s independence, sovereignty: Rizvi",
-      "title_bn": "খালেদা জিয়া দেশের স্বাধীনতা-সার্বভৌমত্বের সঙ্গে আপস করেননি: রিজভী",
-      "summary": "The BNP acting secretary general describes the late former prime minister as a symbol of people&#039;s love, patriotism, courage and moral values.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/bangladesh/khaleda-zia-never-compromised-countrys-independence-sovereignty-rizvi-1647246",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-06e9ac023c03ea09",
-      "category": "bd",
-      "date": "2026-12-30",
-      "title": "Govt committed to carrying forward unfinished work of Zia, Khaleda Zia: PM",
-      "title_bn": "জিয়া, খালেদা জিয়ার অসমাপ্ত কাজ এগিয়ে নিতে সরকার অঙ্গীকারবদ্ধ: প্রধানমন্ত্রী",
-      "summary": "Tarique Rahman said Ziaur Rahman and Khaleda Zia had always tried to keep the country&#039;s independence and sovereignty intact. Protecting them from hegemony was also one of the major goals of their politics, he said.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/bangladesh/govt-committed-carrying-forward-unfinished-work-zia-khaleda-zia-pm-1647241",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-8184d49ffa3a5dd2",
-      "category": "bd",
-      "date": "2026-12-30",
-      "title": "Bangladesh’s top pharma export destinations in FY27 (Jul-Nov)",
-      "title_bn": "FY27 এ বাংলাদেশের শীর্ষ ফার্মা রপ্তানি গন্তব্য (জুলাই-নভেম্বর)",
-      "summary": "",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/infograph/numbers/bangladeshs-top-pharma-export-destinations-fy27-jul-nov-1647151",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-ab555de421140aeb",
-      "category": "bd",
-      "date": "2026-12-30",
-      "title": "Humaiun reaffirms Dhaka&#039;s commitment to strengthening Bimstec",
-      "title_bn": "হুমায়ুন বিমসটেককে শক্তিশালী করার জন্য ঢাকার প্রতিশ্রুতি পুনর্ব্যক্ত করেছেন",
-      "summary": "He reiterated the commitment when outgoing Bimstec Secretary General Indra Mani Pandey paid a farewell call on him at his office in the capital.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/bangladesh/humaiun-reaffirms-dhakas-commitment-strengthening-bimstec-1647126",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-079a6e59e337e1f9",
-      "category": "intl",
-      "date": "2026-12-30",
-      "title": "Inside the Trump circle’s scramble for the spoils of Venezuela",
-      "title_bn": "ভেনেজুয়েলার লুণ্ঠনের জন্য ট্রাম্পের বৃত্তের ভিতরে",
-      "summary": "For millions of Venezuelans, US President Donald Trump’s intervention delivered what years of protests, negotiations and failed uprisings never could: the removal of Maduro, whose 2024 re-election was widely condemned as fraudulent.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/worldbiz/usa/inside-trump-circles-scramble-spoils-venezuela-1646681",
       "language": "en",
       "verified": false,
       "recordType": "publisher-headline"

@@ -1,13 +1,13 @@
 {
-  "checkedAt": "2027-01-01T05:41:38+06:00",
+  "checkedAt": "2027-01-01T13:07:35+06:00",
   "mode": "priority-only",
   "currentAffairs": {
     "status": "warning",
     "items": 60,
-    "newItems": 13,
+    "newItems": 21,
     "feedSuccess": 8,
     "feedTotal": 10,
-    "latestSourceDate": "2026-12-31"
+    "latestSourceDate": "2027-01-01"
   },
   "jobs": {
     "source": "Alljobs by Teletalk public published-jobs API",
@@ -19,7 +19,7 @@
     ],
     "governmentOpen": 20,
     "privateOpen": 0,
-    "changed": true
+    "changed": false
   },
   "result": "published",
   "note": "Priority-only update: Current Affairs publisher leads and official job listings. General RSS/Home headlines and archive editions were not modified."
