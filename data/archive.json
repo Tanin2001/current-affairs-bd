@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T23:09:52Z",
+  "updatedAt": "2027-01-01T05:22:57Z",
   "language": "bn",
   "description": "২০২৪ থেকে ১৪ ডিসেম্বর ২০২৬ পর্যন্ত বাছাই করা, উৎস-সংযুক্ত গুরুত্বপূর্ণ পরিবর্তন। এটি প্রাথমিক সংস্করণ; আরও যাচাই করা ঘটনা ধাপে ধাপে যোগ হবে।",
   "categories": [
@@ -10,6 +10,36 @@
       "subtitle": "রাজনীতি, সরকার, প্রশাসন, কূটনীতি, অর্থনীতি, আইন ও জাতীয় পরিবর্তন",
       "icon": "🇧🇩",
       "events": [
+        {
+          "date": "2027-01-01",
+          "category": "বাংলাদেশ",
+          "text": "ইংল্যান্ড সফর নিয়েই বেশি রোমাঞ্চিত",
+          "source": "Prothom Alo",
+          "url": "https://www.prothomalo.com/sports/cricket/yvt6zcpb5f",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2027-01-01",
+          "category": "আন্তর্জাতিক",
+          "text": "Brisk sales at BSCIC fair, entrepreneurs seek govt support to tap export markets",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/brisk-sales-bscic-fair-entrepreneurs-seek-govt-support-tap-export-markets-1648671",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2027-01-01",
+          "category": "আইন ও বিচার",
+          "text": "Law and order will improve in new year, public confidence will return: Addl IGP",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/law-order/law-and-order-will-improve-new-year-public-confidence-will-return-1648651",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
         {
           "date": "2026-12-31",
           "category": "জলবায়ু ও পরিবেশ",
@@ -179,6 +209,26 @@
           "verified": false,
           "recordType": "publisher-headline",
           "language": "bn"
+        },
+        {
+          "date": "2026-12-31",
+          "category": "আন্তর্জাতিক",
+          "text": "PM sends new year gifts to six Saarc leaders",
+          "source": "The Daily Star",
+          "url": "https://www.thedailystar.net/news/world/south-asia/news/pm-sends-new-year-gifts-six-saarc-leaders-4374796",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2026-12-31",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "Khaleda Zia: A reformist prime minister who laid the foundations of Bangladesh’s modern economy",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/thoughts/khaleda-zia-reformist-prime-minister-who-laid-foundations-bangladeshs-modern-economy",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
         },
         {
           "date": "2026-12-30",
@@ -1970,16 +2020,6 @@
           "source": "আল জাজিরা",
           "url": "https://www.aljazeera.com/news/2026/2/8/timeline-of-past-bangladesh-elections-and-the-countrys-leaders",
           "verified": true
-        },
-        {
-          "date": "2026-12-31",
-          "category": "আন্তর্জাতিক",
-          "text": "PM sends new year gifts to six Saarc leaders",
-          "source": "The Daily Star",
-          "url": "https://www.thedailystar.net/news/world/south-asia/news/pm-sends-new-year-gifts-six-saarc-leaders-4374796",
-          "verified": false,
-          "recordType": "publisher-headline",
-          "language": "en"
         }
       ]
     },
@@ -3045,10 +3085,10 @@
     }
   ],
   "lastAutomaticCheck": {
-    "checkedAt": "2026-12-31T23:09:52Z",
+    "checkedAt": "2027-01-01T05:22:57Z",
     "feedsOk": 8,
     "feedsTotal": 10,
-    "newHeadlines": 11,
+    "newHeadlines": 4,
     "feeds": [
       {
         "source": "Dhaka Post",
@@ -3058,7 +3098,7 @@
       {
         "source": "Prothom Alo",
         "status": "ok",
-        "newItems": 2
+        "newItems": 1
       },
       {
         "source": "bdnews24",
@@ -3068,12 +3108,12 @@
       {
         "source": "The Business Standard",
         "status": "ok",
-        "newItems": 4
+        "newItems": 3
       },
       {
         "source": "The Daily Star",
         "status": "ok",
-        "newItems": 3
+        "newItems": 0
       },
       {
         "source": "Dhaka Tribune",
@@ -3083,7 +3123,7 @@
       {
         "source": "Jago News 24",
         "status": "ok",
-        "newItems": 1
+        "newItems": 0
       },
       {
         "source": "BBC News বাংলা",
@@ -3098,7 +3138,7 @@
       {
         "source": "UN News",
         "status": "ok",
-        "newItems": 1
+        "newItems": 0
       }
     ]
   },
