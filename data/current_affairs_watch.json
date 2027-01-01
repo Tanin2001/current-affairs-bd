@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2027-01-01T22:46:51+06:00",
+  "checkedAt": "2027-01-02T05:49:10+06:00",
   "status": "warning",
   "feedSuccess": 8,
   "feedTotal": 10,
-  "newItems": 20,
-  "translatedTitles": 10,
+  "newItems": 12,
+  "translatedTitles": 0,
   "feeds": [
     {
       "source": "Dhaka Post",
@@ -16,7 +16,7 @@
     {
       "source": "Prothom Alo",
       "status": "ok",
-      "items": 7
+      "items": 1
     },
     {
       "source": "bdnews24",
@@ -31,7 +31,7 @@
     {
       "source": "The Daily Star",
       "status": "ok",
-      "items": 0
+      "items": 1
     },
     {
       "source": "Dhaka Tribune",
@@ -42,7 +42,7 @@
     {
       "source": "Jago News 24",
       "status": "ok",
-      "items": 3
+      "items": 5
     },
     {
       "source": "BBC News বাংলা",
@@ -52,15 +52,41 @@
     {
       "source": "BBC World",
       "status": "ok",
-      "items": 4
+      "items": 2
     },
     {
       "source": "UN News",
       "status": "ok",
-      "items": 3
+      "items": 4
     }
   ],
   "items": [
+    {
+      "id": "watch-92c80d92e0eab2f4",
+      "category": "intl",
+      "date": "2027-01-01",
+      "title": "The tour guides who open the UN’s doors to the world",
+      "title_bn": "",
+      "summary": "In 1962, a visitor to the UN Headquarters named Ray sent a postcard from New York to Freddie Harrington in Massachusetts, writing “This is the United Nations, where people from all over the world come together to keep the peace and do good for needy children and other people all over the world.”",
+      "source": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2027/01/1169095",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-24c3302fa6f06184",
+      "category": "bd",
+      "date": "2027-01-01",
+      "title": "Tarique’s gift to Modi a diplomatic courtesy, India says",
+      "title_bn": "",
+      "summary": "India rejects Pakistan’s allegations of interference in Bangladesh",
+      "source": "The Daily Star",
+      "url": "https://www.thedailystar.net/news/world/south-asia/news/tariques-gift-modi-diplomatic-courtesy-india-says-4375386",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
     {
       "id": "watch-5ef0a19e57524dad",
       "category": "intl",
@@ -88,6 +114,19 @@
       "recordType": "publisher-headline"
     },
     {
+      "id": "watch-31a6afdfe18bc7ba",
+      "category": "bd",
+      "date": "2027-01-01",
+      "title": "Shafiqur says struggle to continue until all social evils eliminated, urges unity",
+      "title_bn": "",
+      "summary": "The conference, titled Central Members&#039; Conference 2026, was held with Shibir President Nurul Islam Saddam.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/bangladesh/politics/shafiqur-says-struggle-continue-until-all-social-evils-eliminated-urges-unity",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
       "id": "watch-708bc8e926b75872",
       "category": "bd",
       "date": "2027-01-01",
@@ -96,6 +135,19 @@
       "summary": "The Chattogram district unit of Bangladesh Jatiyatabadi Muktijoddha Dal organised the programme marking the first death anniversary of former Prime Minister and late BNP Chairperson Begum Khaleda Zia.",
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/bangladesh/fake-freedom-fighters-be-identified-dropped-list-minister-1649071",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-235fa2d03c8fff19",
+      "category": "bd",
+      "date": "2027-01-01",
+      "title": "Train services via Padma Bridge resume after 17 days",
+      "title_bn": "",
+      "summary": "Ruposhi Bangla Express restarts, but three stations remain bypassed.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/bangladesh/train-services-resume-through-gopalganj-after-17-day-suspension-1649061",
       "language": "en",
       "verified": false,
       "recordType": "publisher-headline"
@@ -244,6 +296,19 @@
       "recordType": "publisher-headline"
     },
     {
+      "id": "watch-eb961cd40e6c3f66",
+      "category": "bd",
+      "date": "2027-01-01",
+      "title": "মোদিকে তারেক রহমানের জামদানির কুর্তা পাঠানো কূটনৈতিক শিষ্টাচার: জয়সোয়াল",
+      "title_bn": "",
+      "summary": "হাসিনার প্রত্যাবর্তনের ব্যর্থ চেষ্টার পর বাংলাদেশে ভারতের ‘অবাঞ্ছিত’ হস্তক্ষেপের নিন্দা ও সমালোচনা করেছে পাকিস্তান। জয়সোয়াল বলেছেন, ওই অভিযোগ ভিত্তিহীন।",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/bangladesh/oql8pl9bgv",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
       "id": "watch-9db241ad18a0f93c",
       "category": "bd",
       "date": "2027-01-01",
@@ -278,19 +343,6 @@
       "summary": "সভায় মুক্তিযুদ্ধ জাদুঘরের ট্রাস্টি মফিদুল হক বলেন, প্রকাশকেরা ব্যবসায় একে অপরের প্রতিদ্বন্দ্বী হলেও তাঁরা সবাই আলোর পথের যাত্রী। চিত্তরঞ্জন সাহা সেই জায়গায় পথ দেখিয়ে গেছেন।",
       "source": "Prothom Alo",
       "url": "https://www.prothomalo.com/bangladesh/capital/9asiz0mr3z",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-eb961cd40e6c3f66",
-      "category": "bd",
-      "date": "2027-01-01",
-      "title": "মোদিকে তারেক রহমানের জামদানির কুর্তা পাঠানো কূটনৈতিক শিষ্টাচার: জয়সোয়াল",
-      "title_bn": "",
-      "summary": "হাসিনার প্রত্যাবর্তনের ব্যর্থ চেষ্টার পর বাংলাদেশে ভারতের ‘অবাঞ্ছিত’ হস্তক্ষেপের নিন্দা ও সমালোচনা করেছে পাকিস্তান। জয়সোয়াল বলেছেন, ওই অভিযোগ ভিত্তিহীন।",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/bangladesh/oql8pl9bgv",
       "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
@@ -374,12 +426,64 @@
       "recordType": "publisher-headline"
     },
     {
+      "id": "watch-d9757e9c2a5883c3",
+      "category": "bd",
+      "date": "2027-01-01",
+      "title": "ইতালি বিএনপির উদ্যোগে খালেদা জিয়ার মৃত্যুবার্ষিকী পালন",
+      "title_bn": "",
+      "summary": "বাংলাদেশের সাবেক প্রধানমন্ত্রী ও বিএনপির সাবেক চেয়ারপারসন বেগম খালেদা জিয়ার প্রথম মৃত্যুবার্ষিকী উপলক্ষে ইতালির রাজধানী রোমে স্মরণসভা ও দোয়া মাহফিল অনুষ্ঠিত হয়েছে...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/probash/news/1196410",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-a98e6fb0f7c503d5",
+      "category": "bd",
+      "date": "2027-01-01",
+      "title": "ফেনী থেকে ২০ হাজার নেতাকর্মী যোগ দেবেন জামায়াতের সমাবেশে",
+      "title_bn": "",
+      "summary": "জুলাই জাতীয় সনদ ও গণভোটের রায় বাস্তবায়নসহ চার দফা দাবিতে রাজধানীর সোহরাওয়ার্দী উদ্যানে শনিবার জাতীয় সমাবেশ করবে বাংলাদেশ জামায়াতে ইসলামী। এ সমাবেশে ফেনী জেলা...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/country/news/1196407",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-9808a9b5aed762c1",
+      "category": "bd",
+      "date": "2027-01-01",
+      "title": "সেনাবাহিনীর ওপর হামলা স্বাধীনতা ও সার্বভৌমত্বের ওপর হামলা: মাহদী আমিন",
+      "title_bn": "",
+      "summary": "দেশপ্রেমিক সেনাবাহিনীর ওপর হামলাকে বাংলাদেশের স্বাধীনতা ও সার্বভৌমত্বের ওপর হামলা বলে মন্তব্য করেছেন প্রধানমন্ত্রীর উপদেষ্টা ও তার কার্যালয়ের মুখপাত্র মাহদী আমিন...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/politics/news/1196404",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-52c61166d0cbc719",
+      "category": "bd",
+      "date": "2027-01-01",
+      "title": "প্রধানমন্ত্রী তারেক রহমানের পটুয়াখালী সফর আজ",
+      "title_bn": "",
+      "summary": "প্রধানমন্ত্রী তারেক রহমান আজ শনিবার পটুয়াখালী সফরে যাচ্ছেন। দিনব্যাপী এ সফরে তিনি বাউফলে লোহালিয়া নদীতে প্রস্তাবিত নবম বাংলাদেশ-চীন মৈত্রী আবিরা সেতুর ভিত্তিপ্রস্তর স্থাপন, জনসভায় ভাষণ...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/national/news/1196402",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
       "id": "watch-f8215fa5710b767a",
       "category": "bd",
       "date": "2027-01-01",
       "title": "হাসিনাপুত্রের বক্তব্য দেশদ্রোহিতার শামিল: পররাষ্ট্র প্রতিমন্ত্রী",
       "title_bn": "",
-      "summary": "হাসিনাপুত্রের বক্তব্য দেশদ্রোহিতার শামিল। পতিত ফ্যাসিবাদ, খুনি হাসিনার সরকার গোপালগঞ্জসহ গোটা দেশে নাশকতা করেছিল, সে নাকি দেশে আসতে চায়...",
+      "summary": "হাসিনাপুত্রের বক্তব্য দেশদ্রোহিতার শামিল: পররাষ্ট্র প্রতিমন্ত্রী",
       "source": "Jago News 24",
       "url": "https://www.jagonews24.com/country/news/1196384",
       "language": "bn",
@@ -481,7 +585,7 @@
       "id": "watch-5e2571697c9c8f5a",
       "category": "intl",
       "date": "2027-01-01",
-      "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+      "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
       "title_bn": "চিকিৎসক এবং প্রত্যক্ষদর্শীরা জানাচ্ছেন যে ইসরায়েলি হামলায় গাজায় ১৮ জন ফিলিস্তিনি নিহত হয়েছেন",
       "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
       "source": "BBC World",
@@ -734,110 +838,6 @@
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/explainer/how-are-cubans-reacting-us-attack-havana-1647951",
       "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-af814e841f7025b4",
-      "category": "intl",
-      "date": "2026-12-31",
-      "title": "প্রবাসী আয় কমায় ও ডলার বিক্রির কারণে রিজার্ভ কমে ২৮ বিলিয়ন ডলারের ঘরে",
-      "title_bn": "",
-      "summary": "আন্তর্জাতিক মুদ্রা তহবিলের (আইএমএফ) হিসাবপদ্ধতি বিপিএম৬ অনুযায়ী গত ২৪ ডিসেম্বর রিজার্ভের পরিমাণ ছিল ২ হাজার ৯২৫ কোটি মার্কিন ডলার।",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/business/bank/ftgb70e8ks",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-2b40a973baf4468a",
-      "category": "bd",
-      "date": "2026-12-31",
-      "title": "ক্র্যাবের সভাপতি আলাউদ্দিন, সাধারণ সম্পাদক সিরাজুল",
-      "title_bn": "",
-      "summary": "বৃহস্পতিবার নির্বাচনের ফল ঘোষণা করা হয়। এর আগে সকাল ৯টা থেকে বিকেল ৪টা পর্যন্ত ভোট গ্রহণ চলে।",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/bangladesh/n87obtljip",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-16ef54702f0e0a3b",
-      "category": "bd",
-      "date": "2026-12-31",
-      "title": "৪০ বছর পর ঢাকা বিশ্ববিদ্যালয়ে প্রথম বর্ষে ক্লাস করবেন বিএনপির এমপি কামরুজ্জামান রতন",
-      "title_bn": "",
-      "summary": "কামরুজ্জামান রতন মুন্সিগঞ্জ-৩ আসনের সংসদ সদস্য। ১৯৮৭ সালে এরশাদবিরোধী আন্দোলনের সময় বিশ্ববিদ্যালয় থেকে বহিষ্কার করা হয়েছিল তাঁকে।",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/bangladesh/zhkv7ik5pj",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-648c51d2ee444b4c",
-      "category": "intl",
-      "date": "2026-12-31",
-      "title": "নতুন বছরের উপহার হিসেবে ভারতের প্রধানমন্ত্রী মোদিকে জামদানির কুর্তা পাঠালেন প্রধানমন্ত্রী তারেক রহমান",
-      "title_bn": "",
-      "summary": "",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/bangladesh/9enqipreqh",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-05f59fdb38bc0f5b",
-      "category": "bd",
-      "date": "2026-12-31",
-      "title": "মাসব্যাপী ঢাকা আন্তর্জাতিক বাণিজ্য মেলা শুরু হচ্ছে কাল",
-      "title_bn": "",
-      "summary": "মেলায় দেশি-বিদেশি প্রতিষ্ঠানের জন্য ৩৭৮টি স্টল, প্যাভিলিয়ন ও রেস্তোরাঁ বরাদ্দ দেওয়া হয়েছে। মেলার উদ্বোধন করবেন রাষ্ট্রপতি মির্জা ফখরুল ইসলাম আলমগীর।",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/business/industry/lx3y157otv",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-6b581e71cf40e509",
-      "category": "bd",
-      "date": "2026-12-31",
-      "title": "সুদ ২–৩ শতাংশ কমলে ৮১ শতাংশ উদ্যোক্তা ঋণ ৫০ শতাংশ বেশি নেবেন",
-      "title_bn": "",
-      "summary": "বেসরকারি খাতের ঋণপ্রবাহ বাড়াতে নীতি সুদহার কমিয়েছে বাংলাদেশ ব্যাংক। তবে বিনিয়োগ বাড়াতে ব্যবসার পরিবেশের উন্নয়নও জরুরি।",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/business/bank/kobo0qa1ed",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-27371dbc8301ce1b",
-      "category": "bd",
-      "date": "2026-12-31",
-      "title": "সার্বভৌমত্বের প্রশ্নে আপস করতে শেখাননি খালেদা জিয়া: রাষ্ট্রপতি",
-      "title_bn": "",
-      "summary": "",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/politics/n9wz1x90ik",
-      "language": "bn",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-27d0e173433beb4a",
-      "category": "intl",
-      "date": "2026-12-31",
-      "title": "এইচএসসি–সমমানের সম্পূরক পরীক্ষায় পাসের হার ৬৫.৪৭ শতাংশ",
-      "title_bn": "",
-      "summary": "আজ বৃহস্পতিবার রাজধানীর আন্তর্জাতিক মাতৃভাষা ইনস্টিটিউটে এই পরীক্ষার ফলাফল প্রকাশ করা হয়। ফলাফল প্রকাশ উদ্বোধন করেন শিক্ষামন্ত্রী আ ন ম এহছানুল হক মিলন।",
-      "source": "Prothom Alo",
-      "url": "https://www.prothomalo.com/education/examination/qqhrf6u5q0",
-      "language": "bn",
       "verified": false,
       "recordType": "publisher-headline"
     }
