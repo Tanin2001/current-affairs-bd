@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T05:22:57Z",
+  "updatedAt": "2027-01-01T14:30:02Z",
   "language": "bn",
   "description": "২০২৪ থেকে ১৪ ডিসেম্বর ২০২৬ পর্যন্ত বাছাই করা, উৎস-সংযুক্ত গুরুত্বপূর্ণ পরিবর্তন। এটি প্রাথমিক সংস্করণ; আরও যাচাই করা ঘটনা ধাপে ধাপে যোগ হবে।",
   "categories": [
@@ -39,6 +39,106 @@
           "verified": false,
           "recordType": "publisher-headline",
           "language": "en"
+        },
+        {
+          "date": "2027-01-01",
+          "category": "বাংলাদেশ",
+          "text": "মোদিকে তারেক রহমানের জামদানির কুর্তা পাঠানো কূটনৈতিক শিষ্টাচার: জয়সোয়াল",
+          "source": "Prothom Alo",
+          "url": "https://www.prothomalo.com/bangladesh/oql8pl9bgv",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2027-01-01",
+          "category": "বাংলাদেশ",
+          "text": "মূল্যস্ফীতি স্বস্তিদায়ক পর্যায়ে নেমে আসুক",
+          "source": "Prothom Alo",
+          "url": "https://www.prothomalo.com/business/analysis/cnwr3hwlmt",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2027-01-01",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "প্রধানমন্ত্রী তারেক রহমানকে নরেন্দ্র মোদির ধন্যবাদ, নববর্ষের শুভেচ্ছা",
+          "source": "Prothom Alo",
+          "url": "https://www.prothomalo.com/bangladesh/qb75lzjy8a",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2027-01-01",
+          "category": "বাংলাদেশ",
+          "text": "গণতন্ত্র প্রতিষ্ঠার যুদ্ধ এখনো চলমান রয়েছে: ছাত্রদলের সমাবেশে তারেক রহমান",
+          "source": "Prothom Alo",
+          "url": "https://www.prothomalo.com/politics/5ibauub39w",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2027-01-01",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "President inaugurates trade fair, urges for political stability to boost economic progress",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/president-inaugurates-trade-fair-urges-political-stability-boost-economic-progress",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2027-01-01",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "Sibgatullah Sibga elected Shibir president, Azizur Rahman named secretary general",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/politics/sibgatullah-sibga-elected-shibir-president-azizur-rahman-named-secretary-general",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2027-01-01",
+          "category": "আন্তর্জাতিক",
+          "text": "PM joins Chhatra Dal&#039;s founding anniversary rally",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/pm-joins-chhatra-dals-founding-anniversary-rally-1648831",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2027-01-01",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "Sibgatullah elected Chhatra Shibir president, Azad secretary general for 2027",
+          "source": "The Daily Star",
+          "url": "https://www.thedailystar.net/news/politics/news/sibgatullah-elected-chhatra-shibir-president-azad-secretary-general-2027-4375226",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2027-01-01",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "ফ্যামিলি কার্ডে ৪১ লাখ পরিবার পাচ্ছে মাসে ২৫০০ টাকা: প্রধানমন্ত্রী",
+          "source": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1196355",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2027-01-01",
+          "category": "বাংলাদেশ",
+          "text": "রাজধানীতে ট্রেনের ধাক্কায় এক ব্যক্তি নিহত",
+          "source": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1196346",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
         },
         {
           "date": "2026-12-31",
@@ -2030,6 +2130,16 @@
       "icon": "🌍",
       "events": [
         {
+          "date": "2027-01-01",
+          "category": "কূটনীতি ও আন্তর্জাতিক সম্পর্ক",
+          "text": "India calls Tarique&#039;s jamdani kurta gift to Modi &#039;diplomatic courtesy&#039;",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/foreign-policy/india-calls-tariques-jamdani-kurta-gift-modi-diplomatic-courtesy-1648911",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
           "date": "2026-12-31",
           "category": "নির্বাচন ও রাজনীতি",
           "text": "যুক্তরাষ্ট্র প্রধানমন্ত্রী তারেক রহমানের নেতৃত্বের প্রশংসা করেছে: হুমায়ুন কবির",
@@ -3085,10 +3195,10 @@
     }
   ],
   "lastAutomaticCheck": {
-    "checkedAt": "2027-01-01T05:22:57Z",
+    "checkedAt": "2027-01-01T14:30:02Z",
     "feedsOk": 8,
     "feedsTotal": 10,
-    "newHeadlines": 4,
+    "newHeadlines": 11,
     "feeds": [
       {
         "source": "Dhaka Post",
@@ -3098,7 +3208,7 @@
       {
         "source": "Prothom Alo",
         "status": "ok",
-        "newItems": 1
+        "newItems": 4
       },
       {
         "source": "bdnews24",
@@ -3108,12 +3218,12 @@
       {
         "source": "The Business Standard",
         "status": "ok",
-        "newItems": 3
+        "newItems": 4
       },
       {
         "source": "The Daily Star",
         "status": "ok",
-        "newItems": 0
+        "newItems": 1
       },
       {
         "source": "Dhaka Tribune",
@@ -3123,7 +3233,7 @@
       {
         "source": "Jago News 24",
         "status": "ok",
-        "newItems": 0
+        "newItems": 2
       },
       {
         "source": "BBC News বাংলা",
