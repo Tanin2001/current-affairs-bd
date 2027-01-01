@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2027-01-01T07:07:28Z",
+  "checkedAt": "2027-01-01T16:47:11Z",
   "purpose": "availability-only; not proof of a current vacancy",
   "sources": [
     {
@@ -44,7 +44,7 @@
       "httpStatus": 200,
       "finalUrl": "https://bpsc.gov.bd",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 95059,
+      "bytesRead": 95061,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -85,7 +85,7 @@
       "httpStatus": 200,
       "finalUrl": "https://dpe.gov.bd",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 150848,
+      "bytesRead": 150851,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -99,7 +99,7 @@
       "url": "https://ntrca.gov.bd",
       "category": "official-education",
       "status": "error",
-      "message": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
+      "message": "<urlopen error timed out>"
     },
     {
       "name": "BJSC",
@@ -109,7 +109,7 @@
       "httpStatus": 200,
       "finalUrl": "https://bjsc.gov.bd",
       "contentType": "text/html",
-      "bytesRead": 53065,
+      "bytesRead": 44926,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -243,7 +243,7 @@
       "httpStatus": 200,
       "finalUrl": "https://railway.gov.bd/",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 152274,
+      "bytesRead": 152276,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -267,7 +267,7 @@
       "httpStatus": 200,
       "finalUrl": "https://bangladesh.gov.bd/",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 136523,
+      "bytesRead": 136654,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
@@ -589,7 +589,7 @@
       "httpStatus": 200,
       "finalUrl": "https://www.worklybd.com/jobs",
       "contentType": "text/html; charset=utf-8",
-      "bytesRead": 194696,
+      "bytesRead": 193819,
       "robotsPolicy": null,
       "signals": {
         "jobPostingJsonLd": false,
