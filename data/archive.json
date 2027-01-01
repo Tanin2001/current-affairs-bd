@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T14:30:02Z",
+  "updatedAt": "2027-01-01T23:15:13Z",
   "language": "bn",
   "description": "২০২৪ থেকে ১৪ ডিসেম্বর ২০২৬ পর্যন্ত বাছাই করা, উৎস-সংযুক্ত গুরুত্বপূর্ণ পরিবর্তন। এটি প্রাথমিক সংস্করণ; আরও যাচাই করা ঘটনা ধাপে ধাপে যোগ হবে।",
   "categories": [
@@ -136,6 +136,66 @@
           "text": "রাজধানীতে ট্রেনের ধাক্কায় এক ব্যক্তি নিহত",
           "source": "Jago News 24",
           "url": "https://www.jagonews24.com/national/news/1196346",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2027-01-01",
+          "category": "আন্তর্জাতিক",
+          "text": "Train services via Padma Bridge resume after 17 days",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/train-services-resume-through-gopalganj-after-17-day-suspension-1649061",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2027-01-01",
+          "category": "আন্তর্জাতিক",
+          "text": "Bangladesh&#039;s forex reserves fall below $29b under IMF&#039;s BPM6 method",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/economy/banking/bangladeshs-forex-reserves-fall-below-29b-under-imfs-bpm6-method-1649036",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2027-01-01",
+          "category": "আন্তর্জাতিক",
+          "text": "Jamaat still demands formation of Constitution Reform Council",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/politics/jamaat-still-demands-formation-constitution-reform-council-1649001",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2027-01-01",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "হাসপাতালে সংসদ সদস্য সেলিম রেজাকে দেখতে গেলেন প্রধানমন্ত্রীর চিকিৎসক",
+          "source": "Jago News 24",
+          "url": "https://www.jagonews24.com/politics/news/1196413",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2027-01-01",
+          "category": "বাংলাদেশ",
+          "text": "ইতালি বিএনপির উদ্যোগে খালেদা জিয়ার মৃত্যুবার্ষিকী পালন",
+          "source": "Jago News 24",
+          "url": "https://www.jagonews24.com/probash/news/1196410",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2027-01-01",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "প্রধানমন্ত্রী তারেক রহমানের পটুয়াখালী সফর আজ",
+          "source": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1196402",
           "verified": false,
           "recordType": "publisher-headline",
           "language": "bn"
@@ -2140,6 +2200,36 @@
           "language": "en"
         },
         {
+          "date": "2027-01-01",
+          "category": "কূটনীতি ও আন্তর্জাতিক সম্পর্ক",
+          "text": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2027-01-01",
+          "category": "আন্তর্জাতিক",
+          "text": "The tour guides who open the UN’s doors to the world",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2027/01/1169095",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2027-01-01",
+          "category": "কূটনীতি ও আন্তর্জাতিক সম্পর্ক",
+          "text": "Tarique’s gift to Modi a diplomatic courtesy, India says",
+          "source": "The Daily Star",
+          "url": "https://www.thedailystar.net/news/world/south-asia/news/tariques-gift-modi-diplomatic-courtesy-india-says-4375386",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
           "date": "2026-12-31",
           "category": "নির্বাচন ও রাজনীতি",
           "text": "যুক্তরাষ্ট্র প্রধানমন্ত্রী তারেক রহমানের নেতৃত্বের প্রশংসা করেছে: হুমায়ুন কবির",
@@ -3195,10 +3285,10 @@
     }
   ],
   "lastAutomaticCheck": {
-    "checkedAt": "2027-01-01T14:30:02Z",
+    "checkedAt": "2027-01-01T23:15:13Z",
     "feedsOk": 8,
     "feedsTotal": 10,
-    "newHeadlines": 11,
+    "newHeadlines": 9,
     "feeds": [
       {
         "source": "Dhaka Post",
@@ -3208,7 +3298,7 @@
       {
         "source": "Prothom Alo",
         "status": "ok",
-        "newItems": 4
+        "newItems": 0
       },
       {
         "source": "bdnews24",
@@ -3218,7 +3308,7 @@
       {
         "source": "The Business Standard",
         "status": "ok",
-        "newItems": 4
+        "newItems": 3
       },
       {
         "source": "The Daily Star",
@@ -3233,7 +3323,7 @@
       {
         "source": "Jago News 24",
         "status": "ok",
-        "newItems": 2
+        "newItems": 3
       },
       {
         "source": "BBC News বাংলা",
@@ -3243,12 +3333,12 @@
       {
         "source": "BBC World",
         "status": "ok",
-        "newItems": 0
+        "newItems": 1
       },
       {
         "source": "UN News",
         "status": "ok",
-        "newItems": 0
+        "newItems": 1
       }
     ]
   },
