@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T23:15:13Z",
+  "updatedAt": "2027-01-02T04:51:36Z",
   "language": "bn",
   "description": "২০২৪ থেকে ১৪ ডিসেম্বর ২০২৬ পর্যন্ত বাছাই করা, উৎস-সংযুক্ত গুরুত্বপূর্ণ পরিবর্তন। এটি প্রাথমিক সংস্করণ; আরও যাচাই করা ঘটনা ধাপে ধাপে যোগ হবে।",
   "categories": [
@@ -2190,6 +2190,16 @@
       "icon": "🌍",
       "events": [
         {
+          "date": "2027-01-02",
+          "category": "আন্তর্জাতিক",
+          "text": "Israel PM Eisenkot says Iran strikes target nuclear capacity, seek long-term change",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/world/eisenkot-says-iran-strikes-target-nuclear-capacity-seek-long-term-change-1649201",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
           "date": "2027-01-01",
           "category": "কূটনীতি ও আন্তর্জাতিক সম্পর্ক",
           "text": "India calls Tarique&#039;s jamdani kurta gift to Modi &#039;diplomatic courtesy&#039;",
@@ -3285,10 +3295,10 @@
     }
   ],
   "lastAutomaticCheck": {
-    "checkedAt": "2027-01-01T23:15:13Z",
+    "checkedAt": "2027-01-02T04:51:36Z",
     "feedsOk": 8,
     "feedsTotal": 10,
-    "newHeadlines": 9,
+    "newHeadlines": 1,
     "feeds": [
       {
         "source": "Dhaka Post",
@@ -3308,12 +3318,12 @@
       {
         "source": "The Business Standard",
         "status": "ok",
-        "newItems": 3
+        "newItems": 1
       },
       {
         "source": "The Daily Star",
         "status": "ok",
-        "newItems": 1
+        "newItems": 0
       },
       {
         "source": "Dhaka Tribune",
@@ -3323,7 +3333,7 @@
       {
         "source": "Jago News 24",
         "status": "ok",
-        "newItems": 3
+        "newItems": 0
       },
       {
         "source": "BBC News বাংলা",
@@ -3333,12 +3343,12 @@
       {
         "source": "BBC World",
         "status": "ok",
-        "newItems": 1
+        "newItems": 0
       },
       {
         "source": "UN News",
         "status": "ok",
-        "newItems": 1
+        "newItems": 0
       }
     ]
   },
