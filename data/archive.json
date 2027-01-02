@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-02T04:51:36Z",
+  "updatedAt": "2027-01-02T13:00:20Z",
   "language": "bn",
   "description": "২০২৪ থেকে ১৪ ডিসেম্বর ২০২৬ পর্যন্ত বাছাই করা, উৎস-সংযুক্ত গুরুত্বপূর্ণ পরিবর্তন। এটি প্রাথমিক সংস্করণ; আরও যাচাই করা ঘটনা ধাপে ধাপে যোগ হবে।",
   "categories": [
@@ -10,6 +10,36 @@
       "subtitle": "রাজনীতি, সরকার, প্রশাসন, কূটনীতি, অর্থনীতি, আইন ও জাতীয় পরিবর্তন",
       "icon": "🇧🇩",
       "events": [
+        {
+          "date": "2027-01-02",
+          "category": "খেলাধুলা",
+          "text": "জাতীয় দলের ক্রিকেটারদের চুক্তি ঘোষণা, এ প্লাসে কেউ নেই",
+          "source": "Prothom Alo",
+          "url": "https://www.prothomalo.com/sports/cricket/r1buncncrg",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
+        {
+          "date": "2027-01-02",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "EC suspends election activities in 29 Gopalganj union parishads amid violence",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/ec-suspends-election-activities-29-gopalganj-union-parishads-amid-violence-1649571",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "en"
+        },
+        {
+          "date": "2027-01-02",
+          "category": "নির্বাচন ও রাজনীতি",
+          "text": "রোববার ময়মনসিংহ সফরে যাচ্ছেন প্রধানমন্ত্রী",
+          "source": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1196662",
+          "verified": false,
+          "recordType": "publisher-headline",
+          "language": "bn"
+        },
         {
           "date": "2027-01-01",
           "category": "বাংলাদেশ",
@@ -3295,10 +3325,10 @@
     }
   ],
   "lastAutomaticCheck": {
-    "checkedAt": "2027-01-02T04:51:36Z",
+    "checkedAt": "2027-01-02T13:00:20Z",
     "feedsOk": 8,
     "feedsTotal": 10,
-    "newHeadlines": 1,
+    "newHeadlines": 3,
     "feeds": [
       {
         "source": "Dhaka Post",
@@ -3308,7 +3338,7 @@
       {
         "source": "Prothom Alo",
         "status": "ok",
-        "newItems": 0
+        "newItems": 1
       },
       {
         "source": "bdnews24",
@@ -3333,7 +3363,7 @@
       {
         "source": "Jago News 24",
         "status": "ok",
-        "newItems": 0
+        "newItems": 1
       },
       {
         "source": "BBC News বাংলা",
