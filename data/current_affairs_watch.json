@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2027-01-02T05:49:10+06:00",
+  "checkedAt": "2027-01-02T12:38:59+06:00",
   "status": "warning",
   "feedSuccess": 8,
   "feedTotal": 10,
-  "newItems": 12,
+  "newItems": 11,
   "translatedTitles": 0,
   "feeds": [
     {
@@ -26,7 +26,7 @@
     {
       "source": "The Business Standard",
       "status": "ok",
-      "items": 6
+      "items": 3
     },
     {
       "source": "The Daily Star",
@@ -42,7 +42,7 @@
     {
       "source": "Jago News 24",
       "status": "ok",
-      "items": 5
+      "items": 2
     },
     {
       "source": "BBC News বাংলা",
@@ -52,15 +52,132 @@
     {
       "source": "BBC World",
       "status": "ok",
-      "items": 2
+      "items": 4
     },
     {
       "source": "UN News",
       "status": "ok",
-      "items": 4
+      "items": 0
     }
   ],
   "items": [
+    {
+      "id": "watch-294afb377f7d4bb5",
+      "category": "bd",
+      "date": "2027-01-02",
+      "title": "PM lays foundation stone for 9th Bangladesh-China Friendship Abira Bridge",
+      "title_bn": "",
+      "summary": "Named after a schoolgirl who appealed to Tarique Rahman, the Tk 1,488 crore project will connect four upazilas and benefit 15 lakh people",
+      "source": "The Daily Star",
+      "url": "https://www.thedailystar.net/news/governance/news/pm-lays-foundation-stone-9th-bangladesh-china-friendship-abira-bridge-4375661",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-9703d87c11dac9d3",
+      "category": "intl",
+      "date": "2027-01-02",
+      "title": "Countries across Middle East report missile threats as Iran retaliates after US-Israeli attacks",
+      "title_bn": "",
+      "summary": "In the United Arab Emirates, the Defence Ministry said its air defence systems were responding to potential missile attacks. Explosions were also heard in Dubai.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/worldbiz/middle-east/countries-across-middle-east-report-missile-threats-iran-retaliates-after-us",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-1af9a9f606c9cc31",
+      "category": "intl",
+      "date": "2027-01-02",
+      "title": "Israel tried to assassinate Iran supreme leader Mojtaba Khamenei, Axios reports",
+      "title_bn": "",
+      "summary": "The reported assassination attempt came as the US and Israel launched fresh strikes on Iran, escalating military tensions after months of stalled negotiations over Tehran&#039;s nuclear programme and the Strait of Hormuz.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/world/israel-tried-assassinate-iran-supreme-leader-mojtaba-khamenei-axios-reports-1649241",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-585138fadd659990",
+      "category": "intl",
+      "date": "2027-01-02",
+      "title": "Israel PM Eisenkot says Iran strikes target nuclear capacity, seek long-term change",
+      "title_bn": "",
+      "summary": "Eisenkot stressed in his remarks that he was seeking strategic goals beyond any tactical victories in the strikes, following his repeated criticism of Netanyahu for failing to achieve more from major bombing campaigns in 2025 and 2026.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/world/eisenkot-says-iran-strikes-target-nuclear-capacity-seek-long-term-change-1649201",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-8cabc3d39d346db9",
+      "category": "intl",
+      "date": "2027-01-02",
+      "title": "ইরানে হামলা দীর্ঘায়িত হতে পারে: ইসরায়েলের প্রধানমন্ত্রী",
+      "title_bn": "",
+      "summary": "আজ শনিবার ইরানে নতুন করে বড় ধরনের যৌথ হামলা শুরু করেছে যুক্তরাষ্ট্র ও ইসরায়েল। তেহরান, মাশহাদ, ইসফাহানসহ বিভিন্ন শহরে বিস্ফোরণের খবর পাওয়া গেছে।",
+      "source": "Prothom Alo",
+      "url": "https://www.prothomalo.com/world/middle-east/e098jylshh",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-7fea59f4ec1eff11",
+      "category": "bd",
+      "date": "2027-01-02",
+      "title": "ভিত্তিপ্রস্তর স্থাপন প্রধানমন্ত্রীর, আবিরার নামে হচ্ছে প্রতীক্ষিত সেতু",
+      "title_bn": "",
+      "summary": "বহুল প্রতীক্ষিত নবম বাংলাদেশ-চীন মৈত্রী আবিরা সেতুর ভিত্তিপ্রস্তর স্থাপন করেছেন প্রধানমন্ত্রী তারেক রহমান। শনিবার (২ জানুয়ারি) বেলা ১১টা ৮...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/country/news/1196498",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-3e751844f0bf735f",
+      "category": "bd",
+      "date": "2027-01-02",
+      "title": "একের পর এক মিছিল, পুরান ঢাকার সড়কে নেতাকর্মীদের ঢল",
+      "title_bn": "",
+      "summary": "রাজধানীর সোহরাওয়ার্দী উদ্যানে বাংলাদেশ জামায়াতে ইসলামীর জাতীয় সমাবেশ ঘিরে সকাল থেকেই ঢাকায় আসছেন দেশের বিভিন্ন জেলার নেতাকর্মীরা। দক্ষিণাঞ্চল থেকে লঞ্চে সদরঘাটে পৌঁছানোর পর মিছিল নিয়ে সমাবেশস্থলের দিকে যাচ্ছেন তারা...",
+      "source": "Jago News 24",
+      "url": "https://www.jagonews24.com/politics/news/1196497",
+      "language": "bn",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-d243ae42d002a6e1",
+      "category": "intl",
+      "date": "2027-01-02",
+      "title": "What we know about US and Israel's latest strikes on Iran",
+      "title_bn": "",
+      "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
+    {
+      "id": "watch-48461b4fac69f62f",
+      "category": "intl",
+      "date": "2027-01-02",
+      "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+      "title_bn": "",
+      "summary": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+      "language": "en",
+      "verified": false,
+      "recordType": "publisher-headline"
+    },
     {
       "id": "watch-92c80d92e0eab2f4",
       "category": "intl",
@@ -720,123 +837,6 @@
       "summary": "The government held supplementary exams for students who failed one or two subjects for the first time, with results published within a month, he says.",
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/bangladesh/no-old-syllabus-hsc-equivalent-students-who-fail-supplementary-exams-minister-1648486",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-c67767cbdfc1f152",
-      "category": "bd",
-      "date": "2026-12-31",
-      "title": "PM urges exporters to diversify products, markets ahead of trade fair",
-      "title_bn": "প্রধানমন্ত্রী বাণিজ্য মেলা শুরুর আগে রপ্তানিকারকদের পণ্য, বাজারের বৈচিত্র্যকরণ করার আহ্বান জানিয়েছেন",
-      "summary": "In a message ahead of the month-long event, he also calls for greater investment, improved product quality and stronger support for small businesses.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/economy/pm-urges-exporters-diversify-products-markets-ahead-trade-fair-1648476",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-a2cbf8c4afff7239",
-      "category": "bd",
-      "date": "2026-12-31",
-      "title": "Outgoing Bimstec chief confident of bloc&#039;s continued progress",
-      "title_bn": "বিমসটেকের বিদায়ী প্রধান ব্লকের ক্রমাগত অগ্রগতির ব্যাপারে আত্মবিশ্বাসী",
-      "summary": "In a farewell meeting with Foreign Secretary Salahuddin Noman Chowdhury, Pandey thanked Bangladesh for its support and discussed ways to deepen regional connectivity, trade and investment under the organisation&#039;s framework.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/bangladesh/outgoing-bimstec-chief-confident-blocs-continued-progress-1648461",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-d46c40d041e9aa0e",
-      "category": "bd",
-      "date": "2026-12-31",
-      "title": "PM Tarique sends Jamdani kurta to Narendra Modi as New Year gift amid bilateral tensions: Report",
-      "title_bn": "দ্বিপাক্ষিক উত্তেজনার মধ্যে প্রধানমন্ত্রী তারেক নরেন্দ্র মোদিকে নববর্ষের উপহার হিসেবে জামদানি কুর্তা পাঠালেন: প্রতিবেদন",
-      "summary": "The gesture comes as Sheikh Hasina&#039;s presence in India remains a contentious issue between Dhaka and New Delhi",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/foreign-policy/pm-tarique-sends-jamdani-kurta-narendra-modi-new-year-gift-amid-bilateral-tensions",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-7cf74ad9bfeb7470",
-      "category": "intl",
-      "date": "2026-12-31",
-      "title": "Muizzu accuses neighbouring country of trying to control Maldives, hints at India",
-      "title_bn": "মুইজ্জু প্রতিবেশী দেশকে মালদ্বীপকে নিয়ন্ত্রণ করার চেষ্টা করার অভিযোগ করেছেন, ভারতের দিকে ইঙ্গিত করেছেন",
-      "summary": "His remarks come amid a diplomatic strain over the alleged denial of entry to a presidential aide at Chennai airport, while a former vice-president warns against damaging ties with New Delhi",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/world/south-asia/muizzu-accuses-neighbouring-country-trying-control-maldives-hints-india-1648426",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-b508805531844972",
-      "category": "intl",
-      "date": "2026-12-31",
-      "title": "Turkey expects US to start lifting sanctions, restrictions as Russian-made S-400s removed",
-      "title_bn": "রাশিয়ার তৈরি S-400 সরিয়ে নেওয়ার পর তুরস্ক আশা করছে যে মার্কিন যুক্তরাষ্ট্র নিষেধাজ্ঞা, সীমাবদ্ধতা প্রত্যাহার করা শুরু করবে",
-      "summary": "Washington maintains that Turkey&#039;s possession of the Russian-made defence systems poses a security risk to F-35 jets, barring Ankara from rejoining the programme or purchasing the aircraft.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/world/turkey-expects-us-start-lifting-sanctions-restrictions-russian-made-s-400s-removed-1648421",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-96546ae60f9c6e77",
-      "category": "bd",
-      "date": "2026-12-31",
-      "title": "Rahul Gandhi questions Delimitation Commission&#039;s composition, alleges bias in BJP&#039;s favour",
-      "title_bn": "রাহুল গান্ধী ডিলিমিটেশন কমিশনের গঠন নিয়ে প্রশ্ন তোলেন, বিজেপির পক্ষে পক্ষপাতিত্বের অভিযোগ করেন",
-      "summary": "Congress leaders have accused the panel of being designed to tilt electoral outcomes in favour of the ruling party, while government sources say serving chief election commissioners have been members of all previous nationwide delimitation exercises.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/world/south-asia/rahul-gandhi-questions-delimitation-commissions-composition-alleges-bias-bjps",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-b18fdb5bbbdd559f",
-      "category": "bd",
-      "date": "2026-12-31",
-      "title": "PM, US ambassador discuss trade, investment, border security",
-      "title_bn": "প্রধানমন্ত্রী ও মার্কিন রাষ্ট্রদূত বাণিজ্য, বিনিয়োগ, সীমান্ত নিরাপত্তা নিয়ে আলোচনা করেছেন",
-      "summary": "The Prime Minister said his government was gradually implementing the pledges made to the people during the election and would continue the process in the new year.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/bangladesh/pm-us-ambassador-discuss-trade-investment-border-security-1648026",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-dd8ebe61f717976f",
-      "category": "bd",
-      "date": "2026-12-31",
-      "title": "Govt okays Tk379cr project to drill three gas wells in Noakhali",
-      "title_bn": "নোয়াখালীতে তিনটি গ্যাস কূপ খননের জন্য ৩৭৯ কোটি টাকার প্রকল্প অনুমোদন করেছে সরকার",
-      "summary": "The Executive Committee of the National Economic Council (ECNEC), chaired by Prime Minister Tarique Rahman, approved the project at a meeting on 22 December last.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/bangladesh/govt-okays-tk379cr-project-drill-three-gas-wells-noakhali-1648001",
-      "language": "en",
-      "verified": false,
-      "recordType": "publisher-headline"
-    },
-    {
-      "id": "watch-1a2ac03f1e7fc3d9",
-      "category": "intl",
-      "date": "2026-12-31",
-      "title": "How are Cubans reacting to the US attack on Havana?",
-      "title_bn": "হাভানায় মার্কিন হামলায় কিউবানরা কেমন প্রতিক্রিয়া ব্যক্ত করছে?",
-      "summary": "President Miguel Díaz-Canel has rejected Washington&#039;s claims about the targets of the attack, while residents have described shock and uncertainty following the explosions. Thousands have also joined rallies in support of the government&#039;s calls for calm and preparedness.",
-      "source": "The Business Standard",
-      "url": "https://www.tbsnews.net/explainer/how-are-cubans-reacting-us-attack-havana-1647951",
       "language": "en",
       "verified": false,
       "recordType": "publisher-headline"
