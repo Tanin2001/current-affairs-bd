@@ -1,10 +1,10 @@
 {
-  "checkedAt": "2027-01-02T12:39:19+06:00",
+  "checkedAt": "2027-01-02T21:26:44+06:00",
   "mode": "priority-only",
   "currentAffairs": {
     "status": "warning",
     "items": 60,
-    "newItems": 11,
+    "newItems": 21,
     "feedSuccess": 8,
     "feedTotal": 10,
     "latestSourceDate": "2027-01-02"
